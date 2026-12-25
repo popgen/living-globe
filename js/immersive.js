@@ -80,7 +80,7 @@ async function castActors(list, lat, lng) {
       if (m.pose === 'flying' && mode !== 'soar') mode = 'fly'; if (mode === 'soar' && m.pose !== 'flying') mode = 'stand';
       for (let i = 0; i < n; i++) {
         if (GROUND[mode] && !steep && !free.length) break;   // no evidence for a ground placement
-        const a = newActor(m, mode, K[0]); a.slug = slug; a.opt = opt;
+        const a = newActor(m, mode, m.len || K[0]); a.slug = slug; a.opt = opt;
         if (GROUND[mode]) { if (steep) a.where = 'path'; else { const s = free.shift(); a.where = 'spot'; a.lat = s.lat; a.lng = s.lng; a.real = true; a.h = 0; } }
         else if (mode === 'soar') { a.h0 = Math.random() * 360; a.d = opt.far ? rnd(140, 220) : rnd(40, 70); a.len *= 1.5; }
         else if (mode === 'fly') { a.len *= 1.5; a.next = performance.now() / 1000 + rnd(2, 14) + i * 9; }
@@ -93,7 +93,7 @@ async function castActors(list, lat, lng) {
     const cuts = (bySlug[c.kind] || []).filter(m => !c.pose || m.pose === c.pose), K = PLACE.kinds[c.kind]; if (!cuts.length || !K) continue;
     const R = seeded(PLACE.id + s.id + c.kind + c.at.join());
     for (let i = 0; i < (c.n || 1); i++) {
-      const m = c.cut ? (cuts.find(x => x.id === c.cut) || cuts[0]) : cuts[Math.floor(R() * cuts.length)], a = newActor(m, 'stand', c.len || K[0]);
+      const m = c.cut ? (cuts.find(x => x.id === c.cut) || cuts[0]) : cuts[Math.floor(R() * cuts.length)], a = newActor(m, 'stand', c.len || m.len || K[0]);
       a.slug = c.kind; a.opt = K[3] || {}; a.where = 'anchor'; a.st = s; a.c = c; a.u = c.to ? (i + .5 + (R() - .5) * .6) / (c.n || 1) : 0;
       a.flip = c.faces === 'left' ? -1 : c.faces === 'right' ? 1 : (R() < .5 ? 1 : -1);
     }
