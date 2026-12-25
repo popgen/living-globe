@@ -1,0 +1,177 @@
+{
+ "slug": "white-peacock",
+ "common_name": "White Peacock",
+ "scientific_name": "Anartia jatrophae",
+ "inat_taxon_id": 49761,
+ "inat_url": "https://www.inaturalist.org/taxa/49761",
+ "folder": "wildlife/invertebrates/white-peacock",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 315,
+ "openly_licensed_observations": {
+  "near": 34,
+  "region": 422
+ },
+ "photos": [
+  {
+   "file": "white-peacock-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2018-02-20",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Seig, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/126002307",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213741965/original.jpg"
+  },
+  {
+   "file": "white-peacock-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.1,
+   "place": "Miami-Dade County, Everglades National Park, US-FL, US",
+   "date": "2015-03-06",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/39543979",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62747955/original.jpg"
+  },
+  {
+   "file": "white-peacock-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.3,
+   "place": "Homestead, FL 33030, USA",
+   "date": "2017-02-23",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Rusty, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/5214658",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6440341/original.jpeg"
+  },
+  {
+   "file": "white-peacock-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 2.9,
+   "place": "Everglades National Park, Homestead, FL, US",
+   "date": "2025-03-24",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/268838486",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483285881/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "white-peacock",
+  "common_name": "White Peacock",
+  "scientific_name": "Anartia jatrophae",
+  "inat_taxon_id": 49761,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native, resident all year. NPS calls it a common, year-round resident of Everglades National Park that is typically easy to find [https://www.nps.gov/ever/learn/nature/butterflies.htm]. 315 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/49761]. The Florida subspecies is A. j. guantanamo [https://en.wikipedia.org/wiki/Anartia_jatrophae].",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "water-edge",
+   "boardwalk-and-trail-edge",
+   "air-low"
+  ],
+  "habitat": "Species in Florida: wet ditches, canal banks, pond edges, roadsides and other disturbed open ground [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock]. Caterpillars feed on low wetland plants, mainly water hyssop (Bacopa monnieri) and frogfruit (Phyla nodiflora) [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "3.5-6.0",
+   "weight": null,
+   "notes": "Wingspan 35-60 mm [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock]. No body length or weight found."
+  },
+  "appearance": "A mostly white butterfly with brown markings and orange wing margins. Each forewing has one small round black spot near the centre and each hindwing has two, and the hindwing ends in a short stubby tail. The underside is paler with some pinkish markings. Males and females look alike [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock]. The full-grown caterpillar is black with small white spots and black spines, and the chrysalis is green [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock].",
+  "behaviour": [
+   "Adults fly low to the ground [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock]",
+   "A male holds a territory typically about 15 m across that contains the caterpillar food plants; he perches in it and chases off other insects and rival males [https://en.wikipedia.org/wiki/Anartia_jatrophae]",
+   "Active by day, like most of the park's butterflies [https://www.nps.gov/ever/learn/nature/butterflies.htm]",
+   "Eggs are green and laid singly on leaves of the host plants (water hyssop, frogfruit) [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock]"
+  ],
+  "seasonality": "Flies in all months in Florida, with multiple generations a year [https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock]; year-round resident in the park [https://www.nps.gov/ever/learn/nature/butterflies.htm].",
+  "conservation_status": "No IUCN Red List assessment was found in the pages fetched. NatureServe rank: Secure, as reported by Wikipedia [https://en.wikipedia.org/wiki/Anartia_jatrophae].",
+  "animation_notes": "INTERPRETATION: A low-flying butterfly of the open, sunny, damp trail edge. Keep it within roughly knee height of the ground: fluttering low over grass and wet margins, landing often on low leaves, bare damp ground or the trail edge with wings spread flat so the white, the orange rim and the black eye-spots show. One or two visible at a time; let one male own a patch about 15 m across, sitting on a low perch and darting out to chase any passing butterfly or dragonfly before circling back to the same perch. Present all year, daytime and sunshine only.",
+  "facts": [
+   {
+    "text": "Wingspan is 35-60 mm.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock"
+   },
+   {
+    "text": "It is white with brown markings and orange margins, with one small black spot on the forewing and two on the hindwing.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock"
+   },
+   {
+    "text": "Adults fly low to the ground and are on the wing in every month in Florida.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock"
+   },
+   {
+    "text": "Males defend territories about 15 m in diameter that contain the larval host plants.",
+    "source": "https://en.wikipedia.org/wiki/Anartia_jatrophae"
+   },
+   {
+    "text": "NPS describes it as a common year-round resident of the park that is typically easy to find.",
+    "source": "https://www.nps.gov/ever/learn/nature/butterflies.htm"
+   },
+   {
+    "text": "Caterpillars eat water hyssop and frogfruit.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock"
+   },
+   {
+    "text": "315 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/49761"
+   }
+  ],
+  "sources": [
+   "https://www.nps.gov/ever/learn/nature/butterflies.htm",
+   "https://www.inaturalist.org/taxa/49761",
+   "https://en.wikipedia.org/wiki/Anartia_jatrophae",
+   "https://floridamuseum.ufl.edu/wildflowers/butterfly/white-peacock"
+  ],
+  "confidence_notes": "Good agreement between the Florida Museum and Wikipedia. Wet-season and dry-season colour forms are often described for this species but were not on the pages fetched, so they are not included. Flight height is given only as 'low to the ground'; the knee-height figure in animation_notes is interpretation. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/4920894", "observed_on": "2017-01-09", "place": "Homestead, FL 33030, USA", "km_from_site": 0.0, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 5993456, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5993456/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/49490831", "observed_on": "2020-06-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "frank5", "license": "cc-by", "attribution": "(c) Frank Marks, some rights reserved (CC BY)", "photo_id": 78564007, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/78564007/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290245", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16058613, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16058613/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290245", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16058622, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16058622/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290245", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16058778, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16058778/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/105999122", "observed_on": "2021-03-10", "place": "Anhinga Trail, Homestead, FL 33030, USA", "km_from_site": 0.1, "observer": "alinamartin", "license": "cc-by", "attribution": "(c) Alina Martin, some rights reserved (CC BY)", "photo_id": 177967074, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177967074/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/148181437", "observed_on": "2023-02-05", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 255126220, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255126220/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/148181437", "observed_on": "2023-02-05", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 255126223, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255126223/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/195331704", "observed_on": "2022-12-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "mbelitz", "license": "cc0", "attribution": "Michael W Belitz (mbelitz on iNaturalist), no rights reserved (CC0)", "photo_id": 343604870, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343604870/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290260", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16058734, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16058734/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/28845566", "observed_on": "2019-07-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 44991627, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/44991627/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/265179514", "observed_on": "2025-02-12", "place": "Anhinga Trail, Royal Palm VCMiami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "gwynmwilliams", "license": "cc-by", "attribution": "(c) gwynmwilliams, some rights reserved (CC BY)", "photo_id": 476273029, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476273029/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/184733801", "observed_on": "2023-09-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "cynodon", "license": "cc-by", "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)", "photo_id": 322499540, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/322499540/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/184733801", "observed_on": "2023-09-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "cynodon", "license": "cc-by", "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)", "photo_id": 322499538, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/322499538/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/270840451", "observed_on": "2025-04-16", "place": "Homestead, FL 33030, USA", "km_from_site": 0.2, "observer": "imperialwoodpecker26", "license": "cc0", "attribution": "Kevin Achtmeyer (imperialwoodpecker26 on iNaturalist), no rights reserved (CC0)", "photo_id": 487127986, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/487127986/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/420058784", "observed_on": "2026-12-13", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.2, "observer": "andrew2285", "license": "cc0", "attribution": "andrew2285 (andrew2285 on iNaturalist), no rights reserved (CC0)", "photo_id": 774253998, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/774253998/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/100812397", "observed_on": "2021-06-04", "place": "Anhinga Trail, Everglades National Park, Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "juan_carlos_caicedo_hdz", "license": "cc-by", "attribution": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY)", "photo_id": 168289900, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168289900/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/100812397", "observed_on": "2021-06-04", "place": "Anhinga Trail, Everglades National Park, Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "juan_carlos_caicedo_hdz", "license": "cc-by", "attribution": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY)", "photo_id": 168289920, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168289920/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/100812397", "observed_on": "2021-06-04", "place": "Anhinga Trail, Everglades National Park, Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "juan_carlos_caicedo_hdz", "license": "cc-by", "attribution": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY)", "photo_id": 168289937, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168289937/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66016878", "observed_on": "2011-11-20", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "fseichter", "license": "cc-by", "attribution": "(c) Felicia Seichter, some rights reserved (CC BY)", "photo_id": 106330412, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106330412/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66016878", "observed_on": "2011-11-20", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "fseichter", "license": "cc-by", "attribution": "(c) Felicia Seichter, some rights reserved (CC BY)", "photo_id": 106330424, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106330424/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/352691583", "observed_on": "2026-04-17", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.3, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 643650764, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643650764/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/352691583", "observed_on": "2026-04-17", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.3, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 643650823, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643650823/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11291438", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16060970, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16060970/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11291438", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16060993, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16060993/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11291438", "observed_on": "2016-12-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16060982, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16060982/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/91194379", "observed_on": "2021-08-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.5, "observer": "siwnaturalist", "license": "cc-by", "attribution": "(c) Seth Wollney, some rights reserved (CC BY)", "photo_id": 150803433, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/150803433/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20043030", "observed_on": "2019-01-03", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 1.5, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 30944014, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30944014/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/19999709", "observed_on": "2019-01-31", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.5, "observer": "mefisher", "license": "cc0", "attribution": "mefisher (mefisher on iNaturalist), no rights reserved (CC0)", "photo_id": 30868848, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30868848/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/72637533", "observed_on": "2021-04-01", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 1.5, "observer": "johnwilliambailly", "license": "cc-by", "attribution": "(c) John William Bailly, some rights reserved (CC BY)", "photo_id": 118463787, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/118463787/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/19999700", "observed_on": "2019-01-31", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.5, "observer": "mefisher", "license": "cc0", "attribution": "mefisher (mefisher on iNaturalist), no rights reserved (CC0)", "photo_id": 30868783, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30868783/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/19999704", "observed_on": "2019-01-31", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.5, "observer": "mefisher", "license": "cc0", "attribution": "mefisher (mefisher on iNaturalist), no rights reserved (CC0)", "photo_id": 30868809, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30868809/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/19999704", "observed_on": "2019-01-31", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.5, "observer": "mefisher", "license": "cc0", "attribution": "mefisher (mefisher on iNaturalist), no rights reserved (CC0)", "photo_id": 30868807, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30868807/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/270489660", "observed_on": "2025-04-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.9, "observer": "kbrix", "license": "cc-by-sa", "attribution": "(c) Kevin Brix, some rights reserved (CC BY-SA)", "photo_id": 486455655, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/486455655/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/261886812", "observed_on": "2025-02-16", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 2.1, "observer": "jolieokefenokee", "license": "cc-by", "attribution": "(c) Jolieokefenokee, some rights reserved (CC BY)", "photo_id": 470587835, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/470587835/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/261886812", "observed_on": "2025-02-16", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 2.1, "observer": "jolieokefenokee", "license": "cc-by", "attribution": "(c) Jolieokefenokee, some rights reserved (CC BY)", "photo_id": 470587869, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/470587869/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/2790653", "observed_on": "2016-03-11", "place": "everglades national park", "km_from_site": 2.5, "observer": "chelegans", "license": "cc-by", "attribution": "(c) Chelle Temple-King, some rights reserved (CC BY)", "photo_id": 3166680, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3166680/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/2790696", "observed_on": "2016-03-11", "place": "everglades national park", "km_from_site": 2.5, "observer": "chelegans", "license": "cc-by", "attribution": "(c) Chelle Temple-King, some rights reserved (CC BY)", "photo_id": 3166728, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3166728/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/74598897", "observed_on": "2021-04-16", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 2.8, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 121941172, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/121941172/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/193052038", "observed_on": "2023-11-29", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 3.1, "observer": "sheriff_woody_pct", "license": "cc-by", "attribution": "(c) Matt Berger, some rights reserved (CC BY)", "photo_id": 339039932, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339039932/original.jpeg"}
+ ]
+}

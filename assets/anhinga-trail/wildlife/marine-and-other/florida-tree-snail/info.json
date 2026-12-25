@@ -1,0 +1,140 @@
+{
+ "slug": "florida-tree-snail",
+ "common_name": "Florida Tree Snail",
+ "scientific_name": "Liguus fasciatus",
+ "inat_taxon_id": 172023,
+ "inat_url": "https://www.inaturalist.org/taxa/172023",
+ "folder": "wildlife/marine-and-other/florida-tree-snail",
+ "group": "marine-and-other",
+ "research_grade_records_within_4_km": 419,
+ "openly_licensed_observations": {
+  "near": 30,
+  "region": 247
+ },
+ "photos": [
+  {
+   "file": "florida-tree-snail-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Everglades National Park, Homestead, FL, US",
+   "date": "2023-12-23",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/201741612",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356171804/original.jpg"
+  },
+  {
+   "file": "florida-tree-snail-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Florida City, Floride 33034, États-Unis",
+   "date": "2024-02-17",
+   "license": "CC0 1.0",
+   "attribution": "Camille Boucher (cam_boucher on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/200849297",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354437112/original.jpeg"
+  },
+  {
+   "file": "florida-tree-snail-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 1.8,
+   "place": "Homestead, FL 33030, USA",
+   "date": "2020-12-21",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/66876405",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107910087/original.jpeg"
+  },
+  {
+   "file": "florida-tree-snail-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.1,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2024-01-07",
+   "license": "CC0 1.0",
+   "attribution": "Bill Michalek (billmarkm on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/201565402",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355836304/original.jpeg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "florida-tree-snail",
+  "common_name": "Florida Tree Snail",
+  "scientific_name": "Liguus fasciatus",
+  "inat_taxon_id": 172023,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "419 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/172023]; this count is the only evidence so far.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Not yet sourced."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: not yet written; no sourced behaviour available.",
+  "facts": [
+   {
+    "text": "419 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/172023"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/172023"
+  ],
+  "confidence_notes": "PLACEHOLDER: not yet researched because the shared hourly web-fetch limit was reached; no sizes or behaviour are sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20211760", "observed_on": "2019-01-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 31197595, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31197595/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20211760", "observed_on": "2019-01-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 31197597, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31197597/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/51133257", "observed_on": "2020-06-27", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.1, "observer": "johnwilliambailly", "license": "cc-by", "attribution": "(c) John William Bailly, some rights reserved (CC BY)", "photo_id": 81224371, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/81224371/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20211751", "observed_on": "2019-01-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 31197550, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31197550/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/201565402", "observed_on": "2024-01-07", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "billmarkm", "license": "cc0", "attribution": "Bill Michalek (billmarkm on iNaturalist), no rights reserved (CC0)", "photo_id": 355836311, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/355836311/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/91466491", "observed_on": "2021-08-16", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "siwnaturalist", "license": "cc-by", "attribution": "(c) Seth Wollney, some rights reserved (CC BY)", "photo_id": 151299268, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151299268/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/185220035", "observed_on": "2023-09-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "cynodon", "license": "cc-by", "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)", "photo_id": 323444703, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/323444703/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/185220035", "observed_on": "2023-09-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "cynodon", "license": "cc-by", "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)", "photo_id": 323444701, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/323444701/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/204129762", "observed_on": "2024-03-25", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "mmmmbugs", "license": "cc-by", "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)", "photo_id": 360763614, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/360763614/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/151641273", "observed_on": "2023-03-14", "place": "Florida City, FL 33034, USA", "km_from_site": 0.1, "observer": "restringham", "license": "cc-by", "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)", "photo_id": 261673859, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/261673859/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/151641273", "observed_on": "2023-03-14", "place": "Florida City, FL 33034, USA", "km_from_site": 0.1, "observer": "restringham", "license": "cc-by", "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)", "photo_id": 261673883, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/261673883/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/151641273", "observed_on": "2023-03-14", "place": "Florida City, FL 33034, USA", "km_from_site": 0.1, "observer": "restringham", "license": "cc-by", "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)", "photo_id": 261673904, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/261673904/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/197026977", "observed_on": "2024-01-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "alinamartin", "license": "cc-by", "attribution": "(c) Alina Martin, some rights reserved (CC BY)", "photo_id": 346937096, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346937096/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/188178889", "observed_on": "2023-10-13", "place": "Florida City, FL 33034, USA", "km_from_site": 0.1, "observer": "adarrah", "license": "cc-by", "attribution": "(c) Abby Darrah, some rights reserved (CC BY)", "photo_id": 329273887, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329273887/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202188165", "observed_on": "2024-03-12", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "sgbreeding", "license": "cc-by", "attribution": "(c) Seth G. Breeding, some rights reserved (CC BY)", "photo_id": 357043949, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357043949/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/200849297", "observed_on": "2024-02-17", "place": "Florida City, Floride 33034, États-Unis", "km_from_site": 0.2, "observer": "cam_boucher", "license": "cc0", "attribution": "Camille Boucher (cam_boucher on iNaturalist), no rights reserved (CC0)", "photo_id": 354437129, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/354437129/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/349416601", "observed_on": "2026-04-11", "place": "Gumbo Limbo Trail, Homestead, FL, US", "km_from_site": 0.2, "observer": "tim221", "license": "cc-by", "attribution": "(c) Timothy Watkins, some rights reserved (CC BY)", "photo_id": 637400294, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/637400294/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/185821128", "observed_on": "2023-10-01", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "dave_aitel", "license": "cc0", "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)", "photo_id": 324599507, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/324599507/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/3437627", "observed_on": "2016-06-07", "place": "Gumbo Limbo Trail, Everglades National Park", "km_from_site": 0.2, "observer": "deboas", "license": "cc-by", "attribution": "(c) B. Phalan, some rights reserved (CC BY)", "photo_id": 3983939, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3983939/original.JPG"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/67554968", "observed_on": "2021-01-02", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "arctic_mongoose", "license": "cc-by", "attribution": "(c) Richard Stovall, some rights reserved (CC BY)", "photo_id": 109173026, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109173026/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/67554968", "observed_on": "2021-01-02", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "arctic_mongoose", "license": "cc-by", "attribution": "(c) Richard Stovall, some rights reserved (CC BY)", "photo_id": 109173037, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109173037/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202115040", "observed_on": "2024-03-11", "place": "Florida City, FL 33034, USA", "km_from_site": 0.3, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 356900352, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356900352/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/56749386", "observed_on": "2001-10-21", "place": "Everglades National Park, FL, USA", "km_from_site": 0.3, "observer": "tuoichen", "license": "cc-by", "attribution": "(c) Tuoichen, some rights reserved (CC BY)", "photo_id": 90456287, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/90456287/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/150821343", "observed_on": "2023-03-11", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.4, "observer": "jodyb77", "license": "cc0", "attribution": "jodyb77 (jodyb77 on iNaturalist), no rights reserved (CC0)", "photo_id": 260136646, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/260136646/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/199619361", "observed_on": "2021-03-10", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.5, "observer": "alinamartin", "license": "cc-by", "attribution": "(c) Alina Martin, some rights reserved (CC BY)", "photo_id": 352054027, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352054027/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/264923879", "observed_on": "2025-03-09", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.6, "observer": "jamiethebee", "license": "cc-by", "attribution": "(c) jamie bee, some rights reserved (CC BY)", "photo_id": 475772345, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475772345/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/247805186", "observed_on": "2024-10-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.3, "observer": "damienxw", "license": "cc0", "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)", "photo_id": 442656910, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442656910/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/39717788", "observed_on": "2020-03-06", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.4, "observer": "daniel_e", "license": "cc0", "attribution": "Daniel Estabrooks (daniel_e on iNaturalist), no rights reserved (CC0)", "photo_id": 63039851, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63039851/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/39717788", "observed_on": "2020-03-06", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.4, "observer": "daniel_e", "license": "cc0", "attribution": "Daniel Estabrooks (daniel_e on iNaturalist), no rights reserved (CC0)", "photo_id": 63039882, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63039882/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146666147", "observed_on": "2022-12-31", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 1.5, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252209969, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252209969/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146666155", "observed_on": "2022-12-31", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 1.5, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252209995, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252209995/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66876405", "observed_on": "2020-12-21", "place": "Homestead, FL 33030, USA", "km_from_site": 1.8, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 107910293, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107910293/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66876405", "observed_on": "2020-12-21", "place": "Homestead, FL 33030, USA", "km_from_site": 1.8, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 107910303, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107910303/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/133466268", "observed_on": "2018-01-07", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 2.3, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 227341671, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/227341671/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66283170", "observed_on": "2020-12-02", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 3.3, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 106818490, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106818490/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66283170", "observed_on": "2020-12-02", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 3.3, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 106818494, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106818494/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66283170", "observed_on": "2020-12-02", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 3.3, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 106818501, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106818501/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/111803292", "observed_on": "2022-04-16", "place": "Gate 2A Trail, Florida, USA", "km_from_site": 4.0, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 188781137, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188781137/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/394874390", "observed_on": "2020-05-24", "place": "Homestead, FL, US", "km_from_site": 5.3, "observer": "addiewillow", "license": "cc-by", "attribution": "(c) addiewillow, some rights reserved (CC BY)", "photo_id": 723971165, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/723971165/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/67554981", "observed_on": "2021-01-02", "place": "Miami-Dade County, FL, USA", "km_from_site": 6.1, "observer": "arctic_mongoose", "license": "cc-by", "attribution": "(c) Richard Stovall, some rights reserved (CC BY)", "photo_id": 109173306, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109173306/original.jpg"}
+ ]
+}

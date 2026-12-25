@@ -1,0 +1,141 @@
+{
+ "slug": "miniature-awlsnail",
+ "common_name": "Miniature Awlsnail",
+ "scientific_name": "Subulina octona",
+ "inat_taxon_id": 209069,
+ "inat_url": "https://www.inaturalist.org/taxa/209069",
+ "folder": "wildlife/marine-and-other/miniature-awlsnail",
+ "group": "marine-and-other",
+ "research_grade_records_within_4_km": 5,
+ "openly_licensed_observations": {
+  "near": 0,
+  "region": 3,
+  "world": 91
+ },
+ "photos": [
+  {
+   "file": "miniature-awlsnail-1.jpg",
+   "taken_near_site": false,
+   "km_from_site": 7939.9,
+   "place": "Koloa, HI 96756, USA",
+   "date": "2018-12-22",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/19448705",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29921243/original.jpg"
+  },
+  {
+   "file": "miniature-awlsnail-2.jpg",
+   "taken_near_site": false,
+   "km_from_site": 100.9,
+   "place": "Central Corals, Oakland Park, FL, USA",
+   "date": "2021-09-23",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Luiz Puodzius, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/95862070",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159193338/original.jpeg"
+  },
+  {
+   "file": "miniature-awlsnail-3.jpg",
+   "taken_near_site": false,
+   "km_from_site": 1684.1,
+   "place": "Mameyes II, Río Grande 00745, Puerto Rico",
+   "date": "2026-04-14",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/362548077",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661701807/original.jpg"
+  },
+  {
+   "file": "miniature-awlsnail-4.jpg",
+   "taken_near_site": false,
+   "km_from_site": 1219.0,
+   "place": "Knoxville",
+   "date": "2022-11-14",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jacob Weston, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/142084957",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243574300/original.jpeg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "miniature-awlsnail",
+  "common_name": "Miniature Awlsnail",
+  "scientific_name": "Subulina octona",
+  "inat_taxon_id": 209069,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "5 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/209069]; this count is the only evidence so far.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Not yet sourced."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: not yet written; no sourced behaviour available.",
+  "facts": [
+   {
+    "text": "5 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/209069"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/209069"
+  ],
+  "confidence_notes": "PLACEHOLDER: not yet researched because the shared hourly web-fetch limit was reached; no sizes or behaviour are sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/37950426", "observed_on": "2020-01-25", "place": "2111 SW 19th St, Miami, FL 33145, USA", "km_from_site": 56.2, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 60411188, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60411188/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/37950426", "observed_on": "2020-01-25", "place": "2111 SW 19th St, Miami, FL 33145, USA", "km_from_site": 56.2, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 60241926, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60241926/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/37950426", "observed_on": "2020-01-25", "place": "2111 SW 19th St, Miami, FL 33145, USA", "km_from_site": 56.2, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 60411193, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60411193/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/95862070", "observed_on": "2021-09-23", "place": "Central Corals, Oakland Park, FL, USA", "km_from_site": 100.9, "observer": "puodz", "license": "cc-by", "attribution": "(c) Luiz Puodzius, some rights reserved (CC BY)", "photo_id": 159193355, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159193355/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/95862070", "observed_on": "2021-09-23", "place": "Central Corals, Oakland Park, FL, USA", "km_from_site": 100.9, "observer": "puodz", "license": "cc-by", "attribution": "(c) Luiz Puodzius, some rights reserved (CC BY)", "photo_id": 159193383, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159193383/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17485929", "observed_on": "2018-10-12", "place": "3451–3479 NW 47th Ave, Coconut Creek, FL, US", "km_from_site": 106.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 26596300, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26596300/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17485929", "observed_on": "2018-10-12", "place": "3451–3479 NW 47th Ave, Coconut Creek, FL, US", "km_from_site": 106.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 26596292, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26596292/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17485929", "observed_on": "2018-10-12", "place": "3451–3479 NW 47th Ave, Coconut Creek, FL, US", "km_from_site": 106.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 26596310, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26596310/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/19844642", "observed_on": "2019-01-24", "place": "Villas Plaza, North Fort Myers, FL, US", "km_from_site": 190.8, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 30594865, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30594865/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/179545125", "observed_on": "2023-08-21", "place": "Jackson, SC 29831, USA", "km_from_site": 887.5, "observer": "toadally_amanda", "license": "cc-by", "attribution": "(c) Amanda Hurst, some rights reserved (CC BY)", "photo_id": 312599949, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/312599949/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/237559113", "observed_on": "2024-08-23", "place": "Belmopan, Belize", "km_from_site": 1216.3, "observer": "mik3sho", "license": "cc-by", "attribution": "(c) Miguel Sho, some rights reserved (CC BY)", "photo_id": 422801578, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422801578/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/237559113", "observed_on": "2024-08-23", "place": "Belmopan, Belize", "km_from_site": 1216.3, "observer": "mik3sho", "license": "cc-by", "attribution": "(c) Miguel Sho, some rights reserved (CC BY)", "photo_id": 422801594, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422801594/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/237559113", "observed_on": "2024-08-23", "place": "Belmopan, Belize", "km_from_site": 1216.3, "observer": "mik3sho", "license": "cc-by", "attribution": "(c) Miguel Sho, some rights reserved (CC BY)", "photo_id": 422801607, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422801607/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/142084957", "observed_on": "2022-11-14", "place": "Knoxville", "km_from_site": 1219.0, "observer": "bonesigh", "license": "cc-by", "attribution": "(c) Jacob Weston, some rights reserved (CC BY)", "photo_id": 243574312, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243574312/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/142084957", "observed_on": "2022-11-14", "place": "Knoxville", "km_from_site": 1219.0, "observer": "bonesigh", "license": "cc-by", "attribution": "(c) Jacob Weston, some rights reserved (CC BY)", "photo_id": 243963185, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243963185/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/13396553", "observed_on": "2018-06-13", "place": "Fairview Heights, Lynchburg, VA, USA", "km_from_site": 1334.9, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 19648430, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/19648430/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/13396553", "observed_on": "2018-06-13", "place": "Fairview Heights, Lynchburg, VA, USA", "km_from_site": 1334.9, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 19648662, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/19648662/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/13396553", "observed_on": "2018-06-13", "place": "Fairview Heights, Lynchburg, VA, USA", "km_from_site": 1334.9, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 19648611, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/19648611/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/357237411", "observed_on": "2026-05-01", "place": "Mayagüez, 00681, Puerto Rico", "km_from_site": 1566.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 651539834, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/651539834/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/357237411", "observed_on": "2026-05-01", "place": "Mayagüez, 00681, Puerto Rico", "km_from_site": 1566.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 651539901, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/651539901/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/326857999", "observed_on": "2025-11-16", "place": "Monte Pirata MTB, Hike & Ecological Park", "km_from_site": 1568.9, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 592054317, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/592054317/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/326857999", "observed_on": "2025-11-16", "place": "Monte Pirata MTB, Hike & Ecological Park", "km_from_site": 1568.9, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 592054348, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/592054348/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/340226271", "observed_on": "2026-02-25", "place": "Miradero, Mayagüez, Puerto Rico", "km_from_site": 1569.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 619099959, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/619099959/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/340226271", "observed_on": "2026-02-25", "place": "Miradero, Mayagüez, Puerto Rico", "km_from_site": 1569.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 619100452, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/619100452/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/351173100", "observed_on": "2026-04-19", "place": "Río Hondo, Mayagüez 00680, Puerto Rico", "km_from_site": 1572.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 640807586, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/640807586/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/351173100", "observed_on": "2026-04-19", "place": "Río Hondo, Mayagüez 00680, Puerto Rico", "km_from_site": 1572.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 640807652, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/640807652/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/351173047", "observed_on": "2026-04-19", "place": "Río Hondo, Mayagüez 00680, Puerto Rico", "km_from_site": 1572.5, "observer": "komille277", "license": "cc-by-sa", "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)", "photo_id": 640807479, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/640807479/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/406985528", "observed_on": "2026-10-08", "place": "Barranquitas AirBnB Stream Area", "km_from_site": 1641.1, "observer": "teamontagna", "license": "cc-by", "attribution": "(c) Teá Montagna, some rights reserved (CC BY)", "photo_id": 747827837, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/747827837/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/406985528", "observed_on": "2026-10-08", "place": "Barranquitas AirBnB Stream Area", "km_from_site": 1641.1, "observer": "teamontagna", "license": "cc-by", "attribution": "(c) Teá Montagna, some rights reserved (CC BY)", "photo_id": 747827904, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/747827904/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/111575438", "observed_on": "2022-04-15", "place": "San Juan, 00927, Puerto Rico", "km_from_site": 1653.4, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 188367115, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188367115/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/111575438", "observed_on": "2022-04-15", "place": "San Juan, 00927, Puerto Rico", "km_from_site": 1653.4, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 188367153, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188367153/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/111575438", "observed_on": "2022-04-15", "place": "San Juan, 00927, Puerto Rico", "km_from_site": 1653.4, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 188367189, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188367189/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/407285339", "observed_on": "2026-10-09", "place": "Edificio Miguel Meléndez Muñoz, Cayey, 00736, Puerto Rico", "km_from_site": 1660.2, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 748426801, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748426801/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/407285339", "observed_on": "2026-10-09", "place": "Edificio Miguel Meléndez Muñoz, Cayey, 00736, Puerto Rico", "km_from_site": 1660.2, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 748426862, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748426862/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/358925904", "observed_on": "2026-05-06", "place": "Cayey, PR", "km_from_site": 1660.2, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 654931044, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/654931044/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/407077946", "observed_on": "2026-10-09", "place": "Edificio Miguel Meléndez Muñoz, Cayey, 00736, Puerto Rico", "km_from_site": 1660.2, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 748010161, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748010161/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/407077946", "observed_on": "2026-10-09", "place": "Edificio Miguel Meléndez Muñoz, Cayey, 00736, Puerto Rico", "km_from_site": 1660.2, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 748010194, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748010194/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/407077946", "observed_on": "2026-10-09", "place": "Edificio Miguel Meléndez Muñoz, Cayey, 00736, Puerto Rico", "km_from_site": 1660.2, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 748010239, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748010239/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/301063545", "observed_on": "2025-07-25", "place": "Palmas, Arroyo, Puerto Rico", "km_from_site": 1680.4, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 542492552, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/542492552/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/301063545", "observed_on": "2025-07-25", "place": "Palmas, Arroyo, Puerto Rico", "km_from_site": 1680.4, "observer": "ritirene", "license": "cc-by", "attribution": "(c) ritirene, some rights reserved (CC BY)", "photo_id": 542492579, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/542492579/original.jpg"}
+ ]
+}

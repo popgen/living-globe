@@ -1,0 +1,140 @@
+{
+ "slug": "cuban-brown-snail",
+ "common_name": "Cuban Brown Snail",
+ "scientific_name": "Zachrysia provisoria",
+ "inat_taxon_id": 233921,
+ "inat_url": "https://www.inaturalist.org/taxa/233921",
+ "folder": "wildlife/marine-and-other/cuban-brown-snail",
+ "group": "marine-and-other",
+ "research_grade_records_within_4_km": 16,
+ "openly_licensed_observations": {
+  "near": 0,
+  "region": 204
+ },
+ "photos": [
+  {
+   "file": "cuban-brown-snail-1.jpg",
+   "taken_near_site": false,
+   "km_from_site": 64.1,
+   "place": "South of Fifth, Miami Beach, FL 33139, USA",
+   "date": "2022-09-22",
+   "license": "CC0 1.0",
+   "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/136028214",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232102092/original.jpeg"
+  },
+  {
+   "file": "cuban-brown-snail-2.jpg",
+   "taken_near_site": false,
+   "km_from_site": 33.2,
+   "place": "County Rd 905 & Mile Marker 106, Key Largo, FL 33037, USA",
+   "date": "2018-12-03",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/19239228",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29558235/original.jpg"
+  },
+  {
+   "file": "cuban-brown-snail-3.jpg",
+   "taken_near_site": false,
+   "km_from_site": 106.7,
+   "place": "NW 47th Ave, Coconut Creek, FL, US",
+   "date": "2019-08-25",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/31508367",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49317643/original.jpg"
+  },
+  {
+   "file": "cuban-brown-snail-4.jpg",
+   "taken_near_site": false,
+   "km_from_site": 106.7,
+   "place": "NW 47th Ave, Coconut Creek, FL, US",
+   "date": "2020-12-03",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/66102730",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106489640/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "cuban-brown-snail",
+  "common_name": "Cuban Brown Snail",
+  "scientific_name": "Zachrysia provisoria",
+  "inat_taxon_id": 233921,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "16 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/233921]; this count is the only evidence so far.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Not yet sourced."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: not yet written; no sourced behaviour available.",
+  "facts": [
+   {
+    "text": "16 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/233921"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/233921"
+  ],
+  "confidence_notes": "PLACEHOLDER: not yet researched because the shared hourly web-fetch limit was reached; no sizes or behaviour are sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/197114500", "observed_on": "2024-01-10", "place": "Miami-Dade, Florida, United States", "km_from_site": 4.1, "observer": "temminicki", "license": "cc-by", "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)", "photo_id": 347085832, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347085832/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/323344469", "observed_on": "2025-10-23", "place": "Miami-Dade County, US-FL, US", "km_from_site": 4.4, "observer": "mattyd112", "license": "cc-by", "attribution": "(c) Matt D'Agrosa, some rights reserved (CC BY)", "photo_id": 585054415, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585054415/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/323344469", "observed_on": "2025-10-23", "place": "Miami-Dade County, US-FL, US", "km_from_site": 4.4, "observer": "mattyd112", "license": "cc-by", "attribution": "(c) Matt D'Agrosa, some rights reserved (CC BY)", "photo_id": 585055181, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585055181/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/196968833", "observed_on": "2024-01-16", "place": "Florida City, FL 33034, USA", "km_from_site": 8.1, "observer": "alinamartin", "license": "cc-by", "attribution": "(c) Alina Martin, some rights reserved (CC BY)", "photo_id": 346794857, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346794857/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/328687165", "observed_on": "2025-11-28", "place": "Miami-Dade County, FL, USA", "km_from_site": 17.1, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 595655899, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/595655899/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/4886205", "observed_on": "2016-12-02", "place": "Castellow Hammock Preserve & Nature Center, Miami, FL, United States", "km_from_site": 25.3, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 5941524, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5941524/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/371006329", "observed_on": "2026-06-08", "place": "Key Largo, FL, US", "km_from_site": 32.8, "observer": "stellarlimpkin", "license": "cc-by", "attribution": "(c) William Harmon, some rights reserved (CC BY)", "photo_id": 677829596, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/677829596/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/371006009", "observed_on": "2026-06-08", "place": "Key Largo, FL, US", "km_from_site": 32.9, "observer": "stellarlimpkin", "license": "cc-by", "attribution": "(c) William Harmon, some rights reserved (CC BY)", "photo_id": 677828899, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/677828899/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/19239228", "observed_on": "2018-12-03", "place": "County Rd 905 & Mile Marker 106, Key Largo, FL 33037, USA", "km_from_site": 33.2, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 29558251, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29558251/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/146796203", "observed_on": "2023-01-01", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.2, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252465188, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252465188/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/415963068", "observed_on": "2026-10-11", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.3, "observer": "ameeds", "license": "cc-by", "attribution": "(c) Andrew Meeds, some rights reserved (CC BY)", "photo_id": 765987450, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/765987450/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/143981210", "observed_on": "2022-11-24", "place": "Key Largo, Monroe County, Florida, USA", "km_from_site": 33.3, "observer": "kristofz", "license": "cc-by", "attribution": "(c) Kristof Zyskowski, some rights reserved (CC BY)", "photo_id": 247023951, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247023951/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/23360363", "observed_on": "2019-04-27", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.4, "observer": "jacobogre", "license": "cc-by-sa", "attribution": "(c) Jacob Malcom, some rights reserved (CC BY-SA)", "photo_id": 36187429, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/36187429/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/23360363", "observed_on": "2019-04-27", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.4, "observer": "jacobogre", "license": "cc-by-sa", "attribution": "(c) Jacob Malcom, some rights reserved (CC BY-SA)", "photo_id": 36187473, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/36187473/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/247960836", "observed_on": "2024-10-18", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.6, "observer": "damienxw", "license": "cc0", "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)", "photo_id": 442962442, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442962442/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/201813054", "observed_on": "2023-12-24", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, Key Largo, FL, US", "km_from_site": 33.6, "observer": "jlayman", "license": "cc-by", "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)", "photo_id": 356311764, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356311764/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/201813054", "observed_on": "2023-12-24", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, Key Largo, FL, US", "km_from_site": 33.6, "observer": "jlayman", "license": "cc-by", "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)", "photo_id": 356311780, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356311780/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/201813054", "observed_on": "2023-12-24", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, Key Largo, FL, US", "km_from_site": 33.6, "observer": "jlayman", "license": "cc-by", "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)", "photo_id": 356311809, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356311809/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/325037343", "observed_on": "2025-10-31", "place": "Key Largo, FL, US", "km_from_site": 33.6, "observer": "jhart", "license": "cc-by", "attribution": "(c) Julie Hart, some rights reserved (CC BY)", "photo_id": 588428543, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588428543/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33167902", "observed_on": "2019-09-21", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 36.1, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 52070236, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52070236/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33167902", "observed_on": "2019-09-21", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 36.1, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 52070305, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52070305/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33167902", "observed_on": "2019-09-21", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 36.1, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 52070288, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52070288/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/270650108", "observed_on": "2025-04-15", "place": "Kendall, FL, USA", "km_from_site": 37.4, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 486758572, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/486758572/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/259341049", "observed_on": "2025-01-22", "place": "SW 88th St, Miami, FL, US", "km_from_site": 38.7, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 465523005, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465523005/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/390858585", "observed_on": "2026-08-12", "place": "Miami, FL, US", "km_from_site": 38.9, "observer": "harrii", "license": "cc-by", "attribution": "(c) harrii, some rights reserved (CC BY)", "photo_id": 716119038, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/716119038/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/135972480", "observed_on": "2022-09-14", "place": "SW 84th St, Miami, FL, US", "km_from_site": 41.9, "observer": "pedro_yeras", "license": "cc0", "attribution": "pedro yeras (pedro_yeras on iNaturalist), no rights reserved (CC0)", "photo_id": 232025927, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/232025927/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/267115407", "observed_on": "2025-03-26", "place": "SW 76th St, Miami, FL, US", "km_from_site": 41.9, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 479988359, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/479988359/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/9356226", "observed_on": "2018-01-03", "place": "10901 Old Cutler Rd, Miami, FL 33156, USA", "km_from_site": 47.1, "observer": "alisonnorthup", "license": "cc-by", "attribution": "(c) Alison Northup, some rights reserved (CC BY)", "photo_id": 12699818, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12699818/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/9356226", "observed_on": "2018-01-03", "place": "10901 Old Cutler Rd, Miami, FL 33156, USA", "km_from_site": 47.1, "observer": "alisonnorthup", "license": "cc-by", "attribution": "(c) Alison Northup, some rights reserved (CC BY)", "photo_id": 12699822, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12699822/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/9356226", "observed_on": "2018-01-03", "place": "10901 Old Cutler Rd, Miami, FL 33156, USA", "km_from_site": 47.1, "observer": "alisonnorthup", "license": "cc-by", "attribution": "(c) Alison Northup, some rights reserved (CC BY)", "photo_id": 12699825, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12699825/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/84826798", "observed_on": "2021-06-28", "place": "Florida International University - Modesto A. Maidique Campus, Miami, FL, US", "km_from_site": 47.4, "observer": "mularo1", "license": "cc0", "attribution": "mularo1 (mularo1 on iNaturalist), no rights reserved (CC0)", "photo_id": 139469338, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/139469338/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/257994851", "observed_on": "2025-01-09", "place": "Islamorada, FL, USA", "km_from_site": 47.8, "observer": "meaningful_name", "license": "cc0", "attribution": "Brighton Lee (meaningful_name on iNaturalist), no rights reserved (CC0)", "photo_id": 462811803, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462811803/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/257994851", "observed_on": "2025-01-09", "place": "Islamorada, FL, USA", "km_from_site": 47.8, "observer": "meaningful_name", "license": "cc0", "attribution": "Brighton Lee (meaningful_name on iNaturalist), no rights reserved (CC0)", "photo_id": 462811802, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462811802/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202572804", "observed_on": "2024-03-14", "place": "Islamorada, FL 33036, USA", "km_from_site": 47.8, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 357787391, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357787391/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202572804", "observed_on": "2024-03-14", "place": "Islamorada, FL 33036, USA", "km_from_site": 47.8, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 357787438, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357787438/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/189999501", "observed_on": "2023-11-04", "place": "Windley Key, Islamorada, FL, US", "km_from_site": 48.2, "observer": "cowturtle", "license": "cc-by", "attribution": "(c) Nick Tobler (Cowturtle), some rights reserved (CC BY)", "photo_id": 332974686, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332974686/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/189999501", "observed_on": "2023-11-04", "place": "Windley Key, Islamorada, FL, US", "km_from_site": 48.2, "observer": "cowturtle", "license": "cc-by", "attribution": "(c) Nick Tobler (Cowturtle), some rights reserved (CC BY)", "photo_id": 332974722, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332974722/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/189999501", "observed_on": "2023-11-04", "place": "Windley Key, Islamorada, FL, US", "km_from_site": 48.2, "observer": "cowturtle", "license": "cc-by", "attribution": "(c) Nick Tobler (Cowturtle), some rights reserved (CC BY)", "photo_id": 332974759, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332974759/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/93215009", "observed_on": "2021-08-31", "place": "Sweetwater, FL, USA", "km_from_site": 48.2, "observer": "stevenrowe", "license": "cc0", "attribution": "Steven Rowe (stevenrowe on iNaturalist), no rights reserved (CC0)", "photo_id": 154462931, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/154462931/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/93215009", "observed_on": "2021-08-31", "place": "Sweetwater, FL, USA", "km_from_site": 48.2, "observer": "stevenrowe", "license": "cc0", "attribution": "Steven Rowe (stevenrowe on iNaturalist), no rights reserved (CC0)", "photo_id": 154462939, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/154462939/original.jpeg"}
+ ]
+}

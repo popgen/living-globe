@@ -1,0 +1,188 @@
+{
+ "slug": "julia-heliconian",
+ "common_name": "Julia Heliconian",
+ "scientific_name": "Dryas iulia",
+ "inat_taxon_id": 50073,
+ "inat_url": "https://www.inaturalist.org/taxa/50073",
+ "folder": "wildlife/invertebrates/julia-heliconian",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 111,
+ "openly_licensed_observations": {
+  "near": 11,
+  "region": 213
+ },
+ "photos": [
+  {
+   "file": "julia-heliconian-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 3.8,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2021-01-30",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/68834192",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111555895/original.jpg"
+  },
+  {
+   "file": "julia-heliconian-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.0,
+   "place": "Homestead, FL 33030, USA",
+   "date": "2017-01-09",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/4923168",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5997945/original.jpg"
+  },
+  {
+   "file": "julia-heliconian-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 2.9,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2026-07-14",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/395010117",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724229738/original.jpg"
+  },
+  {
+   "file": "julia-heliconian-4.jpg",
+   "taken_near_site": false,
+   "km_from_site": 33.5,
+   "place": "Monroe County, US-FL, US",
+   "date": "2022-01-19",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/105245054",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176543002/original.jpeg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "julia-heliconian",
+  "common_name": "Julia Heliconian",
+  "scientific_name": "Dryas iulia",
+  "inat_taxon_id": 50073,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "Julia; Julia butterfly",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Dryas_iulia"
+   }
+  ],
+  "status_at_site": "Native; common in Florida, where it flies all year [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia]. The Florida subspecies is D. i. largo [https://en.wikipedia.org/wiki/Dryas_iulia]. 111 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/50073]; abundance at the site rests on that count.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "air-low",
+   "boardwalk-and-trail-edge",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Forest margins, open woodland, shrubby places, gardens and parks [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia]; in general, open sunny breaks, paths and edges of subtropical and tropical forest [https://en.wikipedia.org/wiki/Dryas_iulia]. Caterpillars feed on passion vines, in Florida corky-stemmed passionflower (Passiflora suberosa) and P. multiflora [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "7.2-8.5",
+   "weight": null,
+   "notes": "Wingspan 72-85 mm according to the Florida Museum [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia]; Wikipedia gives 82-92 mm [https://en.wikipedia.org/wiki/Dryas_iulia]. No body length or weight found."
+  },
+  "appearance": "A long-winged, narrow-winged orange butterfly. Males are bright, almost unmarked orange with a few black marks towards the forewing tip; females are a duller, browner orange with a black bar across the forewing tip. Both have a thin black edge to the hindwing, and the underside is mottled pale orange-brown with a pale band [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia]. The caterpillar is brown with white spots and many branched black spines [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia].",
+  "behaviour": [
+   "A fast flier; flight can be fast or slow and is usually at about the middle storey of the forest, along clearings, paths and woodland edges [https://en.wikipedia.org/wiki/Dryas_iulia]",
+   "Active through the day; at night it roosts close to the ground, alone or in a small group [https://en.wikipedia.org/wiki/Dryas_iulia]",
+   "Males spend most of their time flying in search of females [https://en.wikipedia.org/wiki/Dryas_iulia]",
+   "Takes nectar from flowers such as lantana; females also use pollen [https://en.wikipedia.org/wiki/Dryas_iulia]",
+   "Males gather on damp ground to drink dissolved minerals, sometimes in large numbers [https://en.wikipedia.org/wiki/Dryas_iulia]",
+   "Often found flying alongside zebra longwings and gulf fritillaries [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia]"
+  ],
+  "seasonality": "Flies in all months in Florida, with multiple generations [https://floridamuseum.ufl.edu/wildflowers/butterfly/julia].",
+  "conservation_status": "No IUCN Red List category was found in the pages fetched.",
+  "animation_notes": "INTERPRETATION: A fast, direct, bright orange streak along the shady-to-sunny edge of the hammock and along the path, at about 1-4 m above ground. Show a male cruising steadily along the trail edge with quick shallow wing beats, hardly pausing, then looping back; occasionally stopping at a flower head with wings half open. One to three at a time, mixing with zebra longwings. Daytime, all year; at dusk it settles low on a twig near the ground.",
+  "facts": [
+   {
+    "text": "Wingspan is 72-85 mm in the Florida Museum account; Wikipedia gives 82-92 mm.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/julia"
+   },
+   {
+    "text": "Males are bright orange; females are duller orange with a black bar across the forewing tip.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/julia"
+   },
+   {
+    "text": "It is a fast flier that keeps mostly to the middle storey along clearings, paths and forest margins.",
+    "source": "https://en.wikipedia.org/wiki/Dryas_iulia"
+   },
+   {
+    "text": "It is active all day and roosts near the ground at night, alone or in a small group.",
+    "source": "https://en.wikipedia.org/wiki/Dryas_iulia"
+   },
+   {
+    "text": "Males crowd on damp ground to drink minerals and have been seen drinking the tears of caimans and turtles.",
+    "source": "https://en.wikipedia.org/wiki/Dryas_iulia"
+   },
+   {
+    "text": "Caterpillars feed on passion vines.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/julia"
+   },
+   {
+    "text": "It flies all year in Florida and is common there.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/julia"
+   },
+   {
+    "text": "111 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/50073"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dryas_iulia",
+   "https://floridamuseum.ufl.edu/wildflowers/butterfly/julia",
+   "https://www.inaturalist.org/taxa/50073"
+  ],
+  "confidence_notes": "Wingspan differs between sources (72-85 mm Florida Museum; 82-92 mm Wikipedia); the Florida figure is used. Tear-drinking is reported for the species in the tropics, not for this site. Flight height in metres in animation_notes is interpretation of 'middle storey'. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202885825", "observed_on": "2024-03-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "viktor-n", "license": "cc-by", "attribution": "(c) Viktor, some rights reserved (CC BY)", "photo_id": 358376607, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358376607/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202885825", "observed_on": "2024-03-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "viktor-n", "license": "cc-by", "attribution": "(c) Viktor, some rights reserved (CC BY)", "photo_id": 358376699, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358376699/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/177027682", "observed_on": "2023-08-06", "place": "Homestead, FL 33030, USA", "km_from_site": 0.1, "observer": "dave_aitel", "license": "cc0", "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)", "photo_id": 307839530, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/307839530/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71248940", "observed_on": "2021-03-07", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "gsexauer", "license": "cc0", "attribution": "gsexauer (gsexauer on iNaturalist), no rights reserved (CC0)", "photo_id": 115968561, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115968561/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/37944267", "observed_on": "2020-01-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 60230772, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60230772/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11289451", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16056205, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16056205/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11289451", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16056219, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16056219/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11289451", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16056224, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16056224/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/420060169", "observed_on": "2026-12-13", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.5, "observer": "andrew2285", "license": "cc0", "attribution": "andrew2285 (andrew2285 on iNaturalist), no rights reserved (CC0)", "photo_id": 774256763, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/774256763/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/420060169", "observed_on": "2026-12-13", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.5, "observer": "andrew2285", "license": "cc0", "attribution": "andrew2285 (andrew2285 on iNaturalist), no rights reserved (CC0)", "photo_id": 774256801, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/774256801/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/420060169", "observed_on": "2026-12-13", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.5, "observer": "andrew2285", "license": "cc0", "attribution": "andrew2285 (andrew2285 on iNaturalist), no rights reserved (CC0)", "photo_id": 774256832, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/774256832/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20043056", "observed_on": "2019-01-03", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 1.5, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 30944141, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30944141/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/108552972", "observed_on": "2022-03-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 1.5, "observer": "amdurso", "license": "cc-by", "attribution": "(c) Andrew Durso, some rights reserved (CC BY)", "photo_id": 182787165, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182787165/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/323346053", "observed_on": "2025-10-23", "place": "Miami-Dade County, US-FL, US", "km_from_site": 4.4, "observer": "mattyd112", "license": "cc-by", "attribution": "(c) Matt D'Agrosa, some rights reserved (CC BY)", "photo_id": 585057079, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585057079/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/323348079", "observed_on": "2025-10-23", "place": "Miami-Dade County, FL, USA", "km_from_site": 4.4, "observer": "mattyd112", "license": "cc-by", "attribution": "(c) Matt D'Agrosa, some rights reserved (CC BY)", "photo_id": 585061151, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585061151/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/63681024", "observed_on": "2020-10-27", "place": "Miami-Dade County, FL, USA", "km_from_site": 5.3, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 102244365, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102244365/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/105908205", "observed_on": "2022-01-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 5.4, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 177809371, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177809371/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/122558818", "observed_on": "2022-06-19", "place": "Miami-Dade County, FL, USA", "km_from_site": 25.1, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 207511275, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/207511275/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/90492738", "observed_on": "2021-07-19", "place": "Biscayne National Park, Homestead, FL, US", "km_from_site": 28.9, "observer": "asherhiggins91", "license": "cc-by", "attribution": "(c) Asher P Higgins, some rights reserved (CC BY)", "photo_id": 149570010, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/149570010/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/260439096", "observed_on": "2019-12-29", "place": "Florida City, FL 33034, USA", "km_from_site": 30.6, "observer": "alinamartin", "license": "cc-by", "attribution": "(c) Alina Martin, some rights reserved (CC BY)", "photo_id": 467707231, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/467707231/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/309728790", "observed_on": "2023-01-25", "place": "North Key Largo, FL 33037, USA", "km_from_site": 31.4, "observer": "sitimans", "license": "cc-by", "attribution": "(c) Arlo Sitimans, some rights reserved (CC BY)", "photo_id": 558930552, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/558930552/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/37903632", "observed_on": "2020-01-23", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 60158846, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60158846/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/197018782", "observed_on": "2024-01-16", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "brodiecasstalbott", "license": "cc-by", "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)", "photo_id": 346895606, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346895606/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/143595729", "observed_on": "2022-12-03", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.0, "observer": "jacobogre", "license": "cc-by-sa", "attribution": "(c) Jacob Malcom, some rights reserved (CC BY-SA)", "photo_id": 246291365, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/246291365/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/36339470", "observed_on": "2019-12-03", "place": "10750 County Rd 905, Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 57432483, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57432483/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/164233678", "observed_on": "2023-05-28", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.0, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 284137322, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/284137322/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/164233678", "observed_on": "2023-05-28", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.0, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 284137700, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/284137700/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/164233678", "observed_on": "2023-05-28", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.0, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 284137970, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/284137970/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/126242183", "observed_on": "2012-01-10", "place": "Crocodile Lake National Wildlife Refuge, Monroe, Florida, United States", "km_from_site": 33.0, "observer": "seigmond", "license": "cc-by", "attribution": "(c) Seig, some rights reserved (CC BY)", "photo_id": 214174788, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/214174788/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/126242183", "observed_on": "2012-01-10", "place": "Crocodile Lake National Wildlife Refuge, Monroe, Florida, United States", "km_from_site": 33.0, "observer": "seigmond", "license": "cc-by", "attribution": "(c) Seig, some rights reserved (CC BY)", "photo_id": 214174767, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/214174767/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/195330499", "observed_on": "2022-12-19", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "mbelitz", "license": "cc0", "attribution": "Michael W Belitz (mbelitz on iNaturalist), no rights reserved (CC0)", "photo_id": 343602605, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343602605/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/105245542", "observed_on": "2022-01-17", "place": "Monroe County, US-FL, US", "km_from_site": 33.0, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 176543918, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/176543918/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/253967537", "observed_on": "2019-12-23", "place": "Key Largo, Key Largo, FL, US", "km_from_site": 33.0, "observer": "teamontagna", "license": "cc-by", "attribution": "(c) Teá Montagna, some rights reserved (CC BY)", "photo_id": 454811350, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/454811350/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/20029531", "observed_on": "2019-01-24", "place": "10750 County Rd 905, Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 30919562, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30919562/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/65731872", "observed_on": "2020-11-27", "place": "10750 County Rd 905, Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 105845463, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105845463/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/68527758", "observed_on": "2021-01-23", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 110984272, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/110984272/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/104314126", "observed_on": "2022-01-03", "place": "North Key Largo, FL 33037, USA", "km_from_site": 33.0, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 174763358, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/174763358/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/331944630", "observed_on": "2025-12-24", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, County Rd 905 & Mile Marker 106, Key Largo, FL 33037, USA", "km_from_site": 33.3, "observer": "katherinescott1", "license": "cc-by", "attribution": "(c) Katherine Scott, some rights reserved (CC BY)", "photo_id": 602296275, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602296275/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/331944630", "observed_on": "2025-12-24", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, County Rd 905 & Mile Marker 106, Key Largo, FL 33037, USA", "km_from_site": 33.3, "observer": "katherinescott1", "license": "cc-by", "attribution": "(c) Katherine Scott, some rights reserved (CC BY)", "photo_id": 602296289, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602296289/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/331944630", "observed_on": "2025-12-24", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, County Rd 905 & Mile Marker 106, Key Largo, FL 33037, USA", "km_from_site": 33.3, "observer": "katherinescott1", "license": "cc-by", "attribution": "(c) Katherine Scott, some rights reserved (CC BY)", "photo_id": 602296313, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602296313/original.jpg"}
+ ]
+}

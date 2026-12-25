@@ -1,0 +1,178 @@
+{
+ "slug": "viceroy",
+ "common_name": "Viceroy",
+ "scientific_name": "Limenitis archippus",
+ "inat_taxon_id": 58586,
+ "inat_url": "https://www.inaturalist.org/taxa/58586",
+ "folder": "wildlife/invertebrates/viceroy",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 121,
+ "openly_licensed_observations": {
+  "near": 8,
+  "region": 46,
+  "world": 4508
+ },
+ "photos": [
+  {
+   "file": "viceroy-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Everglades National Park, FL, USA",
+   "date": "2001-10-21",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tuoichen, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/56951781",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90797855/original.jpg"
+  },
+  {
+   "file": "viceroy-2.jpg",
+   "taken_near_site": false,
+   "km_from_site": 78.5,
+   "place": "Weston, FL, USA",
+   "date": "2022-05-07",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/116003290",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195784262/original.jpg"
+  },
+  {
+   "file": "viceroy-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.0,
+   "place": "Everglades National Park, Homestead, FL, US",
+   "date": "2020-01-15",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/37634781",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59698084/original.jpg"
+  },
+  {
+   "file": "viceroy-4.jpg",
+   "taken_near_site": false,
+   "km_from_site": 97.7,
+   "place": "Big Cypress, FL, USA",
+   "date": "2021-12-07",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/104807793",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175701008/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "viceroy",
+  "common_name": "Viceroy",
+  "scientific_name": "Limenitis archippus",
+  "inat_taxon_id": 58586,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; common in Florida and flying all year there [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy]. 121 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/58586]; abundance at the site rests on that count. The south Florida population is the dark form (subspecies floridensis) that resembles the queen butterfly rather than the monarch [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy] [https://en.wikipedia.org/wiki/Viceroy_(butterfly)].",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "water-edge",
+   "air-low",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Swamps, pond margins, stream corridors and wet roadside ditches where willows grow; caterpillars feed on willows, including Carolina willow (Salix caroliniana) [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "6.8-8.5",
+   "weight": null,
+   "notes": "Wingspan 68-85 mm according to the Florida Museum [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy]; Wikipedia gives 53-81 mm for the species as a whole [https://en.wikipedia.org/wiki/Viceroy_(butterfly)]. No body length or weight found."
+  },
+  "appearance": "An orange-brown butterfly with black veins and black borders dotted with small white spots. The key mark is a thin black line curving across the middle of the hindwing, which monarchs and queens lack [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy] [https://en.wikipedia.org/wiki/Viceroy_(butterfly)]. In southern Florida the ground colour is a deep mahogany brown, matching the queen, instead of the bright orange of northern viceroys [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy]. The underside of the hindwing is paler orange with bolder white border spots. Sexes look alike [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy]. The caterpillar is green-brown with a white saddle and a pair of knobbly horns behind the head, and both it and the mottled brown-and-white chrysalis resemble bird droppings [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy] [https://en.wikipedia.org/wiki/Viceroy_(butterfly)].",
+  "behaviour": [
+   "Flies with several quick wing beats followed by a short glide [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy]",
+   "Strictly day-flying, mainly in late morning and early afternoon [https://en.wikipedia.org/wiki/Viceroy_(butterfly)]",
+   "Adults take nectar from milkweeds, thistles and other common flowers [https://en.wikipedia.org/wiki/Viceroy_(butterfly)]",
+   "Eggs are laid singly on the tips of willow leaves [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy]",
+   "Distasteful to birds; in Florida it and the queen butterfly share one warning pattern [https://en.wikipedia.org/wiki/Viceroy_(butterfly)]"
+  ],
+  "seasonality": "Flies in all months in Florida, with two or more generations [https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy].",
+  "conservation_status": "Least Concern (IUCN Red List), as reported by Wikipedia; assessment year not shown on the page [https://en.wikipedia.org/wiki/Viceroy_(butterfly)].",
+  "animation_notes": "INTERPRETATION: Tie it to the willows along the slough. Place one or two around willow thickets at the water's edge, perched on an outer willow leaf or twig at about 1-3 m with wings held half open, or patrolling along the willow line. Flight signature: flap-flap-flap then a short flat glide on level wings, repeated. Use the dark mahogany south Florida colouring with the black hindwing line. Late morning to mid-afternoon in sun; all year.",
+  "facts": [
+   {
+    "text": "Wingspan is 68-85 mm in the Florida Museum account.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy"
+   },
+   {
+    "text": "A black line across the hindwing separates it from the monarch and queen.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy"
+   },
+   {
+    "text": "Southern Florida viceroys are dark mahogany and mimic the queen; northern ones are orange and mimic the monarch.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy"
+   },
+   {
+    "text": "It flies with several quick wing beats followed by a short glide.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy"
+   },
+   {
+    "text": "Caterpillars feed on willows, including Carolina willow.",
+    "source": "https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy"
+   },
+   {
+    "text": "It is strictly diurnal, flying mainly in late morning and early afternoon.",
+    "source": "https://en.wikipedia.org/wiki/Viceroy_(butterfly)"
+   },
+   {
+    "text": "121 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/58586"
+   }
+  ],
+  "sources": [
+   "https://floridamuseum.ufl.edu/wildflowers/butterfly/viceroy",
+   "https://www.inaturalist.org/taxa/58586",
+   "https://en.wikipedia.org/wiki/Viceroy_(butterfly"
+  ],
+  "confidence_notes": "Wingspan differs between sources (68-85 mm Florida Museum; 53-81 mm Wikipedia); the Florida figure is used. Perching and male territorial behaviour were not on the pages fetched; perch height in animation_notes is interpretation. IUCN assessment year not confirmed. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/37634781", "observed_on": "2020-01-15", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "tom_c_velat", "license": "cc-by", "attribution": "(c) Tom, some rights reserved (CC BY)", "photo_id": 59698095, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59698095/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/177122688", "observed_on": "2023-08-06", "place": "Homestead, FL 33030, USA", "km_from_site": 0.1, "observer": "dave_aitel", "license": "cc0", "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)", "photo_id": 308017300, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/308017300/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/100812384", "observed_on": "2021-06-04", "place": "Anhinga Trail, Everglades National Park, Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "juan_carlos_caicedo_hdz", "license": "cc-by", "attribution": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY)", "photo_id": 168289738, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168289738/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/100812384", "observed_on": "2021-06-04", "place": "Anhinga Trail, Everglades National Park, Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "juan_carlos_caicedo_hdz", "license": "cc-by", "attribution": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY)", "photo_id": 168289727, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168289727/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202885785", "observed_on": "2024-03-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "viktor-n", "license": "cc-by", "attribution": "(c) Viktor, some rights reserved (CC BY)", "photo_id": 358376317, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358376317/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202885785", "observed_on": "2024-03-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "viktor-n", "license": "cc-by", "attribution": "(c) Viktor, some rights reserved (CC BY)", "photo_id": 358376148, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358376148/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202885785", "observed_on": "2024-03-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "viktor-n", "license": "cc-by", "attribution": "(c) Viktor, some rights reserved (CC BY)", "photo_id": 358376180, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358376180/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/125710923", "observed_on": "2018-02-21", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "seigmond", "license": "cc-by", "attribution": "(c) Seig, some rights reserved (CC BY)", "photo_id": 213211025, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/213211025/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/230699512", "observed_on": "2024-07-20", "place": "Anhinga Trail, Florida, USA", "km_from_site": 0.2, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 409541728, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409541728/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/108552971", "observed_on": "2022-03-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 2.3, "observer": "amdurso", "license": "cc-by", "attribution": "(c) Andrew Durso, some rights reserved (CC BY)", "photo_id": 182787287, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182787287/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/332793543", "observed_on": "2025-12-17", "place": "Monroe County, FL, USA", "km_from_site": 4.1, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 604037346, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604037346/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/144769597", "observed_on": "2022-12-19", "place": "Florida City, FL 33034, USA", "km_from_site": 4.2, "observer": "carbenoid", "license": "cc-by", "attribution": "(c) carbenoid, some rights reserved (CC BY)", "photo_id": 248544251, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248544251/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/150784453", "observed_on": "2023-02-25", "place": "Miami-Dade County, FL, USA", "km_from_site": 4.3, "observer": "sandykeller", "license": "cc-by", "attribution": "(c) Sandra Keller, some rights reserved (CC BY)", "photo_id": 260067011, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/260067011/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/74909167", "observed_on": "2021-04-22", "place": "Miami-Dade County, US-FL, US", "km_from_site": 4.5, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 122490626, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122490626/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/219608596", "observed_on": "2023-12-27", "place": "Miami-Dade County, FL, USA", "km_from_site": 4.8, "observer": "jlayman", "license": "cc-by", "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)", "photo_id": 388723765, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/388723765/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/219608596", "observed_on": "2023-12-27", "place": "Miami-Dade County, FL, USA", "km_from_site": 4.8, "observer": "jlayman", "license": "cc-by", "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)", "photo_id": 388723784, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/388723784/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/75003695", "observed_on": "2021-04-23", "place": "Miami-Dade County, US-FL, US", "km_from_site": 12.6, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 122655449, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122655449/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/75003695", "observed_on": "2021-04-23", "place": "Miami-Dade County, US-FL, US", "km_from_site": 12.6, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 122655466, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122655466/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/75003695", "observed_on": "2021-04-23", "place": "Miami-Dade County, US-FL, US", "km_from_site": 12.6, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 122655477, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122655477/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/1100052", "observed_on": "2014-11-09", "place": "Florida Everglades National Park", "km_from_site": 31.0, "observer": "taj", "license": "cc-by", "attribution": "(c) Taji, some rights reserved (CC BY)", "photo_id": 1382540, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1382540/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/74883226", "observed_on": "2021-04-20", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 42.5, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 122443244, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122443244/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/74883226", "observed_on": "2021-04-20", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 42.5, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 122443263, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122443263/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/66017105", "observed_on": "2011-11-24", "place": "Miami-Dade County, Florida, USA", "km_from_site": 43.2, "observer": "fseichter", "license": "cc-by", "attribution": "(c) Felicia Seichter, some rights reserved (CC BY)", "photo_id": 106334848, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106334848/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/195748858", "observed_on": "2024-01-03", "place": "Miami-Dade County, FL, USA", "km_from_site": 43.5, "observer": "fake_id", "license": "cc0", "attribution": "Dan Horowitz (fake_id on iNaturalist), no rights reserved (CC0)", "photo_id": 344454606, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344454606/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/193075782", "observed_on": "2023-12-02", "place": "Miami-Dade County, FL, USA", "km_from_site": 43.5, "observer": "sheriff_woody_pct", "license": "cc-by", "attribution": "(c) Matt Berger, some rights reserved (CC BY)", "photo_id": 339094683, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339094683/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/66017112", "observed_on": "2011-11-24", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 43.5, "observer": "fseichter", "license": "cc-by", "attribution": "(c) Felicia Seichter, some rights reserved (CC BY)", "photo_id": 106334995, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106334995/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/73707479", "observed_on": "2021-04-01", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 44.1, "observer": "chamelea", "license": "cc-by", "attribution": "(c) Julia Beach, some rights reserved (CC BY)", "photo_id": 120367881, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120367881/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/73707479", "observed_on": "2021-04-01", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 44.1, "observer": "chamelea", "license": "cc-by", "attribution": "(c) Julia Beach, some rights reserved (CC BY)", "photo_id": 120367896, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120367896/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/73707479", "observed_on": "2021-04-01", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 44.1, "observer": "chamelea", "license": "cc-by", "attribution": "(c) Julia Beach, some rights reserved (CC BY)", "photo_id": 120367905, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120367905/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/86648698", "observed_on": "2021-07-10", "place": "Weston, FL, USA", "km_from_site": 80.0, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 142778643, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/142778643/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/86648698", "observed_on": "2021-07-10", "place": "Weston, FL, USA", "km_from_site": 80.0, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 142778659, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/142778659/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/332948306", "observed_on": "2025-12-31", "place": "Big Cypress, FL, USA", "km_from_site": 86.7, "observer": "fake_id", "license": "cc0", "attribution": "Dan Horowitz (fake_id on iNaturalist), no rights reserved (CC0)", "photo_id": 604362118, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604362118/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/105528779", "observed_on": "2022-01-24", "place": "Big Cypress, FL, USA", "km_from_site": 87.0, "observer": "jakeschneider00", "license": "cc-by-sa", "attribution": "(c) jakeschneider00, some rights reserved (CC BY-SA)", "photo_id": 177082479, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177082479/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/41846289", "observed_on": "2019-11-18", "place": "Everglades National Park, Ochopee, FL, US", "km_from_site": 87.6, "observer": "llevine", "license": "cc-by", "attribution": "(c) Lisa Levine, some rights reserved (CC BY)", "photo_id": 66401021, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66401021/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/106054304", "observed_on": "2022-02-02", "place": "Big Cypress, FL, USA", "km_from_site": 89.6, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 178082783, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/178082783/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/255286794", "observed_on": "2024-12-14", "place": "Big Cypress, FL, USA", "km_from_site": 93.2, "observer": "cnagele", "license": "cc0", "attribution": "Connie Nagele (cnagele on iNaturalist), no rights reserved (CC0)", "photo_id": 457469347, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/457469347/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/105067640", "observed_on": "2022-01-14", "place": "Big Cypress, FL, USA", "km_from_site": 96.8, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 176199001, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/176199001/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202416070", "observed_on": "2024-03-12", "place": "Broward County, FL, USA", "km_from_site": 98.7, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 357485269, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357485269/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202416070", "observed_on": "2024-03-12", "place": "Broward County, FL, USA", "km_from_site": 98.7, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 357485276, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357485276/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/260091052", "observed_on": "2025-01-30", "place": "Coconut Creek, FL, USA", "km_from_site": 106.6, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 467014862, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/467014862/original.jpg"}
+ ]
+}

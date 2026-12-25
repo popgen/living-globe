@@ -1,0 +1,2110 @@
+[
+  {
+    "slug": "white-tailed-deer",
+    "common_name": "White-tailed Deer",
+    "scientific_name": "Odocoileus virginianus",
+    "inat_taxon_id": 42223,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native and resident; listed as Common on the Everglades National Park mammal list, which says deer feed in open sawgrass and bed down in hammocks. 87 research-grade iNaturalist records within 4 km, the most recorded mammal on this list. A daytime visitor on the trail itself will not often see one: deer are most active around dawn and dusk, and the 4 km circle takes in pinelands and prairie well beyond the boardwalk. No source places deer on the Anhinga Trail by name.",
+    "where_seen": [
+      "Park-wide, not trail-specific: feeding in open sawgrass prairie and bedding in hardwood hammocks (NPS)"
+    ],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "In the Everglades, open sawgrass marsh and prairie for feeding and tree islands (hammocks) for cover. A good swimmer that readily enters water.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "head and body 150-200, tail 10-28 (species-wide; Everglades deer are smaller)",
+      "height_cm": "80-100 at the shoulder (species-wide)",
+      "wingspan_cm": null,
+      "weight": "57-137 kg species-wide; no Everglades figure found",
+      "notes": "The Park Service says Everglades deer are smaller than deer elsewhere in the eastern United States because they do not need extra fat against winter cold, but gives no measurements. Males are larger than females. Newborn fawns weigh 1.5-2.5 kg."
+    },
+    "appearance": "A slender, long-legged deer, reddish in summer and greyer in winter, with white on the throat, around the eyes and nose, inside the ears, on the inner legs and under the tail. Males carry antlers, which are shed and regrown each year. Fawns are spotted with white and lose the spots by their first winter.",
+    "behaviour": [
+      "Most active around dawn and dusk: feeds from before dawn until a few hours after, and again from late afternoon until dusk (ADW).",
+      "Feeds in open sawgrass and beds down in hammocks (NPS, Everglades).",
+      "When startled it runs off waving its tail from side to side, and can bound at up to 30 mph (about 48 km/h) (ADW).",
+      "Swims well and often enters water (ADW).",
+      "Usually alone or in a family group of a doe and her fawns; bucks form loose groups of 2-4 in summer (ADW).",
+      "A browser, eating the buds and twigs of trees and shrubs (ADW)."
+    ],
+    "seasonality": "Present all year. Fawns are born in spring and are white-spotted (NPS). Species-wide, breeding is October to December and antlers are shed January to March (ADW); these months are for temperate North America and may not match South Florida.",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given). Listed as Common in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. Not a boardwalk animal: use it as a distant figure at first or last light, far out in the sawgrass prairie seen from the boardwalk or at the edge of the trees near the Royal Palm area. One doe, or a doe with one or two fawns. Loop: standing belly-deep in sawgrass, head down feeding, then head up with ears swivelling, a tail flick, a few slow high-stepping strides through shallow water. On alarm: head and tail up, white tail flashing side to side, bounding away in high arcs with splashes. Scale it smaller than a northern deer, about 80-90 cm at the shoulder. Do not show it in the open at midday.",
+    "facts": [
+      {
+        "text": "Everglades white-tailed deer feed in open sawgrass and bed in hammocks, and are smaller than deer elsewhere in the eastern United States because they do not need an extra layer of fat against winter cold.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "Fawns are born in spring and are white-spotted for camouflage; the park lists the species as Common.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "Species-wide, head and body length is 150-200 cm, tail 10-28 cm, shoulder height 80-100 cm and mass 57-137 kg.",
+        "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+      },
+      {
+        "text": "It is crepuscular, feeding from before dawn until several hours after and from late afternoon until dusk.",
+        "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+      },
+      {
+        "text": "When startled it waves its tail from side to side as it flees, bounding at up to 30 mph; it is a good swimmer.",
+        "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+      },
+      {
+        "text": "It is mostly solitary, the basic unit being a female and her fawns; bucks form groups of 2-4 in summer.",
+        "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+      },
+      {
+        "text": "The coat is redder in summer and greyer in winter, with white on the throat, eye rings, inside the ears and under the tail.",
+        "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+      },
+      {
+        "text": "87 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/42223"
+      }
+    ],
+    "sources": [
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://animaldiversity.org/accounts/Odocoileus_virginianus/",
+      "https://www.inaturalist.org/taxa/42223"
+    ],
+    "confidence_notes": "No Everglades-specific measurements were found; sizes are species-wide and the local animals are smaller. Breeding and antler months from Animal Diversity Web describe temperate populations and are unverified for South Florida. No source places deer on the Anhinga Trail itself; the shoulder height in the animation notes is interpretation."
+  },
+  {
+    "slug": "american-black-bear",
+    "common_name": "American Black Bear",
+    "scientific_name": "Ursus americanus",
+    "inat_taxon_id": 41638,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Florida black bear",
+        "language": "English (name used by the Florida Fish and Wildlife Conservation Commission for the state's bears)",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/bear/facts/biology/"
+      }
+    ],
+    "status_at_site": "Native. A daytime visitor on the Anhinga Trail should not expect to see one: there are 17 research-grade iNaturalist records within 4 km, which is the only local evidence, and bears are generally active around dawn and dusk and keep to forest cover. The Park Service species database records the Florida black bear in Everglades National Park as present, native and breeding, with abundance unknown, and the park mammal page describes it as foraging through the park's forests; the Big Cypress area of South Florida holds one of the state's largest bear populations.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches"
+    ],
+    "habitat": "Forest and dense cover; the park's mammal page places it in the park's forests rather than open marsh.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "head and body: males 140-200, females 120-160; tail 8-14 (species-wide)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "Florida adults: males 250-450 lb (113-204 kg), females 125-250 lb (57-113 kg)",
+      "notes": "Largest Florida males on record weighed 740 and 760 lb. No shoulder height found. Bears can put on up to 1.5 times their summer weight in autumn."
+    },
+    "appearance": "A large, heavily built bear with a black coat (eastern animals are usually black), a pale muzzle that contrasts with the dark face, and sometimes a white patch on the chest. Males are much heavier than females.",
+    "behaviour": [
+      "Generally active at dawn and dusk; near human food it may shift to daytime or night (ADW).",
+      "Normally solitary, apart from females with cubs and pairs in the summer breeding season (ADW).",
+      "In Florida the diet is about 73% plants, 22% insects and 5% animal matter, the last mostly carrion or scavenged prey (FWC).",
+      "In autumn bears may forage for up to 18 hours a day; in winter they den when freezing weather arrives, though some males stay active (FWC).",
+      "Big Cypress bears eat saw palmetto and tupelo berries, raid alligator nests and rest through the hottest part of the day (The Invading Sea, news article).",
+      "A mother sends her cubs up a tree when alarmed (ADW)."
+    ],
+    "seasonality": "Present all year. Mating June to mid-July; cubs are born mainly in January and February in the winter den (ADW, species in general). Heaviest feeding in autumn (FWC).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given); CITES Appendix II.",
+    "animation_notes": "INTERPRETATION. Leave this animal out of the ordinary Anhinga Trail scene. If it is used at all, make it a rare dawn or dusk event at the edge of the trees near Royal Palm or along the park road: a single black bear walking steadily on all fours with a rolling, flat-footed gait, head low, pausing to sniff and to pull at fruiting shrubs, then moving back into cover. Never in a group except a female with one to three small cubs. It should not appear on the boardwalk or in the open marsh.",
+    "facts": [
+      {
+        "text": "Adult male Florida black bears weigh 250 to 450 lb and adult females 125 to 250 lb; the largest males on record weighed 740 and 760 lb.",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/bear/facts/biology/"
+      },
+      {
+        "text": "The Florida diet is about 73% plants, 22% insects and 5% animal matter, mostly carrion or scavenged prey.",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/bear/facts/biology/"
+      },
+      {
+        "text": "In autumn bears forage for up to 18 hours a day and can gain up to 1.5 times their summer weight; they den when freezing temperatures arrive, though some males remain active.",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/bear/facts/biology/"
+      },
+      {
+        "text": "Species-wide, head and body length is 140-200 cm in males and 120-160 cm in females, with a tail of 8-14 cm.",
+        "source": "https://animaldiversity.org/accounts/Ursus_americanus/"
+      },
+      {
+        "text": "Black bears in eastern North America are usually black, with a pale muzzle and sometimes a white chest spot.",
+        "source": "https://animaldiversity.org/accounts/Ursus_americanus/"
+      },
+      {
+        "text": "It is generally crepuscular and normally solitary except for females with cubs; mating is from June to mid-July and cubs are born mainly in January and February.",
+        "source": "https://animaldiversity.org/accounts/Ursus_americanus/"
+      },
+      {
+        "text": "The Everglades National Park mammal page lists the black bear and describes it as a wanderer foraging through the park's forests.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "Big Cypress holds one of the largest of Florida's seven bear groups; bears there eat saw palmetto and tupelo berries, raid alligator nests and rest through the hottest part of the day (news article, June 2026).",
+        "source": "https://www.theinvadingsea.com/2026/06/11/florida-black-bear-hunt-fwc-big-cypress-everglades-national-park-collisions-wildlife-corridor/"
+      },
+      {
+        "text": "The National Park Service species database (NPSpecies) lists the Florida black bear in Everglades National Park as present, native and a breeder, with abundance unknown.",
+        "source": "https://irma.nps.gov/NPSpecies/Reports/Species/Species%20Profile/EVER/634106"
+      },
+      {
+        "text": "17 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/41638"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/wildlife/bear/facts/biology/",
+      "https://animaldiversity.org/accounts/Ursus_americanus/",
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://www.theinvadingsea.com/2026/06/11/florida-black-bear-hunt-fwc-big-cypress-everglades-national-park-collisions-wildlife-corridor/",
+      "https://irma.nps.gov/NPSpecies/Reports/Species/Species%20Profile/EVER/634106",
+      "https://www.inaturalist.org/taxa/41638"
+    ],
+    "confidence_notes": "No source fetched documents bears on or near the Anhinga Trail; local presence rests on 17 iNaturalist records within 4 km. The park mammal page was read as giving the status 'Common', but the Park Service species database gives abundance as unknown, which is the safer reading. Body length is species-wide; no shoulder height or Florida length was found. The gait description in the animation notes is interpretation. The Big Cypress behaviour comes from a news article."
+  },
+  {
+    "slug": "coyote",
+    "common_name": "Coyote",
+    "scientific_name": "Canis latrans",
+    "inat_taxon_id": 42051,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Not originally part of the Everglades fauna: coyotes spread into northwestern Florida in the 1970s and are now found in all 67 Florida counties (the state wildlife agency calls them naturalised). The Everglades National Park mammal page fetched does not list the coyote. 15 research-grade iNaturalist records within 4 km are the only local evidence. A daytime visitor would rarely see one: coyotes are most active around sunset and sunrise and are wary.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Adapts to nearly any forest or farmland and to suburban and urban areas (species in Florida generally); no habitat information specific to this site was found.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "75-100 (Animal Diversity Web; whether this includes the tail is not stated); tail about half the body length",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "20-30 lb (9-14 kg) in Florida; 7-21 kg species-wide",
+      "notes": "Males are larger than females. No shoulder height found."
+    },
+    "appearance": "A lean, dog-like animal with pointed upright ears, a narrow muzzle and a bushy, black-tipped tail. The coat is greyish brown to yellowish grey above, occasionally black, with a whitish throat and belly, often a white chest patch, and reddish legs and muzzle. When running it carries the tail low, below the line of the back.",
+    "behaviour": [
+      "Active by day or night but most active at sunset and sunrise; Animal Diversity Web calls it essentially nocturnal (FWC; ADW).",
+      "Usually hunts alone, sometimes in pairs, rarely in groups; a resident pair holds a territory shared with its family (FWC).",
+      "Runs on its toes and can reach 65 km/h (ADW).",
+      "Calls range from barks to shrill yips and howls, used to announce territory and reunite the family (FWC; ADW).",
+      "Eats fruit, insects, rats and mice, rabbits, birds, deer, carrion and rubbish (FWC)."
+    ],
+    "seasonality": "Present all year. Breeds once a year from late winter; 4-6 pups are born after a 63-day pregnancy (FWC).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given).",
+    "animation_notes": "INTERPRETATION. Leave out of the daytime boardwalk scene. For dawn or dusk, a single coyote trotting along the road edge, the car park margin or the dry trail edge near Royal Palm: light, springy trot, head level, ears up, tail hanging low, stopping to look back over its shoulder before slipping into the grass. At night it is better as sound: distant yips and a rising howl from the prairie. One animal, occasionally two.",
+    "facts": [
+      {
+        "text": "In Florida coyotes weigh 20-30 lb, with males larger than females.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/land/coyote/"
+      },
+      {
+        "text": "The pelt is usually greyish brown, occasionally black, often with a white patch of chest hair; ears are pointed, the muzzle narrow and the tail bushy, held out behind at 'half-mast' when running.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/land/coyote/"
+      },
+      {
+        "text": "It is active day or night but most active at sunset and sunrise, and usually hunts alone, sometimes in pairs, rarely in groups.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/land/coyote/"
+      },
+      {
+        "text": "Coyotes expanded into northwestern Florida in the 1970s and are now in all 67 Florida counties.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/land/coyote/"
+      },
+      {
+        "text": "Vocalisations range from barks to shrill yips and howls; home ranges are 1,500-12,000 acres.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/land/coyote/"
+      },
+      {
+        "text": "Species-wide, length is 75-100 cm and mass 7-21 kg; the tail is about half the body length with a black tip and is held below the back when running.",
+        "source": "https://animaldiversity.org/accounts/Canis_latrans/"
+      },
+      {
+        "text": "It is essentially nocturnal but occasionally seen in daylight, and can run at up to 65 km/h.",
+        "source": "https://animaldiversity.org/accounts/Canis_latrans/"
+      },
+      {
+        "text": "15 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/42051"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/mammals/land/coyote/",
+      "https://animaldiversity.org/accounts/Canis_latrans/",
+      "https://www.inaturalist.org/taxa/42051"
+    ],
+    "confidence_notes": "No source fetched documents coyotes at the Anhinga Trail or in Everglades National Park specifically; the park mammal page fetched does not list the species, so local presence rests on 15 iNaturalist records. FWC's page labels the species both 'native' and 'naturalised'. Shoulder height not found. The trot and placement in the animation notes are interpretation."
+  },
+  {
+    "slug": "hispid-cotton-rat",
+    "common_name": "Hispid Cotton Rat",
+    "scientific_name": "Sigmodon hispidus",
+    "inat_taxon_id": 44902,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native and resident; listed as Common on the Everglades National Park mammal list. 13 research-grade iNaturalist records within 4 km. A visitor will seldom see one: it lives in runways under dense grass, although it is active at all hours and can sometimes be glimpsed crossing a path edge in daylight.",
+    "where_seen": [],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Dense grassy ground: grassy fields, canal banks, roadsides and overgrown edges, occasionally marsh margins.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "total length 22.4-36.5 including the tail (average 29.5)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "100-225 g (average 159 g)",
+      "notes": "The tail is sparsely haired and clearly shorter than the head and body together. Males are slightly larger."
+    },
+    "appearance": "A stocky, coarse-furred rat, grizzled tan, brown and black on the back and whitish to grey below, with a thinly haired tail noticeably shorter than its body.",
+    "behaviour": [
+      "Active all year and at all hours, with most activity from late afternoon to about midnight (ADW).",
+      "Uses well-worn runways 7.5-10 cm wide through the grass and shallow tunnels just under the surface (ADW).",
+      "Builds nests of dry grass under logs or rocks (ADW).",
+      "Mostly solitary, moving less than 100 m in a day within a home range of 0.1-0.5 ha (ADW).",
+      "Eats mainly leaves, stems and seeds, and also eggs and young of ground-nesting birds, insects and crayfish (ADW).",
+      "Prey for owls, hawks, bobcats, raccoons, coyotes and snakes (ADW)."
+    ],
+    "seasonality": "Present all year; can breed all year in warm climates, with 3-4 litters of about 5-7 young a year (ADW).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given). Listed as Common in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. A blink-and-miss animal: a brown rat-sized shape, body about 15-20 cm plus a shorter tail, that scuttles fast and low across a gap in the grass at the trail edge and vanishes into a tunnel-like runway. No lingering in the open. Best placed in the grassy verge by the paved section in late afternoon or at dusk, as a single quick dash every few minutes, or as grass stems twitching where it feeds out of sight. It is also what hawks and snakes here are hunting.",
+    "facts": [
+      {
+        "text": "Total length is 224-365 mm (average 295 mm) and mass 100-225 g (average 159 g); the tail is considerably shorter than the head and body.",
+        "source": "https://animaldiversity.org/accounts/Sigmodon_hispidus/"
+      },
+      {
+        "text": "Back fur is a coarse mix of tan, brown and black, with white to greyish underparts.",
+        "source": "https://animaldiversity.org/accounts/Sigmodon_hispidus/"
+      },
+      {
+        "text": "It lives in dense grassy areas such as fields, canal banks and roadsides, and is active year-round at all hours, peaking from late afternoon to about midnight.",
+        "source": "https://animaldiversity.org/accounts/Sigmodon_hispidus/"
+      },
+      {
+        "text": "It makes runways about 7.5-10 cm wide and is mostly solitary, usually moving less than 100 m a day.",
+        "source": "https://animaldiversity.org/accounts/Sigmodon_hispidus/"
+      },
+      {
+        "text": "Predators include owls, hawks, bobcats, raccoons, coyotes and snakes; average lifespan in the wild is about six months.",
+        "source": "https://animaldiversity.org/accounts/Sigmodon_hispidus/"
+      },
+      {
+        "text": "The Everglades National Park mammal list gives the hispid cotton rat as Common.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "13 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/44902"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Sigmodon_hispidus/",
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://www.inaturalist.org/taxa/44902"
+    ],
+    "confidence_notes": "Animal Diversity Web gives two conflicting total-length ranges (80-320 mm in the text, 224-365 mm in its table); the table range is used. Only one species account was fetched. No source places the species on the trail by name; body length without tail is interpretation."
+  },
+  {
+    "slug": "eastern-gray-squirrel",
+    "common_name": "Eastern Gray Squirrel",
+    "scientific_name": "Sciurus carolinensis",
+    "inat_taxon_id": 46017,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native and resident; listed as Common on the Everglades National Park mammal list. 13 research-grade iNaturalist records within 4 km. It is a tree animal active by day, so it belongs to the hardwood hammock and the trees around the Royal Palm area rather than the open marsh boardwalk; that placement is inference, and no source names it on the trail.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Woodland with mature trees, also suburban and built-up areas with trees.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "total length 38-52.5, of which the tail is 15-25",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "338-750 g (average about 540 g)",
+      "notes": "Figures are species-wide."
+    },
+    "appearance": "A tree squirrel with grizzled dark to pale grey upperparts, sometimes washed with cinnamon, paler grey to buff underparts and a long tail fringed with white to pale grey.",
+    "behaviour": [
+      "Active by day in the trees, with activity peaks about two hours after sunrise and two to five hours before sunset (ADW).",
+      "Communicates with tail flicks and calls; warning calls alert neighbours to predators (ADW).",
+      "Buries nuts and seeds one at a time and finds them again by memory and smell (ADW).",
+      "Builds a leaf-and-twig nest in a tree fork 9-14 m up and also uses tree holes (ADW).",
+      "Eats mainly nuts, buds and flowers, plus insects, fungi and occasionally eggs (ADW)."
+    ],
+    "seasonality": "Present all year. Two breeding periods, December to February and May to June, with usually 2-4 young (ADW, species in general).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given). Listed as Common in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. Place one or two in the trees at the start of the trail and around the visitor area, not over the marsh. Loop: running along a branch in quick bursts with pauses, tail arched over the back; stopping to sit upright and handle food with the forepaws; sharp tail flicks with a scolding chatter when alarmed; spiralling round to the far side of a trunk. On the ground it moves in short bounding hops. Morning and late afternoon are the active times; keep it still or absent at midday and at night.",
+    "facts": [
+      {
+        "text": "Total length is 380-525 mm, of which the tail is 150-250 mm; mass is 338-750 g.",
+        "source": "https://animaldiversity.org/accounts/Sciurus_carolinensis/"
+      },
+      {
+        "text": "Upperparts are grizzled dark to pale grey, sometimes with cinnamon tones; underparts grey to buff; the tail is white to pale grey.",
+        "source": "https://animaldiversity.org/accounts/Sciurus_carolinensis/"
+      },
+      {
+        "text": "It is diurnal and arboreal, with activity peaks about 2 hours after sunrise and 2-5 hours before sunset.",
+        "source": "https://animaldiversity.org/accounts/Sciurus_carolinensis/"
+      },
+      {
+        "text": "It uses tail flicking and calls to communicate, scatter-hoards food, and builds a leaf nest 30-45 feet up in a tree fork.",
+        "source": "https://animaldiversity.org/accounts/Sciurus_carolinensis/"
+      },
+      {
+        "text": "The Everglades National Park mammal list gives the eastern gray squirrel as Common.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "13 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/46017"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Sciurus_carolinensis/",
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://www.inaturalist.org/taxa/46017"
+    ],
+    "confidence_notes": "Only one species account was fetched and it is species-wide, not Florida-specific. No source places the squirrel on the Anhinga Trail; placement in trees near the visitor area is inference from its habits. Movement details in the animation notes are interpretation."
+  },
+  {
+    "slug": "common-raccoon",
+    "common_name": "Common Raccoon",
+    "scientific_name": "Procyon lotor",
+    "inat_taxon_id": 41663,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native and resident; listed as Common on the Everglades National Park mammal list, which notes its liking for turtle eggs and small aquatic animals. 12 research-grade iNaturalist records within 4 km. It is nocturnal and seldom active in daytime, so a daytime visitor will rarely see one; it is an evening and night animal along the water's edge. Raccoons are named by Florida's wildlife agency as the main predator of alligator nests.",
+    "where_seen": [],
+    "habitat_zones": [
+      "water-edge",
+      "ground-and-leaf-litter",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Almost anywhere with water close by and trees or other cover for dens.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "60-95 body length, with a tail of 19-40 (Animal Diversity Web; species-wide)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "1.8-10.4 kg (average 6 kg)",
+      "notes": "Males are 10-30% heavier than females. Figures are species-wide; no Florida-specific size was found."
+    },
+    "appearance": "A stocky, grey to reddish-brown animal with a black mask across the eyes and a bushy tail marked with 4 to 10 black rings. It has five toes on each paw, and the front paws are very sensitive.",
+    "behaviour": [
+      "Nocturnal and seldom active in daytime (ADW).",
+      "Walks with a shuffling gait; can run at up to 24 km/h (ADW).",
+      "Climbs well and dens mostly in trees (ADW).",
+      "A strong but reluctant swimmer (ADW).",
+      "Uses its sensitive forepaws to pick up and pry open food (ADW).",
+      "Mostly solitary; the only regular group is a mother with her young (ADW).",
+      "Omnivorous: crayfish, insects, frogs, fish, eggs, fruit and nuts; in the Everglades it favours turtle eggs and small aquatic animals (ADW; NPS).",
+      "Raids alligator nests and takes hatchling alligators (FWC; NPS)."
+    ],
+    "seasonality": "Present all year. Mating February to June, peaking in March; one litter a year of 3-7 young (ADW, species in general). Alligator and turtle nests are available to raid in spring and summer.",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given). Listed as Common in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. Leave out of the midday scene. At dusk or night place one raccoon, or a mother with two to four half-grown young in single file, working along the water's edge and the base of the bank: shuffling walk with the back humped and head low, stopping to dabble both forepaws in shallow water and mud while looking away, then lifting something to the mouth. It may dig at a turtle nest in the bank. When alarmed it gallops to the nearest tree and climbs. Eye shine in a torch beam.",
+    "facts": [
+      {
+        "text": "Body length is 603-950 mm with a tail of 192-405 mm; mass is 1.8-10.4 kg, averaging 6 kg, and males are 10-30% heavier than females.",
+        "source": "https://animaldiversity.org/accounts/Procyon_lotor/"
+      },
+      {
+        "text": "It has a black mask across the eyes and a bushy tail with 4 to 10 black rings.",
+        "source": "https://animaldiversity.org/accounts/Procyon_lotor/"
+      },
+      {
+        "text": "It is nocturnal and seldom active in the daytime, walks with a shuffling gait, climbs well and is a strong but reluctant swimmer.",
+        "source": "https://animaldiversity.org/accounts/Procyon_lotor/"
+      },
+      {
+        "text": "It is mostly solitary, the only regular social group being a mother and her young, and it prefers tree dens.",
+        "source": "https://animaldiversity.org/accounts/Procyon_lotor/"
+      },
+      {
+        "text": "In the Everglades the raccoon is an omnivore that prefers turtle eggs and small aquatic animals; the park lists it as Common.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "About a third of alligator nests are destroyed by predators, mainly raccoons, or by flooding.",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/alligator/facts/"
+      },
+      {
+        "text": "Raccoons are among the predators of hatchling alligators.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "12 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/41663"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Procyon_lotor/",
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://myfwc.com/wildlifehabitats/wildlife/alligator/facts/",
+      "https://www.nps.gov/ever/learn/nature/alligator.htm",
+      "https://www.inaturalist.org/taxa/41663"
+    ],
+    "confidence_notes": "Sizes are species-wide; Animal Diversity Web's 'body length' may be total length. It does not describe foraging at the water's edge, so the dabbling loop in the animation notes is interpretation supported only by the park's note on turtle eggs and aquatic prey. No source places raccoons on the trail by name."
+  },
+  {
+    "slug": "mexican-free-tailed-bat",
+    "common_name": "Mexican Free-tailed Bat",
+    "scientific_name": "Tadarida brasiliensis",
+    "inat_taxon_id": 41301,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Brazilian free-tailed bat",
+        "language": "English (name used by the National Park Service and Florida's wildlife agency)",
+        "source": "https://www.nps.gov/ever/learn/nature/brazilianfreetailedbat.htm"
+      }
+    ],
+    "status_at_site": "Native and resident all year: the Park Service says Florida's free-tailed bats do not migrate or hibernate, and the state wildlife agency calls this Florida's most common bat. The park mammal list gives its status as unknown. 6 research-grade iNaturalist records within 4 km. Never seen by a daytime visitor: it leaves its roost shortly before sunset and feeds high in the air at night.",
+    "where_seen": [],
+    "habitat_zones": [
+      "air-high",
+      "air-low",
+      "buildings-and-structures"
+    ],
+    "habitat": "Roosts in buildings, attics and sheds, under bridges, in bat houses and occasionally in palms; feeds in open air above any habitat. Florida's caves are too humid for it.",
+    "elevation_or_depth_range": "Flies high; recorded above 3,300 m (species in general)",
+    "size": {
+      "length_cm": "body 7.9-9.8, plus a tail of 3.1-4.1",
+      "height_cm": null,
+      "wingspan_cm": "about 28-30 (11-12 in)",
+      "weight": "7-12 g",
+      "notes": "Females are usually a little heavier than males."
+    },
+    "appearance": "A small dark brown to grey bat with large ears, a short snout, a wrinkled upper lip and long, narrow, pointed wings. The tail sticks out well beyond the skin membrane between the hind legs, which is what 'free-tailed' means; Florida's other bats do not show this.",
+    "behaviour": [
+      "Leaves the roost shortly before sunset and hunts after dark (FWC; ADW).",
+      "Flight is fast, straight and high, on long narrow wings; it is the fastest bat recorded and flies up to thousands of metres above the ground (FWC; ADW).",
+      "Lives in colonies of hundreds to thousands (NPS).",
+      "Catches insects in flight: mainly moths and beetles, also flies, mosquitoes and wasps (FWC; NPS).",
+      "In Florida it does not migrate or hibernate, but goes torpid during winter cold spells (NPS).",
+      "Each female has a single pup, born in June or July; pups stay in the roost while mothers feed (FWC; NPS)."
+    ],
+    "seasonality": "Present all year. Breeding season March to July, with pups born in June or July (FWC). Less active in winter cold spells (NPS).",
+    "conservation_status": "IUCN Least Concern as listed by Animal Diversity Web, although its text also mentions 'near threatened'; not confirmed against the Red List.",
+    "animation_notes": "INTERPRETATION. Dusk and night sky only. In the last light after sunset show a few small dark shapes with narrow, swept-back wings crossing high over the marsh in fast, direct lines, much higher and straighter than a fluttering swallow or dragonfly, with quick shallow wingbeats and sudden short jinks after insects. If a roost is implied (the visitor centre roof or a bat house), a thin stream of bats leaving one after another for a few minutes at sunset. Wingspan about 30 cm, so at height they are specks. No daytime presence.",
+    "facts": [
+      {
+        "text": "It weighs about 7-12 g with a wingspan of roughly 12 inches; fur is dark brown to grey and the tail extends past the membrane between the hind legs.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/bats/brazillian-free-tailed-bat/"
+      },
+      {
+        "text": "It leaves roosts shortly before sunset, is the fastest known bat, and flies at high altitudes, sometimes up to 10,000 feet.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/bats/brazillian-free-tailed-bat/"
+      },
+      {
+        "text": "It roosts in attics, sheds, under bridges and in bat houses, occasionally in palm trees; pups are typically born in June or July, one per female.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/bats/brazillian-free-tailed-bat/"
+      },
+      {
+        "text": "It is Florida's most common bat and eats mostly moths and beetles, plus mosquitoes, wasps and other flying insects.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/mammals/bats/brazillian-free-tailed-bat/"
+      },
+      {
+        "text": "In Florida free-tailed bats live in colonies of hundreds to thousands, commonly roost in buildings and under bridges, do not migrate or hibernate, and go torpid in winter cold spells.",
+        "source": "https://www.nps.gov/ever/learn/nature/brazilianfreetailedbat.htm"
+      },
+      {
+        "text": "Body length is 79-98 mm, tail 31-41 mm and average wingspan 280 mm; the wings are long, narrow and pointed for rapid, direct flight.",
+        "source": "https://animaldiversity.org/accounts/Tadarida_brasiliensis/"
+      },
+      {
+        "text": "The park mammal list includes the Brazilian free-tailed bat with status unknown.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "6 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/41301"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/mammals/bats/brazillian-free-tailed-bat/",
+      "https://www.nps.gov/ever/learn/nature/brazilianfreetailedbat.htm",
+      "https://animaldiversity.org/accounts/Tadarida_brasiliensis/",
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://www.inaturalist.org/taxa/41301"
+    ],
+    "confidence_notes": "No source names a roost at Royal Palm or along the trail; the roost in the animation notes is hypothetical. FWC's speed figure (up to 99 mph) is a single reported record. IUCN status is uncertain from the page fetched. With only 6 local records, treat presence over the trail as likely but lightly evidenced."
+  },
+  {
+    "slug": "north-american-least-shrew",
+    "common_name": "North American Least Shrew",
+    "scientific_name": "Cryptotis parvus",
+    "inat_taxon_id": 46841,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Least shrew",
+        "language": "English (name used by the National Park Service)",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      }
+    ],
+    "status_at_site": "Native and resident; the Everglades National Park mammal list gives the least shrew as common and calls it the park's tiniest mammal. Only 3 research-grade iNaturalist records within 4 km. A visitor will almost never see one alive: it is tiny, lives under grass and litter, and is most active at night.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants"
+    ],
+    "habitat": "Open ground with tall grass or brush, soft soil near marshes, and in Florida also forest undergrowth.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "total length 7.0-9.2, including a tail of 1.2-2.6",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "3-6 g",
+      "notes": "The Park Service calls it the park's tiniest mammal."
+    },
+    "appearance": "A tiny, short-tailed shrew with dense, short fur, greyish brown in summer and dark to reddish brown in winter, ears hidden in the fur, and a tail that is darker above than below.",
+    "behaviour": [
+      "Active for about 11 hours a day, both day and night, but mostly at night (ADW).",
+      "Travels in tunnels and runways, often those made by other small mammals (ADW).",
+      "Unusually sociable for a shrew: several share one nest, with up to 31 recorded together (ADW).",
+      "Eats 60-100% of its own weight every day, mainly insect larvae, centipedes, spiders and snails (ADW).",
+      "Makes high-pitched chirps and clicks, some too high for people to hear (ADW).",
+      "Owls are its most frequent predator (ADW)."
+    ],
+    "seasonality": "Present all year. Breeds from February to November, with litters averaging five (ADW, species in general).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given).",
+    "animation_notes": "INTERPRETATION. Not worth animating as a visible animal in the trail scene: at 7-9 cm long including the tail it would be a mouse-sized flicker under grass. If used, a single very fast, low, nose-down scurry of 20-30 cm between two grass tussocks at dusk, with constant twitching of the snout, and nothing more. It could also appear as prey carried by an owl.",
+    "facts": [
+      {
+        "text": "Total length is 70-92 mm including a tail of 12-26 mm, and mass is 3-6 g.",
+        "source": "https://animaldiversity.org/accounts/Cryptotis_parva/"
+      },
+      {
+        "text": "Fur is dark to reddish brown in winter and greyish brown in summer; the tail is darker on top than underneath.",
+        "source": "https://animaldiversity.org/accounts/Cryptotis_parva/"
+      },
+      {
+        "text": "It is active about 11 hours a day, day and night, with activity peaking at night.",
+        "source": "https://animaldiversity.org/accounts/Cryptotis_parva/"
+      },
+      {
+        "text": "It is very social, with up to 31 shrews recorded in one nest, and eats 60-100% of its body weight daily.",
+        "source": "https://animaldiversity.org/accounts/Cryptotis_parva/"
+      },
+      {
+        "text": "Owls are its most common predator; lifespan in the wild is about one year.",
+        "source": "https://animaldiversity.org/accounts/Cryptotis_parva/"
+      },
+      {
+        "text": "The Everglades National Park mammal list gives the least shrew as common and calls it the park's tiniest mammal.",
+        "source": "https://www.nps.gov/ever/learn/nature/mammals.htm"
+      },
+      {
+        "text": "3 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/46841"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Cryptotis_parva/",
+      "https://www.nps.gov/ever/learn/nature/mammals.htm",
+      "https://www.inaturalist.org/taxa/46841"
+    ],
+    "confidence_notes": "Spelling of the scientific name varies: the task list and iNaturalist use Cryptotis parvus, while Animal Diversity Web uses Cryptotis parva. Only one species account was fetched, and it is species-wide. With 3 local records there is very little evidence for where or how often it occurs near the trail."
+  },
+  {
+    "slug": "american-alligator",
+    "common_name": "American Alligator",
+    "scientific_name": "Alligator mississippiensis",
+    "inat_taxon_id": 26159,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Native, resident all year and the signature animal of the trail: 3,153 research-grade iNaturalist records within 4 km, by far the most recorded vertebrate here. The National Park Service names alligators first among the wildlife of the Anhinga Trail and says sightings are most likely in the winter dry season (December to March), when falling water concentrates aquatic animals in the slough. The park's reptile list shows its status as Threatened, although it was removed from the endangered list in 1987.",
+    "where_seen": [
+      "In and beside the water that the paved first section of the trail follows from the Royal Palm visitor area (NPS; a travel guide describes a canal on one side of this section and a pond on the other)",
+      "Around the looping boardwalk and its two observation decks over the slough and pond (NPS; travel guide)",
+      "On the banks beside the path and, at times, on or right next to the path and boardwalk approach, where a winter visitor found them 'piled up' at one spot (travel guide, one visit)",
+      "Taylor Slough, the slow, deeper channel the trail crosses, where alligators 'drift silently through the water' (NPS Meet Everglades audio stop 3, Gator Point)",
+      "The muddy ground and grass below the observation deck at the end of the boardwalk, where a daytime visitor described dozens lying together, some on the grass with legs stretched out and some in the water with only snout and back ridges showing (student journalism feature, University of Connecticut, 2014)",
+      "Occasionally crossing the trail or lying on the warm pavement (same feature)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "water-edge",
+      "mudflat-or-beach",
+      "underwater",
+      "grass-and-low-plants",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: mainly freshwater swamps and marshes, also rivers, lakes and small water bodies; tolerates brackish water briefly. At this site: the clear freshwater of Taylor Slough, its pond and the sawgrass marsh around it, with the banks beside the paved path used for basking.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "average adult female about 260, average adult male about 340 (species-wide); females rarely over 300; both sexes smaller in South Florida",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "species-wide range about 91-360 kg (Animal Diversity Web); typical mature females up to about 91 kg, exceptional males near 450 kg",
+      "notes": "Tail is about half of total length (ADW). Hatchlings are about 20-23 cm long (ADW). The Park Service says males occasionally reach 13-15 ft (about 4-4.6 m) and females about 10 ft (3 m) at most, and that both sexes are smaller in South Florida, without giving a South Florida figure. Florida records: longest 14 ft 3.5 in (about 4.36 m), heaviest 1,043 lb (about 473 kg) (FWC). No sourced body height or measured size for Anhinga Trail animals was found."
+    },
+    "appearance": "A long, low, heavily armoured reptile with bony plates along the back, a broad rounded snout, four short legs and a thick, flattened muscular tail. Adults are olive, brown, grey or nearly black above with a creamy underside; the upper jaw is wider than the lower and overlaps it. Juveniles are black with bright yellow cross-bands that fade as they mature. The nostrils face upwards at the snout tip and the eyes stay above the surface when it swims, so a floating animal can show little more than those. Males grow much larger than females.",
+    "behaviour": [
+      "Basking: alligators are ectothermic and warm themselves in the sun, mainly on shore; ADW describes basking in the early morning, lasting longer into the day in early spring and through the whole day in winter. On the Anhinga Trail in winter they come out to bask as the sun gets higher (NPS).",
+      "Time of day at this site: in summer they are easiest to spot in the early morning; the trail is open 24 hours and the Park Service also recommends evening and night for alligator viewing (NPS).",
+      "Walking: on land they either sprawl with the belly on the ground (the 'low walk' or belly crawl) or lift the belly clear and walk on all four legs (the 'high walk'); ADW describes the high walk as very slow, with the tail dragging (Wikipedia; ADW).",
+      "The high walk is the commonest way crocodilians move on land: a slow walking trot in a half-upright posture, diagonal legs landing as pairs, at least two feet always on the ground and the tail dragged behind; small alligators in a laboratory study walked at about 0.1-0.2 m per second (Journal of Experimental Biology).",
+      "Swimming: propelled by side-to-side sweeps of the tail and pelvic region, with webbed hind feet; the eyes stay above the surface while it swims and the upward-facing nostrils let it breathe with the rest of the body under water (Wikipedia; ADW; Smithsonian National Zoo).",
+      "At the site they 'drift silently through the water' of Taylor Slough (NPS).",
+      "Gathering at this site: a daytime account describes dozens lying on the mud and grass below the observation deck at the end of the boardwalk, many with eyes closed, legs stretched out, and others submerged with only the snout and the ridges of the back showing (student journalism feature).",
+      "They sometimes cross the trail or sun themselves on the warm pavement (student journalism feature).",
+      "At night a torch beam picks out their glowing eyes on the water; a ranger noted that cool, overcast nights usually produce few sightings (student journalism feature).",
+      "Disturbed basking animals retreat into the water; where there is no shoreline they may climb onto low tree limbs to bask (Wikipedia, species in general).",
+      "Bellowing: both sexes give deep roars, all year but mostly in the breeding season; males add infrasound that makes the water over the back 'sprinkle' (the 'water dance'). Males also slap the water with the head (Wikipedia; ADW).",
+      "Bellowing at this site: a nature-sound recordist taped a chorus on the Anhinga Trail at 3 a.m. on 19 May 2019. The male arches his body with head and tail raised, keeps his mouth closed, and the water over his submerged middle splashes and dances as he roars; one starts, others join almost at once, the chorus lasts several minutes and then stops suddenly. One male bellowed from directly under the boardwalk (recordist's own website).",
+      "Courtship starts in early April and mating follows in May or June; on spring nights alligators gather in numbers for group courtship (FWC; Wikipedia).",
+      "Feeding: fish and other aquatic prey are taken at any hour; hunting on land happens mostly on warm nights. Adults eat fish, turtles, snakes, birds and small mammals, juveniles mostly insects, small fish and frogs. Feeding stops when water falls below about 68-73 F (20-23 C) (Wikipedia; NPS).",
+      "Most active between 82 and 92 F (28-33 C); dormant below about 55 F (13 C) (FWC, Florida in general).",
+      "Dry season: as the marsh dries, alligators move to deeper sloughs such as Taylor Slough and dig or keep open 'alligator holes' that hold water and attract fish, turtles, birds and mammals (NPS).",
+      "Social habits: ADW describes alligators as living in groups, with hatchlings more social than adults and males territorial with larger home ranges than females; hatchlings stay together in 'pods' near the mother for one to three years (ADW; Smithsonian; NPS).",
+      "Nesting: the female builds a mound nest about 3.5 ft (1 m) high and twice as wide, lays in late June or early July, and the young hatch from mid-August to early September; she opens the nest when they call and carries 8-10 at a time to the water (NPS; FWC)."
+    ],
+    "seasonality": "Present all year. Easiest to see December to March (cool dry season), when low water concentrates them in the slough and they bask in the open; in the summer wet season they spread out over the flooded marsh and are best looked for early in the morning (NPS). Courtship from early April, mating May-June, eggs late June to early July, hatching mid-August to early September (FWC, Florida in general).",
+    "conservation_status": "IUCN Least Concern (assessment dated 2019, as cited by Wikipedia). US federal: listed as endangered in 1967, removed from the endangered list in 1987; shown as Threatened on the Everglades National Park reptile list.",
+    "animation_notes": "INTERPRETATION. This is the animal the scene is built around. Dry-season daytime (the best-documented view): place most animals motionless on the grassy and muddy bank between the paved path and the water, and on the bank near the start of the boardwalk, lying flat on the belly, often several side by side or touching, some with the tail tip in the water. A basking loop is almost still: slow breathing in the flanks, an eye blink, an occasional slow lift and turn of the head, rarely a mouth held open. Put a few more in the water: only the nostril bump, the eye ridges and sometimes a line of back plates showing, either hanging still or gliding slowly with a lazy S-sweep of the tail and no leg movement, leaving a thin V wake. For a walking loop use the high walk: belly and most of the tail base off the ground, legs under the body, slow deliberate diagonal steps, tail tip dragging; for short moves down the bank into the water use the belly crawl or slide. Scale: adults at this site should read as about 2 to 3 m long, with a few yearlings of well under 1 m (black with yellow bands) at the water's edge in the vegetation. Numbers: the only figure found is a journalist's 'dozens' below the observation deck at the end of the boardwalk, so a dry-season view can show 20 to 40 there in a loose pile plus a scattering along the path, while a summer view should show only one or two, mostly in the water. The exact numbers are a guess within that description. Bellowing belongs to the spring breeding season (courtship from early April; a chorus was recorded on this trail in mid-May at 3 a.m.) and is best staged at night, dusk or first light: the male floats, arches so that head and tail tip rise clear of the water, keeps the mouth shut, and the water over his back dances in fine droplets with each roar; neighbours answer within seconds for a few minutes, then silence. After dark, eyes show as reflective points low on the water.",
+    "facts": [
+      {
+        "text": "Adult males occasionally reach 13 to 15 feet and females about 10 feet at most; both sexes are smaller in South Florida.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Species-wide, adult females average about 2.6 m and adult males about 3.4 m; exceptionally large males can weigh close to 454 kg.",
+        "source": "https://nationalzoo.si.edu/animals/american-alligator"
+      },
+      {
+        "text": "Animal Diversity Web gives a species-wide mass range of 91-360 kg, a tail about half of total length and hatchlings of about 20-23 cm.",
+        "source": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
+      },
+      {
+        "text": "Florida records are 14 ft 3.5 in for length and 1,043 lb for weight; females rarely exceed 10 ft.",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/alligator/facts/"
+      },
+      {
+        "text": "Adults are olive, brown, grey or nearly black with a creamy underside; juveniles are black with bright yellow cross-bands that fade with age.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Upward-facing nostrils at the tip of the snout let an alligator breathe while the rest of its body is under water.",
+        "source": "https://nationalzoo.si.edu/animals/american-alligator"
+      },
+      {
+        "text": "The eyes stay above the water surface while the animal swims.",
+        "source": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
+      },
+      {
+        "text": "On land alligators either sprawl (the 'low walk') or walk with the belly lifted off the ground (the 'high walk'); in water they swim by moving the tail and pelvic region from side to side, and the hind feet are webbed.",
+        "source": "https://en.wikipedia.org/wiki/American_alligator"
+      },
+      {
+        "text": "The high walk is a slow, low-energy walk on all four legs with the tail dragging.",
+        "source": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
+      },
+      {
+        "text": "Alligators bask mainly on shore, may climb onto tree limbs where there is no shoreline, and drop back into the water when disturbed.",
+        "source": "https://en.wikipedia.org/wiki/American_alligator"
+      },
+      {
+        "text": "Basking takes place in the early morning, lasts longer into the day in early spring, and goes on through the whole day in winter.",
+        "source": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
+      },
+      {
+        "text": "On the Anhinga Trail in winter, alligators emerge to bask as the sun gets higher; in summer they are easier to spot in the early morning, and evening and night are also suggested for alligator viewing.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Wildlife on the Anhinga Trail is most abundant from December to March, when lower dry-season water concentrates aquatic animals in the slough.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "The trail is a paved path that follows the water to a looping boardwalk, 0.8 miles (1,200 m) round trip, through sawgrass marsh and freshwater slough.",
+        "source": "https://www.nps.gov/places/anhinga-trail.htm"
+      },
+      {
+        "text": "In the dry season some alligators move towards deeper sloughs such as Taylor Slough, where they drift silently through the water and dig alligator holes that keep water after the surrounding land dries.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm"
+      },
+      {
+        "text": "Alligator holes dug in the winter dry season hold water through the dry season, except in severe drought, and shelter other wildlife.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Both males and females bellow with deep roars, year-round and especially in the breeding season; bellowing males produce infrasound that makes the water over the back 'sprinkle', known as the water dance.",
+        "source": "https://en.wikipedia.org/wiki/American_alligator"
+      },
+      {
+        "text": "Males slap the water with their heads as a long-distance signal in the mating season.",
+        "source": "https://animaldiversity.org/accounts/Alligator_mississippiensis/"
+      },
+      {
+        "text": "A chorus of bellowing alligators was recorded on the Anhinga Trail at 3 a.m. on 19 May 2019: the male arches his body with head and tail raised and mouth closed, the water above his submerged mid-section splashes and dances, other males join almost instantly, and the chorus lasts several minutes; one male roared from directly under the boardwalk (nature-sound recordist Lang Elliott's website).",
+        "source": "https://musicofnature.com/?p=63112"
+      },
+      {
+        "text": "The high walk is described as the most common way living crocodilians move on land: a walking trot in a semi-erect posture with diagonal limbs landing in pairs, at least two feet always on the ground and the tail dragged behind; juvenile alligators (41-49 cm snout to vent) walked at 0.10-0.20 m/s, and the tail made up about 28% of body mass.",
+        "source": "https://cob.silverchair.com/jeb/article/207/3/553/15304/The-tale-of-the-tail-limb-function-and-locomotor"
+      },
+      {
+        "text": "In Florida courtship begins in early April, mating takes place in May or June, 32 to 46 eggs are laid in late June or early July, and hatching runs from mid-August to early September.",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/alligator/facts/"
+      },
+      {
+        "text": "Alligators are most active between 82 and 92 F (28-33 C), stop feeding below about 70 F (21 C) and become dormant below 55 F (13 C).",
+        "source": "https://myfwc.com/wildlifehabitats/wildlife/alligator/facts/"
+      },
+      {
+        "text": "Nests are mounds about 3.5 feet high and twice as wide; the female opens the nest when the hatchlings call and carries 8 to 10 at a time to the water, and the young stay with her for up to a year, sometimes two or three.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Fish and other aquatic prey are eaten at any time of day or night, while hunting on land, up to about 50 m from water, usually happens on warm nights.",
+        "source": "https://en.wikipedia.org/wiki/American_alligator"
+      },
+      {
+        "text": "Newly hatched young live in small groups called pods.",
+        "source": "https://nationalzoo.si.edu/animals/american-alligator"
+      },
+      {
+        "text": "The alligator is a keystone species in Everglades National Park, and Florida red-bellied turtles lay their eggs in active and abandoned alligator nests.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Feeding or provoking alligators is illegal; most attacks on people are linked to illegal feeding.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "A winter (February) visitor found alligators along the paved path and at the boardwalk, 'piled up' at one spot, and more numerous than anywhere else visited in the Everglades; no count was given (travel guide, one person's visit).",
+        "source": "https://npplan.com/parks-by-state/florida-national-parks/everglades-national-park-park-at-a-glance/everglades-national-park-hiking/everglades-national-park-anhinga-trail/"
+      },
+      {
+        "text": "By day, dozens of alligators lay on the muddy ground below the observation deck at the end of the boardwalk, some on the grass with legs extended, many with eyes closed, and others submerged with only snouts and back spines visible (student journalism feature, University of Connecticut Everglades project).",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "Alligators sometimes cross the Anhinga Trail or sun on the warm pavement; on a night walk a torch caught one large alligator's glowing eyes, and a ranger said cool, overcast nights usually produce few sightings (student journalism feature).",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "The Anhinga Trail crosses part of Taylor Slough, where water remains in the deeper parts even in the dry season, so the slough is busiest with animals when other habitats dry up.",
+        "source": "https://www.nps.gov/ever/learn/kidsyouth/freshwater-slough.htm"
+      },
+      {
+        "text": "Everglades alligators are dark grey to black, not green; the dark skin helps with camouflage and with absorbing heat from the sun, and young can reach about one foot in their first year.",
+        "source": "https://www.nps.gov/ever/learn/kidsyouth/reptiles-of-the-everglades.htm"
+      },
+      {
+        "text": "Courtship starts in April with mating following in May; males bellow, a low-pitched growl, to signal females and to establish dominance, and larger males push smaller alligators out of an area (Florida public radio report quoting a state alligator biologist, April 2025).",
+        "source": "https://www.wusf.org/environment/2025-04-13/love-is-in-the-lair-florida-alligators-are-pairing-up-for-courtship"
+      },
+      {
+        "text": "In 2003 visitors on the Anhinga Trail watched an alligator and a Burmese python struggle for about 24 hours before the snake escaped (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Anhinga_Trail"
+      },
+      {
+        "text": "A USGS-led study of ten years of night counts found alligator numbers fell after dry years, when crowding in the remaining water can lead to deaths from competition or cannibalism.",
+        "source": "https://www.usgs.gov/news/everglades-alligator-numbers-drop-after-dry-years"
+      },
+      {
+        "text": "Listed as endangered in 1967 and removed from the list in 1987.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "The Everglades National Park reptile list gives the American alligator's status as Threatened.",
+        "source": "https://www.nps.gov/ever/learn/nature/reptiles.htm"
+      },
+      {
+        "text": "3,153 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/26159"
+      }
+    ],
+    "sources": [
+      "https://www.nps.gov/ever/learn/nature/alligator.htm",
+      "https://nationalzoo.si.edu/animals/american-alligator",
+      "https://animaldiversity.org/accounts/Alligator_mississippiensis/",
+      "https://myfwc.com/wildlifehabitats/wildlife/alligator/facts/",
+      "https://en.wikipedia.org/wiki/American_alligator",
+      "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+      "https://www.nps.gov/places/anhinga-trail.htm",
+      "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm",
+      "https://musicofnature.com/?p=63112",
+      "https://cob.silverchair.com/jeb/article/207/3/553/15304/The-tale-of-the-tail-limb-function-and-locomotor",
+      "https://npplan.com/parks-by-state/florida-national-parks/everglades-national-park-park-at-a-glance/everglades-national-park-hiking/everglades-national-park-anhinga-trail/",
+      "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day",
+      "https://www.nps.gov/ever/learn/kidsyouth/freshwater-slough.htm",
+      "https://www.nps.gov/ever/learn/kidsyouth/reptiles-of-the-everglades.htm",
+      "https://www.wusf.org/environment/2025-04-13/love-is-in-the-lair-florida-alligators-are-pairing-up-for-courtship",
+      "https://en.wikipedia.org/wiki/Anhinga_Trail",
+      "https://www.usgs.gov/news/everglades-alligator-numbers-drop-after-dry-years",
+      "https://www.nps.gov/ever/learn/nature/reptiles.htm",
+      "https://www.inaturalist.org/taxa/26159"
+    ],
+    "confidence_notes": "NUMBERS GATHERING IN THE DRY SEASON: no survey count for the Anhinga Trail was found. The Park Service pages say only that low water concentrates wildlife in the slough. The best evidence is a student journalism feature (University of Connecticut, 2014) describing 'dozens' below the observation deck at the end of the boardwalk, and a travel guide describing them 'piled up' in February. Any exact number used in the scene is an interpretation. The feature does not state the month of its daytime visit. Sizes are species-wide; the Park Service says South Florida animals are smaller but gives no local figure. Sources disagree slightly on timing: ADW says eggs are laid in early June and calls the species diurnal, FWC (Florida) says late June to early July, and the Park Service recommends night viewing; Wikipedia says aquatic feeding happens day and night. Incubation is given as 58-63 days (NPS), 63-68 days (FWC) and about 65 days (Wikipedia). Wikipedia's male length range (3.4-4.8 m) is higher than other sources and was not used. 'Belly crawl' is the common name for the sprawling low walk; the sources fetched use 'sprawl' and 'low walk', and none describes it in detail. The bellowing posture and the on-site chorus come from a recordist's personal website, not an institutional source. High-walk speeds are from small laboratory animals, not adults. The floating posture (only eyes and nostrils showing) is assembled from ADW (eyes above water) and the Smithsonian (nostrils on top of the snout). No local-language names were sourced. Wikipedia is used for locomotion, bellowing and IUCN status. A University of Florida extension page on alligators (https://ask.ifas.ufl.edu/publication/UW230) could not be fetched (blocked by the fetch tool), so adult land speed and the time of day of bellowing in general remain unsourced."
+  },
+  {
+    "slug": "florida-red-bellied-cooter",
+    "common_name": "Florida Red-bellied Cooter",
+    "scientific_name": "Pseudemys nelsoni",
+    "inat_taxon_id": 39824,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Florida redbelly turtle",
+        "language": "English (name used by the National Park Service)",
+        "source": "https://www.nps.gov/ever/learn/nature/reptiles.htm"
+      }
+    ],
+    "status_at_site": "Native and resident; listed as Common on the Everglades National Park reptile list. With 968 research-grade iNaturalist records within 4 km it is the most recorded turtle at the site and the second most recorded reptile after the alligator. The Park Service names turtles among the animals seen from the Anhinga Trail without naming species, so the claim that this is the turtle visitors most often see rests on the iNaturalist count.",
+    "where_seen": [
+      "In and beside the slough along the paved path and around the boardwalk, where the Park Service lists turtles among the wildlife seen (species from iNaturalist records)",
+      "On the embankment beside the water, dropping into the water when approached (student journalism feature naming Florida redbelly turtles on this trail)"
+    ],
+    "habitat_zones": [
+      "water-edge",
+      "open-water",
+      "underwater",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Species in general: freshwater lakes, ponds and slow rivers with dense water plants, also brackish water; ADW gives an average water depth of 0.6 m. At this site: the vegetated freshwater of Taylor Slough and its pond.",
+    "elevation_or_depth_range": "Average water depth about 0.6 m (species in general, Animal Diversity Web)",
+    "size": {
+      "length_cm": "shell (carapace) about 25 in males and 30.5 in females; overall range about 20-37.5",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males about 1.8 kg, females about 4 kg",
+      "notes": "Females are larger than males. Hatchlings have a shell 2.8-3.8 cm long and weigh 10-14.5 g."
+    },
+    "appearance": "A fairly large pond turtle with a dark brown shell edged in yellow and marked with red on the side plates (a red Y-shaped or swiped mark on the first three). The head and neck carry yellow stripes and the legs are black with yellow striping. The under-shell is tinged red, most strongly in young animals, and the upper beak has two cusps.",
+    "behaviour": [
+      "Active by day and all year round: it spends much of the day basking on logs and rests in the evening (ADW; Wikipedia).",
+      "On this trail redbelly turtles sun on the embankment and plop into the water when people come close (student journalism feature).",
+      "Sociable: basks in groups, including alongside other cooter species (ADW).",
+      "Stays near its basking sites, with a home range radius of about 40-125 m, and does not defend a territory (ADW).",
+      "Built for swimming (ADW classes it as a specialised swimmer).",
+      "Adults are plant eaters, feeding mainly on water plants such as Vallisneria, Elodea, duckweed and arrowhead, plus algae; juveniles start on small insects (ADW).",
+      "Lays its eggs in American alligator nests, both active and abandoned, as well as in soil away from the water's edge (NPS; ADW)."
+    ],
+    "seasonality": "Present all year. Breeding season April to July, with 3-6 clutches of 7-26 eggs a year (ADW, species in general). The Park Service says December to March is the time to look for nesting turtles along the Anhinga Trail, without naming species.",
+    "conservation_status": "IUCN Least Concern (assessment dated 2011, as cited by Wikipedia). Listed as Common in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. The standard basking turtle of the scene. Place groups of 2 to 6 on half-sunk logs, on mats of floating plants and on the low bank at the water's edge, shells dry and matt, necks stretched up, hind legs sometimes spread out behind. A basking loop is nearly still: a slow head turn, a blink, one leg shifting. When something passes close they slide or drop into the water one after another with a small splash. In the water show a dark oval 25-30 cm long swimming slowly just under the surface with alternating strokes of the webbed feet, the head coming up as a small striped periscope for a breath, or grazing head-down on plants. Daytime only; none basking at night. They can share a log or bank with alligators at a little distance.",
+    "facts": [
+      {
+        "text": "The shell is about 25 cm long in males and 30.5 cm in females, within a range of 25-35 cm.",
+        "source": "https://animaldiversity.org/accounts/Pseudemys_nelsoni"
+      },
+      {
+        "text": "The shell is dark brown with yellow edges and a red Y-shaped or swiped mark on the first three side plates; the head and neck carry yellow stripes.",
+        "source": "https://animaldiversity.org/accounts/Pseudemys_nelsoni"
+      },
+      {
+        "text": "It is active by day, basks on logs, is social and basks in groups, sometimes together with other cooter species.",
+        "source": "https://animaldiversity.org/accounts/Pseudemys_nelsoni"
+      },
+      {
+        "text": "Home range is a radius of about 40-125 m around basking sites, and territories are not defended.",
+        "source": "https://animaldiversity.org/accounts/Pseudemys_nelsoni"
+      },
+      {
+        "text": "Adults eat mainly aquatic plants and algae; juveniles eat mostly small insects and switch to plants as they grow.",
+        "source": "https://animaldiversity.org/accounts/Pseudemys_nelsoni"
+      },
+      {
+        "text": "Breeding runs from April to July, with clutches of 7-26 eggs and 3-6 clutches a year.",
+        "source": "https://animaldiversity.org/accounts/Pseudemys_nelsoni"
+      },
+      {
+        "text": "Florida red-bellied turtles incubate their eggs in active and abandoned alligator nests.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Mature shells measure 20.3-37.5 cm; females average 30.5 cm and about 4 kg, males about 25 cm and 1.8 kg; the plastron is red-tinged and the upper beak has two cusps (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_red-bellied_cooter"
+      },
+      {
+        "text": "It is active all year and spends much of the day basking on logs; IUCN status is Least Concern, assessed 2011 (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_red-bellied_cooter"
+      },
+      {
+        "text": "The Everglades National Park reptile list gives the Florida redbelly turtle as Common.",
+        "source": "https://www.nps.gov/ever/learn/nature/reptiles.htm"
+      },
+      {
+        "text": "Turtles are among the wildlife the Park Service lists for the Anhinga Trail, and December to March is given as the time to look for nesting turtles.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "On the Anhinga Trail, Florida redbelly turtles were seen plopping into the water and a few turtles sunning on the embankment (student journalism feature, University of Connecticut, 2014).",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "968 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/39824"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Pseudemys_nelsoni",
+      "https://www.nps.gov/ever/learn/nature/alligator.htm",
+      "https://en.wikipedia.org/wiki/Florida_red-bellied_cooter",
+      "https://www.nps.gov/ever/learn/nature/reptiles.htm",
+      "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+      "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day",
+      "https://www.inaturalist.org/taxa/39824"
+    ],
+    "confidence_notes": "Size and behaviour come from Animal Diversity Web and Wikipedia, which agree on shell length. ADW describes the under-shell as black with red seen mainly in juveniles, while Wikipedia calls it red-tinged: check the belly colour against photos before modelling the underside. It mentions basking on logs only; a journalism feature on this trail adds turtles sunning on the embankment; floating vegetation in the animation notes is interpretation. No Park Service page names this species at the Anhinga Trail."
+  },
+  {
+    "slug": "brown-anole",
+    "common_name": "Brown Anole",
+    "scientific_name": "Anolis sagrei",
+    "inat_taxon_id": 116461,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Introduced. The Everglades National Park reptile list marks it as invasive and says it is disrupting native ecosystems. 887 research-grade iNaturalist records within 4 km make it the most recorded lizard at the site, more than four times the native green anole (211). Resident all year. Its abundance at the trail itself rests on the iNaturalist count.",
+    "where_seen": [],
+    "habitat_zones": [
+      "boardwalk-and-trail-edge",
+      "ground-and-leaf-litter",
+      "tree-trunks-and-branches",
+      "shrubs-and-understorey",
+      "buildings-and-structures"
+    ],
+    "habitat": "A 'trunk-ground' lizard: perches low on tree trunks, fences, buildings and rocks; the Park Service says brown anoles are generally found on the ground or in low vegetation, while green anoles live in the trees.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "total length with tail: males about 17.8-20.3, females 7.6-15 (Wikipedia); snout to vent about 5.4 (male) and 4.3 (female) (ADW)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males 6-8 g; females 3-4 g",
+      "notes": "Hatchlings are 1.5-1.8 cm snout to vent. Some males exceed 22.9 cm in total length."
+    },
+    "appearance": "A small brown lizard. Males vary from light grey to almost black, plain or with dark patches over a pale network of lines, and flash an orange-red throat fan (dewlap; Wikipedia describes it as typically red or yellow). Females almost always have a pale stripe down the middle of the back with a dark triangular pattern, and a much smaller dewlap. A regrown tail is duller grey and often shorter.",
+    "behaviour": [
+      "Active by day, spending most of it basking in the sun and foraging; it basks when warm and shelters when cold (ADW; Wikipedia).",
+      "Lives mostly on the ground and low perches and avoids the treetops; where the two occur together it has pushed the green anole up into the trees (Wikipedia).",
+      "Perches low on trunks, fences, walls and rocks, and runs and jumps well on long toes; it sprints away from predators (ADW).",
+      "Males display with head-bobs and 'push-ups' combined with extending the orange-red dewlap, to attract females and warn off other males (ADW).",
+      "Territorial in the breeding season (ADW).",
+      "Drops most of its tail when seized; the shed tail twitches to distract the predator (ADW).",
+      "Eats insects, spiders and other small invertebrates, and also hatchling green anoles (ADW)."
+    ],
+    "seasonality": "Present all year. Breeds from about March or April to August or September, laying one or two eggs every week or two (ADW, species in general).",
+    "conservation_status": "IUCN Least Concern (assessment dated 2020, as cited by Wikipedia). Invasive, non-native species in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. The lizard a walker actually notices on the Anhinga Trail by day. Place singles every few metres along the edges of the paved path, on the boardwalk decking and lower rails, on the bases of trunks within about a metre of the ground, and on signs and posts. Typical pose: clinging head-down on a vertical surface or sitting alert on the path edge with the head raised. Loop: stillness, a quick burst of head-bobs and two or three push-ups, the orange-red dewlap flicked out and in (males), then a short dash of half a metre and a freeze. When a person comes within a couple of metres it darts off the path into the vegetation or round the back of the post. Body about 5 cm plus a longer tail, so keep it small. Daylight and warm conditions only; none at night.",
+    "facts": [
+      {
+        "text": "Males measure about 54 mm snout to vent and weigh 6-8 g; females about 43 mm and 3-4 g.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "Males range from light grey to nearly black; females almost always have a white stripe down the back with a dark triangular pattern; the male dewlap is orange-red.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "It is a 'trunk-ground' species that often perches low on trees, fences, buildings or rocks.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "It is active by day and spends most of the day foraging and basking in the sun.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "Males use head-bobbing and push-up displays with the dewlap extended to attract females or deter other males.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "It drops most of its tail when pursued, and the regrown tail is usually duller grey and often smaller.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "Native to Cuba, the Bahamas and other Caribbean islands and introduced to southern Florida.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "Its diet includes hatchling green anoles as well as insects and spiders.",
+        "source": "https://animaldiversity.org/accounts/Norops_sagrei"
+      },
+      {
+        "text": "The Everglades National Park reptile list marks the brown anole as invasive and says it is disrupting native ecosystems.",
+        "source": "https://www.nps.gov/ever/learn/nature/reptiles.htm"
+      },
+      {
+        "text": "The brown anole was introduced from the Caribbean and is generally found on the ground or in low vegetation, while the native green anole generally lives in trees.",
+        "source": "https://www.nps.gov/ever/learn/nature/greenanole.htm"
+      },
+      {
+        "text": "Total length including the tail is about 17.8-20.3 cm in males and 7.6-15 cm in females (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Brown_anole"
+      },
+      {
+        "text": "It lives mostly on the ground, is less arboreal than the green anole, and where they share habitat the green anole has generally been pushed into the treetops (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Brown_anole"
+      },
+      {
+        "text": "887 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/116461"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Norops_sagrei",
+      "https://www.nps.gov/ever/learn/nature/reptiles.htm",
+      "https://www.nps.gov/ever/learn/nature/greenanole.htm",
+      "https://en.wikipedia.org/wiki/Brown_anole",
+      "https://www.inaturalist.org/taxa/116461"
+    ],
+    "confidence_notes": "No source fetched gives perch height in numbers or a clear date of first arrival in Florida (Animal Diversity Web says only 'about 50 to 60 years ago'; Wikipedia mentions a release in 1941 and introduction in the early 1970s). ADW lists the species under the older name Norops sagrei and shows its IUCN status as Not Evaluated; the Least Concern status is from Wikipedia. Dewlap colour is orange-red in ADW and red or yellow in Wikipedia. No Park Service page places the species at the Anhinga Trail by name; local abundance is from iNaturalist."
+  },
+  {
+    "slug": "florida-softshell-turtle",
+    "common_name": "Florida Softshell Turtle",
+    "scientific_name": "Apalone ferox",
+    "inat_taxon_id": 39566,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Native and resident; listed as Common on the Everglades National Park reptile list. 524 research-grade iNaturalist records within 4 km, the second most recorded turtle at the site. No Park Service page names it at the Anhinga Trail; a journalism feature describes one crossing the grass beside the trail, and otherwise its status there rests on the iNaturalist count.",
+    "where_seen": [
+      "Crossing the grass beside the trail (one female, student journalism feature on this trail)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater",
+      "water-edge",
+      "mudflat-or-beach",
+      "grass-and-low-plants"
+    ],
+    "habitat": "Species in general: still or slow fresh water (ponds, lakes, swamps, marshes, ditches), usually over mud or sand. At this site: the slough and pond beside the trail.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "shell (carapace): males average about 35, nesting females about 40 (Wikipedia); ranges females 28-63 with a record of 73.6, males 15-33 (ADW)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males average about 2.7 kg, nesting females about 6.7 kg; record 43.6 kg",
+      "notes": "Adult females are often 3 to 5 times heavier than males. Hatchlings have a shell about 2.9-4.4 cm long and weigh about 10 g."
+    },
+    "appearance": "A flattened, pancake-like turtle with a leathery, bumpy, oblong shell that has no hard plates, dark brown to olive green above and white to grey below, with a long neck, a long snorkel-like snout and large fully webbed feet. Females have a short tail; males a long, thick one. Juveniles are olive to tan with dark spots, a yellow rim to the shell and yellow or orange stripes on the head and neck.",
+    "behaviour": [
+      "Almost entirely aquatic, leaving the water only to bask or lay eggs, but quick both in the water and on land (ADW; Wikipedia).",
+      "On this trail a female was seen crossing the grass; approached, she backed away and kicked out her hind legs (student journalism feature).",
+      "Some females lay their eggs in American alligator nests (Wikipedia).",
+      "Basks on logs, muddy banks and floating vegetation (ADW).",
+      "Spends much of its time buried in sand or soft mud on the bottom, from where it ambushes fish (ADW).",
+      "Active by day; females also nest in daytime (ADW).",
+      "Solitary (ADW).",
+      "Mostly a meat eater and scavenger: snails, insects, crustaceans, fish, frogs, small turtles and snakes (ADW).",
+      "Snaps and scratches fiercely if handled (ADW)."
+    ],
+    "seasonality": "Present all year. Nesting runs from mid-March to July in central and southern Florida (ADW) or early April to early August (Wikipedia), with several clutches a season of roughly 9-24 eggs each.",
+    "conservation_status": "IUCN Least Concern (assessment dated 2025, as cited by Wikipedia). Listed as Common in Everglades National Park.",
+    "animation_notes": "INTERPRETATION. Place one at a time, not in groups. Three useful states: (1) a big female, shell 40-60 cm, hauled out alone on a muddy bank or lying across floating plants, flat and glistening, long neck partly out; (2) in open water, a wide flat olive oval just under the surface with only the snout tip and eyes breaking it, the long neck stretching up like a snorkel between dives; (3) on the bottom in clear shallow water, half buried in silt with just the head showing. Movement is fast and smooth compared with the cooters: strong simultaneous paddling strokes and a quick dive when approached. On land it moves in a surprisingly fast scramble. Daytime.",
+    "facts": [
+      {
+        "text": "Females have a shell 28-63 cm long (record 73.6 cm) and males 15-33 cm; the largest animals weigh up to 43.6 kg.",
+        "source": "https://animaldiversity.org/accounts/Apalone_ferox"
+      },
+      {
+        "text": "The shell is leathery, bumpy and oblong without plates, dark brown to olive green above and grey to white below, and the snout is tubular and pig-like.",
+        "source": "https://animaldiversity.org/accounts/Apalone_ferox"
+      },
+      {
+        "text": "All four feet are webbed; males have long thick tails and females short ones.",
+        "source": "https://animaldiversity.org/accounts/Apalone_ferox"
+      },
+      {
+        "text": "It is almost entirely aquatic but moves fast in water and on land, basks on logs, muddy banks or floating vegetation, and spends much of its time buried in sand or soft mud.",
+        "source": "https://animaldiversity.org/accounts/Apalone_ferox"
+      },
+      {
+        "text": "It is active by day and solitary, and ambushes fish from the sand.",
+        "source": "https://animaldiversity.org/accounts/Apalone_ferox"
+      },
+      {
+        "text": "In central and southern Florida nesting runs from mid-March to July, with 9-24 eggs per clutch.",
+        "source": "https://animaldiversity.org/accounts/Apalone_ferox"
+      },
+      {
+        "text": "It has a flattened, pancake-like body, a long neck and a long snorkel-like nose; males average about 35 cm and 2.68 kg, nesting females about 40.1 cm and 6.65 kg (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_softshell_turtle"
+      },
+      {
+        "text": "It leaves the water only to bask or lay eggs; nesting runs from early April to early August, and some females lay in alligator nests; IUCN status is Least Concern, assessed 2025 (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_softshell_turtle"
+      },
+      {
+        "text": "The Everglades National Park reptile list gives the Florida softshell as Common.",
+        "source": "https://www.nps.gov/ever/learn/nature/reptiles.htm"
+      },
+      {
+        "text": "On the Anhinga Trail a Florida softshell turtle was seen crossing the grass; when approached she backed away and kicked out her hind legs (student journalism feature, University of Connecticut, 2014).",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "524 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/39566"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Apalone_ferox",
+      "https://en.wikipedia.org/wiki/Florida_softshell_turtle",
+      "https://www.nps.gov/ever/learn/nature/reptiles.htm",
+      "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day",
+      "https://www.inaturalist.org/taxa/39566"
+    ],
+    "confidence_notes": "Sources are Animal Diversity Web and Wikipedia. Wikipedia describes the snorkel-like nose but neither source describes the animal breathing through it while submerged or buried, so that part of the animation notes is interpretation to check against video. Size figures differ: ADW gives wide ranges, Wikipedia gives averages. The IUCN status and year are as cited by Wikipedia. No Park Service page names the species at this trail."
+  },
+  {
+    "slug": "southern-toad",
+    "common_name": "Southern Toad",
+    "scientific_name": "Anaxyrus terrestris",
+    "inat_taxon_id": 64988,
+    "group": "amphibian",
+    "local_names": [],
+    "status_at_site": "Native; listed as Common on the Everglades National Park amphibian list, which describes it as a warty species with a loud trill at night. 399 research-grade iNaturalist records within 4 km, the only amphibian on this list. It is mainly nocturnal and spends the day buried or under cover, so a daytime visitor on the trail will rarely see one; it is an animal of the evening, the night and wet weather, around the path and visitor area rather than out over the water.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge",
+      "grass-and-low-plants",
+      "water-edge",
+      "buildings-and-structures"
+    ],
+    "habitat": "Lives on land, burrowed into soil or hidden under cover objects in natural and built-up places, and moves to temporary or permanent shallow fresh water to breed. Found throughout Florida except the upper Keys.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "usually 3.8-7.6 (1.5-3 in); largest about 11.4 (4.5 in)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "average about 19 g",
+      "notes": "Females are larger than males. Animal Diversity Web gives an overall range of 4.0-11.3 cm."
+    },
+    "appearance": "A squat, warty toad, tan, reddish brown, dark brown or grey, with darker spots on the back that each hold one or two warts and a greyish belly. Two raised ridges on top of the head end in prominent knobs behind the eyes, and there is an oval gland on each shoulder. Males are smaller with darker throats. Tadpoles are solid black.",
+    "behaviour": [
+      "Mainly nocturnal: hides in a burrow it digs itself by day and comes out to feed at night (ADW).",
+      "Often seen near buildings at night, where outdoor lights attract insects (ADW).",
+      "Moves by hopping; it is a ground animal except in the breeding season, when adults move to wetlands (ADW).",
+      "Solitary outside breeding (ADW).",
+      "Relies on camouflage; when threatened it puffs up its lungs to look bigger and gives off toxic skin secretions (ADW).",
+      "The male's call is a long, shrill trill lasting 4-8 seconds, described by the University of Florida as a hum combined with a whistle (ADW; UF).",
+      "Eats ants, beetles, crickets, roaches, spiders, snails and other small invertebrates, caught with a sticky tongue (UF; ADW).",
+      "Eggs are laid in long strings wound around water plants, 2,500-4,000 at a time (UF; ADW)."
+    ],
+    "seasonality": "Present all year but much less active in cold spells, when it burrows deeper. Breeding and calling from about February or March to October, mostly in the earlier part (ADW; UF).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given). ADW notes declines where cane toads have been introduced, particularly in southern Florida.",
+    "animation_notes": "INTERPRETATION. Do not put this in the daytime scene. For dusk, night or a wet evening, place single toads sitting on the edge of the paved path, at the base of the visitor-area buildings and under any lights, and in short grass beside the trail. Loop: sits hunched and still, throat pulsing; a couple of short hops (5-10 cm each, not long leaps); a quick lunge and tongue flick at an insect; stillness again. If approached it flattens or puffs up rather than bolting. Body 5-7 cm. For sound, a chorus of long trills from the marsh edge on warm rainy nights from spring to autumn.",
+    "facts": [
+      {
+        "text": "Usually 1.5 to 3 inches long, with a maximum of about 4.5 inches.",
+        "source": "https://ufwildlife.ifas.ufl.edu/frogs/southerntoad.shtml"
+      },
+      {
+        "text": "Tan, reddish brown, dark brown or grey, with darker spots that each contain one or two warts, oval glands on the shoulders and prominent crests behind the eyes.",
+        "source": "https://ufwildlife.ifas.ufl.edu/frogs/southerntoad.shtml"
+      },
+      {
+        "text": "It lives burrowed in soil or under cover objects in urban and natural habitats and breeds in temporary and permanent fresh water, from March to October.",
+        "source": "https://ufwildlife.ifas.ufl.edu/frogs/southerntoad.shtml"
+      },
+      {
+        "text": "The call is described as a hum combined with a whistle, and the eggs are laid in strings wrapped around vegetation.",
+        "source": "https://ufwildlife.ifas.ufl.edu/frogs/southerntoad.shtml"
+      },
+      {
+        "text": "Found throughout Florida except the upper Keys.",
+        "source": "https://ufwildlife.ifas.ufl.edu/frogs/southerntoad.shtml"
+      },
+      {
+        "text": "It is mainly nocturnal, hiding in self-made burrows by day and feeding at night, and is often seen near buildings where lights attract insects.",
+        "source": "https://animaldiversity.org/accounts/Anaxyrus_terrestris"
+      },
+      {
+        "text": "The male's advertising call is a shrill trill lasting 4-8 seconds.",
+        "source": "https://animaldiversity.org/accounts/Anaxyrus_terrestris"
+      },
+      {
+        "text": "It is solitary, moves by hopping, and defends itself by inflating its lungs and secreting toxin.",
+        "source": "https://animaldiversity.org/accounts/Anaxyrus_terrestris"
+      },
+      {
+        "text": "Average mass is about 19 g; clutches hold 2,500-4,000 eggs, which hatch in 2-4 days.",
+        "source": "https://animaldiversity.org/accounts/Anaxyrus_terrestris"
+      },
+      {
+        "text": "Populations have declined where cane toads were introduced, particularly in southern Florida.",
+        "source": "https://animaldiversity.org/accounts/Anaxyrus_terrestris"
+      },
+      {
+        "text": "The Everglades National Park amphibian list gives the southern toad as Common and describes it as a warty species with a loud trill at night.",
+        "source": "https://www.nps.gov/ever/learn/nature/amphibians.htm"
+      },
+      {
+        "text": "399 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/64988"
+      }
+    ],
+    "sources": [
+      "https://ufwildlife.ifas.ufl.edu/frogs/southerntoad.shtml",
+      "https://animaldiversity.org/accounts/Anaxyrus_terrestris",
+      "https://www.nps.gov/ever/learn/nature/amphibians.htm",
+      "https://www.inaturalist.org/taxa/64988"
+    ],
+    "confidence_notes": "No source fetched places this species on the Anhinga Trail by name or describes where on the site it is seen; placement in the animation notes is interpretation from its general habits. Breeding season is given as March-October (University of Florida) and February-October (ADW). Hop length is interpretation."
+  },
+  {
+    "slug": "peterss-rock-agama",
+    "common_name": "Peters's Rock Agama",
+    "scientific_name": "Agama picticauda",
+    "inat_taxon_id": 797597,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Introduced; the Everglades National Park reptile list marks Peters's rock agama as invasive. 390 research-grade iNaturalist records within 4 km is a high count, but University of Florida extension says the species stays mostly in built-up places and does not normally invade natural habitats, so at this site it should be expected on and around the Royal Palm buildings, car park, kerbs and walls rather than out on the marsh boardwalk. That placement is an inference; the only direct local evidence is the iNaturalist count. One of the two original Florida release points named by UF was Homestead, the town nearest this park entrance.",
+    "where_seen": [],
+    "habitat_zones": [
+      "buildings-and-structures",
+      "boardwalk-and-trail-edge",
+      "tree-trunks-and-branches",
+      "rocks-and-cliffs"
+    ],
+    "habitat": "In Florida mostly residential and other human-made places: building walls, fences, tree trunks, pavements and kerbs, always close to rocks, shrubs or gaps in concrete to hide in.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "adult males about 20-30 including the tail; females about 9.4-12.3",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Lengths from the Florida Fish and Wildlife Conservation Commission; University of Florida extension gives males up to about 12 inches (30 cm) including the tail. No weight found."
+    },
+    "appearance": "A big, rough-scaled lizard. Breeding males are unmistakable: orange or red head, indigo-blue to black body, and a tail that is bluish-white at the base, orange in the middle and black at the tip. Non-breeding males are duller. Females and juveniles are brownish grey with light spots and lines on the head and neck and a pale band along the back of the thigh onto the tail; females carrying eggs show yellow or orange patches on the body.",
+    "behaviour": [
+      "A sit-and-wait hunter: it perches, watches for insects, then runs fast to grab them (UF).",
+      "Basks in the open on concrete and other hard surfaces (FWC photo captions).",
+      "Wary of people: easy to see but hard to approach, running quickly to a crevice or other cover when someone comes close (UF; FWC).",
+      "Eats mostly ants, grasshoppers, crickets, beetles and other insects, and has been seen eating small snakes, lizards, birds and mammals (FWC).",
+      "Females lay clutches of 5-12 eggs from April to August, two or three times a year (UF)."
+    ],
+    "seasonality": "Present all year. Breeding in spring and summer; eggs laid April to August (UF). Bright male colours belong to the breeding season.",
+    "conservation_status": "Not assessed here (no IUCN category on the pages fetched). Non-native in Florida; the state wildlife agency treats it as a nonnative species with no protection beyond anti-cruelty law.",
+    "animation_notes": "INTERPRETATION. Use it as a visitor-area animal, not a marsh animal: one bright male and one or two brown females on a sunlit wall, kerb, boulder or tree base near the Royal Palm buildings and the start of the paved path. Pose: body raised on straight front legs, head high, clinging to vertical concrete or sitting on top of a wall. Loop: long stillness in full sun, head turning; a sudden very fast run of a metre or two along the wall or ground to snatch an insect; return to the perch. On approach it bolts to the far side of the wall or into a crack. Males about 25-30 cm with tail, females less than half that. Hot sunny hours only. Head-bobbing displays are widely reported for the species but were not in the sources fetched.",
+    "facts": [
+      {
+        "text": "Adult males are about 20-30 cm long and females about 9.4-12.3 cm.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/reptiles/lizards/peters-rock-agama/"
+      },
+      {
+        "text": "Breeding males have an orange or red head, an indigo-blue or black body, and a tail with a bluish-white base, orange middle and black tip.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/reptiles/lizards/peters-rock-agama/"
+      },
+      {
+        "text": "Native to tropical sub-Saharan Africa and first documented in Florida in 1976, introduced through the pet trade.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/reptiles/lizards/peters-rock-agama/"
+      },
+      {
+        "text": "Its diet is mostly ants, grasshoppers, crickets, beetles and other insects, and it has been seen eating small snakes, lizards, birds and mammals.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/reptiles/lizards/peters-rock-agama/"
+      },
+      {
+        "text": "In Florida it lives mostly in residential and human-dominated areas, on building walls, fences, tree trunks, sidewalks and kerbs, and does not normally invade natural habitats.",
+        "source": "https://ask.ifas.ufl.edu/publication/UW476"
+      },
+      {
+        "text": "It is a sit-and-wait predator that perches, watches for insects and runs quickly to catch them, and it flees quickly when people come too close.",
+        "source": "https://ask.ifas.ufl.edu/publication/UW476"
+      },
+      {
+        "text": "Females are brownish grey with light spots and a pale band on the back of the thigh, and juveniles look like females.",
+        "source": "https://ask.ifas.ufl.edu/publication/UW476"
+      },
+      {
+        "text": "Females lay clutches of 5-12 eggs (average 7-9) from April to August, two or three times a year.",
+        "source": "https://ask.ifas.ufl.edu/publication/UW476"
+      },
+      {
+        "text": "The same reptile dealer released agamas in Homestead (Miami-Dade County) and Palm City (Martin County).",
+        "source": "https://ask.ifas.ufl.edu/publication/UW476"
+      },
+      {
+        "text": "The Everglades National Park reptile list marks Peters's rock agama as invasive.",
+        "source": "https://www.nps.gov/ever/learn/nature/reptiles.htm"
+      },
+      {
+        "text": "390 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/797597"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/reptiles/lizards/peters-rock-agama/",
+      "https://ask.ifas.ufl.edu/publication/UW476",
+      "https://www.nps.gov/ever/learn/nature/reptiles.htm",
+      "https://www.inaturalist.org/taxa/797597"
+    ],
+    "confidence_notes": "Native range: the Florida wildlife agency says tropical sub-Saharan Africa; the University of Florida page was read as saying East Africa. The narrower region was not confirmed. Where exactly the 390 local records come from (visitor area versus trail) is not known from the sources; the placement given is inference from the species' habits. Time-of-day activity and head-bobbing were not stated for this species on the pages fetched. No weight found."
+  },
+  {
+    "slug": "florida-cottonmouth",
+    "common_name": "Florida Cottonmouth",
+    "scientific_name": "Agkistrodon conanti",
+    "inat_taxon_id": 904173,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Water moccasin",
+        "language": "English",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "name": "Cottonmouth moccasin",
+        "language": "English",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      }
+    ],
+    "status_at_site": "Native, venomous and resident. 266 research-grade iNaturalist records within 4 km; that count is the evidence for the site, since the park's reptile page does not list snakes individually. The University of Florida notes that cottonmouths are especially abundant where wading birds breed, which fits this trail. A visitor may well walk the trail without seeing one: it is usually a single snake lying still at the water's edge or in the grass beside the path.",
+    "where_seen": [],
+    "habitat_zones": [
+      "water-edge",
+      "grass-and-low-plants",
+      "ground-and-leaf-litter",
+      "open-water",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "In or near water of almost any kind: ponds, lakes, streams, canals, ditches, cypress swamps, wet prairies and brackish marshes; occasionally in dry uplands away from water. In the Everglades it has been found in palmetto clumps up to a quarter of a mile from water. Found in every county of Florida.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "average adult 76-122 total length; rarely over 183; longest recorded 189",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "one 183 cm male weighed 4.6 kg; typical weight not found",
+      "notes": "University of Florida extension gives 'usually 2.5-3 ft, maximum about 6 ft'. Newborns average about 18 cm (Wikipedia, flagged there as needing a citation)."
+    },
+    "appearance": "A thick, heavy-bodied snake with ridged scales. Younger adults have light and dark brown crossbands sprinkled with dark spots and speckles; the pattern darkens with age and old adults can be almost plain black. A broad dark stripe runs through the eye to the corner of the jaw, hiding the eye. Juveniles are much paler and redder, with bold bands and a sulphur-yellow tail tip. The inside of the mouth is cotton white.",
+    "behaviour": [
+      "Usually rests with the head raised and tilted upwards, often coiled (Florida Museum).",
+      "When threatened it may coil and open its mouth wide, showing the white lining that gives it its name (UF).",
+      "Not aggressive: it avoids people, and most bites happen when a snake is handled or stepped on (Florida Museum).",
+      "Crosses open ground such as roads with the head held up (Florida Museum photo caption).",
+      "Eats fish, frogs, snakes, turtles, young alligators, birds and their eggs, and small mammals (UF).",
+      "Gives birth to live young, usually 6-8 in a litter, mostly in summer; females generally breed every other year (UF; Wikipedia)."
+    ],
+    "seasonality": "Present all year. Most births are in summer (Wikipedia); no other seasonal pattern was given in the sources fetched.",
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Use sparingly: one snake in a scene at most. Place it coiled on the bank at the water's edge, on a mat of dead vegetation, or in short grass a metre or two off the paved path, thick body in a loose coil with the head lifted and angled upwards. The loop is stillness with slow tongue flicks. If the viewer comes close it does not flee: it tightens the coil, tips the head back and holds the mouth wide open to show the white interior. Travelling, it moves in slow, heavy S-curves with the head up. Adults 80-120 cm, dark and stout; a juvenile is paler, banded, with a yellow tail tip. Swimming posture (body floating high on the surface) is commonly described for the species but was not in the sources fetched.",
+    "facts": [
+      {
+        "text": "Average adult total length is 30-48 inches (76-122 cm).",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "text": "It is heavy-bodied with light and dark brown crossbands carrying many dark spots and speckles; the pattern darkens with age and adults may become uniformly black.",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "text": "A broad dark facial stripe camouflages the eye; juveniles are much lighter and newborns have a sulphur-yellow tail tip.",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "text": "It usually rests with the head raised and tilted upward, which watersnakes typically do not do.",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "text": "It is venomous but not aggressive and avoids contact with people; most bites occur when a snake is molested or accidentally stepped on.",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "text": "It occurs in every county of Florida.",
+        "source": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/"
+      },
+      {
+        "text": "Usually 2.5-3 ft long, with a maximum of about 6 ft.",
+        "source": "https://ufwildlife.ifas.ufl.edu/snakes/cottonmouth.shtml"
+      },
+      {
+        "text": "When threatened it may coil and open its mouth wide to show a cottony white interior.",
+        "source": "https://ufwildlife.ifas.ufl.edu/snakes/cottonmouth.shtml"
+      },
+      {
+        "text": "It lives in or near ponds, lakes, streams, canals, ditches, cypress swamps and wet prairies, is especially abundant where wading birds breed, and is occasionally found in uplands.",
+        "source": "https://ufwildlife.ifas.ufl.edu/snakes/cottonmouth.shtml"
+      },
+      {
+        "text": "Its diet includes fish, frogs, snakes, turtles, young alligators, birds and their eggs, and small mammals; it bears live young.",
+        "source": "https://ufwildlife.ifas.ufl.edu/snakes/cottonmouth.shtml"
+      },
+      {
+        "text": "The body is olive brown, dark brown or black with 10-17 dark bands that often darken with age; juveniles are clay-red; the longest recorded was 189 cm (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Agkistrodon_conanti"
+      },
+      {
+        "text": "In the Everglades it has been found in palmetto clumps up to a quarter of a mile from water; litters number 1-15, normally 6-8, and most births are in summer (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Agkistrodon_conanti"
+      },
+      {
+        "text": "It was described as a subspecies of the cottonmouth in 1969 and raised to a full species in 2015 (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Agkistrodon_conanti"
+      },
+      {
+        "text": "The Florida cottonmouth, Agkistrodon conanti, is also called water moccasin and is described by the Florida Museum as having 'more bark than bite'.",
+        "source": "https://www.floridamuseum.ufl.edu/museum-blog/the-florida-cottonmouth-more-bark-than-bite/"
+      },
+      {
+        "text": "266 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/904173"
+      }
+    ],
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/florida-cottonmouth/",
+      "https://ufwildlife.ifas.ufl.edu/snakes/cottonmouth.shtml",
+      "https://en.wikipedia.org/wiki/Agkistrodon_conanti",
+      "https://www.floridamuseum.ufl.edu/museum-blog/the-florida-cottonmouth-more-bark-than-bite/",
+      "https://www.inaturalist.org/taxa/904173"
+    ],
+    "confidence_notes": "Time of day, basking habits and swimming posture were not on the pages fetched, so those are missing or flagged as interpretation. Litter size and birth season are from Wikipedia only. IUCN status not found. The Everglades National Park reptile page fetched does not list the cottonmouth in its tables, so park status is unconfirmed; site presence rests on the iNaturalist count. Sources before 2015 treat this snake as a subspecies of Agkistrodon piscivorus."
+  },
+  {
+    "slug": "green-anole",
+    "common_name": "Green Anole",
+    "scientific_name": "Anolis carolinensis",
+    "inat_taxon_id": 36514,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Native: the Park Service calls it the only anole native to the United States and says it can be found in all habitats of Everglades National Park. 211 research-grade iNaturalist records within 4 km, about a quarter of the count for the introduced brown anole. It lives higher in the vegetation than the brown anole, so it is seen less often from the path.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches",
+      "canopy",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Mainly a tree and shrub lizard, most often on shaded branches, also on tall grass, fence posts and walls; the Park Service's Everglades photo shows it in a hardwood hammock on a strangler fig and on large leaves.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "total length about 10-20 including the tail (up to 8 in)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "2-6 g",
+      "notes": "Females are smaller than males in all measurements. Hatchlings are 2.3-2.5 cm long."
+    },
+    "appearance": "A slim lizard with a long snout and oversized, padded toes, able to change from bright green to brown within a few seconds; brown or dark colours go with cold or stress. Males push out a red to pink throat fan (dewlap); females rarely have one. Compared with the brown anole it has a longer snout and is green or only lightly patterned brown on the back and tail.",
+    "behaviour": [
+      "Active by day, spending most of it foraging (NPS; ADW).",
+      "Generally lives up in trees and shrubs, climbing trunks and moving out onto large leaves (NPS; ADW).",
+      "Males lift and bob the head and repeatedly flick out the red throat pouch to attract mates and advertise territory (NPS).",
+      "Both sexes hold territories that they defend aggressively; an average territory is 50-100 square metres (NPS; ADW).",
+      "Hunts by perching and watching until an insect is within striking distance, then leaping forward to seize it (ADW).",
+      "Can drop its tail to distract a predator (ADW)."
+    ],
+    "seasonality": "Present all year. Breeding April to August, with one or two eggs laid about every two weeks (ADW, species in general).",
+    "conservation_status": "IUCN Least Concern (per Animal Diversity Web; assessment year not given).",
+    "animation_notes": "INTERPRETATION. Place it higher and deeper in the greenery than the brown anole: on leaves and thin branches of the pond apple and other shrubs beside the path at 1 to 3 m, on a trunk above head height, occasionally on the top boardwalk rail. One at a time. Bright leaf green in sun and warmth, dull brown when cold or after a chase. Loop: slow deliberate stalking along a twig with pauses, head tilting; a male stops, bobs the head and fans the pink-red dewlap two or three times; a short leap to the next leaf. About 12-18 cm with tail, slim. Daytime only.",
+    "facts": [
+      {
+        "text": "The green anole reaches a length of 8 inches and can change from bright green to brown within a few seconds.",
+        "source": "https://www.nps.gov/ever/learn/nature/greenanole.htm"
+      },
+      {
+        "text": "It is active by day, generally lives in trees and can be found in all habitats of Everglades National Park.",
+        "source": "https://www.nps.gov/ever/learn/nature/greenanole.htm"
+      },
+      {
+        "text": "Males lift and bob their heads and repeatedly extend a red throat pouch to attract mates and advertise territory; both sexes defend territories aggressively.",
+        "source": "https://www.nps.gov/ever/learn/nature/greenanole.htm"
+      },
+      {
+        "text": "It is the only anole native to the United States, with a longer snout than the introduced brown anole.",
+        "source": "https://www.nps.gov/ever/learn/nature/greenanole.htm"
+      },
+      {
+        "text": "Adults are 10-20 cm in total length and weigh 2-6 g; females are smaller.",
+        "source": "https://animaldiversity.org/accounts/Anolis_carolinensis/"
+      },
+      {
+        "text": "Colour change is triggered mainly by temperature and excitement; darker brown indicates cold or stress.",
+        "source": "https://animaldiversity.org/accounts/Anolis_carolinensis/"
+      },
+      {
+        "text": "It is mainly arboreal, most often on shaded tree branches, and hunts by perching and watching until prey is within striking distance.",
+        "source": "https://animaldiversity.org/accounts/Anolis_carolinensis/"
+      },
+      {
+        "text": "Breeding lasts from April to August, with one or two eggs about every two weeks.",
+        "source": "https://animaldiversity.org/accounts/Anolis_carolinensis/"
+      },
+      {
+        "text": "211 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/36514"
+      }
+    ],
+    "sources": [
+      "https://www.nps.gov/ever/learn/nature/greenanole.htm",
+      "https://animaldiversity.org/accounts/Anolis_carolinensis/",
+      "https://www.inaturalist.org/taxa/36514"
+    ],
+    "confidence_notes": "No snout-to-vent length and no numeric perch height were found. The dewlap is called red by the Park Service and pinkish by Animal Diversity Web. Perch heights and the pond apple placement in the animation notes are interpretation. No source places it on the Anhinga Trail by name beyond the Park Service's 'all habitats' statement."
+  },
+  {
+    "slug": "florida-gar",
+    "common_name": "Florida Gar",
+    "scientific_name": "Lepisosteus platyrhincus",
+    "inat_taxon_id": 104251,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Native freshwater fish and the most recorded fish at the site: 908 research-grade iNaturalist records within 4 km. The Park Service lists fish among the wildlife seen from the Anhinga Trail in the clear water of the slough but does not name species, so the evidence that gar are the fish visitors most often see here is the iNaturalist record count. Resident all year; most concentrated in the winter dry season when the marsh drains into the slough.",
+    "where_seen": [
+      "In the clear water of the slough beside the paved path and under and around the boardwalk (NPS names fish in the 'clear waters of the slough'; species from iNaturalist records)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "Species in general: lakes, canals and the pools of lowland streams over mud or sand, close to underwater vegetation or woody debris; occasionally enters brackish water. Its air-breathing swim bladder lets it live in hot, stagnant, low-oxygen water, which suits shrinking dry-season pools.",
+    "elevation_or_depth_range": "Typically hangs about 8-20 cm (3-8 in) below the surface at the edge of weed beds over water 0.9 m (3 ft) or deeper; also in weeds at 1.2-3 m (4-10 ft) and in marshy shallows no more than 15 cm (6 in) deep (Wikipedia, species in general)",
+    "size": {
+      "length_cm": "adults about 33-86 (Florida Museum) or 52-132 (Wikipedia); largest recorded about 133",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "typically 1.36-4.36 kg (Wikipedia); Florida state record 9.44 lb (about 4.3 kg) per FWC; all-tackle record 7 lb (3.2 kg) per the Florida Museum",
+      "notes": "Females grow larger than males. FWC's 'Big Catch' size is 28 inches (71 cm) or 4 lb (1.8 kg). The two length ranges come from different sources and overlap only partly."
+    },
+    "appearance": "A long, slim, stick-shaped fish with a moderately long, narrow snout lined with a row of sharp teeth and hard, diamond-shaped armour scales. Olive-brown on the back and upper sides, white to yellow below, with irregular round black spots on the top of the head, the body and all the fins. Young fish may have dark stripes along the back and sides. From above it looks like a dark, spotted stick or small log hanging just under the surface.",
+    "behaviour": [
+      "Floats silently near the surface looking like a stick or log, waiting to ambush prey (Florida Museum).",
+      "Closes on prey with slow flicks of the fins, then snaps the head sideways to seize it and turns the fish to swallow it head first (Florida Museum).",
+      "Breathes air as well as water: a lung-like, blood-rich swim bladder supplements the gills, so it survives in warm, low-oxygen water (Florida Museum; FWC).",
+      "Often congregates, for example in spring-fed rivers, and both sexes gather in shallow weedy water to spawn (Florida Museum; FWC).",
+      "Adults eat mainly fish, plus shrimp, crayfish and insects; young eat zooplankton, insect larvae and small fish (Florida Museum; FWC).",
+      "Adult gar are eaten by American alligators (Florida Museum).",
+      "Holds station at the edge of weed beds a few inches under the surface, or with only its head inside the weeds; the sideways strike lasts about 25-40 milliseconds (Wikipedia).",
+      "In the dry season Everglades fish are confined to deeper water and alligator holes; Wikipedia adds that Florida gar can burrow into marsh sediment and lie dormant when water disappears (Florida Museum; Wikipedia)."
+    ],
+    "seasonality": "Present all year. Spawning is given as late winter and early spring by FWC and as mostly April and May, possibly continuing to October, by the Florida Museum. At this site fish are most concentrated and easiest to see in the December to March dry season (NPS, for aquatic wildlife in general).",
+    "conservation_status": "IUCN Least Concern (assessment dated 2013, as cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. Seen from the boardwalk or path this is the most obvious fish: place loose groups of 3 to 10, all roughly parallel and facing the same way, hanging almost motionless 5 to 30 cm under the surface in open clear water next to spatterdock and other plants. Each fish is a dark olive, black-spotted stick 40 to 70 cm long with a thin beak. The loop is nearly still: pectoral fins fan slowly, the tail tip waves a little, the fish drifts and corrects. Now and then one tilts up, breaks the surface with its snout to gulp air and sinks back, leaving a ring. A strike is a sudden sideways slash of the head followed by stillness again. They do not flee from people overhead. In the dry season raise the density; an alligator moving through makes the group part slowly rather than scatter.",
+    "facts": [
+      {
+        "text": "Adults are roughly 13 to 34 inches (33-86 cm) long; the largest recorded was 52.4 inches (133 cm), and females grow larger than males.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "Olive-brown above and white to yellow below, with irregular round black spots on the top of the head, the body and the fins; the scales are hard and diamond-shaped.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "It floats silently near the surface disguised as a stick or log, approaches prey with slow fin flicks and seizes it with a sideways snap of the head.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "A blood-rich, lung-like air bladder lets it breathe air and survive in hot, stagnant, low-oxygen water.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "Lives in lowland streams, canals and lakes with mud or sand bottoms and plenty of underwater vegetation, and often congregates in spring-fed rivers.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "Adults are preyed on by American alligators; the eggs are highly toxic to people and animals.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "Spawning is mostly in April and May and may continue into October; females scatter sticky greenish eggs in shallow weedy water.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/"
+      },
+      {
+        "text": "Native freshwater fish found in lakes and pools of lowland streams, usually near woody debris or vegetation, including the Everglades drainage.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/florida-fishes-gallery/florida-gar/"
+      },
+      {
+        "text": "The Florida state record is 9.44 lb; spawning is in late winter and early spring, when both sexes gather in shallow weedy water; adults eat mainly fish, shrimp and crayfish.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/florida-gar/"
+      },
+      {
+        "text": "Fish are among the wildlife the Park Service lists for the Anhinga Trail, seen in the clear waters of the slough, most reliably in the dry season when lower water concentrates aquatic wildlife.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "It sits at the edges of weed beds about 3-8 inches below the surface where the bottom is 3 ft or deeper, and hides in weeds at 4-10 ft, often with only its head in the weeds (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_gar"
+      },
+      {
+        "text": "Typical weight is 1.36-4.36 kg and length 51.7-132.2 cm; its ambush strike lasts about 25-40 milliseconds (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_gar"
+      },
+      {
+        "text": "Spawning is typically in February and March, when groups of both sexes gather in shallow weedy water; IUCN status is Least Concern, assessed 2013 (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Florida_gar"
+      },
+      {
+        "text": "In the Everglades dry season fish are limited to deeper water and alligator holes, and they are food for alligators, wading birds and larger fish; Florida gar is on the Florida Museum's list of Everglades marsh fishes.",
+        "source": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/freshwater-fishes/"
+      },
+      {
+        "text": "The Anhinga Trail crosses part of Taylor Slough, where water remains in the deeper parts even in the dry season.",
+        "source": "https://www.nps.gov/ever/learn/kidsyouth/freshwater-slough.htm"
+      },
+      {
+        "text": "908 research-grade iNaturalist records near the site (within 4 km), more than any other fish.",
+        "source": "https://www.inaturalist.org/taxa/104251"
+      }
+    ],
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/lepisosteus-platyrhincus/",
+      "https://www.floridamuseum.ufl.edu/discover-fish/florida-fishes-gallery/florida-gar/",
+      "https://myfwc.com/wildlifehabitats/profiles/freshwater/florida-gar/",
+      "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+      "https://en.wikipedia.org/wiki/Florida_gar",
+      "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/freshwater-fishes/",
+      "https://www.nps.gov/ever/learn/kidsyouth/freshwater-slough.htm",
+      "https://www.inaturalist.org/taxa/104251"
+    ],
+    "confidence_notes": "No source fetched gives group size outside spawning, time-of-day activity or how often gar gulp air; the group sizes and air-gulping loop in the animation notes are interpretation. Depth figures are from Wikipedia only. Wikipedia says groups gather only for spawning, while the Florida Museum says gar often congregate. Record weights differ between the Florida Museum (7 lb all-tackle) and FWC (9.44 lb state record). Spawning season differs between the same two sources. IUCN status is as cited by Wikipedia. No Park Service page names this species at the Anhinga Trail; site presence rests on the iNaturalist count. No local-language names were sourced."
+  },
+  {
+    "slug": "mayan-cichlid",
+    "common_name": "Mayan Cichlid",
+    "scientific_name": "Mayaheros urophthalmus",
+    "inat_taxon_id": 623746,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Introduced (non-native). Native to the Atlantic slope of Central America from eastern Mexico to Nicaragua; first recorded in Florida in 1983, in Everglades National Park (Florida Bay), and now established and abundant across south Florida. 575 research-grade iNaturalist records within 4 km make it the second most recorded fish at the site after the Florida gar; that count is the evidence for its abundance at the trail. Resident all year.",
+    "where_seen": [
+      "In the clear water of the slough beside the paved path and around the boardwalk (NPS lists fish for the trail without naming species; species from iNaturalist records)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Very adaptable: canals, rivers, lakes, freshwater marshes and wet prairies, in open water and among dense plants, and also mangrove swamps and coastal water up to full sea salinity. It tolerates low oxygen but not cold: Wikipedia gives a minimum of about 14 C.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "largest measured by Florida biologists 32 (12.6 in); world angling record 38 (15 in); maximum 39.4",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "largest measured by Florida biologists 2.37 lb (about 1.1 kg); world angling record 2.5 lb (about 1.1 kg)",
+      "notes": "No typical adult length was given on the pages fetched; most fish seen will be well under the record sizes."
+    },
+    "appearance": "An oval, flat-sided cichlid, olive to yellow-brown or grey-brown, with six to eight dark blue-black vertical bars on the sides and a black spot ringed with turquoise or blue-green at the base of the rounded tail. The chin, throat and breast are often red, strongly so in breeding fish, and the dorsal fin often has a red edge. Bars can be faint or bold.",
+    "behaviour": [
+      "Stays within a home area rather than roaming, and is territorial and aggressive when breeding (Wikipedia).",
+      "Pairs form and both parents guard the nest and the young for up to six weeks (FWC; Wikipedia).",
+      "Nests on the bottom: nest building is mainly in April with spawning peaking in May and June in Florida (FWC).",
+      "A generalist feeder taking grass shrimp, small fish, snails, insects, algae and detritus (FWC; Wikipedia).",
+      "Cichlids are noted as aggressive towards other fish (USGS)."
+    ],
+    "seasonality": "Present all year. In Florida nest building is mainly in April and spawning peaks in May and June (FWC); Wikipedia gives spawning from March to November in water of at least 24 C.",
+    "conservation_status": "IUCN Least Concern (assessment dated 2019, as cited by Wikipedia). Non-native in Florida.",
+    "animation_notes": "INTERPRETATION. Seen from above this is a chunky, plate-shaped fish 15 to 25 cm long, olive-brown with dark bars that show as cross-stripes over the back and a small pale-ringed spot at the tail base; a red throat shows when it tilts. Place singles and pairs close to the bank, near the bottom and along the edges of plants and boardwalk pilings in water under a metre deep, not in open mid-water with the gar. Loop: hovering nearly still with fanning pectoral fins, short darts of 20-50 cm, pecking at the bottom or at plant stems, and quick chases to drive another fish away. In spring and early summer show a pair guarding a cleared pale patch of bottom, facing outwards, with a tight cloud of tiny fry above it.",
+    "facts": [
+      {
+        "text": "The largest Mayan cichlid measured by Florida biologists was 12.6 inches and 2.37 pounds; the world angling record is 15 inches and 2.5 pounds.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/mayan-cichlid/"
+      },
+      {
+        "text": "A turquoise ring on the tail and a broken lateral line are diagnostic; it has 6 to 8 bars on the body and sometimes bright red on the chin, throat and breast.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/mayan-cichlid/"
+      },
+      {
+        "text": "First recorded in Florida in 1983 in Florida Bay; it is now established and abundant in south Florida as far north as Lake Okeechobee and the St. Lucie Canal.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/mayan-cichlid/"
+      },
+      {
+        "text": "Nest building is mainly in April with peak spawning in May and June, and both parents guard the young for up to six weeks.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/mayan-cichlid/"
+      },
+      {
+        "text": "It eats grass shrimp, small fish, snails and insects.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/mayan-cichlid/"
+      },
+      {
+        "text": "It has six to eight blue-black bars on a brownish to olive body, often a red edge to the dorsal fin, and lives in canals, ditches, wet prairies, open water, dense vegetation and mangrove swamps.",
+        "source": "https://www.floridamuseum.ufl.edu/discover-fish/florida-fishes-gallery/mayan-cichlid/"
+      },
+      {
+        "text": "It was first collected in the Everglades in 1983 and lives in fresh, brackish and salt water.",
+        "source": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species"
+      },
+      {
+        "text": "Native to the Atlantic slope of Mesoamerica from eastern Mexico to Nicaragua; maximum length 39.4 cm; it tolerates salinity from 0 to 40 parts per thousand and a minimum temperature of about 14 C (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Mayaheros_urophthalmus"
+      },
+      {
+        "text": "It stays within a home range, is territorial and aggressive when breeding, and is monogamous with both parents guarding the young (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Mayaheros_urophthalmus"
+      },
+      {
+        "text": "More than 30 non-native fish species are established in the greater Everglades, and many, cichlids among them, are aggressive.",
+        "source": "https://www.usgs.gov/centers/wetland-and-aquatic-research-center/science/impacts-non-native-fishes-florida-everglades"
+      },
+      {
+        "text": "Fish are among the wildlife the Park Service lists for the Anhinga Trail, seen in the clear waters of the slough, most reliably from December to March when lower water concentrates aquatic wildlife.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "575 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/623746"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/freshwater/mayan-cichlid/",
+      "https://www.floridamuseum.ufl.edu/discover-fish/florida-fishes-gallery/mayan-cichlid/",
+      "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species",
+      "https://en.wikipedia.org/wiki/Mayaheros_urophthalmus",
+      "https://www.usgs.gov/centers/wetland-and-aquatic-research-center/science/impacts-non-native-fishes-florida-everglades",
+      "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+      "https://www.inaturalist.org/taxa/623746"
+    ],
+    "confidence_notes": "No typical adult size, depth, or group size was found; sizes in the animation notes are interpretation scaled down from record sizes. FWC describes the native range as Central and South America, Wikipedia as eastern Mexico to Nicaragua. FWC says spawning is generally once a year, Wikipedia several broods. No Park Service page names this fish at the Anhinga Trail; local abundance is from iNaturalist. Older sources use the name Cichlasoma urophthalmus."
+  },
+  {
+    "slug": "florida-bass",
+    "common_name": "Florida Bass",
+    "scientific_name": "Micropterus salmoides",
+    "inat_taxon_id": 49587,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "Largemouth bass",
+        "language": "English (the name used for this fish in Florida until 2024, and still used by the National Park Service)",
+        "source": "https://myfwc.com/news/all-news/bass-name-724/"
+      }
+    ],
+    "status_at_site": "Native freshwater fish, resident all year. The Park Service's audio stop above Taylor Slough on this trail describes largemouth bass sheltering in the shade of spatterdock leaves. 227 research-grade iNaturalist records within 4 km. Naming: in 2024 the American Fisheries Society split the Florida bass from the largemouth bass, and the bass of peninsular Florida, including this site, are now Florida bass, Micropterus salmoides; the largemouth bass elsewhere became Micropterus nigricans. The two look the same.",
+    "where_seen": [
+      "In Taylor Slough beside the trail, sheltering in the shade of spatterdock (yellow pond-lily) leaves (NPS Meet Everglades audio stop 3, 'Where gators gather')"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Lakes, rivers and marsh sloughs, usually along vegetation or beside underwater structure and under overhead cover; at this site the plant-edged slough and pond. In the dry season Everglades fish are confined to deeper water and alligator holes.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "no typical length found; a 'Big Catch' fish is 61 (24 in) or more; largest recorded for the largemouth bass group 75",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "no typical weight found; trophy fish are 8 lb (3.6 kg) or more; Florida state record 17.27 lb (7.8 kg)",
+      "notes": "Females grow larger than males (Wikipedia, for largemouth bass). Fish seen from the boardwalk will mostly be far below trophy size."
+    },
+    "appearance": "A long-bodied, big-mouthed predator, olive green to greenish grey, with a row of dark blotches forming a ragged horizontal stripe along each side. The upper jaw reaches back past the rear edge of the eye, and the spiny front dorsal fin is almost separated from the soft rear one by a deep notch.",
+    "behaviour": [
+      "Stays close to vegetation, sunken structure and overhead cover, and hunts from cover (FWC; Wikipedia).",
+      "At this site it shelters in the shade under spatterdock leaves (NPS).",
+      "Keeps to a fairly small home range (Wikipedia, for largemouth bass in lakes).",
+      "In spring the male fans out a nest bed on the bottom, about twice his own length across, and then guards the eggs and fry (FWC; Wikipedia).",
+      "Adults eat a wide range of fish, crustaceans and large insects, and also frogs and snakes; young start on zooplankton (FWC; Wikipedia).",
+      "Bass also form schools in open water in the middle of lakes (FWC)."
+    ],
+    "seasonality": "Present all year. Spawns in spring (FWC); in the southern United States from about March to June once water stays above 60 F (16 C) (Wikipedia, for largemouth bass). Easiest to see in the dry season when fish concentrate in the slough.",
+    "conservation_status": "IUCN Least Concern (assessment dated 2019 under the name Micropterus salmoides, as cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. Place single fish, or two or three well apart, hanging motionless in the shade: under spatterdock pads, beside a stand of plants, under the boardwalk itself. Seen from above: a thick dark-olive body 25 to 45 cm long with a wide head; the dark side stripe shows only when it turns. Loop: hovering with slow pectoral strokes and gill movement, drifting a little and turning to face passing small fish; occasionally a sudden lunge of a metre with the mouth flaring open, then a slow return to the same shaded spot. It gives way without hurry when an alligator or gar group passes. In spring a male can be shown holding over a pale saucer-shaped cleared patch on the bottom in shallow water.",
+    "facts": [
+      {
+        "text": "Largemouth bass shelter in the shade of spatterdock in Taylor Slough.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm"
+      },
+      {
+        "text": "In July 2024 the American Fisheries Society recognised the Florida bass as a species separate from the largemouth bass; in most of Florida, except the western Panhandle, what was called largemouth bass is now Florida bass (Micropterus salmoides), and the largemouth bass is now Micropterus nigricans.",
+        "source": "https://myfwc.com/news/all-news/bass-name-724/"
+      },
+      {
+        "text": "Native; found statewide in lakes and rivers, commonly along vegetation or underwater structure, with schooling bass also in the middle of lakes.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/"
+      },
+      {
+        "text": "The upper jaw extends beyond the rear edge of the eye and the two dorsal fins are separated by a deep dip.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/"
+      },
+      {
+        "text": "It spawns in spring; males fan out a nest bed and guard the eggs and fry. The Florida state record is 17.27 lb.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/"
+      },
+      {
+        "text": "The body is olive green to greenish grey with dark blotches forming a jagged horizontal stripe along each flank (Wikipedia, largemouth bass).",
+        "source": "https://en.wikipedia.org/wiki/Largemouth_bass"
+      },
+      {
+        "text": "It prefers water with plenty of shoreline vegetation and overhead cover, and keeps a relatively small home range (Wikipedia, largemouth bass).",
+        "source": "https://en.wikipedia.org/wiki/Largemouth_bass"
+      },
+      {
+        "text": "Maximum recorded length is 75 cm; females are larger than males; spawning begins when water stays above 16 C, from March to about June in the southern United States (Wikipedia, largemouth bass).",
+        "source": "https://en.wikipedia.org/wiki/Largemouth_bass"
+      },
+      {
+        "text": "In the Everglades dry season fish are limited to deeper water and alligator holes; largemouth bass is on the Florida Museum's list of Everglades marsh fishes.",
+        "source": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/freshwater-fishes/"
+      },
+      {
+        "text": "Fish are among the wildlife the Park Service lists for the Anhinga Trail, seen in the clear waters of the slough, most reliably from December to March when lower water concentrates aquatic wildlife.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "227 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/49587"
+      }
+    ],
+    "sources": [
+      "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm",
+      "https://myfwc.com/news/all-news/bass-name-724/",
+      "https://myfwc.com/wildlifehabitats/profiles/freshwater/largemouth-bass/",
+      "https://en.wikipedia.org/wiki/Largemouth_bass",
+      "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/freshwater-fishes/",
+      "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+      "https://www.inaturalist.org/taxa/49587"
+    ],
+    "confidence_notes": "Taxonomy: the task file's name Micropterus salmoides is now the Florida bass; older pages (Park Service, Wikipedia, Florida Museum) call the same local fish largemouth bass, and the appearance and behaviour facts cited from Wikipedia are written about the largemouth bass group as a whole. No typical adult length or weight, depth, or time-of-day feeding pattern was found on the pages fetched; the 25-45 cm size in the animation notes is interpretation. Whether adults here are solitary is not stated in the sources."
+  },
+  {
+    "slug": "blue-tilapia",
+    "common_name": "Blue Tilapia",
+    "scientific_name": "Oreochromis aureus",
+    "inat_taxon_id": 121302,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Introduced (non-native), from North Africa and the Middle East; in Florida since 1961. Wikipedia states that it is predominant in Taylor Slough in Everglades National Park, the slough this trail crosses, where it has changed the fish community and is a management problem for the Park Service. 168 research-grade iNaturalist records within 4 km. Resident all year.",
+    "where_seen": [
+      "Taylor Slough, which the Anhinga Trail crosses (Wikipedia names Taylor Slough; the trail itself is not named)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Fertile lakes, ponds, rivers, streams and canals; tolerates salt water. Males nest in shallow water over sandy bottom. Tolerates water from about 8 to 40 C.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "largest Florida catch over 53 (21 in); typical length not given for Florida (Wikipedia gives 12-20 for the species in the United States)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "fish of 2-4 lb (0.9-1.8 kg) are common; 5-6 lb (2.3-2.7 kg) by age 3-5; Florida record 9.57 lb (4.3 kg)",
+      "notes": "Males are larger than females at each age."
+    },
+    "appearance": "A tilapia whose spiny and soft dorsal fins are joined into one long fin. Adults are blue-grey shading to white on the belly, with red to pink edges on the dorsal and tail fins. Young are plain grey with a black spot at the rear of the dorsal fin.",
+    "behaviour": [
+      "Males dig large circular nests with their mouths in shallow water over sand and guard them (FWC).",
+      "A male leads a passing female to his nest; after spawning she takes the eggs into her mouth and broods them, and the fry dart back into her mouth when threatened until about three weeks old (FWC).",
+      "Spawning starts once water is warmer than 68 F (20 C) (FWC).",
+      "Feeds low in the food chain on plankton, algae, diatoms and detritus picked from the bottom; mainly a plant and detritus eater (FWC; Wikipedia)."
+    ],
+    "seasonality": "Present all year. Spawns when water is above 68 F (20 C); FWC gives the temperature, not months.",
+    "conservation_status": "IUCN assessment dated 2010 is cited by Wikipedia, but the category was not captured from the page. Non-native and listed as invasive in Florida.",
+    "animation_notes": "INTERPRETATION. From above an adult reads as a broad, pale blue-grey oval, wider and paler than a bass. Place small loose groups of 3 to 8 of them, 20 to 35 cm long, cruising slowly over open, pale sandy or silty bottom in shallow water near the bank, tipping head-down to mouth the bottom and puffing out silt. The signature feature is the nests: a cluster of pale, clean, round craters 50 cm to 1 m across in the shallows, each with one male hovering over it and circling its rim, chasing off any fish that crosses. Movement is unhurried, with steady tail beats; they scatter in a rush when a bird's shadow or an alligator passes. Show the nests in the warm months; in cold spells keep the fish deeper and slower.",
+    "facts": [
+      {
+        "text": "Adults are generally blue-grey shading to white on the belly, with red to pink edges on the dorsal and tail fins; young are grey with a black spot at the rear of the dorsal fin.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/blue-tilapia/"
+      },
+      {
+        "text": "Fish of 2-4 lb are common in Florida, the state record is 9.57 lb, and the largest caught weighed 10 lb and was over 21 inches long.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/blue-tilapia/"
+      },
+      {
+        "text": "Males dig large circular nests with their mouths in shallow water over sandy bottom; the female broods the eggs in her mouth and the fry return to it when threatened until about three weeks old.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/blue-tilapia/"
+      },
+      {
+        "text": "Spawning begins when water temperature exceeds 68 F; the diet is mainly plankton, algae, diatoms and detritus.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/blue-tilapia/"
+      },
+      {
+        "text": "Native to North Africa and the Middle East; widespread and abundant in Florida and listed there as invasive.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/blue-tilapia/"
+      },
+      {
+        "text": "Introduced to Florida in 1961; predominant in Taylor Slough in Everglades National Park, where it has changed the fish community structure (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Blue_tilapia"
+      },
+      {
+        "text": "Tolerates temperatures from 8 to 40 C (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Blue_tilapia"
+      },
+      {
+        "text": "Blue tilapia is among the introduced fishes documented in the fresh and brackish waters of the Everglades.",
+        "source": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species"
+      },
+      {
+        "text": "The Anhinga Trail crosses part of Taylor Slough.",
+        "source": "https://www.nps.gov/ever/learn/kidsyouth/freshwater-slough.htm"
+      },
+      {
+        "text": "168 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/121302"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/freshwater/blue-tilapia/",
+      "https://en.wikipedia.org/wiki/Blue_tilapia",
+      "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species",
+      "https://www.nps.gov/ever/learn/kidsyouth/freshwater-slough.htm",
+      "https://www.inaturalist.org/taxa/121302"
+    ],
+    "confidence_notes": "The statement that blue tilapia dominate Taylor Slough comes from Wikipedia only and was not traced to the original study. No schooling behaviour, depth, nest diameter or breeding-male colour was given in the sources fetched; group size and nest size in the animation notes are interpretation. The IUCN category was not captured. Typical length in Florida is not sourced; Wikipedia's 12-20 cm figure looks low beside FWC's common weights of 2-4 lb."
+  },
+  {
+    "slug": "butterfly-peacock-bass",
+    "common_name": "Butterfly Peacock Bass",
+    "scientific_name": "Cichla ocellaris",
+    "inat_taxon_id": 126567,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "Butterfly peacock",
+        "language": "English (name used by the Florida Fish and Wildlife Conservation Commission)",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      }
+    ],
+    "status_at_site": "Introduced (non-native): deliberately released by Florida's wildlife agency in 1984 into the large coastal canals of southeast Florida, partly to control other exotic fish such as spotted tilapia; native to the Amazon basin. The Florida Museum lists it among introduced fishes documented in Everglades waters. 149 research-grade iNaturalist records within 4 km; that count is the evidence for its presence at the trail. It cannot survive water colder than 60 F (about 16 C), so numbers here can be expected to fall after cold winters.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Warm, slow canals, ponds and lakes, favouring shady spots beside bridges, culverts, bends, dead ends and fallen trees; spawns and often feeds in shallow water along shorelines with overhanging plants. Intolerant of cold (below 60 F) and of salinity above 18 parts per thousand.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "30-36 (12-14 in) after 16-18 months; a 43 cm (17 in) fish weighs about 3 lb; largest Florida catch 65 (25.5 in)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 3 lb (1.4 kg) at 43 cm and up to 5 lb (2.3 kg) at 48 cm; Florida record 9.11 lb (4.1 kg); largest caught 12 lb (5.4 kg)",
+      "notes": "Lifespan thought to be about six years."
+    },
+    "appearance": "Shaped like a bass but brightly coloured: generally golden, with three black vertical bars on the sides that fade and may vanish in older fish, and a black spot circled by a yellow-gold halo on the tail fin. Breeding males grow a hump on the forehead.",
+    "behaviour": [
+      "Feeds only in daylight, almost entirely on other fish, which it runs down with great speed (FWC).",
+      "Favours shade next to structure such as culverts, bridges and fallen trees (FWC).",
+      "Both adults clear a flat, hard nest surface near shore and guard the eggs and young together, sometimes for several months (FWC).",
+      "Spawns and often feeds in shallow water along shorelines with overhanging vegetation (FWC)."
+    ],
+    "seasonality": "Present all year where winters allow. Spawning April to September, peaking in May and June (FWC). Killed by water below 60 F.",
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. A daytime fish: place one or a pair, 30 to 45 cm long, in the shade of the boardwalk, under overhanging branches or beside a culvert or piling, holding still and angled slightly head-up. From above it reads as a golden-olive bass shape with three dark saddles across the back and a gold-ringed spot on the tail: the most colourful fish in the water. Loop: hovering, then a very fast straight dash of several metres into a group of small fish, scattering them, and a curve back to the shade. In May-June show a pair side by side over a cleared patch of hard bottom in the shallows with a dense ball of fry, both adults charging anything that comes near. None active at night.",
+    "facts": [
+      {
+        "text": "Introduced by the Florida wildlife agency in 1984 into large coastal canals of southeast Florida; native to the Amazon River basin.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "It grows to 12-14 inches in its first 16-18 months; a 17-inch fish weighs about 3 pounds and a 19-inch fish up to 5 pounds; the Florida record is 9.11 pounds.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "Generally golden with three black vertical bars that fade in older fish and a black spot with a yellow-gold halo on the tail fin; breeding males develop a forehead hump.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "It feeds almost only on fish, using great speed to catch them, and only during daylight hours.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "Both adults prepare a flat hard nest surface near shore and guard the young, sometimes for several months; spawning runs from April to September with a peak in May and June.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "It cannot tolerate water below 60 F or salinity above 18 parts per thousand, and is abundant mainly in coastal Miami-Dade and Broward counties.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "It has helped reduce populations of exotic fish, especially spotted tilapia.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+      },
+      {
+        "text": "Butterfly peacock bass is among the introduced fishes documented in the fresh and brackish waters of the Everglades.",
+        "source": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species"
+      },
+      {
+        "text": "149 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/126567"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/",
+      "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species",
+      "https://www.inaturalist.org/taxa/126567"
+    ],
+    "confidence_notes": "No source fetched describes this fish at the Anhinga Trail or in Taylor Slough by name; FWC describes it as abundant mainly in the coastal canals, so its presence here rests on the iNaturalist count and the Florida Museum's general Everglades listing. No schooling behaviour, depth or IUCN status was found. The effect of cold winters on local numbers is an inference from the 60 F limit."
+  },
+  {
+    "slug": "spotted-tilapia",
+    "common_name": "Spotted Tilapia",
+    "scientific_name": "Pelmatolapia mariae",
+    "inat_taxon_id": 522998,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Introduced (non-native), from West Africa; first collected in Florida in 1974 and now widespread south of Lake Okeechobee. The Florida Museum lists it among introduced fishes documented in Everglades waters. 114 research-grade iNaturalist records within 4 km; that count is the evidence for its presence at the trail. Resident all year.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Slow-flowing canals, ponds and lakes throughout south Florida; needs hard, flat surfaces on which to lay its eggs.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "grows to about 33 (13 in); mature at about 18 (7 in)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to about 3 lb (1.4 kg)",
+      "notes": "Males grow larger; fish over 25 cm are usually males."
+    },
+    "appearance": "Shaped like a native sunfish but stouter. Light yellow to bronze with six to nine dark marks along each side: bold vertical bars in small fish, which break down into a row of spots as the fish grows. Some have red on the chin or throat, especially when spawning. Sometimes mistaken for an oscar.",
+    "behaviour": [
+      "Unlike Florida's other tilapias it does not brood eggs in the mouth: the pair lays about 2,000 sticky eggs on a hard, flat surface (FWC).",
+      "Both parents guard the eggs and young aggressively until the young are about an inch long (FWC).",
+      "An omnivore feeding low in the food chain: stomachs mostly hold detritus, diatoms, algae and sand (FWC)."
+    ],
+    "seasonality": "Present all year. Some spawn all year, but most spawning is in the cooler months, November to March (FWC), which coincides with the dry-season visitor peak.",
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Place pairs and small loose groups of yellowish-bronze, sunfish-shaped fish 12 to 25 cm long close to hard surfaces: boardwalk pilings, concrete edges, rocks and sunken logs near the bank. Young fish show bold dark bars, larger ones a line of dark spots along the side; from above they read as pale bronze ovals with dark cross-marks. Loop: grazing, pecking algae off a piling or the bottom, then drifting on. From November to March show a pair holding beside a flat surface with a swarm of tiny fry, darting out to drive off other fish and returning. Slower and less bold than the Mayan cichlid.",
+    "facts": [
+      {
+        "text": "It grows to about 13 inches and 3 pounds, matures at about 7 inches, and fish over 10 inches are typically male.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/"
+      },
+      {
+        "text": "Light yellow to bronze with 6-9 bars or spots along the side; small fish have bars that become spots as they grow, and some have reddish markings on the chin or throat.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/"
+      },
+      {
+        "text": "It lays about 2,000 sticky eggs on hard, flat surfaces, and both parents guard the young aggressively until they are about one inch long.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/"
+      },
+      {
+        "text": "Most spawning is from November to March, though some spawn all year.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/"
+      },
+      {
+        "text": "Native to West Africa; first collected in Florida in 1974; it became the most abundant fish in Miami-Dade canals, about 25% of fish by number and weight, and butterfly peacock bass were introduced to help control it.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/"
+      },
+      {
+        "text": "It is omnivorous, with stomachs mostly holding detritus, diatoms, algae and sand.",
+        "source": "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/"
+      },
+      {
+        "text": "Spotted tilapia is among the introduced fishes documented in the fresh and brackish waters of the Everglades.",
+        "source": "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species"
+      },
+      {
+        "text": "114 research-grade iNaturalist records near the site (within 4 km).",
+        "source": "https://www.inaturalist.org/taxa/522998"
+      }
+    ],
+    "sources": [
+      "https://myfwc.com/wildlifehabitats/profiles/freshwater/spotted-tilapia/",
+      "https://www.floridamuseum.ufl.edu/southflorida/habitats/freshwater-marshes/introduced-species",
+      "https://www.inaturalist.org/taxa/522998"
+    ],
+    "confidence_notes": "Only one detailed source (FWC) was fetched. No source describes this fish at the Anhinga Trail or in Taylor Slough by name, and none gives depth, schooling or IUCN status. Group sizes and placement near pilings are interpretation from its need for hard spawning surfaces. Older sources use the name Tilapia mariae."
+  }
+]

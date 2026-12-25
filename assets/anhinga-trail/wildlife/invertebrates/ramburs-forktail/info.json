@@ -1,0 +1,183 @@
+{
+ "slug": "ramburs-forktail",
+ "common_name": "Rambur's Forktail",
+ "scientific_name": "Ischnura ramburii",
+ "inat_taxon_id": 70191,
+ "inat_url": "https://www.inaturalist.org/taxa/70191",
+ "folder": "wildlife/invertebrates/ramburs-forktail",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 170,
+ "openly_licensed_observations": {
+  "near": 25,
+  "region": 303
+ },
+ "photos": [
+  {
+   "file": "ramburs-forktail-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 2.9,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2018-04-16",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/67623173",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109301344/original.jpg"
+  },
+  {
+   "file": "ramburs-forktail-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 3.9,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2024-04-06",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/206255391",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364782992/original.jpeg"
+  },
+  {
+   "file": "ramburs-forktail-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.3,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2016-12-24",
+   "license": "CC0 1.0",
+   "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/11290782",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059583/original.jpeg"
+  },
+  {
+   "file": "ramburs-forktail-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 2.8,
+   "place": "Miami-Dade County, Everglades National Park, US-FL, US",
+   "date": "2020-12-02",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/66283054",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106818149/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "ramburs-forktail",
+  "common_name": "Rambur's Forktail",
+  "scientific_name": "Ischnura ramburii",
+  "inat_taxon_id": 70191,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native damselfly. 170 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/70191]; abundance at the site rests on that count. Species in general: the most widespread forktail in the New World, from the USA to Chile, and present all year in the southern part of its range [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089].",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "grass-and-low-plants",
+   "air-low"
+  ],
+  "habitat": "Heavily vegetated ponds, lakes and marshes and sunlit slow stretches of streams, including brackish water [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "2.7-3.6",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Total length 27-36 mm, abdomen 21-29 mm, hindwing 15-19 mm [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]. No wingspan or weight figure found."
+  },
+  "appearance": "A small, very slender damselfly. Male: dark head with small pale green spots behind the eyes, green thorax with broad black stripes, abdomen dark above and pale on the sides, with a bright blue patch near the tip (all of segment 8 and part of 9) [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]. Females come in three looks: male-like; orange-red on the thorax and first two abdominal segments with a black thorax stripe and the rest of the abdomen dark; or the same pattern in olive-green. Young females that later turn green start out looking like the orange-red form [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]. At rest, damselflies usually hold the wings together over the back rather than spread like a dragonfly [https://www.nps.gov/ever/learn/nature/insects.htm].",
+  "behaviour": [
+   "Both sexes stay close to the water [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]",
+   "Males are not territorial [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]",
+   "Females are strongly predatory and often eat other damselflies of their own kind [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]",
+   "Mating pairs can stay joined in the wheel position for several hours, sometimes up to seven [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]",
+   "An unwilling female curls her abdomen downwards and flutters her wings to refuse a male [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]",
+   "Females usually lay eggs late in the afternoon, alone, into the underside of floating plants or debris [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]",
+   "Feeds on mosquitoes and other small insects [https://en.wikipedia.org/wiki/Ischnura_ramburii]"
+  ],
+  "seasonality": "Present all year in the southern parts of its range [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089]. No Florida-specific or site-specific months were found on the pages fetched.",
+  "conservation_status": "Wikipedia cites an IUCN Red List assessment (Paulson 2017) but the category is not shown on the page; category not confirmed from a fetched page [https://en.wikipedia.org/wiki/Ischnura_ramburii].",
+  "animation_notes": "INTERPRETATION: Tiny and easy to miss; place it low, within a hand's width or two of the water surface or ground, on grass and sedge stems, lily-pad edges and floating plant debris at the marsh margin. It perches lengthways along a stem with wings closed over its back. Flight is weak, slow and short: a hovering drift from one stem to the next a few tens of centimetres away, never high or fast. Scatter several singly through the waterside vegetation; mix green-and-blue males with a few orange females. Occasional pair joined in a heart-shaped wheel clinging to a stem for a long time. Late afternoon: a lone female curled on floating vegetation, tip of the abdomen probing beneath it.",
+  "facts": [
+   {
+    "text": "Total length is 27-36 mm, with a hindwing of 15-19 mm.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "Males are green on the thorax with black stripes and have blue on abdominal segment 8 and part of 9.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "Females occur in male-like, orange-red and olive-green forms.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "Females are highly predaceous and often cannibalistic.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "Males may hold a female in the wheel position for up to seven hours.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "Eggs are laid late in the afternoon on the underside of floating vegetation or debris.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "It is the most widespread forktail of the New World and flies year-round in the south of its range.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089"
+   },
+   {
+    "text": "170 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/70191"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/70191",
+   "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/43089",
+   "https://www.nps.gov/ever/learn/nature/insects.htm",
+   "https://en.wikipedia.org/wiki/Ischnura_ramburii"
+  ],
+  "confidence_notes": "Main source is the OdonataCentral field guide account (archived copy), a specialist source; Wikipedia adds little. Perch height and flight style are not described in the fetched pages, so the low, weak flight in animation_notes is interpretation. IUCN category not confirmed. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/247609989", "observed_on": "2024-10-16", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "damienxw", "license": "cc0", "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)", "photo_id": 442273125, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442273125/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/247547753", "observed_on": "2024-10-15", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "damienxw", "license": "cc0", "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)", "photo_id": 442144250, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442144250/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/248200804", "observed_on": "2024-10-19", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "sgalick", "license": "cc0", "attribution": "Samuel Paul Galick (sgalick on iNaturalist), no rights reserved (CC0)", "photo_id": 443432455, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443432455/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/93728769", "observed_on": "2021-09-04", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "adarrah", "license": "cc-by", "attribution": "(c) Abby Darrah, some rights reserved (CC BY)", "photo_id": 155383817, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/155383817/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/201739293", "observed_on": "2023-12-23", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "jlayman", "license": "cc-by", "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)", "photo_id": 356166712, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356166712/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20211713", "observed_on": "2019-01-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 31197322, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31197322/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/328011497", "observed_on": "2025-11-23", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.3, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 594237102, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/594237102/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290782", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.3, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16059593, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059593/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/106019485", "observed_on": "2022-01-31", "place": "Homestead, FL 33030, USA", "km_from_site": 0.3, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 178018001, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/178018001/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/19979873", "observed_on": "2019-01-23", "place": "Homestead, FL 33030, USA", "km_from_site": 0.3, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 30834214, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30834214/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/265178541", "observed_on": "2025-02-12", "place": "Anhinga Trail, Royal Palm VC, Miami-Dade County, FL, USA", "km_from_site": 0.3, "observer": "gwynmwilliams", "license": "cc-by", "attribution": "(c) gwynmwilliams, some rights reserved (CC BY)", "photo_id": 476271432, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476271432/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/20211727", "observed_on": "2019-01-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 31197369, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31197369/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290785", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16059607, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059607/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290785", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16059611, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059611/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/38010012", "observed_on": "2019-10-20", "place": "Everglades National Park - Anhinga Trail FL, USA", "km_from_site": 0.4, "observer": "cos-", "license": "cc-by-sa", "attribution": "(c) Cos, some rights reserved (CC BY-SA)", "photo_id": 60346331, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60346331/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/102392507", "observed_on": "2021-12-01", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 171148479, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/171148479/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290791", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16059683, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059683/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290791", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16059688, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059688/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/11290791", "observed_on": "2016-12-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.4, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 16059692, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16059692/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71127972", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 2.2, "observer": "elliotgreiner", "license": "cc-by", "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)", "photo_id": 115754405, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115754405/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/66283054", "observed_on": "2020-12-02", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 2.8, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 106818155, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106818155/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/204129698", "observed_on": "2024-03-25", "place": "Miami-Dade County, FL, USA", "km_from_site": 3.0, "observer": "mmmmbugs", "license": "cc-by", "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)", "photo_id": 360763340, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/360763340/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146661447", "observed_on": "2022-12-31", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 3.8, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252199896, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252199896/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146661447", "observed_on": "2022-12-31", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 3.8, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252199903, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252199903/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146661267", "observed_on": "2022-12-31", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 3.8, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252199578, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252199578/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146661267", "observed_on": "2022-12-31", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 3.8, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252199591, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252199591/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/37323072", "observed_on": "2020-01-02", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 4.0, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 59146736, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59146736/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/37323380", "observed_on": "2020-01-02", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 4.0, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 59147145, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59147145/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/328254882", "observed_on": "2025-11-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 4.2, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 594775454, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/594775454/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/9169025", "observed_on": "2017-12-07", "place": "Homestead, FL 33034, USA", "km_from_site": 5.0, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 12403144, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12403144/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/19207975", "observed_on": "2018-12-02", "place": "Long Pine Key, Florida, USA", "km_from_site": 5.2, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 29504090, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29504090/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202277365", "observed_on": "2024-03-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 5.3, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 357219932, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357219932/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202277365", "observed_on": "2024-03-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 5.3, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 357219947, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357219947/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/202277365", "observed_on": "2024-03-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 5.3, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 357219966, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357219966/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/1075466", "observed_on": "2014-10-30", "place": "Everglades National park", "km_from_site": 5.3, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 1348129, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1348129/original.JPG"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/257646061", "observed_on": "2025-01-06", "place": "Miami-Dade County, FL, USA", "km_from_site": 11.0, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 462215082, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462215082/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/293894939", "observed_on": "2025-06-19", "place": "Everglades National Park, Miami-Dade County, FL, USA", "km_from_site": 12.3, "observer": "nlblock", "license": "cc-by", "attribution": "(c) Nick Block, some rights reserved (CC BY)", "photo_id": 528940425, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/528940425/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/20060954", "observed_on": "2019-01-19", "place": "Homestead, FL, USA", "km_from_site": 17.6, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 30974691, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30974691/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/20060954", "observed_on": "2019-01-19", "place": "Homestead, FL, USA", "km_from_site": 17.6, "observer": "sambiology", "license": "cc-by", "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)", "photo_id": 30974694, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30974694/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/256744337", "observed_on": "2024-12-18", "place": "Miami-Dade County, FL, USA", "km_from_site": 18.7, "observer": "er-birds", "license": "cc-by", "attribution": "(c) er-birds, some rights reserved (CC BY)", "photo_id": 460401978, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460401978/original.jpeg"}
+ ]
+}

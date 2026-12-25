@@ -1,0 +1,140 @@
+{
+ "slug": "bumblebee-millipede",
+ "common_name": "Bumblebee Millipede",
+ "scientific_name": "Anadenobolus monilicornis",
+ "inat_taxon_id": 51602,
+ "inat_url": "https://www.inaturalist.org/taxa/51602",
+ "folder": "wildlife/marine-and-other/bumblebee-millipede",
+ "group": "marine-and-other",
+ "research_grade_records_within_4_km": 55,
+ "openly_licensed_observations": {
+  "near": 6,
+  "region": 253
+ },
+ "photos": [
+  {
+   "file": "bumblebee-millipede-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.0,
+   "place": "Everglades National Park, Homestead, FL, US",
+   "date": "2018-01-01",
+   "license": "CC BY 4.0",
+   "attribution": "(c) brendanboyd, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/133409221",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227237068/original.jpg"
+  },
+  {
+   "file": "bumblebee-millipede-2.jpg",
+   "taken_near_site": false,
+   "km_from_site": 111.1,
+   "place": "Pompano Beach, FL 33064, USA",
+   "date": "2025-07-22",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Reanne (\"Bean\") Dunn, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/300143521",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540770217/original.jpg"
+  },
+  {
+   "file": "bumblebee-millipede-3.jpg",
+   "taken_near_site": false,
+   "km_from_site": 60.9,
+   "place": "Allapattah, Miami, FL, USA",
+   "date": "2022-04-20",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/406915994",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747683385/original.jpg"
+  },
+  {
+   "file": "bumblebee-millipede-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 3.0,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2026-02-01",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom and T Herman, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/337023789",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612570256/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "bumblebee-millipede",
+  "common_name": "Bumblebee Millipede",
+  "scientific_name": "Anadenobolus monilicornis",
+  "inat_taxon_id": 51602,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "55 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/51602]; this count is the only evidence so far.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Not yet sourced."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: not yet written; no sourced behaviour available.",
+  "facts": [
+   {
+    "text": "55 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/51602"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/51602"
+  ],
+  "confidence_notes": "PLACEHOLDER: not yet researched because the shared hourly web-fetch limit was reached; no sizes or behaviour are sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/146647443", "observed_on": "2022-12-30", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.1, "observer": "brendanboyd", "license": "cc-by", "attribution": "(c) brendanboyd, some rights reserved (CC BY)", "photo_id": 252170249, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252170249/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/247547556", "observed_on": "2024-10-15", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "damienxw", "license": "cc0", "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)", "photo_id": 442143723, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442143723/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/13688434", "observed_on": "2018-06-17", "place": "Gumbo Limbo Trail, Florida, USA", "km_from_site": 0.1, "observer": "cli", "license": "cc-by", "attribution": "(c) Carl Linnér, some rights reserved (CC BY)", "photo_id": 20161825, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20161825/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/90602318", "observed_on": "2021-08-08", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 3.0, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 149758736, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/149758736/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/337023789", "observed_on": "2026-02-01", "place": "Miami-Dade County, FL, USA", "km_from_site": 3.0, "observer": "th92105", "license": "cc-by", "attribution": "(c) Tom and T Herman, some rights reserved (CC BY)", "photo_id": 612570295, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/612570295/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/263761255", "observed_on": "2025-03-03", "place": "Busway & SW 344 St, Florida City, FL 33034, USA", "km_from_site": 14.8, "observer": "crusty", "license": "cc-by", "attribution": "(c) Rusty, some rights reserved (CC BY)", "photo_id": 473897108, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/473897108/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/263761255", "observed_on": "2025-03-03", "place": "Busway & SW 344 St, Florida City, FL 33034, USA", "km_from_site": 14.8, "observer": "crusty", "license": "cc-by", "attribution": "(c) Rusty, some rights reserved (CC BY)", "photo_id": 473897128, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/473897128/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/247583708", "observed_on": "2024-10-16", "place": "Florida City, FL, USA", "km_from_site": 15.3, "observer": "damienxw", "license": "cc0", "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)", "photo_id": 442218756, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442218756/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141504194", "observed_on": "2022-11-06", "place": "SW 162nd Ave, Miami, FL, US", "km_from_site": 25.5, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 242438387, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242438387/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141504194", "observed_on": "2022-11-06", "place": "SW 162nd Ave, Miami, FL, US", "km_from_site": 25.5, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 242438372, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242438372/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141504194", "observed_on": "2022-11-06", "place": "SW 162nd Ave, Miami, FL, US", "km_from_site": 25.5, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 242438361, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242438361/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/414462033", "observed_on": "2026-11-12", "place": "Cutler Bay, FL, USA", "km_from_site": 32.5, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 762993979, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/762993979/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/110521118", "observed_on": "2022-04-05", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, Key Largo, FL, US", "km_from_site": 33.2, "observer": "carrieseltzer", "license": "cc-by", "attribution": "(c) Carrie Seltzer, some rights reserved (CC BY)", "photo_id": 186451268, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/186451268/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/110521118", "observed_on": "2022-04-05", "place": "Dagny Johnson Key Largo Hammock Botanical State Park, Key Largo, FL, US", "km_from_site": 33.2, "observer": "carrieseltzer", "license": "cc-by", "attribution": "(c) Carrie Seltzer, some rights reserved (CC BY)", "photo_id": 186451293, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/186451293/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/197362544", "observed_on": "2024-01-20", "place": "Key Largo, FL 33037, USA", "km_from_site": 34.7, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 347588226, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347588226/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/280755990", "observed_on": "2025-05-12", "place": "Key Largo, FL 33037, USA", "km_from_site": 34.9, "observer": "daniel_e", "license": "cc0", "attribution": "Daniel Estabrooks (daniel_e on iNaturalist), no rights reserved (CC0)", "photo_id": 504279161, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/504279161/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/280755990", "observed_on": "2025-05-12", "place": "Key Largo, FL 33037, USA", "km_from_site": 34.9, "observer": "daniel_e", "license": "cc0", "attribution": "Daniel Estabrooks (daniel_e on iNaturalist), no rights reserved (CC0)", "photo_id": 504279123, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/504279123/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/145931576", "observed_on": "2023-01-05", "place": "Fairchild Tropical Botanic Garden, Coral Gables, FL, US", "km_from_site": 46.7, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 250793318, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250793318/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/14024950", "observed_on": "2018-07-03", "place": "1201–1307 SW 99th Ave, Miami, FL, US", "km_from_site": 48.7, "observer": "steffiland", "license": "cc-by-sa", "attribution": "(c) steffiland, some rights reserved (CC BY-SA)", "photo_id": 20750457, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20750457/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/376398070", "observed_on": "2026-06-28", "place": "Memorial Dr, Coral Gables, FL, US", "km_from_site": 50.3, "observer": "luis_barreat", "license": "cc-by", "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)", "photo_id": 688193978, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/688193978/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/376398070", "observed_on": "2026-06-28", "place": "Memorial Dr, Coral Gables, FL, US", "km_from_site": 50.3, "observer": "luis_barreat", "license": "cc-by", "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)", "photo_id": 688193710, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/688193710/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/51322731", "observed_on": "2020-06-28", "place": "Coral Terrace, FL, USA", "km_from_site": 50.6, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 81531715, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/81531715/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/102801380", "observed_on": "2021-11-10", "place": "Islamorada, FL, USA", "km_from_site": 52.2, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 171924262, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/171924262/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/415112831", "observed_on": "2026-11-16", "place": "Main Hwy, Miami, FL, US", "km_from_site": 52.9, "observer": "luis_barreat", "license": "cc-by", "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)", "photo_id": 764316482, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/764316482/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/75906388", "observed_on": "2021-04-30", "place": "Inagua Ave, Miami, FL, US", "km_from_site": 54.3, "observer": "aphaywood", "license": "cc-by", "attribution": "(c) ahaywood.geo, some rights reserved (CC BY)", "photo_id": 124201812, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124201812/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/93804544", "observed_on": "2021-09-05", "place": "Trapp Ave, Miami, FL, US", "km_from_site": 54.5, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 155520456, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/155520456/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/157523010", "observed_on": "2023-04-28", "place": "SW 24th St, Miami, FL, US", "km_from_site": 56.0, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 272352101, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272352101/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/24318743", "observed_on": "2019-04-28", "place": "Vizcaya Museum & Gardens, Miami, FL, US", "km_from_site": 56.9, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 37602571, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37602571/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/24318743", "observed_on": "2019-04-28", "place": "Vizcaya Museum & Gardens, Miami, FL, US", "km_from_site": 56.9, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 37602656, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37602656/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/24318743", "observed_on": "2019-04-28", "place": "Vizcaya Museum & Gardens, Miami, FL, US", "km_from_site": 56.9, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 37602624, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37602624/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/24291471", "observed_on": "2019-04-28", "place": "Vizcaya Museum & Gardens, Miami, FL, US", "km_from_site": 56.9, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 37563691, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37563691/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/11835695", "observed_on": "2018-04-28", "place": "3120 Brickell Ave, Miami, FL, US", "km_from_site": 57.0, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 16935639, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16935639/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/194080061", "observed_on": "2023-12-14", "place": "Little Havana, Miami, FL, USA", "km_from_site": 57.0, "observer": "kemper", "license": "cc0", "attribution": "Yann Kemper (kemper on iNaturalist), no rights reserved (CC0)", "photo_id": 341053042, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341053042/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33337141", "observed_on": "2019-09-24", "place": "Simpson Park, Miami, FL, US", "km_from_site": 58.8, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 52354426, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52354426/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33337141", "observed_on": "2019-09-24", "place": "Simpson Park, Miami, FL, US", "km_from_site": 58.8, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 52354368, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52354368/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33337141", "observed_on": "2019-09-24", "place": "Simpson Park, Miami, FL, US", "km_from_site": 58.8, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 52354343, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52354343/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/302838095", "observed_on": "2025-08-01", "place": "Lincoln Rd, Miami Beach, FL, US", "km_from_site": 65.5, "observer": "lauraeise", "license": "cc0", "attribution": "lauraeise (lauraeise on iNaturalist), no rights reserved (CC0)", "photo_id": 545794874, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/545794874/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/302838095", "observed_on": "2025-08-01", "place": "Lincoln Rd, Miami Beach, FL, US", "km_from_site": 65.5, "observer": "lauraeise", "license": "cc0", "attribution": "lauraeise (lauraeise on iNaturalist), no rights reserved (CC0)", "photo_id": 545794902, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/545794902/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/302838095", "observed_on": "2025-08-01", "place": "Lincoln Rd, Miami Beach, FL, US", "km_from_site": 65.5, "observer": "lauraeise", "license": "cc0", "attribution": "lauraeise (lauraeise on iNaturalist), no rights reserved (CC0)", "photo_id": 545794926, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/545794926/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/318684689", "observed_on": "2025-10-02", "place": "City Center, Miami Beach, FL 33139, USA", "km_from_site": 65.6, "observer": "dave_aitel", "license": "cc0", "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)", "photo_id": 576085156, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/576085156/original.jpg"}
+ ]
+}

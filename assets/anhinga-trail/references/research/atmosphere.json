@@ -1,0 +1,1023 @@
+{
+  "climate": {
+    "summary": "A hot, humid, strongly two-season climate just above sea level. A warm dry season runs from about November or December to April or mid-May, with clear skies, low humidity, days in the upper 70s to low 80s F (about 25-28 C) and nights in the 50s F (about 12-15 C). A hot wet season runs from about mid-May to October or November, with daytime highs around 90-93 F (32-34 C), nights near 72-74 F (22-23 C), humidity above 90 percent and rain on more than half the days. The Royal Palm station averages about 57 inches (1,457 mm) of rain a year, roughly three-quarters of it from May to October. There is no snow; rare strong cold fronts can bring near-freezing nights.",
+    "monthly_table": {
+      "station": "Royal Palm Ranger Station, Florida (the station at this site)",
+      "period": "1991-2020 normals; extremes 1949 to present",
+      "source": "https://en.wikipedia.org/wiki/Everglades_National_Park",
+      "source_note": "Wikipedia climate table, which cites NOAA. Not checked against NOAA directly.",
+      "months": [
+        {
+          "month": "Jan",
+          "mean_max_f": 78.0,
+          "mean_max_c": 25.6,
+          "mean_min_f": 55.1,
+          "mean_min_c": 12.8,
+          "precip_in": 1.7,
+          "precip_mm": 43,
+          "precip_days": 6.6,
+          "record_high_f": 92,
+          "record_low_f": 24
+        },
+        {
+          "month": "Feb",
+          "mean_max_f": 80.9,
+          "mean_max_c": 27.2,
+          "mean_min_f": 56.5,
+          "mean_min_c": 13.6,
+          "precip_in": 1.82,
+          "precip_mm": 46,
+          "precip_days": 6.5,
+          "record_high_f": 97,
+          "record_low_f": 29
+        },
+        {
+          "month": "Mar",
+          "mean_max_f": 83.3,
+          "mean_max_c": 28.5,
+          "mean_min_f": 58.0,
+          "mean_min_c": 14.4,
+          "precip_in": 1.93,
+          "precip_mm": 49,
+          "precip_days": 6.7,
+          "record_high_f": 101,
+          "record_low_f": 31
+        },
+        {
+          "month": "Apr",
+          "mean_max_f": 86.4,
+          "mean_max_c": 30.2,
+          "mean_min_f": 62.0,
+          "mean_min_c": 16.7,
+          "precip_in": 2.85,
+          "precip_mm": 72,
+          "precip_days": 6.3,
+          "record_high_f": 102,
+          "record_low_f": 37
+        },
+        {
+          "month": "May",
+          "mean_max_f": 89.4,
+          "mean_max_c": 31.9,
+          "mean_min_f": 66.6,
+          "mean_min_c": 19.2,
+          "precip_in": 5.84,
+          "precip_mm": 148,
+          "precip_days": 10.9,
+          "record_high_f": 107,
+          "record_low_f": 49
+        },
+        {
+          "month": "Jun",
+          "mean_max_f": 91.1,
+          "mean_max_c": 32.8,
+          "mean_min_f": 72.0,
+          "mean_min_c": 22.2,
+          "precip_in": 9.0,
+          "precip_mm": 229,
+          "precip_days": 17.2,
+          "record_high_f": 104,
+          "record_low_f": 50
+        },
+        {
+          "month": "Jul",
+          "mean_max_f": 92.5,
+          "mean_max_c": 33.6,
+          "mean_min_f": 73.5,
+          "mean_min_c": 23.1,
+          "precip_in": 6.82,
+          "precip_mm": 173,
+          "precip_days": 17.2,
+          "record_high_f": 102,
+          "record_low_f": 66
+        },
+        {
+          "month": "Aug",
+          "mean_max_f": 92.6,
+          "mean_max_c": 33.7,
+          "mean_min_f": 74.3,
+          "mean_min_c": 23.5,
+          "precip_in": 8.57,
+          "precip_mm": 218,
+          "precip_days": 19.2,
+          "record_high_f": 103,
+          "record_low_f": 66
+        },
+        {
+          "month": "Sep",
+          "mean_max_f": 91.3,
+          "mean_max_c": 32.9,
+          "mean_min_f": 74.2,
+          "mean_min_c": 23.4,
+          "precip_in": 9.01,
+          "precip_mm": 229,
+          "precip_days": 18.3,
+          "record_high_f": 105,
+          "record_low_f": 64
+        },
+        {
+          "month": "Oct",
+          "mean_max_f": 88.0,
+          "mean_max_c": 31.1,
+          "mean_min_f": 70.9,
+          "mean_min_c": 21.6,
+          "precip_in": 5.55,
+          "precip_mm": 141,
+          "precip_days": 12.6,
+          "record_high_f": 106,
+          "record_low_f": 49
+        },
+        {
+          "month": "Nov",
+          "mean_max_f": 83.2,
+          "mean_max_c": 28.4,
+          "mean_min_f": 63.8,
+          "mean_min_c": 17.7,
+          "precip_in": 2.39,
+          "precip_mm": 61,
+          "precip_days": 7.8,
+          "record_high_f": 99,
+          "record_low_f": 31
+        },
+        {
+          "month": "Dec",
+          "mean_max_f": 80.0,
+          "mean_max_c": 26.7,
+          "mean_min_f": 58.6,
+          "mean_min_c": 14.8,
+          "precip_in": 1.88,
+          "precip_mm": 48,
+          "precip_days": 6.6,
+          "record_high_f": 95,
+          "record_low_f": 27
+        }
+      ],
+      "annual": {
+        "mean_max_f": 86.4,
+        "mean_max_c": 30.2,
+        "mean_min_f": 65.5,
+        "mean_min_c": 18.6,
+        "precip_in": 57.36,
+        "precip_mm": 1457,
+        "precip_days": 135.9,
+        "record_high_f": 107,
+        "record_low_f": 24
+      }
+    },
+    "monthly_table_nps": {
+      "station": "Royal Palm area (as labelled on the NPS weather page)",
+      "period": "not stated on the page",
+      "source": "https://www.nps.gov/ever/planyourvisit/weather.htm",
+      "source_note": "NPS page updated 14 Feb 2025; it credits the Southeast Regional Climate Center.",
+      "months": [
+        {
+          "month": "Jan",
+          "mean_max_f": 78,
+          "mean_max_c": 25,
+          "mean_min_f": 54,
+          "mean_min_c": 12,
+          "precip_in": 1.65,
+          "precip_mm": 42
+        },
+        {
+          "month": "Feb",
+          "mean_max_f": 80,
+          "mean_max_c": 27,
+          "mean_min_f": 56,
+          "mean_min_c": 13,
+          "precip_in": 1.85,
+          "precip_mm": 47
+        },
+        {
+          "month": "Mar",
+          "mean_max_f": 82,
+          "mean_max_c": 28,
+          "mean_min_f": 58,
+          "mean_min_c": 15,
+          "precip_in": 1.92,
+          "precip_mm": 49
+        },
+        {
+          "month": "Apr",
+          "mean_max_f": 85,
+          "mean_max_c": 29,
+          "mean_min_f": 61,
+          "mean_min_c": 16,
+          "precip_in": 2.77,
+          "precip_mm": 70
+        },
+        {
+          "month": "May",
+          "mean_max_f": 88,
+          "mean_max_c": 31,
+          "mean_min_f": 66,
+          "mean_min_c": 19,
+          "precip_in": 5.86,
+          "precip_mm": 149
+        },
+        {
+          "month": "Jun",
+          "mean_max_f": 90,
+          "mean_max_c": 32,
+          "mean_min_f": 71,
+          "mean_min_c": 22,
+          "precip_in": 9.07,
+          "precip_mm": 230
+        },
+        {
+          "month": "Jul",
+          "mean_max_f": 91,
+          "mean_max_c": 33,
+          "mean_min_f": 73,
+          "mean_min_c": 23,
+          "precip_in": 7.07,
+          "precip_mm": 180
+        },
+        {
+          "month": "Aug",
+          "mean_max_f": 92,
+          "mean_max_c": 33,
+          "mean_min_f": 73,
+          "mean_min_c": 23,
+          "precip_in": 8.3,
+          "precip_mm": 211
+        },
+        {
+          "month": "Sep",
+          "mean_max_f": 91,
+          "mean_max_c": 32,
+          "mean_min_f": 73,
+          "mean_min_c": 23,
+          "precip_in": 8.71,
+          "precip_mm": 221
+        },
+        {
+          "month": "Oct",
+          "mean_max_f": 87,
+          "mean_max_c": 31,
+          "mean_min_f": 70,
+          "mean_min_c": 21,
+          "precip_in": 5.54,
+          "precip_mm": 141
+        },
+        {
+          "month": "Nov",
+          "mean_max_f": 83,
+          "mean_max_c": 28,
+          "mean_min_f": 63,
+          "mean_min_c": 17,
+          "precip_in": 2.28,
+          "precip_mm": 58
+        },
+        {
+          "month": "Dec",
+          "mean_max_f": 79,
+          "mean_max_c": 26,
+          "mean_min_f": 57,
+          "mean_min_c": 14,
+          "precip_in": 1.37,
+          "precip_mm": 35
+        }
+      ],
+      "annual": {
+        "mean_max_f": 85,
+        "mean_max_c": 30,
+        "mean_min_f": 65,
+        "mean_min_c": 18,
+        "precip_in": 56.4,
+        "precip_mm": 1432
+      }
+    },
+    "computed_not_sourced": {
+      "note": "My arithmetic from the 1991-2020 table above.",
+      "may_to_october_rain_in": 44.79,
+      "may_to_october_share_of_annual_percent": 78.1,
+      "november_to_april_rain_in": 12.57,
+      "november_to_april_share_of_annual_percent": 21.9,
+      "wettest_months": "June and September (about 9.0 in each)",
+      "driest_month": "January (1.70 in)"
+    },
+    "facts": [
+      {
+        "text": "At the Royal Palm Ranger Station the 1991-2020 normal daily maximum runs from 78.0 F (25.6 C) in January to 92.6 F (33.7 C) in August, and the daily minimum from 55.1 F (12.8 C) in January to 74.3 F (23.5 C) in August (Wikipedia, citing NOAA).",
+        "source": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      },
+      {
+        "text": "Normal annual rainfall at the station is 57.36 in (1,457 mm) on about 136 days; June and September are wettest at about 9.0 in (229 mm) each and January driest at 1.70 in (43 mm); rain falls on 17 to 19 days in each month from June to September (Wikipedia, citing NOAA).",
+        "source": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      },
+      {
+        "text": "NPS describes the dry season as roughly December to mid-May, with temperatures from the low 50s to upper 70s F (12-25 C), low humidity and about a quarter of the year's rain, and the wet season as roughly mid-May to November, with temperatures in the low 90s F and hot, humid air.",
+        "source": "https://www.nps.gov/ever/planyourvisit/weather.htm"
+      },
+      {
+        "text": "NPS's dry-season page gives November to April, average highs of 77 F and lows of 53 F, low humidity and clear skies, with strong cold fronts occasionally and rarely bringing near-freezing conditions.",
+        "source": "https://www.nps.gov/ever/planyourvisit/dryseason.htm"
+      },
+      {
+        "text": "NPS's wet-season page gives May to November, average highs of 90 F, humidity over 90 percent and a heat index over 100 F.",
+        "source": "https://www.nps.gov/ever/planyourvisit/wetseason.htm"
+      },
+      {
+        "text": "At 90 F (32 C) under very high humidity the heat index is about 105 F (41 C).",
+        "source": "https://www.nps.gov/ever/planyourvisit/weather.htm"
+      },
+      {
+        "text": "South Florida gets about 70 percent of its annual rainfall in the six-month wet season from May to October.",
+        "source": "https://www.nps.gov/articles/000/from-trickle-to-torrent-what-s-up-with-water-levels-at-everglades-national-park.htm"
+      },
+      {
+        "text": "The NPS audio tour at the trail gives rainfall of about 55 to 65 inches (140-165 cm) a year, a wet season of May to October and a dry season of November to April.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-1.htm"
+      },
+      {
+        "text": "At Miami (1956-1997 records) the rainy season starts on a median date of 21 May, when the dew point rises above 70 F and stays there, and ends on a median date of 17 October; it lasts 152 days on average and brings about 69 percent of the year's rain, with summer dew points in the lower to middle 70s F and minima rarely below 70 F.",
+        "source": "https://weather.gov/mfl/summer_season"
+      },
+      {
+        "text": "The Atlantic hurricane season runs from 1 June to 30 November.",
+        "source": "https://www.nps.gov/ever/planyourvisit/weather.htm"
+      },
+      {
+        "text": "Station extremes since 1949 are listed as 107 F (42 C) and 24 F (-4 C) (Wikipedia, citing NOAA).",
+        "source": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: Build two looks. Dry season (December to April): crisp, low-humidity air, deep blue sky, long clear views, comfortable warmth by mid-morning and cool dawns around 13 C when alligators are sluggish and wait for sun. Wet season (June to September): heavy, hazy, saturated air by 9 am, very hot, with the day almost always interrupted by a storm. May, October and November are transitional. No snow or ice ever needs showing; a frosty dawn would be a rare freak event. Sources disagree by a month or so on where the seasons begin and end (NPS pages variously use November-April, December to mid-May, and April-October for the wet season on its hours page), so treat mid-May and late October to November as the turning points. Some of the station's record highs (107 F in May, 106 F in October) look suspect to me and should not be used for scene design."
+  },
+  "water": {
+    "summary": "Fresh water only; no tide reaches Royal Palm. The trail stands in Taylor Slough, a shallow, very slow marsh river that carries rain and overflow south to Florida Bay. Water level, not temperature, is the master variable. Through the wet season the marsh floods widely and flows; from November it slowly drains and shrinks back into the deeper sloughs, canals, borrow pits and alligator holes, and fish, turtles, alligators and birds are funnelled into those. The deepened slough and borrow pond along the Anhinga Trail hold water all year, which is why the trail is at its best when everything around it is driest, in late winter.",
+    "facts": [
+      {
+        "text": "A slough is a low-lying channel that stays flooded almost year-round and moves at a leisurely 100 feet (30 m) a day; Taylor Slough is the smaller, narrower slough east of Shark River Slough and drains to Florida Bay.",
+        "source": "https://www.nps.gov/ever/learn/nature/freshwaterslough.htm"
+      },
+      {
+        "text": "Across the Everglades the sheet of water can move up to 1 mile (1.6 km) a day in summer in a sheet more than 30 miles wide, and slows to about 100 feet a day in winter as the flow narrows into sloughs a few miles wide.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-2-the-flow-of-life.htm"
+      },
+      {
+        "text": "At the bridge on the Anhinga Trail the water may be still or gone in the dry winter, while in peak summer a strong stream runs through, draining the prairie to the north.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-2-the-flow-of-life.htm"
+      },
+      {
+        "text": "As the rains stop, water drains into narrower sloughs, which become nutrient-rich corridors that draw wildlife in the dry winter.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-2-the-flow-of-life.htm"
+      },
+      {
+        "text": "In the dry season water recedes and concentrates into deeper channels such as the one at Gator Point, gathering wildlife; in summer wildlife is scattered over the flooded landscape; at the lowest levels an old ceramic culvert pipe is exposed.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm"
+      },
+      {
+        "text": "Wildlife on the Anhinga Trail is most concentrated in winter, during the dry season, when water levels are lower.",
+        "source": "https://www.nps.gov/places/anhinga-trail.htm"
+      },
+      {
+        "text": "In the wet season rising water changes the landscape and animals spread out, making wildlife harder to see.",
+        "source": "https://www.nps.gov/ever/planyourvisit/wetseason.htm"
+      },
+      {
+        "text": "Taylor Slough at the trail holds water year-round.",
+        "source": "https://www.nps.gov/subjects/southfloridacollections/archeology-at-anhinga-trail.htm"
+      },
+      {
+        "text": "The part of Taylor Slough that the trail enters was deepened when the Ingraham Highway was built (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Taylor_Slough"
+      },
+      {
+        "text": "The water beside the trail was dredged in 1968 in a project meant to increase aquatic wildlife habitat.",
+        "source": "https://www.nps.gov/subjects/southfloridacollections/archeology-at-anhinga-trail.htm"
+      },
+      {
+        "text": "Water levels can change drastically from month to month; as water dries, fish concentrate in smaller areas, making it easier for wood storks and anhingas to catch food for their young.",
+        "source": "https://home.nps.gov/ever/forkids/everglades-seasons.htm"
+      },
+      {
+        "text": "A Taylor Slough staff gauge north of the main park road read 5.18 feet above sea level on 10 October 2020 and 5.66 feet two weeks later, in an autumn when park water levels were among the highest on record; levels were then expected to fall gradually over the next five months.",
+        "source": "https://www.nps.gov/articles/000/from-trickle-to-torrent-what-s-up-with-water-levels-at-everglades-national-park.htm"
+      },
+      {
+        "text": "Historically the Everglades held up to about three feet of water, according to a park ecologist.",
+        "source": "https://www.nps.gov/articles/000/from-trickle-to-torrent-what-s-up-with-water-levels-at-everglades-national-park.htm"
+      },
+      {
+        "text": "The Everglades is nutrient-poor; periphyton, a spongy mat of algae and microscopic life on the bottom, on grass stems and on exposed surfaces, is the base of the food web.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-2-the-flow-of-life.htm"
+      },
+      {
+        "text": "The slough bottom at the trail is peat.",
+        "source": "https://www.wuwf.org/unearthing-florida/2025-03-10/the-underwater-history-at-anhinga-trail"
+      },
+      {
+        "text": "Alligators dig and maintain alligator holes, which keep water through the winter dry season and, except in severe drought, all year; alligators stop foraging when water falls below about 68 to 73 F.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "The nearby Old Ingraham Highway roadbed can flood in the wetter months.",
+        "source": "https://www.nps.gov/places/old-ingraham-highway.htm"
+      },
+      {
+        "text": "Tropical Storm Eta dropped up to 16 inches of rain on parts of South Florida in mid-November 2020.",
+        "source": "https://www.nps.gov/articles/000/from-trickle-to-torrent-what-s-up-with-water-levels-at-everglades-national-park.htm"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: No tide, no surf, no visible current most of the time: the water surface should be flat and dark, moving only where a channel passes under the bridge in summer. Make water level a seasonal control. Wet season (roughly June to October): water high and wide, marsh flooded out among the sawgrass, lily pads floating high, few animals in view. Dry-down (November to January): margins start to show, more birds each week. Late dry season (February to April): water confined to the dug pond, canal and slough pools, mud and peat banks exposed, alligators hauled out in rows, fish dimpling a crowded surface, wading birds packed along the edges. No source gave depths or clarity at the trail, so do not state them; a tea-dark, clear-to-the-bottom-in-the-shallows look over peat with greenish-brown periphyton mats is my assumption and should be checked against photographs. Water temperature was not found."
+  },
+  "sky_and_weather": {
+    "summary": "Dry season: mostly clear skies, low humidity and a steady breeze, broken now and then by a cold front. Wet season: mornings start bright and steamy, cumulus builds through the day and thunderstorms, usually in the afternoon and usually brief but violent, are close to a daily event; slow-moving storms can drop several inches. June to November is hurricane season. The trail is flat and open, so the sky takes up most of the view.",
+    "modelled_monthly_table": {
+      "place": "Homestead, Florida (25.468 N, 80.478 W, about 16 km from the site)",
+      "source": "https://www.gaisma.com/en/location/homestead-florida.html",
+      "source_note": "Gaisma, using NASA Langley surface meteorology and New et al. 2002; gridded estimates, not station readings.",
+      "months": [
+        {
+          "month": "Jan",
+          "insolation_kwh_m2_day": 3.81,
+          "clearness_index": 0.58,
+          "wind_m_s": 5.82,
+          "wet_days": 7.0
+        },
+        {
+          "month": "Feb",
+          "insolation_kwh_m2_day": 4.67,
+          "clearness_index": 0.6,
+          "wind_m_s": 5.82,
+          "wet_days": 6.3
+        },
+        {
+          "month": "Mar",
+          "insolation_kwh_m2_day": 5.66,
+          "clearness_index": 0.62,
+          "wind_m_s": 5.94,
+          "wet_days": 6.1
+        },
+        {
+          "month": "Apr",
+          "insolation_kwh_m2_day": 6.61,
+          "clearness_index": 0.64,
+          "wind_m_s": 4.98,
+          "wet_days": 5.1
+        },
+        {
+          "month": "May",
+          "insolation_kwh_m2_day": 6.92,
+          "clearness_index": 0.63,
+          "wind_m_s": 4.78,
+          "wet_days": 10.1
+        },
+        {
+          "month": "Jun",
+          "insolation_kwh_m2_day": 6.38,
+          "clearness_index": 0.57,
+          "wind_m_s": 3.89,
+          "wet_days": 15.1
+        },
+        {
+          "month": "Jul",
+          "insolation_kwh_m2_day": 6.68,
+          "clearness_index": 0.6,
+          "wind_m_s": 3.88,
+          "wet_days": 15.0
+        },
+        {
+          "month": "Aug",
+          "insolation_kwh_m2_day": 6.25,
+          "clearness_index": 0.59,
+          "wind_m_s": 3.72,
+          "wet_days": 17.3
+        },
+        {
+          "month": "Sep",
+          "insolation_kwh_m2_day": 5.42,
+          "clearness_index": 0.56,
+          "wind_m_s": 4.2,
+          "wet_days": 16.6
+        },
+        {
+          "month": "Oct",
+          "insolation_kwh_m2_day": 4.77,
+          "clearness_index": 0.58,
+          "wind_m_s": 5.13,
+          "wet_days": 13.3
+        },
+        {
+          "month": "Nov",
+          "insolation_kwh_m2_day": 3.91,
+          "clearness_index": 0.56,
+          "wind_m_s": 6.03,
+          "wet_days": 8.7
+        },
+        {
+          "month": "Dec",
+          "insolation_kwh_m2_day": 3.51,
+          "clearness_index": 0.56,
+          "wind_m_s": 5.78,
+          "wet_days": 6.4
+        }
+      ]
+    },
+    "facts": [
+      {
+        "text": "In the wet season afternoon thunderstorms are expected daily, with heavy rain that usually passes quickly; sudden storms are possible at any time.",
+        "source": "https://www.nps.gov/ever/planyourvisit/wetseason.htm"
+      },
+      {
+        "text": "Sea-breeze thunderstorms can occur almost daily at times, last from a few minutes to several hours, and when slow-moving can drop several inches of rain.",
+        "source": "https://www.nps.gov/ever/planyourvisit/weather.htm"
+      },
+      {
+        "text": "In the South Florida rainy season showers or thunderstorms are almost a daily occurrence: with an easterly wind, late-night and morning showers fall on the coast and afternoon storms inland; with light winds, afternoon storms develop over south-east Florida and affect most areas.",
+        "source": "https://weather.gov/mfl/summer_season"
+      },
+      {
+        "text": "The dry season brings low humidity and clear skies, with occasional strong cold fronts.",
+        "source": "https://www.nps.gov/ever/planyourvisit/dryseason.htm"
+      },
+      {
+        "text": "Hurricane season is 1 June to 30 November, and hurricanes and tropical storms can close the park at short notice.",
+        "source": "https://www.nps.gov/articles/plan-your-everglades-vacation-like-a-park-ranger.htm"
+      },
+      {
+        "text": "Rain falls on about 17 to 19 days a month from June to September and on 6 to 7 days a month from December to April at the Royal Palm station (Wikipedia, citing NOAA).",
+        "source": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      },
+      {
+        "text": "Gridded estimates for nearby Homestead give mean wind of about 5.8 to 6.0 m/s from November to March, falling to about 3.7 to 3.9 m/s from June to August, and a sky clearness index highest in March to May (0.62-0.64) and lowest in September, November and December (0.56).",
+        "source": "https://www.gaisma.com/en/location/homestead-florida.html"
+      },
+      {
+        "text": "On a sunny spring day a visitor found the air warm and calm; a cool, overcast night produced few alligator sightings.",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "Mosquitoes are worse on overcast days, at dusk and dawn, and in summer.",
+        "source": "https://nps.gov/ever/planyourvisit/safety.htm"
+      },
+      {
+        "text": "In the park's sound monitoring, summer 2008 recordings in the nearby pinelands were dominated by wind and heavy weather from Tropical Storms Fay and Hanna and Hurricane Gustav.",
+        "source": "https://www.nps.gov/ever/learn/nature/eversoundscape.htm"
+      },
+      {
+        "text": "Sky-quality readings reported for the park are 21.31 to 21.54 on a Sky Quality Meter, about Bortle class 4 (Wikipedia; location within the park not given).",
+        "source": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: A day in the wet season should follow one shape: clear, glaring, humid morning; small cumulus by late morning; towering cloud and a darkening sky early to mid afternoon; a short violent downpour with lightning and a gust front; then steaming boards, dripping pond apples and a washed, golden late afternoon. A day in the dry season is stable: blue sky with fair-weather cumulus or high cirrus, a noticeable breeze rippling the sawgrass and the open water, and now and then a grey, breezy, cooler day behind a cold front. I found no source for morning mist or fog at this site, so radiation fog over the marsh at winter dawn, though plausible for a wet flat landscape, is UNVERIFIED and should be used sparingly or checked. The wind and clearness figures are modelled for Homestead, not measured at the trail. Night sky: a rural but not pristine sky; the glow of the Miami area on the horizon is my assumption, not sourced."
+  },
+  "sun_and_light": {
+    "summary": "At 25.4 degrees north the day length changes only modestly, from about 10 hours 33 minutes in late December to about 13 hours 43 minutes in late June. Midwinter sunrise is about 7:05 am and sunset about 5:38 pm (Eastern Standard Time); midsummer sunrise is about 6:32 am and sunset about 8:16 pm (Eastern Daylight Time). Twilight is short, about 25 minutes. The sun is high: even at the December solstice it stands about 40 degrees up at clock noon, and in June it is almost overhead at solar noon. NPS singles the trail out for sunrise and sunset, with wide sky over water and grass.",
+    "sun_table": {
+      "place": "Homestead, Florida (25.46833 N, 80.47778 W), the nearest listed place, about 16 km east-north-east of the trail",
+      "source": "https://www.gaisma.com/en/location/homestead-florida.html",
+      "time_zone": "US Eastern: EST (UTC-5) in winter, EDT (UTC-4) in summer; times are local clock times",
+      "rows": [
+        {
+          "date": "June solstice (sun-path figures)",
+          "sunrise": "06:32",
+          "sunset": "20:16",
+          "clock": "EDT"
+        },
+        {
+          "date": "about 25 June",
+          "sunrise": "06:33",
+          "sunset": "20:16",
+          "day_length": "13:43",
+          "dawn": "06:07",
+          "dusk": "20:42",
+          "clock": "EDT"
+        },
+        {
+          "date": "about 25 September (three days after the equinox)",
+          "sunrise": "07:12",
+          "sunset": "19:14",
+          "day_length": "12:02",
+          "dawn": "06:49",
+          "dusk": "19:37",
+          "clock": "EDT"
+        },
+        {
+          "date": "December solstice (sun-path figures)",
+          "sunrise": "07:04",
+          "sunset": "17:37",
+          "clock": "EST"
+        },
+        {
+          "date": "25 December 2026",
+          "sunrise": "07:05",
+          "sunset": "17:39",
+          "day_length": "10:34",
+          "dawn": "06:40",
+          "dusk": "18:04",
+          "clock": "EST"
+        },
+        {
+          "date": "about 25 January",
+          "sunrise": "07:08",
+          "sunset": "18:00",
+          "day_length": "10:52",
+          "dawn": "06:44",
+          "dusk": "18:24",
+          "clock": "EST"
+        },
+        {
+          "date": "about 25 February",
+          "sunrise": "06:50",
+          "sunset": "18:20",
+          "day_length": "11:30",
+          "dawn": "06:27",
+          "dusk": "18:44",
+          "clock": "EST"
+        },
+        {
+          "date": "about 25 March (five days after the equinox)",
+          "sunrise": "07:21",
+          "sunset": "19:35",
+          "day_length": "12:14",
+          "dawn": "06:58",
+          "dusk": "19:58",
+          "clock": "EDT"
+        },
+        {
+          "date": "about 25 October",
+          "sunrise": "07:26",
+          "sunset": "18:45",
+          "day_length": "11:19",
+          "dawn": "07:03",
+          "dusk": "19:08",
+          "clock": "EDT"
+        },
+        {
+          "date": "about 25 November",
+          "sunrise": "06:47",
+          "sunset": "17:31",
+          "day_length": "10:44",
+          "dawn": "06:22",
+          "dusk": "17:56",
+          "clock": "EST"
+        }
+      ],
+      "sun_elevation_at_12_00_clock_time_deg": {
+        "June solstice": 70,
+        "December solstice": 40,
+        "January": 44,
+        "February": 53,
+        "March": 56,
+        "April": 66,
+        "May": 71,
+        "July": 69,
+        "August": 65,
+        "September": 58,
+        "October": 50,
+        "November": 44
+      }
+    },
+    "computed_not_sourced": {
+      "note": "Calculated by me from the site latitude and longitude (25.3823, -80.6094) with standard spherical formulas, ignoring refraction; not from a published table.",
+      "sunrise_azimuth_deg": {
+        "June solstice": 63.9,
+        "equinoxes": 90.0,
+        "December solstice": 116.1
+      },
+      "sunset_azimuth_deg": {
+        "June solstice": 296.1,
+        "equinoxes": 270.0,
+        "December solstice": 243.9
+      },
+      "solar_noon_altitude_deg": {
+        "June solstice": 88.1,
+        "equinoxes": 64.6,
+        "December solstice": 41.2
+      },
+      "mean_solar_noon_clock_time": "about 12:22 EST (13:22 EDT), varying by roughly a quarter of an hour either way through the year",
+      "offset_from_sun_table_place": "The trail is about 16 km from the Homestead point and 0.13 degrees further west, so sunrise and sunset come roughly half a minute later than the table.",
+      "first_and_last_light": "First light comes from the east-north-east in summer (about 64 degrees), due east at the equinoxes and the east-south-east in winter (about 116 degrees); last light from the west-north-west in summer (about 296 degrees) and west-south-west in winter (about 244 degrees)."
+    },
+    "facts": [
+      {
+        "text": "At Homestead the June-solstice sunrise is 06:32 and sunset 20:16, and the December-solstice sunrise 07:04 and sunset 17:37, local clock time.",
+        "source": "https://www.gaisma.com/en/location/homestead-florida.html"
+      },
+      {
+        "text": "Day length at Homestead ranges from about 10 h 33 min in the second half of December to about 13 h 43 min in late June; around the equinoxes it is 12 h 2 min (25 September) and 12 h 14 min (25 March).",
+        "source": "https://www.gaisma.com/en/location/homestead-florida.html"
+      },
+      {
+        "text": "Dawn and dusk (twilight) at Homestead begin and end about 23 to 26 minutes before sunrise and after sunset all year.",
+        "source": "https://www.gaisma.com/en/location/homestead-florida.html"
+      },
+      {
+        "text": "The sun's elevation at 12:00 clock time at Homestead is 40 degrees at the December solstice and 70 degrees at the June solstice.",
+        "source": "https://www.gaisma.com/en/location/homestead-florida.html"
+      },
+      {
+        "text": "NPS describes the Anhinga Trail's scenery as wide sky over water and grass and says it is popular for sunrise and sunset viewing.",
+        "source": "https://www.nps.gov/places/anhinga-trail.htm"
+      },
+      {
+        "text": "The trail is fully exposed to the sun, while the Gumbo Limbo Trail runs entirely under forest.",
+        "source": "https://npplan.com/parks-by-state/florida-national-parks/everglades-national-park-park-at-a-glance/everglades-national-park-hiking/everglades-national-park-gumbo-limbo-trail/"
+      },
+      {
+        "text": "In winter alligators bask as the sun rises higher; in summer they are easier to spot in the early morning.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Anhingas spread their wings to sun themselves, usually with their backs to the sun, because they lose body heat quickly.",
+        "source": "https://www.nps.gov/ever/learn/nature/anhinga.htm"
+      },
+      {
+        "text": "On night walks rangers ask visitors to keep torches off for the first minutes so their eyes adjust; torch beams then pick out the glowing eyes of alligators in the water.",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: The dry-season light the brief asks about is low, warm and long-shadowed compared with summer but never weak: at midwinter the sun climbs to only about 41 degrees, so side-light rakes across the sawgrass for much of the day and the still pond mirrors a clean blue sky; sunrise is in the east-south-east and sunset in the west-south-west, both a little after 7 am and before 6 pm. Summer light is harsh and almost vertical from late morning to mid-afternoon (the sun passes within 2 degrees of overhead in June), flattening colours, until cloud build-up softens it; sunrise then swings round to the east-north-east. Golden hour is brief, roughly half an hour, and twilight lasts under half an hour, so darkness comes quickly. Because I could not source the compass bearing of the path or boardwalk, which way a viewer faces at sunrise or sunset from each spot is NOT established; take it from a map. Anhingas should be posed with their backs to the sun. The page's own equinox sunrise and sunset figures (07:09 and 17:58) did not agree with its day-length table, so I used the dated rows instead."
+  },
+  "seasonal_calendar": {
+    "summary": "The site's year turns on water. From December to March or April the marsh dries, wildlife packs into the slough, the big water birds nest (anhingas in the pond apples beside the path), purple gallinules walk the lily pads, alligators lie out in the sun, and vultures plague the car park; this is also the crowded visitor season with the fullest ranger programme. Spring brings alligator courtship and bellowing, passing songbirds, circling hawks and the first swallow-tailed kites and frog choruses. From mid-May the rains return: water rises, animals scatter, storms come daily, mosquitoes swarm, orchids flower on the trees, and the trail is quiet apart from summer breeders that are heard more than seen. Autumn has the least to see on the ground, with raptors moving south overhead, until the water starts to fall again in November.",
+    "by_month": [
+      {
+        "months": "December to March",
+        "what_changes": "Peak season. Wildlife most abundant on the trail: nesting birds, turtles and alligators all present. Anhingas nest in the pond apples (winter is their nesting season). Purple gallinules on the lily pads, mainly in these months. Wading birds most numerous. Cormorants, great blue, tricolored and green herons are winter sights. Alligators bask once the sun is up. Black vultures worst at the car park, especially in the morning. Low humidity, clear skies, few mosquitoes. Ranger programmes widely available.",
+        "sources": [
+          "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+          "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm",
+          "https://www.nps.gov/ever/planyourvisit/dryseason.htm",
+          "https://www.nps.gov/ever/planyourvisit/hours.htm"
+        ]
+      },
+      {
+        "months": "March to May",
+        "what_changes": "Late dry season: lowest water and tightest concentration of animals. Songbirds (warblers, vireos, flycatchers) most common, best in early morning; short-tailed hawks and other raptors circle overhead; swallow-tailed kites arrive, sometimes from March. Egrets, herons and roseate spoonbills reported nesting in the trees in spring. Alligator courtship is in spring, with males bellowing in spring and early summer. Pig frog choruses begin in April. Temperatures climb through the upper 80s F.",
+        "sources": [
+          "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm",
+          "https://floridahikes.com/anhingatrail/",
+          "https://www.nps.gov/ever/learn/nature/alligator.htm",
+          "https://musicofnature.com/?p=63112",
+          "https://www.nps.gov/bicy/learn/nature/pig-frog.htm"
+        ]
+      },
+      {
+        "months": "Mid-May to June",
+        "what_changes": "Rains begin (median start 21 May at Miami). Water rises and spreads; animals disperse. Daily afternoon thunderstorms, heat, humidity over 90 percent, mosquitoes and biting flies. Hurricane season starts 1 June. Fewer ranger programmes; visitor centres on shorter hours from April to October.",
+        "sources": [
+          "https://weather.gov/mfl/summer_season",
+          "https://www.nps.gov/ever/planyourvisit/wetseason.htm",
+          "https://www.nps.gov/ever/planyourvisit/hours.htm"
+        ]
+      },
+      {
+        "months": "June to September",
+        "what_changes": "High water, flowing under the bridge. Wildlife harder to see; alligators best looked for in early morning. Summer breeding birds are swallow-tailed kite, black-whiskered vireo, white-crowned pigeon and mangrove cuckoo, more often heard than seen; kites soar overhead. Orchids bloom in sprays on the trees. Frog and insect choruses loud on summer nights and early mornings. Wettest months (June and September about 9 in of rain each). Mosquitoes at their worst.",
+        "sources": [
+          "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm",
+          "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm",
+          "https://floridahikes.com/anhingatrail/",
+          "https://www.nps.gov/ever/learn/nature/eversoundscape.htm",
+          "https://www.nps.gov/places/meet-everglades-stop-2-the-flow-of-life.htm",
+          "https://nps.gov/ever/planyourvisit/safety.htm"
+        ]
+      },
+      {
+        "months": "October to November",
+        "what_changes": "End of the rains (median end 17 October at Miami); water is typically high after the wet season (in 2020 the Taylor Slough gauge was still rising in late October) and then falls gradually through the dry months. Least activity on the ground; birds of prey migrate south overhead. Hurricane season ends 30 November. Dry-season visitor hours and programmes resume in November.",
+        "sources": [
+          "https://weather.gov/mfl/summer_season",
+          "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm",
+          "https://www.nps.gov/articles/000/from-trickle-to-torrent-what-s-up-with-water-levels-at-everglades-national-park.htm",
+          "https://www.nps.gov/ever/planyourvisit/hours.htm"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Wildlife on the trail is most abundant from December to March, the cooler, drier months, when nesting birds, turtles and alligators are present; summer is quieter and early morning is recommended.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Anhingas nest in winter, mostly in pond apple trees visible from the trail; the dry season is the breeding season for most large birds.",
+        "source": "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Purple gallinules are seen mainly from December to March; wading birds are present all year but most numerous in the winter dry season.",
+        "source": "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Swallow-tailed kites soar overhead in summer and can arrive as early as March; short-tailed hawks and other raptors circle in spring; songbirds are most common in spring; in autumn there is little activity on the ground but raptors migrate south.",
+        "source": "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Summer breeders are swallow-tailed kite, black-whiskered vireo, white-crowned pigeon and mangrove cuckoo, and summer birds are more often heard than seen.",
+        "source": "https://www.nps.gov/thingstodo/birding-along-the-anhinga-trail.htm"
+      },
+      {
+        "text": "NPS says alligators and anhingas on the trail breed during the dry season and that the trail is best in winter.",
+        "source": "https://www.nps.gov/ever/planyourvisit/pine-island-trails.htm"
+      },
+      {
+        "text": "In the dry season wading birds gather round the freshwater slough and nest in pond apple trees; nesting coincides with the dry season every year.",
+        "source": "https://home.nps.gov/ever/forkids/everglades-seasons.htm"
+      },
+      {
+        "text": "Herons, egrets and spoonbills have come to nest here in the dry season for thousands of years.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm"
+      },
+      {
+        "text": "Alligator courtship takes place in spring; nests are mounds about 3.5 feet high, eggs incubate for 58 to 63 days, and hatchlings stay in pods near the mother for a year or more.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "Male alligators bellow in the spring and early-summer breeding season; a recordist captured a bellowing chorus on the boardwalk at about 3 am on 19 May 2019.",
+        "source": "https://musicofnature.com/?p=63112"
+      },
+      {
+        "text": "Pig frogs chorus from April through the summer (stated for Big Cypress, the neighbouring preserve).",
+        "source": "https://www.nps.gov/bicy/learn/nature/pig-frog.htm"
+      },
+      {
+        "text": "In spring egrets, herons and roseate spoonbills nest in the trees, and in summer orchids bloom in sprays on the trees (hiking guide).",
+        "source": "https://floridahikes.com/anhingatrail/"
+      },
+      {
+        "text": "Black vultures damage vehicles especially in winter and in the morning.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "More than 1,000 black and turkey vultures gather at a park roost each winter (National Parks magazine, Fall 2017).",
+        "source": "https://www.npca.org/articles/1628-vulture-vandals"
+      },
+      {
+        "text": "Anhingas lay 2 to 6 eggs, incubate 25 to 30 days, and the young leave the nest for nearby branches at about 3 weeks and fledge at about 6 weeks (species in general).",
+        "source": "https://www.nps.gov/ever/learn/nature/anhinga.htm"
+      },
+      {
+        "text": "Migrating songbirds (warblers, vireos, thrushes) use the Gumbo Limbo hammock; mosquitoes are present there even in winter.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Solution holes in the hammock fill with water in the wet season.",
+        "source": "https://home.nps.gov/ever/forkids/hardwood-hammock.htm"
+      },
+      {
+        "text": "On 14 April 2018 the trail's soundscape was dominated by displaying boat-tailed grackles.",
+        "source": "https://lauraerickson.com/sound-recording/12217"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: The signature scene is February or March: low water, anhingas on stick nests with downy white-bellied chicks in the pond apples a few metres from the path, adults drying wings, cormorants on the rails, purple gallinules on spatterdock and lily pads, herons and egrets spaced along every edge, a dozen or more alligators hauled out at the wide pool, vultures and tarped cars in the lot. For a summer scene strip most of that away: high water, one or two alligators low in the water at dawn, a kite overhead, a towering cloud. Month-by-month dates for alligator nesting and hatching, anhinga laying dates at this colony, and wading-bird arrival dates were NOT found in the sources I could read, so the calendar is by season rather than by month; exact months for those should come from the species files. Tree leaf colour does not change seasonally in any source. The April-to-summer frog chorus timing is from a Big Cypress page, not this site."
+  },
+  "sound": {
+    "summary": "Sources are thin and mostly anecdotal; none is a systematic recording at Royal Palm. By day in the dry season the dominant sound is people: a steady murmur of visitors on the path, over bird calls, wing-flapping, splashes and the plop of turtles dropping into the water. Anhingas give harsh, buzzing, clicking croaks; boat-tailed grackles can dominate in spring. At night the trail is quiet enough to hear shoes on the pavement, with a hum of mosquitoes and crickets, a distant frog chorus, splashes and pops in the water, nightjars calling, and in spring the bellowing of male alligators, a low growl felt as much as heard. In the wet season add rain, thunder and loud frog and insect choruses at night and dawn. There is no surf, river noise or waterfall; water is audible only as trickling at the bridge when it flows.",
+    "facts": [
+      {
+        "text": "By day a visitor found the trail loud, busy and bright: tourists and families talking and taking photographs, with bird calls and the plop of Florida red-bellied turtles entering the water heard among the voices.",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "On a night walk the loudest sound was shoes shuffling on the pavement, with people whispering; the air hummed with mosquitoes and crickets, with occasional bird calls and fish jumping near the bank.",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "At about 3 am on 19 May 2019 a recordist on the boardwalk recorded crickets, a distant chorus of frogs, random splashes and pops, chuck-will's-widows, and male alligators bellowing in turn for several minutes before falling silent.",
+        "source": "https://musicofnature.com/?p=63112"
+      },
+      {
+        "text": "An alligator's bellow is a low, drawn-out growl that the recordist could feel as well as hear; the male arches with head and tail raised and low-frequency vibration makes the water over his back splash and spray. One bellowed from directly under the boardwalk.",
+        "source": "https://musicofnature.com/?p=63112"
+      },
+      {
+        "text": "A 6 min 54 s recording made on the trail on 14 April 2018 is dominated by boat-tailed grackles, with loud calls and wing-flapping displays.",
+        "source": "https://lauraerickson.com/sound-recording/12217"
+      },
+      {
+        "text": "NPS describes a recording of an Everglades anhinga as loud, buzzing and clicking, like a croaking frog with a sore throat or a revving string trimmer.",
+        "source": "https://www.nps.gov/subjects/sound/sounds-anhinga.htm"
+      },
+      {
+        "text": "The park's anhinga species page calls its call a raspy, croaking sound.",
+        "source": "https://www.nps.gov/ever/learn/nature/anhinga.htm"
+      },
+      {
+        "text": "Male pig frogs make a pig-like grunt in breeding choruses from April through the summer (Big Cypress page).",
+        "source": "https://www.nps.gov/bicy/learn/nature/pig-frog.htm"
+      },
+      {
+        "text": "The park's sound quiz lists anhinga, alligator, pig frog, cricket frog, green tree frog, southern leopard frog, great egret, eastern screech owl and thunderstorm among characteristic Everglades sounds.",
+        "source": "https://www.nps.gov/ever/learn/nature/namethattune.htm"
+      },
+      {
+        "text": "In the park's 2008-2009 sound monitoring (not at Royal Palm), amphibian and insect choruses made summer nights and early mornings louder than the day, winter lacked the constant daytime insect noise, and winter evenings in the pinelands were at times very quiet.",
+        "source": "https://www.nps.gov/ever/learn/nature/eversoundscape.htm"
+      },
+      {
+        "text": "At the monitoring site nearest in character, the pinelands, visitor sounds were audible for 34 percent of the daytime in summer and 48 percent in winter, and aircraft for 23 percent in summer and 18 percent in winter.",
+        "source": "https://www.nps.gov/ever/learn/nature/eversoundscape.htm"
+      },
+      {
+        "text": "The NPS audio tour's script for its Gator Point stop calls for bird calls, a breeze, splashes, wing flutter and an alligator bellow as ambience.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-3-where-gators-gather.htm"
+      },
+      {
+        "text": "For the bridge stop the same tour scripts wind rustling, subtle trickling water, gentle rainfall and light bird calls.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-2-the-flow-of-life.htm"
+      },
+      {
+        "text": "For the opening stop at the borrow-pit pond the tour scripts early-morning nature sounds of the Anhinga Trail and a thunderstorm for the wet season.",
+        "source": "https://www.nps.gov/places/meet-everglades-stop-1.htm"
+      },
+      {
+        "text": "Night-herons, rails, owls, chuck-will's-widow and eastern whip-poor-will are the evening and night birds of the trail.",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "Hatchling alligators call from inside the nest and the female opens it in response.",
+        "source": "https://www.nps.gov/ever/learn/nature/alligator.htm"
+      },
+      {
+        "text": "An older NPS handbook contrasts the quiet Gumbo Limbo Trail with the noisy, wildlife-rich watery Anhinga Trail.",
+        "source": "https://npshistory.com/handbooks/natural/7/nh7c1.htm"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: Layer the sound by season and hour. Dry-season day: a bed of human voices and footsteps on boards (heavier mid-morning to mid-afternoon), a light breeze hissing through sawgrass, frequent single splashes, turtle plops, wing-flaps and bill-clatter from the pond apples, the anhinga's rattling croak, squabbling cormorants, grackle whistles and rattles. Dawn: birdsong peak, almost no people. Night: near silence broken by crickets, distant frogs, sudden splashes, nightjar calls and, from about April to June, rolling alligator bellows with a sub-bass rumble. Wet-season night and dawn: a wall of frogs (pig-frog grunts, tree frogs, cricket frogs) and insects, the whine of mosquitoes at the ear; afternoon: a rising wind, thunder, then rain drumming on boards, water and the shelter roof. Hammock: muffled and still, dripping leaves, a few songbird notes, mosquito whine. Which frog species call at this exact spot, the calls of the herons and gallinules, and how loud road or aircraft noise is at Royal Palm are NOT sourced here; the NPS audio-tour sound cues are a designed script, not field evidence."
+  },
+  "visitor_conditions": {
+    "summary": "The Anhinga and Gumbo Limbo trails are open 24 hours a day all year and need no booking; the park entrance fee applies and the Homestead entrance is open round the clock. Both trails are flat, paved or boardwalked and wheelchair accessible; pets (other than service animals) and bicycles are not allowed on them. The busy season is the winter dry season, when the car park can fill, vultures attack car rubber and free tarps are provided. Visitors must stay at least 15 feet from alligators and must not feed any wildlife. Summer brings heat, daily storms and mosquitoes, fewer ranger programmes and far fewer people.",
+    "facts": [
+      {
+        "text": "The Anhinga Trail is open 24 hours a day, year-round, with no reservation; pets other than service animals are not allowed; it is wheelchair and stroller accessible (NPS page updated 23 Feb 2021).",
+        "source": "https://www.nps.gov/thingstodo/walk-the-anhinga-trail.htm"
+      },
+      {
+        "text": "The park is open daily including holidays; the main Homestead entrance, which serves Royal Palm, is open 24 hours; visitor centres are generally open 8 am to 5 pm in the dry season (November to March) and 9 am to 5 pm in the wet season (April to October) (NPS page updated 20 Nov 2025).",
+        "source": "https://www.nps.gov/ever/planyourvisit/hours.htm"
+      },
+      {
+        "text": "The Royal Palm bookstore and gift shop is open year-round 9 am to 4 pm (NPS page updated 26 Mar 2021).",
+        "source": "https://www.nps.gov/places/royal-palm.htm"
+      },
+      {
+        "text": "Entrance fees listed are 35 dollars per private vehicle, 30 dollars per motorcycle and 20 dollars per person on foot, bicycle or paddle craft, each valid 7 days, and 70 dollars for an annual park pass; cash is not accepted. The page also lists a 100-dollar per-person surcharge for non-residents aged 16 and over without an annual pass (NPS fees page, shown as updated 22 Jul 2025, read 25 Dec 2026).",
+        "source": "https://www.nps.gov/ever/planyourvisit/fees.htm"
+      },
+      {
+        "text": "Bicycles are not allowed on the Anhinga Trail (NPS page updated 16 Jan 2022).",
+        "source": "https://www.nps.gov/ever/planyourvisit/anhinga-trail.htm"
+      },
+      {
+        "text": "Bicycles are not allowed on the Gumbo Limbo Trail, which is paved and wheelchair accessible (NPS page updated 16 Jan 2022).",
+        "source": "https://home.nps.gov/ever/planyourvisit/gumbo-limbo-trail.htm"
+      },
+      {
+        "text": "Visitors must keep at least 15 feet (4.6 m) from alligators and crocodiles, more if the animal hisses; feeding or harassing them is a criminal offence, and feeding any wildlife, including birds, is illegal (NPS page updated 25 Aug 2026).",
+        "source": "https://nps.gov/ever/planyourvisit/safety.htm"
+      },
+      {
+        "text": "Alligators are most active at night, hunting from dusk to dawn.",
+        "source": "https://nps.gov/ever/planyourvisit/safety.htm"
+      },
+      {
+        "text": "Pets are not allowed on most trails, must be leashed in parking areas and should not be left in hot cars; alligators may treat small dogs as prey.",
+        "source": "https://nps.gov/ever/planyourvisit/safety.htm"
+      },
+      {
+        "text": "For mosquitoes NPS advises long sleeves and trousers or repellent and avoiding shade and grassy areas; they are worse on overcast days, at dusk and dawn and in summer. In the dry season they may still occur at dusk and dawn.",
+        "source": "https://nps.gov/ever/planyourvisit/safety.htm"
+      },
+      {
+        "text": "Free tarps and bungee cords are provided in the Royal Palm parking area against black vultures, which damage wipers and rubber seals especially in winter and in the morning.",
+        "source": "https://www.nps.gov/ever/planyourvisit/vulturestoknow.htm"
+      },
+      {
+        "text": "Ranger programmes at Royal Palm (page updated 12 Mar 2026) include the Anhinga Amble at 10:30 am (about an hour, 0.7 miles), a 20-minute Glades Glimpse talk at 1:30 pm and a 50-minute Night Hike on the trail at 8:30 pm on Mondays, Wednesdays and Fridays; programmes vary by season and are reduced in the wet season.",
+        "source": "https://www.nps.gov/ever/planyourvisit/royal-palm-ranger-guided-tours.htm"
+      },
+      {
+        "text": "An NPS-app audio tour, Meet Everglades, has three stops and takes 40 to 60 minutes; its stops are on the Anhinga Trail.",
+        "source": "https://www.nps.gov/tours/view.htm?id=58CAEAF1-BF13-DDD5-C08F264CBFF966CC"
+      },
+      {
+        "text": "NPS calls the Anhinga Trail one of the most popular trails in the park because of its wildlife.",
+        "source": "https://www.nps.gov/ever/planyourvisit/anhinga-trail.htm"
+      },
+      {
+        "text": "A visitor on a sunny spring day found the car park full with a steady stream of cars and the trail loud with tourists and families.",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      },
+      {
+        "text": "The park as a whole had 1,155,193 visitors in 2022, and its busiest season is December to March (Wikipedia).",
+        "source": "https://en.wikipedia.org/wiki/Everglades_National_Park"
+      },
+      {
+        "text": "In the wet season ranger programmes and tours are more limited and some facilities may be closed or not fully operating (NPS page updated 28 Jun 2023).",
+        "source": "https://www.nps.gov/ever/planyourvisit/wetseason.htm"
+      },
+      {
+        "text": "Wheelchairs can be borrowed at Royal Palm first-come, first-served, and the trailheads are reached by a curb ramp and barrier-free path from signed van-accessible parking (NPS page updated 18 Feb 2025).",
+        "source": "https://home.nps.gov/ever/planyourvisit/mobility.htm"
+      },
+      {
+        "text": "Alligators sometimes cross the trail or lie on the warm pavement.",
+        "source": "https://digitaljournalism.uconn.edu/everglades14/anhinga-trail-as-subtle-as-night-and-day"
+      }
+    ],
+    "scene_notes": "INTERPRETATION: People are part of the dry-season scene: from about mid-morning to mid-afternoon in December to March show a busy path with families, photographers with long lenses and a ranger group at 10:30 am, all keeping (or being reminded to keep) about 4.6 m from alligators that lie on the verge and occasionally on the pavement. Dawn, dusk, night and the whole wet season are nearly empty. Night visitors carry torches. The car park scene needs tarped cars and vultures in winter. I found no count of visitors to Royal Palm itself, no statement of when the car park fills, and no trail-specific closure dates other than the 2016 rebuild; one hiking site lists dawn-to-dusk hours, which conflicts with NPS's 24 hours (use NPS). The fee figures, especially the non-resident surcharge, are as read from a stored copy of the NPS fees page and should be rechecked before being shown to users."
+  }
+}

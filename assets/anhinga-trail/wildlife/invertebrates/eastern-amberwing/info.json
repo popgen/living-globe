@@ -1,0 +1,178 @@
+{
+ "slug": "eastern-amberwing",
+ "common_name": "Eastern Amberwing",
+ "scientific_name": "Perithemis tenera",
+ "inat_taxon_id": 59776,
+ "inat_url": "https://www.inaturalist.org/taxa/59776",
+ "folder": "wildlife/invertebrates/eastern-amberwing",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 120,
+ "openly_licensed_observations": {
+  "near": 14,
+  "region": 112
+ },
+ "photos": [
+  {
+   "file": "eastern-amberwing-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.0,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2019-10-20",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Cos, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/38007980",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60342805/original.jpg"
+  },
+  {
+   "file": "eastern-amberwing-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.4,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2019-07-13",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ben Machado, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/28846481",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44993305/original.jpeg"
+  },
+  {
+   "file": "eastern-amberwing-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.3,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2019-07-13",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ben Machado, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/28846484",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44993458/original.jpeg"
+  },
+  {
+   "file": "eastern-amberwing-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2023-10-13",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Abby Darrah, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/187646250",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328201430/original.jpeg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "eastern-amberwing",
+  "common_name": "Eastern Amberwing",
+  "scientific_name": "Perithemis tenera",
+  "inat_taxon_id": 59776,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native dragonfly. 120 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/59776]; abundance at the site rests on that count. Species in general: eastern and central USA, south-eastern Canada and Mexico [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478].",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "grass-and-low-plants",
+   "air-low",
+   "open-water"
+  ],
+  "habitat": "Open sloughs, ponds, pools, roadside ditches and other still water [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "1.9-2.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Total length 19-25 mm, abdomen 12-16 mm, hindwing 16-21 mm [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]; Wikipedia says no more than 25 mm long [https://en.wikipedia.org/wiki/Eastern_amberwing]. One of the smallest dragonflies here. No wingspan or weight figure found."
+  },
+  "appearance": "A tiny, stubby dragonfly. Males have plain orange to amber wings, usually with a small brown spot near the base; females have clearer wings crossed by brown spots or bands within the amber. Both sexes have red stigmas near the wing tips [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]. The thorax is brown with two broad greenish stripes; the abdomen is narrow at the base, thicker beyond, and brown with a row of dark chevrons, giving a yellow-and-brown banded, wasp-like look [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478] [https://en.wikipedia.org/wiki/Eastern_amberwing].",
+  "behaviour": [
+   "Males arrive at the water's edge early in the morning and claim small territories of under 5 square metres, perching on sticks or twigs that poke out of the water [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]",
+   "A male flies out to an approaching female and leads her back to his chosen egg-laying spot, hovering over it with wings whirring and abdomen tilted up [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]",
+   "Mating lasts only 20-30 seconds, with the pair perched on a twig [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]",
+   "The female taps her abdomen on a stick, twig or floating plant and sticks a jelly-like egg mass just above the waterline [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]",
+   "Both sexes perch on the ends of grasses or weeds and pump the abdomen up and down while flicking the wings, imitating a wasp [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]",
+   "Females sometimes fly with the hindwings held together upright and the abdomen bent upwards [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478]"
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN Red List, 2017 assessment, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Eastern_amberwing].",
+  "animation_notes": "INTERPRETATION: Very small and low. Place males on the tips of short sticks, sedge stems or lily-pad edges that stick up 10-40 cm from the water close to the bank, each owning a patch a couple of metres across. Perched loop: wings spread, abdomen slowly pumping up and down while the wings twitch, like a small wasp. Flight is low over the water surface, quick and hovering, with short chases when another male enters the patch, then back to the same perch. Females sit away from the water on grass tips. Morning is the busiest time at the water.",
+  "facts": [
+   {
+    "text": "Total length is 19-25 mm, with a hindwing of 16-21 mm.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478"
+   },
+   {
+    "text": "Males have orange or amber wings; females have brown spots or stripes through the amber; both have red pterostigmata.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478"
+   },
+   {
+    "text": "Males hold waterside territories of less than 5 square metres and perch on emergent sticks or twigs.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478"
+   },
+   {
+    "text": "The male leads the female to his egg-laying site and hovers over it with the abdomen raised.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478"
+   },
+   {
+    "text": "Perched amberwings pump the abdomen and beat the wings in a way that mimics wasps.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478"
+   },
+   {
+    "text": "It is assessed as Least Concern by the IUCN.",
+    "source": "https://en.wikipedia.org/wiki/Eastern_amberwing"
+   },
+   {
+    "text": "120 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/59776"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/59776",
+   "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/47478",
+   "https://en.wikipedia.org/wiki/Eastern_amberwing"
+  ],
+  "confidence_notes": "Main source is the OdonataCentral field guide account (archived copy). No flight season was given on the pages fetched, so seasonality is null. Perch height in centimetres in animation_notes is interpretation. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/3741491", "observed_on": "2015-04-03", "place": "Everglades NP--Royal Palm", "km_from_site": 0.0, "observer": "jokurtz", "license": "cc-by", "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)", "photo_id": 4350256, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4350256/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/3741491", "observed_on": "2015-04-03", "place": "Everglades NP--Royal Palm", "km_from_site": 0.0, "observer": "jokurtz", "license": "cc-by", "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)", "photo_id": 4350257, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4350257/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/202885793", "observed_on": "2024-03-17", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "viktor-n", "license": "cc-by", "attribution": "(c) Viktor, some rights reserved (CC BY)", "photo_id": 358376373, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358376373/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/239274820", "observed_on": "2024-09-01", "place": "Homestead, FL 33030, USA", "km_from_site": 0.1, "observer": "buckelkopfcichlide", "license": "cc-by", "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY)", "photo_id": 426121079, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426121079/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/80938117", "observed_on": "2016-08-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "cos-", "license": "cc-by-sa", "attribution": "(c) Cos, some rights reserved (CC BY-SA)", "photo_id": 132700488, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/132700488/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/239274940", "observed_on": "2024-09-01", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.1, "observer": "buckelkopfcichlide", "license": "cc-by", "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY)", "photo_id": 426121449, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426121449/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/230699519", "observed_on": "2024-07-20", "place": "Anhinga Trail, Florida, USA", "km_from_site": 0.2, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 409543616, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409543616/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/1088717", "observed_on": "2014-10-30", "place": "Anhinga Trail, Everglades ", "km_from_site": 0.2, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 1367576, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1367576/original.JPG"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/142088869", "observed_on": "2022-11-13", "place": "Homestead, FL 33030, USA", "km_from_site": 0.3, "observer": "guy23", "license": "cc-by", "attribution": "(c) Guy Babineau, some rights reserved (CC BY)", "photo_id": 243529359, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243529359/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/387947034", "observed_on": "2026-07-30", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.3, "observer": "julianvgarcia", "license": "cc-by", "attribution": "(c) julianvgarcia, some rights reserved (CC BY)", "photo_id": 710453578, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/710453578/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/387947034", "observed_on": "2026-07-30", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.3, "observer": "julianvgarcia", "license": "cc-by", "attribution": "(c) julianvgarcia, some rights reserved (CC BY)", "photo_id": 710453575, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/710453575/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/3445859", "observed_on": "2016-06-07", "place": "Anhinga Trail, Everglades National Park", "km_from_site": 0.4, "observer": "deboas", "license": "cc-by", "attribution": "(c) B. Phalan, some rights reserved (CC BY)", "photo_id": 3996096, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3996096/original.JPG"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/140673785", "observed_on": "2022-10-30", "place": "Miami-Dade County, FL, USA", "km_from_site": 4.1, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 240832553, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/240832553/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/197149780", "observed_on": "2024-01-15", "place": "Miami-Dade County, FL, USA", "km_from_site": 5.5, "observer": "temminicki", "license": "cc-by", "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)", "photo_id": 347158282, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347158282/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/33639832", "observed_on": "2019-09-26", "place": "Everglades National Park", "km_from_site": 22.1, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 52855739, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52855739/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/260324791", "observed_on": "2025-02-01", "place": "Miami-Dade County, FL, USA", "km_from_site": 24.3, "observer": "dvollmar", "license": "cc-by", "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)", "photo_id": 467482872, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/467482872/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/106024224", "observed_on": "2013-08-11", "place": "Everglades, Monroe County, FL, USA", "km_from_site": 30.7, "observer": "tomkennedy", "license": "cc-by", "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)", "photo_id": 178025912, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/178025912/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/331191299", "observed_on": "2022-09-30", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 43.5, "observer": "danospv", "license": "cc-by", "attribution": "(c) Dan Osipov, some rights reserved (CC BY)", "photo_id": 600750522, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600750522/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/331191299", "observed_on": "2022-09-30", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 43.5, "observer": "danospv", "license": "cc-by", "attribution": "(c) Dan Osipov, some rights reserved (CC BY)", "photo_id": 600750520, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600750520/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/335707298", "observed_on": "2022-09-30", "place": "Miami-Dade County, FL, USA", "km_from_site": 43.6, "observer": "danospv", "license": "cc-by", "attribution": "(c) Dan Osipov, some rights reserved (CC BY)", "photo_id": 609915076, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/609915076/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/3555388", "observed_on": "2016-05-22", "place": "Everglades NP, Shark Valley, Miami-Dade County, FL, USA", "km_from_site": 44.3, "observer": "psweet", "license": "cc-by-sa", "attribution": "(c) psweet, some rights reserved (CC BY-SA)", "photo_id": 4137035, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4137035/original.JPG"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/291045013", "observed_on": "2025-06-19", "place": "Miami-Dade County, FL, USA", "km_from_site": 44.3, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 523607001, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/523607001/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/89941584", "observed_on": "2021-03-15", "place": "Shark Valley Loop Rd, Florida, USA", "km_from_site": 44.5, "observer": "bobaltabet", "license": "cc-by", "attribution": "(c) Bob Altabet, some rights reserved (CC BY)", "photo_id": 148577253, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/148577253/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/41351368", "observed_on": "2020-04-03", "place": "South Miami, FL, USA", "km_from_site": 48.7, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 65592378, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65592378/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/323733132", "observed_on": "2025-10-28", "place": "Ochopee, FL 34141, USA", "km_from_site": 51.7, "observer": "buckelkopfcichlide", "license": "cc-by", "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY)", "photo_id": 585822403, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585822403/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/10650404", "observed_on": "2016-12-23", "place": "Big Cypress, FL, USA", "km_from_site": 67.6, "observer": "vijaybarve", "license": "cc0", "attribution": "Vijay Barve (vijaybarve on iNaturalist), no rights reserved (CC0)", "photo_id": 14861614, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14861614/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/57609049", "observed_on": "2020-08-25", "place": "Miramar, FL, USA", "km_from_site": 74.8, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 91907054, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91907054/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/92860464", "observed_on": "2021-08-28", "place": "Miramar, FL, USA", "km_from_site": 74.9, "observer": "juniem", "license": "cc0", "attribution": "juniem (juniem on iNaturalist), no rights reserved (CC0)", "photo_id": 153818644, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/153818644/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/44015948", "observed_on": "2020-04-27", "place": "NW Fourth St, Pembroke Pines, FL, US", "km_from_site": 77.2, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 69793600, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69793600/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/73694802", "observed_on": "2021-04-11", "place": "NW 96th Ave, Pembroke Pines, FL, US", "km_from_site": 77.4, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 120344171, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120344171/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/73694802", "observed_on": "2021-04-11", "place": "NW 96th Ave, Pembroke Pines, FL, US", "km_from_site": 77.4, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 120344192, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120344192/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/73694802", "observed_on": "2021-04-11", "place": "NW 96th Ave, Pembroke Pines, FL, US", "km_from_site": 77.4, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 120344251, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120344251/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/15397781", "observed_on": "2018-08-13", "place": "1739–2049 NW 103rd Ave, Pembroke Pines, FL, US", "km_from_site": 77.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 23080401, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23080401/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/15397781", "observed_on": "2018-08-13", "place": "1739–2049 NW 103rd Ave, Pembroke Pines, FL, US", "km_from_site": 77.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 23081494, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23081494/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/15397781", "observed_on": "2018-08-13", "place": "1739–2049 NW 103rd Ave, Pembroke Pines, FL, US", "km_from_site": 77.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 23081510, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23081510/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/11370961", "observed_on": "2018-04-23", "place": "10211 Taft St, Pembroke Pines, FL, US", "km_from_site": 78.1, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 16203455, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16203455/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/11370961", "observed_on": "2018-04-23", "place": "10211 Taft St, Pembroke Pines, FL, US", "km_from_site": 78.1, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 16203460, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16203460/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/42094221", "observed_on": "2020-04-11", "place": "Davie, FL, USA", "km_from_site": 82.1, "observer": "eridanxharahi", "license": "cc-by", "attribution": "(c) Eridan Xharahi, some rights reserved (CC BY)", "photo_id": 66813066, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66813066/original.png"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/41523928", "observed_on": "2020-04-05", "place": "Davie, FL, USA", "km_from_site": 82.3, "observer": "eridanxharahi", "license": "cc-by", "attribution": "(c) Eridan Xharahi, some rights reserved (CC BY)", "photo_id": 65880382, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65880382/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/41032139", "observed_on": "2020-03-29", "place": "Davie, FL, USA", "km_from_site": 82.5, "observer": "eridanxharahi", "license": "cc-by", "attribution": "(c) Eridan Xharahi, some rights reserved (CC BY)", "photo_id": 65065060, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65065060/original.png"}
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "halloween-pennant",
+ "common_name": "Halloween Pennant",
+ "scientific_name": "Celithemis eponina",
+ "inat_taxon_id": 50147,
+ "inat_url": "https://www.inaturalist.org/taxa/50147",
+ "folder": "wildlife/invertebrates/halloween-pennant",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 390,
+ "openly_licensed_observations": {
+  "near": 57,
+  "region": 402
+ },
+ "photos": [
+  {
+   "file": "halloween-pennant-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.3,
+   "place": "Flamingo, FL 33034, USA",
+   "date": "2020-02-26",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Philipp Steidle, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/39498211",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62674111/original.jpeg"
+  },
+  {
+   "file": "halloween-pennant-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.3,
+   "place": "Homestead, FL 33030, USA",
+   "date": "2022-11-13",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/142088874",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243529413/original.jpeg"
+  },
+  {
+   "file": "halloween-pennant-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.0,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2022-09-26",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Dan Osipov, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/332725876",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603899780/original.jpg"
+  },
+  {
+   "file": "halloween-pennant-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2023-10-13",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Abby Darrah, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/187646266",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328201517/original.jpeg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "halloween-pennant",
+  "common_name": "Halloween Pennant",
+  "scientific_name": "Celithemis eponina",
+  "inat_taxon_id": 50147,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native dragonfly. 390 research-grade iNaturalist records near the site, the most of any dragonfly on this list [https://www.inaturalist.org/taxa/50147]; abundance at the site rests on that count. Species in general: widespread in the eastern USA and can be locally abundant [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888].",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "water-edge",
+   "air-low",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Lakes, ponds, borrow pits and marshes with plants standing out of the water; it also hunts over open fields some distance from water [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888] [https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "3.0-4.2",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Total length 30-42 mm, abdomen 20-30 mm, hindwing 27-35 mm [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888]; Wikipedia gives a body length of about 38-42 mm [https://en.wikipedia.org/wiki/Halloween_pennant]. No wingspan figure was found; the hindwing length is the only wing measurement sourced. No weight found."
+  },
+  "appearance": "Unmistakable orange-yellow wings crossed by broad dark brown bands, with red stigmas near the tips; one complete band sits just short of each wing tip [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888] [https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant]. The thorax is yellowish-green with a dark stripe down the middle; the slender abdomen has pale yellow spots along the top that turn red with age; the face is yellowish to olive and red in mature males [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888]. Young adults are marked in yellow, including a yellow stripe down the back; older adults of both sexes can develop pale red markings [https://en.wikipedia.org/wiki/Halloween_pennant].",
+  "behaviour": [
+   "Perches on the very tips of plants: tall grass heads, the tops of bushes and small trees, wooden posts, preferring bare twigs, and often comes back to the same perch many times [https://en.wikipedia.org/wiki/Halloween_pennant]",
+   "Perched, it holds the forewings angled upwards and the hindwings flat, so the two pairs sit in different planes, and it sways in the breeze like a pennant [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888]",
+   "Its fluttering flight is often compared to a butterfly's [https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888]",
+   "Most active in the early to middle part of the morning; mating activity is normally between about 8:00 and 10:30 am [https://en.wikipedia.org/wiki/Halloween_pennant]",
+   "Not territorial: several males may perch near one another on twigs and grasses at the water margin while waiting for females [https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant]",
+   "Can keep flying in rain and strong wind; on hot days it shades its thorax with its wings [https://en.wikipedia.org/wiki/Halloween_pennant]",
+   "The female lays eggs on open water in the morning while the male stays attached to her [https://en.wikipedia.org/wiki/Halloween_pennant]",
+   "Feeds on other insects, hunting over open ground as well as at the water [https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant]"
+  ],
+  "seasonality": "Species in general: on the wing all year in the south of its range (the Bahamas and Cuba are named), and mid-June to mid-August in the north [https://en.wikipedia.org/wiki/Halloween_pennant]; in Missouri April to October with a July peak [https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant]. Months for south Florida or this site were not found on the pages fetched.",
+  "conservation_status": "Least Concern (IUCN Red List, 2018 assessment, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Halloween_pennant].",
+  "animation_notes": "INTERPRETATION: The pennant on a grass tip. Place it on the topmost point of a sawgrass flower stalk, tall grass head or bare twig at roughly 0.5-2 m, in the open marsh edge beside the trail, gripping the tip and swaying with the stem in the breeze. Forewings tilted up, hindwings flat, so the banded orange wings look like a small flag. Several can be dotted over a patch of tall grass a few metres apart without chasing each other. Loop: sway on the perch, flutter off in a loose, bouncy, butterfly-like flight a metre or two above the grass, come back to the same tip. Busiest in the morning; keeps flying in wind.",
+  "facts": [
+   {
+    "text": "Total length is 30-42 mm, with a hindwing of 27-35 mm.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888"
+   },
+   {
+    "text": "The wings are orange with broad dark brown bands and red pterostigmata.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888"
+   },
+   {
+    "text": "It perches at the tips of grasses, bushes and bare twigs and often returns to the same perch.",
+    "source": "https://en.wikipedia.org/wiki/Halloween_pennant"
+   },
+   {
+    "text": "It holds the forewings somewhat vertically and the hindwings horizontally when perched.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888"
+   },
+   {
+    "text": "Its fluttering flight has been compared to a butterfly's.",
+    "source": "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888"
+   },
+   {
+    "text": "Sexual activity normally takes place between 8:00 and 10:30 in the morning.",
+    "source": "https://en.wikipedia.org/wiki/Halloween_pennant"
+   },
+   {
+    "text": "It is not territorial, and groups of males perch together at the edges of still water.",
+    "source": "https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant"
+   },
+   {
+    "text": "It can fly in rain and strong wind.",
+    "source": "https://en.wikipedia.org/wiki/Halloween_pennant"
+   },
+   {
+    "text": "390 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/50147"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/50147",
+   "https://oc.old.birdsinthehand.com/index.php/FieldGuideAction.get/id/46888",
+   "https://mdc.mo.gov/discover-nature/field-guide/halloween-pennant",
+   "https://en.wikipedia.org/wiki/Halloween_pennant"
+  ],
+  "confidence_notes": "Sizes from the OdonataCentral field guide account (archived copy) and Wikipedia overlap. Group perching is from a Missouri state field guide, so it is species-level, not site-level. No south Florida flight season and no wingspan were found. Perch height in metres in animation_notes is interpretation. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/116747845", "observed_on": "2022-05-12", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "aphaywood", "license": "cc-by", "attribution": "(c) ahaywood.geo, some rights reserved (CC BY)", "photo_id": 197099427, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197099427/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/116747845", "observed_on": "2022-05-12", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "aphaywood", "license": "cc-by", "attribution": "(c) ahaywood.geo, some rights reserved (CC BY)", "photo_id": 197099496, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197099496/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/116747845", "observed_on": "2022-05-12", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "aphaywood", "license": "cc-by", "attribution": "(c) ahaywood.geo, some rights reserved (CC BY)", "photo_id": 197099464, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197099464/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/110252120", "observed_on": "2022-04-02", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "carrieseltzer", "license": "cc-by", "attribution": "(c) Carrie Seltzer, some rights reserved (CC BY)", "photo_id": 185956276, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185956276/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/111318435", "observed_on": "2022-02-26", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "billmarkm", "license": "cc0", "attribution": "Bill Michalek (billmarkm on iNaturalist), no rights reserved (CC0)", "photo_id": 187907459, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187907459/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/265113741", "observed_on": "2025-03-12", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "finzelflowers", "license": "cc-by-sa", "attribution": "(c) Brian Finzel, some rights reserved (CC BY-SA)", "photo_id": 476145446, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476145446/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/239275926", "observed_on": "2024-09-01", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "buckelkopfcichlide", "license": "cc-by", "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY)", "photo_id": 426123381, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426123381/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/3718686", "observed_on": "2015-04-03", "place": "Everglades NP--Royal Palm", "km_from_site": 0.0, "observer": "jokurtz", "license": "cc-by", "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)", "photo_id": 4321475, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4321475/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/196809080", "observed_on": "2024-01-15", "place": "Homestead, FL 33030, USA", "km_from_site": 0.0, "observer": "brodiecasstalbott", "license": "cc-by", "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)", "photo_id": 346469236, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346469236/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/30918983", "observed_on": "2016-05-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "naokitakebayashi", "license": "cc-by-sa", "attribution": "(c) naokitakebayashi, some rights reserved (CC BY-SA)", "photo_id": 48339295, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/48339295/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/184733786", "observed_on": "2023-09-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "cynodon", "license": "cc-by", "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)", "photo_id": 322497677, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/322497677/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/239275730", "observed_on": "2024-09-01", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "buckelkopfcichlide", "license": "cc-by", "attribution": "(c) Buckelkopfcichlide, some rights reserved (CC BY)", "photo_id": 426123028, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426123028/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/112283227", "observed_on": "2022-03-28", "place": "Goldcoaster Mobile Home Park, Florida, United States", "km_from_site": 0.0, "observer": "paulasman", "license": "cc-by", "attribution": "(c) Paul Asman and Jill Lenoble, some rights reserved (CC BY)", "photo_id": 189652064, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/189652064/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/152584949", "observed_on": "2023-03-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "restringham", "license": "cc-by", "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)", "photo_id": 263423466, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/263423466/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/204640454", "observed_on": "2024-03-28", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "mmmmbugs", "license": "cc-by", "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)", "photo_id": 361732831, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/361732831/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/93728752", "observed_on": "2021-09-04", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "adarrah", "license": "cc-by", "attribution": "(c) Abby Darrah, some rights reserved (CC BY)", "photo_id": 155383667, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/155383667/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/337817956", "observed_on": "2016-08-17", "place": "Comté de Miami-Dade, Floride, États-Unis", "km_from_site": 0.1, "observer": "romainpboisseau", "license": "cc-by-sa", "attribution": "(c) Romain Boisseau, some rights reserved (CC BY-SA)", "photo_id": 614196194, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614196194/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/115823393", "observed_on": "2022-05-04", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "atlnature", "license": "cc-by", "attribution": "(c) Shawn Taylor, some rights reserved (CC BY)", "photo_id": 195480779, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195480779/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/4578494", "observed_on": "2016-11-02", "place": "Anhinga Trail, Everglades, Florida, US", "km_from_site": 0.1, "observer": "meurkc", "license": "cc-by-sa", "attribution": "(c) Colin Meurk, some rights reserved (CC BY-SA)", "photo_id": 5529028, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5529028/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/177122658", "observed_on": "2023-08-06", "place": "Homestead, FL 33030, USA", "km_from_site": 0.1, "observer": "dave_aitel", "license": "cc0", "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)", "photo_id": 308017209, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/308017209/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/4578369", "observed_on": "2016-11-02", "place": "Anhinga Trail, Everglades, Florida, US", "km_from_site": 0.1, "observer": "meurkc", "license": "cc-by-sa", "attribution": "(c) Colin Meurk, some rights reserved (CC BY-SA)", "photo_id": 5528905, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5528905/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/265184525", "observed_on": "2025-02-12", "place": "Anhinga Trail, Royal Palm VC, Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "gwynmwilliams", "license": "cc-by", "attribution": "(c) gwynmwilliams, some rights reserved (CC BY)", "photo_id": 476284057, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476284057/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/181041388", "observed_on": "2023-08-18", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "cos-", "license": "cc-by-sa", "attribution": "(c) Cos, some rights reserved (CC BY-SA)", "photo_id": 315466905, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/315466905/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/330845815", "observed_on": "2022-09-26", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.1, "observer": "danospv", "license": "cc-by", "attribution": "(c) Dan Osipov, some rights reserved (CC BY)", "photo_id": 600036679, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600036679/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/201796355", "observed_on": "2024-02-23", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "sandykeller", "license": "cc-by", "attribution": "(c) Sandra Keller, some rights reserved (CC BY)", "photo_id": 356279995, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356279995/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/196986793", "observed_on": "2024-01-16", "place": "Homestead, FL 33030, USA", "km_from_site": 0.2, "observer": "alinamartin", "license": "cc-by", "attribution": "(c) Alina Martin, some rights reserved (CC BY)", "photo_id": 346831535, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346831535/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/262776510", "observed_on": "2024-08-08", "place": "Anhinga Trail, Florida, USA", "km_from_site": 0.2, "observer": "jayjt", "license": "cc-by", "attribution": "(c) jayjt, some rights reserved (CC BY)", "photo_id": 471945654, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471945654/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/185821037", "observed_on": "2023-10-01", "place": "Florida City, FL 33034, USA", "km_from_site": 0.2, "observer": "dave_aitel", "license": "cc0", "attribution": "Dave Aitel (dave_aitel on iNaturalist), no rights reserved (CC0)", "photo_id": 324599224, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/324599224/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/187646255", "observed_on": "2023-10-13", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.2, "observer": "adarrah", "license": "cc-by", "attribution": "(c) Abby Darrah, some rights reserved (CC BY)", "photo_id": 328201481, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/328201481/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/230699544", "observed_on": "2024-07-20", "place": "Anhinga Trail, Florida, USA", "km_from_site": 0.2, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 409558646, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409558646/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/230699544", "observed_on": "2024-07-20", "place": "Anhinga Trail, Florida, USA", "km_from_site": 0.2, "observer": "ryan84", "license": "cc-by", "attribution": "(c) Ryan Watson, some rights reserved (CC BY)", "photo_id": 409557233, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409557233/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/352691657", "observed_on": "2026-04-17", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.2, "observer": "xpda", "license": "cc-by-sa", "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)", "photo_id": 643650898, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643650898/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/67554972", "observed_on": "2021-01-02", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "arctic_mongoose", "license": "cc-by", "attribution": "(c) Richard Stovall, some rights reserved (CC BY)", "photo_id": 109173176, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109173176/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/67554972", "observed_on": "2021-01-02", "place": "Miami-Dade, Everglades National Park, Florida, United States", "km_from_site": 0.2, "observer": "arctic_mongoose", "license": "cc-by", "attribution": "(c) Richard Stovall, some rights reserved (CC BY)", "photo_id": 109173163, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109173163/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/190139160", "observed_on": "2023-11-05", "place": "Homestead, FL 33030, USA", "km_from_site": 0.2, "observer": "airalcorn2", "license": "cc-by", "attribution": "(c) Michael A. Alcorn, some rights reserved (CC BY)", "photo_id": 333251359, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333251359/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/106019074", "observed_on": "2022-01-31", "place": "Homestead, FL 33030, USA", "km_from_site": 0.3, "observer": "judygva", "license": "cc-by-sa", "attribution": "(c) Judy Gallagher, some rights reserved (CC BY-SA)", "photo_id": 178017311, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/178017311/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/104028325", "observed_on": "2021-12-25", "place": "Homestead, FL 33030, USA", "km_from_site": 0.3, "observer": "cuihenggang", "license": "cc0", "attribution": "Henggang Cui (cuihenggang on iNaturalist), no rights reserved (CC0)", "photo_id": 174251703, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/174251703/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/18303503", "observed_on": "2018-11-06", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.3, "observer": "gaudettelaura", "license": "cc-by", "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)", "photo_id": 27965847, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27965847/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/142088874", "observed_on": "2022-11-13", "place": "Homestead, FL 33030, USA", "km_from_site": 0.3, "observer": "guy23", "license": "cc-by", "attribution": "(c) Guy Babineau, some rights reserved (CC BY)", "photo_id": 243529432, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243529432/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/152585657", "observed_on": "2023-03-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.3, "observer": "restringham", "license": "cc-by", "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)", "photo_id": 263425244, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/263425244/original.jpeg"}
+ ]
+}

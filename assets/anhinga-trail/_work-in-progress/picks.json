@@ -1,0 +1,12 @@
+{
+"anhinga": {"cutouts": [{"from":"globe","id":"anhinga","pose":"wings-spread","faces":"left"},{"from":"cut","k":21,"pose":"perched","faces":"left"}]},
+"purple-gallinule": {"cutouts": [{"from":"cut","k":19,"pose":"walking","faces":"left"}]},
+"double-crested-cormorant": {"cutouts": [{"from":"cut","k":21,"pose":"standing","faces":"left"},{"from":"globe","id":"cormorant-2","pose":"swimming","faces":"left"}]},
+"great-blue-heron": {"cutouts": [{"from":"cut","k":2,"pose":"walking","faces":"right"}]},
+"great-egret": {"cutouts": [{"from":"cut","k":12,"pose":"standing","faces":"right"}]},
+"green-heron": {"cutouts": [{"from":"cut","k":6,"pose":"walking","faces":"left"},{"from":"cut","k":24,"pose":"perched","faces":"right"}]},
+"black-vulture": {"cutouts": [{"from":"cut","k":5,"pose":"standing","faces":"right"},{"from":"globe","id":"black-vulture","pose":"flying","faces":"front"}]},
+"wood-stork": {"cutouts": [{"from":"cut","k":16,"pose":"flying","faces":"left"}]},
+"white-ibis": {"cutouts": [{"from":"cut","k":5,"pose":"foraging","faces":"right"},{"from":"cut","k":15,"pose":"standing","faces":"right"},{"from":"globe","id":"white-ibis-2","pose":"flying","faces":"right","note":"Juvenile (brown) bird."}]},
+"florida-gar": {"cutouts": [{"from":"cut","k":0,"pose":"swimming","faces":"right"},{"from":"cut","k":19,"pose":"swimming-from-above","faces":"up"}]}
+}

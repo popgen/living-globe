@@ -1,0 +1,195 @@
+{
+ "slug": "eastern-lubber-grasshopper",
+ "common_name": "Eastern Lubber Grasshopper",
+ "scientific_name": "Romalea microptera",
+ "inat_taxon_id": 466003,
+ "inat_url": "https://www.inaturalist.org/taxa/466003",
+ "folder": "wildlife/invertebrates/eastern-lubber-grasshopper",
+ "group": "invertebrates",
+ "research_grade_records_within_4_km": 1401,
+ "openly_licensed_observations": {
+  "near": 105
+ },
+ "photos": [
+  {
+   "file": "eastern-lubber-grasshopper-1.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.2,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "2024-06-06",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Stella Fish, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/221188271",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391687988/original.jpeg"
+  },
+  {
+   "file": "eastern-lubber-grasshopper-2.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.3,
+   "place": "Homestead, FL 33030, USA",
+   "date": "2024-10-17",
+   "license": "CC0 1.0",
+   "attribution": "Damien Wallace (damienxw on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/247804315",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442655126/original.jpeg"
+  },
+  {
+   "file": "eastern-lubber-grasshopper-3.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.1,
+   "place": "Anhinga Trail, Everglades National Park",
+   "date": "2016-06-07",
+   "license": "CC BY 4.0",
+   "attribution": "(c) B. Phalan, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/3437415",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3983693/original.JPG"
+  },
+  {
+   "file": "eastern-lubber-grasshopper-4.jpg",
+   "taken_near_site": true,
+   "km_from_site": 0.4,
+   "place": "Miami-Dade County, FL, USA",
+   "date": "1987-06-27",
+   "license": "CC0 1.0",
+   "attribution": "Ann McKenzie (annmcpete on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/380408795",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695885184/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "eastern-lubber-grasshopper",
+  "common_name": "Eastern Lubber Grasshopper",
+  "scientific_name": "Romalea microptera",
+  "inat_taxon_id": 466003,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "diablo / black diablo (name for the black colour phase)",
+    "language": "English (regional US)",
+    "source": "https://en.wikipedia.org/wiki/Romalea"
+   }
+  ],
+  "status_at_site": "Native. Occurs throughout Florida [https://en.wikipedia.org/wiki/Romalea] and NPS shows it as one of the park's characteristic insects [https://www.nps.gov/ever/learn/nature/insects.htm]. 1,401 research-grade iNaturalist records near the site, by far the most of any invertebrate on this list [https://www.inaturalist.org/taxa/466003]. In southern Florida nymphs or adults can be found through most of the year [https://edis.ifas.ufl.edu/publication/IN132]. How common it is on the trail itself rests on the iNaturalist count.",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "boardwalk-and-trail-edge",
+   "shrubs-and-understorey",
+   "water-edge",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Species in general: favours low, wet ground in pastures, woods and ditches, while females lay eggs in open, sunny, slightly higher soil [https://edis.ifas.ufl.edu/publication/IN132]; also open pinewoods and weedy fields [https://en.wikipedia.org/wiki/Romalea]. Food plants include wetland species such as pickerelweed, arrowhead and sedge [https://edis.ifas.ufl.edu/publication/IN132]. At this site the trail runs through sawgrass marsh [https://www.nps.gov/ever/planyourvisit/anhinga-trail.htm].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "4.3-7.0",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adult males 4.3-5.5 cm long, adult females 5.0-7.0 cm, occasionally up to 9 cm [https://edis.ifas.ufl.edu/publication/IN132]; Wikipedia gives the same figures [https://en.wikipedia.org/wiki/Romalea]. Flightless: the forewings cover about two-thirds to three-quarters of the abdomen and the hind wings are too short to give lift [https://edis.ifas.ufl.edu/publication/IN132]. No weight found."
+  },
+  "appearance": "A very large, heavy-bodied grasshopper. Adults are usually mostly yellow or tawny with black on the antenna tips, on the shield behind the head and on the abdominal segments; the forewings are pink or rose in the centre and the short hind wings are entirely rose [https://edis.ifas.ufl.edu/publication/IN132]. NPS describes bold orange, yellow and black markings [https://www.nps.gov/ever/learn/nature/insects.htm]. Darker adults occur and a mostly black form is sometimes found in northern Florida [https://edis.ifas.ufl.edu/publication/IN132]. Nymphs look quite different: almost entirely black with a yellow, orange or red stripe down the back, sometimes with reddish accents on the face, shield edge and abdomen that turn yellow as they grow; a freshly moulted nymph is brownish before it darkens [https://edis.ifas.ufl.edu/publication/IN132]. Females are larger than males [https://edis.ifas.ufl.edu/publication/IN132].",
+  "behaviour": [
+   "Cannot fly; it mostly walks or crawls slowly, is a poor jumper but a good climber, and climbs trees to feed on young leaves at branch tips [https://edis.ifas.ufl.edu/publication/IN132]",
+   "When alarmed it spreads its wings, hisses and bubbles a foul-smelling froth from the breathing pores on its thorax; it can also spray a fine irritating mist up to about 15 cm [https://edis.ifas.ufl.edu/publication/IN132]",
+   "Both sexes can make sound by rubbing the forewing against the hind wing [https://edis.ifas.ufl.edu/publication/IN132]",
+   "Young nymphs are strongly gregarious and stay in groups through most of the nymph stage; they gather and climb vegetation to rest, especially at night [https://edis.ifas.ufl.edu/publication/IN132]",
+   "Eats at least 100 plant species in 38 families, mostly broad-leaved plants, including pokeweed, pickerelweed, sedge and arrowhead [https://edis.ifas.ufl.edu/publication/IN132]",
+   "Females dig a hole about 3-5 cm deep with the tip of the abdomen and lay pods of about 30-50 eggs, roughly two weeks apart [https://edis.ifas.ufl.edu/publication/IN132]",
+   "The bright colours advertise that it is distasteful: birds and lizards usually spit it out [https://www.nps.gov/ever/learn/nature/insects.htm]"
+  ],
+  "seasonality": "Species in Florida: one generation a year. Eggs lie in the soil for 6-8 months and hatch in spring; adults are most numerous in July and August. In southern Florida nymphs or adults are present through most of the year, whereas in northern Florida they run from about March-April to October-November [https://edis.ifas.ufl.edu/publication/IN132]. Month-by-month timing on the Anhinga Trail itself was not sourced.",
+  "conservation_status": "No IUCN Red List assessment was found in the pages fetched. NatureServe rank: Secure, as reported by Wikipedia [https://en.wikipedia.org/wiki/Romalea].",
+  "animation_notes": "INTERPRETATION: The big slow insect of the trail edge. Place adults singly or two or three near each other on trail-side plants, on the pavement and boardwalk edge, on railings and low in shrubs, from the ground up to about head height since they climb well. Never airborne. Movement is a slow, deliberate, slightly clumsy walk with long pauses; at most a short weak hop. Loop: stand on a leaf or stem chewing, antennae waving, then walk a few body lengths and stop again. Optional close-approach reaction: forewings lift to flash the rose-pink hind wings with a hiss. In spring show tight clusters of small black nymphs with a yellow, orange or red back stripe bunched together on one plant, climbing higher towards dusk. Make adults most numerous in July and August.",
+  "facts": [
+   {
+    "text": "Adult males are 43-55 mm long and females usually 50-70 mm, occasionally 90 mm.",
+    "source": "https://edis.ifas.ufl.edu/publication/IN132"
+   },
+   {
+    "text": "It cannot fly: the hind wings are too short to give lift.",
+    "source": "https://edis.ifas.ufl.edu/publication/IN132"
+   },
+   {
+    "text": "It walks slowly, jumps poorly and climbs well, going up trees to feed at branch tips.",
+    "source": "https://edis.ifas.ufl.edu/publication/IN132"
+   },
+   {
+    "text": "Alarmed lubbers spread their wings, hiss and release a foul-smelling froth, and can spray a mist up to about 15 cm.",
+    "source": "https://edis.ifas.ufl.edu/publication/IN132"
+   },
+   {
+    "text": "Nymphs are black with a yellow, orange or red stripe and stay in groups, climbing plants to rest at night.",
+    "source": "https://edis.ifas.ufl.edu/publication/IN132"
+   },
+   {
+    "text": "There is one generation a year; in southern Florida nymphs or adults are present through most of the year, with adults peaking in July and August.",
+    "source": "https://edis.ifas.ufl.edu/publication/IN132"
+   },
+   {
+    "text": "NPS notes that despite having wings it cannot fly and relies on bright colours and a foul-tasting toxic foam to deter predators.",
+    "source": "https://www.nps.gov/ever/learn/nature/insects.htm"
+   },
+   {
+    "text": "Loggerhead shrikes are reported to impale lubbers on thorns and leave them for days until the toxins break down.",
+    "source": "https://en.wikipedia.org/wiki/Romalea"
+   },
+   {
+    "text": "1,401 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/466003"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Romalea",
+   "https://www.nps.gov/ever/learn/nature/insects.htm",
+   "https://www.inaturalist.org/taxa/466003",
+   "https://edis.ifas.ufl.edu/publication/IN132",
+   "https://www.nps.gov/ever/planyourvisit/anhinga-trail.htm"
+  ],
+  "confidence_notes": "Name: the species file and iNaturalist use Romalea microptera; some authors have used R. guttata, but Wikipedia reports that microptera is the protected name. Sizes are from UF/IFAS (EDIS) and agree with Wikipedia. Wikipedia is internally inconsistent about wing length; the EDIS description was used. No fetched page names a spot on the Anhinga Trail or at Royal Palm for this species, so where_seen is empty; the only site evidence is the count of research-grade iNaturalist records within 4 km of the trail. No weight, no IUCN assessment and no site-specific monthly timing were found."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/204448821", "observed_on": "2024-03-26", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "mmmmbugs", "license": "cc-by", "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)", "photo_id": 361374785, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/361374785/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71156648", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elliotgreiner", "license": "cc-by", "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)", "photo_id": 115804934, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115804934/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71156648", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elliotgreiner", "license": "cc-by", "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)", "photo_id": 115804962, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115804962/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71156648", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elliotgreiner", "license": "cc-by", "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)", "photo_id": 115804981, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115804981/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/266767532", "observed_on": "2025-03-24", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "gen2050", "license": "cc-by", "attribution": "(c) GEN2050, some rights reserved (CC BY)", "photo_id": 527585127, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527585127/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/264923190", "observed_on": "2025-03-09", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "jamiethebee", "license": "cc-by", "attribution": "(c) jamie bee, some rights reserved (CC BY)", "photo_id": 475771189, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475771189/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/395046726", "observed_on": "2026-07-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 724242084, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724242084/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/344559259", "observed_on": "2026-03-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 627774553, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/627774553/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/117086128", "observed_on": "2022-05-14", "place": "Everglades National Park, Royal Palm Visitor Center, Florida, USA", "km_from_site": 0.0, "observer": "peterwchen", "license": "cc-by", "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)", "photo_id": 197688841, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197688841/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/117086128", "observed_on": "2022-05-14", "place": "Everglades National Park, Royal Palm Visitor Center, Florida, USA", "km_from_site": 0.0, "observer": "peterwchen", "license": "cc-by", "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)", "photo_id": 197698039, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197698039/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/337817936", "observed_on": "2016-08-17", "place": "Comté de Miami-Dade, Floride, États-Unis", "km_from_site": 0.0, "observer": "romainpboisseau", "license": "cc-by-sa", "attribution": "(c) Romain Boisseau, some rights reserved (CC BY-SA)", "photo_id": 614195555, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614195555/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/90478748", "observed_on": "2021-08-08", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 149543995, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/149543995/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/90478748", "observed_on": "2021-08-08", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 149543953, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/149543953/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/90478748", "observed_on": "2021-08-08", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 149543974, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/149543974/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/93761614", "observed_on": "2021-09-04", "place": "Homestead, FL 33030, USA", "km_from_site": 0.0, "observer": "adarrah", "license": "cc-by", "attribution": "(c) Abby Darrah, some rights reserved (CC BY)", "photo_id": 155444346, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/155444346/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/110252390", "observed_on": "2022-04-02", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "carrieseltzer", "license": "cc-by", "attribution": "(c) Carrie Seltzer, some rights reserved (CC BY)", "photo_id": 185956753, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185956753/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71156605", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "elliotgreiner", "license": "cc-by", "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)", "photo_id": 115804887, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115804887/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/344559258", "observed_on": "2026-03-21", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "herons", "license": "cc-by", "attribution": "(c) David Garza, some rights reserved (CC BY)", "photo_id": 627774520, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/627774520/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71177943", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "tkirk304", "license": "cc-by", "attribution": "(c) Tim, some rights reserved (CC BY)", "photo_id": 115843803, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115843803/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71177943", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "tkirk304", "license": "cc-by", "attribution": "(c) Tim, some rights reserved (CC BY)", "photo_id": 115843895, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115843895/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/117086130", "observed_on": "2022-05-14", "place": "Everglades National Park, Royal Palm Visitor Center, Florida, USA", "km_from_site": 0.0, "observer": "peterwchen", "license": "cc-by", "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)", "photo_id": 197698121, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197698121/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/169178402", "observed_on": "2023-06-24", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "drevel", "license": "cc-by", "attribution": "(c) Kyle Eveleth, some rights reserved (CC BY)", "photo_id": 293279928, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/293279928/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/35539467", "observed_on": "2019-10-22", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "mbasille", "license": "cc0", "attribution": "Mathieu Basille (mbasille on iNaturalist), no rights reserved (CC0)", "photo_id": 56049922, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56049922/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/35539467", "observed_on": "2019-10-22", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "mbasille", "license": "cc0", "attribution": "Mathieu Basille (mbasille on iNaturalist), no rights reserved (CC0)", "photo_id": 56049908, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56049908/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/337817937", "observed_on": "2016-08-17", "place": "Comté de Miami-Dade, Floride, États-Unis", "km_from_site": 0.0, "observer": "romainpboisseau", "license": "cc-by-sa", "attribution": "(c) Romain Boisseau, some rights reserved (CC BY-SA)", "photo_id": 614195573, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614195573/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/80937464", "observed_on": "2016-08-14", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "cos-", "license": "cc-by-sa", "attribution": "(c) Cos, some rights reserved (CC BY-SA)", "photo_id": 132699434, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/132699434/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/204129756", "observed_on": "2024-03-25", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "mmmmbugs", "license": "cc-by", "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)", "photo_id": 360763588, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/360763588/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/387946990", "observed_on": "2026-07-30", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.0, "observer": "julianvgarcia", "license": "cc-by", "attribution": "(c) julianvgarcia, some rights reserved (CC BY)", "photo_id": 710453489, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/710453489/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/387946990", "observed_on": "2026-07-30", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.0, "observer": "julianvgarcia", "license": "cc-by", "attribution": "(c) julianvgarcia, some rights reserved (CC BY)", "photo_id": 710453500, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/710453500/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/387946990", "observed_on": "2026-07-30", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.0, "observer": "julianvgarcia", "license": "cc-by", "attribution": "(c) julianvgarcia, some rights reserved (CC BY)", "photo_id": 710453492, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/710453492/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71177897", "observed_on": "2021-03-13", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "tkirk304", "license": "cc-by", "attribution": "(c) Tim, some rights reserved (CC BY)", "photo_id": 115843774, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115843774/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/385369863", "observed_on": "2026-07-26", "place": "Anhinga Trail, Homestead, FL, US", "km_from_site": 0.0, "observer": "maplemoths", "license": "cc-by", "attribution": "(c) maplemoths, some rights reserved (CC BY)", "photo_id": 705496952, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/705496952/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/385369863", "observed_on": "2026-07-26", "place": "Anhinga Trail, Homestead, FL, US", "km_from_site": 0.0, "observer": "maplemoths", "license": "cc-by", "attribution": "(c) maplemoths, some rights reserved (CC BY)", "photo_id": 705496853, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/705496853/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/385369863", "observed_on": "2026-07-26", "place": "Anhinga Trail, Homestead, FL, US", "km_from_site": 0.0, "observer": "maplemoths", "license": "cc-by", "attribution": "(c) maplemoths, some rights reserved (CC BY)", "photo_id": 705497069, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/705497069/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/6997493", "observed_on": "2017-07-07", "place": "Miami-Dade County, FL, USA", "km_from_site": 0.0, "observer": "ash2016", "license": "cc-by", "attribution": "(c) Ashwin Srinivasan, some rights reserved (CC BY)", "photo_id": 8960225, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8960225/original.jpeg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/71158440", "observed_on": "2021-03-13", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.0, "observer": "elliotgreiner", "license": "cc-by", "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)", "photo_id": 115808364, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/115808364/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/320235975", "observed_on": "2025-10-11", "place": "Anhinga Trail, Homestead, FL, US", "km_from_site": 0.0, "observer": "bobnieman", "license": "cc-by", "attribution": "(c) Bob Nieman, some rights reserved (CC BY)", "photo_id": 578965176, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/578965176/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/320235975", "observed_on": "2025-10-11", "place": "Anhinga Trail, Homestead, FL, US", "km_from_site": 0.0, "observer": "bobnieman", "license": "cc-by", "attribution": "(c) Bob Nieman, some rights reserved (CC BY)", "photo_id": 578965175, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/578965175/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/320235975", "observed_on": "2025-10-11", "place": "Anhinga Trail, Homestead, FL, US", "km_from_site": 0.0, "observer": "bobnieman", "license": "cc-by", "attribution": "(c) Bob Nieman, some rights reserved (CC BY)", "photo_id": 578965179, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/578965179/original.jpg"},
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/344626413", "observed_on": "2026-03-14", "place": "Everglades National Park, Homestead, FL, US", "km_from_site": 0.0, "observer": "niallclancy", "license": "cc0", "attribution": "Niall Clancy (niallclancy on iNaturalist), no rights reserved (CC0)", "photo_id": 627954813, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/627954813/original.jpg"}
+ ]
+}

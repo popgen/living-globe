@@ -1,0 +1,141 @@
+{
+ "slug": "rhinotus-purpureus",
+ "common_name": "Rhinotus purpureus",
+ "scientific_name": "Rhinotus purpureus",
+ "inat_taxon_id": 308348,
+ "inat_url": "https://www.inaturalist.org/taxa/308348",
+ "folder": "wildlife/marine-and-other/rhinotus-purpureus",
+ "group": "marine-and-other",
+ "research_grade_records_within_4_km": 5,
+ "openly_licensed_observations": {
+  "near": 1,
+  "region": 19,
+  "world": 74
+ },
+ "photos": [
+  {
+   "file": "rhinotus-purpureus-1.jpg",
+   "taken_near_site": false,
+   "km_from_site": 188.9,
+   "place": "3111 W Gulf Dr, Sanibel, FL 33957, USA",
+   "date": "2015-12-24",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Even Dankowicz, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/19381716",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29807867/original.jpeg"
+  },
+  {
+   "file": "rhinotus-purpureus-2.jpg",
+   "taken_near_site": false,
+   "km_from_site": 188.9,
+   "place": "3111 W Gulf Dr, Sanibel, FL 33957, USA",
+   "date": "2015-12-20",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Even Dankowicz, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/19381720",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29807875/original.jpeg"
+  },
+  {
+   "file": "rhinotus-purpureus-3.jpg",
+   "taken_near_site": false,
+   "km_from_site": null,
+   "place": "Florida, US",
+   "date": "2020-07-13",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ben Machado, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/53016892",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84307650/original.jpg"
+  },
+  {
+   "file": "rhinotus-purpureus-4.jpg",
+   "taken_near_site": false,
+   "km_from_site": 109.6,
+   "place": "Parkland, FL, USA",
+   "date": "2023-01-01",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/145665837",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250253917/original.jpeg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "rhinotus-purpureus",
+  "common_name": "Rhinotus purpureus",
+  "scientific_name": "Rhinotus purpureus",
+  "inat_taxon_id": 308348,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "5 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/308348]; this count is the only evidence so far.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Not yet sourced."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: not yet written; no sourced behaviour available.",
+  "facts": [
+   {
+    "text": "5 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/308348"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/308348"
+  ],
+  "confidence_notes": "PLACEHOLDER: not yet researched because the shared hourly web-fetch limit was reached; no sizes or behaviour are sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "near", "obs": "https://www.inaturalist.org/observations/419751171", "observed_on": "2026-12-11", "place": "Miami-Dade County, Everglades National Park, US-FL, US", "km_from_site": 0.1, "observer": "andrew2285", "license": "cc0", "attribution": "andrew2285 (andrew2285 on iNaturalist), no rights reserved (CC0)", "photo_id": 773625031, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/773625031/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/220889777", "observed_on": "2024-06-01", "place": "North Canal, Homestead, FL, US", "km_from_site": 25.5, "observer": "mharman", "license": "cc-by", "attribution": "(c) Madison Harman, some rights reserved (CC BY)", "photo_id": 391126418, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/391126418/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/220889777", "observed_on": "2024-06-01", "place": "North Canal, Homestead, FL, US", "km_from_site": 25.5, "observer": "mharman", "license": "cc-by", "attribution": "(c) Madison Harman, some rights reserved (CC BY)", "photo_id": 391126449, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/391126449/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/220889777", "observed_on": "2024-06-01", "place": "North Canal, Homestead, FL, US", "km_from_site": 25.5, "observer": "mharman", "license": "cc-by", "attribution": "(c) Madison Harman, some rights reserved (CC BY)", "photo_id": 391126477, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/391126477/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/194120107", "observed_on": "2023-12-14", "place": "University Park, FL, USA", "km_from_site": 47.2, "observer": "kemper", "license": "cc0", "attribution": "Yann Kemper (kemper on iNaturalist), no rights reserved (CC0)", "photo_id": 341134011, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341134011/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/405593213", "observed_on": "2026-10-03", "place": "Main Hwy, Miami, FL, US", "km_from_site": 52.9, "observer": "luis_barreat", "license": "cc-by", "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)", "photo_id": 745017304, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/745017304/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141735875", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242882249, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242882249/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141735875", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242882263, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242882263/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141735875", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242882273, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242882273/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141735802", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242882146, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242882146/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141735776", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242882107, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242882107/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141735776", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242882122, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242882122/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141813197", "observed_on": "2022-11-11", "place": "Surfside, FL, USA", "km_from_site": 72.9, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 243027460, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243027460/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141813197", "observed_on": "2022-11-11", "place": "Surfside, FL, USA", "km_from_site": 72.9, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 243027542, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243027542/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141736727", "observed_on": "2022-11-11", "place": "Hawthorne Tot Lot, Surfside, FL, US", "km_from_site": 72.9, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 242883683, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242883683/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/135548474", "observed_on": "2022-09-18", "place": "miramar pineland", "km_from_site": 74.7, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 231204034, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/231204034/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/197112821", "observed_on": "2024-01-18", "place": "N Birch Rd, Fort Lauderdale, FL, US", "km_from_site": 97.6, "observer": "temminicki", "license": "cc-by", "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)", "photo_id": 347085356, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347085356/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/197112801", "observed_on": "2024-01-18", "place": "N Birch Rd, Fort Lauderdale, FL, US", "km_from_site": 97.6, "observer": "temminicki", "license": "cc-by", "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)", "photo_id": 347085266, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347085266/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/144730585", "observed_on": "2022-12-19", "place": "Parkland, FL, USA", "km_from_site": 109.6, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 248469527, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248469527/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/105629638", "observed_on": "2022-01-26", "place": "Parkland, FL, USA", "km_from_site": 109.6, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 177271685, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177271685/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/105629638", "observed_on": "2022-01-26", "place": "Parkland, FL, USA", "km_from_site": 109.6, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 177271691, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177271691/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/107437306", "observed_on": "2022-02-25", "place": "Parkland, FL, USA", "km_from_site": 109.6, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 180696790, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/180696790/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/102116374", "observed_on": "2021-11-28", "place": "Parkland, FL, USA", "km_from_site": 109.6, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 170634513, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/170634513/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/101242103", "observed_on": "2021-11-11", "place": "Ave Maria, FL 34142, USA", "km_from_site": 113.6, "observer": "tomfeild", "license": "cc-by", "attribution": "(c) Tom Field, some rights reserved (CC BY)", "photo_id": 169054077, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/169054077/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/53016892", "observed_on": "2020-07-13", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 84307656, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84307656/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/53016892", "observed_on": "2020-07-13", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 84307661, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84307661/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/154443595", "observed_on": "2023-04-11", "place": "North Atlantic Ocean, FL, US", "km_from_site": 147.8, "observer": "aanwi", "license": "cc-by", "attribution": "(c) Ashley, some rights reserved (CC BY)", "photo_id": 266860999, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/266860999/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/103701586", "observed_on": "2021-12-25", "place": "Sosta Ln, Bonita Springs, FL, US", "km_from_site": 152.6, "observer": "paulmarek", "license": "cc-by", "attribution": "(c) Paul Marek, some rights reserved (CC BY)", "photo_id": 173622913, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/173622913/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/334291490", "observed_on": "2025-12-29", "place": "Beachview Country Club Estates, Sanibel, FL 33957, USA", "km_from_site": 186.3, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 607038286, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/607038286/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/334291490", "observed_on": "2025-12-29", "place": "Beachview Country Club Estates, Sanibel, FL 33957, USA", "km_from_site": 186.3, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 607038288, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/607038288/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/19381719", "observed_on": "2015-12-20", "place": "3111 W Gulf Dr, Sanibel, FL 33957, USA", "km_from_site": 188.9, "observer": "edanko", "license": "cc-by", "attribution": "(c) Even Dankowicz, some rights reserved (CC BY)", "photo_id": 29807872, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29807872/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/19381717", "observed_on": "2015-12-20", "place": "3111 W Gulf Dr, Sanibel, FL 33957, USA", "km_from_site": 188.9, "observer": "edanko", "license": "cc-by", "attribution": "(c) Even Dankowicz, some rights reserved (CC BY)", "photo_id": 29807869, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29807869/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/19381715", "observed_on": "2015-12-24", "place": "3111 W Gulf Dr, Sanibel, FL 33957, USA", "km_from_site": 188.9, "observer": "edanko", "license": "cc-by", "attribution": "(c) Even Dankowicz, some rights reserved (CC BY)", "photo_id": 29807864, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29807864/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/256837567", "observed_on": "2024-12-26", "place": "Sanibel, FL, USA", "km_from_site": 191.0, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 460589121, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460589121/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/256837568", "observed_on": "2024-12-26", "place": "Sanibel, FL, USA", "km_from_site": 191.0, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 460589123, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460589123/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/256837565", "observed_on": "2024-12-26", "place": "Sanibel, FL, USA", "km_from_site": 191.0, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 460589109, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460589109/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/256837565", "observed_on": "2024-12-26", "place": "Sanibel, FL, USA", "km_from_site": 191.0, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 460589079, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460589079/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/256837565", "observed_on": "2024-12-26", "place": "Sanibel, FL, USA", "km_from_site": 191.0, "observer": "benjamin189", "license": "cc-by", "attribution": "(c) Benjamin Burgunder, some rights reserved (CC BY)", "photo_id": 460589089, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460589089/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/329083959", "observed_on": "2025-12-01", "place": "Saint Lucie River Trail, Stuart, FL, US", "km_from_site": 193.5, "observer": "hardeeparty", "license": "cc-by", "attribution": "(c) James Hardee, some rights reserved (CC BY)", "photo_id": 596453794, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/596453794/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/254107072", "observed_on": "2024-12-04", "place": "St. Lucie County, US-FL, US", "km_from_site": 222.7, "observer": "paganka", "license": "cc-by", "attribution": "(c) Matthew Rozanoff, some rights reserved (CC BY)", "photo_id": 455084733, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455084733/original.jpeg"}
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "slug": "greenhouse-millipede",
+ "common_name": "Greenhouse Millipede",
+ "scientific_name": "Oxidus gracilis",
+ "inat_taxon_id": 143390,
+ "inat_url": "https://www.inaturalist.org/taxa/143390",
+ "folder": "wildlife/marine-and-other/greenhouse-millipede",
+ "group": "marine-and-other",
+ "research_grade_records_within_4_km": 9,
+ "openly_licensed_observations": {
+  "near": 0,
+  "region": 13,
+  "world": 4765
+ },
+ "photos": [
+  {
+   "file": "greenhouse-millipede-1.jpg",
+   "taken_near_site": false,
+   "km_from_site": 54.2,
+   "place": "Tigertail Ave, Miami, FL, US",
+   "date": "2022-02-23",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/107312548",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180461808/original.jpg"
+  },
+  {
+   "file": "greenhouse-millipede-2.jpg",
+   "taken_near_site": false,
+   "km_from_site": 52.1,
+   "place": "Ochopee, FL 34141, USA",
+   "date": "2026-03-18",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kaden Slone, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/404522930",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882862/original.jpg"
+  },
+  {
+   "file": "greenhouse-millipede-3.jpg",
+   "taken_near_site": false,
+   "km_from_site": 1640.2,
+   "place": "Blendon Woods Metro Park, Columbus, OH, USA",
+   "date": "2019-07-29",
+   "license": "CC0 1.0",
+   "attribution": "Dennis White (yawwhite on iNaturalist), no rights reserved (CC0)",
+   "source_url": "https://www.inaturalist.org/observations/29949787",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46769632/original.jpg"
+  },
+  {
+   "file": "greenhouse-millipede-4.jpg",
+   "taken_near_site": false,
+   "km_from_site": 110.7,
+   "place": "1801 Green Rd, Deerfield Beach, FL, US",
+   "date": "2018-10-10",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/17383738",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26406258/original.jpg"
+  }
+ ],
+ "cutouts": [],
+ "photo_note": null,
+ "research": {
+  "slug": "greenhouse-millipede",
+  "common_name": "Greenhouse Millipede",
+  "scientific_name": "Oxidus gracilis",
+  "inat_taxon_id": 143390,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "9 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/143390]; this count is the only evidence so far.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Not yet sourced."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: not yet written; no sourced behaviour available.",
+  "facts": [
+   {
+    "text": "9 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/143390"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/143390"
+  ],
+  "confidence_notes": "PLACEHOLDER: not yet researched because the shared hourly web-fetch limit was reached; no sizes or behaviour are sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json",
+ "more_openly_licensed_photos": [
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/404522930", "observed_on": "2026-03-18", "place": "Ochopee, FL 34141, USA", "km_from_site": 52.1, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 742882919, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882919/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/404522930", "observed_on": "2026-03-18", "place": "Ochopee, FL 34141, USA", "km_from_site": 52.1, "observer": "kaden_slone04", "license": "cc-by", "attribution": "(c) Kaden Slone, some rights reserved (CC BY)", "photo_id": 742882966, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/742882966/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/337270153", "observed_on": "2026-02-03", "place": "Ochopee, FL 34141, USA", "km_from_site": 52.8, "observer": "th92105", "license": "cc-by", "attribution": "(c) Tom and T Herman, some rights reserved (CC BY)", "photo_id": 613072344, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613072344/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/337270153", "observed_on": "2026-02-03", "place": "Ochopee, FL 34141, USA", "km_from_site": 52.8, "observer": "th92105", "license": "cc-by", "attribution": "(c) Tom and T Herman, some rights reserved (CC BY)", "photo_id": 613072367, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613072367/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/107312548", "observed_on": "2022-02-23", "place": "Tigertail Ave, Miami, FL, US", "km_from_site": 54.2, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 180461812, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/180461812/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/107312548", "observed_on": "2022-02-23", "place": "Tigertail Ave, Miami, FL, US", "km_from_site": 54.2, "observer": "elesolkv", "license": "cc-by-sa", "attribution": "(c) John Burnett, some rights reserved (CC BY-SA)", "photo_id": 180461818, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/180461818/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141286783", "observed_on": "2022-11-06", "place": "Brickell, Miami, FL, USA", "km_from_site": 58.7, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 242009273, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242009273/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141286783", "observed_on": "2022-11-06", "place": "Brickell, Miami, FL, USA", "km_from_site": 58.7, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 242009334, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242009334/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/141286783", "observed_on": "2022-11-06", "place": "Brickell, Miami, FL, USA", "km_from_site": 58.7, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 242009379, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242009379/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/154564038", "observed_on": "2023-04-05", "place": "Marathon, FL 33050, USA", "km_from_site": 77.9, "observer": "gatorhawk", "license": "cc-by", "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)", "photo_id": 267081252, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/267081252/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/20761758", "observed_on": "2019-02-25", "place": "North Perry Airport Broward County Florida, Pembroke Pines, FL, US", "km_from_site": 78.4, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 32015235, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32015235/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/20761758", "observed_on": "2019-02-25", "place": "North Perry Airport Broward County Florida, Pembroke Pines, FL, US", "km_from_site": 78.4, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 32015250, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32015250/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/20761758", "observed_on": "2019-02-25", "place": "North Perry Airport Broward County Florida, Pembroke Pines, FL, US", "km_from_site": 78.4, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 32015241, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32015241/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17383738", "observed_on": "2018-10-10", "place": "1801 Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 26406271, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26406271/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17383738", "observed_on": "2018-10-10", "place": "1801 Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 26406227, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26406227/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/49009401", "observed_on": "2020-06-09", "place": "Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 77790137, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77790137/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/49009401", "observed_on": "2020-06-09", "place": "Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 77790123, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77790123/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/49009401", "observed_on": "2020-06-09", "place": "Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 77790106, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77790106/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17822963", "observed_on": "2018-10-25", "place": "1801 Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 27201146, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27201146/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17822963", "observed_on": "2018-10-25", "place": "1801 Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 27201141, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27201141/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/17822963", "observed_on": "2018-10-25", "place": "1801 Green Rd, Deerfield Beach, FL, US", "km_from_site": 110.7, "observer": "techgrl18", "license": "cc-by", "attribution": "(c) Sandra H Statner, some rights reserved (CC BY)", "photo_id": 27201150, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27201150/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/343881776", "observed_on": "2026-03-19", "place": "Florida, US", "km_from_site": null, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 626496440, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/626496440/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/343881776", "observed_on": "2026-03-19", "place": "Florida, US", "km_from_site": null, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 626496342, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/626496342/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/343881776", "observed_on": "2026-03-19", "place": "Florida, US", "km_from_site": null, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 626496413, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/626496413/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/55805019", "observed_on": "2020-08-08", "place": "Florida, US", "km_from_site": null, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 88884513, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/88884513/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/55805019", "observed_on": "2020-08-08", "place": "Florida, US", "km_from_site": null, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 88884675, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/88884675/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/55805019", "observed_on": "2020-08-08", "place": "Florida, US", "km_from_site": null, "observer": "buggybuddy", "license": "cc0", "attribution": "Jade Fortnash (buggybuddy on iNaturalist), no rights reserved (CC0)", "photo_id": 88884782, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/88884782/original.jpg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/51756683", "observed_on": "2020-07-02", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 82248888, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/82248888/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/51756683", "observed_on": "2020-07-02", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 82274007, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/82274007/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/51756683", "observed_on": "2020-07-02", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 82274009, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/82274009/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/53008721", "observed_on": "2020-07-13", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 84293695, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84293695/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/53008721", "observed_on": "2020-07-13", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 84293706, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84293706/original.jpeg"},
+  {"scope": "region", "obs": "https://www.inaturalist.org/observations/53008721", "observed_on": "2020-07-13", "place": "Florida, US", "km_from_site": null, "observer": "bennypoo", "license": "cc-by", "attribution": "(c) Ben Machado, some rights reserved (CC BY)", "photo_id": 84293715, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84293715/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/138000731", "observed_on": "2022-10-08", "place": "Kelsall Dr, Richmond Hill, GA, US", "km_from_site": 723.4, "observer": "wildlife_lore", "license": "cc-by", "attribution": "(c) Hayes Valentine, some rights reserved (CC BY)", "photo_id": 235787937, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235787937/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/138000731", "observed_on": "2022-10-08", "place": "Kelsall Dr, Richmond Hill, GA, US", "km_from_site": 723.4, "observer": "wildlife_lore", "license": "cc-by", "attribution": "(c) Hayes Valentine, some rights reserved (CC BY)", "photo_id": 235787996, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235787996/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/153945035", "observed_on": "2023-04-08", "place": "Kelsall Dr, Richmond Hill, GA, US", "km_from_site": 723.4, "observer": "wildlife_lore", "license": "cc-by", "attribution": "(c) Hayes Valentine, some rights reserved (CC BY)", "photo_id": 265949040, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/265949040/original.jpg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/112848488", "observed_on": "2022-04-25", "place": "Milledgeville, GA, USA", "km_from_site": 891.4, "observer": "handycoordination", "license": "cc-by", "attribution": "(c) Lance Andrew, some rights reserved (CC BY)", "photo_id": 190643048, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190643048/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/112848488", "observed_on": "2022-04-25", "place": "Milledgeville, GA, USA", "km_from_site": 891.4, "observer": "handycoordination", "license": "cc-by", "attribution": "(c) Lance Andrew, some rights reserved (CC BY)", "photo_id": 190643071, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190643071/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/112848488", "observed_on": "2022-04-25", "place": "Milledgeville, GA, USA", "km_from_site": 891.4, "observer": "handycoordination", "license": "cc-by", "attribution": "(c) Lance Andrew, some rights reserved (CC BY)", "photo_id": 190643088, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190643088/original.jpeg"},
+  {"scope": "world", "obs": "https://www.inaturalist.org/observations/87434971", "observed_on": "2021-07-17", "place": "Appling, GA 30802, USA", "km_from_site": 929.9, "observer": "anthony296", "license": "cc0", "attribution": "Anthony A Simmons (anthony296 on iNaturalist), no rights reserved (CC0)", "photo_id": 144155893, "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/144155893/original.jpeg"}
+ ]
+}
