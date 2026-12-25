@@ -224,16 +224,19 @@ async function enterGround(lat, lng) {
       if (!sp) continue;
       (plants[sp.form] = plants[sp.form] || []).push([x, z, sp]); made++;
     }
-    const forms = treeForms(), ltex = leafTexture(), btex = barkImage ? photo(barkImage) : barkTexture(), crowns = [], bySp = new Map();
+    const forms = treeForms(), ltex = leafTexture(), ntex = needleTexture(), ptex = palmFrondTexture(), btex = barkImage ? photo(barkImage) : barkTexture(), crowns = [], bySp = new Map();
     if (barkImage) btex.repeat.set(1, 5);
     for (const f in plants) for (const e of plants[f]) { if (!bySp.has(e[2])) bySp.set(e[2], []); bySp.get(e[2]).push(e); }
     let photoKinds = 0;
     for (const [sp, list] of bySp) {
       const F = forms[sp.form], n = list.length, it = sp.it;
       const trunk = new T.InstancedMesh(F.trunk, new T.MeshLambertMaterial({color: barkImage ? 0xc7b8a6 : F.bark, map: btex}), n);
-      const core = new T.InstancedMesh(F.crown, F.two ? new T.MeshBasicMaterial({color: sp.color.clone().multiplyScalar(1.25), map: ltex, side: T.DoubleSide}) : new T.MeshLambertMaterial({color: F.cards ? sp.color.clone().multiplyScalar(.75) : sp.color.clone().multiplyScalar(1.3), map: ltex}), n);
+      const crownMap = F.two ? ptex : F.needles ? ntex : ltex;
+      const core = new T.InstancedMesh(F.crown, F.two
+        ? new T.MeshLambertMaterial({color: sp.color.clone().multiplyScalar(1.15), map: crownMap, alphaTest: .28, side: T.DoubleSide, emissive: sp.color.clone().multiplyScalar(.32), emissiveIntensity: .9})
+        : new T.MeshLambertMaterial({color: sp.color.clone().multiplyScalar(F.cards ? .55 : 1.15), map: crownMap, emissive: sp.color.clone().multiplyScalar(.12), emissiveIntensity: .45}), n);
       let cards = null;
-      if (F.cards) { const tex = leafCluster(sp.img, sp.color); if (tex.userData.real) photoKinds++; cards = new T.InstancedMesh(F.cards, new T.MeshBasicMaterial({map: tex, alphaTest: .45, side: T.DoubleSide}), n); }
+      if (F.cards) { const tex = leafCluster(sp.img, sp.color); if (tex.userData.real) photoKinds++; cards = new T.InstancedMesh(F.cards, new T.MeshLambertMaterial({map: tex, alphaTest: .28, side: T.DoubleSide, emissive: 0x1c3414, emissiveIntensity: .55}), n); }
       const m4 = new T.Matrix4(), q = new T.Quaternion(), up = new T.Vector3(0, 1, 0), col = new T.Color();
       list.forEach(([x, z], i) => {
         const h = F.h[0] + Math.random() * (F.h[1] - F.h[0]), w = h * (.85 + Math.random() * .4);
@@ -241,7 +244,7 @@ async function enterGround(lat, lng) {
         cast(x-h*.33,z-h*.21,Math.max(1,w*.54),.68);
         cast(x,z,Math.max(1,w*.17),.83);
         trunk.setMatrixAt(i, m4); core.setMatrixAt(i, m4);
-        if (cards) { cards.setMatrixAt(i, m4); const v = .68 + Math.random() * .32; cards.setColorAt(i, col.setRGB(v, v, v)); }
+        if (cards) { cards.setMatrixAt(i, m4); const v = .82 + Math.random() * .28; cards.setColorAt(i, col.setRGB(v, v, v)); }
       });
       for (const o of [trunk, core, cards]) if (o) { o.userData.it = it; scene.add(o); crowns.push(o); }
     }
