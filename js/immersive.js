@@ -346,6 +346,12 @@ function closePlace() { if (IM.stopEnvironment) { IM.stopEnvironment(); IM.stopE
 
 // One button per place, from assets/places/index.js
 if (typeof LivingPlaces !== 'undefined' && $('bplaces') && $('bplaces').append) for (const p of LivingPlaces.index) { const b = document.createElement('button'); b.className = 'pill feature'; b.textContent = p.label || ('Walk ' + p.name); b.onclick = () => openPlace(p.id); $('bplaces').append(b); }
+// A glowing dot on the globe for each place; pressing it steps in
+if (typeof maplibregl !== 'undefined' && typeof map !== 'undefined' && typeof LivingPlaces !== 'undefined') for (const p of LivingPlaces.index) {
+  const e = document.createElement('button'); e.className = 'placedot'; e.title = p.label || p.name; e.setAttribute('aria-label', p.label || p.name);
+  e.onclick = ev => { ev.stopPropagation(); openPlace(p.id); };
+  new maplibregl.Marker({element: e}).setLngLat([p.lng, p.lat]).addTo(map);
+}
 // For tests and tools that load this file on its own
 function usePlace(def) { PLACE = def; }
 

@@ -101,3 +101,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--leaf);outline-offse
   #panel header{padding-right:84px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.placedot{width:14px;height:14px;padding:0;border-radius:50%;background:#ffd76a;border:2px solid #fff;cursor:pointer;box-shadow:0 0 0 0 rgba(255,215,106,.7);animation:placepulse 2.6s ease-out infinite}
+.placedot:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@keyframes placepulse{0%{box-shadow:0 0 0 0 rgba(255,215,106,.7)}70%,100%{box-shadow:0 0 0 14px rgba(255,215,106,0)}}
+@media (prefers-reduced-motion:reduce){.placedot{animation:none}}

@@ -7,7 +7,7 @@ LivingPlaces.define('machu-picchu', {
   terrain: 'steep',         // sighting coordinates cannot say which terrace an animal was on, so ground animals go on the path or at viewpoints
   radiusKm: 0.45, miniZoom: 16.6, miniMaxZoom: 17,   // sharper satellite tiles do not exist here
   pathAt: 'viewpoints',     // stairs and drops are everywhere, so animals stand on the path only at viewpoints marked as level ground
-  start: {pano: 'ZJFJVfpqqVgC7yLdCiN32g', lat: -13.16331, lng: -72.54555},   // main plaza
+  start: {pano: 'ZJFJVfpqqVgC7yLdCiN32g', lat: -13.163314, lng: -72.545551, heading: 114, pitch: 0},   // on the rocks above the main plaza
   base: 'assets/',
   caption: 'Animals recorded inside the citadel, cut out from real photos. Butterflies and a kestrel pass by anywhere; at the named viewpoints the rest were placed by hand on the walls, rocks and grass. Tap one.',
   // slug: [longest dimension in metres, behaviour, how many, options]
@@ -60,6 +60,8 @@ LivingPlaces.define('machu-picchu', {
   ],
   // Viewpoints set up by looking at each panorama: cast entries are [heading, pitch, metres away] of where the animal's feet are.
   stations: [
-
+    {"id": "plaza-overlook", "name": "Above the main plaza", "pano": "ZJFJVfpqqVgC7yLdCiN32g", "lat": -13.163314, "lng": -72.545551, "pov": [114, 0], "cast": [{"kind": "mountain-viscacha", "at": [87.5, -3.9, 3.6], "faces": "right"}, {"kind": "llama", "at": [111.8, -19, 70], "faces": "left"}, {"kind": "llama", "at": [116, -17.3, 82], "faces": "right"}, {"kind": "llama", "at": [108.5, -20.6, 62], "faces": "right"}]},
+    {"id": "plaza-lawn-west-wall", "name": "Main plaza lawn below the big-stone wall", "pano": "LdX_i1MTNSbRzp4IHt0Nvg", "lat": -13.163418, "lng": -72.545199, "pov": [305, -7], "cast": [{"kind": "mountain-viscacha", "at": [273.2, 6.9, 9.3], "faces": "right"}, {"kind": "llama", "at": [317, -5.1, 21], "faces": "left"}, {"kind": "llama", "at": [324.1, -3.9, 26], "faces": "right"}, {"kind": "rufous-collared-sparrow", "at": [282.9, -22.9, 4.8], "faces": "right"}, {"kind": "rufous-collared-sparrow", "at": [290, -25.6, 4.4], "faces": "left"}]},
+    {"id": "quarry-boulders", "name": "Quarry boulder field", "pano": "7ia6iOObTMCUTBYcb8e6yg", "lat": -13.163987, "lng": -72.545236, "pov": [215, -5], "cast": [{"kind": "mountain-viscacha", "at": [233.2, -5.3, 9], "faces": "left"}, {"kind": "mountain-viscacha", "at": [177.5, 5.1, 7], "faces": "right"}, {"kind": "ochoa-whorltail-iguana", "at": [253.7, -11.2, 3], "faces": "left"}, {"kind": "rufous-collared-sparrow", "at": [189.4, -20, 4.5], "faces": "right"}]}
   ]
 });
