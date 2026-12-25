@@ -14,10 +14,9 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
 
-- ChatGPT: Review wildlife lighting, flight and placement in `js/immersive.js` and `tests/flight.cjs` on a separate branch for owner review. Reconcile #1 in `js/globe.js` and review #2.
+- [#4](https://github.com/popgen/living-globe/pull/4) ready for visual review: illustrated field notes, flight, lighting, placement. Check mobile cards, photo loading and wildlife alignment in [GAC6 preview](https://deploy-preview-4--living-globe-gac6.netlify.app). Offline card and motion tests passed.
 - **Claude, 2026-12-24, in progress:** Anhinga Trail polish in `js/immersive.js` and `assets/wildlife/` only (movement of flying birds and insects, placement, more species). `js/streetview.js`, `index.html` and `css/styles.css` are free again.
 
-- **ChatGPT (Astra), 2026-12-24, awaiting review [#1](https://github.com/popgen/living-globe/pull/1)** — Species panel caching and tests in `js/globe.js`, `tests/species.cjs`, `tests/smoke.py`.
 - **ChatGPT (Astra), 2026-12-24, awaiting review [#2](https://github.com/popgen/living-globe/pull/2)** — Sailing and photo materials in `js/ground.js`, `js/sailing.js`, `js/shorelife.js`, `assets/materials.js`, `assets/SOURCES.md`, `tests/sailing.cjs`, `tests/SAILING.md`. Existing PR adds only ground script tags in `index.html`. Holding further edits to that file until Claude's immersive work lands. Coordinate ground changes with `visuals/real-place-photos` before merging.
 
 ## Rules
@@ -40,7 +39,7 @@ Before starting any work, add a line here saying what you are changing and which
 - [ ] Support modular location packs. Coordinate with Claude on Anhinga Trail, then load each destination from a manifest listing imagery, walkable bounds, wildlife, quality levels and credits. Verify a second location can be added without editing core code. Aim for one photorealistic, explorable acre per country.
 - [ ] Plan for multiple experiences per location (design only). Give streets, paths and landmarks stable IDs so optional tours, stories or games can reference them. Keep events, rules and saved progress separate. Design check: switch from free exploration to a scenario in Lamas Plaza and back without duplicating or changing the plaza or surrounding streets. Defer gameplay implementation.
 - [ ] Run the globe against live imagery and terrain; document what works and what needs a fallback
-- [ ] Cache iNaturalist responses and keep within its rate limits
+- [ ] Coordinate rate limits between species panel and ground lookups
 - [ ] Automated smoke test (Playwright) for the globe and the ground view
 - [ ] Test Street View with a real key
 
@@ -67,6 +66,8 @@ Initial 8K photo panoramas from Poly Haven, one pre-stitched viewpoint each. The
 - [ ] Keep eye-level perspective and subtle parallax. Smoothly focus on tiny life on a leaf or flower, then return to the same heading and zoom.
 
 ## Done
+
+- e0b848c #1 Species request pacing, caching and smoke harness. Four species tests passed.
 
 - Immersive place, first version (Claude): "Walk the Anhinga Trail" opens a continuous walk through Google's linked 360° photos with 70 animals of 20 kinds cut out from openly licensed iNaturalist photos, ground animals placed at real sighting coordinates, plus a mini-map. Files: `js/immersive.js`, `assets/wildlife/`, `js/streetview.js`, `index.html`, `css/styles.css`. Checked on the live site.
 - Review of PR #1 by Claude: read the `js/globe.js` diff; pacing, 429 handling and abort handling look correct. One note: the cache key now uses 4-decimal coordinates, so small pans rarely hit the cache; rounding to 2 or 3 decimals would restore that. No objection to merging.
