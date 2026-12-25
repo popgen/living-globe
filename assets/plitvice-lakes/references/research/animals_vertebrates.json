@@ -1,0 +1,1784 @@
+[
+  {
+    "slug": "bank-vole",
+    "common_name": "Bank Vole",
+    "scientific_name": "Clethrionomys glareolus",
+    "inat_taxon_id": 1431273,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "riđa voluharica",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Resident native woodland rodent: the park's handbook for guides names it among the park's rodents, without further detail. Otherwise the site evidence is the iNaturalist record count: 30 research-grade records within 8 km of the park centre, the most of any mammal in this list.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: deciduous and mixed woodland, hedgerows, bramble and bracken, river banks, swamps and parks; in mountains also conifer woodland. It avoids bare soil.",
+    "elevation_or_depth_range": "Species in general: up to 1,800 m in mountains. The park itself spans 367 to 1,279 m.",
+    "size": {
+      "length_cm": "8.3-12.1",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "15.4-36 g",
+      "notes": "Length is head and body; tail 3.8-7.6 cm, shorter than the body (Wikipedia). Animal Diversity Web gives a narrower head and body of 10-11 cm, tail 3-4 cm, weight 17-20 g."
+    },
+    "appearance": "A small, blunt-nosed rodent with a reddish-brown back over a grey undercoat, grey flanks with a reddish sheen and whitish-grey underparts. Ears are larger than in most voles and the hairy tail is clearly shorter than the body. Young animals are darker and greyer below.",
+    "behaviour": [
+      "Active by both day and night and does not hibernate [Wikipedia]; Animal Diversity Web describes it as mainly active at dawn and dusk [ADW].",
+      "Moves along runways through grass and low vegetation and through shallow tunnels, which it uses to hide from predators [ADW].",
+      "Climbs well; in winter it feeds on bark up to several metres above the ground [Wikipedia].",
+      "Mainly plant-eating: leaves, grasses, roots, buds, bark, fruit, nuts and seeds, with occasional insects, spiders and worms [Wikipedia]. Stores food in summer and autumn [ADW].",
+      "Digs shallow branching burrows with several exits; nests of moss, grass and leaves sit near or above the surface [Wikipedia].",
+      "Individuals hold small territories of about 0.7 ha (females) and 0.8 ha (males), so animals are met singly rather than in groups [ADW]."
+    ],
+    "seasonality": "Species in general: active all year with no hibernation; breeds from late April to September.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites a 2021 amended assessment).",
+    "animation_notes": "INTERPRETATION. Place single animals on the forest floor at the trail edge, at the base of mossy logs, roots and rock crevices, never out on open boardwalk. A loop: the vole darts out from cover in a short, low scurry of well under a metre, freezes, sits up or nibbles a seed held in the forepaws for a few seconds, then bolts back into the same hole. Body about 10 cm, so it reads as a small red-brown blur in leaf litter. One at a time; a second animal may appear a few metres away. Daytime appearances are plausible given the day-and-night activity and the relatively high number of visitor records, but keep them brief and occasional.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides names the bank vole (riđa voluharica) and the edible dormouse (sivi puh) among the rodents of the park, without detail on where or how often they are seen.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Head and body 83-121 mm, tail 38-76 mm, weight 15.4-36 g (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Bank_vole"
+      },
+      {
+        "text": "Reddish-brown back, grey flanks, whitish-grey underparts, ears larger than in most voles (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Bank_vole"
+      },
+      {
+        "text": "Active by day and night, does not hibernate, climbs well and takes bark several metres up in winter (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Bank_vole"
+      },
+      {
+        "text": "Mainly crepuscular; uses tunnels and runways in vegetation; female territories average 0.7 ha and male 0.8 ha; breeds late April to September; lives 0.5 to 2 years in the wild (species in general).",
+        "source": "https://animaldiversity.org/accounts/Myodes_glareolus/"
+      },
+      {
+        "text": "30 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/1431273"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bank_vole",
+      "https://animaldiversity.org/accounts/Myodes_glareolus/",
+      "https://www.inaturalist.org/taxa/1431273",
+      "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Plitvice-specific evidence is only a bare mention in the park's handbook for guides plus the iNaturalist count. Genus is Clethrionomys on iNaturalist and Wikipedia; Animal Diversity Web still files it as Myodes glareolus. Sources differ on activity (day and night versus mainly dawn and dusk). Wikipedia is used for sizes."
+  },
+  {
+    "slug": "eurasian-beaver",
+    "common_name": "Eurasian Beaver",
+    "scientific_name": "Castor fiber",
+    "inat_taxon_id": 43793,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "dabar",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Present and spreading. The park's handbook for guides says the beaver was first recorded in 2010 in the Korana river, has since spread to the Upper Lakes, and treats it as not native to the park. A park news item dated 28 July 2026 instead describes it as a protected species returning to former habitat, and reports ten lodges and around twenty individuals in the park's watercourses and lakes, with monitoring running since 2019. There are 19 research-grade iNaturalist records near the site. A daytime visitor would rarely see the animal itself because it is mainly active at night.",
+    "where_seen": [
+      "Korana river, where it was first recorded in 2010 (park handbook for guides)",
+      "Upper Lakes, to which it has since spread (park handbook for guides)",
+      "Watercourses and lakes of the park generally (park news item, 2026)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "water-edge",
+      "underwater"
+    ],
+    "habitat": "Species in general: lakes, ponds, rivers and streams in forested country, with permanent access to slow or still, fairly deep water.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "80-100",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "11-30 kg",
+      "notes": "Length is head and body; the flat scaly tail adds 25-50 cm (Wikipedia). Animal Diversity Web gives an overall length of 73-135 cm and a weight of 13-35 kg."
+    },
+    "appearance": "A heavy, low-slung rodent with reddish-brown guard hairs over a dark grey undercoat (most animals are beige to pale brown, some reddish, brown or blackish), dark webbed hind feet and a broad, oval, flattened, hairless tail covered in scales.",
+    "behaviour": [
+      "Mainly nocturnal, though sometimes active by day; active all year [ADW].",
+      "Can stay under water for 4 to 5 minutes at a time [ADW].",
+      "When alarmed it slaps the water with its tail as it dives, which warns other beavers [ADW].",
+      "Lives in burrows dug into banks; where banks are unsuitable it builds lodges of sticks and mud. Dams are usually smaller than those of North American beavers [ADW].",
+      "Plant-eater: in winter mostly bark and twigs of willow, aspen and birch under about 10 cm thick, stored in caches; in summer water plants, shoots, leaves and roots [ADW].",
+      "Lives in family colonies of up to 12 with one breeding pair [ADW]. At Plitvice about twenty animals are spread over ten lodges [park]."
+    ],
+    "seasonality": "Species in general: active all year; mates January to February; litters of 1 to 6 young.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites a 2021 amended assessment). In Croatia it was hunted out by the end of the 19th century and reintroduced in 1996-1998 on the Sava and Drava.",
+    "animation_notes": "INTERPRETATION. Do not show beavers in ordinary daytime scenes. Show their signs instead: a dome of sticks and mud against a quiet bank, and gnawed, pencil-pointed stumps and stripped branches at the water's edge. For a dusk or dawn scene, one animal (at most two or three from a family) swims low across still water with only the top of the head and a line of back showing, leaving a V-shaped wake, then either hauls out to sit hunched on the bank gnawing a branch held in the forepaws, or dives with a loud tail slap and stays down for up to several minutes. Head and body are close to a metre long, so it is far larger than any other swimming mammal a visitor might mistake it for.",
+    "facts": [
+      {
+        "text": "Ten beaver lodges and around twenty individuals have been found in the watercourses and lakes of Plitvice Lakes; monitoring began in 2019 and is carried out by OIKON and the park's expert service (park news item, 28 July 2026).",
+        "source": "https://np-plitvicka-jezera.hr/en/beaver-in-the-plitvice-lakes-national-park/"
+      },
+      {
+        "text": "The park's handbook for guides says the beaver (dabar) was first recorded in the park in 2010 in the Korana river, has spread to the Upper Lakes, and is regarded there as non-native.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Head and body 80-100 cm, tail 25-50 cm, weight about 11-30 kg (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Eurasian_beaver"
+      },
+      {
+        "text": "In Croatia the beaver was hunted to extinction by the end of the 19th century and reintroduced from 1996 to 1998 in the Sava and Drava rivers.",
+        "source": "https://en.wikipedia.org/wiki/Eurasian_beaver"
+      },
+      {
+        "text": "Primarily nocturnal; dives last 4 to 5 minutes; tail slap is an alarm signal; colonies hold up to 12 animals with one breeding pair (species in general).",
+        "source": "https://animaldiversity.org/accounts/Castor_fiber/"
+      },
+      {
+        "text": "19 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/43793"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/beaver-in-the-plitvice-lakes-national-park/",
+      "https://en.wikipedia.org/wiki/Eurasian_beaver",
+      "https://animaldiversity.org/accounts/Castor_fiber/",
+      "https://www.inaturalist.org/taxa/43793",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "The park's two documents disagree on status: the handbook for guides treats the beaver as non-native, the 2026 news item as a returning protected species. Neither says how beavers affect the tufa barriers. The iNaturalist records may be of feeding signs rather than animals; this was not checked. The statement that sightings are rare by day is inferred from the species' nocturnal habit, not from a park statement."
+  },
+  {
+    "slug": "eurasian-red-squirrel",
+    "common_name": "Eurasian Red Squirrel",
+    "scientific_name": "Sciurus vulgaris",
+    "inat_taxon_id": 46001,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Presumed resident native forest mammal. Site evidence found is the iNaturalist count only: 15 research-grade records within 8 km. It is active by day, so it is one of the few mammals here that a daytime visitor can reasonably expect to notice.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: deciduous and conifer forest, favouring large mature trees with cavities for nests.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "19-23",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "250-340 g",
+      "notes": "Length is head and body; the bushy tail adds 15-20 cm. Males and females are the same size (Wikipedia). Animal Diversity Web quotes an average mass of 600 g, which conflicts with the Wikipedia range."
+    },
+    "appearance": "A slim tree squirrel with a long bushy tail and tufted ears. Coat colour varies from light red through brown to grey and black; dark and black animals are common in continental and mountain populations. The belly is white or cream. The winter coat is thicker and darker with noticeably longer ear tufts; it moults twice a year.",
+    "behaviour": [
+      "Active by day, from around sunrise, with peaks in the morning and late afternoon; in spring and summer it rests in the nest around midday [ADW, Wikipedia].",
+      "Does not hibernate, but stays in the nest during storms and strong wind [ADW].",
+      "Leaps between trees up to 4 m apart; on the ground it alternates bounds with upright, alert pauses; comes down trunks head first with frequent stops [Wikipedia].",
+      "Spends most of its time in trees and comes down to forage or bury food [ADW].",
+      "Eats mainly tree seeds, especially conifer seeds, beechnuts, acorns and nuts, plus fungi, berries, shoots and sap; buries food or wedges it in bark [ADW, Wikipedia].",
+      "Builds domed twig nests (dreys) 25-30 cm across in a branch fork, usually at least 6 m up and near the trunk; also uses tree holes [Wikipedia].",
+      "Solitary; home ranges overlap and it is not territorial [ADW]."
+    ],
+    "seasonality": "Species in general: active all year; moults into the winter coat mainly between August and November; mating in February-March and June-July, up to two litters a year.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites a 2023 assessment).",
+    "animation_notes": "INTERPRETATION. One squirrel at a time, mostly on trunks and large branches of beech, fir and spruce beside the trail, sometimes on the ground at the forest edge. Loop: spiral up or head-first down a trunk in quick bursts with freezes between them; run along a branch and leap to the next tree; or on the ground, three or four bounds with the tail streaming, then sit upright with the tail curled over the back, handling a seed or cone in the forepaws. Use a dark brown to nearly black animal with a pale belly as well as a red one, since dark morphs are common in mountain populations on the continent; no source gives the colour mix at Plitvice. Morning and late afternoon are the natural times.",
+    "facts": [
+      {
+        "text": "Head and body 19-23 cm, tail 15-20 cm, mass 250-340 g; sexes the same size (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Red_squirrel"
+      },
+      {
+        "text": "Coat varies from red and brown to grey and black; melanism is common in continental, boreal and montane populations (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Red_squirrel"
+      },
+      {
+        "text": "Leaps between trees up to 4 m apart and descends trunks head first; dreys are 25-30 cm across and usually at least 6 m up (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Red_squirrel"
+      },
+      {
+        "text": "Diurnal, most active in the morning and late afternoon, with a midday rest in spring and summer; solitary with overlapping ranges (species in general).",
+        "source": "https://animaldiversity.org/accounts/Sciurus_vulgaris/"
+      },
+      {
+        "text": "15 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/46001"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_squirrel",
+      "https://animaldiversity.org/accounts/Sciurus_vulgaris/",
+      "https://www.inaturalist.org/taxa/46001",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "No Plitvice-specific source found beyond the iNaturalist count. Weight conflict: Wikipedia 250-340 g, Animal Diversity Web average 600 g (the Wikipedia range is used). Coat colour of the local animals is not sourced. No Croatian name was sourced. Tree species named in the animation note are an assumption about the park's forest, not sourced here. The summary read of the park's handbook for guides did not mention this species."
+  },
+  {
+    "slug": "brown-bear",
+    "common_name": "Brown Bear",
+    "scientific_name": "Ursus arctos",
+    "inat_taxon_id": 41641,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "smeđi medvjed",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident and the park's symbol. The park's bear web page states that about 30 bears are in the park at any given time, based on years of systematic monitoring, and that they move freely across the park boundary; the park's handbook for guides gives about 20 to 25 and adds that the park probably has no bears that live only inside it, because they range so widely. They belong to the Dinaric population (about 1,000 bears in Croatia, per the handbook). A sighting by a daytime visitor on the lake boardwalks is very unlikely: the park describes bears as timid animals that usually move away when they sense people, says the large carnivores live in forest and need quiet, secluded areas, and follows them mainly with about 30 camera traps. No source gives a sighting probability. There are 4 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Forest habitats of the park (park fauna page); no named localities are given",
+      "Grasslands of the park, as feeding ground (park handbook for guides)"
+    ],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "shrubs-and-understorey"
+    ],
+    "habitat": "At the site: forest, in quiet and secluded parts of the park. Winter dens are in rock holes or under the roots of large trees.",
+    "elevation_or_depth_range": "No bear-specific range found; the park spans 367 to 1,279 m.",
+    "size": {
+      "length_cm": "100-280",
+      "height_cm": "90-150",
+      "wingspan_cm": null,
+      "weight": "males up to about 300 kg, females about 150 kg",
+      "notes": "Weights are from the park's own bear page. Length (head to rump) and shoulder height are worldwide ranges from Animal Diversity Web, which include the much larger North American coastal bears; no measurements specific to Dinaric bears were found, so use the lower half of those ranges. Tail 6.5-21 cm. Cubs weigh about 350 g at birth."
+    },
+    "appearance": "A very large, heavily built bear, usually dark brown but varying from cream to almost black. Males are larger than females.",
+    "behaviour": [
+      "Can be active at any hour but generally forages in the morning and evening and rests in dense cover during the day [ADW].",
+      "Normally walks with a slow, lumbering gait but can run fast; the park gives a top speed of up to 50 km/h [ADW, park]. Swims well [ADW].",
+      "Diet at the site is mostly plants (tubers, berries, hard fruits, herbs), about 95 percent according to the park's handbook, plus insect larvae, other invertebrates and carrion; it rarely hunts [park].",
+      "Solitary; the only lasting bond is between a female and her cubs, which stay with her until at least their second spring [ADW].",
+      "Timid: it usually moves away when it senses people [park].",
+      "Home range of 100 to 300 square km depending on age, sex and food [park].",
+      "In autumn it lays down fat of up to 30 percent of body mass, then dens through the winter until spring; a female gives birth in the den to 1 to 4 cubs [park]."
+    ],
+    "seasonality": "Winter denning: the park gives no months; Animal Diversity Web says inactivity begins between October and December and ends between March and May depending on place. Cubs are born in the den, January to March.",
+    "conservation_status": "IUCN Least Concern globally (Animal Diversity Web). Strictly protected in Croatia and a Natura 2000 species in the park (park fauna page).",
+    "animation_notes": "INTERPRETATION. Leave bears out of the lakeside boardwalk scenes: with only about 20 to 30 animals in a large forested park, each ranging over 100 to 300 square km and avoiding people, a visitor on the lake trails would almost never see one. If a bear is wanted, use a distant forest-edge or meadow-edge scene at dawn or dusk, away from visitors. One adult, or a female with one to three cubs trailing her. Loop: slow, rolling walk with the head low and swinging, pausing to dig at the ground, turn a log or rock, or strip berries; lifts the head to scent the air, then turns and walks unhurriedly into cover. No standing roar, no approach toward the viewer. From late autumn to spring bears should be absent.",
+    "facts": [
+      {
+        "text": "About 30 bears are in Plitvice Lakes National Park at any given time, according to years of systematic monitoring; they move freely across the park's borders and belong to the Dinaric population.",
+        "source": "https://np-plitvicka-jezera.hr/en/brown-bear-ursus-arctos/"
+      },
+      {
+        "text": "The park's handbook for guides gives about 20 to 25 bears in the park and about 1,000 in Croatia, says plants make up about 95 percent of the diet, and says large carnivores are monitored with about 30 cameras.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "For the other large carnivores, which are not in this species list, the same handbook gives three wolf packs of 5 to 6 animals using the park (named Lika, Plješivica and Mala Kapela), about 9 lynx in the park (40 to 60 in Croatia), and no count for the otter, which it calls nocturnal and hard to see, though tracks, droppings or an animal swimming at dawn may be noticed.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Males weigh up to about 300 kg and females about 150 kg; top speed up to 50 km/h; home range 100-300 square km; lifespan about 25 years in the wild.",
+        "source": "https://np-plitvicka-jezera.hr/en/brown-bear-ursus-arctos/"
+      },
+      {
+        "text": "Bears are timid and usually move away when they sense people; visitors who meet one are told to stay calm, back away slowly and never approach cubs.",
+        "source": "https://np-plitvicka-jezera.hr/en/brown-bear-ursus-arctos/"
+      },
+      {
+        "text": "Brown bear, wolf and lynx live in the park's forest habitats and need quiet, secluded areas; all are strictly protected.",
+        "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+      },
+      {
+        "text": "The park's handbook for guides says grasslands are important feeding places for birds of prey and for mammals such as foxes, roe deer and bears, and lists brown bear, wolf, lynx, red deer and roe deer as large mammals of the park's forests.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "A wildlife magazine article says the park's large carnivores prefer secluded areas, so contact with people is not common.",
+        "source": "https://www.discoverwildlife.com/environment/plitvice-lakes-national-park"
+      },
+      {
+        "text": "Worldwide the species measures 1 to 2.8 m head to rump and 90 to 150 cm at the shoulder; it generally forages morning and evening and rests in dense cover by day; winter inactivity starts October to December and ends March to May.",
+        "source": "https://animaldiversity.org/accounts/Ursus_arctos/"
+      },
+      {
+        "text": "4 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/41641"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/brown-bear-ursus-arctos/",
+      "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+      "https://np-plitvicka-jezera.hr/en/?p=3257",
+      "https://www.discoverwildlife.com/environment/plitvice-lakes-national-park",
+      "https://animaldiversity.org/accounts/Ursus_arctos/",
+      "https://www.inaturalist.org/taxa/41641",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Bear numbers differ between the park's own documents: about 30 on the bear web page, about 20 to 25 in the handbook for guides; neither gives a survey year. No source quantifies how often visitors see bears; 'very unlikely' is my reading of the park's statements. Length and shoulder height are global ranges, not Dinaric measurements. Wolf, lynx and otter are not in my species list; the handbook's figures for them are recorded in the facts above for the coordinator. The handbook was read through an automated summary of a Croatian PDF, so its figures should be checked against the original before being quoted. The iNaturalist records may be tracks or signs; not checked."
+  },
+  {
+    "slug": "european-fat-dormouse",
+    "common_name": "European Fat Dormouse",
+    "scientific_name": "Glis glis",
+    "inat_taxon_id": 74383,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "sivi puh",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Resident native forest rodent: the park's handbook for guides names it among the park's rodents. Otherwise the site evidence is the iNaturalist count: 4 research-grade records within 8 km. It is nocturnal and hibernates from roughly October to May, so a daytime visitor would rarely see it.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy",
+      "buildings-and-structures"
+    ],
+    "habitat": "Species in general: deciduous and mixed forest, preferring beech and oak and avoiding pure conifer forest; also uses caves, tree cavities and buildings.",
+    "elevation_or_depth_range": "Species in general: sea level to 2,000 m.",
+    "size": {
+      "length_cm": "14-19",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "120-150 g",
+      "notes": "Length is head and body (Wikipedia; Animal Diversity Web gives 16-19 cm). The bushy tail is 11-13 cm (Wikipedia) or up to 16.8 cm (Animal Diversity Web). Weight can almost double just before hibernation."
+    },
+    "appearance": "Looks like a small grey squirrel: grey to greyish-brown fur above, white to pale buff underparts, a long bushy tail slightly darker than the body, small ears and only a faint dark ring around each eye.",
+    "behaviour": [
+      "Nocturnal; spends the day in a nest, often an old bird's nest, or in a hollow tree [ADW, Wikipedia].",
+      "Active for only about 200 minutes in each 24 hours on average [Wikipedia].",
+      "Lives and moves in trees, climbing through branches; leaps when alarmed [ADW].",
+      "Shelters in tree hollows, rock crevices, burrows among roots, attics, barns and nest boxes [ADW].",
+      "Eats mainly beech mast, acorns and hazelnuts, plus fleshy fruit in summer, flowers, leaves and fungi [ADW, Wikipedia].",
+      "Mostly solitary, occasionally sharing a nest with close relatives [ADW].",
+      "Noisy at night: squeaks, twitters, chirps, shrieks, churring, whistles and tooth-chattering [ADW, Wikipedia].",
+      "Hibernates from roughly October to May in a den in soft soil or a cave; in years with little food it can stay dormant for more than 11 months [Wikipedia, ADW]."
+    ],
+    "seasonality": "Species in general: hibernates roughly from October to May, so it is above ground only from late spring to early autumn; breeds June to August.",
+    "conservation_status": "IUCN Least Concern (2021 assessment, cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. Not for daytime scenes. For a summer night or late-dusk scene, place one animal high in a beech, on a branch near a trunk cavity, or on the beams of a wooden hut or shelter. Loop: runs along a branch with the bushy tail held out behind, pauses to hold and gnaw a nut or beech seed in the forepaws, then scurries on or drops into a hole. About the size of a small squirrel (body 14-19 cm plus an 11-13 cm tail) and plain grey with a white underside. Sound matters more than sight: churring and squeaking from the canopy after dark.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides names the edible dormouse (sivi puh) among the rodents of the park, without detail on where or how often it is seen.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Body length 160-190 mm, tail up to 168 mm, weight 120-150 g; grey fur with a white belly and a bushy tail (species in general).",
+        "source": "https://animaldiversity.org/accounts/Glis_glis/"
+      },
+      {
+        "text": "Nocturnal and tree-living; spends the day in nests or tree cavities; hibernates from autumn to spring in soil cavities (species in general).",
+        "source": "https://animaldiversity.org/accounts/Glis_glis/"
+      },
+      {
+        "text": "Prefers beech and oak forest and feeds mainly on beech mast, acorns and hazelnuts (species in general).",
+        "source": "https://animaldiversity.org/accounts/Glis_glis/"
+      },
+      {
+        "text": "Head and body 14-19 cm, tail 11-13 cm, weight normally 120-150 g and almost double before hibernation; faint rings around the eyes; hibernates roughly October to May (species in general).",
+        "source": "https://en.wikipedia.org/wiki/European_edible_dormouse"
+      },
+      {
+        "text": "4 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/74383"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Glis_glis/",
+      "https://www.inaturalist.org/taxa/74383",
+      "https://en.wikipedia.org/wiki/European_edible_dormouse",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Plitvice-specific evidence is only a bare mention in the park's handbook for guides plus the iNaturalist count. Tail length differs between sources (11-13 cm versus up to 16.8 cm). 'Rarely seen by day' is inferred from the nocturnal habit and long hibernation."
+  },
+  {
+    "slug": "european-mole",
+    "common_name": "European Mole",
+    "scientific_name": "Talpa europaea",
+    "inat_taxon_id": 46970,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Presumed resident native mammal. Site evidence found is the iNaturalist count only: 3 research-grade records within 8 km. It lives almost entirely underground, so a visitor would almost never see a live animal.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants"
+    ],
+    "habitat": "Species in general: any soil deep enough to tunnel in, such as permanent pasture, deciduous woodland and arable fields; it does poorly in sandy soil.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "11.3-15.9",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "72-128 g",
+      "notes": "Length is head and body; tail 2.5-4 cm. Males are slightly larger (Animal Diversity Web)."
+    },
+    "appearance": "A cylindrical body covered in velvety black fur, with tiny eyes often hidden in the fur, no visible ears, a bare pointed nose with whiskers, and broad front feet with five strong claws turned permanently outward.",
+    "behaviour": [
+      "Spends nearly its whole life underground and is only exposed to light by accident [ADW].",
+      "Alternates about three periods of activity and three of rest in every 24 hours [ADW].",
+      "Digs permanent tunnel systems that can extend for hundreds of metres at different depths; shallow temporary tunnels can show at the surface [ADW].",
+      "Eats invertebrates, mainly earthworms, found by digging and by patrolling its tunnels, and sometimes by searching the surface [ADW].",
+      "Solitary and territorial outside the breeding season, with a home range of 300 to 3,000 square metres [ADW].",
+      "Young leave the nest and move above ground at 5 to 6 weeks, which is when most die [ADW]."
+    ],
+    "seasonality": "Species in general: breeds March to May, one litter a year, young born mid to late April.",
+    "conservation_status": "IUCN Least Concern (Animal Diversity Web; year not given).",
+    "animation_notes": "INTERPRETATION. Do not animate a mole walking about. Show its presence as fresh heaps of dark crumbly soil and low raised ridges in meadow turf and at the forest edge. If any motion is wanted, a molehill can heave and spill fresh soil for a second or two as the animal pushes earth up from below, with at most a brief glimpse of a pink nose and broad pale forefeet. The animal is only 11-16 cm long.",
+    "facts": [
+      {
+        "text": "Head and body 113-159 mm, tail 25-40 mm, weight 72-128 g (species in general).",
+        "source": "https://animaldiversity.org/accounts/Talpa_europaea/"
+      },
+      {
+        "text": "Lives almost entirely underground in tunnel systems hundreds of metres long; solitary and territorial with a home range of 300-3,000 square metres; feeds mainly on earthworms (species in general).",
+        "source": "https://animaldiversity.org/accounts/Talpa_europaea/"
+      },
+      {
+        "text": "3 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/46970"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Talpa_europaea/",
+      "https://www.inaturalist.org/taxa/46970",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Single species-level source. No Plitvice-specific source found beyond the iNaturalist count; the three records may be molehills or dead animals (not checked). The description of molehills in the animation note is general knowledge, not taken from a fetched page. No Croatian name was sourced. The summary read of the park's handbook for guides did not mention this species."
+  },
+  {
+    "slug": "red-fox",
+    "common_name": "Red Fox",
+    "scientific_name": "Vulpes vulpes",
+    "inat_taxon_id": 42069,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "lisica",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Presumed resident native carnivore. The park's handbook for guides names foxes among the mammals that feed on the park's grasslands. Only 2 research-grade iNaturalist records within 8 km. It hunts mostly before sunrise, in the late evening and at night, so a daytime visitor would rarely see one.",
+    "where_seen": [
+      "Grasslands of the park, as feeding ground (park handbook for guides); no named localities"
+    ],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "At the site: grasslands are named as feeding ground. Species in general: a very wide range of habitats.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "45.5-90",
+      "height_cm": "35-50",
+      "wingspan_cm": null,
+      "weight": "3-14 kg",
+      "notes": "Length is head and body; tail 30-55.5 cm; height is at the shoulder (Wikipedia). Weight is the worldwide range from Animal Diversity Web; Wikipedia gives 5.4-6.7 kg for the European subspecies. Males are slightly larger."
+    },
+    "appearance": "A slim, dog-like animal with upper parts from pale yellowish red to deep reddish brown, white to grey underside, usually black lower legs, a long bushy tail usually tipped white or black, a dark nose and yellow eyes.",
+    "behaviour": [
+      "Active at night or at dawn and dusk; it prefers to hunt in the early morning before sunrise and in the late evening [ADW, Wikipedia].",
+      "Travels at a steady trot of 6 to 13 km/h; top speed about 48 to 50 km/h; can jump obstacles 2 m high [Wikipedia, ADW].",
+      "Hunts mice by listening, standing still, then leaping high and coming down with the forefeet to pin the prey; the leap can carry it up to 5 m [ADW, Wikipedia].",
+      "Omnivore: mostly rodents, rabbits, insects and fruit, also carrion, birds and reptiles; caches food [ADW].",
+      "Hunts alone but lives in pairs or small family groups that share a home range [ADW, Wikipedia].",
+      "Uses earth dens, with larger ones for winter and for raising cubs, often reused for generations [ADW]."
+    ],
+    "seasonality": "Species in general: present all year; mating falls between December and April depending on latitude.",
+    "conservation_status": "IUCN Least Concern (Animal Diversity Web; year not given).",
+    "animation_notes": "INTERPRETATION. Use sparingly, one animal, at dawn or dusk in a meadow or along a forest edge rather than beside the crowded boardwalks. Loop: steady trot with the tail held level, nose down; stops, cocks the head and ears toward the grass, holds still, then springs up in an arc and lands forefeet first; or simply pauses, looks at the viewer and slips into cover. Do not show groups.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides says grasslands are important feeding places for birds of prey and for mammals such as foxes, roe deer and bears, and lists brown bear, wolf, lynx, red deer and roe deer as large mammals of the park's forests.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Head and body 455-900 mm, tail 300-555 mm, weight 3-14 kg (species worldwide).",
+        "source": "https://animaldiversity.org/accounts/Vulpes_vulpes/"
+      },
+      {
+        "text": "Nocturnal or crepuscular; hunts mice with a high pounce; top speed about 48 km/h; solitary hunter living in small family ranges (species in general).",
+        "source": "https://animaldiversity.org/accounts/Vulpes_vulpes/"
+      },
+      {
+        "text": "Shoulder height 35-50 cm; trots at 6-13 km/h with a top speed of 50 km/h; prefers hunting in the early morning before sunrise and in late evening; when mousing it leaps high and can land up to 5 m away; lives in pairs or small family groups (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Red_fox"
+      },
+      {
+        "text": "2 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/42069"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Vulpes_vulpes/",
+      "https://www.inaturalist.org/taxa/42069",
+      "https://en.wikipedia.org/wiki/Red_fox",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Animal Diversity Web's account is written largely from North American data (it mentions cottontail rabbits). Site evidence is thin: one general statement in the park's handbook for guides and two iNaturalist records. 'Rarely seen by day' is inferred from the activity pattern."
+  },
+  {
+    "slug": "western-roe-deer",
+    "common_name": "Western Roe Deer",
+    "scientific_name": "Capreolus capreolus",
+    "inat_taxon_id": 42184,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "srna",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident: the park's forest habitat page names roe deer among the wildlife that uses the park's forests, and the park's handbook for guides adds that it feeds on the park's grasslands. Only 2 research-grade iNaturalist records within 8 km, so sightings by visitors appear uncommon: by day it rests in forest cover and it comes into the open mainly at dawn, at dusk and at night.",
+    "where_seen": [
+      "Forests of the park (park forest habitat page); no named localities",
+      "Grasslands of the park, as feeding ground (park handbook for guides)"
+    ],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "shrubs-and-understorey"
+    ],
+    "habitat": "At the site: forest. Species in general: mixtures of woodland and open ground such as forest patches among fields, tall-grass meadows with shrubs, burns and clearings.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "107-126",
+      "height_cm": "66-83",
+      "wingspan_cm": null,
+      "weight": "22-30 kg",
+      "notes": "Length is total length and height is shoulder height, from Animal Diversity Web. Wikipedia gives body length 95-135 cm, shoulder height 63-67 cm and an average weight of 20-25 kg (range 15-35 kg). Tail only 2-3 cm, effectively invisible; ears 12-14 cm. Buck antlers reach 20-25 cm. Newborn fawns weigh about 1-2 kg."
+    },
+    "appearance": "A small, slender deer with almost no visible tail. Summer coat reddish to red-brown; winter coat greyish-brown to dark brown with a large white rump patch that is faint or absent in summer. Bucks carry short three-pointed, rough-surfaced antlers, shed in October-November and regrown straight away. Fawns are spotted.",
+    "behaviour": [
+      "Rests in forest cover by day and moves into open ground mainly at night and around dawn and dusk [Wikipedia].",
+      "When alarmed it gives a bark much like a dog's and flashes its white rump patch [Wikipedia].",
+      "Feeds in 5 to 11 bouts spread through the day and night [ADW].",
+      "A selective feeder taking soft, energy-rich plants: mostly herbs, with about a quarter woody plants, and seeds and fruit in autumn [ADW].",
+      "In summer it lives alone or as a doe with her fawns, and adults keep territories; in winter almost all live in family groups, typically 10 to 15 animals in forest [ADW, Wikipedia].",
+      "Fawns, usually twins, lie hidden in long grass and are suckled several times a day for about three months [Wikipedia]."
+    ],
+    "seasonality": "Present all year. Red summer coat and grey-brown winter coat, with moults in spring and autumn. Rut June to August (Animal Diversity Web) or July and August (Wikipedia); fawns born April to July, usually around June; bucks shed antlers in October-November and regrow them at once.",
+    "conservation_status": "IUCN Least Concern (assessment published 2016, cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. Place at a forest edge or in a meadow clearing in early morning or evening, at a distance, not beside busy boardwalks. Summer: a single red-brown animal, or a doe with one or two spotted fawns. Winter: a loose group of several grey-brown animals showing white rumps. Loop: head down browsing leaves and herbs, head snaps up with ears swivelling, stands frozen and staring for some seconds, resumes feeding or bounds away into cover with the white rump flashing. Shoulder height is only about 66-83 cm, roughly the size of a large dog on long legs, which is smaller than most visitors expect. An alarmed animal may give a short, gruff, dog-like bark as it goes.",
+    "facts": [
+      {
+        "text": "The park's forest page names brown bear, wolf, lynx, roe deer and red deer as wildlife using the park's forests.",
+        "source": "https://np-plitvicka-jezera.hr/en/?p=3257"
+      },
+      {
+        "text": "The park's handbook for guides says grasslands are important feeding places for birds of prey and for mammals such as foxes, roe deer and bears, and lists brown bear, wolf, lynx, red deer and roe deer as large mammals of the park's forests.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Total length 107-126 cm, shoulder height 66-83 cm, body mass 22-30 kg, tail 2-3 cm (species in general).",
+        "source": "https://animaldiversity.org/accounts/Capreolus_capreolus/"
+      },
+      {
+        "text": "Summer coat reddish, winter coat grey-brown with a large white rump patch; bucks shed antlers in October-November; fawns are spotted (species in general).",
+        "source": "https://animaldiversity.org/accounts/Capreolus_capreolus/"
+      },
+      {
+        "text": "Solitary or doe with young in summer; family groups in winter, usually 10-15 in forest (species in general).",
+        "source": "https://animaldiversity.org/accounts/Capreolus_capreolus/"
+      },
+      {
+        "text": "Shoulder height 63-67 cm, body length 95-135 cm, average weight 20-25 kg; rests in forest by day and uses open areas mostly at night and at dawn and dusk; barks like a dog and flashes the white rump when alarmed; antlers up to 20-25 cm (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Roe_deer"
+      },
+      {
+        "text": "2 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/42184"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/?p=3257",
+      "https://animaldiversity.org/accounts/Capreolus_capreolus/",
+      "https://www.inaturalist.org/taxa/42184",
+      "https://en.wikipedia.org/wiki/Roe_deer",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Shoulder height differs between sources (63-67 cm in Wikipedia, 66-83 cm in Animal Diversity Web). The bounding escape in the animation note is my interpretation; the fetched sources give the alarm bark and rump flash but not the gait. No numbers for the park were found."
+  },
+  {
+    "slug": "tessellated-water-snake",
+    "common_name": "Tessellated Water Snake",
+    "scientific_name": "Natrix tessellata",
+    "inat_taxon_id": 64346,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "ribarica",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident, better known as the dice snake. The park says it lives in and around the waters of the park and hunts mainly fish, and its handbook for guides calls it common and a good swimmer; it is one of the park's six snake species and is not venomous. With 223 research-grade iNaturalist records within 8 km it is the most recorded reptile or amphibian here, so it is a snake that visitors on the lake boardwalks regularly see, usually in or beside the water.",
+    "where_seen": [
+      "In and around the waters of the park (park snake page); no named lakes are given"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater",
+      "water-edge",
+      "rocks-and-cliffs",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: rivers, streams and lakes and their banks; it stays close to fresh water, within about 20 m of the water's edge during the active season.",
+    "elevation_or_depth_range": "Species in general: recorded in mountains above 1,000 m. No diving depth found.",
+    "size": {
+      "length_cm": "100-130",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Total length as given by Wikipedia as the typical size; females are larger than males. No weight and no measurements from Plitvice were found."
+    },
+    "appearance": "A slender water snake, greyish green to brownish or almost black, with dark spots along the back and strongly ridged (keeled) scales that give it a matt, rough look. The belly is yellow or orange chequered with black, like the faces of dice. It has no venom fangs.",
+    "behaviour": [
+      "Hunts by day, mainly fish, and also frogs, toads and tadpoles, catching them near the bank and among water plants [Weiperth et al. 2014, Wikipedia].",
+      "An excellent swimmer and diver [Weiperth et al. 2014].",
+      "Stays within about 20 m of the water's edge through the active season [Weiperth et al. 2014].",
+      "In very hot summers it has been seen hunting at night [Weiperth et al. 2014].",
+      "If handled it gives off a foul-smelling secretion and may play dead [Wikipedia].",
+      "In the mating season, March to May, the snakes gather in large groups [Wikipedia]."
+    ],
+    "seasonality": "Species in general (Wikipedia): winter dormancy from October to April in dry holes near water; mating March to May; 10 to 30 eggs laid usually in July; young hatch in early September.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites a 2021 assessment).",
+    "animation_notes": "INTERPRETATION. A signature animal of the lake boardwalks, to be shown with the fish. Place one or two snakes per scene from late spring to early autumn, on warm days. Three loops. Basking: lying loosely looped on a sunlit tufa ledge, sunken log, boardwalk beam or rock right at the waterline, motionless. Swimming: crossing calm clear water at the surface in even S-curves with only the head raised, or gliding under water along the bottom and through water plants in slow sinuous waves, poking its head into gaps. Hunting: hanging still under water with the front of the body raised, then lunging forward at a small fish; fish shoals part a little around it. It then carries the fish toward the bank. About a metre long, grey-olive with dark spots, with no pale collar behind the head (that is the grass snake). It ignores people; do not show it striking at the viewer.",
+    "facts": [
+      {
+        "text": "The park says the dice snake lives in and around the waters of the park and hunts mainly fish; it is one of four non-venomous snake species among the six found in the park.",
+        "source": "https://np-plitvicka-jezera.hr/en/?p=61029"
+      },
+      {
+        "text": "The park's handbook for guides calls the dice snake (ribarica) common, a good swimmer and mainly a fish-eater, and warns that the venomous adder looks similar, so harmless water snakes are often killed by mistake.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "The same handbook says the grass snake looks similar to the dice snake but has yellow or white marks behind the head.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Wikipedia's article on the park names the dice snake among its reptiles.",
+        "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+      },
+      {
+        "text": "Typically 1.0-1.3 m long; greyish green to brownish or almost black with dark spots; belly sometimes yellow or orange with black spots like dice; feeds mainly on fish; winters October to April; lays 10-30 eggs, usually in July (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Dice_snake"
+      },
+      {
+        "text": "A 2014 review describes the dice snake as a day-active fish-eater with excellent swimming and diving ability that stays within about 20 m of the water's edge in the active season; fish made up 85 to 100 percent of food items in European studies.",
+        "source": "https://link.springer.com/doi/10.1186/s40555-014-0042-2"
+      },
+      {
+        "text": "Females are larger than males; scales on the back are strongly keeled; belly yellow, often chequered with black; snakes gather in large groups in the March to May mating season (species in general; Encyclopedia of Life articles drawing on Wikipedia and an Egyptian species account).",
+        "source": "https://api.eol.org/pages/791393/articles"
+      },
+      {
+        "text": "223 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/64346"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/?p=61029",
+      "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+      "https://en.wikipedia.org/wiki/Dice_snake",
+      "https://link.springer.com/doi/10.1186/s40555-014-0042-2",
+      "https://api.eol.org/pages/791393/articles",
+      "https://www.inaturalist.org/taxa/64346",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "That visitors see it from the boardwalks is inferred from the park's statement and the high iNaturalist count; no source names particular lakes. Basking, dive duration, and carrying prey to the bank are not in the fetched sources and are my interpretation in the animation note, while the absence of a pale collar follows from the handbook's comparison with the grass snake. Wikipedia marks its hibernation and play-dead statements as needing citation. The length figure is a single Wikipedia range and may be on the high side for an average adult. No weight was sourced. The Animal Diversity Web page held no account."
+  },
+  {
+    "slug": "fire-salamander",
+    "common_name": "Fire Salamander",
+    "scientific_name": "Salamandra salamandra",
+    "inat_taxon_id": 27726,
+    "group": "amphibian",
+    "local_names": [
+      {
+        "name": "pjegavi daždevnjak",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Common native resident and the amphibian most often recorded in the park's own road studies. During the spring and autumn migrations of 2023, along eight sections of a park road, 170 were caught in traps, 36 were found alive on the road and 50 were found run over. With 120 research-grade iNaturalist records within 8 km it is the second most recorded amphibian or reptile here. The park's handbook for guides says it is often seen on the trails after spring rain. It is otherwise mainly active in the evening and at night.",
+    "where_seen": [
+      "On the park's trails after spring rain (park handbook for guides)",
+      "Local road beside the Upper Lakes, between Labudovac and the Rječica stream, where the park sets fences and traps on eight sections in April and September (park page, April 2024)",
+      "Main road used by the park's panoramic vehicles; animals caught there in October 2021 were carried across toward the lakes (park page, November 2021)",
+      "Photographed on a tree trunk in the park (Discover Wildlife article)"
+    ],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge",
+      "tree-trunks-and-branches",
+      "water-edge"
+    ],
+    "habitat": "Species in general: shaded, hilly deciduous forest, among fallen leaves and around mossy trunks, close to small clean brooks or ponds where the larvae grow.",
+    "elevation_or_depth_range": "Species in general: mostly 250 to 1,000 m in central Europe, higher in the Balkans. The park spans 367 to 1,279 m.",
+    "size": {
+      "length_cm": "15-25",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 40 g",
+      "notes": "Total length including tail; a few exceed 30 cm (Animal Diversity Web). Weight is from Wikipedia; Animal Diversity Web gives an average of only 19.1 g. Body is longer than the tail; females slightly larger."
+    },
+    "appearance": "A stout, glossy black salamander with bright yellow (sometimes orange) spots, blotches or stripes; the amount of yellow varies from animal to animal. Short thick legs, a broad head with a swollen gland behind each eye, and a darker grey underside with fewer marks.",
+    "behaviour": [
+      "Active mainly in the evening and at night, on mild nights; on rainy days it is also active in daylight [Wikipedia, ADW].",
+      "Spends much of its time hidden under logs, wood, rocks and in crevices and shady spots [Wikipedia, ADW].",
+      "Solitary and faithful to one small home range for many years, following familiar routes and returning to the same wintering place [ADW].",
+      "Eats earthworms, slugs, insects, spiders, millipedes and centipedes, finding prey by its movement in light and by smell in the dark [Wikipedia, ADW].",
+      "The female goes to water to release live larvae into small clean brooks or ponds [Wikipedia, ADW].",
+      "The bright pattern is a warning: skin glands produce a nerve toxin that the animal can even squirt at an attacker [Wikipedia, ADW].",
+      "At Plitvice humidity and rainfall trigger the spring and autumn movements, during which many cross roads [park]."
+    ],
+    "seasonality": "At the site: migration peaks in April and in September to October, when the park runs its fence and trap monitoring. Species in general: hibernates in winter; mating peaks in summer and larvae are released the following spring.",
+    "conservation_status": "IUCN Vulnerable; Wikipedia says it was moved up from Least Concern in 2023, mainly because of the fungal disease caused by Batrachochytrium salamandrivorans. Animal Diversity Web still shows the older Least Concern. At Plitvice road traffic is a documented cause of death.",
+    "animation_notes": "INTERPRETATION. A signature animal for wet weather. Place one salamander at a time (rarely two or three within sight after heavy rain) on damp leaf litter, on moss at the foot of a beech trunk or on the wet edge of a forest path or boardwalk approach, in rain, drizzle or mist, or at dusk. It walks slowly and deliberately, body low, swinging the trunk from side to side with each step, tail dragging slightly; it stops for long periods, sometimes lifting the head. It never runs or jumps. Loop: emerge from under a log or rock, cross a metre or two of open ground over 20 to 30 seconds, pause, then push in under leaves. In dry sunny daytime scenes show none. Length 15 to 25 cm, so a hand-length animal that is very obvious against brown leaves because of the yellow-on-black pattern.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides says the fire salamander (pjegavi daždevnjak) is often seen on trails after spring rain.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "In a 2023 study on eight road sections in the park the fire salamander was the most common amphibian: 170 were captured in passive traps, 36 counted alive on the road and 50 found road-killed during the spring and autumn migrations.",
+        "source": "https://hrcak.srce.hr/en/330703"
+      },
+      {
+        "text": "The park monitors and rescues amphibians, chiefly fire salamanders, on a local road beside the Upper Lakes with fences on eight sections from Labudovac to the Rječica stream; monitoring cycles are in April and September and traps are checked morning and evening; humidity and rain trigger the movements.",
+        "source": "https://np-plitvicka-jezera.hr/en/spring-cycle-of-monitoring-and-rescue-of-amphibians-from-the-local-road/"
+      },
+      {
+        "text": "In a pilot in October 2021 with a 100 m fence on the main road used by panoramic vehicles, fire salamanders were the most common amphibians caught and were carried across the road toward the lakes.",
+        "source": "https://np-plitvicka-jezera.hr/en/trial-monitoring-of-captured-amphibians/"
+      },
+      {
+        "text": "A fire salamander is pictured on a tree trunk in the park.",
+        "source": "https://www.discoverwildlife.com/environment/plitvice-lakes-national-park"
+      },
+      {
+        "text": "15-25 cm long and about 40 g; black with variable yellow spots or stripes; active mainly in the evening and at night but also by day in rain; hides under wood; prefers deciduous hill forest (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Fire_salamander"
+      },
+      {
+        "text": "Nocturnal, solitary and loyal to the same home range and wintering site for many years; hides under rocks and logs; toxic skin secretions with warning colours (species in general).",
+        "source": "https://animaldiversity.org/accounts/Salamandra_salamandra/"
+      },
+      {
+        "text": "120 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/27726"
+      }
+    ],
+    "sources": [
+      "https://hrcak.srce.hr/en/330703",
+      "https://np-plitvicka-jezera.hr/en/spring-cycle-of-monitoring-and-rescue-of-amphibians-from-the-local-road/",
+      "https://np-plitvicka-jezera.hr/en/trial-monitoring-of-captured-amphibians/",
+      "https://www.discoverwildlife.com/environment/plitvice-lakes-national-park",
+      "https://en.wikipedia.org/wiki/Fire_salamander",
+      "https://animaldiversity.org/accounts/Salamandra_salamandra/",
+      "https://www.inaturalist.org/taxa/27726",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Weight differs between sources (about 40 g versus an average of 19.1 g). IUCN category differs (Vulnerable since 2023 per Wikipedia; Least Concern on the older Animal Diversity Web page). The walking gait in the animation note is my description; the fetched sources do not describe how it moves. Which colour pattern (spotted or striped) the Plitvice animals show is not sourced: check the local photos. The park also has the all-black alpine salamander (Salamandra atra), which must not be confused with this species."
+  },
+  {
+    "slug": "green-lizard",
+    "common_name": "Green Lizard",
+    "scientific_name": "Lacerta viridis",
+    "inat_taxon_id": 35854,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "zelembać",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident. Wikipedia's article on the park names the European green lizard among its reptiles, and there are 78 research-grade iNaturalist records within 8 km, making it the most recorded lizard here. The park's handbook for guides says it is found in shrubby habitats; no source describes its numbers.",
+    "where_seen": [],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "ground-and-leaf-litter",
+      "rocks-and-cliffs",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "At the site: shrubby habitats (park handbook for guides). Species in general: dense bushy vegetation in open woodland, hedgerows, field margins, embankments and bramble thickets; it lives on the ground and in low, thick vegetation.",
+    "elevation_or_depth_range": "Species in general: up to 2,200 m.",
+    "size": {
+      "length_cm": "40",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "40 cm is the maximum total length; head and body reach 15 cm and the tail can be up to twice the body length. Hatchlings are 3-4 cm head and body. No weight found."
+    },
+    "appearance": "A large, bright green lizard with a very long tail. Males have a bigger head and are green all over with fine dark speckling, strongest on the back, and a blue throat. Females are slimmer and plainer, often with two to four pale lines edged with black spots, and less blue on the throat. Hatchlings are pale brown.",
+    "behaviour": [
+      "Basks in the sun early and late in the day [Wikipedia].",
+      "Lives on the ground and in low, dense vegetation [Wikipedia].",
+      "Eats mainly insects and other small invertebrates, sometimes fruit, birds' eggs, small lizards and even mice [Wikipedia].",
+      "Females lay 6 to 20 eggs in spring, which hatch after two to four months [Wikipedia]."
+    ],
+    "seasonality": "Species in general: eggs laid in spring, hatching two to four months later. Winter dormancy months were not found in the fetched source.",
+    "conservation_status": "IUCN Least Concern (2009 assessment, cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. Place a single lizard on a sunny bank, a low rock, a log or the edge of a path where grass and bushes give cover within a body length, in mid-morning or late afternoon sun. Idle loop: lies flattened and motionless, sides spread to the sun, head raised, throat pulsing; turns its head; flicks out the tongue. Event: dashes in a fast, wriggling sprint of a metre or two into the nearest bush or grass tuft when approached, with a loud rustle, then may reappear and climb a low branch to bask again. Use a green male with a blue throat in spring as the eye-catching form, and browner striped females and small brown juveniles as variants. Total length up to 40 cm, of which two thirds is tail.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides says the green lizard (zelembać) is found in shrubby habitats.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Wikipedia's article on the park lists the European green lizard among its reptiles.",
+        "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+      },
+      {
+        "text": "Total length up to 40 cm, head and body up to 15 cm, tail up to twice the body length; males green with small spots and a bluish throat, females often with two to four light bands (species in general).",
+        "source": "https://en.wikipedia.org/wiki/European_green_lizard"
+      },
+      {
+        "text": "Lives in dense bushy vegetation up to 2,200 m, basks early and late in the day, feeds mainly on insects, and lays 6 to 20 eggs in spring (species in general).",
+        "source": "https://en.wikipedia.org/wiki/European_green_lizard"
+      },
+      {
+        "text": "A survey from April 2015 to October 2017 recorded 24 amphibian and reptile species in the park, 23 of them established; genetic work suggested varied and sometimes unexpected origins for the park's populations.",
+        "source": "https://www.bib.irb.hr/1176531"
+      },
+      {
+        "text": "78 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/35854"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+      "https://en.wikipedia.org/wiki/European_green_lizard",
+      "https://www.bib.irb.hr/1176531",
+      "https://np-plitvicka-jezera.hr/en/?p=104696",
+      "https://www.inaturalist.org/taxa/35854",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Species-level facts rest on one source (Wikipedia); the Animal Diversity Web page for this species held no account. Whether western green lizards (Lacerta bilineata) are a separate species is unresolved, and no fetched source says which form lives at Plitvice. Running, climbing and the escape dash in the animation note are my interpretation, not sourced. No weight, hibernation months or named localities were found."
+  },
+  {
+    "slug": "european-toad",
+    "common_name": "European Toad",
+    "scientific_name": "Bufo bufo",
+    "inat_taxon_id": 326296,
+    "group": "amphibian",
+    "local_names": [
+      {
+        "name": "krastača",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident: the park's handbook for guides lists the common toad and calls it the largest frog-like amphibian of the area. Otherwise the site evidence is the iNaturalist count: 41 research-grade records within 8 km. The park's 2023 road study recorded seven amphibian species but the summary read names only the fire salamander. It hides by day and hunts at dusk and night, so daytime visitors mostly meet it in wet weather or at the water in the spring breeding period.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "boardwalk-and-trail-edge",
+      "water-edge"
+    ],
+    "habitat": "Species in general: forest, open country, fields, parks and gardens, often far from water outside the breeding season.",
+    "elevation_or_depth_range": "Species in general: up to 2,500 m in the south of its range.",
+    "size": {
+      "length_cm": "15",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to about 15 cm long (Wikipedia gives a maximum only, no typical range); females are stockier than males and southern animals tend to be larger. No weight found."
+    },
+    "appearance": "A squat, broad toad with dry, warty skin, brown, olive-brown or greyish-brown, sometimes blotched; females tend to be browner and males greyer. The eye has a yellow or copper iris with a horizontal slit pupil, and behind each eye is a raised, slanting gland.",
+    "behaviour": [
+      "Hides by day under leaves, roots or stones and comes out to hunt at dusk and through the night; most active in wet weather [Wikipedia].",
+      "Moves at a slow walk or in short shuffling hops, not long leaps [Wikipedia].",
+      "When threatened it puffs up its body and stands high on its hind legs with the head lowered; its skin glands give off a toxin [Wikipedia].",
+      "Eats woodlice, slugs, beetles, caterpillars, flies, ants, spiders and earthworms, swallowed whole [Wikipedia].",
+      "In spring it comes out of hibernation and travels in large numbers to breeding water; more than 80 percent of marked males returned to the pond where they were born [Wikipedia].",
+      "Females lay strings of 1,500 to 6,000 eggs, 3 to 4.5 m long; tadpoles hatch after about ten days [Wikipedia].",
+      "Winters in holes in the ground [Wikipedia]."
+    ],
+    "seasonality": "Species in general: hibernates through winter; mass movement to breeding water in spring (months not given in the source); tadpoles in the water afterwards.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites the 2009 assessment).",
+    "animation_notes": "INTERPRETATION. Mostly a dusk, night or rainy-day animal. Place a single toad on damp forest floor or at a path edge: sitting hunched and still, then walking forward on all fours in a slow, deliberate crawl, with an occasional short hop of a few centimetres; it stops, tilts toward a small insect and snaps it up with the tongue. For an early-spring scene at a quiet, shallow lake margin, show several to a few dozen toads together in the shallows, some males riding on the backs of larger females, with long double strings of black eggs wound around water plants. Up to about 15 cm for a big female, males clearly smaller. No long frog-like leaps.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides lists the common toad (krastača) among the park's amphibians and describes it as the largest frog-like amphibian of the area.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Up to about 15 cm long; dry warty skin, brown to greyish-brown; yellow or copper iris with horizontal pupil; glands behind the eyes (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_toad"
+      },
+      {
+        "text": "Hides by day and hunts at dusk and night, most actively in wet weather; walks slowly or makes short shuffling jumps; inflates the body and raises the hindquarters when threatened (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_toad"
+      },
+      {
+        "text": "Migrates in numbers to breeding water in spring; egg strings hold 1,500 to 6,000 eggs and are 3 to 4.5 m long; lives about 10 to 12 years in the wild (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_toad"
+      },
+      {
+        "text": "A 2023 study on park roads recorded seven amphibian species during the spring and autumn migrations.",
+        "source": "https://hrcak.srce.hr/en/330703"
+      },
+      {
+        "text": "41 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/326296"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Common_toad",
+      "https://hrcak.srce.hr/en/330703",
+      "https://www.inaturalist.org/taxa/326296",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Species-level facts rest on one source (Wikipedia). The only Plitvice-specific statement found is a one-line mention in the park's handbook for guides: breeding sites, timing of the spring movement at this altitude and numbers are all unsourced, and the breeding scene in the animation note (group size, males on females' backs) is my interpretation. No weight was sourced."
+  },
+  {
+    "slug": "grass-snake",
+    "common_name": "Grass Snake",
+    "scientific_name": "Natrix natrix",
+    "inat_taxon_id": 966787,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "bjelouška",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident. The park lists the grass snake as one of the six snake species found in the park (of 15 in Croatia) and as non-venomous. 37 research-grade iNaturalist records within 8 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "water-edge",
+      "open-water",
+      "grass-and-low-plants",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: often near water, especially the edges of ponds, and in open woodland and edge habitats such as woodland borders and field margins.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "100",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Wikipedia says it can grow to 1 m or more in total length; no typical adult range, sex difference or weight was found in the fetched source."
+    },
+    "appearance": "A slender snake, typically dark green or brown, with a yellow or white collar just behind the head. Colour ranges from grey to black. The underside is whitish with irregular black marks.",
+    "behaviour": [
+      "A strong swimmer [Wikipedia].",
+      "Basks for much of the day in spring after emerging, and lies still basking while digesting a meal [Wikipedia].",
+      "When hunting it can cover several hundred metres in a day [Wikipedia].",
+      "Eats mainly amphibians, especially toads and frogs, swallowed alive without constriction [Wikipedia].",
+      "If threatened it releases a garlic-smelling fluid, hisses, may strike with the mouth closed, or goes limp and plays dead; it rarely bites and has no venom fangs [Wikipedia].",
+      "Snakes feel ground vibration and move away when people walk heavily [park]."
+    ],
+    "seasonality": "Species in general: overwinters underground; males emerge first in spring and mating follows in about April; 8 to 40 eggs are laid in June and July and hatch after about ten weeks.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites an old 1996 assessment).",
+    "animation_notes": "INTERPRETATION. Place one snake at the quiet, vegetated edge of a lake or stream: stretched or loosely coiled on a sunny bank, on a log at the waterline or on matted reeds. Idle loop: basking motionless, tongue flicking now and then. Movement loop: glides off through grass in smooth S-curves, slips into the water and swims at the surface with the head held just above it and the body rippling behind, then disappears into bankside plants. The pale yellow collar behind the head is the feature to make clearly visible, since it separates this species from the dice snake that shares the water here. About a metre long, thumb-thick. No aggressive behaviour toward the viewer.",
+    "facts": [
+      {
+        "text": "Six snake species occur in the park out of 15 in Croatia; the grass snake is one of the four non-venomous ones, with the Aesculapian snake, smooth snake and dice snake.",
+        "source": "https://np-plitvicka-jezera.hr/en/?p=61029"
+      },
+      {
+        "text": "The park's handbook for guides says the grass snake (bjelouška) looks similar to the dice snake but has yellow or white marks behind the head.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Can grow to 1 m or more; typically dark green or brown with a yellow or white collar behind the head; underside whitish with irregular black markings (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Grass_snake"
+      },
+      {
+        "text": "Strong swimmer found near water; feeds mainly on toads and frogs; defends itself with a garlic-smelling secretion and by feigning death; lays 8 to 40 eggs in June and July (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Grass_snake"
+      },
+      {
+        "text": "37 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/966787"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/?p=61029",
+      "https://en.wikipedia.org/wiki/Grass_snake",
+      "https://www.inaturalist.org/taxa/966787",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Species-level facts rest on one source (Wikipedia), much of it written from British and central European data; the Animal Diversity Web page could not be fetched. Swimming posture in the animation note is my description. Size is given only as '1 m or more'. Since 2017 western European grass snakes are split off as Natrix helvetica; the fetched page does not say which form lives in the Balkans, though the park and iNaturalist both use Natrix natrix. No named localities were sourced."
+  },
+  {
+    "slug": "marsh-frog",
+    "common_name": "Marsh Frog",
+    "scientific_name": "Pelophylax ridibundus",
+    "inat_taxon_id": 1319807,
+    "group": "amphibian",
+    "local_names": [],
+    "status_at_site": "Large green water frogs are present (35 research-grade iNaturalist records within 8 km, filed as marsh frog), but their identity and origin are uncertain. The park's fauna page says a non-native water frog, the Balkan frog (Pelophylax kurtmuelleri), which comes from Albania and Greece, has been confirmed in the park, and that controlling non-native species is a management priority. The Balkan frog is the marsh frog's closest relative and is treated by some as a subspecies of it, so the local records may belong to that introduced form.",
+    "where_seen": [],
+    "habitat_zones": [
+      "water-edge",
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Species in general: large bodies of water such as deep ponds and rivers, though it adapts to many kinds of water.",
+    "elevation_or_depth_range": "Species in general: up to 2,500 m.",
+    "size": {
+      "length_cm": "15",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 15 cm from snout to vent (legs not included); females are usually slightly larger than males (Wikipedia gives a maximum only). No weight found."
+    },
+    "appearance": "A big, long-legged water frog with rather rough, warty skin. Colour varies from dark green or almost black to light green, brown or grey, often with a bright green line down the middle of the back and dark roundish or squarish blotches on the back and sides. The underside is white or cream with dense dark spots. Calling males show a pair of dark grey to black vocal sacs at the corners of the mouth.",
+    "behaviour": [
+      "Lives in and at the edge of water all year [Wikipedia].",
+      "Eats mostly insects and other invertebrates, and large individuals also take small fish, other frogs and occasionally small reptiles, birds and rodents [Wikipedia].",
+      "Breeds in late spring or early summer once the water is above 18 degrees C, which is when the males call [Wikipedia].",
+      "Hibernates, usually under water in mud, typically from October to February depending on climate [Wikipedia]."
+    ],
+    "seasonality": "Species in general: winter dormancy typically October to February, longer in colder places; breeding and calling in late spring and early summer.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites a 2023 assessment). At Plitvice the related Balkan frog is listed by the park as a non-native species to be monitored and controlled.",
+    "animation_notes": "INTERPRETATION. Place at quiet, sunny, plant-fringed margins of the calmer lakes and backwaters, not in fast water or on tufa cascades. Two to six frogs spaced a metre or more apart: some sitting on the bank or on floating plants facing the water, some floating at the surface with only the eyes and snout showing and the hind legs trailing. Idle loop: motionless, throat pulsing, an occasional blink. Event: when a person or shadow comes close, the nearest frog leaps in a long flat arc into the water with a loud plop and kicks down into the weeds, surfacing a few metres away after some seconds. In late spring and early summer males call loudly in chorus with grey-black sacs ballooning at the sides of the mouth. Snout to vent up to 15 cm, so a large frog.",
+    "facts": [
+      {
+        "text": "The park says the non-native frog Pelophylax kurtmuelleri, from Albania and Greece, has been confirmed in the park, and that monitoring and control of non-native species is a management priority.",
+        "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+      },
+      {
+        "text": "Up to 15 cm snout to vent; dark green or black to light green, brown or grey, often with a bright green line down the back; males' vocal sacs usually dark grey or black (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Marsh_frog"
+      },
+      {
+        "text": "The Balkan frog is the marsh frog's closest relative; the two form the marsh frog complex and some authors treat the Balkan frog as a subspecies (P. r. kurtmuelleri).",
+        "source": "https://en.wikipedia.org/wiki/Marsh_frog"
+      },
+      {
+        "text": "Breeds in late spring or early summer when water exceeds 18 degrees C; hibernates typically October to February, usually under water in mud (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Marsh_frog"
+      },
+      {
+        "text": "35 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/1319807"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+      "https://en.wikipedia.org/wiki/Marsh_frog",
+      "https://www.bib.irb.hr/1176531",
+      "https://www.inaturalist.org/taxa/1319807",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Identity is the main doubt: the park names Pelophylax kurtmuelleri (non-native) and does not mention P. ridibundus, while iNaturalist files the local records as P. ridibundus; water frogs are hard to tell apart from photos. Whether any native water frog lives in the park was not established. Species-level facts rest on one source (Wikipedia), which does not describe basking, the escape leap or the call; those parts of the animation note are my interpretation. Wikipedia's 15 cm maximum is a single figure. The park page spells the name 'kurtmulleri'. No weight, Croatian name or named localities were sourced. The summary read of the park's handbook for guides did not list any green water frog among the amphibians it describes."
+  },
+  {
+    "slug": "common-wall-lizard",
+    "common_name": "Common Wall Lizard",
+    "scientific_name": "Podarcis muralis",
+    "inat_taxon_id": 55990,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "zidna gušterica",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Native resident: the park's handbook for guides calls it common on dry, sunny sites. 34 research-grade iNaturalist records within 8 km. It is active by day on sunny rock and stonework, so visitors can expect to notice it in warm weather.",
+    "where_seen": [],
+    "habitat_zones": [
+      "rocks-and-cliffs",
+      "buildings-and-structures",
+      "boardwalk-and-trail-edge",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "At the site: dry, sunny places (park handbook for guides). Species in general: sunny walls and south-facing rocky places with crevices to hide in and rough vegetation nearby; also rubble and buildings.",
+    "elevation_or_depth_range": "Species in general: in mountains up to 2,300 m.",
+    "size": {
+      "length_cm": "20",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "About 20 cm is the total length (Wikipedia). Head and body are up to 7 cm, usually less; an unbroken tail is 1.7 to more than 2 times the body length (Naturalis). Regrown tails are shorter and duller. Hatchlings are about 2-2.5 cm. No weight found."
+    },
+    "appearance": "A small, thin, flattened lizard, brownish or greyish, sometimes with a green tinge, with either a line of spots or a net-like pattern on the back. Females usually show a dark stripe or row of spots down the middle of the back and two pale side stripes, with a pale whitish or yellowish-orange belly. Males have a bigger head, chequered or netted flanks, a more orange-red belly with black spots and often blue spots along the edge of the belly. Newly hatched young are dark brown to black.",
+    "behaviour": [
+      "Active by day, foraging, basking in the sun and darting between rocks, rubble and walls [animalia.bio].",
+      "Very fast, and climbs very well, including on vertical walls and rock [Naturalis].",
+      "Basks, often in pairs during the breeding season [Naturalis].",
+      "Males hold territories and defend them aggressively in the breeding season, from late March to mid-June; they mark them with scent from glands on the thighs [Naturalis, Wikipedia].",
+      "Eats insects, spiders and other small invertebrates [Naturalis].",
+      "A lost tail grows back shorter and less colourful [Naturalis].",
+      "Shelters and winters in wall crevices or old burrows of mice and other animals [Naturalis]."
+    ],
+    "seasonality": "Species in general: active from March to October depending on weather, sometimes on very warm days in January or February; winter dormancy October to March; eggs laid in May or June; young appear July to September.",
+    "conservation_status": "IUCN Least Concern (as given by animalia.bio; Wikipedia cites a 2009 assessment).",
+    "animation_notes": "INTERPRETATION. Place on sun-warmed limestone, tufa blocks, dry-stone walls, wooden railings and the stone bases of buildings and bridges, one to three animals within a few metres, each on its own patch. Idle loop: clings flat to a vertical or sloping surface, head up, perfectly still, then turns the head or shifts a foot. Movement: sudden very fast sprint of half a metre to a metre, stop, sprint again; runs straight up or down a wall and vanishes into a crack when a person comes within a couple of metres, peeking out again after several seconds. Occasionally one male chases another off. Only on warm sunny days from spring to early autumn; none in winter or in cold rain. Total length about 20 cm, most of it tail, so much smaller and browner than the green lizard.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides says the wall lizard (zidna gušterica) is common on dry, sunny sites.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "About 20 cm in total length; brownish or greyish, sometimes tinged green, with a spotted or net-like back pattern and a reddish, pink or orange belly; lives in rocky places, rubble and buildings (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_wall_lizard"
+      },
+      {
+        "text": "Body up to 7 cm with a tail 1.7 to more than 2 times as long; very fast and an excellent climber; active March to October; winters October to March in wall crevices or old burrows; eggs in May or June, young July to September; males defend territories (species in general).",
+        "source": "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98939"
+      },
+      {
+        "text": "Diurnal and solitary; females usually lay 2 to 3 clutches of 3 to 10 eggs a year; lifespan 7 to 10 years (species in general; aggregator site).",
+        "source": "https://animalia.bio/common-wall-lizard"
+      },
+      {
+        "text": "34 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/55990"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Common_wall_lizard",
+      "https://reptiles-and-amphibians.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=98939",
+      "https://animalia.bio/common-wall-lizard",
+      "https://www.inaturalist.org/taxa/55990",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Plitvice-specific evidence is one line in the park's handbook for guides plus the iNaturalist count; named places in the park are not sourced, and the surfaces named in the animation note are my assumption. animalia.bio is an aggregator, used only for 'diurnal', clutch numbers and lifespan. The Animal Diversity Web page could not be read (server error). The park also has Horvath's rock lizard (Iberolacerta horvathi), a similar small brown rock-dwelling lizard, so some records or photos could be confused with it. No weight was sourced."
+  },
+  {
+    "slug": "common-slowworm",
+    "common_name": "Common Slowworm",
+    "scientific_name": "Anguis fragilis",
+    "inat_taxon_id": 343021,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Presumed native resident. The only site evidence found is the iNaturalist count: 27 research-grade records within 8 km. It is a legless lizard that spends most of its time under cover, so visitors see it only now and then, typically crossing a path in the early morning, at dusk or after rain.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: long grass and moist places, under logs, stones and other objects lying on the ground.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "40-45",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Typical adult total length; the maximum is 57.5 cm. Head and trunk make up at most 22 cm, the rest is tail. Newborn young are 7-10 cm and weigh under 1 g. No adult weight found."
+    },
+    "appearance": "Looks like a small, stiff, very smooth and glossy snake, round in cross-section, but it is a lizard: it has eyelids that blink and small eyes with round pupils. Females often have a dark line along the spine and dark sides; males are plainer and may carry blue spots on the back. Young are golden above with dark brown sides and belly and a dark line down the back.",
+    "behaviour": [
+      "Lives a half-buried life, hiding much of the time under objects on the ground [Wikipedia].",
+      "Does not bask in the open; it warms up underneath things that are heated by the sun [Wikipedia].",
+      "Most often out in the first hours of sunlight, at twilight and after rain [Wikipedia].",
+      "Crawls more stiffly and clumsily than a snake because of bony plates under the scales [Wikipedia].",
+      "Eats slugs, snails, earthworms and other invertebrates [Wikipedia].",
+      "Can drop its tail if seized; the tail regrows only as a short stump [Wikipedia].",
+      "Gives birth to live young, usually 8 to 12, from mid-July to the end of August [Wikipedia]."
+    ],
+    "seasonality": "Central Europe (Wikipedia): mating from late April to June; young born mid-July to end of August. Winter dormancy months were not found in the fetched source.",
+    "conservation_status": "IUCN Least Concern (Wikipedia cites a 2021 assessment).",
+    "animation_notes": "INTERPRETATION. Use sparingly: one animal, in cool morning light, at dusk or just after rain. It emerges from under a log, flat stone or grass tussock at the trail edge and slides slowly across leaf litter or a path in shallow, rather stiff curves, far less fluid than a snake, with brief tongue flicks, and disappears into grass. It does not rear up, coil to strike or swim. The body looks polished, like brown or bronze metal; show a blink to mark it as a lizard. Total length about 40 to 45 cm, about as thick as a finger.",
+    "facts": [
+      {
+        "text": "Typical adult length 40-45 cm, maximum 57.5 cm, of which up to 22 cm is head and trunk; smooth non-overlapping scales over bony plates; movable eyelids (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_slow_worm"
+      },
+      {
+        "text": "Hides under objects and does not bask in the open; most often active in the first sunlit hours, at twilight and after rain; eats slugs, snails and earthworms (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_slow_worm"
+      },
+      {
+        "text": "Live-bearing: usually 8 to 12 young born mid-July to end of August; can live about 30 years in the wild (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_slow_worm"
+      },
+      {
+        "text": "Anguis fragilis in the strict sense occupies western and northern Europe and the western Balkans; eastern and southern Balkan slow worms are now treated as separate species.",
+        "source": "https://en.wikipedia.org/wiki/Common_slow_worm"
+      },
+      {
+        "text": "27 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/343021"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Common_slow_worm",
+      "https://www.inaturalist.org/taxa/343021",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Species-level facts rest on one source (Wikipedia), partly written from British data. No Plitvice-specific source beyond the iNaturalist count. How often visitors see it is my inference from its hidden habits and the record count. No weight, hibernation months, Croatian name or named localities were sourced. The summary read of the park's handbook for guides did not mention the slow worm."
+  },
+  {
+    "slug": "european-chub",
+    "common_name": "European Chub",
+    "scientific_name": "Squalius cephalus",
+    "inat_taxon_id": 113003,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "klen",
+        "language": "Croatian",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      }
+    ],
+    "status_at_site": "Introduced (non-native) and now one of the dominant fish of the lakes. The park says chub, rudd and pike have suppressed the trout that originally characterised these waters; university theses describe chub as among the most abundant species, predominant in Lake Kozjak and, with rudd, in Prošćansko jezero. The park's handbook for guides says chub and rudd were introduced about 30 years ago and that visitors often see them in schools near the boat piers, where people feed them (fishing is banned). It has been a target of the park's removal netting since 2021. With 345 research-grade iNaturalist records within 8 km it is by far the most recorded vertebrate in this list, and is the main fish visitors see in shoals beside the piers and boardwalks.",
+    "where_seen": [
+      "Near the boat piers, in schools, where visitors feed them (park handbook for guides)",
+      "Lake Kozjak: alien fish there are mostly chub; fish crowd around the electric boats at the Kozjak pier waiting for bread thrown by visitors (Novoselec 2022 thesis; Novi list 2021)",
+      "Prošćansko jezero: chub and rudd strongly predominate (Novoselec 2022 thesis)",
+      "Matica stream, with minnows (Novoselec 2022 thesis)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "At the site: the lakes, and also rivers and streams. Species in general: most abundant in small rivers and large streams with riffles and pools, but also in slow lowland rivers, mountain streams and large lakes; larvae and juveniles keep to very shallow water along the shore.",
+    "elevation_or_depth_range": "No depth range found for the site. FishBase lists the species as living near the bottom and in mid-water from the surface down, with no lower depth limit given. Lake Kozjak is 47 m deep and Prošćansko jezero 37 m.",
+    "size": {
+      "length_cm": "30",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 8 kg (published maximum); European angling record 5.72 kg",
+      "notes": "30 cm total length is the common adult size (FishBase; Wikipedia says most fish are around 30 cm). Maximum 60 cm standard length. No measurements of Plitvice chub were found."
+    },
+    "appearance": "A stocky, long, round-bodied fish with a large rounded head. Large greenish-brown scales, each edged in black, give the back and sides a net-like pattern; flanks golden, belly pale. The tail fin is dark brown to black, the dorsal fin greyish-green, and the anal and pelvic fins orange to red. The iris is whitish. Seen from above: a dark olive, torpedo-shaped back with a broad blunt head and a dark tail.",
+    "behaviour": [
+      "Species in general: juveniles are sociable and form shoals, while adults are described as solitary [FishBase, Wikipedia]. At Plitvice the populations are very dense and fish gather in numbers around the boats at the Kozjak pier, where visitors have fed them bread for years [Novi list].",
+      "Small chub feed freely; large chub are wary and are easily scared by noise or sudden movement [Wikipedia].",
+      "Eats a very wide range of animal and plant food, including berries that drop from overhanging trees; large individuals prey mainly on small fish [FishBase, Wikipedia].",
+      "Larvae and juveniles stay in very shallow water at the shoreline [FishBase].",
+      "Spawns from May to September once the water reaches 14 degrees C, over gravel in flowing water; lake fish move into inflowing streams to spawn [Wikipedia, FishBase].",
+      "In Lake Kozjak, shallow areas of water plants along the shore serve as spawning grounds for chub and rudd and are thought to have helped their numbers explode [Leiner and Leiner 2019 abstract]."
+    ],
+    "seasonality": "Present all year. Species in general: spawning May to September. Park removal netting runs monthly from April to October.",
+    "conservation_status": "IUCN Least Concern (assessed 29 May 2022, per FishBase). At Plitvice it is an unwanted introduced species.",
+    "animation_notes": "INTERPRETATION. This is the signature fish of the clear water beside the boardwalks. Show loose shoals of roughly ten to several dozen fish of mixed sizes (about 10 to 40 cm) hanging in the top metre or two of water close to the bank, boardwalk edge and boat piers, clearly visible from above against pale tufa and sunken logs. They hold almost still, all facing roughly the same way, sculling gently with the pectoral fins, drifting and turning slowly as a group. Now and then one rises to sip something from the surface, leaving a ring, and anything that falls on the water draws several fish at once. A footfall or shadow makes the nearest fish wheel away in a quick burst, then the shoal drifts back. From above they read as dark olive torpedoes with a dark tail; from the side underwater the net pattern of the scales and the reddish lower fins show. Smaller fish sit shallower and closer in; a few large, thick-bodied adults cruise alone slightly deeper. Do not show visitors feeding them.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides says chub (klen) and rudd (crvenperka) are not native to the park's waters, were introduced about 30 years ago, and are often seen by visitors in schools near the piers where people feed them; it gives nine fish species in the lakes, four of them native, and notes that fishing is banned.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "The park says the brown trout typical of its lakes and tributaries is now suppressed by non-native populations of chub, common rudd and northern pike.",
+        "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+      },
+      {
+        "text": "Chub is non-native and among the most abundant fish species in the Plitvice lakes.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view"
+      },
+      {
+        "text": "In Prošćansko jezero alien fish, especially chub and rudd, strongly predominate; Kozjak holds many alien fish, mostly chub; chub and minnow occur in the Matica.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view"
+      },
+      {
+        "text": "A September 2021 newspaper report says non-native chub and rudd dominate, that fish gather around the electric boats at the Kozjak pier for bread thrown by visitors, and that 712 kg of fish were removed between May and August 2021.",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      },
+      {
+        "text": "The park's fish fauna has four indigenous and six non-indigenous species; removal of non-native fish began in 2021 and takes place monthly from April to October.",
+        "source": "https://np-plitvicka-jezera.hr/en/harvesting-of-non-indigenous-species-of-fish-in-the-plitvice-lakes-national-park/"
+      },
+      {
+        "text": "Macrophyte areas along the shore of Lake Kozjak (about 14,000 square metres, 1.71 percent of the lake surface in 2016) act as spawning grounds for non-native chub and rudd.",
+        "source": "https://www.bib.irb.hr/1176564"
+      },
+      {
+        "text": "Common length 30 cm total length, maximum 60 cm standard length, maximum published weight 8 kg, maximum age 22 years; adults solitary, juveniles in groups (species in general).",
+        "source": "https://www.fishbase.se/summary/Squalius-cephalus.html"
+      },
+      {
+        "text": "Greenish-brown black-edged scales, golden flanks, dark tail and orange-red lower fins; large chub are wary and easily spooked; spawning May to September from 14 degrees C (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Squalius_cephalus"
+      },
+      {
+        "text": "345 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/113003"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+      "https://np-plitvicka-jezera.hr/en/harvesting-of-non-indigenous-species-of-fish-in-the-plitvice-lakes-national-park/",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view",
+      "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/",
+      "https://www.bib.irb.hr/1176564",
+      "https://www.bib.irb.hr/1167638",
+      "https://www.fishbase.se/summary/Squalius-cephalus.html",
+      "https://en.wikipedia.org/wiki/Squalius_cephalus",
+      "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+      "https://www.inaturalist.org/taxa/113003",
+      "https://core.ac.uk/download/78471685.pdf",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "The park's handbook confirms that visitors see chub and rudd in schools at the piers; that the same holds along the boardwalks is inferred from the dominance statements and the 345 iNaturalist records. Shoal size, depth and sizes of fish at the site are not sourced, so the numbers in the animation note are estimates. General sources call adults solitary, which conflicts with the dense aggregations reported at Plitvice. The introduction date is only 'about 30 years ago' in an undated handbook (the PDF was uploaded in 2023); a paper on the neighbouring Lika plateau (Jelić et al. 2016) lists chub as introduced to the Lika River in 1935-1936, which is a different catchment. Sources count the park's fish differently (nine or ten species, three or four native). The newspaper article is a secondary source and the handbook was read through an automated summary of a Croatian PDF. The park fauna page uses the older name Leuciscus cephalus."
+  },
+  {
+    "slug": "northern-pike",
+    "common_name": "Northern Pike",
+    "scientific_name": "Esox lucius",
+    "inat_taxon_id": 55387,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "štuka",
+        "language": "Croatian",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      }
+    ],
+    "status_at_site": "Introduced (non-native); the park's handbook for guides lists it as introduced without giving a date. The park names it with chub and rudd as one of the non-native fish that have suppressed the native trout, and it is one of the species the removal programme aims to reduce. With 151 research-grade iNaturalist records within 8 km it is the second most recorded fish here, which suggests visitors regularly spot it from the boardwalks.",
+    "where_seen": [
+      "Matijaševac, with minnow, rudd and char (Novoselec 2022 thesis)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "Species in general: clear, vegetated lakes, quiet pools and backwaters; shallow weedy areas of lakes.",
+    "elevation_or_depth_range": "Species in general: 0-30 m, usually 1-5 m deep (FishBase). No site depth data found.",
+    "size": {
+      "length_cm": "40-55",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 0.9 kg at 50 cm and 1.8 kg at 65 cm; maximum 28.4 kg",
+      "notes": "40-55 cm is the common adult length (FishBase gives 40 cm for males and 55 cm for females; Wikipedia 40-55 cm). Females reach 150 cm. Animal Diversity Web gives 46-51 cm and 0.5-1.4 kg. No measurements of Plitvice pike were found."
+    },
+    "appearance": "A long, arrow-shaped fish with the single dorsal fin set far back above the anal fin, close to the tail. Dark green to olive or brown sides marked with rows of short, pale yellowish bar-like or bean-shaped spots; belly white to cream; fins with dark spots and sometimes reddish. Young pike have yellow stripes that later break into spots. Seen from above: a long, narrow, stick-like olive shape with a flat pointed head.",
+    "behaviour": [
+      "An ambush hunter: it holds still for long periods in cover, often with the body bent in a slight S, then strikes in a sudden fast burst [Wikipedia, ADW].",
+      "Usually solitary and strongly territorial; larger pike hold larger areas [FishBase, Wikipedia].",
+      "Active by day and least active at night [ADW, Wikipedia].",
+      "Adults eat mainly fish, and at times many frogs and crayfish; cannibalism is common [FishBase].",
+      "Spawns in spring in shallow water, moving inshore to do so [ADW, FishBase]."
+    ],
+    "seasonality": "Present all year. Species in general: spawns in spring when the water first warms to around 4-9 degrees C.",
+    "conservation_status": "IUCN Least Concern (assessed 15 July 2022, per FishBase). At Plitvice it is an unwanted introduced species.",
+    "animation_notes": "INTERPRETATION. One pike at a time, never a shoal. Place it motionless in shallow water of about one to three metres, tight against cover: beside a sunken tree trunk, under the edge of a boardwalk, along a reed or water-plant margin, or hanging just under the surface near the bank. From above it looks like a sunken stick, 40 to 60 cm long, olive with pale flecks. Idle loop: completely still except for slow fanning of the pectoral fins and tiny corrections of the tail fins; the gill covers pulse. Occasional event: it turns very slowly to line up on a passing small fish, bends into an S and lunges a metre or so in a fraction of a second, then glides to a stop and hangs still again. Shoals of chub and rudd should keep a visible gap around it.",
+    "facts": [
+      {
+        "text": "The park lists northern pike with chub and rudd as non-native fish that now suppress the trout of the lakes.",
+        "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+      },
+      {
+        "text": "The park's handbook for guides lists pike (štuka) as an introduced species, with no date given.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Pike was recorded at Matijaševac together with minnow, rudd and char.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view"
+      },
+      {
+        "text": "A 2021 report names pike among the non-native fish the park's removal programme aims to reduce.",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      },
+      {
+        "text": "Common length 40 cm (males) to 55 cm (females), maximum 150 cm and 28.4 kg; depth usually 1-5 m; usually solitary and highly territorial (species in general).",
+        "source": "https://www.fishbase.se/summary/Esox-lucius.html"
+      },
+      {
+        "text": "An ambush predator that holds still for long periods and then strikes with a fast-start burst; least active at night; olive green with short light bar-like spots (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Northern_pike"
+      },
+      {
+        "text": "Hides in cover in an S shape and strikes quickly; diurnal; 7 to 9 rows of yellowish bean-shaped spots on the sides (species in general).",
+        "source": "https://animaldiversity.org/accounts/Esox_lucius/"
+      },
+      {
+        "text": "151 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/55387"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view",
+      "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/",
+      "https://www.fishbase.se/summary/Esox-lucius.html",
+      "https://en.wikipedia.org/wiki/Northern_pike",
+      "https://animaldiversity.org/accounts/Esox_lucius/",
+      "https://www.inaturalist.org/taxa/55387",
+      "https://core.ac.uk/download/78471685.pdf",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Which lakes hold pike, and when it was introduced to Plitvice, were not found; only Matijaševac is named. A paper on the neighbouring Lika plateau lists pike as introduced there in 1967 (different catchment). That visitors see pike from the boardwalks is inferred from the iNaturalist count. Sources give different spawning temperatures (4-7 and about 9 degrees C)."
+  },
+  {
+    "slug": "common-rudd",
+    "common_name": "Common Rudd",
+    "scientific_name": "Scardinius erythrophthalmus",
+    "inat_taxon_id": 112118,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "crvenperka",
+        "language": "Croatian",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view"
+      }
+    ],
+    "status_at_site": "Introduced (non-native) and the second most abundant fish in the lake system after chub. The park's handbook for guides says rudd and chub were introduced about 30 years ago and are often seen by visitors in schools near the piers, where people feed them. A thesis notes it was first mentioned in the literature for Plitvice only in 2009; the reason for its introduction is unknown, with use as live bait for trout suspected. In a single overnight netting on Prošćansko jezero on 20 May 2021, 893 rudd were caught. It is a target of the park's removal programme. 41 research-grade iNaturalist records within 8 km.",
+    "where_seen": [
+      "Near the boat piers, in schools with chub, where visitors feed them (park handbook for guides)",
+      "Prošćansko jezero: netting sites Liman draga, Ulaz lijevo, Desna draga, Uvala lijevo and Staza; most were caught at the shallowest site, Staza (Renić 2021 thesis)",
+      "Lake Kozjak: shoreline water-plant areas used for spawning (Leiner and Leiner 2019 abstract)",
+      "Matijaševac (Novoselec 2022 thesis)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "At the site: shallow, vegetated, structured lake margins that give cover and food. Species in general: clear, plant-rich water, especially shallow weedy parts of lakes and backwaters.",
+    "elevation_or_depth_range": "At Prošćansko jezero rudd were netted at sites from under 2 m deep (Staza, the largest catch) to 5-6 m (Ulaz lijevo); the lake's maximum depth is 37.4 m.",
+    "size": {
+      "length_cm": "5.2-22.2",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "1.7-185 g",
+      "notes": "Both ranges are measured fish from Prošćansko jezero, 20 May 2021 (total length; site means 11.2-14.3 cm and 17-40 g). Species in general: common length 20 cm, record 61.7 cm (FishBase); Wikipedia gives an average of about 25 cm."
+    },
+    "appearance": "A deep-bodied, flat-sided silvery fish with a yellowish-green tinge, yellow eyes and an upturned mouth. The pelvic, anal and tail fins are bright red (the pelvic fins deep red); the dorsal and pectoral fins are greyish with a red tint, and the dorsal fin sits well back. Seen from above: a smaller and shorter shape than a chub, greenish on the back, with flashes of red from the fins and of gold-silver when a fish tilts.",
+    "behaviour": [
+      "Prefers shallow, vegetated, structured habitat; larger fish use open water more when no predators are about, and rudd spend more time in cover when pike are present [Renić thesis].",
+      "Feeds in the upper water: the upturned mouth lets it take food at the surface [Wikipedia].",
+      "Diet is water plants, plankton, invertebrates, insect larvae and fish eggs; it eats mostly plants once the water is above 18 degrees C [Renić thesis, Wikipedia].",
+      "Occurs at very high density at Plitvice: hundreds were caught per night in nets at single sites [Renić thesis].",
+      "Spawns on roots and submerged plants in shallow water, where the sticky eggs attach [FishBase]."
+    ],
+    "seasonality": "Present all year. Spawning months are not given in the fetched sources.",
+    "conservation_status": "IUCN Least Concern (assessed 29 May 2022, per FishBase). At Plitvice it is an unwanted introduced species.",
+    "animation_notes": "INTERPRETATION. Show rudd as tight groups of small fish, mostly 8 to 15 cm, numbering a few dozen to a hundred or more, in water less than about two metres deep over and among water plants, reeds and sunken branches at the lake edge. They sit higher in the water than chub, often just under the surface, and dimple it repeatedly as they pick at floating food. The group moves as one, turning together with brief gold and red flashes, and slides into the weeds when a pike or a large shadow comes near. Mix a rudd shoal alongside, but not blended into, the larger darker chub.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides says rudd (crvenperka) and chub are not native, were introduced about 30 years ago, and are often seen by visitors in schools near the piers where people feed them.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Rudd is non-native at Plitvice, was first mentioned in the literature in 2009, is suspected to have arrived as live bait for trout, and is the second most dense fish in the system.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view"
+      },
+      {
+        "text": "893 rudd were caught at five sites on Prošćansko jezero on 20 May 2021 with 13 floating nets set overnight; total length ranged from 52 to 222 mm and weight from 1.7 to about 185 g; the largest catch (408) was at the shallowest site.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view"
+      },
+      {
+        "text": "After a month of netting on Prošćansko jezero in 2021, rudd numbers showed a clear downward trend, according to a newspaper report.",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      },
+      {
+        "text": "Shoreline macrophyte areas of Lake Kozjak are spawning grounds for non-native chub and rudd.",
+        "source": "https://www.bib.irb.hr/1176564"
+      },
+      {
+        "text": "Common length 20 cm, maximum 61.7 cm total length, maximum age 19 years; fins reddish with the pelvic fin deep red; spawns on submerged plants (species in general).",
+        "source": "https://www.fishbase.se/summary/Scardinius-erythrophthalmus.html"
+      },
+      {
+        "text": "Yellowish-green body, bright red lower fins, yellow eye and an upturned mouth suited to feeding at the surface; prefers clear, plant-rich shallow water (species in general).",
+        "source": "https://en.wikipedia.org/wiki/Common_rudd"
+      },
+      {
+        "text": "41 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/112118"
+      }
+    ],
+    "sources": [
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view",
+      "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/",
+      "https://www.bib.irb.hr/1176564",
+      "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+      "https://www.fishbase.se/summary/Scardinius-erythrophthalmus.html",
+      "https://en.wikipedia.org/wiki/Common_rudd",
+      "https://www.inaturalist.org/taxa/112118",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Sizes are real measurements from Prošćansko jezero in May 2021, taken before sustained removal; current densities may be lower. Shoal sizes in the animation note are my estimate; the handbook says only that it is seen in schools. Timing of the introduction differs between sources (about 30 years ago in the handbook; first literature mention in 2009). 'Silvery, deep-bodied' is general knowledge added to the sourced colours. The thesis text gives the maximum weight as 185.0 g in one place and 185.2 g in a table."
+  },
+  {
+    "slug": "balkan-italic-minnow",
+    "common_name": "Balkan Italic Minnow",
+    "scientific_name": "Phoxinus lumaireul",
+    "inat_taxon_id": 1315687,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "pijor",
+        "language": "Croatian",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      },
+      {
+        "name": "primorski pijor",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Resident small fish of the park's streams and lakes. A 2021 conference abstract and a newspaper report count the minnow (given only as Phoxinus sp.) among the park's four native fish; a 2021 thesis instead counts only three certain natives and treats the rest as introduced or of uncertain status. The park's handbook for guides lists the minnow as native in one passage and says visitors may see it in large schools. 22 research-grade iNaturalist records within 8 km.",
+    "where_seen": [
+      "In the lakes, where visitors may see large schools (park handbook for guides)",
+      "Matica stream, with chub (Novoselec 2022 thesis)",
+      "Matijaševac (Novoselec 2022 thesis)",
+      "Čujića Krčevina (Novoselec 2022 thesis)",
+      "Matica korenička (Novoselec 2022 thesis)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "Minnows of this group in general: cold, well-oxygenated water, from small fast streams to large clear lakes, usually alongside trout; they need clean gravel in flowing water or on wave-washed lake shores for spawning.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "7",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "About 7 cm is the usual length and 14 cm the maximum given for the common minnow group (Wikipedia common minnow; FishBase page served for this name). Wikipedia's page for Phoxinus lumaireul itself gives a maximum of only 4.9 cm. No weight and no Plitvice measurements were found."
+    },
+    "appearance": "A small, slender fish with a brownish-green back and whitish-grey belly, separated by a row of dark, vertically elongated blotches along the side that often merge into a stripe. Breeding males darken, with red on the fins and throat, pale gill covers with light-blue iridescent patches and gold-edged scales low on the body; females change little. (Description is of the common minnow group, to which this species belongs.)",
+    "behaviour": [
+      "Gregarious: lives in shoals, often in large numbers; shoals are larger in open, simple habitat [Wikipedia common minnow, FishBase].",
+      "When a shoal-mate is injured a chemical alarm signal makes the shoal bunch tightly together; some individuals approach and inspect a predator [Wikipedia common minnow].",
+      "Feeds on algae, plant debris, small molluscs, crustaceans and insects [FishBase].",
+      "Spawns over clean gravel in flowing water or on wave-washed lake shores, moving upstream to shallow gravel; males and females arrive in separate shoals [FishBase].",
+      "Overwinters in coarse substrate or in deep pools with little current [FishBase]."
+    ],
+    "seasonality": "Present all year. Breeding of the common minnow begins around late May (Wikipedia, from an aquarium context); no site dates found.",
+    "conservation_status": "IUCN Least Concern (assessed 12 January 2024) is what FishBase shows on the page served for this name; see confidence notes.",
+    "animation_notes": "INTERPRETATION. Place minnows in the shallowest, clearest water: the stony lake margin beside boardwalks, the gravelly inflows and outflows between lakes, and stream runs, in water from ankle to knee deep. Show a dense shoal of 30 to 200 finger-length fish (5 to 8 cm) holding position against the current just above the gravel, each fish flickering and darting a few centimetres to peck at drifting specks, the whole group shifting like a loose cloud. A shadow or a larger fish makes the cloud snap into a tight ball and flow away, then spread out again. From above they are small brown-olive slivers with a dark line along each side; in late spring some males show red at the fin bases and throat.",
+    "facts": [
+      {
+        "text": "The park's handbook for guides names the minnow (primorski pijor) among the lake fish, treats it as native in one passage, and says visitors may see it in large schools.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "A 2021 symposium abstract lists the park's four native fish as Danube trout, minnow (Phoxinus sp.), Italian spined loach and Italian golden loach.",
+        "source": "https://www.bib.irb.hr/1167638"
+      },
+      {
+        "text": "A 2021 thesis counts ten fish species in the park, of which three are native and seven introduced or of uncertain status; the three natives named do not include the minnow.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view"
+      },
+      {
+        "text": "Minnows (pijor) were recorded in the Matica, at Matijaševac, at Čujića Krčevina and in the Matica korenička.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view"
+      },
+      {
+        "text": "Phoxinus lumaireul occurs in rivers draining to the northern Adriatic and in the middle Danube catchment, in Italy, Slovenia, Croatia and Bosnia and Herzegovina; maximum length given as 4.9 cm.",
+        "source": "https://en.wikipedia.org/wiki/Phoxinus_lumaireul"
+      },
+      {
+        "text": "A 2017 genetic study of European minnows restricted the name P. lumaireul to a northern Adriatic lineage and placed related sub-lineages in the Danube watershed, with some Croatian samples needing further study.",
+        "source": "https://link.springer.com/article/10.1186/s12862-017-1032-x"
+      },
+      {
+        "text": "Common minnow: usually about 7 cm, up to 14 cm; brownish-green back, row of blotches along the side often fused into a stripe; shoals in large numbers; breeding males redden on fins and throat.",
+        "source": "https://en.wikipedia.org/wiki/Common_minnow"
+      },
+      {
+        "text": "Gregarious fish of cold, well-oxygenated water, usually associated with salmonids; spawns over clean gravel; overwinters in coarse substrate or deep pools.",
+        "source": "https://www.fishbase.se/summary/Phoxinus-lumaireul.html"
+      },
+      {
+        "text": "22 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/1315687"
+      }
+    ],
+    "sources": [
+      "https://www.bib.irb.hr/1167638",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf%3A10326/datastream/PDF/view",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view",
+      "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/",
+      "https://en.wikipedia.org/wiki/Phoxinus_lumaireul",
+      "https://link.springer.com/article/10.1186/s12862-017-1032-x",
+      "https://en.wikipedia.org/wiki/Common_minnow",
+      "https://www.fishbase.se/summary/Phoxinus-lumaireul.html",
+      "https://www.inaturalist.org/taxa/1315687",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Taxonomy is unsettled. Park-related sources call the Plitvice fish only Phoxinus sp.; iNaturalist files the local records as P. lumaireul. Plitvice drains to the Danube system, and sources disagree on whether P. lumaireul in the strict sense reaches Danube waters. The FishBase page fetched under the name Phoxinus lumaireul returned a distribution and size that match the widespread common minnow (P. phoxinus), so its size, biology and IUCN date probably describe that species or the whole group; they are used here as group-level information. Native status at Plitvice is stated by some sources and treated as uncertain by another. The handbook's own species entry does not state the minnow's origin. No depth, shoal size or measurements from the site; shoal numbers in the animation note are estimates."
+  },
+  {
+    "slug": "rainbow-trout",
+    "common_name": "Rainbow Trout",
+    "scientific_name": "Oncorhynchus mykiss",
+    "inat_taxon_id": 47516,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "kalifornijska pastrva",
+        "language": "Croatian",
+        "source": "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/"
+      }
+    ],
+    "status_at_site": "Introduced North American species, treated by the park's researchers as invasive. In a 2022 genetic thesis it was the only trout at Gavanovac and the dominant trout at Matijaševac; the 2021 removal campaign took it from the rivers and streams where it had been recorded. The park's handbook for guides also calls it invasive and gives its introduction as 1936 in one passage and 1963 in another. Only 5 research-grade iNaturalist records within 8 km, so visitors seldom record it.",
+    "where_seen": [
+      "Gavanovac (the only trout species found there; Novoselec 2022 thesis)",
+      "Matijaševac (dominant trout; Novoselec 2022 thesis)",
+      "Rivers and streams of the park where the 2021 removal took place (Buj et al. 2021 abstract)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water"
+    ],
+    "habitat": "Species in general: clear, cold headwaters, creeks, rivers and lakes.",
+    "elevation_or_depth_range": "Species in general: 0-200 m depth range across fresh and salt water (FishBase). Gavanovac lake is up to 10 m deep. No site depth data for the fish.",
+    "size": {
+      "length_cm": "60 common length worldwide (FishBase)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "maximum 25.9 kg worldwide",
+      "notes": "FishBase figures cover all forms including large sea-run fish (maximum 123 cm). No measurements of Plitvice fish were found; fish in small streams and lakes are likely to be well under the 60 cm figure, but that is not sourced."
+    },
+    "appearance": "An elongate, slightly flat-sided trout with a broad pink to red band along each side from head to tail base. Fish living in lakes are paler and more silvery, those in streams darker. Juveniles have 5 to 10 dark vertical bars (parr marks) along the side.",
+    "behaviour": [
+      "Defends feeding territories, and young rainbow trout are aggressive toward the young of other trout [Novoselec thesis].",
+      "Feeds on aquatic and land invertebrates and small fish [FishBase].",
+      "Lake fish may travel long distances to spawning streams, where the female digs a pit in gravel [FishBase]."
+    ],
+    "seasonality": "Present all year where it occurs. Spawning months not found in the fetched sources.",
+    "conservation_status": "IUCN Least Concern in its native range (assessed 28 July 2020, per FishBase). At Plitvice it is an invasive alien species being removed.",
+    "animation_notes": "INTERPRETATION. A minor, optional species: use at most one or two fish, in a clear stream pool or a small lake rather than in the main boardwalk shoals. The fish holds station facing into the current behind a rock or beside the main flow, swaying its tail steadily, slides sideways to take a drifting insect and returns to the same spot, and now and then rises to take something from the surface with a splash. It chases off any other trout that comes close. The pink side stripe shows only when the fish turns; from above it is a slim grey-green fish with fine dark speckling.",
+    "facts": [
+      {
+        "text": "Rainbow trout is an alien, invasive trout in the Plitvice area; it was the only trout found at Gavanovac and the dominant one at Matijaševac.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view"
+      },
+      {
+        "text": "The park's handbook for guides lists rainbow trout (kalifornijska pastrva) as invasive, giving the introduction date as 1936 in one passage and 1963 in its species entry.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "In 2021 invasive fish were removed from Prošćansko jezero and from rivers and streams where rainbow trout had been recorded; more than 700 kg of non-native fish were taken between May and October.",
+        "source": "https://www.bib.irb.hr/1167638"
+      },
+      {
+        "text": "Native to Pacific drainages from Alaska to California and to Kamchatka; common length 60 cm, maximum 123 cm and 25.9 kg; wide pink to red stripe along the side; lake fish lighter and more silvery (species in general).",
+        "source": "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html"
+      },
+      {
+        "text": "5 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/47516"
+      }
+    ],
+    "sources": [
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view",
+      "https://www.bib.irb.hr/1167638",
+      "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/",
+      "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html",
+      "https://www.inaturalist.org/taxa/47516",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "No size or depth data for Plitvice; the handbook's two introduction dates (1936 and 1963) contradict each other. The dark speckling mentioned in the animation note is general knowledge; the fetched FishBase page did not describe spots. Because removal has been under way since 2021, current presence at the named sites may have changed."
+  },
+  {
+    "slug": "brown-trout",
+    "common_name": "Brown Trout",
+    "scientific_name": "Salmo trutta",
+    "inat_taxon_id": 47518,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "potočna pastrva",
+        "language": "Croatian",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      }
+    ],
+    "status_at_site": "Trout are the original fish of these lakes and streams, but which species the native trout is depends on the source. The park's general fauna page and Wikipedia call it brown trout (Salmo trutta), now suppressed by introduced chub, rudd and pike. Genetic studies by Zagreb researchers find two separate trout lineages in the park: the native Danube trout, also called Black Sea salmon (Salmo labrax), which the park now names as its key native fish and is restocking, and Atlantic brown trout (Salmo trutta), which a 2022 thesis treats as introduced. The park's handbook for guides lists brown trout as native and says its population is critically low. Trout are scarce in the lakes that visitors walk beside: only 4 research-grade iNaturalist records within 8 km, against 345 for chub. The park's own pages are not consistent: a restocking news page dated 28 July 2026 calls brown trout the second most common species in the lakes and very likely indigenous, kept in the watercourses by restocking.",
+    "where_seen": [
+      "Upper Lakes (stream form) and Lake Kozjak (lake form), according to Wikipedia",
+      "Streams where more than one trout species was found: Plitvički Ljeskovac, Bijela rijeka, Crna rijeka, Matica, Matijaševac, Čujića Krčevina, Matica korenička, Korenička rijeka; also Kozjak (Novoselec 2022 thesis)",
+      "Sartuk and Plitvica streams held only native Danube trout (Novoselec 2022 thesis)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "open-water"
+    ],
+    "habitat": "Species in general: cold, well-oxygenated streams, rivers and lakes, with cover such as submerged rocks, undercut banks and overhanging vegetation.",
+    "elevation_or_depth_range": "Species in general: 0-28 m, usually 1-2 m deep (FishBase).",
+    "size": {
+      "length_cm": "72 common length worldwide (FishBase)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "maximum 50 kg worldwide",
+      "notes": "FishBase figures include large sea-run and lake forms (maximum 140 cm). Length at first maturity is given as 20.6 (unit not shown, presumably cm). No measurements of Plitvice trout were found; resident stream trout are likely much smaller than 72 cm, but that is not sourced."
+    },
+    "appearance": "A spindle-shaped fish with a small pointed head and large mouth. Upper body dark, sides usually orange-tinged or grey-blue, with many spots that extend below the lateral line, each spot ringed by a pale halo. The small fleshy fin near the tail has a red edge.",
+    "behaviour": [
+      "Territorial from the juvenile stage onward [FishBase].",
+      "Mainly active by day [FishBase].",
+      "Keeps close to cover: submerged rocks, undercut banks and overhanging plants [FishBase].",
+      "Juveniles eat aquatic and land insects; adults also take molluscs, crustaceans and small fish [FishBase].",
+      "Spawns over gravel in fast-flowing streams; lake fish move into tributaries and outlets to spawn [FishBase].",
+      "At Plitvice, trout populations are small, fragmented and genetically isolated from one another [Buj et al. abstract]."
+    ],
+    "seasonality": "Present all year. Spawning months not given in the fetched sources; a newspaper report says the park planned to catch native trout for breeding in October and November.",
+    "conservation_status": "IUCN Least Concern for Salmo trutta (assessed 9 June 2022, per FishBase). The park's native trout populations are described by researchers as endangered and in urgent need of conservation.",
+    "animation_notes": "INTERPRETATION. Use trout as a rare, special sighting, not as part of the boardwalk shoals. Best placed in a clear, fast inflow stream or a cascade pool between lakes: one fish, or two or three spaced well apart, each holding its own spot close to a rock, a sunken branch or an undercut bank, nose into the current, tail beating slowly. It tilts up to take a drifting insect and drops back to exactly the same station, and drives off another trout that drifts too close. Because the native fish may be Danube trout rather than brown trout in the strict sense, label it simply as trout unless the coordinator decides otherwise. Length for a stream resident of roughly 20 to 35 cm is my estimate, not sourced.",
+    "facts": [
+      {
+        "text": "The park says its lakes and tributaries are typical trout waters and that brown trout (Salmo trutta) is now suppressed by non-native chub, rudd and pike.",
+        "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+      },
+      {
+        "text": "The park's handbook for guides lists brown trout (potočna pastrva) as one of four native fish among nine species in the lakes and says its population is critically low.",
+        "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+      },
+      {
+        "text": "Wikipedia describes two indigenous brown trout forms, Salmo trutta fario mostly in the Upper Lakes and S. t. lacustris mainly in Lake Kozjak.",
+        "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+      },
+      {
+        "text": "A genetic study of 150 fish from 17 localities found two evolutionarily independent Salmo lineages in the Plitvice watershed, treated as Salmo labrax and Salmo trutta; some populations are pure and others mixed, with low diversity and small effective population sizes.",
+        "source": "https://www.bib.irb.hr/1086373"
+      },
+      {
+        "text": "A 2022 thesis treats Danube trout (Salmo labrax) as native and Atlantic trout (Salmo trutta) and rainbow trout as alien; Sartuk and Plitvica streams held only Danube trout.",
+        "source": "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view"
+      },
+      {
+        "text": "The park describes the Black Sea salmon (Salmo labrax) as the key native species of its watercourses and says the fish fauna has four indigenous and six non-indigenous species.",
+        "source": "https://np-plitvicka-jezera.hr/en/harvesting-of-non-indigenous-species-of-fish-in-the-plitvice-lakes-national-park/"
+      },
+      {
+        "text": "A park page on restocking (28 July 2026) says the Black Sea salmon is an indigenous fish the park wants to make the dominant species again, using eggs reared at the Gacka fish farm and returned as eyed eggs and two-month larvae; the same page describes brown trout (Salmo trutta) as the second most common species in the lakes, very likely indigenous, and present in the watercourses owing to restocking.",
+        "source": "https://np-plitvicka-jezera.hr/en/?p=104663"
+      },
+      {
+        "text": "Territorial, mainly diurnal, usually at 1-2 m depth, near submerged rocks, undercut banks and overhanging vegetation; many spots with pale halos, red-edged adipose fin (species in general).",
+        "source": "https://www.fishbase.se/summary/Salmo-trutta.html"
+      },
+      {
+        "text": "4 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/47518"
+      }
+    ],
+    "sources": [
+      "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+      "https://np-plitvicka-jezera.hr/en/harvesting-of-non-indigenous-species-of-fish-in-the-plitvice-lakes-national-park/",
+      "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park",
+      "https://www.bib.irb.hr/1086373",
+      "https://www.bib.irb.hr/1167638",
+      "https://repozitorij.pmf.unizg.hr/islandora/object/pmf:11168/datastream/PDF/view",
+      "https://www.novilist.hr/rijeka-regija/lika-senj/u-tijeku-je-izlov-alohtonih-ribljih-vrsta-u-np-plitvicka-jezera/",
+      "https://www.fishbase.se/summary/Salmo-trutta.html",
+      "https://www.inaturalist.org/taxa/47518",
+      "https://np-plitvicka-jezera.hr/en/?p=104663",
+      "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+    ],
+    "confidence_notes": "Major taxonomy issue: iNaturalist records and the park's general fauna page use Salmo trutta, while recent genetics and the park's removal and restocking pages treat the native fish as Salmo labrax (Danube trout or Black Sea salmon) and Atlantic S. trutta as introduced. The four local iNaturalist records could be either. Appearance and behaviour are from FishBase for S. trutta in general. No size, depth or spawning dates for Plitvice trout were found. The park's restocking page calls brown trout very likely indigenous and the second most common species in the lakes, which conflicts with sources that rank rudd second and treat Atlantic brown trout as alien. Dunavska pastrva is the Croatian name given for Danube trout in the newspaper report; potočna pastrva is the handbook's name for brown trout."
+  }
+]

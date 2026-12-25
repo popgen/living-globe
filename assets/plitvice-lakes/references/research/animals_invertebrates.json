@@ -1,0 +1,1413 @@
+[
+ {
+  "slug": "beautiful-demoiselle",
+  "common_name": "Beautiful Demoiselle",
+  "scientific_name": "Calopteryx virgo",
+  "inat_taxon_id": 61536,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; breeds in the park, adults seasonal. Larvae were found in a 2007-2008 survey of the park's running waters, only at the tufa barriers. 233 research-grade iNaturalist records near the site, the most of any invertebrate on this list. No other abundance data found.",
+  "where_seen": [
+   "Tufa barriers between the lakes: the 2007-2008 larval survey sampled the Labudovac, Kozjak-Milanovac and Novakovića Brod barriers (the fetched text does not say which of the three held this species)"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "air-low",
+   "shrubs-and-understorey",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Species in general: small to medium streams and rivers with cool, moderately to fast-flowing, nutrient-poor water and sand or gravel beds, usually near woodland; adults also use forest clearings and rest on bankside trees, shrubs and tall herbs. At Plitvice: larvae used all the available microhabitats of the tufa barriers.",
+  "elevation_or_depth_range": "Species in general: mostly lowland, regularly up to 980 m and occasionally 1,200 m in the Alps. At Plitvice the surveyed waters lie between 390 m (Korana River) and 720 m (Bijela rijeka spring).",
+  "size": {
+   "length_cm": "4.5-5.4",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "British Dragonfly Society gives body length 45 mm; Wikipedia gives 49-54 mm with hindwings 31-37 mm long. No wingspan figure was found; a hindwing of 31-37 mm suggests a span of roughly 6.5-7.5 cm, which is my arithmetic and not a sourced value."
+  },
+  "appearance": "Male: metallic blue-green body and wings almost wholly dark, more heavily pigmented than any other demoiselle in its range; young males have brown wings that turn metallic blue with age. Female: metallic green body with a bronze tail tip and translucent brown wings with a small white false wing-spot near each tip.",
+  "behaviour": [
+   "Flies with a fluttering, butterfly-like wingbeat. [source: https://british-dragonflies.org.uk/species/beautiful-demoiselle/]",
+   "Males wait for females on bankside plants over the water, often returning to the same perch, and defend the spot with threat displays and spread wings; where many males share a stretch they become less aggressive. [source: https://en.wikipedia.org/wiki/Beautiful_demoiselle; https://british-dragonflies.org.uk/species/beautiful-demoiselle/]",
+   "Adults rest on trees, shrubs and tall herbs such as nettles, and also use forest clearings away from water. [source: https://en.wikipedia.org/wiki/Beautiful_demoiselle]",
+   "Courting males perform aerial acrobatics and show the brighter end segments of the abdomen; the mating wheel lasts from 40 seconds to 5 minutes. [source: https://en.wikipedia.org/wiki/Beautiful_demoiselle]",
+   "Egg-laying females climb head-down along plant stems and can stay under water for up to 90 minutes, inserting up to 300 eggs in a session into plants such as water-crowfoot. [source: https://en.wikipedia.org/wiki/Beautiful_demoiselle]",
+   "Perched adults 'wing-lap': a quick downward flick of the wings followed by a slow raise, thought to be a signal and possibly a way of regulating temperature. [source: https://en.wikipedia.org/wiki/Beautiful_demoiselle]",
+   "Its broad wings mean it is more easily blown about by wind than other damselflies. [source: https://en.wikipedia.org/wiki/Beautiful_demoiselle]"
+  ],
+  "seasonality": "Species in general: on the wing from late April to late September depending on weather; most adults emerge from late May to late June and emergence continues to about mid-July; an adult lives about 40-50 days (Wikipedia). At Plitvice: no adult flight dates found; the 2007-2008 survey collected dragonfly larvae mainly from March to September.",
+  "conservation_status": "IUCN Least Concern (2022), as reported by Wikipedia.",
+  "animation_notes": "INTERPRETATION. The signature damselfly for the tufa barriers and cascades. Place 3-8 males spaced a metre or two apart on sunlit leaves, reed tips and twigs overhanging moving water, roughly 0.2-1.5 m above the surface, each facing the water. Idle loop: perched with wings closed over the back, with an occasional wing-lap (snap down, slow lift). Every 10-30 seconds one male flutters out low over the water in a slow, bouncing, butterfly-like flight, dark wings flashing blue, circles or chases a neighbour for a few seconds and returns to the same perch. Add one or two brown-winged, green-bodied females perched further back in the bankside shrubs. Daytime in sun, late May to August; none in rain, at night or from October to April. Life size is small: about 5 cm long. Perch heights and timings here are my estimates, not sourced figures.",
+  "facts": [
+   {
+    "text": "At Plitvice: in a monthly survey from February 2007 to February 2008, larvae of this species were found only at the tufa barriers, where they used all available microhabitats.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: the surveyed waters ranged from 390 m (Korana River) to 720 m (Bijela rijeka spring) and the tufa barriers were the richest dragonfly habitat; springs and upper streams held almost none.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: The park's own fauna page says its dragonflies have not been systematically researched and no full inventory exists; eight endangered dragonfly species have been recorded so far.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "233 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/61536"
+   },
+   {
+    "text": "Species in general: body length is 45 mm according to the British Dragonfly Society.",
+    "source": "https://british-dragonflies.org.uk/species/beautiful-demoiselle/"
+   },
+   {
+    "text": "Species in general: Wikipedia gives a body length of 49-54 mm and hindwing length of 31-37 mm.",
+    "source": "https://en.wikipedia.org/wiki/Beautiful_demoiselle"
+   },
+   {
+    "text": "Species in general: larvae do best where summer water averages 13-18 °C and suffer above 22 °C, so the species favours cool, shaded water.",
+    "source": "https://en.wikipedia.org/wiki/Beautiful_demoiselle"
+   },
+   {
+    "text": "Species in general: larvae pass through 10-12 stages and usually take about two years to develop.",
+    "source": "https://en.wikipedia.org/wiki/Beautiful_demoiselle"
+   },
+   {
+    "text": "Species in general: adults fly from late April to late September and each lives about 40-50 days.",
+    "source": "https://en.wikipedia.org/wiki/Beautiful_demoiselle"
+   },
+   {
+    "text": "Species in general: females can stay submerged for up to 90 minutes while laying up to 300 eggs.",
+    "source": "https://en.wikipedia.org/wiki/Beautiful_demoiselle"
+   }
+  ],
+  "sources": [
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://www.inaturalist.org/taxa/61536",
+   "https://british-dragonflies.org.uk/species/beautiful-demoiselle/",
+   "https://en.wikipedia.org/wiki/Beautiful_demoiselle"
+  ],
+  "confidence_notes": "Body length differs between sources (45 mm vs 49-54 mm). No wingspan, perch-height or time-of-day figures were found in the fetched pages; the heights in animation_notes are interpretation. Site evidence is larval sampling from 2007-2008 plus the iNaturalist count. No sourced Croatian name. Wikipedia is the main behaviour source. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "silver-washed-fritillary",
+  "common_name": "Silver-washed Fritillary",
+  "scientific_name": "Argynnis paphia",
+  "inat_taxon_id": 123628,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; adults seasonal (summer). Listed for Plitvice Lakes National Park in a literature-based list of 71 butterfly species (publications of 1895-2009) used for comparison by Koller Šarić et al. 2022. 102 research-grade iNaturalist records near the site. No park-specific abundance figure found.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "canopy",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: sunny, open deciduous woodland, especially oak, and also coniferous woodland; adults are mostly seen in sunny rides and glades but breed in the shadier parts of the adjoining wood (UK sources). At Plitvice: the park describes its butterflies as living in the meadows and forests; nothing more specific was found for this species.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "5.4-7.6",
+   "weight": null,
+   "notes": "Wikipedia gives a wingspan of 54-70 mm; Butterfly Conservation gives 72-76 mm (male to female). The male is smaller than the female."
+  },
+  "appearance": "Large orange butterfly with black spots above and pointed forewings. Male: smaller and paler, with dark streaks of scent scales along four veins of each forewing. Female: larger with rounder forewings; a minority (form valesina) are grey to olive-green instead of orange. The underside is greenish with a metallic gloss and silvery streaks.",
+  "behaviour": [
+   "A strong, fast flier with a swooping flight, more mobile than other fritillaries; it also glides above the tree canopy. [source: https://en.wikipedia.org/wiki/Silver-washed_fritillary; https://butterfly-conservation.org/butterflies/silver-washed-fritillary]",
+   "Stops to drink at flowers, especially bramble and thistles, also knapweeds; adults take aphid honeydew as well. [source: https://en.wikipedia.org/wiki/Silver-washed_fritillary; https://butterfly-conservation.org/butterflies/silver-washed-fritillary]",
+   "In courtship the female flies straight with even wingbeats while the male circles around her; they then settle to mate on a bush or projecting branch. [source: https://en.wikipedia.org/wiki/Silver-washed_fritillary]",
+   "The female lays her eggs in bark crevices one to two metres up tree trunks close to patches of violets, not on the violets themselves; an older account describes her spiralling up the trunk as she lays. [source: https://en.wikipedia.org/wiki/Silver-washed_fritillary]",
+   "Mostly seen in sunny glades and rides, but breeds in the shadier parts of nearby woodland, where the caterpillars feed on common dog-violet on the woodland floor. [source: https://butterfly-conservation.org/butterflies/silver-washed-fritillary]"
+  ],
+  "seasonality": "Species in general: adults emerge in June and fly July to September in Europe (Wikipedia); Butterfly Conservation calls it a butterfly of high summer. No Plitvice-specific dates found.",
+  "conservation_status": "No global IUCN category found in the fetched sources. Butterfly Conservation gives European status 'not threatened' and GB Red List (2022) Least Concern.",
+  "animation_notes": "INTERPRETATION. A large, fast orange butterfly for sunny trail edges, glades and meadow margins beside the forest. Show 1-3 at a time. Loop: a powerful swooping flight 1-4 m above the path, a few quick wingbeats then a flat-winged glide, dropping to a bramble or thistle head and feeding for 10-30 seconds with wings half to fully open (orange with black spots), sometimes closing them to show the green, silver-streaked underside; then away again, occasionally rising up and over the tree crowns. For a pair, have the male loop tightly around a female flying a straight line. For a rarer scene, a female fluttering around a tree trunk 1-2 m up, pausing to lay. July and August, in sunshine only. Life-size span about 6-7 cm. Flight heights and timings are my estimates.",
+  "facts": [
+   {
+    "text": "At Plitvice: the species appears in a literature-based list of 71 butterflies for Plitvice Lakes National Park (sources dated 1895-2009) that a 2022 Natura Croatica paper used for comparison; no localities or dates are given.",
+    "source": "https://hrcak.srce.hr/file/407270"
+   },
+   {
+    "text": "At Plitvice: the park's butterfly page says about 90 day-flying butterfly species have been identified in the park, living in its meadows and forests.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=61018"
+   },
+   {
+    "text": "At Plitvice: the park's fauna page gives 321 butterfly and moth species, 80 of them day-flying.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "102 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/123628"
+   },
+   {
+    "text": "Species in general: wingspan 54-70 mm, upperside deep orange with black spots, underside greenish with silver bands.",
+    "source": "https://en.wikipedia.org/wiki/Silver-washed_fritillary"
+   },
+   {
+    "text": "Species in general: Butterfly Conservation gives the wingspan as 72-76 mm (male to female) and describes a fast, swooping flight.",
+    "source": "https://butterfly-conservation.org/butterflies/silver-washed-fritillary"
+   },
+   {
+    "text": "Species in general: adults fly July to September in Europe and feed at bramble, thistles and knapweeds and on aphid honeydew.",
+    "source": "https://en.wikipedia.org/wiki/Silver-washed_fritillary"
+   },
+   {
+    "text": "Species in general: eggs are laid in bark crevices one to two metres above the woodland floor, near violets.",
+    "source": "https://en.wikipedia.org/wiki/Silver-washed_fritillary"
+   },
+   {
+    "text": "Species in general: the caterpillar's food plant is common dog-violet growing in shady or half-shady spots.",
+    "source": "https://butterfly-conservation.org/butterflies/silver-washed-fritillary"
+   }
+  ],
+  "sources": [
+   "https://hrcak.srce.hr/file/407270",
+   "https://np-plitvicka-jezera.hr/en/?p=61018",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://www.inaturalist.org/taxa/123628",
+   "https://en.wikipedia.org/wiki/Silver-washed_fritillary",
+   "https://butterfly-conservation.org/butterflies/silver-washed-fritillary"
+  ],
+  "confidence_notes": "Wingspan ranges differ between Wikipedia (54-70 mm) and Butterfly Conservation (72-76 mm). Flight height is not given numerically in the fetched sources. Site presence rests on a literature list reported second-hand in a 2022 paper and on the iNaturalist count. The park's two pages give different butterfly totals (80 vs about 90 day-flying species). No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "common-blue-damselfly",
+  "common_name": "Common Blue Damselfly",
+  "scientific_name": "Enallagma cyathigerum",
+  "inat_taxon_id": 99901,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 76 research-grade records near the site. It was not among the eight species found as larvae in the 2007-2008 survey of the park's barriers and streams, but that survey did not sample the lakes themselves, which are this species' typical habitat. Native; adults seasonal.",
+  "where_seen": [],
+  "habitat_zones": [
+   "open-water",
+   "water-edge",
+   "air-low",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Species in general: almost any fresh water from acidic fens to nutrient-rich ponds, but especially large ponds, lakes, canals and rivers with open water; on big lakes it is usually the most abundant damselfly and it uses open water more than other blue damselflies. Adults also turn up away from water in shady places such as woodland rides.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "2.9-3.6",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "British Dragonfly Society: 32 mm. Wikipedia: 29-36 mm long with wings 18-20 mm long. No wingspan figure found."
+  },
+  "appearance": "Male: bright blue with black bands, a broad blue stripe on each side of the top of the thorax, a small black mushroom-shaped mark at the base of the abdomen and a plain blue tail end. Newly emerged males are dull pinkish-purple for a few days. Female: more black on the abdomen, with rocket-shaped marks, in blue, dull green or brownish forms.",
+  "behaviour": [
+   "Flies low through waterside reeds and often well out over open water, further out than other blue damselflies. [source: https://en.wikipedia.org/wiki/Enallagma_cyathigerum; https://british-dragonflies.org.uk/species/common-blue-damselfly/]",
+   "After mating in the wheel position the pair flies linked together over the water, and the eggs are placed inside plants just below the water surface. [source: https://en.wikipedia.org/wiki/Enallagma_cyathigerum]",
+   "Adults can be found resting away from water in shady spots such as woodland rides. [source: https://www.naturespot.org/species/common-blue-damselfly]",
+   "Larvae live among water plants and can occur at high density in shallow water. [source: https://en.wikipedia.org/wiki/Enallagma_cyathigerum]"
+  ],
+  "seasonality": "Species in general: adults emerge between May and August (Wikipedia) and are seen from May to September in central England (NatureSpot). No Plitvice-specific dates found.",
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there).",
+  "animation_notes": "INTERPRETATION. The small blue damselfly of the open lake surface. Scatter loose groups of 5-20 along calm lake margins: thin blue needles about 3 cm long flying slowly and steadily 10-40 cm above the water, well out from the bank as well as through the reeds and sedges at the edge. Loop: slow level flight, a hovering pause, then settling lengthwise on a reed stem, floating leaf or twig with wings closed along the body, and lifting off again after 5-20 seconds. Add a few linked pairs (blue male in front, duller female behind) flying low over the water and settling on floating plants. Sunny daytime, May to September; none in winter. Group sizes and heights are my estimates; the sources say only 'low' and 'well out over the water'.",
+  "facts": [
+   {
+    "text": "76 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/99901"
+   },
+   {
+    "text": "At Plitvice: the 2007-2008 larval survey of tufa barriers and streams recorded eight dragonfly species and this was not one of them; the lakes themselves were not sampled.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: The park's own fauna page says its dragonflies have not been systematically researched and no full inventory exists; eight endangered dragonfly species have been recorded so far.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "Species in general: body length 32 mm; found on most waters and usually the most abundant species on large lakes.",
+    "source": "https://british-dragonflies.org.uk/species/common-blue-damselfly/"
+   },
+   {
+    "text": "Species in general: 29-36 mm long with wings of 18-20 mm; adults emerge between May and August.",
+    "source": "https://en.wikipedia.org/wiki/Enallagma_cyathigerum"
+   },
+   {
+    "text": "Species in general: it flies low through reeds and often well out over the water, unlike the similar azure damselfly.",
+    "source": "https://en.wikipedia.org/wiki/Enallagma_cyathigerum"
+   },
+   {
+    "text": "Species in general: newly emerged males are drab pink or purple and turn blue after a few days; females occur in blue, brown and greenish forms.",
+    "source": "https://www.naturespot.org/species/common-blue-damselfly"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/99901",
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://british-dragonflies.org.uk/species/common-blue-damselfly/",
+   "https://en.wikipedia.org/wiki/Enallagma_cyathigerum",
+   "https://www.naturespot.org/species/common-blue-damselfly"
+  ],
+  "confidence_notes": "No Plitvice-specific source beyond the iNaturalist count. No wingspan, flight-height or time-of-day figures in the fetched pages. No sourced Croatian name. IUCN year not confirmed. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "large-skipper",
+  "common_name": "Large Skipper",
+  "scientific_name": "Ochlodes sylvanus",
+  "inat_taxon_id": 61781,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; adults seasonal (summer). Listed for Plitvice Lakes National Park in a literature-based list of 71 butterfly species (publications of 1895-2009) used for comparison by Koller Šarić et al. 2022. 65 research-grade iNaturalist records near the site. No park-specific abundance figure found.",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "air-low",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: anywhere wild grasses grow tall and uncut, often in sheltered or damp spots: woodland rides, clearings and edges, hedgerows, pastures and verges.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "2.8-3.5",
+   "weight": null,
+   "notes": "Wikipedia: 28-32 mm. Butterfly Conservation: 33-35 mm (male to female)."
+  },
+  "appearance": "Small orange-brown butterfly with a brown border and paler orange spots above, giving a faintly chequered look on both wing surfaces. The male has a thick dark line of scent scales across the middle of each forewing. The underside of the hindwing is greenish-yellow with a few faint paler spots. The antennae end in a small hook.",
+  "behaviour": [
+   "Males perch in a prominent sunny spot, usually on a large leaf where taller vegetation meets shorter, and wait there for passing females; females are less conspicuous. [source: https://butterfly-conservation.org/butterflies/large-skipper]",
+   "Both sexes feed at flowers, with bramble a favourite. [source: https://butterfly-conservation.org/butterflies/large-skipper; https://en.wikipedia.org/wiki/Large_skipper]",
+   "Active in sunny weather. [source: https://en.wikipedia.org/wiki/Large_skipper]",
+   "Caterpillars feed mainly on cock's-foot grass, sometimes on purple moor-grass and false brome. [source: https://butterfly-conservation.org/butterflies/large-skipper]"
+  ],
+  "seasonality": "Species in general: adults fly June to August; one brood a year in northern Europe and up to three in the south (Wikipedia). No Plitvice-specific dates found.",
+  "conservation_status": "No global IUCN category found in the fetched sources. Butterfly Conservation gives European status 'not threatened' and GB Red List (2022) Least Concern.",
+  "animation_notes": "INTERPRETATION. Place single males on broad leaves 0.3-1.2 m up at sunny trail edges where tall grass meets the path or a shrub line. Idle loop: perched alert on the leaf in the sun (take the wing posture from the pack photos). Every 10-20 seconds it darts out a metre or two at grass-top height and comes back to the same leaf or one nearby; now and then it moves to a bramble or thistle flower to feed. At a 3 cm wingspan it reads as a small orange blur in flight. Daytime in sun, June to August. The darting flight is not described in the fetched sources and is my assumption from the group's name.",
+  "facts": [
+   {
+    "text": "At Plitvice: the species appears in a literature-based list of 71 butterflies for Plitvice Lakes National Park (sources dated 1895-2009) that a 2022 Natura Croatica paper used for comparison; no localities or dates are given.",
+    "source": "https://hrcak.srce.hr/file/407270"
+   },
+   {
+    "text": "65 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/61781"
+   },
+   {
+    "text": "Species in general: wingspan 28-32 mm; adults fly June to August and favour bramble flowers.",
+    "source": "https://en.wikipedia.org/wiki/Large_skipper"
+   },
+   {
+    "text": "Species in general: Butterfly Conservation gives the wingspan as 33-35 mm and notes the male's thick black line through the centre of the forewing.",
+    "source": "https://butterfly-conservation.org/butterflies/large-skipper"
+   },
+   {
+    "text": "Species in general: males usually perch on a large leaf at the boundary between tall and short vegetation to await females.",
+    "source": "https://butterfly-conservation.org/butterflies/large-skipper"
+   },
+   {
+    "text": "Species in general: a faint chequered pattern and hooked antenna tips separate it from similar orange skippers.",
+    "source": "https://en.wikipedia.org/wiki/Large_skipper"
+   }
+  ],
+  "sources": [
+   "https://hrcak.srce.hr/file/407270",
+   "https://www.inaturalist.org/taxa/61781",
+   "https://en.wikipedia.org/wiki/Large_skipper",
+   "https://butterfly-conservation.org/butterflies/large-skipper"
+  ],
+  "confidence_notes": "Wingspan differs between sources (28-32 mm vs 33-35 mm). Flight style, perch height and time of day are not given in the fetched pages. Site presence rests on a literature list reported second-hand and on the iNaturalist count. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "nine-spotted-moth",
+  "common_name": "Nine-spotted Moth",
+  "scientific_name": "Amata phegea",
+  "inat_taxon_id": 57489,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 62 research-grade records near the site. The species is chiefly southern European, so it is native here; adults are seasonal in summer. The park says its moths have not been systematically researched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "air-low",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: drier, warm and sunny places: open ground with shrubs and trees, open forest and sunny slopes.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "3.5-4.0",
+   "weight": null,
+   "notes": "Males are smaller than females. Caterpillars grow to about 5 cm."
+  },
+  "appearance": "Blue-black to greenish-black wings with a metallic sheen and white spots, usually six on each forewing and two or three on each hindwing. The dark body has a yellow spot near the front of the abdomen and a conspicuous yellow ring further back. The antennae are black, thread-like and white-tipped.",
+  "behaviour": [
+   "A day-flying moth, on the wing on warm, sunny days. [source: https://en.wikipedia.org/wiki/Amata_phegea]",
+   "Warning-coloured: it closely resembles the distasteful burnet moth Zygaena ephialtes, a case of mimicry. [source: https://en.wikipedia.org/wiki/Amata_phegea]",
+   "Caterpillars (grey-black with dense dark brown hair and a reddish-brown head) eat many low plants such as plantains, docks, bedstraws, dandelions and grasses; they hatch in early August and spend the winter in a silken nest. [source: https://en.wikipedia.org/wiki/Amata_phegea]"
+  ],
+  "seasonality": "Species in general: adults fly from late May to August depending on location, in one generation a year; pupation is in May (Wikipedia). No Plitvice-specific dates found.",
+  "conservation_status": "No IUCN category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION. Place in sunny meadow edges and flowery trail verges, on flower heads and grass stems 0.2-1 m up; several can share one flower patch. Loop: sitting on a flower with the white-spotted wings and yellow belt visible (take the wing posture from the pack photos), then a slow, straight, rather laboured flight to the next flower a metre or two away. Daytime in sun, June and July. Flight style, perch height and numbers are not described in the fetched source and are my assumptions.",
+  "facts": [
+   {
+    "text": "62 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/57489"
+   },
+   {
+    "text": "At Plitvice: the park's butterfly page says night-flying moths have not been systematically researched; about 350 moth species are recorded and the true number is assumed to be much higher.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=61018"
+   },
+   {
+    "text": "Species in general: wingspan 35-40 mm, with males smaller than females.",
+    "source": "https://en.wikipedia.org/wiki/Amata_phegea"
+   },
+   {
+    "text": "Species in general: usually six white spots on each forewing and two or three on each hindwing, with a yellow spot on the second abdominal segment and a yellow ring on the sixth.",
+    "source": "https://en.wikipedia.org/wiki/Amata_phegea"
+   },
+   {
+    "text": "Species in general: it is diurnal, flies on warm sunny days from late May to August and has one generation a year.",
+    "source": "https://en.wikipedia.org/wiki/Amata_phegea"
+   },
+   {
+    "text": "Species in general: found chiefly in southern Europe, north to northern Germany and east to Anatolia and the Caucasus.",
+    "source": "https://en.wikipedia.org/wiki/Amata_phegea"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/57489",
+   "https://np-plitvicka-jezera.hr/en/?p=61018",
+   "https://en.wikipedia.org/wiki/Amata_phegea"
+  ],
+  "confidence_notes": "Single species source (Wikipedia). No information on flight style, nectar plants, perch height or numbers. No site-specific source beyond the iNaturalist count. No sourced Croatian name. No conservation assessment found. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "keeled-skimmer",
+  "common_name": "Keeled Skimmer",
+  "scientific_name": "Orthetrum coerulescens",
+  "inat_taxon_id": 107954,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; breeds in the park, adults seasonal. Larvae were found in the 2007-2008 survey only at the tufa barriers, mainly on silt with leaf litter. 52 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "Tufa barriers between the lakes: the 2007-2008 larval survey sampled the Labudovac, Kozjak-Milanovac and Novakovića Brod barriers (the fetched text does not say which of the three held this species)"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "air-low",
+   "grass-and-low-plants",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Species in general: pools, seepages and small streams, in Britain mainly on wet heath and bog; larvae develop in both running and standing water. At Plitvice: larvae lived mainly on silt with leaf litter at the tufa barriers.",
+  "elevation_or_depth_range": "At Plitvice the surveyed waters lie between 390 m and 720 m.",
+  "size": {
+   "length_cm": "4.0-4.4",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "40-44 mm in three sources (British Dragonfly Society, Wikipedia, The Wildlife Trusts). No wingspan found. Larva 17-23 mm."
+  },
+  "appearance": "Slim dragonfly with a ridge (keel) along the top of the abdomen. Mature male: powder-blue abdomen with no black tip and blue-grey eyes; pale stripes on the thorax that fade with age. Female and young male: yellowish-brown to ochre with a thin black line down the middle of the abdomen and brown eyes. Wings are clear with a yellow front edge and yellow-brown wing-spots, often tinged yellow in immatures.",
+  "behaviour": [
+   "Flight is skittish and looks weak, with frequent hovering and frequent landings, yet individuals can travel well away from water. [source: https://en.wikipedia.org/wiki/Keeled_skimmer; https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/dragonflies/keeled-skimmer]",
+   "Rests low down in vegetation close to the ground, with the wings pushed well forward. [source: https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/dragonflies/keeled-skimmer; https://british-dragonflies.org.uk/species/keeled-skimmer/]",
+   "Mating lasts 5 to 120 seconds, usually with the pair settled; afterwards the female lays in flight by touching the water surface with the tip of her abdomen while the male follows her. [source: https://en.wikipedia.org/wiki/Keeled_skimmer]",
+   "Larvae take about two years to develop. [source: https://en.wikipedia.org/wiki/Keeled_skimmer]"
+  ],
+  "seasonality": "Species in general: June to September in the UK (Wikipedia, The Wildlife Trusts). No Plitvice-specific adult dates found.",
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there).",
+  "animation_notes": "INTERPRETATION. Place single blue males on low perches at the quieter, silty edges of the tufa barriers and small side channels: a stone, bare twig, sedge or boardwalk edge 5-50 cm above ground or water, wings swept forward and down. Loop: perched; darts out low (under 1 m) in a short, jerky flight with a brief hover, then lands again within a few seconds, often on the same perch. Occasionally show a yellow-brown female flying low over shallow water, tapping the surface with her tail tip while a blue male hovers just behind. Sunny daytime, June to September. Heights and timings are my estimates.",
+  "facts": [
+   {
+    "text": "At Plitvice: larvae were found only at the tufa barriers in the 2007-2008 survey, mainly on silt with leaf litter.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: The park's own fauna page says its dragonflies have not been systematically researched and no full inventory exists; eight endangered dragonfly species have been recorded so far.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "52 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/107954"
+   },
+   {
+    "text": "Species in general: adult length 40-44 mm, larva 17-23 mm; at rest the wings are often held forward.",
+    "source": "https://british-dragonflies.org.uk/species/keeled-skimmer/"
+   },
+   {
+    "text": "Species in general: males develop a blue powdery bloom on the abdomen with age and, unlike the black-tailed skimmer, have no black tip.",
+    "source": "https://en.wikipedia.org/wiki/Keeled_skimmer"
+   },
+   {
+    "text": "Species in general: flight is skittish with frequent hovering and landing, and the flight season in the UK is June to September.",
+    "source": "https://en.wikipedia.org/wiki/Keeled_skimmer"
+   },
+   {
+    "text": "Species in general: it rests low to the ground with wings held well forward and can be found far from water.",
+    "source": "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/dragonflies/keeled-skimmer"
+   }
+  ],
+  "sources": [
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://www.inaturalist.org/taxa/107954",
+   "https://british-dragonflies.org.uk/species/keeled-skimmer/",
+   "https://en.wikipedia.org/wiki/Keeled_skimmer",
+   "https://www.wildlifetrusts.org/wildlife-explorer/invertebrates/dragonflies/keeled-skimmer"
+  ],
+  "confidence_notes": "Flight season is from UK sources; Plitvice dates not found. No wingspan or numeric perch height. Site evidence is 2007-2008 larval sampling plus the iNaturalist count. No sourced Croatian name. IUCN year not confirmed. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "scarce-chaser",
+  "common_name": "Scarce Chaser",
+  "scientific_name": "Libellula fulva",
+  "inat_taxon_id": 131846,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 51 research-grade records near the site. Not found as larvae in the 2007-2008 survey of the park's barriers and streams (the lakes were not sampled). Native; adults seasonal.",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "air-low",
+   "shrubs-and-understorey",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Species in general: slow-flowing, meandering rivers, large ditches and occasionally mature gravel pits and ponds with good water quality, plenty of submerged, floating and emergent plants, and shrubs or trees nearby for shelter.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "4.0-4.9",
+   "height_cm": null,
+   "wingspan_cm": 7.4,
+   "weight": null,
+   "notes": "British Dragonfly Society and NatureSpot: 40-49 mm long. Wikipedia: about 45 mm long with an average wingspan of 74 mm."
+  },
+  "appearance": "Mature male: pale powder-blue abdomen with a black tip, and blue eyes. Female and immature male: bright orange with a row of black triangular marks along the top of the abdomen, and brown eyes. Both have dark patches at the wing bases; dark smudges at the wingtips are frequent, especially in young females.",
+  "behaviour": [
+   "Adults emerge together in a short, synchronised burst towards the end of May. [source: https://british-dragonflies.org.uk/species/scarce-chaser/; https://www.naturespot.org/species/scarce-chaser]",
+   "Females lay their eggs over slow-flowing open water, and adults need shrubs or trees nearby for shelter. [source: https://british-dragonflies.org.uk/species/scarce-chaser/]",
+   "Larvae live in the mud of the bed, usually for two years. [source: https://en.wikipedia.org/wiki/Scarce_chaser]"
+  ],
+  "seasonality": "Species in general: May to August (Wikipedia); in central England from the end of May to early August (NatureSpot). No Plitvice-specific dates found.",
+  "conservation_status": "No IUCN category found in the fetched sources. Wikipedia notes it is treated as a species of special concern in Great Britain.",
+  "animation_notes": "INTERPRETATION. A stocky, medium-sized dragonfly for reedy, sheltered lake bays and slow channels backed by bushes. Place 1-2 blue males on the tips of reeds, sedges or dead stems 0.5-1.5 m above the water's edge, and an orange female or immature on bankside shrubs. Loop: the male sits with wings held out flat, makes a short, fast sortie low over the water and returns to the same stem. Sunny daytime, late May to July. Perching and flight style are not described in the fetched sources, so this follows the pack photos and general chaser behaviour and should be treated as provisional.",
+  "facts": [
+   {
+    "text": "51 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/131846"
+   },
+   {
+    "text": "At Plitvice: the 2007-2008 larval survey of tufa barriers and streams did not record this species; the lakes themselves were not sampled.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "Species in general: adult length 40-49 mm; both sexes have dark wing bases and often dark wingtips.",
+    "source": "https://british-dragonflies.org.uk/species/scarce-chaser/"
+   },
+   {
+    "text": "Species in general: about 45 mm long with an average wingspan of 74 mm; adults fly May to August.",
+    "source": "https://en.wikipedia.org/wiki/Scarce_chaser"
+   },
+   {
+    "text": "Species in general: immature males are orange like females and turn blue as they mature.",
+    "source": "https://www.naturespot.org/species/scarce-chaser"
+   },
+   {
+    "text": "Species in general: mature males lack the paired yellow side spots shown by the similar broad-bodied chaser and black-tailed skimmer.",
+    "source": "https://www.naturespot.org/species/scarce-chaser"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/131846",
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://british-dragonflies.org.uk/species/scarce-chaser/",
+   "https://en.wikipedia.org/wiki/Scarce_chaser",
+   "https://www.naturespot.org/species/scarce-chaser"
+  ],
+  "confidence_notes": "No Plitvice-specific source beyond the iNaturalist count. Perching, flight style and territorial behaviour were not described in the fetched pages. No conservation category found. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "small-pincertail",
+  "common_name": "Small Pincertail",
+  "scientific_name": "Onychogomphus forcipatus",
+  "inat_taxon_id": 132663,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; breeds in the park, adults seasonal. It was the most widespread and abundant dragonfly in the 2007-2008 larval survey of the park's waters: most numerous at the tufa barriers, also present in the Plitvica Stream and Korana River, and absent from the upper streams. 50 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "Tufa barriers (the 2007-2008 survey sampled Labudovac, Kozjak-Milanovac and Novakovića Brod)",
+   "Plitvica Stream",
+   "Korana River below the lakes"
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Species in general: clean, faster-flowing, mostly unshaded rivers and streams with gravel, sand or rocks, occasionally large lakes. At Plitvice: larvae were densest on cobbles at the tufa barriers.",
+  "elevation_or_depth_range": "At Plitvice the surveyed waters lie between 390 m (Korana River) and 720 m.",
+  "size": {
+   "length_cm": "4.6-5.0",
+   "height_cm": null,
+   "wingspan_cm": "5.0-7.5",
+   "weight": null,
+   "notes": "Two hobbyist sites give total length 46-50 mm (one adds hindwing 25-31 mm, the other wingspan 50-60 mm). Wikipedia gives length up to 6 cm and wingspan 5.5-7.5 cm."
+  },
+  "appearance": "Medium-sized black-and-yellow dragonfly with widely separated grey-green eyes (bluer in the Mediterranean, greener further north). The male's abdomen ends in three large hooked appendages like pincers, which he holds raised when perched.",
+  "behaviour": [
+   "Males perch on rocks and boulders in or beside the stream with the pincers raised. [source: https://www.birdimages.net/odonata/gomphidae/small-pincertail; https://wildsideholidays.co.uk/small-pincertail-onychogomphus-forcipatus/]",
+   "Perched males defend small, temporary territories spaced about 2.5 to 3 metres apart. [source: https://wildsideholidays.co.uk/small-pincertail-onychogomphus-forcipatus/]",
+   "The female drops about 500 eggs into the water; the larvae burrow into the bed and the whole life cycle takes 3 to 5 years. [source: https://en.wikipedia.org/wiki/Onychogomphus_forcipatus]"
+  ],
+  "seasonality": "Species in general: June to September, with emergence from April in southern Europe (Wikipedia); May to September according to a photography site. No Plitvice-specific adult dates found.",
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there).",
+  "animation_notes": "INTERPRETATION. The dragonfly to put on rocks. Place males singly on sunlit tufa blocks, boulders, gravel and flat stones in or beside flowing water (warm boardwalk planks would also suit), each about 3 m from the next, body low and horizontal, tail tip with its pincers cocked upward. Loop: sits still for long spells; now and then flies a short, fast, low dash 10-50 cm above the water after a passing insect or rival and drops back onto the same stone. Sunny daytime, June to August. Flight style and heights are my assumptions; the sources describe only the perching.",
+  "facts": [
+   {
+    "text": "At Plitvice: this was the most widespread and abundant of the eight dragonfly species found as larvae in 2007-2008, most abundant at the tufa barriers and with the highest numbers on cobbles.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: it was one of only two dragonfly species found in the lower running waters, the Plitvica Stream and the Korana River, and it was absent from the upper streams.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: The park's own fauna page says its dragonflies have not been systematically researched and no full inventory exists; eight endangered dragonfly species have been recorded so far.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "50 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/132663"
+   },
+   {
+    "text": "Species in general: up to 6 cm long with a wingspan of 5.5-7.5 cm; the male has three large hooked appendages at the tip of the abdomen.",
+    "source": "https://en.wikipedia.org/wiki/Onychogomphus_forcipatus"
+   },
+   {
+    "text": "Species in general: lives on clean, faster-flowing rivers with gravel or sandy banks and occasionally at large lakes; flies June to September.",
+    "source": "https://en.wikipedia.org/wiki/Onychogomphus_forcipatus"
+   },
+   {
+    "text": "Species in general (photography site): 46-50 mm long, wingspan 50-60 mm, flying May to September on largely unshaded, usually rocky rivers and streams.",
+    "source": "https://www.birdimages.net/odonata/gomphidae/small-pincertail"
+   },
+   {
+    "text": "Species in general (travel site): males perch on rocks and boulders and hold territories about 2.5-3 m apart.",
+    "source": "https://wildsideholidays.co.uk/small-pincertail-onychogomphus-forcipatus/"
+   }
+  ],
+  "sources": [
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://www.inaturalist.org/taxa/132663",
+   "https://en.wikipedia.org/wiki/Onychogomphus_forcipatus",
+   "https://www.birdimages.net/odonata/gomphidae/small-pincertail",
+   "https://wildsideholidays.co.uk/small-pincertail-onychogomphus-forcipatus/"
+  ],
+  "confidence_notes": "Size figures conflict (46-50 mm on two hobbyist sites vs 'up to 6 cm' on Wikipedia). The perching and territory details come from a wildlife-travel website and a personal photography site, not from authoritative sources. Wikipedia also uses the name green-eyed hooktail. No Plitvice adult flight dates and no sourced Croatian name. IUCN year not confirmed. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "banded-demoiselle",
+  "common_name": "Banded Demoiselle",
+  "scientific_name": "Calopteryx splendens",
+  "inat_taxon_id": 51824,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 45 research-grade records near the site. Not found as larvae in the 2007-2008 survey of the park's barriers and streams. Native; adults seasonal.",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "air-low",
+   "grass-and-low-plants",
+   "open-water"
+  ],
+  "habitat": "Species in general: slow-flowing lowland streams, rivers and canals in open country, especially with muddy beds and lush bankside plants.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "4.5-4.8",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "British Dragonfly Society: 45 mm. Wikipedia: total length up to 48 mm, hindwing up to 36 mm. No wingspan found."
+  },
+  "appearance": "Male: metallic blue to blue-green body and clear wings, each crossed by a broad dark blue-black band on the outer half; young males have a brown band. Female: metallic green to bronze-green body and translucent pale green wings with a small white false wing-spot near the tip.",
+  "behaviour": [
+   "Flies with a fluttering, butterfly-like wingbeat. [source: https://british-dragonflies.org.uk/species/banded-demoiselle/]",
+   "Males are usually territorial, but large numbers sometimes gather on lush bankside plants and on floating objects. [source: https://en.wikipedia.org/wiki/Banded_demoiselle]",
+   "In courtship the male opens his wings and performs an aerial dance. [source: https://en.wikipedia.org/wiki/Banded_demoiselle]",
+   "Females lay into emergent or floating plants at up to 10 eggs a minute for 45 minutes, sometimes going under water to do so. [source: https://en.wikipedia.org/wiki/Banded_demoiselle]",
+   "Larvae usually take two years to develop, tolerate muddy water and spend the winter buried in mud. [source: https://en.wikipedia.org/wiki/Banded_demoiselle]"
+  ],
+  "seasonality": null,
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there).",
+  "animation_notes": "INTERPRETATION. Use more sparingly than the Beautiful Demoiselle: fewer local records, and it prefers slower, open, muddy water, so put it on calm, sunlit, reedy stretches and not at the cascades. Males perch on reed and sedge leaves or floating debris 0.1-1 m over the water, sometimes several to a clump. Loop: perched with wings closed; flutters out low over the water with a flickering effect from the dark band on otherwise clear wings, hovers briefly in front of a female with wings spread, then returns to the perch. Sunny daytime in summer; the exact months were not found in the fetched sources, so follow the Beautiful Demoiselle's season as a working assumption.",
+  "facts": [
+   {
+    "text": "45 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/51824"
+   },
+   {
+    "text": "At Plitvice: the 2007-2008 larval survey of tufa barriers and streams did not record this species.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "Species in general: body length 45 mm; found mainly on slow-flowing lowland streams and rivers, particularly those with muddy bottoms.",
+    "source": "https://british-dragonflies.org.uk/species/banded-demoiselle/"
+   },
+   {
+    "text": "Species in general: total length up to 48 mm and hindwing up to 36 mm.",
+    "source": "https://en.wikipedia.org/wiki/Banded_demoiselle"
+   },
+   {
+    "text": "Species in general: the male has a broad dark blue-black band across the outer part of each wing, the female pale green translucent wings.",
+    "source": "https://en.wikipedia.org/wiki/Banded_demoiselle"
+   },
+   {
+    "text": "Species in general: females can lay up to 10 eggs a minute for 45 minutes and the eggs hatch after 14 days.",
+    "source": "https://en.wikipedia.org/wiki/Banded_demoiselle"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/51824",
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://british-dragonflies.org.uk/species/banded-demoiselle/",
+   "https://en.wikipedia.org/wiki/Banded_demoiselle"
+  ],
+  "confidence_notes": "GAP: no flight-period months were given in the two fetched pages, so seasonality is null. No Plitvice-specific source beyond the iNaturalist count. No wingspan or perch heights. No sourced Croatian name. IUCN year not confirmed. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "blue-featherleg",
+  "common_name": "Blue Featherleg",
+  "scientific_name": "Platycnemis pennipes",
+  "inat_taxon_id": 109650,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; breeds in the park, adults seasonal. Larvae were found in the 2007-2008 survey at the tufa barriers (where more abundant) and in the lower running waters (Plitvica Stream and Korana River), with the highest numbers on cobbles and in slower current. 44 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "Tufa barriers (the 2007-2008 survey sampled Labudovac, Kozjak-Milanovac and Novakovića Brod)",
+   "Plitvica Stream",
+   "Korana River below the lakes"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "air-low",
+   "grass-and-low-plants",
+   "open-water"
+  ],
+  "habitat": "Species in general: unshaded, slow-flowing stretches of rivers and streams with plenty of floating plants, sometimes canals or ponds; rarely lakes. At Plitvice: larvae at the tufa barriers and in the lower streams, in slower water.",
+  "elevation_or_depth_range": "At Plitvice the surveyed waters lie between 390 m (Korana River) and 720 m.",
+  "size": {
+   "length_cm": "3.2-3.6",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Wikipedia: about 32 mm. British Dragonfly Society: 36 mm. No wingspan found."
+  },
+  "appearance": "Pale, delicate damselfly with conspicuously broad, white-edged legs. Male: pale blue abdomen with fine paired black marks and a greenish thorax. Female: cream to very pale yellow-green with black marks. Immatures are cream with a brown-orange tinge. The thorax has broad pale double stripes and the wing-spots are pale brown. Also called the White-legged Damselfly.",
+  "behaviour": [
+   "Males are strongly territorial and use their enlarged white legs in display to other individuals. [source: https://en.wikipedia.org/wiki/Platycnemis_pennipes]",
+   "Pairs lay eggs while still linked together, into emergent stems and especially the undersides of floating leaves. [source: https://en.wikipedia.org/wiki/Platycnemis_pennipes]",
+   "Newly emerged adults gather in tall vegetation, and some immatures wander up to five kilometres from the breeding water. [source: https://en.wikipedia.org/wiki/Platycnemis_pennipes]",
+   "Larvae live among debris on the bottom and emerge after two years. [source: https://en.wikipedia.org/wiki/Platycnemis_pennipes]"
+  ],
+  "seasonality": null,
+  "conservation_status": "IUCN category not stated in the fetched sources (Wikipedia cites IUCN assessments of 2009 and 2020 without giving the category).",
+  "animation_notes": "INTERPRETATION. A pale blue-and-cream damselfly for slower, sunlit water below the barriers and along the lower streams, and for tall waterside grasses and sedges. Place loose groups of 3-10 perched on grass and sedge stems 0.2-1 m up, with a few over the water. Loop: perched with wings closed; a male flies out slowly a few centimetres above the water with the white legs dangling and spread, then settles again. Add linked pairs standing on a floating leaf, the female curling her abdomen under the leaf edge to lay. Sunny daytime in summer; the exact months were not found in the fetched sources. Group sizes, heights and the dangling-leg flight are my assumptions built on the sourced leg display.",
+  "facts": [
+   {
+    "text": "At Plitvice: larvae were found at the tufa barriers, where they were more abundant, and in the lower running waters; numbers were highest on cobbles and fell as water velocity rose.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: it was one of only two dragonfly species found in the Plitvica Stream and the Korana River.",
+    "source": "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html"
+   },
+   {
+    "text": "At Plitvice: The park's own fauna page says its dragonflies have not been systematically researched and no full inventory exists; eight endangered dragonfly species have been recorded so far.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "44 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/109650"
+   },
+   {
+    "text": "Species in general: body length 36 mm; males pale blue with black markings, females cream with black markings and a green-yellow tinge, both with obvious broad pale legs.",
+    "source": "https://british-dragonflies.org.uk/species/white-legged-damselfly/"
+   },
+   {
+    "text": "Species in general: about 32 mm long; mature adults have expanded white edges to the tibiae.",
+    "source": "https://en.wikipedia.org/wiki/Platycnemis_pennipes"
+   },
+   {
+    "text": "Species in general: eggs are laid in tandem into emergent stems and the undersides of floating leaves, and larvae emerge after two years.",
+    "source": "https://en.wikipedia.org/wiki/Platycnemis_pennipes"
+   }
+  ],
+  "sources": [
+   "https://www.limnology-journal.org/articles/limn/full_html/2017/01/limn170018/limn170018.html",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://www.inaturalist.org/taxa/109650",
+   "https://british-dragonflies.org.uk/species/white-legged-damselfly/",
+   "https://en.wikipedia.org/wiki/Platycnemis_pennipes"
+  ],
+  "confidence_notes": "GAP: no flight-period months were given in the two fetched pages, so seasonality is null. Length differs slightly between sources (32 mm vs 36 mm). No IUCN category confirmed. No wingspan or perch heights. iNaturalist's common name is Blue Featherleg; British sources call it White-legged Damselfly. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "jersey-tiger",
+  "common_name": "Jersey Tiger",
+  "scientific_name": "Euplagia quadripunctaria",
+  "inat_taxon_id": 118936,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native; named on the park's fauna page as one of its Natura 2000 species (the park's butterfly page calls it the Spanish Flag). 39 research-grade iNaturalist records near the site. Adults seasonal in summer. No abundance figure found.",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "air-low",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general (UK account): hedgerows, rough and disturbed ground, gardens and similar sheltered, flowery places; adults tend to stay close to hemp-agrimony. At Plitvice: no habitat details found beyond the park's general statement that its butterflies and moths live in the meadows and forests.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "5.2-6.5",
+   "weight": null,
+   "notes": "52-65 mm in both Wikipedia and Butterfly Conservation."
+  },
+  "appearance": "Hindwings are bright red over most of the range (orange and yellow forms occur in north-west Europe). The fetched pages did not describe the forewing in words; Butterfly Conservation's colour tags for the species include black, white and stripes. Use the pack photos for the forewing pattern.",
+  "behaviour": [
+   "Flies by day in warm weather and visits flowers such as buddleia; it also flies at night and comes to light. [source: https://butterfly-conservation.org/moths/jersey-tiger]",
+   "Adults tend to stay close to hemp-agrimony. [source: https://en.wikipedia.org/wiki/Jersey_tiger]",
+   "In summer some individuals move north from their breeding areas; on Rhodes a local subspecies gathers in large groups in one valley to shelter from the summer heat. [source: https://en.wikipedia.org/wiki/Jersey_tiger]",
+   "Caterpillars feed from September to May on many low plants including nettle, bramble, dead-nettle, plantain and hemp-agrimony, and spend the winter while still small. [source: https://en.wikipedia.org/wiki/Jersey_tiger; https://butterfly-conservation.org/moths/jersey-tiger]"
+  ],
+  "seasonality": "Species in general: adults fly July to September depending on location (Wikipedia); caterpillars from September to the following May. No Plitvice-specific dates found.",
+  "conservation_status": "No IUCN category found in the fetched sources. Listed in Annex II of the EU Habitats Directive as a priority species; the park treats it as a Natura 2000 species.",
+  "animation_notes": "INTERPRETATION. Place 1-3 on tall flower heads (hemp-agrimony where the scene has it) along damp, half-shaded trail edges and stream banks, 0.5-1.5 m above ground. Loop: feeding at rest with the forewings covering the hindwings (take pattern and posture from the pack photos); on take-off the red hindwings flash, it flies a few metres and settles on another flower head or a shaded leaf. Daytime in warm weather, late July and August; it could also appear at a lit building after dark. Heights, numbers and the flight description are my assumptions.",
+  "facts": [
+   {
+    "text": "At Plitvice: the park's fauna page names the Jersey tiger among the Natura species of the park's 321 recorded butterflies and moths.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "At Plitvice: the park's butterfly page lists it, under the name Spanish Flag, as a Natura 2000 species.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=61018"
+   },
+   {
+    "text": "39 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/118936"
+   },
+   {
+    "text": "Species in general: wingspan 52-65 mm; adults fly July to September and are active by day.",
+    "source": "https://en.wikipedia.org/wiki/Jersey_tiger"
+   },
+   {
+    "text": "Species in general: adults fly on warm days and visit flowers such as buddleia, and also fly at night and come to light.",
+    "source": "https://butterfly-conservation.org/moths/jersey-tiger"
+   },
+   {
+    "text": "Species in general: it is listed in Annex II of the EU Habitats Directive as a priority species.",
+    "source": "https://en.wikipedia.org/wiki/Jersey_tiger"
+   },
+   {
+    "text": "Species in general: hindwings are bright red in most of the range, with red, orange and yellow forms in the north-west.",
+    "source": "https://en.wikipedia.org/wiki/Jersey_tiger"
+   }
+  ],
+  "sources": [
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/?p=61018",
+   "https://www.inaturalist.org/taxa/118936",
+   "https://en.wikipedia.org/wiki/Jersey_tiger",
+   "https://butterfly-conservation.org/moths/jersey-tiger"
+  ],
+  "confidence_notes": "GAP: forewing pattern not described in the fetched text; rely on photos. Habitat description is from a UK account and may not fit Plitvice. No flight-style or height details. No IUCN category found. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "european-stag-beetle",
+  "common_name": "European Stag Beetle",
+  "scientific_name": "Lucanus cervus",
+  "inat_taxon_id": 61749,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count: 34 research-grade records near the site. The park's fauna page does not name it, though it lists other deadwood beetles and describes the park's old-growth forests as ideal habitat for them. Native resident; adults seen only in summer.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "air-low",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: broadleaved woodland with old trees and dead wood, especially oak but also beech, lime, willow, ash and others; the larvae live in rotting wood below ground.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "3-7.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Males up to 7.5 cm, females 3-5 cm (Wikipedia and Woodland Trust agree; neither says clearly whether the male figure includes the jaws). Larvae grow to 11 cm. No weight found."
+  },
+  "appearance": "Shiny black head and thorax with chestnut-brown to reddish wing cases. The male has huge reddish antler-like jaws; the female is smaller with small jaws.",
+  "behaviour": [
+   "Most active in the evening: males fly at dusk on warm summer evenings with a slow, lumbering flight and a loud, low buzz, holding the body upright; males fly far more readily than females. [source: https://en.wikipedia.org/wiki/Lucanus_cervus; https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/]",
+   "Rival males wrestle with their jaws, each trying to throw the other off a log or branch. [source: https://en.wikipedia.org/wiki/Lucanus_cervus]",
+   "Adults take only liquids: tree sap, nectar and juice from fallen fruit. [source: https://en.wikipedia.org/wiki/Lucanus_cervus]",
+   "Females are often seen walking on the ground in wooded places looking for somewhere to lay; the eggs go into decaying wood in the soil. [source: https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/; https://en.wikipedia.org/wiki/Lucanus_cervus]",
+   "Larvae feed in rotting wood underground for three to seven years; adults live only a few weeks. [source: https://en.wikipedia.org/wiki/Lucanus_cervus; https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/]"
+  ],
+  "seasonality": "Species in general: adults from late May to early August (Wikipedia); in the UK they emerge in May and most have died by the end of August (Woodland Trust). No Plitvice-specific dates found.",
+  "conservation_status": "IUCN Near Threatened in Europe (European regional assessment of 2010, as cited by Wikipedia). Listed in Annex II of the EU Habitats Directive and Appendix III of the Bern Convention.",
+  "animation_notes": "INTERPRETATION. An evening animal. At dusk in June and July show a single male flying slowly 2-6 m up along the forest edge or across a trail, body tilted almost upright, jaws raised, with a deep drone. By day or at dusk place a male on an old trunk or fallen log 0.5-2 m up, still or walking slowly; a rare set piece is two males locking jaws on a log until one is tipped off. Females walk slowly across the path or leaf litter. One or two individuals at most. Flight height is my estimate.",
+  "facts": [
+   {
+    "text": "34 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/61749"
+   },
+   {
+    "text": "At Plitvice: the park's fauna page does not mention the stag beetle but says six Natura 2000 deadwood beetle species occur in the park and that its preserved old-growth forests are ideal habitat for such beetles.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "Species in general: males reach 7.5 cm and females 3-5 cm; adults appear from late May to early August.",
+    "source": "https://en.wikipedia.org/wiki/Lucanus_cervus"
+   },
+   {
+    "text": "Species in general: the flight is slow and lumbering, usually at dusk, with a low-pitched buzz.",
+    "source": "https://en.wikipedia.org/wiki/Lucanus_cervus"
+   },
+   {
+    "text": "Species in general: males fly on warm summer evenings in an upright posture with the wings held out behind them.",
+    "source": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/"
+   },
+   {
+    "text": "Species in general: larvae grow up to 110 mm and take three to seven years to develop in decaying wood.",
+    "source": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/"
+   },
+   {
+    "text": "Species in general: Wikipedia states the range is declining in the north and centre and increasing only in Croatia and Slovakia.",
+    "source": "https://en.wikipedia.org/wiki/Lucanus_cervus"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/61749",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://en.wikipedia.org/wiki/Lucanus_cervus",
+   "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/beetles/stag-beetle/"
+  ],
+  "confidence_notes": "No Plitvice-specific source beyond the iNaturalist count; the park has a separate page on saproxylic beetles that was not read because the fetch limit was reached (https://np-plitvicka-jezera.hr/en/saproxylic-beetles-of-plitvice-lakes-national-park/). Unclear whether the 7.5 cm male length includes the jaws. Animal Diversity Web page failed to load. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "hungarian-pachyiulus",
+  "common_name": "Hungarian Pachyiulus",
+  "scientific_name": "Pachyiulus hungaricus",
+  "inat_taxon_id": 460843,
+  "group": "other invertebrate (millipede)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 36 research-grade records near the site. Native: the species is mainly Balkan and the former Yugoslav countries other than Slovenia are within its listed range.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "boardwalk-and-trail-edge",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: lives in leaf litter and humus, sometimes sheltering under stones or tree roots.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "10-15",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "About 10-15 cm long according to a 2016 study, which calls it one of the largest and most robust European millipedes. No width or weight found."
+  },
+  "appearance": "A very large, robust millipede with red ring-like stripes on most body rings, which the study authors interpret as warning colouration.",
+  "behaviour": [
+   "Lives in leaf litter and humus and sometimes shelters under stones or tree roots. [source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186]",
+   "When threatened it twists into a spiral that protects the head and the tail end. [source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186]",
+   "If that fails it discharges an irritant secretion, about 90% quinones, from paired glands on most body rings, and can squirt it a few centimetres. [source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186]"
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION. Ground level only. Place one, rarely two, crossing a damp trail edge, mossy log or leaf litter in the forest. Loop: glides forward slowly and smoothly in a straight or gently curving line, the many legs moving in waves along the body, antennae tapping ahead; if the viewer comes close it stops and winds into a tight coil with the head in the middle. At 10-15 cm it is conspicuous at walking distance. Times of activity were not found in the fetched sources; showing it in damp weather, morning and evening, is my assumption.",
+  "facts": [
+   {
+    "text": "36 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/460843"
+   },
+   {
+    "text": "Species in general: about 10-15 cm long, one of the largest and most robust European millipedes, found mainly on the Balkan Peninsula.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186"
+   },
+   {
+    "text": "Species in general: red ring-like stripes on most body rings act as warning colours.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186"
+   },
+   {
+    "text": "Species in general: its defences are warning colours, coiling into a spiral, and a chemical secretion that it can spray a few centimetres.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186"
+   },
+   {
+    "text": "Species in general: the secretion is 87-95% quinones and in laboratory tests inhibited several bacteria and fungi.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186"
+   },
+   {
+    "text": "Species in general: recorded from Albania, Bulgaria, Greece, Romania and all states of former Yugoslavia except Slovenia.",
+    "source": "https://en.wikipedia.org/wiki/Pachyiulus_hungaricus"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/460843",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5132186",
+   "https://en.wikipedia.org/wiki/Pachyiulus_hungaricus"
+  ],
+  "confidence_notes": "The schema's group list has no category for millipedes, so a descriptive group label is used. Appearance and behaviour come from the introduction of one chemistry paper (specimens from Mt Avala, Serbia, May 2013). No information on activity times, seasonality, diet or site status. No sourced Croatian name. No conservation assessment found. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "roman-snail",
+  "common_name": "Roman Snail",
+  "scientific_name": "Helix pomatia",
+  "inat_taxon_id": 61523,
+  "group": "other invertebrate (land snail)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 34 research-grade records near the site. Resident; inactive and sealed in its shell through winter.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: forests, shrubland and places shaped by people in Central Europe; favours chalk and limestone country and humid, mild conditions out of direct sun.",
+  "elevation_or_depth_range": "Species in general: up to 2,100 m in the Alps, usually below 2,000 m (Wikipedia); Animal Diversity Web gives 1,830 m.",
+  "size": {
+   "length_cm": "3.0-5.0",
+   "height_cm": "3.0-4.5",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shell width 30-50 mm and shell height 30-45 mm (Wikipedia); Animal Diversity Web gives 3.8-5.0 cm for a mature shell. length_cm here is the shell width; the crawling body extends further but no figure was found. No adult weight found."
+  },
+  "appearance": "Large, rounded snail with a creamy-white to light brown shell of five to six whorls, often with faint brown bands.",
+  "behaviour": [
+   "Mostly active at night, feeding mainly between sunset and midnight, and avoids direct sun. [source: https://animaldiversity.org/accounts/Helix_pomatia/]",
+   "Leaves a slime trail and can follow it back to its resting place, returning to the same food the next day. [source: https://animaldiversity.org/accounts/Helix_pomatia/]",
+   "On dry surfaces it moves with only parts of the foot touching the ground, which saves water. [source: https://animaldiversity.org/accounts/Helix_pomatia/]",
+   "For winter it digs a hole, lies mouth-up, withdraws and seals the shell opening with a chalky lid; it can also seal itself in during summer drought. [source: https://animaldiversity.org/accounts/Helix_pomatia/; https://en.wikipedia.org/wiki/Helix_pomatia]",
+   "Eats leaves, flowers, fruit and sap, and needs a calcium-rich food source for its shell. [source: https://animaldiversity.org/accounts/Helix_pomatia/]",
+   "In Central Europe mating begins at the end of May and eggs are laid in June and July, 40-65 to a clutch. [source: https://en.wikipedia.org/wiki/Helix_pomatia]"
+  ],
+  "seasonality": "Species in general: mating from the end of May and egg-laying in June and July in Central Europe; young hatch after three to four weeks; hibernates in winter (months not given in the fetched sources). No Plitvice-specific dates found.",
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there). Listed in Annex V of the EU Habitats Directive.",
+  "animation_notes": "INTERPRETATION. Place singly at trail edges, on mossy limestone, low plants and the bases of walls and boardwalk posts, from ground level to about 0.5 m. Loop: a very slow glide with the shell rocking slightly and the tentacles extending and retracting; pauses to graze a leaf. Show it at dusk, at night, early morning or in wet weather; in dry sunny daytime scenes show only a withdrawn shell stuck in the shade. None active in winter. One to three in a scene. Climbing height and wet-weather activity are my assumptions.",
+  "facts": [
+   {
+    "text": "34 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/61523"
+   },
+   {
+    "text": "Species in general: shell 30-50 mm wide and 30-45 mm high, creamy white to light brown, often with faint brown bands.",
+    "source": "https://en.wikipedia.org/wiki/Helix_pomatia"
+   },
+   {
+    "text": "Species in general: mostly nocturnal, feeding mainly between sunset and midnight.",
+    "source": "https://animaldiversity.org/accounts/Helix_pomatia/"
+   },
+   {
+    "text": "Species in general: hibernates in a dug hole with the shell opening sealed by a hardened lid.",
+    "source": "https://animaldiversity.org/accounts/Helix_pomatia/"
+   },
+   {
+    "text": "Species in general: eggs are laid in June and July in clutches of 40-65 and hatch after three to four weeks.",
+    "source": "https://en.wikipedia.org/wiki/Helix_pomatia"
+   },
+   {
+    "text": "Species in general: Wikipedia says it can live up to 20 years, exceptionally 35; Animal Diversity Web gives about 5 years as typical in the wild.",
+    "source": "https://en.wikipedia.org/wiki/Helix_pomatia"
+   },
+   {
+    "text": "Species in general: listed in Annex V of the EU Habitats Directive and Least Concern on the IUCN Red List.",
+    "source": "https://en.wikipedia.org/wiki/Helix_pomatia"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/61523",
+   "https://en.wikipedia.org/wiki/Helix_pomatia",
+   "https://animaldiversity.org/accounts/Helix_pomatia/"
+  ],
+  "confidence_notes": "The schema's group list has no category for land snails, so a descriptive group label is used. No Plitvice-specific source beyond the iNaturalist count; native status at the site is not confirmed by a fetched source (the Wikipedia range description, as read, did not name Croatia). Lifespan and clutch-size figures differ between Wikipedia and Animal Diversity Web. No crawling speed or body length found. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "european-crayfish",
+  "common_name": "European Crayfish",
+  "scientific_name": "Astacus astacus",
+  "inat_taxon_id": 84862,
+  "group": "other invertebrate (freshwater crayfish)",
+  "local_names": [],
+  "status_at_site": "Native resident, strictly protected. The park's website describes it and the stone crayfish as endangered but common in the park's waters; a 2002-2005 survey found the noble crayfish at 17 localities, mainly in flowing water near the travertine (tufa) dams, and the park monitors crayfish every year for plague and invasive species. 33 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "Flowing-water habitats near the travertine (tufa) dams: 17 localities in a 2002-2005 survey, not individually named in the fetched abstract"
+  ],
+  "habitat_zones": [
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Species in general: clean, unpolluted streams, rivers and lakes with plenty of shelter; prefers soft bottoms with some sand and avoids muddy water. At Plitvice: mainly flowing habitats near the tufa dams.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "12-16",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Males up to 16 cm, females up to 12 cm (Wikipedia). No weight found."
+  },
+  "appearance": "Males are larger than females. Colour and markings were not described in the fetched sources; use the pack photos. Also called the noble crayfish.",
+  "behaviour": [
+   "Nocturnal: it spends the day resting in a burrow and prefers places with plenty of shelter. [source: https://en.wikipedia.org/wiki/Astacus_astacus]",
+   "Eats worms, aquatic insects, molluscs and plants. [source: https://en.wikipedia.org/wiki/Astacus_astacus]",
+   "Mates in October and November; the female carries the fertilised eggs until they hatch the following May. [source: https://en.wikipedia.org/wiki/Astacus_astacus]",
+   "Dies in large numbers on contact with crayfish plague, a disease carried by introduced North American crayfish that are themselves resistant. [source: https://np-plitvicka-jezera.hr/en/?p=104658; https://en.wikipedia.org/wiki/Astacus_astacus]"
+  ],
+  "seasonality": "Present all year. Species in general: mating in October and November, eggs hatching in May. No Plitvice-specific dates found.",
+  "conservation_status": "IUCN Vulnerable (assessment of 2010, as cited by Wikipedia). The park describes it as endangered and strictly protected.",
+  "animation_notes": "INTERPRETATION. Underwater, at night or deep dusk. Place single animals on the bed in clear shallow water (about 0.2-1.5 m) near the tufa barriers, beside a hole under roots, stones or a tufa edge. Loop: walks slowly forward over the bottom with claws held out in front and long antennae sweeping, stops to pick at the bed, and backs into its shelter if approached. By day show at most claws and antennae at a burrow mouth. The clear water means it could be seen from a boardwalk in an evening scene. Depth and movement details are my assumptions; the sources give only 'nocturnal' and 'rests in a burrow'.",
+  "facts": [
+   {
+    "text": "At Plitvice: the park's fauna page describes the European crayfish and the stone crayfish as endangered, strictly protected and common in the park's aquatic ecosystems.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "At Plitvice: research in 2002-2005 recorded the noble crayfish at 17 localities, mainly in flowing habitats near the travertine dams, and the stone crayfish at only five, in small feeder streams.",
+    "source": "https://www.bib.irb.hr/618832"
+   },
+   {
+    "text": "At Plitvice: the two species occurred together at three localities, where the presence of the noble crayfish was thought likely to be due to human activity.",
+    "source": "https://www.bib.irb.hr/618832"
+   },
+   {
+    "text": "At Plitvice: the park and the Croatian Biological Society monitor crayfish annually for population status, mortality, invasive species and crayfish plague.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104658"
+   },
+   {
+    "text": "33 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/84862"
+   },
+   {
+    "text": "Species in general: males reach 16 cm and females 12 cm; the species is nocturnal and rests in a burrow by day.",
+    "source": "https://en.wikipedia.org/wiki/Astacus_astacus"
+   },
+   {
+    "text": "Species in general: Wikipedia states that populations have fallen to about 5% of former levels since crayfish plague arrived, and that the species is Vulnerable on the IUCN Red List.",
+    "source": "https://en.wikipedia.org/wiki/Astacus_astacus"
+   }
+  ],
+  "sources": [
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://www.bib.irb.hr/618832",
+   "https://np-plitvicka-jezera.hr/en/?p=104658",
+   "https://www.inaturalist.org/taxa/84862",
+   "https://en.wikipedia.org/wiki/Astacus_astacus"
+  ],
+  "confidence_notes": "The schema's group list has no category for freshwater crustaceans, so a descriptive group label is used. Body colour, weight and depth were not found in the fetched pages (the Animal Diversity Web page held only taxonomy). The 2002-2005 survey is known here only from its abstract, which names no lakes. The iNaturalist common name is European Crayfish; the park and the paper say noble crayfish. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "ash-black-slug",
+  "common_name": "Ash-black Slug",
+  "scientific_name": "Limax cinereoniger",
+  "inat_taxon_id": 143291,
+  "group": "other invertebrate (land slug)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 28 research-grade records near the site. Resident of old woodland; the species is native to most of Europe.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: ancient woodland, occasionally parks, under dead leaves and logs.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "10-20",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Most adults are 10-20 cm long; it can exceed 30 cm, which Wikipedia says makes it the largest land slug in the world."
+  },
+  "appearance": "Very large slug. Adults vary from jet black through dark or pale grey to mid-brown, with a long raised keel along the back marked by a white to pale tan stripe, and dark-spotted tentacles. The underside of an adult is pale down the middle with dark edges. Young are toffee-brown with an all-white underside.",
+  "behaviour": [
+   "Shelters under dead leaves and logs in old woodland. [source: https://en.wikipedia.org/wiki/Limax_cinereoniger]",
+   "Feeds mainly on fungi and algae and is not regarded as a pest. [source: https://en.wikipedia.org/wiki/Limax_cinereoniger]"
+  ],
+  "seasonality": null,
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there).",
+  "animation_notes": "INTERPRETATION. Place one on a mossy log, a beech trunk up to about 1.5 m, a fungus or damp leaf litter beside the trail. Loop: an extremely slow, smooth glide with the body stretched long (10-20 cm), tentacles waving and retracting, leaving a faint shiny trail; or motionless and contracted. Show in wet weather, at dusk or at night, spring to autumn. Activity times, tree-climbing height and season are my assumptions; the fetched source gives only habitat, diet, size and colour.",
+  "facts": [
+   {
+    "text": "28 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/143291"
+   },
+   {
+    "text": "Species in general: most adults are 10-20 cm long and the largest exceed 30 cm.",
+    "source": "https://en.wikipedia.org/wiki/Limax_cinereoniger"
+   },
+   {
+    "text": "Species in general: adults may be black, dark grey, pale grey or brown, with a pale stripe along a prominent keel.",
+    "source": "https://en.wikipedia.org/wiki/Limax_cinereoniger"
+   },
+   {
+    "text": "Species in general: it lives in ancient woodland under dead leaves and logs and eats mainly mushrooms and algae.",
+    "source": "https://en.wikipedia.org/wiki/Limax_cinereoniger"
+   },
+   {
+    "text": "Species in general: native to most of Europe east to the Urals, rare or absent in the far south.",
+    "source": "https://en.wikipedia.org/wiki/Limax_cinereoniger"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/143291",
+   "https://en.wikipedia.org/wiki/Limax_cinereoniger"
+  ],
+  "confidence_notes": "The schema's group list has no category for slugs, so a descriptive group label is used. Single source (Wikipedia). No sourced behaviour on activity times, climbing or mating; Buglife and Woodland Trust species pages were found by search but not read because the fetch limit was reached. No site-specific source beyond the iNaturalist count. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "brown-lipped-snail",
+  "common_name": "Brown-lipped Snail",
+  "scientific_name": "Cepaea nemoralis",
+  "inat_taxon_id": 48586,
+  "group": "other invertebrate (land snail)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 19 research-grade records near the site. Wikipedia describes the species as native to western, northern and central Europe and spreading eastward; whether it is long-established at Plitvice was not confirmed.",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: very varied, from coastal dunes and open ground to gardens and fully shaded woodland.",
+  "elevation_or_depth_range": "Species in general: up to about 1,600 m in the Alps and 1,800 m in the Pyrenees.",
+  "size": {
+   "length_cm": "1.8-2.5",
+   "height_cm": "1.2-2.2",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adult shell 18-25 mm wide and 12-22 mm high. length_cm here is the shell width."
+  },
+  "appearance": "Shell ground colour ranges from yellow through pink to brown, sometimes whitish, and is plain or carries one to five dark brown spiral bands. The rim of the shell mouth is usually dark brown in adults. Shells in woodland tend to be darker than those in open country.",
+  "behaviour": [
+   "Feeds mainly on dead and wilting plants, preferring broad-leaved plants to grasses. [source: https://en.wikipedia.org/wiki/Grove_snail]",
+   "Hibernates in winter but can become active in warm spells. [source: https://en.wikipedia.org/wiki/Grove_snail]",
+   "Adults often live at densities of around two per square metre. [source: https://en.wikipedia.org/wiki/Grove_snail]",
+   "Its main predator is the song thrush. [source: https://en.wikipedia.org/wiki/Grove_snail]",
+   "Mating peaks in late spring and early summer and can continue into autumn. [source: https://en.wikipedia.org/wiki/Grove_snail]"
+  ],
+  "seasonality": "Species in general: mating peaks in late spring and early summer; eggs are laid June to August in Britain and May to October in France; hibernates in winter. No Plitvice-specific dates found.",
+  "conservation_status": "IUCN Least Concern (per Wikipedia; the year is not stated there).",
+  "animation_notes": "INTERPRETATION. A small, colourful banded snail for trail-side herbs, grass stems, shrubs and wooden rails, from ground level to about 1 m. Place two or three within a square metre, each with a different shell (plain yellow, pink, or yellow with dark bands) to show the variation. Loop: mostly motionless, stuck to a stem or leaf; in damp scenes one glides slowly with tentacles out. Climbing height and damp-weather activity are my assumptions.",
+  "facts": [
+   {
+    "text": "19 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/48586"
+   },
+   {
+    "text": "Species in general: adult shell 18-25 mm wide and 12-22 mm high with 4.5-5.5 whorls.",
+    "source": "https://en.wikipedia.org/wiki/Grove_snail"
+   },
+   {
+    "text": "Species in general: shell colour varies from brown through pink to yellow, with zero to five dark bands.",
+    "source": "https://en.wikipedia.org/wiki/Grove_snail"
+   },
+   {
+    "text": "Species in general: the dark brown lip distinguishes it from the white-lipped snail Cepaea hortensis.",
+    "source": "https://en.wikipedia.org/wiki/Grove_snail"
+   },
+   {
+    "text": "Species in general: lives up to 7-8 years and takes 1-3 years to reach breeding age.",
+    "source": "https://en.wikipedia.org/wiki/Grove_snail"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/48586",
+   "https://en.wikipedia.org/wiki/Grove_snail"
+  ],
+  "confidence_notes": "The schema's group list has no category for land snails, so a descriptive group label is used. Single source (Wikipedia). Native or introduced status at Plitvice not confirmed. No sourced detail on activity times or climbing. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "glomeris-klugii",
+  "common_name": "Glomeris klugii (a pill millipede)",
+  "scientific_name": "Glomeris klugii",
+  "inat_taxon_id": 563780,
+  "group": "other invertebrate (millipede)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 7 research-grade records near the site. Native: Croatia is within the recorded range.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: the floor of sloping forests, among leaf litter and under stones, with a preference for lime-rich soils.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 1.35,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to about 13.5 mm long and 6.25 mm wide."
+  },
+  "appearance": "Short, stout millipede. Colour is extremely variable: usually light brown to red with a marbled pattern of black freckles that can merge into larger spots, and some individuals are entirely black; more than 40 subspecies and colour forms have been named.",
+  "behaviour": [
+   "Lives on the forest floor among leaf litter and under stones. [source: https://en.wikipedia.org/wiki/Glomeris_klugii]",
+   "Family-level information (pill millipedes, not specific to this species): the body is short, stout and rounded and can roll into a ball when disturbed. [source: https://en.wikipedia.org/wiki/Glomeris_marginata]",
+   "Congener information (Glomeris marginata, not this species): feeds on old decaying leaves, is more active at night and prefers humid places. [source: https://en.wikipedia.org/wiki/Glomeris_marginata]"
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION. A marble-sized animal for close-up leaf-litter scenes only: at 1.3 cm it is invisible from standing height. Place one or two on damp leaf litter, moss or a stone at the forest floor. Loop: walks slowly and steadily with the legs hidden under the domed body, like a tiny armoured tank; when the viewer comes close it snaps into a ball and stays still for several seconds before unrolling. Rolling up is sourced at family level only.",
+  "facts": [
+   {
+    "text": "7 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/563780"
+   },
+   {
+    "text": "Species in general: up to about 13.5 mm long and 6.25 mm wide.",
+    "source": "https://en.wikipedia.org/wiki/Glomeris_klugii"
+   },
+   {
+    "text": "Species in general: more than 40 subspecies and colour forms have been described, including the forms once named undulata and conspersa.",
+    "source": "https://en.wikipedia.org/wiki/Glomeris_klugii"
+   },
+   {
+    "text": "Species in general: recorded from Austria, Croatia, Slovenia, Germany and Italy, in sloping forests on lime-rich soils.",
+    "source": "https://en.wikipedia.org/wiki/Glomeris_klugii"
+   },
+   {
+    "text": "Family-level: pill millipedes are short, stout and able to roll into a ball when disturbed.",
+    "source": "https://en.wikipedia.org/wiki/Glomeris_marginata"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/563780",
+   "https://en.wikipedia.org/wiki/Glomeris_klugii",
+   "https://en.wikipedia.org/wiki/Glomeris_marginata"
+  ],
+  "confidence_notes": "The schema's group list has no category for millipedes, so a descriptive group label is used. Single species source (Wikipedia). Behaviour is family-level or from the related Glomeris marginata and is labelled as such. Taxonomy is unsettled: Glomeris undulata and G. conspersa are treated as synonyms or forms of G. klugii. No English or Croatian common name was found; the bracketed description in common_name is mine. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "house-centipede",
+  "common_name": "House Centipede",
+  "scientific_name": "Scutigera coleoptrata",
+  "inat_taxon_id": 49552,
+  "group": "other invertebrate (centipede)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 3 research-grade records near the site. The species is native to the Mediterranean region and has spread widely; no source was found on its status at Plitvice.",
+  "where_seen": [],
+  "habitat_zones": [
+   "buildings-and-structures",
+   "rocks-and-cliffs",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Species in general: outdoors in cool, damp, dark places such as crevices under large rocks, woodpiles, bark and leaf piles; indoors in basements, bathrooms and other rooms.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "2.5-3.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body typically 25-35 mm (Wikipedia); Animal Diversity Web gives a wider 1-6 cm. With its long legs and antennae it appears 75-100 mm long."
+  },
+  "appearance": "Yellowish-grey body with three dark stripes along the back and up to 15 pairs of very long, banded legs that lengthen towards the rear (the hindmost about twice as long as the front ones), plus long antennae.",
+  "behaviour": [
+   "Mostly nocturnal; hides under rocks and logs during the day. [source: https://animaldiversity.org/accounts/Scutigera_coleoptrata/; https://en.wikipedia.org/wiki/Scutigera_coleoptrata]",
+   "Runs very fast for a centipede, up to 0.4 m per second, across floors, up walls and along ceilings. [source: https://en.wikipedia.org/wiki/Scutigera_coleoptrata]",
+   "Hunts insects and spiders mainly by touch and smell with its antennae, jumping on prey or lassoing it with its legs. [source: https://en.wikipedia.org/wiki/Scutigera_coleoptrata]",
+   "Cleans its legs by passing them through its mouthparts. [source: https://en.wikipedia.org/wiki/Scutigera_coleoptrata]",
+   "Spends the winter in sheltered places and becomes active in spring. [source: https://animaldiversity.org/accounts/Scutigera_coleoptrata/]"
+  ],
+  "seasonality": "Species in general: overwinters in sheltered places, active from spring through the warmer months, when it breeds. No Plitvice-specific dates found.",
+  "conservation_status": "No IUCN category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION. Optional and rare (3 records): use at night on a stone wall, the wall of a park building or a rock face. Loop: frozen with the fan of long legs spread, antennae flicking; then a sudden, very fast straight dash of 20-50 cm with the legs rippling in a blur, and frozen again. One individual only.",
+  "facts": [
+   {
+    "text": "3 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/49552"
+   },
+   {
+    "text": "Species in general: body 25-35 mm, appearing 75-100 mm with the antennae and legs; yellowish-grey with three dark dorsal stripes.",
+    "source": "https://en.wikipedia.org/wiki/Scutigera_coleoptrata"
+   },
+   {
+    "text": "Species in general: it can run at up to 0.4 metres per second.",
+    "source": "https://en.wikipedia.org/wiki/Scutigera_coleoptrata"
+   },
+   {
+    "text": "Species in general: adults have 15 body segments each with a pair of legs, the first pair modified into venom fangs, and the rear legs are about twice as long as the front ones.",
+    "source": "https://animaldiversity.org/accounts/Scutigera_coleoptrata/"
+   },
+   {
+    "text": "Species in general: nocturnal, retreating under rocks and logs by day, and thought to be native to the Mediterranean.",
+    "source": "https://animaldiversity.org/accounts/Scutigera_coleoptrata/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/49552",
+   "https://en.wikipedia.org/wiki/Scutigera_coleoptrata",
+   "https://animaldiversity.org/accounts/Scutigera_coleoptrata/"
+  ],
+  "confidence_notes": "The schema's group list has no category for centipedes, so a descriptive group label is used. Body-length ranges differ between Wikipedia (25-35 mm) and Animal Diversity Web (1-6 cm). Only 3 local records and no site-specific source, so where it lives at Plitvice (buildings or natural rock) is unknown. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ },
+ {
+  "slug": "ratzeburgs-woodlouse",
+  "common_name": "Ratzeburg's Woodlouse",
+  "scientific_name": "Trachelipus ratzeburgii",
+  "inat_taxon_id": 544095,
+  "group": "other invertebrate (woodlouse)",
+  "local_names": [],
+  "status_at_site": "Evidence at the site is the iNaturalist count only: 3 research-grade records near the site. Native: Croatia is within the recorded range.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "No habitat description for this species was found in the fetched sources. Congener information (Trachelipus rathkii in Britain, not this species): under stones, dead wood and bark and in litter.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No size found for this species. The related Trachelipus rathkii reaches 15 mm (congener figure from the British Myriapod and Isopod Group, not this species)."
+  },
+  "appearance": "Dark grey woodlouse, usually with orange tips to the body segments, and a finely granulated, rough surface. The tail appendages project beyond the body outline.",
+  "behaviour": [
+   "Cannot roll into a ball. [source: https://www.rote-liste-zentrum.de/wp-content/uploads/Bestimmungsleitfaden_Asseln.pdf]",
+   "Congener information (Trachelipus rathkii, not this species): lives under stones, dead wood and bark and in grass litter. [source: https://bmig.org.uk/species/Trachelipus-rathkii]"
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN category found. In Germany it is rated not threatened and common (Rote-Liste-Zentrum identification guide).",
+  "animation_notes": "INTERPRETATION. Optional, close-up only: a woodlouse of roughly a centimetre is invisible from standing height. Place a few under loose bark, on a rotting log or in leaf litter. Loop: a steady, unhurried walk with antennae tapping, stopping and turning at obstacles; it runs for cover when exposed and does not roll up. Size and habitat here rest on a related species.",
+  "facts": [
+   {
+    "text": "3 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/544095"
+   },
+   {
+    "text": "Species in general: dark grey, usually with orange segment tips, finely granulated, unable to roll up, with projecting tail appendages; common and not threatened in Germany.",
+    "source": "https://www.rote-liste-zentrum.de/wp-content/uploads/Bestimmungsleitfaden_Asseln.pdf"
+   },
+   {
+    "text": "Species in general: recorded from much of central Europe including Croatia and Slovenia, with three subspecies (illyricus, pedemontanus and ratzeburgii).",
+    "source": "https://en.wikipedia.org/wiki/Trachelipus_ratzeburgii"
+   },
+   {
+    "text": "Congener (Trachelipus rathkii, not this species): up to 15 mm long, living under stones, dead wood and bark.",
+    "source": "https://bmig.org.uk/species/Trachelipus-rathkii"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/544095",
+   "https://www.rote-liste-zentrum.de/wp-content/uploads/Bestimmungsleitfaden_Asseln.pdf",
+   "https://en.wikipedia.org/wiki/Trachelipus_ratzeburgii",
+   "https://bmig.org.uk/species/Trachelipus-rathkii"
+  ],
+  "confidence_notes": "The schema's group list has no category for woodlice, so a descriptive group label is used. GAP: no body length, habitat or behaviour source for this species; values labelled 'congener' are from Trachelipus rathkii. Only 3 local records. No sourced Croatian name. The hourly web-fetch limit was reached during this research, so some planned sources (NatureSpot, UK Butterflies, dragonflypix, Croatian-language pages for local names) were not read."
+ }
+]

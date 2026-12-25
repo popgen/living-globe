@@ -1,0 +1,234 @@
+{
+ "climate": {
+  "summary": "Cool, wet mountain climate of the Dinaric interior. Sources give an annual mean near 8 C, a January mean of about 2 C, July-August means of about 17 C and roughly 1,500 mm of precipitation a year, with high humidity (about 82%). Snow falls from November to March.",
+  "facts": [
+   {
+    "text": "Annual precipitation is about 1,500 mm and average relative humidity 81.8%.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "Mean temperature is 2.2 C in January, 17.4 C in July and August, and 7.9 C over the year.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "Snow falls from November to March, and the lakes are usually frozen in December and January.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "Precipitation over the lake sub-catchments is estimated at 1,247 to 1,450 mm a year.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "At Stipanov Gric (1,200 m, above the lakes) snow lies on about 108 days a year; the deepest snow recorded was 200 cm on 28 March 1962.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "An early 20th-century record at the lakes logged rain on 131 days, snow on 67 days and fog on 33 days.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "Bora wind gusts of 50 to 100 km/h have been reported in the area.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Treat the site as a cool, damp mountain valley rather than Mediterranean Croatia. Summer scenes are mild (not hot), lush and green; winter scenes should allow lying snow on boardwalks and forest floor for weeks and ice on the smaller lakes. Wet surfaces (dark boardwalk planks, dripping moss, mist near falls) are right in any season.",
+  "monthly_table": null
+ },
+ "water": {
+  "summary": "Spring-fed karst water flows lake to lake over tufa barriers. The water is clear and lime-rich; its colour runs from azure and turquoise to green, grey or deep blue depending on minerals, organisms and sun angle. Flow is highest with snowmelt and heavy rain and lowest in dry late summer; the lakes are not tidal.",
+  "facts": [
+   {
+    "text": "Lake colours range from azure to green, grey or blue and change with the amount of minerals or organisms in the water and with the angle of sunlight.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "Lake water is oversaturated with dissolved calcium carbonate, which precipitates as tiny calcite crystals at riffles and barriers.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/tufa/how-tufa-is-formed/"
+   },
+   {
+    "text": "Tufa forms only where the calcite saturation index is above 3, pH above 8.0 and dissolved organic carbon below 10 mg/L.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/tufa/how-tufa-is-formed/"
+   },
+   {
+    "text": "Mean inflow to the lakes is about 2.14 m3/s from the Matica and 0.41 m3/s from the Rjecica; mean outflow from Kozjak is about 2.81 m3/s; in dry periods spring inflow falls to about 0.5 m3/s.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "In September 2004 about 2.42 million m3 of water, roughly 65% of the lake outflow, was lost into swallow-holes downstream.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "Spring-fed inflows are usually below 10 C, while rivers and lakes warm to as much as 20 C.",
+    "source": "https://de.wikipedia.org/wiki/Nationalpark_Plitvicer_Seen"
+   },
+   {
+    "text": "A profile in Kozjak on 7 July 1954 measured 18.9 C at 4 m depth, 5 C at 20 m and 4.1 C at 44 m.",
+    "source": "https://de.wikipedia.org/wiki/Nationalpark_Plitvicer_Seen"
+   },
+   {
+    "text": "Snowmelt or heavy rain changes water levels, and with temperature swings can crack or break the porous tufa barriers.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=67424"
+   },
+   {
+    "text": "Melting ice in spring and fallen trees can break barriers; a changed water regime can dry a barrier out and stop its growth.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=3236"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Render the water as very clear with a strong blue-green cast over a pale, chalky lake bed; shallows over tufa look pale turquoise, deep basins dark blue-green. Fallen trunks under water should look pale and coated. Give waterfalls more volume and whiter water in spring (snowmelt) and after rain, thinner threads in late summer. No tide or waves beyond wind ripples and boat wake on Kozjak."
+ },
+ "sky_and_weather": {
+  "summary": "Changeable mountain weather with frequent rain days and high humidity; sources are thin on cloud and mist statistics. Fog was logged on about 33 days in an early year-long record at the lakes.",
+  "facts": [
+   {
+    "text": "Average relative humidity is 81.8%.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "An early 20th-century record at the lakes logged rain on 131 days, snow on 67 days and fog on 33 days.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "Bora gusts of 50 to 100 km/h have been reported.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: A cool, humid valley over cold spring water is prone to shallow morning mist that lifts as the sun reaches the water, most plausibly in autumn and on clear calm mornings; spray haze hangs permanently below the big falls. Use soft overcast often, with showers; the canyon is sheltered so the water is usually calm."
+ },
+ "sun_and_light": {
+  "summary": "At about 44.9 N the day runs from roughly 8 h 50 min in late December to about 15 h 35 min in late June (computed, see computed_not_sourced). No polar day or night. The Lower Lakes lie in a canyon, so direct sun reaches the water later and leaves earlier than the flat-horizon times.",
+  "facts": [
+   {
+    "text": "The colour of the lakes changes with the angle of sunlight as well as with the water's mineral and organism content.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Low sun gives raking light through beech canopy and lights the spray of the falls; midday high sun is when the water reads most intensely turquoise from above. In the canyon expect one wall lit and the other in shade for much of the day, with the water in shadow early and late.",
+  "computed_not_sourced": {
+   "method": "NOAA general solar position equations for lat 44.88, lng 15.616, flat horizon, standard refraction; not taken from a published sun table. Real sunrise over the surrounding ridges is later and sunset earlier.",
+   "table": [
+    {
+     "date": "20 March 2026 (equinox)",
+     "clock": "CET (UTC+1)",
+     "sunrise": "06:02",
+     "sunset": "18:09",
+     "solar_noon": "12:06",
+     "day_length": "12h 07m",
+     "sunrise_azimuth_deg": 90,
+     "sunset_azimuth_deg": 270
+    },
+    {
+     "date": "21 June 2026 (solstice)",
+     "clock": "CEST (UTC+2)",
+     "sunrise": "05:11",
+     "sunset": "20:47",
+     "solar_noon": "12:59",
+     "day_length": "15h 36m",
+     "sunrise_azimuth_deg": 56,
+     "sunset_azimuth_deg": 304
+    },
+    {
+     "date": "23 September 2026 (equinox)",
+     "clock": "CEST (UTC+2)",
+     "sunrise": "06:45",
+     "sunset": "18:55",
+     "solar_noon": "12:50",
+     "day_length": "12h 10m",
+     "sunrise_azimuth_deg": 90,
+     "sunset_azimuth_deg": 270
+    },
+    {
+     "date": "21 December 2026 (solstice)",
+     "clock": "CET (UTC+1)",
+     "sunrise": "07:32",
+     "sunset": "16:19",
+     "solar_noon": "11:56",
+     "day_length": "8h 47m",
+     "sunrise_azimuth_deg": 124,
+     "sunset_azimuth_deg": 236
+    }
+   ]
+  }
+ },
+ "seasonal_calendar": {
+  "summary": "Winter (Nov-Mar): snow, frozen small lakes, Upper Lakes closed. Spring: snowmelt and peak water, Upper Lakes reopen around early April. Summer: peak crowds, lower flow. Autumn: leaf colour in the beech forest. Month-by-month detail is thin in the sources fetched so far.",
+  "facts": [
+   {
+    "text": "Snow falls from November to March and the lakes are usually frozen in December and January.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "In winter the Lower Lakes are usually open and the Upper Lakes closed; the Upper Lakes usually reopen in early April depending on the weather.",
+    "source": "https://np-plitvicka-jezera.hr/en/faq/"
+   },
+   {
+    "text": "Ticket prices define three seasons: low (1 Nov-31 Mar), shoulder (Apr-May and October) and high (1 Jun-30 Sep).",
+    "source": "https://np-plitvicka-jezera.hr/en/plan-your-visit/price-list/"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Four clearly different looks: white/grey winter with ice fringes and bare beech; bright fresh green and heavy white water in April-May; dense dark-green canopy and busiest boardwalks in July-August; yellow-orange-copper beech reflected in the lakes in October."
+ },
+ "sound": {
+  "summary": "Sources say little directly about sound. The dominant sound must be falling water, from a constant hiss at small cascades to a roar at the big falls; the park rules ask visitors not to shout.",
+  "facts": [
+   {
+    "text": "Park rules of conduct forbid shouting and disturbing animals.",
+    "source": "https://np-plitvicka-jezera.hr/en/plan-your-visit/rules-of-conduct/"
+   },
+   {
+    "text": "The boats on Kozjak are electric, and the road vehicles are called panoramic vehicles; both are included in the ticket.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=2954"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Layer continuous water noise that grows and fades as the listener walks between barriers; add footsteps on wooden planks, quiet voices in several languages, birdsong from the beech forest in spring and early summer, and near-silence apart from water on a snowy winter day. The electric boat should be almost silent."
+ },
+ "visitor_conditions": {
+  "summary": "Open every day of the year with timed tickets. Summer hours 07:00-19:00; winter ticket sales only 08:00-13:00 at Entrance 1 and Flora. 2026 adult day ticket: 10 EUR in winter, 23 EUR in spring and October, 40 EUR in June-September (25 EUR in the late afternoon). Very crowded in summer: about 1.5 million visitors a year, capped at 12,000 a day.",
+  "facts": [
+   {
+    "text": "The park is open 365 days a year; in the main season Entrance 1, Entrance 2 and auxiliary entrance Flora are open 07:00-19:00 and tickets are sold until 16:00 (page read Dec 2026, year not stated).",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=2954"
+   },
+   {
+    "text": "Winter 2025/26 notice: tickets sold 08:00-13:00 at Entrance 1 and at auxiliary entrance Flora; parking at both entrances 07:00-17:00.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=81911"
+   },
+   {
+    "text": "2026 adult day ticket: 10 EUR (1 Jan-31 Mar and 1 Nov-31 Dec), 23 EUR (Apr-May and October), 40 EUR (1 Jun-30 Sep); children 7-18 pay 4, 6 and 15 EUR; under 7 free.",
+    "source": "https://np-plitvicka-jezera.hr/en/plan-your-visit/price-list/"
+   },
+   {
+    "text": "In June-August the cheaper afternoon price (25 EUR adult) applies after 16:00, in September after 15:00.",
+    "source": "https://np-plitvicka-jezera.hr/en/plan-your-visit/price-list/"
+   },
+   {
+    "text": "The ticket includes the electric boat and panoramic train within the chosen programme, 22 km of lake-system trails and 36 km of hiking trails.",
+    "source": "https://np-plitvicka-jezera.hr/en/plan-your-visit/price-list/"
+   },
+   {
+    "text": "Online tickets are tied to an entrance and a time window; entering early is not allowed and arriving up to one hour late is accepted.",
+    "source": "https://np-plitvicka-jezera.hr/en/faq/"
+   },
+   {
+    "text": "Since 2019 entry has been capped at 12,000 visitors per day and 600 per entrance per hour in summer.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "1,492,994 people visited in 2024.",
+    "source": "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+   },
+   {
+    "text": "The busiest single day of 2017 had 16,125 visitors.",
+    "source": "https://hrcak.srce.hr/file/316567"
+   },
+   {
+    "text": "Rules: stay on marked paths, no swimming, no shouting, no feeding or disturbing animals, no picking plants, dogs on a leash, no fishing, fires, camping, cycling or drones.",
+    "source": "https://np-plitvicka-jezera.hr/en/plan-your-visit/rules-of-conduct/"
+   },
+   {
+    "text": "Wheelchair access is not possible throughout the park.",
+    "source": "https://np-plitvicka-jezera.hr/en/faq/"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: For a summer daytime scene, boardwalks carry a near-continuous single-file line of people; for an early-morning, late-afternoon or winter scene, only a handful. There is no stated minimum distance from wildlife; the rule is simply not to feed or disturb animals and to stay on the path."
+ }
+}

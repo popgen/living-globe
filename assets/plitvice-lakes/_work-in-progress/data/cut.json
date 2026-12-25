@@ -1,0 +1,6350 @@
+{
+ "mallard": {
+  "84037370": {
+   "photo_id": 84037370,
+   "frac": 0.229,
+   "ok": true,
+   "box": [
+    238,
+    77,
+    830,
+    613
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/mallard/84037370.png",
+   "w": 592,
+   "h": 536,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.229,
+   "score": 0.991
+  },
+  "94893199": {
+   "photo_id": 94893199,
+   "frac": 0.167,
+   "ok": true,
+   "box": [
+    226,
+    138,
+    901,
+    589
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/mallard/94893199.png",
+   "w": 675,
+   "h": 451,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.167,
+   "score": 0.947
+  },
+  "84038077": {
+   "photo_id": 84038077,
+   "frac": 0.035,
+   "ok": true,
+   "box": [
+    0,
+    281,
+    613,
+    450
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/mallard/84038077.png",
+   "w": 613,
+   "h": 169,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.035,
+   "score": 0.465
+  },
+  "318448779": {
+   "photo_id": 318448779,
+   "frac": 0.083,
+   "ok": true,
+   "box": [
+    209,
+    321,
+    589,
+    719
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/mallard/318448779.png",
+   "w": 380,
+   "h": 398,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.083,
+   "score": 0.863
+  },
+  "212155333": {
+   "photo_id": 212155333,
+   "frac": 0.008,
+   "ok": true,
+   "box": [
+    446,
+    236,
+    598,
+    349
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/mallard/212155333.png",
+   "w": 152,
+   "h": 113,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.008,
+   "score": 0.788
+  },
+  "321135463": {
+   "photo_id": 321135463,
+   "frac": 0.017,
+   "ok": true,
+   "box": [
+    321,
+    220,
+    518,
+    387
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/mallard/321135463.png",
+   "w": 197,
+   "h": 167,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.017,
+   "score": 0.797
+  },
+  "161851191": {
+   "photo_id": 161851191,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    393,
+    293,
+    641,
+    381
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/mallard/161851191.png",
+   "w": 248,
+   "h": 88,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.013,
+   "score": 0.793
+  },
+  "399674106": {
+   "photo_id": 399674106,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    905,
+    177,
+    1024,
+    324
+   ],
+   "src_w": 1024,
+   "src_h": 577,
+   "png": "cut/mallard/399674106.png",
+   "w": 119,
+   "h": 147,
+   "touch": 1,
+   "main": 0.689,
+   "kfrac": 0.008,
+   "score": 0.127
+  },
+  "84153490": {
+   "photo_id": 84153490,
+   "frac": 0.058,
+   "ok": true,
+   "box": [
+    181,
+    252,
+    669,
+    457
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/mallard/84153490.png",
+   "w": 488,
+   "h": 205,
+   "touch": 0,
+   "main": 0.973,
+   "kfrac": 0.057,
+   "score": 0.809
+  },
+  "477710434": {
+   "photo_id": 477710434,
+   "frac": 0.002,
+   "ok": false
+  },
+  "111809818": {
+   "photo_id": 111809818,
+   "frac": 0.097,
+   "ok": true,
+   "box": [
+    112,
+    302,
+    348,
+    745
+   ],
+   "src_w": 473,
+   "src_h": 1024,
+   "png": "cut/mallard/111809818.png",
+   "w": 236,
+   "h": 443,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.097,
+   "score": 0.877
+  },
+  "460198426": {
+   "photo_id": 460198426,
+   "frac": 0.093,
+   "ok": true,
+   "box": [
+    61,
+    67,
+    387,
+    371
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/mallard/460198426.png",
+   "w": 326,
+   "h": 304,
+   "touch": 0,
+   "main": 0.555,
+   "kfrac": 0.052,
+   "score": 0.387
+  }
+ },
+ "common-chaffinch": {
+  "84152345": {
+   "photo_id": 84152345,
+   "frac": 0.001,
+   "ok": false
+  },
+  "306160211": {
+   "photo_id": 306160211,
+   "frac": 0.047,
+   "ok": true,
+   "box": [
+    366,
+    150,
+    668,
+    423
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-chaffinch/306160211.png",
+   "w": 302,
+   "h": 273,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.047,
+   "score": 0.827
+  },
+  "318450152": {
+   "photo_id": 318450152,
+   "frac": 0.001,
+   "ok": false
+  },
+  "283846523": {
+   "photo_id": 283846523,
+   "frac": 0.03,
+   "ok": true,
+   "box": [
+    434,
+    274,
+    765,
+    403
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-chaffinch/283846523.png",
+   "w": 331,
+   "h": 129,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.03,
+   "score": 0.81
+  },
+  "152717610": {
+   "photo_id": 152717610,
+   "frac": 0.107,
+   "ok": true,
+   "box": [
+    166,
+    65,
+    482,
+    505
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/common-chaffinch/152717610.png",
+   "w": 316,
+   "h": 440,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.107,
+   "score": 0.887
+  },
+  "283081861": {
+   "photo_id": 283081861,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    411,
+    270,
+    517,
+    455
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-chaffinch/283081861.png",
+   "w": 106,
+   "h": 185,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.012,
+   "score": 0.792
+  },
+  "331884252": {
+   "photo_id": 331884252,
+   "frac": 0.006,
+   "ok": false
+  },
+  "484678209": {
+   "photo_id": 484678209,
+   "frac": 0.112,
+   "ok": true,
+   "box": [
+    134,
+    136,
+    739,
+    492
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-chaffinch/484678209.png",
+   "w": 605,
+   "h": 356,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.112,
+   "score": 0.892
+  },
+  "84152613": {
+   "photo_id": 84152613,
+   "frac": 0.026,
+   "ok": true,
+   "box": [
+    370,
+    218,
+    538,
+    532
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-chaffinch/84152613.png",
+   "w": 168,
+   "h": 314,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.026,
+   "score": 0.806
+  },
+  "770380792": {
+   "photo_id": 770380792,
+   "frac": 0.027,
+   "ok": true,
+   "box": [
+    418,
+    204,
+    640,
+    473
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-chaffinch/770380792.png",
+   "w": 222,
+   "h": 269,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.027,
+   "score": 0.807
+  },
+  "724426778": {
+   "photo_id": 724426778,
+   "frac": 0.083,
+   "ok": true,
+   "box": [
+    171,
+    165,
+    378,
+    510
+   ],
+   "src_w": 521,
+   "src_h": 573,
+   "png": "cut/common-chaffinch/724426778.png",
+   "w": 207,
+   "h": 345,
+   "touch": 0,
+   "main": 0.992,
+   "kfrac": 0.082,
+   "score": 0.854
+  },
+  "152717268": {
+   "photo_id": 152717268,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    217,
+    207,
+    437,
+    349
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/common-chaffinch/152717268.png",
+   "w": 220,
+   "h": 142,
+   "touch": 0,
+   "main": 0.992,
+   "kfrac": 0.01,
+   "score": 0.783
+  }
+ },
+ "common-merganser": {
+  "306159156": {
+   "photo_id": 306159156,
+   "frac": 0.167,
+   "ok": true,
+   "box": [
+    241,
+    116,
+    725,
+    503
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-merganser/306159156.png",
+   "w": 484,
+   "h": 387,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.167,
+   "score": 0.947
+  },
+  "283313175": {
+   "photo_id": 283313175,
+   "frac": 0.052,
+   "ok": true,
+   "box": [
+    276,
+    215,
+    745,
+    428
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-merganser/283313175.png",
+   "w": 469,
+   "h": 213,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.052,
+   "score": 0.832
+  },
+  "385658433": {
+   "photo_id": 385658433,
+   "frac": 0.026,
+   "ok": true,
+   "box": [
+    277,
+    471,
+    469,
+    600
+   ],
+   "src_w": 818,
+   "src_h": 1024,
+   "png": "cut/common-merganser/385658433.png",
+   "w": 192,
+   "h": 129,
+   "touch": 0,
+   "main": 0.695,
+   "kfrac": 0.018,
+   "score": 0.493
+  },
+  "290681643": {
+   "photo_id": 290681643,
+   "frac": 0.007,
+   "ok": false
+  },
+  "438647233": {
+   "photo_id": 438647233,
+   "frac": 0.125,
+   "ok": true,
+   "box": [
+    395,
+    217,
+    891,
+    687
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-merganser/438647233.png",
+   "w": 496,
+   "h": 470,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.125,
+   "score": 0.904
+  },
+  "684616207": {
+   "photo_id": 684616207,
+   "frac": 0.112,
+   "ok": true,
+   "box": [
+    239,
+    382,
+    600,
+    664
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-merganser/684616207.png",
+   "w": 361,
+   "h": 282,
+   "touch": 0,
+   "main": 0.464,
+   "kfrac": 0.052,
+   "score": 0.296
+  },
+  "306159101": {
+   "photo_id": 306159101,
+   "frac": 0.124,
+   "ok": true,
+   "box": [
+    317,
+    117,
+    769,
+    629
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-merganser/306159101.png",
+   "w": 452,
+   "h": 512,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.124,
+   "score": 0.904
+  },
+  "298056701": {
+   "photo_id": 298056701,
+   "frac": 0.048,
+   "ok": true,
+   "box": [
+    461,
+    357,
+    673,
+    582
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/common-merganser/298056701.png",
+   "w": 212,
+   "h": 225,
+   "touch": 0,
+   "main": 0.538,
+   "kfrac": 0.026,
+   "score": 0.344
+  },
+  "619115476": {
+   "photo_id": 619115476,
+   "frac": 0.002,
+   "ok": false
+  },
+  "619115477": {
+   "photo_id": 619115477,
+   "frac": 0.43,
+   "ok": true,
+   "box": [
+    0,
+    20,
+    771,
+    855
+   ],
+   "src_w": 771,
+   "src_h": 1024,
+   "png": "cut/common-merganser/619115477.png",
+   "w": 771,
+   "h": 835,
+   "touch": 2,
+   "main": 0.999,
+   "kfrac": 0.429,
+   "score": 0.09
+  },
+  "619115518": {
+   "photo_id": 619115518,
+   "frac": 0.001,
+   "ok": false
+  },
+  "472059522": {
+   "photo_id": 472059522,
+   "frac": 0.001,
+   "ok": false
+  }
+ },
+ "european-robin": {
+  "226197677": {
+   "photo_id": 226197677,
+   "frac": 0.153,
+   "ok": true,
+   "box": [
+    323,
+    65,
+    831,
+    441
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/european-robin/226197677.png",
+   "w": 508,
+   "h": 376,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.153,
+   "score": 0.933
+  },
+  "113261591": {
+   "photo_id": 113261591,
+   "frac": 0.113,
+   "ok": true,
+   "box": [
+    136,
+    213,
+    742,
+    870
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/european-robin/113261591.png",
+   "w": 606,
+   "h": 657,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.113,
+   "score": 0.893
+  },
+  "283847870": {
+   "photo_id": 283847870,
+   "frac": 0.011,
+   "ok": true,
+   "box": [
+    0,
+    367,
+    842,
+    576
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-robin/283847870.png",
+   "w": 842,
+   "h": 209,
+   "touch": 1,
+   "main": 0.717,
+   "kfrac": 0.008,
+   "score": 0.155
+  },
+  "305885324": {
+   "photo_id": 305885324,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    426,
+    209,
+    659,
+    466
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-robin/305885324.png",
+   "w": 233,
+   "h": 257,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.037,
+   "score": 0.817
+  },
+  "283840943": {
+   "photo_id": 283840943,
+   "frac": 0.027,
+   "ok": true,
+   "box": [
+    177,
+    285,
+    541,
+    483
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-robin/283840943.png",
+   "w": 364,
+   "h": 198,
+   "touch": 0,
+   "main": 0.734,
+   "kfrac": 0.02,
+   "score": 0.534
+  },
+  "513455150": {
+   "photo_id": 513455150,
+   "frac": 0.004,
+   "ok": false
+  },
+  "283841445": {
+   "photo_id": 283841445,
+   "frac": 0.11,
+   "ok": true,
+   "box": [
+    0,
+    121,
+    635,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-robin/283841445.png",
+   "w": 635,
+   "h": 562,
+   "touch": 2,
+   "main": 0.997,
+   "kfrac": 0.109,
+   "score": 0.187
+  },
+  "385494250": {
+   "photo_id": 385494250,
+   "frac": 0.022,
+   "ok": true,
+   "box": [
+    242,
+    384,
+    582,
+    624
+   ],
+   "src_w": 952,
+   "src_h": 1024,
+   "png": "cut/european-robin/385494250.png",
+   "w": 340,
+   "h": 240,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.022,
+   "score": 0.802
+  },
+  "634677183": {
+   "photo_id": 634677183,
+   "frac": 0.009,
+   "ok": true,
+   "box": [
+    309,
+    292,
+    509,
+    787
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/european-robin/634677183.png",
+   "w": 200,
+   "h": 495,
+   "touch": 0,
+   "main": 0.905,
+   "kfrac": 0.008,
+   "score": 0.693
+  },
+  "613895837": {
+   "photo_id": 613895837,
+   "frac": 0.095,
+   "ok": true,
+   "box": [
+    258,
+    266,
+    549,
+    699
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/european-robin/613895837.png",
+   "w": 291,
+   "h": 433,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.095,
+   "score": 0.875
+  },
+  "609205474": {
+   "photo_id": 609205474,
+   "frac": 0.044,
+   "ok": true,
+   "box": [
+    166,
+    117,
+    512,
+    347
+   ],
+   "src_w": 1024,
+   "src_h": 581,
+   "png": "cut/european-robin/609205474.png",
+   "w": 346,
+   "h": 230,
+   "touch": 0,
+   "main": 0.985,
+   "kfrac": 0.043,
+   "score": 0.808
+  },
+  "631296285": {
+   "photo_id": 631296285,
+   "frac": 0.004,
+   "ok": false
+  }
+ },
+ "great-tit": {
+  "226630538": {
+   "photo_id": 226630538,
+   "frac": 0.11,
+   "ok": true,
+   "box": [
+    0,
+    249,
+    459,
+    712
+   ],
+   "src_w": 577,
+   "src_h": 1024,
+   "png": "cut/great-tit/226630538.png",
+   "w": 459,
+   "h": 463,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.11,
+   "score": 0.54
+  },
+  "283004152": {
+   "photo_id": 283004152,
+   "frac": 0.022,
+   "ok": true,
+   "box": [
+    371,
+    279,
+    802,
+    459
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/great-tit/283004152.png",
+   "w": 431,
+   "h": 180,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.022,
+   "score": 0.802
+  },
+  "283000379": {
+   "photo_id": 283000379,
+   "frac": 0.007,
+   "ok": false
+  },
+  "282996684": {
+   "photo_id": 282996684,
+   "frac": 0.064,
+   "ok": true,
+   "box": [
+    109,
+    287,
+    616,
+    570
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/great-tit/282996684.png",
+   "w": 507,
+   "h": 283,
+   "touch": 0,
+   "main": 0.843,
+   "kfrac": 0.054,
+   "score": 0.677
+  },
+  "385644825": {
+   "photo_id": 385644825,
+   "frac": 0.014,
+   "ok": true,
+   "box": [
+    247,
+    407,
+    354,
+    538
+   ],
+   "src_w": 576,
+   "src_h": 1024,
+   "png": "cut/great-tit/385644825.png",
+   "w": 107,
+   "h": 131,
+   "touch": 0,
+   "main": 0.998,
+   "kfrac": 0.014,
+   "score": 0.793
+  },
+  "484680747": {
+   "photo_id": 484680747,
+   "frac": 0.092,
+   "ok": true,
+   "box": [
+    230,
+    183,
+    735,
+    623
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/great-tit/484680747.png",
+   "w": 505,
+   "h": 440,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.092,
+   "score": 0.872
+  },
+  "84169898": {
+   "photo_id": 84169898,
+   "frac": 0.007,
+   "ok": false
+  },
+  "724426613": {
+   "photo_id": 724426613,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    273,
+    302,
+    376,
+    451
+   ],
+   "src_w": 756,
+   "src_h": 718,
+   "png": "cut/great-tit/724426613.png",
+   "w": 103,
+   "h": 149,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.01,
+   "score": 0.79
+  },
+  "318436858": {
+   "photo_id": 318436858,
+   "frac": 0.008,
+   "ok": true,
+   "box": [
+    160,
+    252,
+    298,
+    360
+   ],
+   "src_w": 1024,
+   "src_h": 803,
+   "png": "cut/great-tit/318436858.png",
+   "w": 138,
+   "h": 108,
+   "touch": 0,
+   "main": 0.274,
+   "kfrac": 0.002,
+   "score": 0.057
+  },
+  "152717325": {
+   "photo_id": 152717325,
+   "frac": 0.357,
+   "ok": true,
+   "box": [
+    38,
+    0,
+    576,
+    1014
+   ],
+   "src_w": 576,
+   "src_h": 1024,
+   "png": "cut/great-tit/152717325.png",
+   "w": 538,
+   "h": 1014,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.357,
+   "score": 0.163
+  },
+  "771911440": {
+   "photo_id": 771911440,
+   "frac": 0.018,
+   "ok": true,
+   "box": [
+    373,
+    311,
+    618,
+    529
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/great-tit/771911440.png",
+   "w": 245,
+   "h": 218,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.018,
+   "score": 0.798
+  },
+  "484681454": {
+   "photo_id": 484681454,
+   "frac": 0.079,
+   "ok": true,
+   "box": [
+    0,
+    0,
+    946,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/great-tit/484681454.png",
+   "w": 946,
+   "h": 683,
+   "touch": 3,
+   "main": 0.958,
+   "kfrac": 0.076,
+   "score": -0.236
+  }
+ },
+ "eurasian-nuthatch": {
+  "771234907": {
+   "photo_id": 771234907,
+   "frac": 0.004,
+   "ok": false
+  },
+  "385665538": {
+   "photo_id": 385665538,
+   "frac": 0.141,
+   "ok": true,
+   "box": [
+    0,
+    172,
+    1024,
+    670
+   ],
+   "src_w": 1024,
+   "src_h": 1012,
+   "png": "cut/eurasian-nuthatch/385665538.png",
+   "w": 1024,
+   "h": 498,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.141,
+   "score": 0.221
+  },
+  "283822077": {
+   "photo_id": 283822077,
+   "frac": 0.109,
+   "ok": true,
+   "box": [
+    357,
+    0,
+    763,
+    539
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-nuthatch/283822077.png",
+   "w": 406,
+   "h": 539,
+   "touch": 1,
+   "main": 0.996,
+   "kfrac": 0.108,
+   "score": 0.535
+  },
+  "282997234": {
+   "photo_id": 282997234,
+   "frac": 0.019,
+   "ok": true,
+   "box": [
+    397,
+    267,
+    663,
+    386
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-nuthatch/282997234.png",
+   "w": 266,
+   "h": 119,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.019,
+   "score": 0.799
+  },
+  "152717219": {
+   "photo_id": 152717219,
+   "frac": 0.112,
+   "ok": true,
+   "box": [
+    222,
+    11,
+    486,
+    496
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/eurasian-nuthatch/152717219.png",
+   "w": 264,
+   "h": 485,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.112,
+   "score": 0.892
+  },
+  "321135903": {
+   "photo_id": 321135903,
+   "frac": 0.025,
+   "ok": true,
+   "box": [
+    0,
+    779,
+    109,
+    1024
+   ],
+   "src_w": 576,
+   "src_h": 1024,
+   "png": "cut/eurasian-nuthatch/321135903.png",
+   "w": 109,
+   "h": 245,
+   "touch": 2,
+   "main": 0.501,
+   "kfrac": 0.013,
+   "score": -0.406
+  },
+  "305885938": {
+   "photo_id": 305885938,
+   "frac": 0.088,
+   "ok": true,
+   "box": [
+    236,
+    150,
+    751,
+    480
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-nuthatch/305885938.png",
+   "w": 515,
+   "h": 330,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.088,
+   "score": 0.868
+  },
+  "305885366": {
+   "photo_id": 305885366,
+   "frac": 0.023,
+   "ok": true,
+   "box": [
+    388,
+    203,
+    564,
+    444
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-nuthatch/305885366.png",
+   "w": 176,
+   "h": 241,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.023,
+   "score": 0.803
+  },
+  "283835487": {
+   "photo_id": 283835487,
+   "frac": 0.007,
+   "ok": false
+  },
+  "152717297": {
+   "photo_id": 152717297,
+   "frac": 0.085,
+   "ok": true,
+   "box": [
+    350,
+    166,
+    771,
+    547
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/eurasian-nuthatch/152717297.png",
+   "w": 421,
+   "h": 381,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.085,
+   "score": 0.865
+  },
+  "750531525": {
+   "photo_id": 750531525,
+   "frac": 0.007,
+   "ok": false
+  },
+  "335018390": {
+   "photo_id": 335018390,
+   "frac": 0.015,
+   "ok": true,
+   "box": [
+    426,
+    377,
+    679,
+    481
+   ],
+   "src_w": 1024,
+   "src_h": 810,
+   "png": "cut/eurasian-nuthatch/335018390.png",
+   "w": 253,
+   "h": 104,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.015,
+   "score": 0.795
+  }
+ },
+ "eurasian-blackbird": {
+  "152717251": {
+   "photo_id": 152717251,
+   "frac": 0.115,
+   "ok": true,
+   "box": [
+    104,
+    77,
+    515,
+    512
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/eurasian-blackbird/152717251.png",
+   "w": 411,
+   "h": 435,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.115,
+   "score": 0.895
+  },
+  "513702193": {
+   "photo_id": 513702193,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    482,
+    606,
+    649,
+    898
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/eurasian-blackbird/513702193.png",
+   "w": 167,
+   "h": 292,
+   "touch": 0,
+   "main": 0.94,
+   "kfrac": 0.009,
+   "score": 0.729
+  },
+  "484684246": {
+   "photo_id": 484684246,
+   "frac": 0.075,
+   "ok": true,
+   "box": [
+    194,
+    165,
+    725,
+    413
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-blackbird/484684246.png",
+   "w": 531,
+   "h": 248,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.075,
+   "score": 0.855
+  },
+  "283830534": {
+   "photo_id": 283830534,
+   "frac": 0.016,
+   "ok": true,
+   "box": [
+    483,
+    217,
+    602,
+    436
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-blackbird/283830534.png",
+   "w": 119,
+   "h": 219,
+   "touch": 0,
+   "main": 0.993,
+   "kfrac": 0.016,
+   "score": 0.79
+  },
+  "771911468": {
+   "photo_id": 771911468,
+   "frac": 0.011,
+   "ok": true,
+   "box": [
+    310,
+    324,
+    543,
+    483
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-blackbird/771911468.png",
+   "w": 233,
+   "h": 159,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.011,
+   "score": 0.791
+  },
+  "283814779": {
+   "photo_id": 283814779,
+   "frac": 0.052,
+   "ok": true,
+   "box": [
+    230,
+    197,
+    584,
+    538
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-blackbird/283814779.png",
+   "w": 354,
+   "h": 341,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.052,
+   "score": 0.832
+  },
+  "771911431": {
+   "photo_id": 771911431,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    458,
+    269,
+    605,
+    461
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-blackbird/771911431.png",
+   "w": 147,
+   "h": 192,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.021,
+   "score": 0.801
+  },
+  "83048574": {
+   "photo_id": 83048574,
+   "frac": 0.003,
+   "ok": false
+  },
+  "158331112": {
+   "photo_id": 158331112,
+   "frac": 0.044,
+   "ok": true,
+   "box": [
+    172,
+    149,
+    352,
+    309
+   ],
+   "src_w": 478,
+   "src_h": 478,
+   "png": "cut/eurasian-blackbird/158331112.png",
+   "w": 180,
+   "h": 160,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.044,
+   "score": 0.824
+  },
+  "196477645": {
+   "photo_id": 196477645,
+   "frac": 0.001,
+   "ok": false
+  },
+  "596929482": {
+   "photo_id": 596929482,
+   "frac": 0.014,
+   "ok": true,
+   "box": [
+    405,
+    359,
+    533,
+    524
+   ],
+   "src_w": 1024,
+   "src_h": 1006,
+   "png": "cut/eurasian-blackbird/596929482.png",
+   "w": 128,
+   "h": 165,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.014,
+   "score": 0.794
+  },
+  "493850376": {
+   "photo_id": 493850376,
+   "frac": 0.069,
+   "ok": true,
+   "box": [
+    0,
+    272,
+    814,
+    486
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-blackbird/493850376.png",
+   "w": 814,
+   "h": 214,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.069,
+   "score": 0.498
+  }
+ },
+ "song-thrush": {
+  "305885956": {
+   "photo_id": 305885956,
+   "frac": 0.006,
+   "ok": false
+  },
+  "283839738": {
+   "photo_id": 283839738,
+   "frac": 0.006,
+   "ok": false
+  },
+  "513448500": {
+   "photo_id": 513448500,
+   "frac": 0.002,
+   "ok": false
+  },
+  "283081376": {
+   "photo_id": 283081376,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    432,
+    254,
+    538,
+    457
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/song-thrush/283081376.png",
+   "w": 106,
+   "h": 203,
+   "touch": 0,
+   "main": 0.998,
+   "kfrac": 0.013,
+   "score": 0.791
+  },
+  "306159074": {
+   "photo_id": 306159074,
+   "frac": 0.048,
+   "ok": true,
+   "box": [
+    328,
+    142,
+    587,
+    493
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/song-thrush/306159074.png",
+   "w": 259,
+   "h": 351,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.048,
+   "score": 0.828
+  },
+  "167011801": {
+   "photo_id": 167011801,
+   "frac": 0.043,
+   "ok": true,
+   "box": [
+    297,
+    188,
+    760,
+    471
+   ],
+   "src_w": 1024,
+   "src_h": 681,
+   "png": "cut/song-thrush/167011801.png",
+   "w": 463,
+   "h": 283,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.043,
+   "score": 0.823
+  },
+  "538939969": {
+   "photo_id": 538939969,
+   "frac": 0.022,
+   "ok": true,
+   "box": [
+    215,
+    407,
+    478,
+    667
+   ],
+   "src_w": 769,
+   "src_h": 1024,
+   "png": "cut/song-thrush/538939969.png",
+   "w": 263,
+   "h": 260,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.022,
+   "score": 0.801
+  },
+  "202254809": {
+   "photo_id": 202254809,
+   "frac": 0.053,
+   "ok": true,
+   "box": [
+    0,
+    0,
+    952,
+    704
+   ],
+   "src_w": 1024,
+   "src_h": 704,
+   "png": "cut/song-thrush/202254809.png",
+   "w": 952,
+   "h": 704,
+   "touch": 3,
+   "main": 0.947,
+   "kfrac": 0.05,
+   "score": -0.272
+  },
+  "486108191": {
+   "photo_id": 486108191,
+   "frac": 0.029,
+   "ok": true,
+   "box": [
+    256,
+    217,
+    434,
+    466
+   ],
+   "src_w": 683,
+   "src_h": 910,
+   "png": "cut/song-thrush/486108191.png",
+   "w": 178,
+   "h": 249,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.029,
+   "score": 0.809
+  },
+  "395677717": {
+   "photo_id": 395677717,
+   "frac": 0.063,
+   "ok": true,
+   "box": [
+    377,
+    189,
+    820,
+    524
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/song-thrush/395677717.png",
+   "w": 443,
+   "h": 335,
+   "touch": 0,
+   "main": 0.996,
+   "kfrac": 0.063,
+   "score": 0.839
+  },
+  "636111874": {
+   "photo_id": 636111874,
+   "frac": 0.027,
+   "ok": true,
+   "box": [
+    274,
+    338,
+    544,
+    940
+   ],
+   "src_w": 1024,
+   "src_h": 940,
+   "png": "cut/song-thrush/636111874.png",
+   "w": 270,
+   "h": 602,
+   "touch": 1,
+   "main": 0.94,
+   "kfrac": 0.026,
+   "score": 0.396
+  },
+  "270167252": {
+   "photo_id": 270167252,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    364,
+    287,
+    567,
+    517
+   ],
+   "src_w": 1024,
+   "src_h": 677,
+   "png": "cut/song-thrush/270167252.png",
+   "w": 203,
+   "h": 230,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.021,
+   "score": 0.8
+  }
+ },
+ "grey-heron": {
+  "724426390": {
+   "photo_id": 724426390,
+   "frac": 0.161,
+   "ok": true,
+   "box": [
+    39,
+    328,
+    715,
+    885
+   ],
+   "src_w": 854,
+   "src_h": 1024,
+   "png": "cut/grey-heron/724426390.png",
+   "w": 676,
+   "h": 557,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.161,
+   "score": 0.941
+  },
+  "745311455": {
+   "photo_id": 745311455,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    321,
+    335,
+    472,
+    527
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/grey-heron/745311455.png",
+   "w": 151,
+   "h": 192,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.012,
+   "score": 0.791
+  },
+  "84052814": {
+   "photo_id": 84052814,
+   "frac": 0.0,
+   "ok": false
+  },
+  "438649388": {
+   "photo_id": 438649388,
+   "frac": 0.023,
+   "ok": true,
+   "box": [
+    229,
+    178,
+    463,
+    410
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/grey-heron/438649388.png",
+   "w": 234,
+   "h": 232,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.023,
+   "score": 0.803
+  },
+  "593035279": {
+   "photo_id": 593035279,
+   "frac": 0.028,
+   "ok": true,
+   "box": [
+    376,
+    220,
+    822,
+    497
+   ],
+   "src_w": 1024,
+   "src_h": 789,
+   "png": "cut/grey-heron/593035279.png",
+   "w": 446,
+   "h": 277,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.028,
+   "score": 0.808
+  },
+  "125116324": {
+   "photo_id": 125116324,
+   "frac": 0.043,
+   "ok": true,
+   "box": [
+    315,
+    155,
+    571,
+    655
+   ],
+   "src_w": 1024,
+   "src_h": 662,
+   "png": "cut/grey-heron/125116324.png",
+   "w": 256,
+   "h": 500,
+   "touch": 0,
+   "main": 0.959,
+   "kfrac": 0.041,
+   "score": 0.78
+  },
+  "284010196": {
+   "photo_id": 284010196,
+   "frac": 0.002,
+   "ok": false
+  },
+  "143222870": {
+   "photo_id": 143222870,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    378,
+    225,
+    721,
+    306
+   ],
+   "src_w": 1024,
+   "src_h": 684,
+   "png": "cut/grey-heron/143222870.png",
+   "w": 343,
+   "h": 81,
+   "touch": 0,
+   "main": 0.535,
+   "kfrac": 0.005,
+   "score": 0.32
+  },
+  "388921478": {
+   "photo_id": 388921478,
+   "frac": 0.02,
+   "ok": true,
+   "box": [
+    317,
+    256,
+    589,
+    643
+   ],
+   "src_w": 1006,
+   "src_h": 1024,
+   "png": "cut/grey-heron/388921478.png",
+   "w": 272,
+   "h": 387,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.02,
+   "score": 0.8
+  },
+  "388921610": {
+   "photo_id": 388921610,
+   "frac": 0.064,
+   "ok": true,
+   "box": [
+    305,
+    244,
+    774,
+    678
+   ],
+   "src_w": 1024,
+   "src_h": 953,
+   "png": "cut/grey-heron/388921610.png",
+   "w": 469,
+   "h": 434,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.064,
+   "score": 0.844
+  },
+  "202254553": {
+   "photo_id": 202254553,
+   "frac": 0.018,
+   "ok": true,
+   "box": [
+    265,
+    383,
+    509,
+    728
+   ],
+   "src_w": 872,
+   "src_h": 1024,
+   "png": "cut/grey-heron/202254553.png",
+   "w": 244,
+   "h": 345,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.018,
+   "score": 0.798
+  },
+  "328158046": {
+   "photo_id": 328158046,
+   "frac": 0.227,
+   "ok": true,
+   "box": [
+    67,
+    237,
+    797,
+    763
+   ],
+   "src_w": 1024,
+   "src_h": 763,
+   "png": "cut/grey-heron/328158046.png",
+   "w": 730,
+   "h": 526,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.227,
+   "score": 0.643
+  }
+ },
+ "eurasian-jay": {
+  "161327879": {
+   "photo_id": 161327879,
+   "frac": 0.06,
+   "ok": true,
+   "box": [
+    519,
+    318,
+    970,
+    768
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-jay/161327879.png",
+   "w": 451,
+   "h": 450,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.06,
+   "score": 0.49
+  },
+  "84037693": {
+   "photo_id": 84037693,
+   "frac": 0.0,
+   "ok": false
+  },
+  "227114515": {
+   "photo_id": 227114515,
+   "frac": 0.085,
+   "ok": true,
+   "box": [
+    440,
+    147,
+    736,
+    542
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/eurasian-jay/227114515.png",
+   "w": 296,
+   "h": 395,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.085,
+   "score": 0.865
+  },
+  "306159430": {
+   "photo_id": 306159430,
+   "frac": 0.079,
+   "ok": true,
+   "box": [
+    371,
+    169,
+    716,
+    487
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-jay/306159430.png",
+   "w": 345,
+   "h": 318,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.079,
+   "score": 0.859
+  },
+  "625447064": {
+   "photo_id": 625447064,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    61,
+    486,
+    255,
+    858
+   ],
+   "src_w": 576,
+   "src_h": 1024,
+   "png": "cut/eurasian-jay/625447064.png",
+   "w": 194,
+   "h": 372,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.037,
+   "score": 0.817
+  },
+  "438643814": {
+   "photo_id": 438643814,
+   "frac": 0.024,
+   "ok": true,
+   "box": [
+    121,
+    449,
+    416,
+    633
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-jay/438643814.png",
+   "w": 295,
+   "h": 184,
+   "touch": 0,
+   "main": 0.958,
+   "kfrac": 0.023,
+   "score": 0.761
+  },
+  "429290194": {
+   "photo_id": 429290194,
+   "frac": 0.149,
+   "ok": true,
+   "box": [
+    215,
+    151,
+    628,
+    974
+   ],
+   "src_w": 1024,
+   "src_h": 1020,
+   "png": "cut/eurasian-jay/429290194.png",
+   "w": 413,
+   "h": 823,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.149,
+   "score": 0.929
+  },
+  "145196603": {
+   "photo_id": 145196603,
+   "frac": 0.031,
+   "ok": true,
+   "box": [
+    410,
+    152,
+    830,
+    546
+   ],
+   "src_w": 1024,
+   "src_h": 646,
+   "png": "cut/eurasian-jay/145196603.png",
+   "w": 420,
+   "h": 394,
+   "touch": 0,
+   "main": 0.962,
+   "kfrac": 0.029,
+   "score": 0.771
+  },
+  "225555078": {
+   "photo_id": 225555078,
+   "frac": 0.143,
+   "ok": true,
+   "box": [
+    162,
+    77,
+    790,
+    609
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-jay/225555078.png",
+   "w": 628,
+   "h": 532,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.143,
+   "score": 0.923
+  },
+  "189219418": {
+   "photo_id": 189219418,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    294,
+    325,
+    571,
+    436
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-jay/189219418.png",
+   "w": 277,
+   "h": 111,
+   "touch": 0,
+   "main": 0.773,
+   "kfrac": 0.016,
+   "score": 0.569
+  },
+  "158330980": {
+   "photo_id": 158330980,
+   "frac": 0.047,
+   "ok": true,
+   "box": [
+    81,
+    173,
+    390,
+    359
+   ],
+   "src_w": 560,
+   "src_h": 560,
+   "png": "cut/eurasian-jay/158330980.png",
+   "w": 309,
+   "h": 186,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.047,
+   "score": 0.827
+  },
+  "431527189": {
+   "photo_id": 431527189,
+   "frac": 0.134,
+   "ok": true,
+   "box": [
+    306,
+    139,
+    686,
+    829
+   ],
+   "src_w": 1024,
+   "src_h": 942,
+   "png": "cut/eurasian-jay/431527189.png",
+   "w": 380,
+   "h": 690,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.134,
+   "score": 0.914
+  }
+ },
+ "grey-wagtail": {
+  "68209755": {
+   "photo_id": 68209755,
+   "frac": 0.016,
+   "ok": true,
+   "box": [
+    310,
+    271,
+    475,
+    564
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/grey-wagtail/68209755.png",
+   "w": 165,
+   "h": 293,
+   "touch": 0,
+   "main": 0.719,
+   "kfrac": 0.012,
+   "score": 0.511
+  },
+  "385642534": {
+   "photo_id": 385642534,
+   "frac": 0.043,
+   "ok": true,
+   "box": [
+    0,
+    0,
+    444,
+    632
+   ],
+   "src_w": 855,
+   "src_h": 1024,
+   "png": "cut/grey-wagtail/385642534.png",
+   "w": 444,
+   "h": 632,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.043,
+   "score": 0.123
+  },
+  "68210800": {
+   "photo_id": 68210800,
+   "frac": 0.039,
+   "ok": true,
+   "box": [
+    507,
+    380,
+    808,
+    617
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/grey-wagtail/68210800.png",
+   "w": 301,
+   "h": 237,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.039,
+   "score": 0.819
+  },
+  "385659967": {
+   "photo_id": 385659967,
+   "frac": 0.137,
+   "ok": true,
+   "box": [
+    0,
+    291,
+    778,
+    900
+   ],
+   "src_w": 778,
+   "src_h": 1024,
+   "png": "cut/grey-wagtail/385659967.png",
+   "w": 778,
+   "h": 609,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.137,
+   "score": 0.217
+  },
+  "283003997": {
+   "photo_id": 283003997,
+   "frac": 0.025,
+   "ok": true,
+   "box": [
+    304,
+    12,
+    748,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/grey-wagtail/283003997.png",
+   "w": 444,
+   "h": 671,
+   "touch": 1,
+   "main": 0.86,
+   "kfrac": 0.022,
+   "score": 0.312
+  },
+  "183018144": {
+   "photo_id": 183018144,
+   "frac": 0.004,
+   "ok": false
+  },
+  "549292549": {
+   "photo_id": 549292549,
+   "frac": 0.606,
+   "ok": true,
+   "box": [
+    461,
+    0,
+    893,
+    576
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/grey-wagtail/549292549.png",
+   "w": 432,
+   "h": 576,
+   "touch": 2,
+   "main": 0.587,
+   "kfrac": 0.356,
+   "score": -0.249
+  },
+  "766256830": {
+   "photo_id": 766256830,
+   "frac": 0.066,
+   "ok": true,
+   "box": [
+    52,
+    372,
+    464,
+    682
+   ],
+   "src_w": 771,
+   "src_h": 1024,
+   "png": "cut/grey-wagtail/766256830.png",
+   "w": 412,
+   "h": 310,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.066,
+   "score": 0.846
+  },
+  "525713998": {
+   "photo_id": 525713998,
+   "frac": 0.04,
+   "ok": true,
+   "box": [
+    282,
+    227,
+    697,
+    507
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/grey-wagtail/525713998.png",
+   "w": 415,
+   "h": 280,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.04,
+   "score": 0.82
+  },
+  "750061143": {
+   "photo_id": 750061143,
+   "frac": 0.007,
+   "ok": false
+  },
+  "449894521": {
+   "photo_id": 449894521,
+   "frac": 0.044,
+   "ok": true,
+   "box": [
+    149,
+    134,
+    728,
+    651
+   ],
+   "src_w": 1024,
+   "src_h": 651,
+   "png": "cut/grey-wagtail/449894521.png",
+   "w": 579,
+   "h": 517,
+   "touch": 1,
+   "main": 0.969,
+   "kfrac": 0.042,
+   "score": 0.441
+  },
+  "433155186": {
+   "photo_id": 433155186,
+   "frac": 0.075,
+   "ok": true,
+   "box": [
+    97,
+    315,
+    922,
+    681
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/grey-wagtail/433155186.png",
+   "w": 825,
+   "h": 366,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.075,
+   "score": 0.855
+  }
+ },
+ "eurasian-blackcap": {
+  "283003415": {
+   "photo_id": 283003415,
+   "frac": 0.007,
+   "ok": false
+  },
+  "283816044": {
+   "photo_id": 283816044,
+   "frac": 0.039,
+   "ok": true,
+   "box": [
+    321,
+    266,
+    723,
+    459
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-blackcap/283816044.png",
+   "w": 402,
+   "h": 193,
+   "touch": 0,
+   "main": 0.987,
+   "kfrac": 0.039,
+   "score": 0.805
+  },
+  "152717474": {
+   "photo_id": 152717474,
+   "frac": 0.048,
+   "ok": true,
+   "box": [
+    348,
+    139,
+    582,
+    482
+   ],
+   "src_w": 1024,
+   "src_h": 735,
+   "png": "cut/eurasian-blackcap/152717474.png",
+   "w": 234,
+   "h": 343,
+   "touch": 0,
+   "main": 0.899,
+   "kfrac": 0.044,
+   "score": 0.722
+  },
+  "283771297": {
+   "photo_id": 283771297,
+   "frac": 0.002,
+   "ok": false
+  },
+  "250572773": {
+   "photo_id": 250572773,
+   "frac": 0.019,
+   "ok": true,
+   "box": [
+    442,
+    232,
+    610,
+    436
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-blackcap/250572773.png",
+   "w": 168,
+   "h": 204,
+   "touch": 0,
+   "main": 0.426,
+   "kfrac": 0.008,
+   "score": 0.214
+  },
+  "563621194": {
+   "photo_id": 563621194,
+   "frac": 0.241,
+   "ok": true,
+   "box": [
+    213,
+    77,
+    868,
+    767
+   ],
+   "src_w": 1024,
+   "src_h": 767,
+   "png": "cut/eurasian-blackcap/563621194.png",
+   "w": 655,
+   "h": 690,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.241,
+   "score": 0.629
+  },
+  "306776542": {
+   "photo_id": 306776542,
+   "frac": 0.079,
+   "ok": true,
+   "box": [
+    371,
+    123,
+    656,
+    567
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/eurasian-blackcap/306776542.png",
+   "w": 285,
+   "h": 444,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.079,
+   "score": 0.859
+  },
+  "168602043": {
+   "photo_id": 168602043,
+   "frac": 0.005,
+   "ok": false
+  },
+  "655915679": {
+   "photo_id": 655915679,
+   "frac": 0.063,
+   "ok": true,
+   "box": [
+    196,
+    241,
+    495,
+    498
+   ],
+   "src_w": 691,
+   "src_h": 691,
+   "png": "cut/eurasian-blackcap/655915679.png",
+   "w": 299,
+   "h": 257,
+   "touch": 0,
+   "main": 0.997,
+   "kfrac": 0.063,
+   "score": 0.84
+  },
+  "126897032": {
+   "photo_id": 126897032,
+   "frac": 0.131,
+   "ok": true,
+   "box": [
+    254,
+    91,
+    409,
+    339
+   ],
+   "src_w": 445,
+   "src_h": 445,
+   "png": "cut/eurasian-blackcap/126897032.png",
+   "w": 155,
+   "h": 248,
+   "touch": 0,
+   "main": 0.762,
+   "kfrac": 0.1,
+   "score": 0.642
+  },
+  "770379039": {
+   "photo_id": 770379039,
+   "frac": 0.036,
+   "ok": true,
+   "box": [
+    365,
+    243,
+    686,
+    508
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/eurasian-blackcap/770379039.png",
+   "w": 321,
+   "h": 265,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.036,
+   "score": 0.816
+  },
+  "457502919": {
+   "photo_id": 457502919,
+   "frac": 0.0,
+   "ok": false
+  }
+ },
+ "black-redstart": {
+  "226631059": {
+   "photo_id": 226631059,
+   "frac": 0.103,
+   "ok": true,
+   "box": [
+    114,
+    330,
+    426,
+    786
+   ],
+   "src_w": 577,
+   "src_h": 1024,
+   "png": "cut/black-redstart/226631059.png",
+   "w": 312,
+   "h": 456,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.103,
+   "score": 0.883
+  },
+  "226576240": {
+   "photo_id": 226576240,
+   "frac": 0.024,
+   "ok": true,
+   "box": [
+    558,
+    189,
+    689,
+    400
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/black-redstart/226576240.png",
+   "w": 131,
+   "h": 211,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.024,
+   "score": 0.804
+  },
+  "235330972": {
+   "photo_id": 235330972,
+   "frac": 0.02,
+   "ok": true,
+   "box": [
+    320,
+    323,
+    466,
+    560
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/black-redstart/235330972.png",
+   "w": 146,
+   "h": 237,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.02,
+   "score": 0.8
+  },
+  "186716707": {
+   "photo_id": 186716707,
+   "frac": 0.044,
+   "ok": true,
+   "box": [
+    188,
+    166,
+    352,
+    382
+   ],
+   "src_w": 512,
+   "src_h": 512,
+   "png": "cut/black-redstart/186716707.png",
+   "w": 164,
+   "h": 216,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.044,
+   "score": 0.824
+  },
+  "398125114": {
+   "photo_id": 398125114,
+   "frac": 0.129,
+   "ok": true,
+   "box": [
+    226,
+    165,
+    812,
+    537
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/black-redstart/398125114.png",
+   "w": 586,
+   "h": 372,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.129,
+   "score": 0.908
+  },
+  "671130656": {
+   "photo_id": 671130656,
+   "frac": 0.054,
+   "ok": true,
+   "box": [
+    0,
+    352,
+    893,
+    768
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/black-redstart/671130656.png",
+   "w": 893,
+   "h": 416,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.054,
+   "score": 0.134
+  },
+  "750514344": {
+   "photo_id": 750514344,
+   "frac": 0.077,
+   "ok": true,
+   "box": [
+    452,
+    83,
+    866,
+    389
+   ],
+   "src_w": 1024,
+   "src_h": 682,
+   "png": "cut/black-redstart/750514344.png",
+   "w": 414,
+   "h": 306,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.077,
+   "score": 0.857
+  },
+  "767447619": {
+   "photo_id": 767447619,
+   "frac": 0.132,
+   "ok": true,
+   "box": [
+    256,
+    68,
+    871,
+    635
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/black-redstart/767447619.png",
+   "w": 615,
+   "h": 567,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.132,
+   "score": 0.912
+  },
+  "761558285": {
+   "photo_id": 761558285,
+   "frac": 0.079,
+   "ok": true,
+   "box": [
+    222,
+    439,
+    718,
+    759
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/black-redstart/761558285.png",
+   "w": 496,
+   "h": 320,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.079,
+   "score": 0.859
+  },
+  "714438195": {
+   "photo_id": 714438195,
+   "frac": 0.194,
+   "ok": true,
+   "box": [
+    33,
+    130,
+    538,
+    487
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/black-redstart/714438195.png",
+   "w": 505,
+   "h": 357,
+   "touch": 0,
+   "main": 0.687,
+   "kfrac": 0.133,
+   "score": 0.6
+  },
+  "657293904": {
+   "photo_id": 657293904,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    332,
+    284,
+    505,
+    432
+   ],
+   "src_w": 1024,
+   "src_h": 746,
+   "png": "cut/black-redstart/657293904.png",
+   "w": 173,
+   "h": 148,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.013,
+   "score": 0.793
+  },
+  "408307005": {
+   "photo_id": 408307005,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    238,
+    281,
+    401,
+    409
+   ],
+   "src_w": 800,
+   "src_h": 587,
+   "png": "cut/black-redstart/408307005.png",
+   "w": 163,
+   "h": 128,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.012,
+   "score": 0.792
+  }
+ },
+ "marsh-tit": {
+  "71665341": {
+   "photo_id": 71665341,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    334,
+    364,
+    521,
+    479
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/marsh-tit/71665341.png",
+   "w": 187,
+   "h": 115,
+   "touch": 0,
+   "main": 0.936,
+   "kfrac": 0.01,
+   "score": 0.726
+  },
+  "283850208": {
+   "photo_id": 283850208,
+   "frac": 0.009,
+   "ok": true,
+   "box": [
+    430,
+    270,
+    544,
+    420
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/marsh-tit/283850208.png",
+   "w": 114,
+   "h": 150,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.009,
+   "score": 0.789
+  },
+  "306159514": {
+   "photo_id": 306159514,
+   "frac": 0.039,
+   "ok": true,
+   "box": [
+    389,
+    226,
+    690,
+    521
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/marsh-tit/306159514.png",
+   "w": 301,
+   "h": 295,
+   "touch": 0,
+   "main": 0.916,
+   "kfrac": 0.035,
+   "score": 0.732
+  },
+  "609021162": {
+   "photo_id": 609021162,
+   "frac": 0.111,
+   "ok": true,
+   "box": [
+    258,
+    161,
+    768,
+    1024
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/marsh-tit/609021162.png",
+   "w": 510,
+   "h": 863,
+   "touch": 2,
+   "main": 0.991,
+   "kfrac": 0.11,
+   "score": 0.181
+  },
+  "457292297": {
+   "photo_id": 457292297,
+   "frac": 0.057,
+   "ok": true,
+   "box": [
+    0,
+    107,
+    608,
+    657
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/marsh-tit/457292297.png",
+   "w": 608,
+   "h": 550,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.057,
+   "score": 0.487
+  },
+  "313692408": {
+   "photo_id": 313692408,
+   "frac": 0.003,
+   "ok": false
+  },
+  "138528614": {
+   "photo_id": 138528614,
+   "frac": 0.005,
+   "ok": false
+  },
+  "595784851": {
+   "photo_id": 595784851,
+   "frac": 0.256,
+   "ok": true,
+   "box": [
+    281,
+    0,
+    783,
+    628
+   ],
+   "src_w": 835,
+   "src_h": 829,
+   "png": "cut/marsh-tit/595784851.png",
+   "w": 502,
+   "h": 628,
+   "touch": 1,
+   "main": 0.999,
+   "kfrac": 0.256,
+   "score": 0.614
+  },
+  "582574739": {
+   "photo_id": 582574739,
+   "frac": 0.019,
+   "ok": true,
+   "box": [
+    0,
+    304,
+    471,
+    440
+   ],
+   "src_w": 822,
+   "src_h": 818,
+   "png": "cut/marsh-tit/582574739.png",
+   "w": 471,
+   "h": 136,
+   "touch": 1,
+   "main": 0.995,
+   "kfrac": 0.019,
+   "score": 0.444
+  },
+  "599862525": {
+   "photo_id": 599862525,
+   "frac": 0.014,
+   "ok": true,
+   "box": [
+    428,
+    256,
+    536,
+    415
+   ],
+   "src_w": 1024,
+   "src_h": 680,
+   "png": "cut/marsh-tit/599862525.png",
+   "w": 108,
+   "h": 159,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.014,
+   "score": 0.794
+  },
+  "215548001": {
+   "photo_id": 215548001,
+   "frac": 0.052,
+   "ok": true,
+   "box": [
+    278,
+    229,
+    638,
+    545
+   ],
+   "src_w": 1024,
+   "src_h": 684,
+   "png": "cut/marsh-tit/215548001.png",
+   "w": 360,
+   "h": 316,
+   "touch": 0,
+   "main": 0.998,
+   "kfrac": 0.052,
+   "score": 0.83
+  },
+  "551685552": {
+   "photo_id": 551685552,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    421,
+    385,
+    542,
+    607
+   ],
+   "src_w": 1024,
+   "src_h": 922,
+   "png": "cut/marsh-tit/551685552.png",
+   "w": 121,
+   "h": 222,
+   "touch": 0,
+   "main": 0.782,
+   "kfrac": 0.016,
+   "score": 0.579
+  }
+ },
+ "white-throated-dipper": {
+  "745304653": {
+   "photo_id": 745304653,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    494,
+    348,
+    646,
+    451
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/white-throated-dipper/745304653.png",
+   "w": 152,
+   "h": 103,
+   "touch": 0,
+   "main": 0.735,
+   "kfrac": 0.009,
+   "score": 0.524
+  },
+  "68209246": {
+   "photo_id": 68209246,
+   "frac": 0.042,
+   "ok": true,
+   "box": [
+    315,
+    319,
+    538,
+    712
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/white-throated-dipper/68209246.png",
+   "w": 223,
+   "h": 393,
+   "touch": 0,
+   "main": 0.715,
+   "kfrac": 0.03,
+   "score": 0.525
+  },
+  "68208940": {
+   "photo_id": 68208940,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    382,
+    342,
+    532,
+    594
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/white-throated-dipper/68208940.png",
+   "w": 150,
+   "h": 252,
+   "touch": 0,
+   "main": 0.819,
+   "kfrac": 0.017,
+   "score": 0.617
+  },
+  "750061168": {
+   "photo_id": 750061168,
+   "frac": 0.028,
+   "ok": true,
+   "box": [
+    483,
+    109,
+    840,
+    305
+   ],
+   "src_w": 1024,
+   "src_h": 682,
+   "png": "cut/white-throated-dipper/750061168.png",
+   "w": 357,
+   "h": 196,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.028,
+   "score": 0.808
+  },
+  "756086423": {
+   "photo_id": 756086423,
+   "frac": 0.005,
+   "ok": false
+  },
+  "79898645": {
+   "photo_id": 79898645,
+   "frac": 0.004,
+   "ok": false
+  },
+  "565412287": {
+   "photo_id": 565412287,
+   "frac": 0.018,
+   "ok": true,
+   "box": [
+    529,
+    206,
+    729,
+    398
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/white-throated-dipper/565412287.png",
+   "w": 200,
+   "h": 192,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.018,
+   "score": 0.798
+  },
+  "313621501": {
+   "photo_id": 313621501,
+   "frac": 0.02,
+   "ok": true,
+   "box": [
+    318,
+    208,
+    574,
+    381
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/white-throated-dipper/313621501.png",
+   "w": 256,
+   "h": 173,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.02,
+   "score": 0.8
+  },
+  "552258602": {
+   "photo_id": 552258602,
+   "frac": 0.016,
+   "ok": true,
+   "box": [
+    437,
+    231,
+    685,
+    360
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/white-throated-dipper/552258602.png",
+   "w": 248,
+   "h": 129,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.016,
+   "score": 0.796
+  },
+  "567737081": {
+   "photo_id": 567737081,
+   "frac": 0.0,
+   "ok": false
+  },
+  "750061140": {
+   "photo_id": 750061140,
+   "frac": 0.02,
+   "ok": true,
+   "box": [
+    176,
+    113,
+    430,
+    310
+   ],
+   "src_w": 1024,
+   "src_h": 682,
+   "png": "cut/white-throated-dipper/750061140.png",
+   "w": 254,
+   "h": 197,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.02,
+   "score": 0.8
+  },
+  "641695827": {
+   "photo_id": 641695827,
+   "frac": 0.04,
+   "ok": true,
+   "box": [
+    225,
+    324,
+    451,
+    510
+   ],
+   "src_w": 614,
+   "src_h": 819,
+   "png": "cut/white-throated-dipper/641695827.png",
+   "w": 226,
+   "h": 186,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.04,
+   "score": 0.82
+  }
+ },
+ "barn-swallow": {
+  "667400144": {
+   "photo_id": 667400144,
+   "frac": 0.038,
+   "ok": true,
+   "box": [
+    297,
+    298,
+    692,
+    527
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/barn-swallow/667400144.png",
+   "w": 395,
+   "h": 229,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.038,
+   "score": 0.818
+  },
+  "283846070": {
+   "photo_id": 283846070,
+   "frac": 0.022,
+   "ok": true,
+   "box": [
+    0,
+    0,
+    797,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/barn-swallow/283846070.png",
+   "w": 797,
+   "h": 683,
+   "touch": 1,
+   "main": 0.996,
+   "kfrac": 0.022,
+   "score": 0.448
+  },
+  "84153174": {
+   "photo_id": 84153174,
+   "frac": 0.0,
+   "ok": false
+  },
+  "152717196": {
+   "photo_id": 152717196,
+   "frac": 0.064,
+   "ok": true,
+   "box": [
+    261,
+    91,
+    731,
+    409
+   ],
+   "src_w": 954,
+   "src_h": 537,
+   "png": "cut/barn-swallow/152717196.png",
+   "w": 470,
+   "h": 318,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.064,
+   "score": 0.844
+  },
+  "771230942": {
+   "photo_id": 771230942,
+   "frac": 0.018,
+   "ok": true,
+   "box": [
+    417,
+    203,
+    574,
+    378
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/barn-swallow/771230942.png",
+   "w": 157,
+   "h": 175,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.018,
+   "score": 0.798
+  },
+  "84043714": {
+   "photo_id": 84043714,
+   "frac": 0.001,
+   "ok": false
+  },
+  "177816115": {
+   "photo_id": 177816115,
+   "frac": 0.132,
+   "ok": true,
+   "box": [
+    84,
+    159,
+    587,
+    464
+   ],
+   "src_w": 960,
+   "src_h": 575,
+   "png": "cut/barn-swallow/177816115.png",
+   "w": 503,
+   "h": 305,
+   "touch": 0,
+   "main": 0.989,
+   "kfrac": 0.13,
+   "score": 0.9
+  },
+  "653407076": {
+   "photo_id": 653407076,
+   "frac": 0.0,
+   "ok": false
+  },
+  "608359468": {
+   "photo_id": 608359468,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    383,
+    152,
+    1024,
+    620
+   ],
+   "src_w": 1024,
+   "src_h": 744,
+   "png": "cut/barn-swallow/608359468.png",
+   "w": 641,
+   "h": 468,
+   "touch": 1,
+   "main": 0.341,
+   "kfrac": 0.013,
+   "score": -0.217
+  },
+  "657293968": {
+   "photo_id": 657293968,
+   "frac": 0.063,
+   "ok": true,
+   "box": [
+    418,
+    260,
+    1014,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/barn-swallow/657293968.png",
+   "w": 596,
+   "h": 423,
+   "touch": 1,
+   "main": 0.737,
+   "kfrac": 0.046,
+   "score": 0.213
+  },
+  "588433765": {
+   "photo_id": 588433765,
+   "frac": 0.058,
+   "ok": true,
+   "box": [
+    151,
+    127,
+    1024,
+    632
+   ],
+   "src_w": 1024,
+   "src_h": 632,
+   "png": "cut/barn-swallow/588433765.png",
+   "w": 873,
+   "h": 505,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.058,
+   "score": 0.138
+  },
+  "313621489": {
+   "photo_id": 313621489,
+   "frac": 0.015,
+   "ok": true,
+   "box": [
+    412,
+    375,
+    545,
+    524
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/barn-swallow/313621489.png",
+   "w": 133,
+   "h": 149,
+   "touch": 0,
+   "main": 0.513,
+   "kfrac": 0.008,
+   "score": 0.301
+  }
+ },
+ "rock-pigeon": {
+  "651029014": {
+   "photo_id": 651029014,
+   "frac": 0.056,
+   "ok": true,
+   "box": [
+    281,
+    98,
+    572,
+    413
+   ],
+   "src_w": 1024,
+   "src_h": 771,
+   "png": "cut/rock-pigeon/651029014.png",
+   "w": 291,
+   "h": 315,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.056,
+   "score": 0.836
+  },
+  "283819462": {
+   "photo_id": 283819462,
+   "frac": 0.028,
+   "ok": true,
+   "box": [
+    472,
+    200,
+    672,
+    571
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/rock-pigeon/283819462.png",
+   "w": 200,
+   "h": 371,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.028,
+   "score": 0.808
+  },
+  "366495899": {
+   "photo_id": 366495899,
+   "frac": 0.015,
+   "ok": true,
+   "box": [
+    432,
+    291,
+    638,
+    493
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/rock-pigeon/366495899.png",
+   "w": 206,
+   "h": 202,
+   "touch": 0,
+   "main": 0.997,
+   "kfrac": 0.015,
+   "score": 0.792
+  },
+  "513711858": {
+   "photo_id": 513711858,
+   "frac": 0.062,
+   "ok": true,
+   "box": [
+    147,
+    408,
+    369,
+    1024
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/rock-pigeon/513711858.png",
+   "w": 222,
+   "h": 616,
+   "touch": 0,
+   "main": 0.706,
+   "kfrac": 0.044,
+   "score": 0.53
+  },
+  "651046629": {
+   "photo_id": 651046629,
+   "frac": 0.023,
+   "ok": true,
+   "box": [
+    357,
+    172,
+    531,
+    368
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/rock-pigeon/651046629.png",
+   "w": 174,
+   "h": 196,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.023,
+   "score": 0.803
+  },
+  "435448061": {
+   "photo_id": 435448061,
+   "frac": 0.157,
+   "ok": true,
+   "box": [
+    112,
+    338,
+    661,
+    940
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/rock-pigeon/435448061.png",
+   "w": 549,
+   "h": 602,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.157,
+   "score": 0.937
+  },
+  "268768010": {
+   "photo_id": 268768010,
+   "frac": 0.009,
+   "ok": true,
+   "box": [
+    157,
+    405,
+    293,
+    510
+   ],
+   "src_w": 579,
+   "src_h": 1024,
+   "png": "cut/rock-pigeon/268768010.png",
+   "w": 136,
+   "h": 105,
+   "touch": 0,
+   "main": 0.718,
+   "kfrac": 0.006,
+   "score": 0.504
+  },
+  "672952500": {
+   "photo_id": 672952500,
+   "frac": 0.047,
+   "ok": true,
+   "box": [
+    361,
+    207,
+    752,
+    492
+   ],
+   "src_w": 1024,
+   "src_h": 662,
+   "png": "cut/rock-pigeon/672952500.png",
+   "w": 391,
+   "h": 285,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.047,
+   "score": 0.827
+  },
+  "507195127": {
+   "photo_id": 507195127,
+   "frac": 0.038,
+   "ok": true,
+   "box": [
+    209,
+    133,
+    345,
+    325
+   ],
+   "src_w": 554,
+   "src_h": 554,
+   "png": "cut/rock-pigeon/507195127.png",
+   "w": 136,
+   "h": 192,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.038,
+   "score": 0.818
+  },
+  "164214484": {
+   "photo_id": 164214484,
+   "frac": 0.17,
+   "ok": true,
+   "box": [
+    76,
+    162,
+    933,
+    752
+   ],
+   "src_w": 1024,
+   "src_h": 903,
+   "png": "cut/rock-pigeon/164214484.png",
+   "w": 857,
+   "h": 590,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.17,
+   "score": 0.95
+  },
+  "196223912": {
+   "photo_id": 196223912,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    197,
+    366,
+    475,
+    546
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/rock-pigeon/196223912.png",
+   "w": 278,
+   "h": 180,
+   "touch": 0,
+   "main": 0.913,
+   "kfrac": 0.009,
+   "score": 0.701
+  },
+  "41856373": {
+   "photo_id": 41856373,
+   "frac": 0.106,
+   "ok": true,
+   "box": [
+    141,
+    238,
+    777,
+    472
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/rock-pigeon/41856373.png",
+   "w": 636,
+   "h": 234,
+   "touch": 0,
+   "main": 0.991,
+   "kfrac": 0.105,
+   "score": 0.876
+  }
+ },
+ "white-wagtail": {
+  "283007719": {
+   "photo_id": 283007719,
+   "frac": 0.027,
+   "ok": true,
+   "box": [
+    206,
+    0,
+    794,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/white-wagtail/283007719.png",
+   "w": 588,
+   "h": 683,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.027,
+   "score": 0.107
+  },
+  "196943533": {
+   "photo_id": 196943533,
+   "frac": 0.006,
+   "ok": false
+  },
+  "215826813": {
+   "photo_id": 215826813,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    424,
+    237,
+    566,
+    414
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/white-wagtail/215826813.png",
+   "w": 142,
+   "h": 177,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.013,
+   "score": 0.793
+  },
+  "389595588": {
+   "photo_id": 389595588,
+   "frac": 0.002,
+   "ok": false
+  },
+  "294327804": {
+   "photo_id": 294327804,
+   "frac": 0.005,
+   "ok": false
+  },
+  "646869667": {
+   "photo_id": 646869667,
+   "frac": 0.008,
+   "ok": false
+  },
+  "640100253": {
+   "photo_id": 640100253,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    337,
+    267,
+    669,
+    543
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/white-wagtail/640100253.png",
+   "w": 332,
+   "h": 276,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.037,
+   "score": 0.817
+  },
+  "483479796": {
+   "photo_id": 483479796,
+   "frac": 0.044,
+   "ok": true,
+   "box": [
+    0,
+    252,
+    701,
+    833
+   ],
+   "src_w": 1024,
+   "src_h": 833,
+   "png": "cut/white-wagtail/483479796.png",
+   "w": 701,
+   "h": 581,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.044,
+   "score": 0.124
+  },
+  "493847021": {
+   "photo_id": 493847021,
+   "frac": 0.008,
+   "ok": false
+  },
+  "626646966": {
+   "photo_id": 626646966,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    229,
+    509,
+    464,
+    663
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/white-wagtail/626646966.png",
+   "w": 235,
+   "h": 154,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.012,
+   "score": 0.792
+  },
+  "555456284": {
+   "photo_id": 555456284,
+   "frac": 0.051,
+   "ok": true,
+   "box": [
+    209,
+    412,
+    773,
+    745
+   ],
+   "src_w": 1024,
+   "src_h": 973,
+   "png": "cut/white-wagtail/555456284.png",
+   "w": 564,
+   "h": 333,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.051,
+   "score": 0.831
+  },
+  "552257264": {
+   "photo_id": 552257264,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    443,
+    201,
+    592,
+    413
+   ],
+   "src_w": 1024,
+   "src_h": 934,
+   "png": "cut/white-wagtail/552257264.png",
+   "w": 149,
+   "h": 212,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.013,
+   "score": 0.793
+  }
+ },
+ "great-cormorant": {
+  "205839612": {
+   "photo_id": 205839612,
+   "frac": 0.022,
+   "ok": true,
+   "box": [
+    52,
+    428,
+    567,
+    543
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/great-cormorant/205839612.png",
+   "w": 515,
+   "h": 115,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.022,
+   "score": 0.802
+  },
+  "112884923": {
+   "photo_id": 112884923,
+   "frac": 0.004,
+   "ok": false
+  },
+  "386835638": {
+   "photo_id": 386835638,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    177,
+    305,
+    267,
+    494
+   ],
+   "src_w": 1024,
+   "src_h": 685,
+   "png": "cut/great-cormorant/386835638.png",
+   "w": 90,
+   "h": 189,
+   "touch": 0,
+   "main": 0.471,
+   "kfrac": 0.006,
+   "score": 0.258
+  },
+  "579931193": {
+   "photo_id": 579931193,
+   "frac": 0.074,
+   "ok": true,
+   "box": [
+    136,
+    293,
+    420,
+    619
+   ],
+   "src_w": 473,
+   "src_h": 1024,
+   "png": "cut/great-cormorant/579931193.png",
+   "w": 284,
+   "h": 326,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.074,
+   "score": 0.854
+  },
+  "84189025": {
+   "photo_id": 84189025,
+   "frac": 0.001,
+   "ok": false
+  },
+  "245121079": {
+   "photo_id": 245121079,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    312,
+    282,
+    379,
+    425
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/great-cormorant/245121079.png",
+   "w": 67,
+   "h": 143,
+   "touch": 0,
+   "main": 0.258,
+   "kfrac": 0.005,
+   "score": 0.043
+  },
+  "622915342": {
+   "photo_id": 622915342,
+   "frac": 0.032,
+   "ok": true,
+   "box": [
+    354,
+    239,
+    687,
+    435
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/great-cormorant/622915342.png",
+   "w": 333,
+   "h": 196,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.032,
+   "score": 0.812
+  },
+  "483482243": {
+   "photo_id": 483482243,
+   "frac": 0.107,
+   "ok": true,
+   "box": [
+    156,
+    172,
+    577,
+    651
+   ],
+   "src_w": 577,
+   "src_h": 1024,
+   "png": "cut/great-cormorant/483482243.png",
+   "w": 421,
+   "h": 479,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.107,
+   "score": 0.537
+  },
+  "328128550": {
+   "photo_id": 328128550,
+   "frac": 0.008,
+   "ok": false
+  },
+  "222494717": {
+   "photo_id": 222494717,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    72,
+    73,
+    140,
+    119
+   ],
+   "src_w": 302,
+   "src_h": 233,
+   "png": "cut/great-cormorant/222494717.png",
+   "w": 68,
+   "h": 46,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.013,
+   "score": 0.793
+  },
+  "493840887": {
+   "photo_id": 493840887,
+   "frac": 0.101,
+   "ok": true,
+   "box": [
+    145,
+    173,
+    806,
+    521
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/great-cormorant/493840887.png",
+   "w": 661,
+   "h": 348,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.101,
+   "score": 0.881
+  },
+  "604549852": {
+   "photo_id": 604549852,
+   "frac": 0.105,
+   "ok": true,
+   "box": [
+    267,
+    351,
+    951,
+    603
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/great-cormorant/604549852.png",
+   "w": 684,
+   "h": 252,
+   "touch": 0,
+   "main": 0.761,
+   "kfrac": 0.08,
+   "score": 0.62
+  }
+ },
+ "red-backed-shrike": {
+  "297629345": {
+   "photo_id": 297629345,
+   "frac": 0.057,
+   "ok": true,
+   "box": [
+    282,
+    181,
+    614,
+    526
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/red-backed-shrike/297629345.png",
+   "w": 332,
+   "h": 345,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.057,
+   "score": 0.837
+  },
+  "407532503": {
+   "photo_id": 407532503,
+   "frac": 0.02,
+   "ok": true,
+   "box": [
+    0,
+    462,
+    976,
+    630
+   ],
+   "src_w": 976,
+   "src_h": 1024,
+   "png": "cut/red-backed-shrike/407532503.png",
+   "w": 976,
+   "h": 168,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.02,
+   "score": 0.1
+  },
+  "386594336": {
+   "photo_id": 386594336,
+   "frac": 0.171,
+   "ok": true,
+   "box": [
+    0,
+    0,
+    957,
+    720
+   ],
+   "src_w": 1024,
+   "src_h": 720,
+   "png": "cut/red-backed-shrike/386594336.png",
+   "w": 957,
+   "h": 720,
+   "touch": 3,
+   "main": 0.948,
+   "kfrac": 0.162,
+   "score": -0.16
+  },
+  "75596352": {
+   "photo_id": 75596352,
+   "frac": 0.014,
+   "ok": true,
+   "box": [
+    451,
+    244,
+    653,
+    449
+   ],
+   "src_w": 1024,
+   "src_h": 705,
+   "png": "cut/red-backed-shrike/75596352.png",
+   "w": 202,
+   "h": 205,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.014,
+   "score": 0.794
+  },
+  "730202349": {
+   "photo_id": 730202349,
+   "frac": 0.0,
+   "ok": false
+  },
+  "553656852": {
+   "photo_id": 553656852,
+   "frac": 0.094,
+   "ok": true,
+   "box": [
+    145,
+    361,
+    351,
+    798
+   ],
+   "src_w": 473,
+   "src_h": 1024,
+   "png": "cut/red-backed-shrike/553656852.png",
+   "w": 206,
+   "h": 437,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.094,
+   "score": 0.874
+  },
+  "506724184": {
+   "photo_id": 506724184,
+   "frac": 0.009,
+   "ok": true,
+   "box": [
+    166,
+    321,
+    266,
+    443
+   ],
+   "src_w": 521,
+   "src_h": 781,
+   "png": "cut/red-backed-shrike/506724184.png",
+   "w": 100,
+   "h": 122,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.009,
+   "score": 0.789
+  },
+  "562832354": {
+   "photo_id": 562832354,
+   "frac": 0.049,
+   "ok": true,
+   "box": [
+    487,
+    318,
+    788,
+    633
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/red-backed-shrike/562832354.png",
+   "w": 301,
+   "h": 315,
+   "touch": 0,
+   "main": 0.949,
+   "kfrac": 0.047,
+   "score": 0.776
+  },
+  "547579488": {
+   "photo_id": 547579488,
+   "frac": 0.015,
+   "ok": true,
+   "box": [
+    420,
+    383,
+    600,
+    617
+   ],
+   "src_w": 1024,
+   "src_h": 1017,
+   "png": "cut/red-backed-shrike/547579488.png",
+   "w": 180,
+   "h": 234,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.015,
+   "score": 0.795
+  },
+  "303593243": {
+   "photo_id": 303593243,
+   "frac": 0.042,
+   "ok": true,
+   "box": [
+    266,
+    219,
+    629,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/red-backed-shrike/303593243.png",
+   "w": 363,
+   "h": 464,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.042,
+   "score": 0.472
+  },
+  "313692620": {
+   "photo_id": 313692620,
+   "frac": 0.001,
+   "ok": false
+  },
+  "332925780": {
+   "photo_id": 332925780,
+   "frac": 0.084,
+   "ok": true,
+   "box": [
+    260,
+    226,
+    920,
+    580
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/red-backed-shrike/332925780.png",
+   "w": 660,
+   "h": 354,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.084,
+   "score": 0.864
+  }
+ },
+ "spotted-flycatcher": {
+  "158391792": {
+   "photo_id": 158391792,
+   "frac": 0.063,
+   "ok": true,
+   "box": [
+    284,
+    153,
+    683,
+    535
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/spotted-flycatcher/158391792.png",
+   "w": 399,
+   "h": 382,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.063,
+   "score": 0.843
+  },
+  "303593137": {
+   "photo_id": 303593137,
+   "frac": 0.034,
+   "ok": true,
+   "box": [
+    444,
+    217,
+    808,
+    438
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/spotted-flycatcher/303593137.png",
+   "w": 364,
+   "h": 221,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.034,
+   "score": 0.814
+  },
+  "730118872": {
+   "photo_id": 730118872,
+   "frac": 0.022,
+   "ok": true,
+   "box": [
+    374,
+    287,
+    599,
+    617
+   ],
+   "src_w": 955,
+   "src_h": 1024,
+   "png": "cut/spotted-flycatcher/730118872.png",
+   "w": 225,
+   "h": 330,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.022,
+   "score": 0.802
+  },
+  "226431115": {
+   "photo_id": 226431115,
+   "frac": 0.053,
+   "ok": true,
+   "box": [
+    371,
+    186,
+    651,
+    431
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/spotted-flycatcher/226431115.png",
+   "w": 280,
+   "h": 245,
+   "touch": 0,
+   "main": 0.995,
+   "kfrac": 0.053,
+   "score": 0.828
+  },
+  "489803537": {
+   "photo_id": 489803537,
+   "frac": 0.014,
+   "ok": true,
+   "box": [
+    340,
+    315,
+    552,
+    442
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/spotted-flycatcher/489803537.png",
+   "w": 212,
+   "h": 127,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.014,
+   "score": 0.794
+  },
+  "555447359": {
+   "photo_id": 555447359,
+   "frac": 0.113,
+   "ok": true,
+   "box": [
+    36,
+    310,
+    473,
+    930
+   ],
+   "src_w": 473,
+   "src_h": 1024,
+   "png": "cut/spotted-flycatcher/555447359.png",
+   "w": 437,
+   "h": 620,
+   "touch": 1,
+   "main": 0.983,
+   "kfrac": 0.111,
+   "score": 0.524
+  },
+  "429003589": {
+   "photo_id": 429003589,
+   "frac": 0.032,
+   "ok": true,
+   "box": [
+    415,
+    168,
+    577,
+    445
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/spotted-flycatcher/429003589.png",
+   "w": 162,
+   "h": 277,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.032,
+   "score": 0.812
+  }
+ },
+ "collared-flycatcher": {
+  "524874122": {
+   "photo_id": 524874122,
+   "frac": 0.054,
+   "ok": true,
+   "box": [
+    69,
+    346,
+    810,
+    635
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/collared-flycatcher/524874122.png",
+   "w": 741,
+   "h": 289,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.054,
+   "score": 0.834
+  },
+  "639437521": {
+   "photo_id": 639437521,
+   "frac": 0.074,
+   "ok": true,
+   "box": [
+    378,
+    210,
+    643,
+    535
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/collared-flycatcher/639437521.png",
+   "w": 265,
+   "h": 325,
+   "touch": 0,
+   "main": 0.683,
+   "kfrac": 0.05,
+   "score": 0.513
+  },
+  "306159647": {
+   "photo_id": 306159647,
+   "frac": 0.044,
+   "ok": true,
+   "box": [
+    418,
+    216,
+    734,
+    458
+   ],
+   "src_w": 1024,
+   "src_h": 679,
+   "png": "cut/collared-flycatcher/306159647.png",
+   "w": 316,
+   "h": 242,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.044,
+   "score": 0.824
+  },
+  "192245176": {
+   "photo_id": 192245176,
+   "frac": 0.025,
+   "ok": true,
+   "box": [
+    267,
+    254,
+    390,
+    436
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/collared-flycatcher/192245176.png",
+   "w": 123,
+   "h": 182,
+   "touch": 0,
+   "main": 0.712,
+   "kfrac": 0.018,
+   "score": 0.51
+  },
+  "668411113": {
+   "photo_id": 668411113,
+   "frac": 0.051,
+   "ok": true,
+   "box": [
+    449,
+    328,
+    1024,
+    648
+   ],
+   "src_w": 1024,
+   "src_h": 856,
+   "png": "cut/collared-flycatcher/668411113.png",
+   "w": 575,
+   "h": 320,
+   "touch": 1,
+   "main": 0.986,
+   "kfrac": 0.051,
+   "score": 0.467
+  },
+  "134248565": {
+   "photo_id": 134248565,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    356,
+    259,
+    479,
+    445
+   ],
+   "src_w": 1024,
+   "src_h": 641,
+   "png": "cut/collared-flycatcher/134248565.png",
+   "w": 123,
+   "h": 186,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.021,
+   "score": 0.801
+  },
+  "305885260": {
+   "photo_id": 305885260,
+   "frac": 0.029,
+   "ok": true,
+   "box": [
+    414,
+    225,
+    638,
+    467
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/collared-flycatcher/305885260.png",
+   "w": 224,
+   "h": 242,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.029,
+   "score": 0.809
+  },
+  "654393325": {
+   "photo_id": 654393325,
+   "frac": 0.041,
+   "ok": true,
+   "box": [
+    376,
+    277,
+    603,
+    493
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/collared-flycatcher/654393325.png",
+   "w": 227,
+   "h": 216,
+   "touch": 0,
+   "main": 0.836,
+   "kfrac": 0.034,
+   "score": 0.651
+  }
+ },
+ "european-chub": {
+  "152717525": {
+   "photo_id": 152717525,
+   "frac": 0.115,
+   "ok": true,
+   "box": [
+    124,
+    105,
+    928,
+    399
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/european-chub/152717525.png",
+   "w": 804,
+   "h": 294,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.115,
+   "score": 0.895
+  },
+  "152717519": {
+   "photo_id": 152717519,
+   "frac": 0.118,
+   "ok": true,
+   "box": [
+    137,
+    211,
+    1011,
+    414
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/european-chub/152717519.png",
+   "w": 874,
+   "h": 203,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.118,
+   "score": 0.898
+  },
+  "152717341": {
+   "photo_id": 152717341,
+   "frac": 0.149,
+   "ok": true,
+   "box": [
+    51,
+    64,
+    784,
+    989
+   ],
+   "src_w": 896,
+   "src_h": 1024,
+   "png": "cut/european-chub/152717341.png",
+   "w": 733,
+   "h": 925,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.149,
+   "score": 0.929
+  },
+  "83986332": {
+   "photo_id": 83986332,
+   "frac": 0.208,
+   "ok": true,
+   "box": [
+    0,
+    171,
+    754,
+    548
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-chub/83986332.png",
+   "w": 754,
+   "h": 377,
+   "touch": 1,
+   "main": 0.998,
+   "kfrac": 0.208,
+   "score": 0.635
+  },
+  "472313015": {
+   "photo_id": 472313015,
+   "frac": 0.107,
+   "ok": true,
+   "box": [
+    275,
+    101,
+    769,
+    540
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/european-chub/472313015.png",
+   "w": 494,
+   "h": 439,
+   "touch": 0,
+   "main": 0.69,
+   "kfrac": 0.074,
+   "score": 0.544
+  },
+  "113261784": {
+   "photo_id": 113261784,
+   "frac": 0.054,
+   "ok": true,
+   "box": [
+    458,
+    229,
+    910,
+    459
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/european-chub/113261784.png",
+   "w": 452,
+   "h": 230,
+   "touch": 0,
+   "main": 0.553,
+   "kfrac": 0.03,
+   "score": 0.363
+  },
+  "84075238": {
+   "photo_id": 84075238,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    312,
+    348,
+    583,
+    460
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/european-chub/84075238.png",
+   "w": 271,
+   "h": 112,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.01,
+   "score": 0.79
+  },
+  "84171983": {
+   "photo_id": 84171983,
+   "frac": 0.019,
+   "ok": true,
+   "box": [
+    201,
+    295,
+    557,
+    373
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-chub/84171983.png",
+   "w": 356,
+   "h": 78,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.019,
+   "score": 0.799
+  }
+ },
+ "northern-pike": {
+  "282878855": {
+   "photo_id": 282878855,
+   "frac": 0.08,
+   "ok": true,
+   "box": [
+    89,
+    200,
+    760,
+    418
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/northern-pike/282878855.png",
+   "w": 671,
+   "h": 218,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.08,
+   "score": 0.86
+  },
+  "94893040": {
+   "photo_id": 94893040,
+   "frac": 0.11,
+   "ok": true,
+   "box": [
+    21,
+    175,
+    996,
+    523
+   ],
+   "src_w": 1024,
+   "src_h": 709,
+   "png": "cut/northern-pike/94893040.png",
+   "w": 975,
+   "h": 348,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.11,
+   "score": 0.89
+  },
+  "152717421": {
+   "photo_id": 152717421,
+   "frac": 0.001,
+   "ok": false
+  },
+  "4779553": {
+   "photo_id": 4779553,
+   "frac": 0.129,
+   "ok": true,
+   "box": [
+    0,
+    416,
+    779,
+    696
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/northern-pike/4779553.png",
+   "w": 779,
+   "h": 280,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.129,
+   "score": 0.559
+  },
+  "248763261": {
+   "photo_id": 248763261,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    302,
+    259,
+    778,
+    561
+   ],
+   "src_w": 1024,
+   "src_h": 730,
+   "png": "cut/northern-pike/248763261.png",
+   "w": 476,
+   "h": 302,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.037,
+   "score": 0.817
+  },
+  "139908120": {
+   "photo_id": 139908120,
+   "frac": 0.073,
+   "ok": true,
+   "box": [
+    301,
+    192,
+    495,
+    1006
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/northern-pike/139908120.png",
+   "w": 194,
+   "h": 814,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.073,
+   "score": 0.853
+  },
+  "230464040": {
+   "photo_id": 230464040,
+   "frac": 0.027,
+   "ok": true,
+   "box": [
+    622,
+    213,
+    857,
+    362
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/northern-pike/230464040.png",
+   "w": 235,
+   "h": 149,
+   "touch": 0,
+   "main": 0.601,
+   "kfrac": 0.016,
+   "score": 0.397
+  }
+ },
+ "common-rudd": {
+  "152717445": {
+   "photo_id": 152717445,
+   "frac": 0.17,
+   "ok": true,
+   "box": [
+    44,
+    109,
+    923,
+    305
+   ],
+   "src_w": 1024,
+   "src_h": 459,
+   "png": "cut/common-rudd/152717445.png",
+   "w": 879,
+   "h": 196,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.17,
+   "score": 0.95
+  },
+  "282996511": {
+   "photo_id": 282996511,
+   "frac": 0.005,
+   "ok": false
+  },
+  "194667875": {
+   "photo_id": 194667875,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    211,
+    297,
+    536,
+    409
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-rudd/194667875.png",
+   "w": 325,
+   "h": 112,
+   "touch": 0,
+   "main": 0.959,
+   "kfrac": 0.012,
+   "score": 0.75
+  },
+  "741570507": {
+   "photo_id": 741570507,
+   "frac": 0.073,
+   "ok": true,
+   "box": [
+    123,
+    269,
+    614,
+    656
+   ],
+   "src_w": 714,
+   "src_h": 1024,
+   "png": "cut/common-rudd/741570507.png",
+   "w": 491,
+   "h": 387,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.073,
+   "score": 0.853
+  },
+  "219458791": {
+   "photo_id": 219458791,
+   "frac": 0.0,
+   "ok": false
+  },
+  "580537702": {
+   "photo_id": 580537702,
+   "frac": 0.062,
+   "ok": true,
+   "box": [
+    288,
+    383,
+    781,
+    639
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-rudd/580537702.png",
+   "w": 493,
+   "h": 256,
+   "touch": 0,
+   "main": 0.762,
+   "kfrac": 0.047,
+   "score": 0.59
+  }
+ },
+ "balkan-italic-minnow": {
+  "679165352": {
+   "photo_id": 679165352,
+   "frac": 0.08,
+   "ok": true,
+   "box": [
+    172,
+    242,
+    797,
+    431
+   ],
+   "src_w": 1024,
+   "src_h": 769,
+   "png": "cut/balkan-italic-minnow/679165352.png",
+   "w": 625,
+   "h": 189,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.08,
+   "score": 0.86
+  },
+  "48297557": {
+   "photo_id": 48297557,
+   "frac": 0.068,
+   "ok": true,
+   "box": [
+    336,
+    222,
+    736,
+    583
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/balkan-italic-minnow/48297557.png",
+   "w": 400,
+   "h": 361,
+   "touch": 0,
+   "main": 0.76,
+   "kfrac": 0.052,
+   "score": 0.592
+  },
+  "689499076": {
+   "photo_id": 689499076,
+   "frac": 0.016,
+   "ok": true,
+   "box": [
+    422,
+    299,
+    774,
+    434
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/balkan-italic-minnow/689499076.png",
+   "w": 352,
+   "h": 135,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.016,
+   "score": 0.796
+  },
+  "573843319": {
+   "photo_id": 573843319,
+   "frac": 0.003,
+   "ok": false
+  },
+  "145555731": {
+   "photo_id": 145555731,
+   "frac": 0.001,
+   "ok": false
+  },
+  "95753825": {
+   "photo_id": 95753825,
+   "frac": 0.003,
+   "ok": false
+  }
+ },
+ "rainbow-trout": {
+  "3059776": {
+   "photo_id": 3059776,
+   "frac": 0.195,
+   "ok": true,
+   "box": [
+    0,
+    176,
+    993,
+    430
+   ],
+   "src_w": 1024,
+   "src_h": 686,
+   "png": "cut/rainbow-trout/3059776.png",
+   "w": 993,
+   "h": 254,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.195,
+   "score": 0.625
+  },
+  "565412242": {
+   "photo_id": 565412242,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    166,
+    290,
+    957,
+    383
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/rainbow-trout/565412242.png",
+   "w": 791,
+   "h": 93,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.037,
+   "score": 0.817
+  },
+  "62292571": {
+   "photo_id": 62292571,
+   "frac": 0.055,
+   "ok": true,
+   "box": [
+    230,
+    302,
+    864,
+    501
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/rainbow-trout/62292571.png",
+   "w": 634,
+   "h": 199,
+   "touch": 0,
+   "main": 0.977,
+   "kfrac": 0.054,
+   "score": 0.811
+  },
+  "464590818": {
+   "photo_id": 464590818,
+   "frac": 0.071,
+   "ok": true,
+   "box": [
+    46,
+    331,
+    896,
+    493
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/rainbow-trout/464590818.png",
+   "w": 850,
+   "h": 162,
+   "touch": 0,
+   "main": 0.989,
+   "kfrac": 0.07,
+   "score": 0.839
+  },
+  "600986977": {
+   "photo_id": 600986977,
+   "frac": 0.003,
+   "ok": false
+  }
+ },
+ "brown-trout": {
+  "687277706": {
+   "photo_id": 687277706,
+   "frac": 0.132,
+   "ok": true,
+   "box": [
+    24,
+    178,
+    945,
+    548
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/brown-trout/687277706.png",
+   "w": 921,
+   "h": 370,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.132,
+   "score": 0.912
+  },
+  "424581457": {
+   "photo_id": 424581457,
+   "frac": 0.063,
+   "ok": true,
+   "box": [
+    219,
+    202,
+    723,
+    459
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/brown-trout/424581457.png",
+   "w": 504,
+   "h": 257,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.063,
+   "score": 0.841
+  },
+  "754531248": {
+   "photo_id": 754531248,
+   "frac": 0.137,
+   "ok": true,
+   "box": [
+    52,
+    215,
+    896,
+    421
+   ],
+   "src_w": 1024,
+   "src_h": 771,
+   "png": "cut/brown-trout/754531248.png",
+   "w": 844,
+   "h": 206,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.137,
+   "score": 0.917
+  },
+  "639483532": {
+   "photo_id": 639483532,
+   "frac": 0.14,
+   "ok": true,
+   "box": [
+    66,
+    335,
+    942,
+    596
+   ],
+   "src_w": 1024,
+   "src_h": 771,
+   "png": "cut/brown-trout/639483532.png",
+   "w": 876,
+   "h": 261,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.14,
+   "score": 0.92
+  },
+  "761634917": {
+   "photo_id": 761634917,
+   "frac": 0.178,
+   "ok": true,
+   "box": [
+    0,
+    204,
+    954,
+    637
+   ],
+   "src_w": 1024,
+   "src_h": 771,
+   "png": "cut/brown-trout/761634917.png",
+   "w": 954,
+   "h": 433,
+   "touch": 1,
+   "main": 0.994,
+   "kfrac": 0.177,
+   "score": 0.601
+  },
+  "448364505": {
+   "photo_id": 448364505,
+   "frac": 0.0,
+   "ok": false
+  }
+ },
+ "tessellated-water-snake": {
+  "382114760": {
+   "photo_id": 382114760,
+   "frac": 0.045,
+   "ok": true,
+   "box": [
+    197,
+    313,
+    848,
+    508
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/tessellated-water-snake/382114760.png",
+   "w": 651,
+   "h": 195,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.045,
+   "score": 0.825
+  },
+  "382114821": {
+   "photo_id": 382114821,
+   "frac": 0.039,
+   "ok": true,
+   "box": [
+    234,
+    398,
+    775,
+    592
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/tessellated-water-snake/382114821.png",
+   "w": 541,
+   "h": 194,
+   "touch": 0,
+   "main": 0.992,
+   "kfrac": 0.038,
+   "score": 0.81
+  },
+  "207178593": {
+   "photo_id": 207178593,
+   "frac": 0.058,
+   "ok": true,
+   "box": [
+    105,
+    161,
+    382,
+    480
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/tessellated-water-snake/207178593.png",
+   "w": 277,
+   "h": 319,
+   "touch": 0,
+   "main": 0.553,
+   "kfrac": 0.032,
+   "score": 0.366
+  },
+  "725202324": {
+   "photo_id": 725202324,
+   "frac": 0.139,
+   "ok": true,
+   "box": [
+    76,
+    0,
+    980,
+    476
+   ],
+   "src_w": 1024,
+   "src_h": 476,
+   "png": "cut/tessellated-water-snake/725202324.png",
+   "w": 904,
+   "h": 476,
+   "touch": 2,
+   "main": 0.883,
+   "kfrac": 0.123,
+   "score": 0.086
+  },
+  "518999712": {
+   "photo_id": 518999712,
+   "frac": 0.018,
+   "ok": true,
+   "box": [
+    0,
+    39,
+    469,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/tessellated-water-snake/518999712.png",
+   "w": 469,
+   "h": 644,
+   "touch": 2,
+   "main": 0.946,
+   "kfrac": 0.017,
+   "score": 0.043
+  },
+  "513453195": {
+   "photo_id": 513453195,
+   "frac": 0.0,
+   "ok": false
+  }
+ },
+ "fire-salamander": {
+  "479549045": {
+   "photo_id": 479549045,
+   "frac": 0.091,
+   "ok": true,
+   "box": [
+    125,
+    261,
+    946,
+    510
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/fire-salamander/479549045.png",
+   "w": 821,
+   "h": 249,
+   "touch": 0,
+   "main": 0.998,
+   "kfrac": 0.091,
+   "score": 0.869
+  },
+  "207787766": {
+   "photo_id": 207787766,
+   "frac": 0.081,
+   "ok": true,
+   "box": [
+    251,
+    111,
+    840,
+    326
+   ],
+   "src_w": 1024,
+   "src_h": 461,
+   "png": "cut/fire-salamander/207787766.png",
+   "w": 589,
+   "h": 215,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.081,
+   "score": 0.861
+  },
+  "670339205": {
+   "photo_id": 670339205,
+   "frac": 0.22,
+   "ok": true,
+   "box": [
+    76,
+    53,
+    1024,
+    507
+   ],
+   "src_w": 1024,
+   "src_h": 684,
+   "png": "cut/fire-salamander/670339205.png",
+   "w": 948,
+   "h": 454,
+   "touch": 1,
+   "main": 0.984,
+   "kfrac": 0.217,
+   "score": 0.63
+  },
+  "315977185": {
+   "photo_id": 315977185,
+   "frac": 0.129,
+   "ok": true,
+   "box": [
+    107,
+    335,
+    761,
+    971
+   ],
+   "src_w": 848,
+   "src_h": 1024,
+   "png": "cut/fire-salamander/315977185.png",
+   "w": 654,
+   "h": 636,
+   "touch": 0,
+   "main": 0.99,
+   "kfrac": 0.128,
+   "score": 0.897
+  },
+  "215780646": {
+   "photo_id": 215780646,
+   "frac": 0.065,
+   "ok": true,
+   "box": [
+    175,
+    146,
+    823,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/fire-salamander/215780646.png",
+   "w": 648,
+   "h": 537,
+   "touch": 1,
+   "main": 0.976,
+   "kfrac": 0.063,
+   "score": 0.469
+  },
+  "87399712": {
+   "photo_id": 87399712,
+   "frac": 0.093,
+   "ok": true,
+   "box": [
+    70,
+    243,
+    690,
+    574
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/fire-salamander/87399712.png",
+   "w": 620,
+   "h": 331,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.093,
+   "score": 0.872
+  },
+  "609022337": {
+   "photo_id": 609022337,
+   "frac": 0.05,
+   "ok": true,
+   "box": [
+    312,
+    180,
+    756,
+    642
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/fire-salamander/609022337.png",
+   "w": 444,
+   "h": 462,
+   "touch": 0,
+   "main": 0.961,
+   "kfrac": 0.048,
+   "score": 0.789
+  }
+ },
+ "green-lizard": {
+  "657249606": {
+   "photo_id": 657249606,
+   "frac": 0.161,
+   "ok": true,
+   "box": [
+    158,
+    133,
+    818,
+    508
+   ],
+   "src_w": 1024,
+   "src_h": 640,
+   "png": "cut/green-lizard/657249606.png",
+   "w": 660,
+   "h": 375,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.161,
+   "score": 0.941
+  },
+  "670342134": {
+   "photo_id": 670342134,
+   "frac": 0.213,
+   "ok": true,
+   "box": [
+    129,
+    51,
+    683,
+    891
+   ],
+   "src_w": 683,
+   "src_h": 1024,
+   "png": "cut/green-lizard/670342134.png",
+   "w": 554,
+   "h": 840,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.213,
+   "score": 0.643
+  },
+  "256277865": {
+   "photo_id": 256277865,
+   "frac": 0.012,
+   "ok": true,
+   "box": [
+    356,
+    592,
+    556,
+    756
+   ],
+   "src_w": 1024,
+   "src_h": 817,
+   "png": "cut/green-lizard/256277865.png",
+   "w": 200,
+   "h": 164,
+   "touch": 0,
+   "main": 0.993,
+   "kfrac": 0.012,
+   "score": 0.785
+  },
+  "418803126": {
+   "photo_id": 418803126,
+   "frac": 0.004,
+   "ok": false
+  },
+  "157941899": {
+   "photo_id": 157941899,
+   "frac": 0.002,
+   "ok": false
+  },
+  "400509038": {
+   "photo_id": 400509038,
+   "frac": 0.006,
+   "ok": false
+  }
+ },
+ "european-toad": {
+  "748226517": {
+   "photo_id": 748226517,
+   "frac": 0.074,
+   "ok": true,
+   "box": [
+    82,
+    435,
+    511,
+    818
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/european-toad/748226517.png",
+   "w": 429,
+   "h": 383,
+   "touch": 0,
+   "main": 0.983,
+   "kfrac": 0.072,
+   "score": 0.836
+  },
+  "260426552": {
+   "photo_id": 260426552,
+   "frac": 0.137,
+   "ok": true,
+   "box": [
+    72,
+    75,
+    797,
+    960
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/european-toad/260426552.png",
+   "w": 725,
+   "h": 885,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.137,
+   "score": 0.917
+  },
+  "523280552": {
+   "photo_id": 523280552,
+   "frac": 0.058,
+   "ok": true,
+   "box": [
+    198,
+    199,
+    560,
+    462
+   ],
+   "src_w": 682,
+   "src_h": 1024,
+   "png": "cut/european-toad/523280552.png",
+   "w": 362,
+   "h": 263,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.058,
+   "score": 0.838
+  },
+  "517826944": {
+   "photo_id": 517826944,
+   "frac": 0.097,
+   "ok": true,
+   "box": [
+    77,
+    502,
+    514,
+    801
+   ],
+   "src_w": 578,
+   "src_h": 1024,
+   "png": "cut/european-toad/517826944.png",
+   "w": 437,
+   "h": 299,
+   "touch": 0,
+   "main": 0.993,
+   "kfrac": 0.096,
+   "score": 0.869
+  },
+  "283817272": {
+   "photo_id": 283817272,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    394,
+    281,
+    655,
+    453
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/european-toad/283817272.png",
+   "w": 261,
+   "h": 172,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.037,
+   "score": 0.817
+  },
+  "429090353": {
+   "photo_id": 429090353,
+   "frac": 0.007,
+   "ok": false
+  },
+  "521860323": {
+   "photo_id": 521860323,
+   "frac": 0.111,
+   "ok": true,
+   "box": [
+    197,
+    458,
+    697,
+    759
+   ],
+   "src_w": 851,
+   "src_h": 1024,
+   "png": "cut/european-toad/521860323.png",
+   "w": 500,
+   "h": 301,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.111,
+   "score": 0.891
+  }
+ },
+ "grass-snake": {
+  "543525449": {
+   "photo_id": 543525449,
+   "frac": 0.054,
+   "ok": true,
+   "box": [
+    131,
+    257,
+    1024,
+    459
+   ],
+   "src_w": 1024,
+   "src_h": 714,
+   "png": "cut/grass-snake/543525449.png",
+   "w": 893,
+   "h": 202,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.054,
+   "score": 0.484
+  },
+  "382286706": {
+   "photo_id": 382286706,
+   "frac": 0.117,
+   "ok": true,
+   "box": [
+    241,
+    136,
+    723,
+    454
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/grass-snake/382286706.png",
+   "w": 482,
+   "h": 318,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.117,
+   "score": 0.897
+  },
+  "582485877": {
+   "photo_id": 582485877,
+   "frac": 0.148,
+   "ok": true,
+   "box": [
+    85,
+    350,
+    659,
+    766
+   ],
+   "src_w": 683,
+   "src_h": 1024,
+   "png": "cut/grass-snake/582485877.png",
+   "w": 574,
+   "h": 416,
+   "touch": 0,
+   "main": 0.628,
+   "kfrac": 0.093,
+   "score": 0.501
+  },
+  "283772520": {
+   "photo_id": 283772520,
+   "frac": 0.02,
+   "ok": true,
+   "box": [
+    431,
+    246,
+    705,
+    532
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/grass-snake/283772520.png",
+   "w": 274,
+   "h": 286,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.02,
+   "score": 0.8
+  },
+  "631467643": {
+   "photo_id": 631467643,
+   "frac": 0.167,
+   "ok": true,
+   "box": [
+    153,
+    399,
+    661,
+    921
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/grass-snake/631467643.png",
+   "w": 508,
+   "h": 522,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.167,
+   "score": 0.946
+  },
+  "513449985": {
+   "photo_id": 513449985,
+   "frac": 0.01,
+   "ok": true,
+   "box": [
+    217,
+    423,
+    524,
+    945
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/grass-snake/513449985.png",
+   "w": 307,
+   "h": 522,
+   "touch": 0,
+   "main": 0.836,
+   "kfrac": 0.008,
+   "score": 0.625
+  }
+ },
+ "marsh-frog": {
+  "295950320": {
+   "photo_id": 295950320,
+   "frac": 0.122,
+   "ok": true,
+   "box": [
+    331,
+    209,
+    715,
+    751
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/marsh-frog/295950320.png",
+   "w": 384,
+   "h": 542,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.122,
+   "score": 0.902
+  },
+  "283779818": {
+   "photo_id": 283779818,
+   "frac": 0.119,
+   "ok": true,
+   "box": [
+    370,
+    85,
+    829,
+    583
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/marsh-frog/283779818.png",
+   "w": 459,
+   "h": 498,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.119,
+   "score": 0.899
+  },
+  "669134373": {
+   "photo_id": 669134373,
+   "frac": 0.052,
+   "ok": true,
+   "box": [
+    131,
+    212,
+    562,
+    429
+   ],
+   "src_w": 1024,
+   "src_h": 577,
+   "png": "cut/marsh-frog/669134373.png",
+   "w": 431,
+   "h": 217,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.052,
+   "score": 0.832
+  },
+  "496804299": {
+   "photo_id": 496804299,
+   "frac": 0.023,
+   "ok": true,
+   "box": [
+    533,
+    307,
+    797,
+    412
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/marsh-frog/496804299.png",
+   "w": 264,
+   "h": 105,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.023,
+   "score": 0.803
+  },
+  "670301703": {
+   "photo_id": 670301703,
+   "frac": 0.021,
+   "ok": true,
+   "box": [
+    390,
+    272,
+    567,
+    452
+   ],
+   "src_w": 1024,
+   "src_h": 473,
+   "png": "cut/marsh-frog/670301703.png",
+   "w": 177,
+   "h": 180,
+   "touch": 0,
+   "main": 0.535,
+   "kfrac": 0.011,
+   "score": 0.326
+  },
+  "283314774": {
+   "photo_id": 283314774,
+   "frac": 0.293,
+   "ok": true,
+   "box": [
+    0,
+    97,
+    774,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/marsh-frog/283314774.png",
+   "w": 774,
+   "h": 586,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.293,
+   "score": 0.227
+  },
+  "318780018": {
+   "photo_id": 318780018,
+   "frac": 0.013,
+   "ok": true,
+   "box": [
+    382,
+    335,
+    565,
+    491
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/marsh-frog/318780018.png",
+   "w": 183,
+   "h": 156,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.013,
+   "score": 0.793
+  }
+ },
+ "common-wall-lizard": {
+  "290681832": {
+   "photo_id": 290681832,
+   "frac": 0.042,
+   "ok": true,
+   "box": [
+    21,
+    440,
+    619,
+    791
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/common-wall-lizard/290681832.png",
+   "w": 598,
+   "h": 351,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.042,
+   "score": 0.822
+  },
+  "357467996": {
+   "photo_id": 357467996,
+   "frac": 0.076,
+   "ok": true,
+   "box": [
+    179,
+    243,
+    820,
+    497
+   ],
+   "src_w": 1024,
+   "src_h": 765,
+   "png": "cut/common-wall-lizard/357467996.png",
+   "w": 641,
+   "h": 254,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.076,
+   "score": 0.856
+  },
+  "108821387": {
+   "photo_id": 108821387,
+   "frac": 0.051,
+   "ok": true,
+   "box": [
+    305,
+    237,
+    818,
+    560
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-wall-lizard/108821387.png",
+   "w": 513,
+   "h": 323,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.051,
+   "score": 0.831
+  },
+  "488900174": {
+   "photo_id": 488900174,
+   "frac": 0.14,
+   "ok": true,
+   "box": [
+    0,
+    137,
+    671,
+    683
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/common-wall-lizard/488900174.png",
+   "w": 671,
+   "h": 546,
+   "touch": 2,
+   "main": 1.0,
+   "kfrac": 0.14,
+   "score": 0.22
+  },
+  "513457077": {
+   "photo_id": 513457077,
+   "frac": 0.004,
+   "ok": false
+  },
+  "520847477": {
+   "photo_id": 520847477,
+   "frac": 0.001,
+   "ok": false
+  }
+ },
+ "common-slowworm": {
+  "424066279": {
+   "photo_id": 424066279,
+   "frac": 0.133,
+   "ok": true,
+   "box": [
+    0,
+    214,
+    882,
+    671
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-slowworm/424066279.png",
+   "w": 882,
+   "h": 457,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.133,
+   "score": 0.563
+  },
+  "135661442": {
+   "photo_id": 135661442,
+   "frac": 0.101,
+   "ok": true,
+   "box": [
+    250,
+    36,
+    917,
+    615
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-slowworm/135661442.png",
+   "w": 667,
+   "h": 579,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.101,
+   "score": 0.881
+  },
+  "340500151": {
+   "photo_id": 340500151,
+   "frac": 0.104,
+   "ok": true,
+   "box": [
+    107,
+    92,
+    1024,
+    617
+   ],
+   "src_w": 1024,
+   "src_h": 661,
+   "png": "cut/common-slowworm/340500151.png",
+   "w": 917,
+   "h": 525,
+   "touch": 1,
+   "main": 1.0,
+   "kfrac": 0.104,
+   "score": 0.534
+  },
+  "148515695": {
+   "photo_id": 148515695,
+   "frac": 0.024,
+   "ok": true,
+   "box": [
+    78,
+    278,
+    906,
+    462
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-slowworm/148515695.png",
+   "w": 828,
+   "h": 184,
+   "touch": 0,
+   "main": 0.998,
+   "kfrac": 0.024,
+   "score": 0.802
+  },
+  "661944616": {
+   "photo_id": 661944616,
+   "frac": 0.073,
+   "ok": true,
+   "box": [
+    161,
+    205,
+    569,
+    899
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/common-slowworm/661944616.png",
+   "w": 408,
+   "h": 694,
+   "touch": 0,
+   "main": 0.948,
+   "kfrac": 0.069,
+   "score": 0.797
+  },
+  "386628200": {
+   "photo_id": 386628200,
+   "frac": 0.102,
+   "ok": true,
+   "box": [
+    0,
+    257,
+    464,
+    857
+   ],
+   "src_w": 473,
+   "src_h": 1024,
+   "png": "cut/common-slowworm/386628200.png",
+   "w": 464,
+   "h": 600,
+   "touch": 1,
+   "main": 0.999,
+   "kfrac": 0.102,
+   "score": 0.531
+  }
+ },
+ "beautiful-demoiselle": {
+  "382115168": {
+   "photo_id": 382115168,
+   "frac": 0.058,
+   "ok": true,
+   "box": [
+    79,
+    222,
+    588,
+    534
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/beautiful-demoiselle/382115168.png",
+   "w": 509,
+   "h": 312,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.058,
+   "score": 0.838
+  },
+  "385637515": {
+   "photo_id": 385637515,
+   "frac": 0.023,
+   "ok": true,
+   "box": [
+    446,
+    372,
+    806,
+    650
+   ],
+   "src_w": 937,
+   "src_h": 1024,
+   "png": "cut/beautiful-demoiselle/385637515.png",
+   "w": 360,
+   "h": 278,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.023,
+   "score": 0.803
+  },
+  "608232651": {
+   "photo_id": 608232651,
+   "frac": 0.077,
+   "ok": true,
+   "box": [
+    115,
+    216,
+    811,
+    755
+   ],
+   "src_w": 1024,
+   "src_h": 1024,
+   "png": "cut/beautiful-demoiselle/608232651.png",
+   "w": 696,
+   "h": 539,
+   "touch": 0,
+   "main": 0.982,
+   "kfrac": 0.075,
+   "score": 0.838
+  },
+  "542919727": {
+   "photo_id": 542919727,
+   "frac": 0.065,
+   "ok": true,
+   "box": [
+    265,
+    187,
+    862,
+    581
+   ],
+   "src_w": 1024,
+   "src_h": 810,
+   "png": "cut/beautiful-demoiselle/542919727.png",
+   "w": 597,
+   "h": 394,
+   "touch": 0,
+   "main": 0.996,
+   "kfrac": 0.064,
+   "score": 0.84
+  },
+  "72890110": {
+   "photo_id": 72890110,
+   "frac": 0.081,
+   "ok": true,
+   "box": [
+    84,
+    89,
+    722,
+    649
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/beautiful-demoiselle/72890110.png",
+   "w": 638,
+   "h": 560,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.081,
+   "score": 0.861
+  },
+  "305885812": {
+   "photo_id": 305885812,
+   "frac": 0.037,
+   "ok": true,
+   "box": [
+    338,
+    191,
+    622,
+    415
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/beautiful-demoiselle/305885812.png",
+   "w": 284,
+   "h": 224,
+   "touch": 0,
+   "main": 0.541,
+   "kfrac": 0.02,
+   "score": 0.341
+  },
+  "206602025": {
+   "photo_id": 206602025,
+   "frac": 0.034,
+   "ok": true,
+   "box": [
+    120,
+    354,
+    499,
+    568
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/beautiful-demoiselle/206602025.png",
+   "w": 379,
+   "h": 214,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.034,
+   "score": 0.814
+  }
+ },
+ "silver-washed-fritillary": {
+  "651483104": {
+   "photo_id": 651483104,
+   "frac": 0.344,
+   "ok": true,
+   "box": [
+    35,
+    46,
+    994,
+    621
+   ],
+   "src_w": 1024,
+   "src_h": 683,
+   "png": "cut/silver-washed-fritillary/651483104.png",
+   "w": 959,
+   "h": 575,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.344,
+   "score": 0.876
+  },
+  "415741059": {
+   "photo_id": 415741059,
+   "frac": 0.229,
+   "ok": true,
+   "box": [
+    209,
+    141,
+    830,
+    828
+   ],
+   "src_w": 1022,
+   "src_h": 1024,
+   "png": "cut/silver-washed-fritillary/415741059.png",
+   "w": 621,
+   "h": 687,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.229,
+   "score": 0.991
+  },
+  "552274330": {
+   "photo_id": 552274330,
+   "frac": 0.113,
+   "ok": true,
+   "box": [
+    317,
+    192,
+    751,
+    724
+   ],
+   "src_w": 1024,
+   "src_h": 961,
+   "png": "cut/silver-washed-fritillary/552274330.png",
+   "w": 434,
+   "h": 532,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.113,
+   "score": 0.893
+  },
+  "724422658": {
+   "photo_id": 724422658,
+   "frac": 0.381,
+   "ok": true,
+   "box": [
+    65,
+    177,
+    905,
+    972
+   ],
+   "src_w": 1024,
+   "src_h": 992,
+   "png": "cut/silver-washed-fritillary/724422658.png",
+   "w": 840,
+   "h": 795,
+   "touch": 0,
+   "main": 1.0,
+   "kfrac": 0.381,
+   "score": 0.839
+  },
+  "226432592": {
+   "photo_id": 226432592,
+   "frac": 0.107,
+   "ok": true,
+   "box": [
+    179,
+    84,
+    715,
+    493
+   ],
+   "src_w": 1024,
+   "src_h": 576,
+   "png": "cut/silver-washed-fritillary/226432592.png",
+   "w": 536,
+   "h": 409,
+   "touch": 0,
+   "main": 0.997,
+   "kfrac": 0.106,
+   "score": 0.883
+  },
+  "89460966": {
+   "photo_id": 89460966,
+   "frac": 0.153,
+   "ok": true,
+   "box": [
+    221,
+    156,
+    526,
+    964
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/silver-washed-fritillary/89460966.png",
+   "w": 305,
+   "h": 808,
+   "touch": 0,
+   "main": 0.999,
+   "kfrac": 0.153,
+   "score": 0.932
+  },
+  "549745725": {
+   "photo_id": 549745725,
+   "frac": 0.061,
+   "ok": true,
+   "box": [
+    257,
+    247,
+    655,
+    895
+   ],
+   "src_w": 1019,
+   "src_h": 1024,
+   "png": "cut/silver-washed-fritillary/549745725.png",
+   "w": 398,
+   "h": 648,
+   "touch": 0,
+   "main": 0.964,
+   "kfrac": 0.059,
+   "score": 0.804
+  }
+ },
+ "common-blue-damselfly": {
+  "390050238": {
+   "photo_id": 390050238,
+   "frac": 0.066,
+   "ok": true,
+   "box": [
+    0,
+    12,
+    851,
+    499
+   ],
+   "src_w": 1024,
+   "src_h": 768,
+   "png": "cut/common-blue-damselfly/390050238.png",
+   "w": 851,
+   "h": 487,
+   "touch": 1,
+   "main": 0.925,
+   "kfrac": 0.061,
+   "score": 0.416
+  },
+  "725206730": {
+   "photo_id": 725206730,
+   "frac": 0.124,
+   "ok": true,
+   "box": [
+    68,
+    0,
+    635,
+    1024
+   ],
+   "src_w": 768,
+   "src_h": 1024,
+   "png": "cut/common-blue-damselfly/725206730.png",
+   "w": 567,
+   "h": 1024,
+   "touch": 1,
+   "main": 0.99,
+   "kfrac": 0.123,
+   "score": 0.544
+  }
+ }
+}

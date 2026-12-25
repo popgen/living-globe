@@ -1,0 +1,1123 @@
+{
+ "mallard": {
+  "refs": [
+   9,
+   6,
+   1,
+   2
+  ],
+  "cutouts": [
+   {
+    "n": 9,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Adult male (drake)."
+   },
+   {
+    "n": 6,
+    "pose": "standing",
+    "faces": "left",
+    "note": "Female."
+   },
+   {
+    "n": 1,
+    "pose": "resting",
+    "faces": "left",
+    "note": "Female, three-quarter view."
+   }
+  ]
+ },
+ "common-chaffinch": {
+  "refs": [
+   8,
+   2,
+   5,
+   14
+  ],
+  "cutouts": [
+   {
+    "n": 8,
+    "pose": "perched",
+    "faces": "right",
+    "note": "Adult male, legs hidden."
+   },
+   {
+    "n": 2,
+    "pose": "standing",
+    "faces": "left"
+   }
+  ]
+ },
+ "common-merganser": {
+  "refs": [
+   2,
+   1,
+   5,
+   4
+  ],
+  "cutouts": [
+   {
+    "n": 2,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Female carrying and leading ducklings; the cutout includes the ducklings."
+   },
+   {
+    "n": 1,
+    "pose": "resting",
+    "faces": "right",
+    "note": "Female."
+   }
+  ],
+  "notes": "No adult male among the openly licensed candidates."
+ },
+ "european-robin": {
+  "refs": [
+   11,
+   10,
+   8,
+   1
+  ],
+  "cutouts": [
+   {
+    "n": 11,
+    "pose": "standing",
+    "faces": "right"
+   },
+   {
+    "n": 10,
+    "pose": "front",
+    "faces": "front",
+    "note": "Perched, breast to the camera."
+   }
+  ]
+ },
+ "great-tit": {
+  "refs": [
+   6,
+   14,
+   11,
+   1
+  ],
+  "cutouts": [
+   {
+    "n": 6,
+    "pose": "standing",
+    "faces": "right",
+    "note": "A sliver of the perch remains under the tail."
+   }
+  ]
+ },
+ "eurasian-nuthatch": {
+  "refs": [
+   10,
+   7,
+   5,
+   14
+  ],
+  "cutouts": [
+   {
+    "n": 10,
+    "pose": "standing",
+    "faces": "left"
+   },
+   {
+    "n": 7,
+    "pose": "foraging",
+    "faces": "right",
+    "note": "Leaning forward."
+   },
+   {
+    "n": 5,
+    "pose": "climbing-head-down",
+    "faces": "right",
+    "note": "Seen from above and behind, head pointing down: the typical trunk-climbing posture. Rotate to fit the trunk."
+   }
+  ]
+ },
+ "eurasian-blackbird": {
+  "refs": [
+   3,
+   9,
+   6,
+   13
+  ],
+  "cutouts": [
+   {
+    "n": 3,
+    "pose": "standing",
+    "faces": "right",
+    "note": "Adult male."
+   },
+   {
+    "n": 9,
+    "pose": "perched",
+    "faces": "left",
+    "note": "Female."
+   },
+   {
+    "n": 6,
+    "pose": "standing-juvenile",
+    "faces": "right",
+    "note": "Spotted juvenile."
+   }
+  ]
+ },
+ "song-thrush": {
+  "refs": [
+   10,
+   7,
+   5,
+   14
+  ],
+  "cutouts": [
+   {
+    "n": 10,
+    "pose": "standing",
+    "faces": "left"
+   },
+   {
+    "n": 7,
+    "pose": "alert",
+    "faces": "right",
+    "note": "Upright posture."
+   },
+   {
+    "n": 5,
+    "pose": "front",
+    "faces": "front"
+   }
+  ]
+ },
+ "grey-heron": {
+  "refs": [
+   4,
+   10,
+   5,
+   3
+  ],
+  "cutouts": [
+   {
+    "n": 4,
+    "pose": "standing",
+    "faces": "right"
+   },
+   {
+    "n": 10,
+    "pose": "taking-off",
+    "faces": "right",
+    "note": "Wings raised, legs trailing."
+   },
+   {
+    "n": 5,
+    "pose": "flying",
+    "faces": "right",
+    "note": "Wings on the downstroke."
+   }
+  ]
+ },
+ "eurasian-jay": {
+  "refs": [
+   11,
+   12,
+   6,
+   14
+  ],
+  "cutouts": [
+   {
+    "n": 11,
+    "pose": "standing",
+    "faces": "right"
+   },
+   {
+    "n": 12,
+    "pose": "perched-rear-view",
+    "faces": "right",
+    "note": "Seen from behind, head turned right."
+   }
+  ]
+ },
+ "grey-wagtail": {
+  "refs": [
+   12,
+   3,
+   9,
+   10
+  ],
+  "cutouts": [
+   {
+    "n": 12,
+    "pose": "standing",
+    "faces": "right",
+    "note": "Breeding male."
+   },
+   {
+    "n": 3,
+    "pose": "perched",
+    "faces": "right",
+    "note": "Crouched, legs partly hidden."
+   },
+   {
+    "n": 9,
+    "pose": "walking",
+    "faces": "right"
+   }
+  ]
+ },
+ "eurasian-blackcap": {
+  "refs": [
+   11,
+   7,
+   14,
+   3
+  ],
+  "cutouts": [
+   {
+    "n": 11,
+    "pose": "perched",
+    "faces": "right",
+    "note": "Male (black cap). A fragment of the perch remains at the feet."
+   },
+   {
+    "n": 7,
+    "pose": "perched-rear-view",
+    "faces": "right",
+    "note": "Female (brown cap), seen from behind."
+   }
+  ]
+ },
+ "black-redstart": {
+  "refs": [
+   12,
+   7,
+   8,
+   1
+  ],
+  "cutouts": [
+   {
+    "n": 12,
+    "pose": "standing",
+    "faces": "right",
+    "note": "Adult male."
+   },
+   {
+    "n": 7,
+    "pose": "perched",
+    "faces": "left",
+    "note": "Female or immature."
+   },
+   {
+    "n": 8,
+    "pose": "singing",
+    "faces": "left",
+    "note": "Bill open, body angled upward."
+   }
+  ]
+ },
+ "marsh-tit": {
+  "refs": [
+   3,
+   1,
+   14,
+   13
+  ],
+  "cutouts": [
+   {
+    "n": 3,
+    "pose": "perched",
+    "faces": "left",
+    "note": "A stub of the perch remains under the feet."
+   },
+   {
+    "n": 1,
+    "pose": "foraging",
+    "faces": "right",
+    "note": "Head down."
+   }
+  ]
+ },
+ "white-throated-dipper": {
+  "refs": [
+   11,
+   7,
+   2,
+   10
+  ],
+  "cutouts": [
+   {
+    "n": 11,
+    "pose": "standing",
+    "faces": "right"
+   },
+   {
+    "n": 7,
+    "pose": "standing-upright",
+    "faces": "right",
+    "note": "Breast forward, as when bobbing on a rock."
+   }
+  ]
+ },
+ "barn-swallow": {
+  "refs": [
+   4,
+   5,
+   14,
+   11
+  ],
+  "cutouts": [
+   {
+    "n": 4,
+    "pose": "flying",
+    "faces": "left",
+    "note": "Seen from slightly below, wings swept."
+   },
+   {
+    "n": 5,
+    "pose": "perched",
+    "faces": "right",
+    "note": "Close view; feet and tail streamers are not visible."
+   }
+  ]
+ },
+ "rock-pigeon": {
+  "refs": [
+   10,
+   12,
+   3,
+   1
+  ],
+  "cutouts": [
+   {
+    "n": 10,
+    "pose": "walking",
+    "faces": "right"
+   },
+   {
+    "n": 12,
+    "pose": "crouched",
+    "faces": "right"
+   },
+   {
+    "n": 3,
+    "pose": "standing",
+    "faces": "left",
+    "note": "Dark bird, head turned."
+   }
+  ]
+ },
+ "white-wagtail": {
+  "refs": [
+   11,
+   10,
+   12,
+   9
+  ],
+  "cutouts": [
+   {
+    "n": 11,
+    "pose": "standing",
+    "faces": "right",
+    "note": "Grey first-year bird."
+   },
+   {
+    "n": 10,
+    "pose": "walking",
+    "faces": "right",
+    "note": "Adult; legs blurred by movement."
+   },
+   {
+    "n": 12,
+    "pose": "front",
+    "faces": "front",
+    "note": "Carrying food in the bill."
+   }
+  ]
+ },
+ "great-cormorant": {
+  "refs": [
+   7,
+   8,
+   9,
+   14
+  ],
+  "cutouts": [
+   {
+    "n": 7,
+    "pose": "wing-drying",
+    "faces": "front",
+    "note": "Wings spread, perched; a short piece of the perch remains under the feet."
+   }
+  ],
+  "notes": "No openly licensed photo from within 8 km. Swimming birds did not separate from the water, so there is no swimming cutout; photo 3 shows the swimming posture."
+ },
+ "red-backed-shrike": {
+  "refs": [
+   9,
+   1,
+   10,
+   13
+  ],
+  "cutouts": [
+   {
+    "n": 9,
+    "pose": "perched",
+    "faces": "left",
+    "note": "Adult male, seen partly from behind."
+   }
+  ],
+  "notes": "No openly licensed photo from within 8 km."
+ },
+ "spotted-flycatcher": {
+  "refs": [
+   8,
+   3,
+   5,
+   2
+  ],
+  "cutouts": [
+   {
+    "n": 8,
+    "pose": "standing",
+    "faces": "left",
+    "note": "On the ground."
+   },
+   {
+    "n": 3,
+    "pose": "perched",
+    "faces": "right"
+   },
+   {
+    "n": 5,
+    "pose": "perched-upright",
+    "faces": "left",
+    "note": "Upright, tail down: the usual look-out posture."
+   }
+  ]
+ },
+ "collared-flycatcher": {
+  "refs": [
+   7,
+   1,
+   2,
+   13
+  ],
+  "cutouts": [
+   {
+    "n": 7,
+    "pose": "perched",
+    "faces": "right",
+    "note": "Adult male, seen partly from behind."
+   },
+   {
+    "n": 1,
+    "pose": "perched",
+    "faces": "left",
+    "note": "Female."
+   },
+   {
+    "n": 2,
+    "pose": "standing-juvenile",
+    "faces": "left",
+    "note": "Spotted juvenile."
+   }
+  ]
+ },
+ "european-chub": {
+  "refs": [
+   8,
+   3,
+   2,
+   4
+  ],
+  "cutouts": [
+   {
+    "n": 8,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Underwater side view; the green cast is the lake water."
+   },
+   {
+    "n": 3,
+    "pose": "swimming-seen-from-above",
+    "faces": "right",
+    "note": "Seen from above through the water, head toward the upper right."
+   },
+   {
+    "n": 2,
+    "pose": "swimming-seen-from-above",
+    "faces": "left",
+    "note": "Seen from above through the water; soft detail."
+   }
+  ],
+  "notes": "All four photos were taken at Plitvice. Photo 4 shows a shoal over the tufa bed."
+ },
+ "northern-pike": {
+  "refs": [
+   3,
+   8,
+   1,
+   6
+  ],
+  "cutouts": [
+   {
+    "n": 3,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Underwater side view; the green cast is the lake water."
+   },
+   {
+    "n": 8,
+    "pose": "swimming-seen-from-above",
+    "faces": "right",
+    "note": "In shallow water, seen obliquely from above."
+   }
+  ]
+ },
+ "common-rudd": {
+  "refs": [
+   1,
+   5,
+   2,
+   11
+  ],
+  "cutouts": [
+   {
+    "n": 1,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Underwater side view; the green cast hides the red fins."
+   },
+   {
+    "n": 5,
+    "pose": "swimming-seen-from-above",
+    "faces": "right",
+    "note": "In shallow water, seen from above."
+   }
+  ],
+  "notes": "Photo 4 (elsewhere in the range) shows the red fins from above more clearly than the local photos."
+ },
+ "balkan-italic-minnow": {
+  "refs": [
+   11,
+   8,
+   2,
+   5
+  ],
+  "cutouts": [
+   {
+    "n": 11,
+    "pose": "swimming",
+    "faces": "left",
+    "note": "Underwater side view."
+   },
+   {
+    "n": 8,
+    "pose": "swimming-seen-from-above",
+    "faces": "right",
+    "note": "Seen from above in a shallow stream."
+   }
+  ],
+  "notes": "Photos 3 and 4 show shoals at Plitvice seen from above."
+ },
+ "rainbow-trout": {
+  "refs": [
+   14,
+   12,
+   10,
+   7
+  ],
+  "cutouts": [
+   {
+    "n": 14,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Underwater side view."
+   },
+   {
+    "n": 12,
+    "pose": "swimming-seen-from-above",
+    "faces": "left",
+    "note": "Seen from above; the pink flank band shows."
+   }
+  ],
+  "notes": "No openly licensed photo from within 8 km."
+ },
+ "brown-trout": {
+  "refs": [
+   12,
+   5,
+   4,
+   2
+  ],
+  "cutouts": [
+   {
+    "n": 12,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Live fish in shallow water, seen obliquely from above."
+   },
+   {
+    "n": 5,
+    "pose": "side-view",
+    "faces": "right",
+    "note": "A caught fish laid on the ground: a true side profile for pattern and fins, not a living posture."
+   }
+  ],
+  "notes": "No openly licensed photo from within 8 km."
+ },
+ "tessellated-water-snake": {
+  "refs": [
+   9,
+   10,
+   6,
+   3
+  ],
+  "cutouts": [
+   {
+    "n": 9,
+    "pose": "crawling",
+    "faces": "right",
+    "note": "Stretched in S-curves on rock."
+   }
+  ],
+  "notes": "Photo 2 shows a snake swallowing a fish; photos 3 and 4 show swimming. Swimming snakes did not separate cleanly from the water."
+ },
+ "fire-salamander": {
+  "refs": [
+   3,
+   14,
+   4,
+   2
+  ],
+  "cutouts": [
+   {
+    "n": 3,
+    "pose": "walking",
+    "faces": "left"
+   },
+   {
+    "n": 14,
+    "pose": "seen-from-above",
+    "faces": "right",
+    "note": "Body curved, seen from above."
+   }
+  ]
+ },
+ "green-lizard": {
+  "refs": [
+   12,
+   6,
+   1,
+   5
+  ],
+  "cutouts": [],
+  "notes": "No usable cutout: in every candidate the lizard was partly hidden by vegetation, cut by the frame or lying against a second animal. Photo 1 is a close view of a male, photo 2 a male and female together."
+ },
+ "european-toad": {
+  "refs": [
+   2,
+   8,
+   12,
+   13
+  ],
+  "cutouts": [
+   {
+    "n": 2,
+    "pose": "sitting",
+    "faces": "left"
+   },
+   {
+    "n": 8,
+    "pose": "swimming-seen-from-above",
+    "faces": "right",
+    "note": "Legs trailing, seen from above through shallow water."
+   },
+   {
+    "n": 12,
+    "pose": "walking",
+    "faces": "right",
+    "note": "Small dark animal, probably a juvenile."
+   }
+  ]
+ },
+ "grass-snake": {
+  "refs": [
+   4,
+   9,
+   3,
+   8
+  ],
+  "cutouts": [
+   {
+    "n": 4,
+    "pose": "swimming",
+    "faces": "left",
+    "note": "At the water surface, head raised; the end of the tail is cut by the photo edge."
+   },
+   {
+    "n": 9,
+    "pose": "coiled",
+    "faces": "left",
+    "note": "Head raised, yellow collar showing; part of the body is outside the frame."
+   }
+  ]
+ },
+ "marsh-frog": {
+  "refs": [
+   7,
+   12,
+   10,
+   2
+  ],
+  "cutouts": [
+   {
+    "n": 7,
+    "pose": "sitting",
+    "faces": "right"
+   },
+   {
+    "n": 12,
+    "pose": "swimming",
+    "faces": "right",
+    "note": "Legs extended in mid-stroke; small in the source photo."
+   },
+   {
+    "n": 10,
+    "pose": "seen-from-above",
+    "faces": "left",
+    "note": "Sitting in shallow water, seen from above and behind."
+   }
+  ]
+ },
+ "common-wall-lizard": {
+  "refs": [
+   5,
+   14,
+   1,
+   6
+  ],
+  "cutouts": [
+   {
+    "n": 5,
+    "pose": "basking",
+    "faces": "right",
+    "note": "Flat on rock, seen from above and to the side."
+   },
+   {
+    "n": 14,
+    "pose": "crawling",
+    "faces": "left"
+   }
+  ]
+ },
+ "common-slowworm": {
+  "refs": [
+   9,
+   2,
+   8,
+   3
+  ],
+  "cutouts": [
+   {
+    "n": 9,
+    "pose": "crawling",
+    "faces": "right",
+    "note": "S-curves, whole animal."
+   },
+   {
+    "n": 2,
+    "pose": "crawling",
+    "faces": "left",
+    "note": "The tail runs out of the photo."
+   },
+   {
+    "n": 8,
+    "pose": "stretched",
+    "faces": "right",
+    "note": "Slender reddish animal, probably young."
+   }
+  ]
+ },
+ "beautiful-demoiselle": {
+  "refs": [
+   10,
+   1,
+   7,
+   9
+  ],
+  "cutouts": [
+   {
+    "n": 10,
+    "pose": "perched",
+    "faces": "right",
+    "note": "Male, wings closed over the back."
+   },
+   {
+    "n": 1,
+    "pose": "perched",
+    "faces": "left",
+    "note": "Female, bronze wings."
+   },
+   {
+    "n": 7,
+    "pose": "perched-seen-from-above",
+    "faces": "left",
+    "note": "Metallic green animal with clear greenish wings, seen from above."
+   }
+  ]
+ },
+ "european-cyclamen": {
+  "refs": [
+   2,
+   1,
+   5,
+   7
+  ],
+  "cutouts": []
+ },
+ "smokebush": {
+  "refs": [
+   8,
+   4,
+   6,
+   1
+  ],
+  "cutouts": []
+ },
+ "harts-tongue-fern": {
+  "refs": [
+   3,
+   7,
+   1,
+   6
+  ],
+  "cutouts": []
+ },
+ "european-beech": {
+  "refs": [
+   2,
+   4,
+   7,
+   6
+  ],
+  "cutouts": []
+ },
+ "spring-heath": {
+  "refs": [
+   4,
+   3,
+   2,
+   8
+  ],
+  "cutouts": []
+ },
+ "european-mistletoe": {
+  "refs": [
+   5,
+   4,
+   1,
+   8
+  ],
+  "cutouts": []
+ },
+ "swamp-sawgrass": {
+  "refs": [
+   4,
+   5,
+   2,
+   8
+  ],
+  "cutouts": []
+ },
+ "hemp-agrimony": {
+  "refs": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "cutouts": []
+ },
+ "maidenhair-spleenwort": {
+  "refs": [
+   4,
+   3,
+   7,
+   5
+  ],
+  "cutouts": []
+ },
+ "yellow-thistle": {
+  "refs": [
+   7,
+   5,
+   4,
+   3
+  ],
+  "cutouts": []
+ },
+ "bastard-balm": {
+  "refs": [
+   7,
+   4,
+   3,
+   5
+  ],
+  "cutouts": []
+ },
+ "balm-leaved-archangel": {
+  "refs": [
+   6,
+   8,
+   1,
+   5
+  ],
+  "cutouts": []
+ },
+ "perennial-honesty": {
+  "refs": [
+   2,
+   6,
+   5,
+   1
+  ],
+  "cutouts": []
+ },
+ "nettle-leaved-bellflower": {
+  "refs": [
+   7,
+   2,
+   6,
+   1
+  ],
+  "cutouts": []
+ },
+ "christmas-rose": {
+  "refs": [
+   6,
+   3,
+   7,
+   1
+  ],
+  "cutouts": []
+ },
+ "liverleaf": {
+  "refs": [
+   1,
+   6,
+   3,
+   5
+  ],
+  "cutouts": []
+ },
+ "sycamore-maple": {
+  "refs": [
+   2,
+   6,
+   5,
+   8
+  ],
+  "cutouts": []
+ },
+ "european-black-elderberry": {
+  "refs": [
+   3,
+   6,
+   5,
+   1
+  ],
+  "cutouts": []
+ },
+ "italian-maple": {
+  "refs": [
+   8,
+   4,
+   2,
+   6
+  ],
+  "cutouts": []
+ },
+ "wood-cow-wheat": {
+  "refs": [
+   8,
+   3,
+   1,
+   6
+  ],
+  "cutouts": []
+ },
+ "yellow-loosestrife": {
+  "refs": [
+   7,
+   5,
+   2,
+   3
+  ],
+  "cutouts": []
+ },
+ "grass-leaved-flag": {
+  "refs": [
+   2,
+   4,
+   1,
+   8
+  ],
+  "cutouts": []
+ },
+ "turkey-tail": {
+  "refs": [
+   4,
+   1,
+   3,
+   2
+  ],
+  "cutouts": []
+ },
+ "rock-dimple-lichen": {
+  "refs": [
+   8,
+   2,
+   5,
+   6
+  ],
+  "cutouts": [],
+  "notes": "No openly licensed photo of this lichen from within 200 km of the site; all four are from elsewhere in its range."
+ },
+ "porcelain-mushroom": {
+  "refs": [
+   2,
+   1,
+   7,
+   6
+  ],
+  "cutouts": []
+ },
+ "hoof-fungus": {
+  "refs": [
+   7,
+   4,
+   5,
+   1
+  ],
+  "cutouts": [],
+  "notes": "No openly licensed local photo; all four are from the wider region."
+ },
+ "blackthread-lichen": {
+  "refs": [
+   1,
+   3,
+   2,
+   7
+  ],
+  "cutouts": []
+ },
+ "common-sunburst-lichen": {
+  "refs": [
+   1,
+   4,
+   2,
+   6
+  ],
+  "cutouts": []
+ }
+}

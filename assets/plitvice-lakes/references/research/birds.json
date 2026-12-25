@@ -1,0 +1,1862 @@
+[
+ {
+  "slug": "mallard",
+  "common_name": "Mallard",
+  "scientific_name": "Anas platyrhynchos",
+  "inat_taxon_id": 6930,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "divlja patka",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "The most numerous waterbird on the park's January waterbird counts: about 70 in January 2018 and 18 in January 2024, and the park says numbers reach about 150 in some years (https://np-plitvicka-jezera.hr/en/?p=9153; https://np-plitvicka-jezera.hr/en/?p=71617). A newspaper report of the park's January 2022 count gives 104 \"wild ducks\" (divlje patke) (https://www.novilist.hr/?p=668980). Also the most-recorded bird near the site on iNaturalist: 259 research-grade records within 8 km (https://www.inaturalist.org/taxa/6930). Native. Midwinter presence is documented; breeding in the park and summer numbers are not stated in the pages fetched.",
+  "where_seen": [
+   "Upper Lakes and Lower Lakes, and the Bijela rijeka and Matica rivers: the waters covered by the park's January waterbird counts (the count pages do not split the numbers by water body)"
+  ],
+  "habitat_zones": [
+   "open-water",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Species in general: uses a range of shallow waterbodies; in the UK breeding birds are most frequent along rivers and common on lakes and ponds (https://www.bto.org/understanding-birds/birdfacts/mallard). At the site: the park describes its waters as mostly low-nutrient (oligotrophic) lakes and the small streams that feed them, which hold far fewer waterbirds than big wetlands (https://np-plitvicka-jezera.hr/en/?p=71617).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "50-65",
+   "height_cm": null,
+   "wingspan_cm": "81-98",
+   "weight": "0.7-1.6 kg",
+   "notes": "Length, wingspan and weight are species-wide figures; the body is about two-thirds of the total length (https://en.wikipedia.org/wiki/Mallard). RSPB gives length 51-62 cm (https://www.rspb.org.uk/birds-and-wildlife/mallard). UK ringing data give mean weights of about 1270 g (male) and 1130 g (female) (https://www.bto.org/understanding-birds/birdfacts/mallard)."
+  },
+  "appearance": "Breeding male: glossy bottle-green head, white neck collar, purple-tinged brown breast, grey-brown wings, pale grey belly, black rear with white-bordered tail feathers, yellowish-orange bill with a black tip. Female: mottled buff to very dark brown, with buff cheeks, eyebrow and throat, darker crown and eye-stripe, and a bill from black to mottled orange and brown. Both sexes have an iridescent purple-blue wing patch (speculum) edged with white. Males change plumage at the start and end of the summer moult (eclipse), which begins in June. Ducklings have a yellow face and underside and a black back with some yellow spots (https://en.wikipedia.org/wiki/Mallard).",
+  "behaviour": [
+   "Feeds mostly by dabbling for plant food or by grazing; omnivorous, taking snails, insects, crustaceans, worms, seeds and plant matter (https://en.wikipedia.org/wiki/Mallard).",
+   "Highly gregarious outside the breeding season, forming flocks; pairs form in October and November; males leave once nesting begins and gather to moult from June (https://en.wikipedia.org/wiki/Mallard).",
+   "The female gives the familiar deep quack, often a run of 2-10 notes that fade in volume; the male's call is similar but deeper and quieter (https://en.wikipedia.org/wiki/Mallard).",
+   "Take-off produces a faint whistling noise from the wings (https://en.wikipedia.org/wiki/Mallard).",
+   "Ducklings can swim as soon as they hatch and stay close to the mother, who raises them alone; clutch 8-13 eggs, incubation 27-28 days, fledging at 50-60 days (https://en.wikipedia.org/wiki/Mallard; https://www.rspb.org.uk/birds-and-wildlife/mallard).",
+   "Hardly shy of people and often gathers at places where birds are fed (species in general, Swiss Ornithological Institute) (https://www.vogelwarte.ch/en/birds-of-switzerland/mallard/).",
+   "At the site in January the whole count area held between 18 and about 150 birds, depending on the year (https://np-plitvicka-jezera.hr/en/?p=9153; https://np-plitvicka-jezera.hr/en/?p=71617)."
+  ],
+  "seasonality": "At the site: counted every January (about 70 in 2018, 104 in 2022, 18 in 2024), on water that has not frozen (https://np-plitvicka-jezera.hr/en/?p=9153; https://np-plitvicka-jezera.hr/en/?p=71617; https://www.novilist.hr/?p=668980). Species in general: pairs form October-November, breeding starts around early spring, males moult from June (https://en.wikipedia.org/wiki/Mallard). Breeding months at Plitvice are not sourced.",
+  "conservation_status": "Least Concern on the IUCN Red List; Wikipedia says it has been listed as such since 1998 (latest assessment year not confirmed) (https://en.wikipedia.org/wiki/Mallard).",
+  "animation_notes": "INTERPRETATION: Place on calm lake water close to shore and on quiet stream pools, in pairs or loose groups of 3-10 (the whole park held 18 to about 150 in January counts, so do not fill a lake with them). Loop: paddling slowly on the surface, dipping the bill and head to dabble, occasional preening and wing-flap; a few standing or sleeping at the water's edge. Females quack in short fading runs. In late spring a female can lead a tight line of small yellow-and-black ducklings. Males look like females only in midsummer (eclipse), so use the green-headed male for most of the year. Flight is low and direct with fast wingbeats; show take-off straight up off the water with a splash.",
+  "facts": [
+   {
+    "text": "About 70 mallards were recorded on the park's January 2018 waterbird count, the largest number of any species; the count covers the Bijela rijeka and Matica rivers and the Upper and Lower Lakes.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=9153"
+   },
+   {
+    "text": "The January 2024 count found 18 mallards, and the park notes numbers can reach about 150 in some years.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=71617"
+   },
+   {
+    "text": "A newspaper report of the January 2022 park count lists 104 wild ducks.",
+    "source": "https://www.novilist.hr/?p=668980"
+   },
+   {
+    "text": "Species in general: length 50-65 cm, wingspan 81-98 cm, weight 0.7-1.6 kg.",
+    "source": "https://en.wikipedia.org/wiki/Mallard"
+   },
+   {
+    "text": "The female makes the classic quack, often in a series of 2-10 notes fading in volume; the male is quieter and deeper.",
+    "source": "https://en.wikipedia.org/wiki/Mallard"
+   },
+   {
+    "text": "Mallards usually feed by dabbling for plant food or grazing and are highly gregarious outside the breeding season.",
+    "source": "https://en.wikipedia.org/wiki/Mallard"
+   },
+   {
+    "text": "UK ringing data give mean body weights of 1270 g for males and 1130 g for females.",
+    "source": "https://www.bto.org/understanding-birds/birdfacts/mallard"
+   },
+   {
+    "text": "Mother mallards raise the ducklings alone, with up to 13 in a brood.",
+    "source": "https://www.rspb.org.uk/birds-and-wildlife/mallard"
+   },
+   {
+    "text": "iNaturalist records near the site: 259 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/6930"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/6930",
+   "https://np-plitvicka-jezera.hr/en/?p=9153",
+   "https://np-plitvicka-jezera.hr/en/?p=71617",
+   "https://www.novilist.hr/?p=668980",
+   "https://en.wikipedia.org/wiki/Mallard",
+   "https://www.bto.org/understanding-birds/birdfacts/mallard",
+   "https://www.rspb.org.uk/birds-and-wildlife/mallard",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://www.vogelwarte.ch/en/birds-of-switzerland/mallard/",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. The 2022 figure comes from a newspaper (Novi list) reporting the park count and says \"wild ducks\" (divlje patke), which is also the Croatian name for the mallard; treated here as mallards. Breeding status, ducklings and summer numbers at Plitvice are not sourced. Daily activity pattern not sourced. Upending is not mentioned on the pages fetched. IUCN assessment year not confirmed (Wikipedia only). Sizes are species-wide, with UK figures from BTO and RSPB."
+ },
+ {
+  "slug": "common-chaffinch",
+  "common_name": "Common Chaffinch",
+  "scientific_name": "Fringilla coelebs",
+  "inat_taxon_id": 10070,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "zeba",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "Second most-recorded bird near the site on iNaturalist: 177 research-grade records within 8 km (https://www.inaturalist.org/taxa/10070). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. Whether it stays through winter at Plitvice is not sourced; the species is a partial migrant in general.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Species in general: in the breeding season it feeds mainly in trees and nests in the fork of a bush or tree several metres up; outside the breeding season it feeds mainly on the ground, often in open country (https://en.wikipedia.org/wiki/Eurasian_chaffinch). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": 14.5,
+   "height_cm": null,
+   "wingspan_cm": "24.5-28.5",
+   "weight": "18-29 g",
+   "notes": "Species-wide figures (https://en.wikipedia.org/wiki/Eurasian_chaffinch)."
+  },
+  "appearance": "Breeding male: black forehead, blue-grey crown and nape, rust-red face, throat and breast, pale creamy-pink belly, white wing panels and white tail wedges; bill bluish-grey with a small black tip in spring. Winter male: buff tips on the new autumn feathers give a browner cast that wears off by spring; bill pale grey. Female: much duller, grey-brown head and upperparts, paler below, dull olive lower back and rump. Juvenile resembles the female (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+  "behaviour": [
+   "In the breeding season it eats mainly invertebrates, especially caterpillars, taken from trees, with occasional short sallies after flying insects (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+   "Outside the breeding season it eats mainly seeds and plant material on the ground, often in loose flocks, sometimes mixed with bramblings (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+   "Males sing from exposed perches to attract a mate; each male usually has two or three song types and there are regional dialects (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+   "Calls include a flight call written \"tupe\", a sharp \"chink\" given when separated or alarmed, and thin \"seee\" and \"uh-weet\" predator alarms (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+   "The female builds the nest in the fork of a bush or tree, several metres up; in Great Britain most clutches are laid from late April to mid-June (https://en.wikipedia.org/wiki/Eurasian_chaffinch)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: a partial migrant, staying all year in milder parts of the range while birds from colder northern areas winter further south; in Great Britain most clutches are laid late April to mid-June (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2018 assessment, amended 2019, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Eurasian_chaffinch).",
+  "animation_notes": "INTERPRETATION: The everyday songbird of the forest paths. In spring and summer put a singing male on an exposed branch in the mid or upper canopy, repeating a short song every few seconds, and one or two birds hopping on the path or leaf litter picking up food. In autumn and winter show a loose group of 5-20 feeding on the ground under beech, flying up into the trees together when disturbed. The white wing panels and tail sides flash when it flies. Use the bright blue-grey and rust male in spring and a browner-toned male in autumn and winter.",
+  "facts": [
+   {
+    "text": "Length about 14.5 cm, wingspan 24.5-28.5 cm, weight 18-29 g.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_chaffinch"
+   },
+   {
+    "text": "The breeding male has a blue-grey crown, rust-red face and breast and white wing panels; the female is much duller grey-brown.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_chaffinch"
+   },
+   {
+    "text": "In the breeding season chaffinches feed mainly on invertebrates taken from trees; outside it they feed mainly on seeds on the ground, often in loose flocks.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_chaffinch"
+   },
+   {
+    "text": "Males sing from exposed perches and usually have two or three song types, with regional dialects.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_chaffinch"
+   },
+   {
+    "text": "The species is a partial migrant: birds in milder areas are resident and those from colder northern areas move south for winter.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_chaffinch"
+   },
+   {
+    "text": "iNaturalist records near the site: 177 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/10070"
+   },
+   {
+    "text": "The park reports 168 bird species and says forest, which covers about three-quarters of the park, holds the greatest bird richness.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/10070",
+   "https://en.wikipedia.org/wiki/Eurasian_chaffinch",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Flight style and winter flock sizes are not given on the page fetched (the flock size in the animation note is my estimate). Residency versus winter departure at this altitude is not sourced. All numbers are species-wide from Wikipedia."
+ },
+ {
+  "slug": "common-merganser",
+  "common_name": "Common Merganser",
+  "scientific_name": "Mergus merganser",
+  "inat_taxon_id": 7004,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "veliki ronac",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   },
+   {
+    "name": "veliki ronac",
+    "language": "Croatian",
+    "source": "https://www.novilist.hr/?p=668980"
+   }
+  ],
+  "status_at_site": "A newly established breeding species of the park. The first brood was found on 17 June 2020 (two females on the western banks of Kozjak Lake, one carrying a duckling on its back). Later surveys found 3 females with 9 ducklings on 21 May 2022, 2 females with 6 and 7 ducklings on 3 June 2023, and 6 females, one with 11 ducklings, on 10 May 2024; the author estimates 1-2 breeding pairs (https://hrcak.srce.hr/file/467411). A pair (male and female) was also recorded on the January 2022 winter count, and the newspaper report describes the species as threatened in Croatia (https://www.novilist.hr/?p=668980). 97 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/7004). Native.",
+  "where_seen": [
+   "Kozjak Lake, including its western banks: all females with broods in 2022-2024 were on Kozjak",
+   "Prošćansko Lake (Prošćansko jezero): females seen there in 2020"
+  ],
+  "habitat_zones": [
+   "open-water",
+   "underwater",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Nests near large lakes and rivers in forested country, in tree holes (often those made by Black Woodpeckers) or in broken limbs and hollow tops of standing trees; the park has many old trees with suitable cavities, although the nest cavity has never been found there (https://hrcak.srce.hr/file/467411). Species in general: needs mature forest for nest holes and will also use large nest boxes (https://en.wikipedia.org/wiki/Common_merganser).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "58-72",
+   "height_cm": null,
+   "wingspan_cm": "78-97",
+   "weight": "0.9-2.1 kg",
+   "notes": "Species-wide figures; males are slightly larger on average, with overlap (https://en.wikipedia.org/wiki/Common_merganser)."
+  },
+  "appearance": "Breeding male: white body with a variable salmon-pink tinge, black head with a green sheen, grey rump and tail, wings white on the inner half and black on the outer half. Female: largely grey with a reddish-brown head and white chin. In eclipse (July to October) males look like females, grey with a reddish-brown head, white chin and white secondary feathers. Juvenile: like the female, with a short black-edged white stripe between eye and bill (https://en.wikipedia.org/wiki/Common_merganser).",
+  "behaviour": [
+   "Eats mainly fish, plus molluscs, crustaceans, worms, insect larvae and amphibians, gripping prey with a serrated bill (hence \"sawbill\") (https://en.wikipedia.org/wiki/Common_merganser).",
+   "Floats on the surface or swims low in the water like a cormorant; takes off by flapping along the surface; flight is strong and fast (https://en.wikipedia.org/wiki/Common_merganser).",
+   "Groups may form a semicircle to drive fish into shallow water (https://en.wikipedia.org/wiki/Common_merganser).",
+   "The mother takes the ducklings to water right after hatching and carries them on her back; at Kozjak a female was seen with a duckling on her back and others with broods of 6, 7, 9 and 11 (https://en.wikipedia.org/wiki/Common_merganser; https://hrcak.srce.hr/file/467411).",
+   "Usually quiet: a low, harsh croak, and a soft whistle from males and young in the breeding season (https://en.wikipedia.org/wiki/Common_merganser).",
+   "A partial migrant that leaves waters that freeze and stays where water remains open (https://en.wikipedia.org/wiki/Common_merganser).",
+   "At the site the park surveys all lakes and shores in May and June, when the ducklings leave the nest (https://hrcak.srce.hr/file/467411)."
+  ],
+  "seasonality": "At the site: females with ducklings on the water in May and June (broods recorded between 10 May and 17 June), and a pair present in January 2022 (https://hrcak.srce.hr/file/467411; https://www.novilist.hr/?p=668980). Species in general: males are in female-like eclipse plumage from July to October (https://en.wikipedia.org/wiki/Common_merganser).",
+  "conservation_status": "Least Concern on the IUCN Red List (per Wikipedia; assessment year not given there) (https://en.wikipedia.org/wiki/Common_merganser). Described as threatened in Croatia by habitat degradation and water pollution in the newspaper report (https://www.novilist.hr/?p=668980).",
+  "animation_notes": "INTERPRETATION: A showpiece for Kozjak, the largest lake. Place one female (grey body, shaggy rusty head) well out on open water with a tight raft of 6-11 striped ducklings in May-June, some riding on her back, the rest paddling close behind in a line. She swims low and long-bodied, puts her face under the water to look, then dives smoothly and resurfaces some distance on. Adults fly fast and straight, low over the lake, after a pattering take-off run across the surface. A white-bodied, dark-headed male can accompany a female in winter and early spring; do not show the white male in July-October. Never more than a handful of adults on one lake.",
+  "facts": [
+   {
+    "text": "The first breeding record for the park was on 17 June 2020, when one of two females on the western banks of Kozjak Lake carried a duckling on its back.",
+    "source": "https://hrcak.srce.hr/file/467411"
+   },
+   {
+    "text": "On 21 May 2022 three females were recorded with 9 ducklings; on 3 June 2023 two females had 6 and 7 ducklings; on 10 May 2024 six females were recorded, one with 11 ducklings.",
+    "source": "https://hrcak.srce.hr/file/467411"
+   },
+   {
+    "text": "All females with broods in 2022-2024 were on Kozjak Lake, and 1-2 pairs are estimated to breed in the park.",
+    "source": "https://hrcak.srce.hr/file/467411"
+   },
+   {
+    "text": "The species first bred in Croatia in 1999, with an estimated 14-21 pairs in 2013-2015.",
+    "source": "https://hrcak.srce.hr/file/467411"
+   },
+   {
+    "text": "The note reporting the breeding was published in the journal Larus, vol. 59, 2024, by Josip Turkalj.",
+    "source": "https://hrcak.srce.hr/en/323329"
+   },
+   {
+    "text": "A pair of goosanders (veliki ronac) was counted in the park in January 2022; the species had been seen in spring in recent years and now also in winter.",
+    "source": "https://www.novilist.hr/?p=668980"
+   },
+   {
+    "text": "Species in general: length 58-72 cm, wingspan 78-97 cm, weight 0.9-2.1 kg.",
+    "source": "https://en.wikipedia.org/wiki/Common_merganser"
+   },
+   {
+    "text": "Males are in grey, rusty-headed eclipse plumage from July to October.",
+    "source": "https://en.wikipedia.org/wiki/Common_merganser"
+   },
+   {
+    "text": "The mother carries the ducklings on her back to water right after hatching; it usually nests in tree cavities.",
+    "source": "https://en.wikipedia.org/wiki/Common_merganser"
+   },
+   {
+    "text": "iNaturalist records near the site: 97 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/7004"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/7004",
+   "https://hrcak.srce.hr/file/467411",
+   "https://hrcak.srce.hr/en/323329",
+   "https://www.novilist.hr/?p=668980",
+   "https://en.wikipedia.org/wiki/Common_merganser",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. Called Goosander in European English. Site detail is strong: a 2024 note in the ornithological journal Larus, fetched as a PDF. The January 2022 record is from a newspaper report of the park count. Dive depth and duration were not on the pages fetched. IUCN assessment year not confirmed. Duckling pattern (\"striped\") in the animation note is my description, not sourced."
+ },
+ {
+  "slug": "european-robin",
+  "common_name": "European Robin",
+  "scientific_name": "Erithacus rubecula",
+  "inat_taxon_id": 13094,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "crvendać",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "92 research-grade iNaturalist records within 8 km, the fourth most-recorded bird near the site (https://www.inaturalist.org/taxa/13094). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. Residency at Plitvice not sourced; the species is sedentary in the west and south of its range and migratory in the north and east.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: feeds mostly on the ground on invertebrates and nests in any sheltered hollow, crevice or bank (https://en.wikipedia.org/wiki/European_robin). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "12.5-14",
+   "height_cm": null,
+   "wingspan_cm": "20-22",
+   "weight": "16-22 g",
+   "notes": "Species-wide figures (https://en.wikipedia.org/wiki/European_robin)."
+  },
+  "appearance": "Sexes alike: orange-red face and breast edged with bluish grey on the sides of the neck and chest, brownish upperparts, whitish belly, brown legs, black bill and eye. Juvenile: spotted brown and white with no red breast at first, orange patches appearing gradually (https://en.wikipedia.org/wiki/European_robin).",
+  "behaviour": [
+   "Eats mainly ground invertebrates (spiders, worms, insects), adding berries, fruit and seeds in autumn and winter (https://en.wikipedia.org/wiki/European_robin).",
+   "Follows people who are digging to pick up exposed worms, and approaches wild boar to take food they turn up (https://en.wikipedia.org/wiki/European_robin).",
+   "Males are highly territorial and attack rivals fiercely; territorial fights account for up to 10% of adult deaths in some areas (https://en.wikipedia.org/wiki/European_robin).",
+   "The song is fluting and warbling; both sexes sing all year, the winter song being more plaintive (https://en.wikipedia.org/wiki/European_robin).",
+   "In the breeding season males begin singing about an hour before sunrise and stop about half an hour after sunset; active by day, but it will hunt insects on moonlit nights (https://en.wikipedia.org/wiki/European_robin).",
+   "Nests in sheltered hollows, crevices and banks; in Britain and Ireland breeding starts in March, with two or three clutches of five or six eggs (https://en.wikipedia.org/wiki/European_robin)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: sedentary in the west and south of its range and migratory in the north and east, where winters are harsher; both sexes sing throughout the year (https://en.wikipedia.org/wiki/European_robin).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2018 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/European_robin).",
+  "animation_notes": "INTERPRETATION: A single bird, never a group, at the shaded edge of a forest path or boardwalk. Loop: perched upright on a low branch, root or handrail post, flicking wings and tail; drops to the ground, hops a few paces, pauses with head tilted, picks something up, and returns to a low perch. It tolerates people at close range, so it can be placed nearer the viewer than most birds. Add song from first light and again at dusk, including in autumn and winter. A speckled brown juvenile without the red breast fits June-August.",
+  "facts": [
+   {
+    "text": "Length 12.5-14 cm, wingspan 20-22 cm, weight 16-22 g.",
+    "source": "https://en.wikipedia.org/wiki/European_robin"
+   },
+   {
+    "text": "The sexes look alike, with an orange-red face and breast; juveniles are spotted brown and white without the red breast.",
+    "source": "https://en.wikipedia.org/wiki/European_robin"
+   },
+   {
+    "text": "It follows people digging, and wild boar, to take the food they uncover.",
+    "source": "https://en.wikipedia.org/wiki/European_robin"
+   },
+   {
+    "text": "Both sexes sing all year; breeding males start about an hour before sunrise and stop about 30 minutes after sunset.",
+    "source": "https://en.wikipedia.org/wiki/European_robin"
+   },
+   {
+    "text": "Males defend territories fiercely, and fights cause up to 10% of adult deaths in some areas.",
+    "source": "https://en.wikipedia.org/wiki/European_robin"
+   },
+   {
+    "text": "iNaturalist records near the site: 92 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/13094"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/13094",
+   "https://en.wikipedia.org/wiki/European_robin",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Calls and flight style were not described on the page fetched. Whether robins winter at Plitvice is not sourced. Perch behaviour (wing and tail flicking, head tilt) in the animation note is my interpretation. All numbers are species-wide from Wikipedia."
+ },
+ {
+  "slug": "great-tit",
+  "common_name": "Great Tit",
+  "scientific_name": "Parus major",
+  "inat_taxon_id": 203153,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "velika sjenica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "88 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/203153). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). The park's fauna page singles out tits, with woodpeckers, owls and raptors, as indicators of forest quality, without naming the tit species (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/). Native; the species is generally resident.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Species in general: woodland, farmland, wetlands, towns and gardens; nests in tree holes (https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit; https://en.wikipedia.org/wiki/Great_tit). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/). The park handbook notes that old beech forest is good habitat for hole-nesting birds (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "12.5-14",
+   "height_cm": null,
+   "wingspan_cm": 24,
+   "weight": "18 g",
+   "notes": "Length is the species-wide range (https://en.wikipedia.org/wiki/Great_tit). Wingspan and weight are single typical UK figures (Wildlife Trusts also gives length 14 cm) (https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit)."
+  },
+  "appearance": "Male: bluish-black crown, black neck, throat and bib, white cheeks, bright lemon-yellow underparts with a broad black stripe from the bib down the belly to the vent. Female: similar but duller, with a less intensely black bib and a narrower, sometimes broken, belly stripe. Juvenile: duller, with an olive-brown nape and neck, greyish rump and greyer tail (https://en.wikipedia.org/wiki/Great_tit). The back is green (https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit).",
+  "behaviour": [
+   "In summer it mainly gleans insects and spiders from foliage; it also forages on the ground, especially in years with heavy beech mast (https://en.wikipedia.org/wiki/Great_tit).",
+   "Hunts among the smaller branches and leaves of trees (https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit).",
+   "Holds large seeds or prey under its feet and hammers them with the bill; it can open a hazelnut in about twenty minutes (https://en.wikipedia.org/wiki/Great_tit).",
+   "In autumn and winter it eats berries and seeds and joins mixed-species foraging flocks with other tits (https://en.wikipedia.org/wiki/Great_tit).",
+   "Has up to 40 call and song types; the best-known song is a two-note \"teacher, teacher\", likened to a squeaky wheelbarrow, used to claim territory; contact calls include \"pit\", \"spick\" and \"chit\", and the male's alarm is a loud \"tink\" (https://en.wikipedia.org/wiki/Great_tit).",
+   "Nests in a cavity, usually a tree hole; territories are set up in late January and in Europe breeding usually starts after March; clutches are often 5-12 eggs (https://en.wikipedia.org/wiki/Great_tit)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: generally resident, with occasional irruptive movements in harsh winters; in Europe breeding usually starts after March (https://en.wikipedia.org/wiki/Great_tit). Seen January to December in the UK (https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2016 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Great_tit).",
+  "animation_notes": "INTERPRETATION: Place in the outer branches and twigs of beech at mid height, singly or in pairs in spring, and as 2-4 birds within a loose mixed party of tits and a nuthatch in autumn and winter. Loop: quick hops along a twig, hanging sideways or upside down to inspect leaves and buds, a short flit to the next branch; occasionally drops to the leaf litter under beech to pick up mast, or holds a seed under one foot and hammers it. The two-note \"tea-cher, tea-cher\" song suits late winter and spring. Give the male a clearly broader black belly stripe than the female.",
+  "facts": [
+   {
+    "text": "Length 12.5-14 cm.",
+    "source": "https://en.wikipedia.org/wiki/Great_tit"
+   },
+   {
+    "text": "Typical UK figures: length 14 cm, wingspan 24 cm, weight 18 g.",
+    "source": "https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit"
+   },
+   {
+    "text": "Males have a broad black stripe down the yellow belly; the female's is narrower and sometimes broken.",
+    "source": "https://en.wikipedia.org/wiki/Great_tit"
+   },
+   {
+    "text": "It forages on the ground more in years of heavy beech mast, and holds hard seeds under its feet to hammer them open.",
+    "source": "https://en.wikipedia.org/wiki/Great_tit"
+   },
+   {
+    "text": "In winter it joins mixed-species foraging flocks with other tits.",
+    "source": "https://en.wikipedia.org/wiki/Great_tit"
+   },
+   {
+    "text": "The \"teacher, teacher\" song is likened to a squeaky wheelbarrow wheel and is used to proclaim territory.",
+    "source": "https://en.wikipedia.org/wiki/Great_tit"
+   },
+   {
+    "text": "iNaturalist records near the site: 88 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/203153"
+   },
+   {
+    "text": "The park names tits among the bird groups that indicate forest quality.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/203153",
+   "https://en.wikipedia.org/wiki/Great_tit",
+   "https://www.wildlifetrusts.org/wildlife-explorer/birds/tits-crests-and-warblers/great-tit",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan and weight come from a UK conservation charity (Wildlife Trusts) and are single typical values, not ranges; Wikipedia gave no wingspan or weight. Flock sizes in the animation note are my estimate. Flight style not sourced."
+ },
+ {
+  "slug": "eurasian-nuthatch",
+  "common_name": "Eurasian Nuthatch",
+  "scientific_name": "Sitta europaea",
+  "inat_taxon_id": 14824,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "brgljez",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "58 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/14824). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native; most populations of the species are sedentary, with pairs holding territories all year.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "canopy"
+  ],
+  "habitat": "Species in general: mature deciduous or mixed woodland with large old trees, also old spruce and pine forest in mountains; nests in tree cavities, usually old woodpecker holes (https://en.wikipedia.org/wiki/Eurasian_nuthatch). At the site: the park handbook notes that old beech forest is good habitat for woodpeckers and other hole-nesting birds (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": 14,
+   "height_cm": null,
+   "wingspan_cm": "22.5-27",
+   "weight": "17-28 g",
+   "notes": "Figures given by Wikipedia for the nominate (northern) subspecies; none given for the western and southern European form (https://en.wikipedia.org/wiki/Eurasian_nuthatch)."
+  },
+  "appearance": "Blue-grey upperparts with a long black stripe through the eye. The widespread western European subspecies (caesia) has a white throat and cheeks and orange-buff underparts. The male has orange-red flanks and lower belly; the female is slightly paler above, with a browner eye-stripe and more washed-out flanks. Juvenile like the female but duller, with paler legs (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+  "behaviour": [
+   "Forages on trunks and large branches and can feed while descending a tree head first as well as when climbing (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+   "Wedges nuts and other hard food into bark crevices and hammers them open with its bill (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+   "Hoards seeds all year, mainly in autumn, hiding them in bark cracks and covering them with lichen, moss or bark (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+   "Pairs hold permanent territories and stay in them through winter; a pair may briefly join a mixed-species foraging flock passing through (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+   "Calls: a loud, sharp \"dwip\", usually given twice; a shrill \"sirrrr\" or \"tsi-si-si\" alarm; the song is a slow whistled \"pee-pee-pee\" with a faster variant (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+   "Nests in a tree cavity 2-20 m above the ground; the female plasters the entrance with mud to narrow it, and usually lays 6-9 eggs (https://en.wikipedia.org/wiki/Eurasian_nuthatch)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: sedentary, apart from dispersal of young birds after breeding; adults moult between late May and late September (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2018 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Eurasian_nuthatch).",
+  "animation_notes": "INTERPRETATION: The bird to put on big beech trunks beside the paths. Loop: clinging to the bark with body angled away from the trunk, moving in short jerky hops up, sideways and, distinctively, head first down the trunk; stops to probe a crack, or wedges a seed in the bark and hammers it with whole-body blows. One bird or a pair per tree, at any height from near the base to the main limbs. Loud ringing \"dwip-dwip\" calls carry through the forest. Show a mud-rimmed nest hole in spring if a close-up tree is modelled. Present in every season.",
+  "facts": [
+   {
+    "text": "It can forage while descending tree trunks head first as well as when climbing.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+   },
+   {
+    "text": "Length 14 cm, wingspan 22.5-27 cm, weight 17-28 g (nominate subspecies).",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+   },
+   {
+    "text": "It wedges nuts into bark crevices to hammer them open and hoards seeds in bark, covering them with lichen, moss or bark.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+   },
+   {
+    "text": "Pairs hold permanent territories and remain in them in winter.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+   },
+   {
+    "text": "The female narrows the nest-hole entrance with mud; nests are 2-20 m above ground, usually in old woodpecker holes.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+   },
+   {
+    "text": "The call is a loud, sharp \"dwip\", usually repeated twice.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+   },
+   {
+    "text": "The park handbook notes that old beech forest is good habitat for hole-nesting birds.",
+    "source": "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf"
+   },
+   {
+    "text": "iNaturalist records near the site: 58 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/14824"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/14824",
+   "https://en.wikipedia.org/wiki/Eurasian_nuthatch",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Which subspecies occurs at Plitvice was not confirmed from a fetched source; the orange-buff \"caesia\" description is the western European form given by Wikipedia. The measurements are for the nominate northern subspecies. Breeding months not given on the page fetched."
+ },
+ {
+  "slug": "eurasian-blackbird",
+  "common_name": "Eurasian Blackbird",
+  "scientific_name": "Turdus merula",
+  "inat_taxon_id": 12716,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "kos",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "46 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/12716). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. The species is partially migratory; whether Plitvice birds stay for winter is not sourced.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Species in general: feeds mainly on the ground and in leaf litter and nests in bushes and creepers (https://en.wikipedia.org/wiki/Common_blackbird). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "23.5-29",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "80-125 g",
+   "notes": "Nominate subspecies; wingspan not given on the page fetched (https://en.wikipedia.org/wiki/Common_blackbird)."
+  },
+  "appearance": "Adult male: glossy black with a yellow eye-ring and an orange-yellow bill that darkens somewhat in winter. Adult female: sooty brown with a dull yellowish-brown bill, brownish-white throat and faint mottling on the breast. Juvenile: like the female with pale spots on the upperparts. First-year male: like the adult male but with a dark bill, weaker eye-ring and brown folded wings (https://en.wikipedia.org/wiki/Common_blackbird).",
+  "behaviour": [
+   "Feeds mainly on the ground, running and hopping in a start-stop-start manner; pulls earthworms from the soil and searches leaf litter for invertebrates (https://en.wikipedia.org/wiki/Common_blackbird).",
+   "Flight is normally fast and agile (https://en.wikipedia.org/wiki/Common_blackbird).",
+   "Males sing mainly from March to June, sometimes into early July, from trees, rooftops and other high perches; first-year males may start in late January (https://en.wikipedia.org/wiki/Common_blackbird).",
+   "Alarms: a thin high \"seee\" for birds of prey and a \"pook-pook-pook\" for ground predators; territorial males give \"chink-chink\" calls in the evening to keep other blackbirds from roosting in their territory (https://en.wikipedia.org/wiki/Common_blackbird).",
+   "Both sexes are territorial when breeding; males threaten rivals with a \"bow and run\" display; residents stay on territory all year where food allows, and migrants travel and feed in small loose groups (https://en.wikipedia.org/wiki/Common_blackbird).",
+   "Nests in a creeper or bush, favouring evergreen or thorny plants; usually four eggs; nominate birds may start breeding in March (https://en.wikipedia.org/wiki/Common_blackbird)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: partially migratory, with southern and western populations sedentary and northern birds moving south in winter; song mainly March to June; breeding may start in March (https://en.wikipedia.org/wiki/Common_blackbird).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International assessment, as cited by Wikipedia, which lists 2014 and 2016 entries) (https://en.wikipedia.org/wiki/Common_blackbird).",
+  "animation_notes": "INTERPRETATION: A ground bird of the forest floor and path edges. Loop: a short run of a few paces, an abrupt stop with head up, then a jab into the leaf litter or a tug at a worm; tosses leaves aside with the bill. When disturbed it flies low and fast into cover with a loud clattering alarm. Singly or as a pair. In March-June place a black male with orange-yellow bill on a high perch singing at dawn and dusk; in the evening add repeated \"chink-chink\" calls from the shrubs. Brown females and speckled juveniles on the ground in summer.",
+  "facts": [
+   {
+    "text": "Length 23.5-29 cm, weight 80-125 g.",
+    "source": "https://en.wikipedia.org/wiki/Common_blackbird"
+   },
+   {
+    "text": "The male is glossy black with an orange-yellow bill and yellow eye-ring; the female is sooty brown.",
+    "source": "https://en.wikipedia.org/wiki/Common_blackbird"
+   },
+   {
+    "text": "It forages mainly on the ground with a start-stop-start run, pulling up earthworms and searching leaf litter.",
+    "source": "https://en.wikipedia.org/wiki/Common_blackbird"
+   },
+   {
+    "text": "Song is given mainly from March to June from high perches.",
+    "source": "https://en.wikipedia.org/wiki/Common_blackbird"
+   },
+   {
+    "text": "Territorial males give \"chink-chink\" calls in the evening to deter other blackbirds from roosting nearby.",
+    "source": "https://en.wikipedia.org/wiki/Common_blackbird"
+   },
+   {
+    "text": "iNaturalist records near the site: 46 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/12716"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/12716",
+   "https://en.wikipedia.org/wiki/Common_blackbird",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan not found in the source fetched (null). Residency at the site not sourced. Leaf-tossing and the clattering escape flight in the animation note are my interpretation."
+ },
+ {
+  "slug": "song-thrush",
+  "common_name": "Song Thrush",
+  "scientific_name": "Turdus philomelos",
+  "inat_taxon_id": 12748,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "drozd cikelj",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "38 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/12748). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. Seasonal status at Plitvice not sourced; eastern European populations of the species are migratory.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "canopy",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Species in general: feeds on open ground and in leaf litter and nests in a bush, tree or creeper (https://en.wikipedia.org/wiki/Song_thrush). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "20-23.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "50-107 g",
+   "notes": "Nominate subspecies; wingspan not given on the page fetched (https://en.wikipedia.org/wiki/Song_thrush)."
+  },
+  "appearance": "Sexes alike: plain brown upperparts and cream to yellow-buff underparts marked with black spots; the underwing is warm yellow, visible in flight. Juveniles are like adults with buff or orange streaks on the back and wing coverts (https://en.wikipedia.org/wiki/Song_thrush).",
+  "behaviour": [
+   "Forages on open ground with a run-and-stop technique and rummages through leaf litter (https://en.wikipedia.org/wiki/Song_thrush).",
+   "Breaks snail shells against a favourite stone used as an anvil, then wipes the snail on the ground before eating it (https://en.wikipedia.org/wiki/Song_thrush).",
+   "The song is a loud, clear run of musical phrases, each repeated two to four times, given from trees and other high perches; a male may have more than 100 phrases (https://en.wikipedia.org/wiki/Song_thrush).",
+   "Calls: a short sharp \"tsip\", a thin high \"seep\" on migration, and a \"chook-chook\" alarm that gets shorter and harsher as danger increases (https://en.wikipedia.org/wiki/Song_thrush).",
+   "Not usually gregarious, although several may roost together in winter or loosely associate where food is plentiful (https://en.wikipedia.org/wiki/Song_thrush).",
+   "Builds a neat cup nest lined with mud; four or five glossy blue eggs; two or three broods a year are normal (https://en.wikipedia.org/wiki/Song_thrush)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: birds from Scandinavia, eastern Europe and Russia winter around the Mediterranean, North Africa and the Middle East, most heading south from September to mid-December, while only some birds in the milder west leave; the nominate subspecies sings from November to July (https://en.wikipedia.org/wiki/Song_thrush).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2018 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Song_thrush).",
+  "animation_notes": "INTERPRETATION: One bird, alone. On the ground: an upright stance, a quick run, a pause, then probing the leaf litter; for a signature moment, show it holding a snail by the shell lip and cracking it against a stone beside the path with sideways flicks of the head. In spring and early summer put a singer at the top of a tall tree at dawn and dusk, repeating each short phrase two to four times before changing to a new one. Smaller, paler and spottier than the female blackbird; shows warm yellow under the wing when it flies up.",
+  "facts": [
+   {
+    "text": "Length 20-23.5 cm, weight 50-107 g.",
+    "source": "https://en.wikipedia.org/wiki/Song_thrush"
+   },
+   {
+    "text": "Sexes are alike, with brown upperparts and black-spotted cream or buff underparts; the underwing is warm yellow.",
+    "source": "https://en.wikipedia.org/wiki/Song_thrush"
+   },
+   {
+    "text": "It smashes snails on a favourite stone used as an anvil.",
+    "source": "https://en.wikipedia.org/wiki/Song_thrush"
+   },
+   {
+    "text": "The song is made of clear phrases each repeated two to four times, and a male may have more than 100 phrases.",
+    "source": "https://en.wikipedia.org/wiki/Song_thrush"
+   },
+   {
+    "text": "Song thrushes are not usually gregarious.",
+    "source": "https://en.wikipedia.org/wiki/Song_thrush"
+   },
+   {
+    "text": "Birds from eastern Europe winter around the Mediterranean, North Africa and the Middle East, mostly leaving between September and mid-December.",
+    "source": "https://en.wikipedia.org/wiki/Song_thrush"
+   },
+   {
+    "text": "iNaturalist records near the site: 38 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/12748"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/12748",
+   "https://en.wikipedia.org/wiki/Song_thrush",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan not found in the source fetched (null). Whether Plitvice birds are summer visitors or partly resident is not sourced; Wikipedia says eastern European birds migrate, and Croatia sits near the boundary. Breeding months not given on the page fetched."
+ },
+ {
+  "slug": "grey-heron",
+  "common_name": "Grey Heron",
+  "scientific_name": "Ardea cinerea",
+  "inat_taxon_id": 4954,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "siva čaplja",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   },
+   {
+    "name": "siva čaplja",
+    "language": "Croatian",
+    "source": "https://www.novilist.hr/?p=668980"
+   }
+  ],
+  "status_at_site": "Present in the park and seen near the lakes as well as the streams, according to a park article about a bird on the shore of the Rječica stream (https://np-plitvicka-jezera.hr/en/grey-heron/). Recorded in small numbers on January waterbird counts: one bird in 2022 and one in 2024, and a \"smaller number\" in 2018 (https://www.novilist.hr/?p=668980; https://np-plitvicka-jezera.hr/en/?p=71617; https://np-plitvicka-jezera.hr/en/?p=9153). 36 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/4954). Native. The sources suggest single birds, not a colony; no heronry in the park is mentioned.",
+  "where_seen": [
+   "Shores of the Rječica stream",
+   "Near the lakes and near the streams generally"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "open-water",
+   "air-low",
+   "air-high",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Lake shores, rivers, reeds, wet areas, fishponds, and dry or wet grassland away from water (https://np-plitvicka-jezera.hr/en/grey-heron/). Species in general: hunts standing in shallows or on a rock or bank; roosts at night in trees or on cliffs (https://en.wikipedia.org/wiki/Grey_heron).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "84-102",
+   "height_cm": "up to 100",
+   "wingspan_cm": "155-195",
+   "weight": "1.02-2.08 kg",
+   "notes": "Species-wide figures; height is standing height (https://en.wikipedia.org/wiki/Grey_heron). The park article gives length 84-102 cm and wingspan 155-175 cm (https://np-plitvicka-jezera.hr/en/grey-heron/)."
+  },
+  "appearance": "Adult: ashy-grey above and greyish-white below with some black on the flanks; white head and neck with a broad black stripe running back from the eye into a slender dangling crest; bluish-black streaks down the front of the neck; pinkish-yellow bill, yellow eye, brown legs. Juvenile: duller, with a grey (not black) head stripe, paler grey face and only a small dark grey crest (https://en.wikipedia.org/wiki/Grey_heron).",
+  "behaviour": [
+   "Does not swim: it stands motionless in the water waiting for prey, or walks slowly and stalks it, sometimes walking quickly to flush prey, then stabs with the bill (https://np-plitvicka-jezera.hr/en/grey-heron/).",
+   "Stands in shallows or on a rock or sandbank, or stalks slowly with the neck held in an S, and strikes very fast (https://en.wikipedia.org/wiki/Grey_heron).",
+   "Hunts mostly around dawn and dusk but is also active at other times of day; roosts at night in trees or on cliffs, where it can be gregarious (https://en.wikipedia.org/wiki/Grey_heron).",
+   "Flies with the neck drawn back in an S and slow wingbeats, with occasional short glides and soaring (https://en.wikipedia.org/wiki/Grey_heron).",
+   "The usual call is a loud croaking \"fraaank\" (https://en.wikipedia.org/wiki/Grey_heron).",
+   "Eats fish, crayfish, amphibians, lizards, insects, and small mammals and birds (https://np-plitvicka-jezera.hr/en/grey-heron/).",
+   "Breeds colonially in heronries, usually in tall trees near water, with breeding activity from February to June (species in general) (https://en.wikipedia.org/wiki/Grey_heron)."
+  ],
+  "seasonality": "At the site: recorded on January counts (2018, 2022, 2024), so present in midwinter; months of other sightings are not given on the park pages (https://np-plitvicka-jezera.hr/en/?p=9153; https://www.novilist.hr/?p=668980; https://np-plitvicka-jezera.hr/en/?p=71617). Species in general: many populations are resident, and northern European birds move south in autumn, some staying in central and southern Europe; breeding February to June (https://en.wikipedia.org/wiki/Grey_heron).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2019 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Grey_heron). Not strictly protected in Croatia, where it is the most abundant of nine heron species and increasing (https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "animation_notes": "INTERPRETATION: One bird only, on a quiet lake margin or stream bank away from the busiest boardwalks. It is a metre tall, so scale it against the handrails. Loop: standing motionless knee-deep at the edge, neck half-raised, for long periods; then a slow, deliberate step or two with the neck coiling into an S, a lightning stab downwards, and a head-toss to swallow. Best at dawn and dusk. In flight show broad bowed wings beating slowly, neck folded back, legs trailing, passing low along the lake or high overhead with a single harsh \"fraaank\".",
+  "facts": [
+   {
+    "text": "A park article reports a grey heron on the shores of the Rječica stream and says the species can be seen near the lakes as well as the streams.",
+    "source": "https://np-plitvicka-jezera.hr/en/grey-heron/"
+   },
+   {
+    "text": "The park article gives length 84-102 cm and wingspan 155-175 cm and calls it the largest European heron.",
+    "source": "https://np-plitvicka-jezera.hr/en/grey-heron/"
+   },
+   {
+    "text": "It does not swim; it either stands still in the water waiting for prey or walks slowly and stalks it, then stabs with the bill.",
+    "source": "https://np-plitvicka-jezera.hr/en/grey-heron/"
+   },
+   {
+    "text": "Species in general: length 84-102 cm, standing height up to 100 cm, wingspan 155-195 cm, weight 1.02-2.08 kg.",
+    "source": "https://en.wikipedia.org/wiki/Grey_heron"
+   },
+   {
+    "text": "It hunts mainly around dawn and dusk and roosts at night in trees or on cliffs.",
+    "source": "https://en.wikipedia.org/wiki/Grey_heron"
+   },
+   {
+    "text": "It flies with the neck retracted in an S-shape and slow wingbeats; the main call is a loud croaking \"fraaank\".",
+    "source": "https://en.wikipedia.org/wiki/Grey_heron"
+   },
+   {
+    "text": "One grey heron was counted in the park in January 2024.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=71617"
+   },
+   {
+    "text": "One grey heron (siva čaplja) was counted in the park in January 2022.",
+    "source": "https://www.novilist.hr/?p=668980"
+   },
+   {
+    "text": "iNaturalist records near the site: 36 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/4954"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/4954",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://en.wikipedia.org/wiki/Grey_heron",
+   "https://np-plitvicka-jezera.hr/en/?p=71617",
+   "https://www.novilist.hr/?p=668980",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/?p=9153",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. Wingspan upper limit differs between sources: 175 cm (park article) versus 195 cm (Wikipedia). The park article does not give the date or season of the Rječica sighting. No source fetched says whether herons breed in the park. Flight speed not sourced. Leg-trailing and the head-toss in the animation note are my interpretation."
+ },
+ {
+  "slug": "eurasian-jay",
+  "common_name": "Eurasian Jay",
+  "scientific_name": "Garrulus glandarius",
+  "inat_taxon_id": 8088,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "šojka",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "31 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/8088). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "air-low"
+  ],
+  "habitat": "Species in general: mixed woodland, especially with oaks; forages both in trees and on the ground (https://en.wikipedia.org/wiki/Eurasian_jay). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "34-35",
+   "height_cm": null,
+   "wingspan_cm": "52-58",
+   "weight": null,
+   "notes": "Species-wide figures; adult weight not given on the page fetched (https://en.wikipedia.org/wiki/Eurasian_jay)."
+  },
+  "appearance": "Pinkish-brown body, whitish throat bordered by black moustache stripes, whitish forehead and crown streaked with black, white rump, mainly black tail, and wings with black and white bars and a bright blue patch finely barred with black. No difference between the sexes is described (https://en.wikipedia.org/wiki/Eurasian_jay).",
+  "behaviour": [
+   "Feeds in trees and on the ground on invertebrates, acorns, beechnuts and other seeds, fruit, eggs and nestlings, and small rodents (https://en.wikipedia.org/wiki/Eurasian_jay).",
+   "Caches food, above all oak acorns and beechnuts, most intensively in autumn; one bird can spread more than 1,000 acorns a year and single acorns have been carried up to 20 km (https://en.wikipedia.org/wiki/Eurasian_jay).",
+   "The call is a harsh, rasping screech, used on seeing predators and as an advertising call; it is a noted mimic, imitating the mew of a buzzard and the cackle of a goshawk (https://en.wikipedia.org/wiki/Eurasian_jay).",
+   "Nests in a tree fork or on a branch 2-5 m up; 3-6 eggs; one brood a year (https://en.wikipedia.org/wiki/Eurasian_jay)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: caching of acorns and beechnuts peaks in autumn; one brood a year (months not given on the page fetched) (https://en.wikipedia.org/wiki/Eurasian_jay).",
+  "conservation_status": "Least Concern on the IUCN Red List (2017 amended BirdLife International assessment, as cited by Wikipedia, which notes that IUCN and BirdLife have since split the species into three, with 2024-2025 assessments for two of them) (https://en.wikipedia.org/wiki/Eurasian_jay).",
+  "animation_notes": "INTERPRETATION: A wary, crow-sized forest bird, usually glimpsed, so keep it at middle distance. Loop A (any season): a bird crossing a gap between trees in slow, floppy, slightly undulating flight, showing the white rump and blue wing patch, then landing inside the canopy and giving a harsh tearing screech. Loop B (September-November): hopping on the ground under beech, picking up a beechnut, pushing it into the soil or leaf litter and covering it, then flying off with a full throat to cache further away. One or two birds; small loose groups in autumn.",
+  "facts": [
+   {
+    "text": "Length 34-35 cm, wingspan 52-58 cm.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_jay"
+   },
+   {
+    "text": "It has a pinkish-brown body, black moustache stripes, a white rump and a bright blue, black-barred wing patch.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_jay"
+   },
+   {
+    "text": "It caches oak acorns and beechnuts, most intensively in autumn; a single bird can spread over 1,000 acorns in a year, some carried up to 20 km.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_jay"
+   },
+   {
+    "text": "The call is a harsh rasping screech, and it mimics buzzards and goshawks.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_jay"
+   },
+   {
+    "text": "iNaturalist records near the site: 31 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/8088"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/8088",
+   "https://en.wikipedia.org/wiki/Eurasian_jay",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Adult weight not found in the source fetched (null). Flight style, wariness and group size are not described on the page fetched; those parts of the animation note are my interpretation. Taxonomy: IUCN and BirdLife now split Eurasian Jay into three species; European birds remain Garrulus glandarius."
+ },
+ {
+  "slug": "grey-wagtail",
+  "common_name": "Grey Wagtail",
+  "scientific_name": "Motacilla cinerea",
+  "inat_taxon_id": 13688,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "gorska pastirica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "29 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/13688). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. Seasonal status at the site not sourced.",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "rocks-and-cliffs",
+   "air-low",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: nests near fast-running streams and rivers, on a bank between stones and roots, and in Europe often in holes in man-made structures; feeds on rocks in water, in shallow-water marshes and on meadows, and often perches in trees (https://en.wikipedia.org/wiki/Grey_wagtail). At the site: the park describes rapids, and waterfalls in the tufa barriers, in its account of the dipper (https://np-plitvicka-jezera.hr/en/?p=104730).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "18-19",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Overall length only; wingspan and weight not given on the page fetched. The tail is long, as in other wagtails (https://en.wikipedia.org/wiki/Grey_wagtail)."
+  },
+  "appearance": "Breeding male: grey upperparts, narrow white stripe over the eye, broken white eye-ring, black throat edged by whitish moustache stripes, and yellow under the tail (vent). Female, winter and juvenile plumages are not described on the page fetched (https://en.wikipedia.org/wiki/Grey_wagtail).",
+  "behaviour": [
+   "Wags its tail frequently, like other wagtails (https://en.wikipedia.org/wiki/Grey_wagtail).",
+   "Feeds singly or in pairs, using rocks in the water, shallow margins and meadows (https://en.wikipedia.org/wiki/Grey_wagtail).",
+   "Flies low with undulations, often giving a clear sharp call in flight; the song is a series of trills (https://en.wikipedia.org/wiki/Grey_wagtail).",
+   "Nests near fast-running streams on a bank between stones and roots, or in holes in walls and other structures; breeds April to July (https://en.wikipedia.org/wiki/Grey_wagtail).",
+   "In winter it roosts in small groups, and wintering birds often return to the same sites each year (https://en.wikipedia.org/wiki/Grey_wagtail)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: breeds April to July; some populations winter in Africa and Asia (https://en.wikipedia.org/wiki/Grey_wagtail).",
+  "conservation_status": "Least Concern on the IUCN Red List (2025 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Grey_wagtail).",
+  "animation_notes": "INTERPRETATION: A slim, very long-tailed bird for wet rocks, tufa lips and boardwalk edges right beside rushing water. Loop: standing on a wet stone with the whole rear body and tail pumping up and down without pause; a quick run or flutter-jump to snatch an insect; a bounding low flight along the stream to the next rock with a sharp double call. Singly or in a pair, never a flock. Use the black-throated male in spring and summer. It shares the stream edge with the dipper, but stays dry, working the splash zone, not the water itself.",
+  "facts": [
+   {
+    "text": "Length about 18-19 cm.",
+    "source": "https://en.wikipedia.org/wiki/Grey_wagtail"
+   },
+   {
+    "text": "The breeding male has a black throat edged with whitish moustache stripes, grey upperparts, a narrow white eyebrow and a yellow vent.",
+    "source": "https://en.wikipedia.org/wiki/Grey_wagtail"
+   },
+   {
+    "text": "It wags its tail frequently, feeds singly or in pairs and uses rocks in the water.",
+    "source": "https://en.wikipedia.org/wiki/Grey_wagtail"
+   },
+   {
+    "text": "It flies low with undulations and has a clear sharp call often given in flight.",
+    "source": "https://en.wikipedia.org/wiki/Grey_wagtail"
+   },
+   {
+    "text": "It nests near fast-running streams and rivers between stones and roots, and breeds from April to July.",
+    "source": "https://en.wikipedia.org/wiki/Grey_wagtail"
+   },
+   {
+    "text": "iNaturalist records near the site: 29 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/13688"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/13688",
+   "https://en.wikipedia.org/wiki/Grey_wagtail",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/?p=104730",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan, weight and tail length not found in the source fetched (null). Female and winter plumage not described in the source fetched. Whether it winters at Plitvice or moves down-valley is not sourced. Placement at the splash zone beside the dipper is my interpretation."
+ },
+ {
+  "slug": "eurasian-blackcap",
+  "common_name": "Eurasian Blackcap",
+  "scientific_name": "Sylvia atricapilla",
+  "inat_taxon_id": 15282,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "crnokapa grmuša",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "25 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/15282). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. The species is a partial migrant; months of presence at Plitvice are not sourced.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy"
+  ],
+  "habitat": "Species in general: prefers mature deciduous woodland with scrub cover, also parks, large gardens and overgrown hedges; nests low in bramble, scrub or trees (https://en.wikipedia.org/wiki/Eurasian_blackcap). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": 13,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "16-25 g",
+   "notes": "Length about 13 cm; wing length (not span) 7-8 cm; weight up to 31 g before migration; wingspan not given on the page fetched (https://en.wikipedia.org/wiki/Eurasian_blackcap)."
+  },
+  "appearance": "Male: olive-grey upperparts, paler grey nape, neat black cap, light grey underparts whitening on the chin, throat and upper breast, dark grey tail. Female: similar but with a reddish-brown cap and browner upperparts. Juvenile: like the female, slightly more rufous above and more olive on the breast and flanks; young males have a darker brown cap (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+  "behaviour": [
+   "Mainly picks prey off leaves and twigs, occasionally hovering, flycatching or feeding on the ground (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+   "Eats insects in the breeding season (aphids early, then flies, beetles and caterpillars) and switches towards fruit from July into late summer (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+   "The song is a rich musical warble, often ending in a loud high-pitched crescendo, in bursts of up to 30 seconds (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+   "The main call is a hard \"tac-tac\", like two stones knocked together (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+   "Builds a neat cup nest in bramble, scrub or trees, usually under 1 m high but up to 4.5 m; 4-6 eggs (https://en.wikipedia.org/wiki/Eurasian_blackcap)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: a partial migrant, with birds from colder areas moving furthest and wintering in north-west Europe, around the Mediterranean and in tropical Africa; adults moult in August-September before migrating (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2016 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Eurasian_blackcap).",
+  "animation_notes": "INTERPRETATION: More often heard than seen, so treat it mainly as a sound source in leafy shrubs and low canopy along forest edges and paths, with brief views. Loop: a small grey bird slipping through foliage, pausing to pick at a leaf, the male showing a neat black cap and the female a chestnut one; bursts of rich, fluting warble from inside cover, and a hard \"tac-tac\" when alarmed. In late summer show one plucking berries from a fruiting shrub. Singly or in pairs. Best shown April to September.",
+  "facts": [
+   {
+    "text": "Length about 13 cm, weight typically 16-25 g and up to 31 g before migration.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_blackcap"
+   },
+   {
+    "text": "The male has a neat black cap and the female a reddish-brown cap.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_blackcap"
+   },
+   {
+    "text": "It mainly picks insects from foliage and twigs and switches towards fruit from July.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_blackcap"
+   },
+   {
+    "text": "The song is a rich musical warble, often ending in a loud high crescendo; the call is a hard \"tac-tac\".",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_blackcap"
+   },
+   {
+    "text": "The nest is usually under 1 m above the ground in bramble or scrub.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_blackcap"
+   },
+   {
+    "text": "iNaturalist records near the site: 25 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/15282"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/15282",
+   "https://en.wikipedia.org/wiki/Eurasian_blackcap",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan not found in the source fetched (null). Arrival and departure months for Croatia are not sourced; the April-September window in the animation note is my estimate. Skulking habit is my interpretation."
+ },
+ {
+  "slug": "black-redstart",
+  "common_name": "Black Redstart",
+  "scientific_name": "Phoenicurus ochruros",
+  "inat_taxon_id": 13000,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "mrka crvenrepka",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "24 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/13000). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. Seasonal status at the site not sourced.",
+  "where_seen": [],
+  "habitat_zones": [
+   "buildings-and-structures",
+   "rocks-and-cliffs",
+   "ground-and-leaf-litter",
+   "air-low"
+  ],
+  "habitat": "Species in general: originally a bird of stony mountain ground and cliffs, which since about 1900 has also taken to towns and industrial sites; nests in crevices and holes in rock, walls and buildings (https://en.wikipedia.org/wiki/Black_redstart). At the site: the park describes rocky habitats at the Lower Lakes (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "13-14.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "12-20 g",
+   "notes": "Species-wide figures; wingspan not given on the page fetched (https://en.wikipedia.org/wiki/Black_redstart)."
+  },
+  "appearance": "Adult male of the European subspecies (gibraltariensis): dark slate-grey to black above, with a black face and breast, a whitish wing panel and an orange-red lower rump and tail with dark central feathers. Female: grey to grey-brown all over, with the same orange-red rump and tail. First-year males mostly look like females; a much rarer form resembles the adult male but lacks the white wing panel (https://en.wikipedia.org/wiki/Black_redstart).",
+  "behaviour": [
+   "Bobs the head and body quickly, like a robin, and often flicks the tail (https://en.wikipedia.org/wiki/Black_redstart).",
+   "Catches insects in flight (https://en.wikipedia.org/wiki/Black_redstart).",
+   "The male has a rattling song and a \"tick\" call (https://en.wikipedia.org/wiki/Black_redstart).",
+   "Nests in crevices or holes in buildings, rock and walls, or on ledges; 4-6 eggs; in central Europe breeding starts in the second half of April (https://en.wikipedia.org/wiki/Black_redstart).",
+   "Resident in milder parts of its range; birds from the north-east migrate to winter in southern and western Europe and North Africa (https://en.wikipedia.org/wiki/Black_redstart)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: in central Europe breeding starts in the second half of April; resident in milder areas, migratory in the colder north-east of the range (https://en.wikipedia.org/wiki/Black_redstart).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2019 amended assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Black_redstart).",
+  "animation_notes": "INTERPRETATION: A bird of roofs, stone walls and rock faces, so place it on the ridge of a park building, a boat-dock roof, a signpost or a rock ledge above the Lower Lakes, not in the forest interior. Loop: perched upright, bobbing and shivering its rusty-orange tail; a quick dash to the ground or a short flycatching sally, then back to a high perch. The male sings from the highest point of a roof at first light. One bird or a pair. The orange-red tail is the feature to get right in both the sooty male and the plain grey-brown female.",
+  "facts": [
+   {
+    "text": "Length 13-14.5 cm, weight 12-20 g.",
+    "source": "https://en.wikipedia.org/wiki/Black_redstart"
+   },
+   {
+    "text": "The adult male in Europe is dark slate-grey to black with a pale wing patch and an orange-red rump and tail; the female is grey to grey-brown with the same tail colour.",
+    "source": "https://en.wikipedia.org/wiki/Black_redstart"
+   },
+   {
+    "text": "It nests in crevices and holes in buildings, rock and walls; in central Europe breeding starts in the second half of April.",
+    "source": "https://en.wikipedia.org/wiki/Black_redstart"
+   },
+   {
+    "text": "It was originally a bird of stony mountain ground and cliffs and has spread into built-up areas since about 1900.",
+    "source": "https://en.wikipedia.org/wiki/Black_redstart"
+   },
+   {
+    "text": "It bobs like a robin, often flicks its tail and catches insects in flight; the song is a rattle.",
+    "source": "https://en.wikipedia.org/wiki/Black_redstart"
+   },
+   {
+    "text": "The park describes rocky habitats at the Lower Lakes.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "iNaturalist records near the site: 24 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/13000"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/13000",
+   "https://en.wikipedia.org/wiki/Black_redstart",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan not found in the source fetched (null). No source fetched links the species to named buildings or cliffs in the park; the placement on buildings and the Lower Lakes rocks is my inference from its general habitat. Song time of day in the animation note is my interpretation. Whether it winters at the site is not sourced."
+ },
+ {
+  "slug": "marsh-tit",
+  "common_name": "Marsh Tit",
+  "scientific_name": "Poecile palustris",
+  "inat_taxon_id": 144809,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "crnoglava sjenica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "19 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/144809). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). The park's fauna page singles out tits as indicators of forest quality without naming the species (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/). Native; the species is sedentary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Species in general: mature trees with a shrub layer, in moist broadleaved woodland, often oak or beech, also wet alder woodland and riverside trees; nests in existing tree holes (https://en.wikipedia.org/wiki/Marsh_tit). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "11.5-12",
+   "height_cm": null,
+   "wingspan_cm": 19,
+   "weight": "12 g",
+   "notes": "Species-wide figures; wing length 60-70 mm (https://en.wikipedia.org/wiki/Marsh_tit)."
+  },
+  "appearance": "Black cap and nape with a blue gloss at close range, pale cheeks, a small black bib, greyish-brown upperparts, wings and tail, and off-white underparts; no pale wing panel. Juveniles are very like adults with a duller cap and bib. Very similar to the willow tit, from which it is best told by voice (https://en.wikipedia.org/wiki/Marsh_tit).",
+  "behaviour": [
+   "In winter it forages mostly in the understorey and lower canopy; it takes seeds, including beech mast, often carrying a seed away to eat it elsewhere (https://en.wikipedia.org/wiki/Marsh_tit).",
+   "Stores food: birds watched in Norway ate 43 and cached 83 seeds per hour; caching peaks in September and October in Sweden (https://en.wikipedia.org/wiki/Marsh_tit).",
+   "Pairs stay in their breeding territory all year; adults join mixed tit flocks that pass through but do not leave the territory, and there are seldom more than one or two marsh tits in a flock (https://en.wikipedia.org/wiki/Marsh_tit).",
+   "The typical call is an explosive \"pitchou\", often followed by \"pitchou-bee-bee-bee\"; it also has a repertoire of simple repeated songs such as \"schip-schip-schip\" (https://en.wikipedia.org/wiki/Marsh_tit).",
+   "Nests in existing holes from a few centimetres to 10 m above the ground; eggs are laid in late April or May, 5-9 per clutch (https://en.wikipedia.org/wiki/Marsh_tit)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: sedentary, pairs staying on territory all year; eggs laid in late April or May; seed-caching peaks in September-October (https://en.wikipedia.org/wiki/Marsh_tit).",
+  "conservation_status": "Least Concern on the IUCN Red List (2017 assessment, as cited by Wikipedia, which notes declines such as a fall of more than 50% in the UK since the 1970s) (https://en.wikipedia.org/wiki/Marsh_tit).",
+  "animation_notes": "INTERPRETATION: A small, neat brown-and-buff tit with a glossy black cap, lower down than the great tit: in shrubs, saplings and the lower branches along forest paths and stream sides. Loop: restless hopping through twigs, taking a seed and flying off with it to a perch to peck it open, or tucking it into a bark crevice or moss. Always a pair, or one or two tagging along with a mixed tit flock in winter; never a group of its own. A sudden sneezing \"pit-chou!\" is the sound cue. Present all year.",
+  "facts": [
+   {
+    "text": "Length 11.5-12 cm, wingspan 19 cm, weight 12 g.",
+    "source": "https://en.wikipedia.org/wiki/Marsh_tit"
+   },
+   {
+    "text": "It has a glossy black cap, pale cheeks, a small black bib, grey-brown upperparts and off-white underparts.",
+    "source": "https://en.wikipedia.org/wiki/Marsh_tit"
+   },
+   {
+    "text": "Pairs stay in their territory all year, and mixed winter flocks seldom contain more than one or two marsh tits.",
+    "source": "https://en.wikipedia.org/wiki/Marsh_tit"
+   },
+   {
+    "text": "It caches seeds: birds in a Norwegian study ate 43 and cached 83 seeds per hour.",
+    "source": "https://en.wikipedia.org/wiki/Marsh_tit"
+   },
+   {
+    "text": "The typical call is an explosive \"pitchou\".",
+    "source": "https://en.wikipedia.org/wiki/Marsh_tit"
+   },
+   {
+    "text": "It favours moist broadleaved woodland, often oak or beech, with mature trees and a shrub layer.",
+    "source": "https://en.wikipedia.org/wiki/Marsh_tit"
+   },
+   {
+    "text": "iNaturalist records near the site: 19 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/144809"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/144809",
+   "https://en.wikipedia.org/wiki/Marsh_tit",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). The similar willow tit also occurs in central European mountain forest; iNaturalist identifications of this pair can be unreliable, and Wikipedia says no single feature is completely reliable. Whether sexes differ is not stated on the page fetched. Hiding seeds in bark or moss in the animation note is my interpretation of \"caching\"."
+ },
+ {
+  "slug": "white-throated-dipper",
+  "common_name": "White-throated Dipper",
+  "scientific_name": "Cinclus cinclus",
+  "inat_taxon_id": 7647,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "vodenkos",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "A characteristic bird of the lakes: the park says it is often seen or heard near lakes and streams and treats it as an indicator of clean, low-nutrient water (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/). It forages along the rapids and nests behind waterfalls, in the tufa barriers; it is somewhat more common in the park than the kingfisher, is legally protected and is a Natura 2000 target species for the park, and its population was studied in 2021 by the BIOM association with the park (https://np-plitvicka-jezera.hr/en/?p=104730). 18 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/7647). Native. No pair counts were given on the pages fetched.",
+  "where_seen": [
+   "Along rapids (foraging)",
+   "Behind waterfalls, in the tufa barriers (nest sites)",
+   "Near lakes and streams generally"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "rocks-and-cliffs",
+   "underwater",
+   "air-low"
+  ],
+  "habitat": "At the site: rapids, and waterfalls in the tufa barriers; seen or heard near lakes and streams (https://np-plitvicka-jezera.hr/en/?p=104730; https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/). Species in general: closely tied to fast-running rivers and streams; nests near or above water on rock ledges, in cavities or on structures such as bridges (https://en.wikipedia.org/wiki/White-throated_dipper).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": 18,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "About 18 cm long, rotund and short-tailed; wingspan and adult weight not given on the page fetched (https://en.wikipedia.org/wiki/White-throated_dipper)."
+  },
+  "appearance": "A plump, short-tailed bird. Adult: brown head, slate-grey back mottled with black, brown wings and tail, white throat and upper breast, then a warm chestnut band merging into a black belly and flanks (the pattern of the central European subspecies, aquaticus). Juvenile: greyish-brown, without the chestnut band (https://en.wikipedia.org/wiki/White-throated_dipper).",
+  "behaviour": [
+   "Perches on rocks where the water swirls, bobbing its whole body with the short tail cocked up; the name comes from these dips (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "Walks into the water from its perch, gripping with its feet, and deliberately submerges (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "Under water it swims with its wings, holding itself down by muscular effort; a line of rising bubbles often marks its path (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "Flies fast and straight, the short wings whirring without pauses or glides, giving a shrill \"zil, zil, zil\" call (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "Males sing a sweet, wren-like song; in display they make long high flights with sharp metallic \"clink\" calls (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "Eats aquatic insect larvae such as caddisflies, beetles, freshwater snails, small crustaceans (freshwater shrimps are a favourite), and small fish and amphibians (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "Monogamous and territorial; builds a domed nest of moss, grass and leaves with a side entrance; usually 4-5 eggs and one or two broods a year (https://en.wikipedia.org/wiki/White-throated_dipper).",
+   "At Plitvice it forages along the rapids and nests behind waterfalls in the tufa barriers (https://np-plitvicka-jezera.hr/en/?p=104730)."
+  ],
+  "seasonality": "Months at the site are not given on the park pages. Species in general: when hill streams freeze some birds move to lower ground while others stay wherever water remains open; one or two broods a year (https://en.wikipedia.org/wiki/White-throated_dipper).",
+  "conservation_status": "Least Concern on the IUCN Red List (2018 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/White-throated_dipper). Legally protected in Croatia and a Natura 2000 target species for the park (https://np-plitvicka-jezera.hr/en/?p=104730).",
+  "animation_notes": "INTERPRETATION: The signature bird of the cascades. Place one bird (or a pair, well apart) on a wet rock or tufa lip in mid-current at the foot of a small fall or along a rapid. Loop: squat on the stone, dipping the whole body in quick curtseys with the tail cocked; walk down the rock straight into the fast water and vanish; reappear a few seconds later a metre or two away, bob up like a cork, and hop back onto a stone, often with an insect larva in the bill. Between rocks it flies arrow-straight and very low over the water on whirring wings, calling a shrill \"zil, zil\". In spring show it flying through the edge of a curtain of falling water to a mossy ball-shaped nest in the tufa behind. The white bib is the eye-catcher against dark wet rock. Never perches in trees or on the forest floor.",
+  "facts": [
+   {
+    "text": "The park says the white-throated dipper is often seen or heard near lakes and streams and is an indicator of clean, low-nutrient water.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "At Plitvice the dipper forages along rapids and nests behind waterfalls, in tufa barriers; it is somewhat more common in the park than the kingfisher.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104730"
+   },
+   {
+    "text": "A 2021 project by the BIOM association and the park assessed the population status of dippers and kingfishers; both are Natura 2000 target species for the park.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104730"
+   },
+   {
+    "text": "About 18 cm long, rotund and short-tailed.",
+    "source": "https://en.wikipedia.org/wiki/White-throated_dipper"
+   },
+   {
+    "text": "It has a white throat and upper breast with a chestnut band merging into a black belly; juveniles are greyish-brown without the chestnut.",
+    "source": "https://en.wikipedia.org/wiki/White-throated_dipper"
+   },
+   {
+    "text": "It walks into the water and swims underwater using its wings, its path often marked by a line of bubbles.",
+    "source": "https://en.wikipedia.org/wiki/White-throated_dipper"
+   },
+   {
+    "text": "Its flight is rapid and straight on whirring wings without glides, with a shrill \"zil, zil, zil\" call.",
+    "source": "https://en.wikipedia.org/wiki/White-throated_dipper"
+   },
+   {
+    "text": "It builds a domed nest of moss, grass and leaves with a side entrance, near or above water.",
+    "source": "https://en.wikipedia.org/wiki/White-throated_dipper"
+   },
+   {
+    "text": "iNaturalist records near the site: 18 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/7647"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/7647",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/?p=104730",
+   "https://en.wikipedia.org/wiki/White-throated_dipper",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. Wingspan and adult weight not found in the source fetched (null). Dive duration and distance are not sourced; the \"few seconds\" and \"metre or two\" in the animation note are my estimates. Subspecies at Plitvice is assumed to be the central European aquaticus from Wikipedia's range description, not from a site source. No named waterfall or stream is given for dippers on the park pages. Months of presence are not stated, though the park treats it as a breeding bird."
+ },
+ {
+  "slug": "barn-swallow",
+  "common_name": "Barn Swallow",
+  "scientific_name": "Hirundo rustica",
+  "inat_taxon_id": 11901,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "lastavica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "Nests in the park area, close to farms in barns and haylofts; the park counts swallow and house martin nests every year from late May to the end of June and describes the population as stable (https://np-plitvicka-jezera.hr/en/?p=104732). 17 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/11901). Native summer visitor: most swallows migrate and winter in Africa.",
+  "where_seen": [
+   "Farms in the park area: barns and haylofts (nest sites; the park page does not name the villages)"
+  ],
+  "habitat_zones": [
+   "air-low",
+   "buildings-and-structures",
+   "open-water"
+  ],
+  "habitat": "At the site: stays close to farms, nesting in barns and haylofts (https://np-plitvicka-jezera.hr/en/?p=104732). Species in general: feeds in the air over open ground and shallow water, and uses wires, roof ridges and bare branches as perches (https://en.wikipedia.org/wiki/Barn_swallow).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "17-19",
+   "height_cm": null,
+   "wingspan_cm": "32-34.5",
+   "weight": "16-22 g",
+   "notes": "Adult male of the European subspecies; the length includes 2-7 cm of outer tail streamers (https://en.wikipedia.org/wiki/Barn_swallow)."
+  },
+  "appearance": "Male: glossy steel-blue upperparts, rufous forehead, chin and throat separated from off-white underparts by a broad dark blue breast band, and a deeply forked tail with long outer streamers. Female: similar, with shorter streamers, less glossy blue and paler underparts. Juvenile: browner, with a paler rufous face, whiter underparts and no long streamers (https://en.wikipedia.org/wiki/Barn_swallow).",
+  "behaviour": [
+   "Feeds on flying insects, typically 7-8 m above shallow water or the ground, often following animals, people or farm machinery (https://en.wikipedia.org/wiki/Barn_swallow).",
+   "Flight is not especially fast, about 11 m/s (40 km/h) and up to 20 m/s, with about 5 wingbeats per second (https://en.wikipedia.org/wiki/Barn_swallow).",
+   "Drinks by skimming low over lakes and rivers and scooping water with the open bill, and bathes by dipping into the water for an instant in flight (https://en.wikipedia.org/wiki/Barn_swallow).",
+   "Perches on wires, roof ridges and bare branches; after breeding gathers in communal roosts that can be thousands strong (https://en.wikipedia.org/wiki/Barn_swallow).",
+   "Calls \"witt\" or \"witt-witt\", with a loud \"splee-plink\" when excited; the male's song is a twittering warble ending in a rattle (https://en.wikipedia.org/wiki/Barn_swallow).",
+   "Builds a cup of mud pellets lined with grass and feathers on a beam or wall inside barns and stables, taking about two weeks (https://en.wikipedia.org/wiki/Barn_swallow).",
+   "An agile flier that feeds on airborne insects and spiders (https://np-plitvicka-jezera.hr/en/?p=104732)."
+  ],
+  "seasonality": "At the site: nesting is under way from late May to the end of June, when the park counts nests (https://np-plitvicka-jezera.hr/en/?p=104732). Species in general: the European subspecies winters in Africa, Arabia and the Indian subcontinent and is one of the earlier spring migrants; arrival and departure months for Croatia are not given on the pages fetched (https://en.wikipedia.org/wiki/Barn_swallow).",
+  "conservation_status": "Least Concern on the IUCN Red List (2019 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Barn_swallow).",
+  "animation_notes": "INTERPRETATION: A summer-only bird (do not show it in winter scenes). Two settings. Over meadows and village edges: several birds hawking low in fast, fluid, swooping flight with sudden turns, tail streamers showing, gliding between bursts of wingbeats. Over the lake surface: a bird sweeping down to skim the water, touching it with the open bill and leaving a short line of ripples. Perched birds sit in a row on a wire or roof ridge, twittering. Groups of 2-10 in the breeding season, larger gatherings in late summer. Put the mud-cup nest on a beam inside an open barn, not on cliffs or at the waterfalls.",
+  "facts": [
+   {
+    "text": "In the park area barn swallows stay close to farms and nest in barns and haylofts, while house martins prefer houses and other buildings.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104732"
+   },
+   {
+    "text": "The park counts swallow and martin nests each year from late May to the end of June and describes the population as stable.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104732"
+   },
+   {
+    "text": "Adult male length 17-19 cm including 2-7 cm tail streamers, wingspan 32-34.5 cm, weight 16-22 g.",
+    "source": "https://en.wikipedia.org/wiki/Barn_swallow"
+   },
+   {
+    "text": "It typically feeds 7-8 m above shallow water or the ground and flies at about 11 m/s.",
+    "source": "https://en.wikipedia.org/wiki/Barn_swallow"
+   },
+   {
+    "text": "It drinks by skimming low over water and scooping it up with an open bill.",
+    "source": "https://en.wikipedia.org/wiki/Barn_swallow"
+   },
+   {
+    "text": "The nest is a cup of mud pellets on a beam or vertical surface in barns and stables.",
+    "source": "https://en.wikipedia.org/wiki/Barn_swallow"
+   },
+   {
+    "text": "The European subspecies winters in Africa, Arabia and the Indian subcontinent.",
+    "source": "https://en.wikipedia.org/wiki/Barn_swallow"
+   },
+   {
+    "text": "iNaturalist records near the site: 17 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/11901"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/11901",
+   "https://np-plitvicka-jezera.hr/en/?p=104732",
+   "https://en.wikipedia.org/wiki/Barn_swallow",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. The park page does not name villages or give nest totals. Arrival and departure months for Croatia are not sourced. Group sizes in the animation note are my estimate. Skimming the Plitvice lakes specifically is not documented; it is general behaviour of the species."
+ },
+ {
+  "slug": "rock-pigeon",
+  "common_name": "Rock Pigeon",
+  "scientific_name": "Columba livia",
+  "inat_taxon_id": 3017,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "divlji golub",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "16 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/3017). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). The records could be feral or domestic-descended pigeons around buildings rather than wild rock doves; this was not established from any source fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "buildings-and-structures",
+   "rocks-and-cliffs",
+   "ground-and-leaf-litter",
+   "air-low"
+  ],
+  "habitat": "Species in general: wild birds nest in crevices and on ledges of cliffs, caves and canyons; feral birds use buildings, bridges and farm buildings; both feed on the ground (https://en.wikipedia.org/wiki/Rock_dove).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "30-35",
+   "height_cm": null,
+   "wingspan_cm": "62-68",
+   "weight": "238-380 g",
+   "notes": "Adult nominate subspecies; weight of wild or feral birds (https://en.wikipedia.org/wiki/Rock_dove)."
+  },
+  "appearance": "Wild type: pale grey wings crossed by two black bars, white lower back, dark bluish-grey head, neck and chest with green and reddish-purple gloss on the neck, a black band at the tail tip, red-brown eyes and red to pink feet. Feral and domestic birds vary widely: reddish, brown, chequered, plain or pied. The sexes look nearly identical, the female with less neck gloss (https://en.wikipedia.org/wiki/Rock_dove).",
+  "behaviour": [
+   "Feeds on the ground, mainly on grain and fruit (https://en.wikipedia.org/wiki/Rock_dove).",
+   "Gregarious outside pairs, in flocks of 50 to 500 birds depending on the food supply (https://en.wikipedia.org/wiki/Rock_dove).",
+   "A strong flier that often glides with the wings held in a pronounced V; take-off is noisy, and wings may be clapped in display (https://en.wikipedia.org/wiki/Rock_dove).",
+   "The call is a soft, slightly wavering coo (https://en.wikipedia.org/wiki/Rock_dove).",
+   "In courtship the male puffs out his throat, fans his tail, struts and bows, sometimes turning full or half circles (https://en.wikipedia.org/wiki/Rock_dove).",
+   "Can breed at any time of year, with a peak in spring and summer; nests are flimsy platforms under cover on ledges (https://en.wikipedia.org/wiki/Rock_dove)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: resident, able to breed in any month with a peak in spring and summer (https://en.wikipedia.org/wiki/Rock_dove).",
+  "conservation_status": "Least Concern on the IUCN Red List (2019 amended assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Rock_dove).",
+  "animation_notes": "INTERPRETATION: Use sparingly and only around buildings: roofs and ledges at the park entrances, hotels and villages, not on the lakes or in the forest. Loop: a few birds walking on open ground with nodding heads, pecking; a male puffed up, bowing and turning circles around a female with tail fanned and dragging; the group clattering up together and circling, then gliding in with wings held in a V. Given only 16 local records, show a small group (3-10), not city-sized flocks. Mixed colours (blue-grey barred, chequered, dark) suit feral birds.",
+  "facts": [
+   {
+    "text": "Length 30-35 cm, wingspan 62-68 cm, weight 238-380 g.",
+    "source": "https://en.wikipedia.org/wiki/Rock_dove"
+   },
+   {
+    "text": "Wild-type birds are pale grey with two black wing bars, a white lower back and glossy green and purple on the neck; feral birds vary widely in colour.",
+    "source": "https://en.wikipedia.org/wiki/Rock_dove"
+   },
+   {
+    "text": "It feeds on the ground and outside pairs forms flocks of 50 to 500 birds depending on food supply.",
+    "source": "https://en.wikipedia.org/wiki/Rock_dove"
+   },
+   {
+    "text": "It often glides with the wings held in a pronounced V, and take-off is noisy.",
+    "source": "https://en.wikipedia.org/wiki/Rock_dove"
+   },
+   {
+    "text": "Courting males inflate the throat, fan the tail, strut and bow.",
+    "source": "https://en.wikipedia.org/wiki/Rock_dove"
+   },
+   {
+    "text": "Wild birds nest on cliff ledges and in caves; feral birds use buildings.",
+    "source": "https://en.wikipedia.org/wiki/Rock_dove"
+   },
+   {
+    "text": "iNaturalist records near the site: 16 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/3017"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/3017",
+   "https://en.wikipedia.org/wiki/Rock_dove",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wild versus feral status at Plitvice is unknown; \"divlji golub\" is the Avibase checklist name for Columba livia and literally means wild pigeon. Head-nodding while walking is not described on the page fetched (my interpretation). Lowest priority of the list for an immersive nature scene."
+ },
+ {
+  "slug": "white-wagtail",
+  "common_name": "White Wagtail",
+  "scientific_name": "Motacilla alba",
+  "inat_taxon_id": 13695,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "bijela pastirica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "16 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/13695). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native. Seasonal status at the site not sourced.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "water-edge",
+   "buildings-and-structures",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: open country, often near houses and water; prefers bare ground for feeding and in built-up areas uses paved surfaces such as car parks; nests in crevices and holes in banks, walls, bridges and buildings (https://en.wikipedia.org/wiki/White_wagtail).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "16.5-19",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "25 g (average)",
+   "notes": "Species-wide figures; wingspan not given on the page fetched (https://en.wikipedia.org/wiki/White_wagtail)."
+  },
+  "appearance": "The nominate race is pale grey, in contrast to the British race (yarrellii), in which males are black-backed and females and juveniles dark grey; the tail is wagged almost constantly. Details of male, female, winter and juvenile plumage of the nominate race were not given on the page fetched (https://en.wikipedia.org/wiki/White_wagtail).",
+  "behaviour": [
+   "Wags its tail almost constantly; the reason is poorly understood, with suggestions including flushing prey and signalling alertness to predators (https://en.wikipedia.org/wiki/White_wagtail).",
+   "Feeds on bare open ground, including paved areas such as car parks (https://en.wikipedia.org/wiki/White_wagtail).",
+   "The call is a sharp \"chissick\" (https://en.wikipedia.org/wiki/White_wagtail).",
+   "Nests in crevices and holes in river and ditch banks, walls, bridges and buildings; breeds April to August; 4-6 eggs (https://en.wikipedia.org/wiki/White_wagtail).",
+   "Northern European breeders winter around the Mediterranean and in Africa; birds in milder western Europe and the Mediterranean are resident (https://en.wikipedia.org/wiki/White_wagtail)."
+  ],
+  "seasonality": "Not sourced for the site. Species in general: breeds April to August, later further north; northern birds winter around the Mediterranean and in Africa while those in milder areas stay all year (https://en.wikipedia.org/wiki/White_wagtail).",
+  "conservation_status": "Least Concern on the IUCN Red List (2019 assessment, as cited by Wikipedia) (https://en.wikipedia.org/wiki/White_wagtail).",
+  "animation_notes": "INTERPRETATION: A bird of open, bare, human-made ground: car parks, lawns and paths at the entrances, boat landings, short-mown meadow and gravelly lake margins. Loop: brisk walking with the head nodding, the long tail bobbing up and down every time it stops; a sudden sprint or a fluttering leap to catch an insect; then a bounding flight to the next patch with a two-note \"chis-sick\". One or two birds. Compared with the grey wagtail it has no yellow, a shorter tail, and is found on open ground more than on stream rocks.",
+  "facts": [
+   {
+    "text": "Length 16.5-19 cm, average weight 25 g.",
+    "source": "https://en.wikipedia.org/wiki/White_wagtail"
+   },
+   {
+    "text": "It wags its tail almost constantly, for reasons that are not well understood.",
+    "source": "https://en.wikipedia.org/wiki/White_wagtail"
+   },
+   {
+    "text": "It prefers bare ground for feeding and in built-up areas forages on paved surfaces such as car parks.",
+    "source": "https://en.wikipedia.org/wiki/White_wagtail"
+   },
+   {
+    "text": "The call is a sharp \"chissick\".",
+    "source": "https://en.wikipedia.org/wiki/White_wagtail"
+   },
+   {
+    "text": "It nests in crevices and holes in banks, walls, bridges and buildings and breeds from April to August.",
+    "source": "https://en.wikipedia.org/wiki/White_wagtail"
+   },
+   {
+    "text": "iNaturalist records near the site: 16 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/13695"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/13695",
+   "https://en.wikipedia.org/wiki/White_wagtail",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan not found in the source fetched (null). Plumage detail for the continental nominate race (sexes, seasons, juvenile) was not on the page fetched, so the appearance text is thin. Running, sprinting, flight style and the comparison with grey wagtail in the animation note are my interpretation. Seasonal presence at the site not sourced."
+ },
+ {
+  "slug": "great-cormorant",
+  "common_name": "Great Cormorant",
+  "scientific_name": "Phalacrocorax carbo",
+  "inat_taxon_id": 4270,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "veliki vranac",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   },
+   {
+    "name": "veliki vranci (plural)",
+    "language": "Croatian",
+    "source": "https://www.novilist.hr/?p=668980"
+   }
+  ],
+  "status_at_site": "A winter bird of the lakes on current evidence: 10 were counted in January 2022 and 18 in January 2024, and a smaller, unquantified number in January 2018 (https://www.novilist.hr/?p=668980; https://np-plitvicka-jezera.hr/en/?p=71617; https://np-plitvicka-jezera.hr/en/?p=9153). 15 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/4270). Native. No source fetched reports breeding in the park or says whether it is present in summer.",
+  "where_seen": [
+   "Upper Lakes and Lower Lakes, and the Matica and Bijela rijeka rivers: the waters covered by the January waterbird counts (not split by water body)"
+  ],
+  "habitat_zones": [
+   "open-water",
+   "underwater",
+   "water-edge",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in general: wetlands, rivers, lakes and sheltered coasts with plenty of fish; in winter northern birds move to any unfrozen fresh water or coast (https://en.wikipedia.org/wiki/Great_cormorant). At the site: lakes and rivers that remain unfrozen in January (https://np-plitvicka-jezera.hr/en/?p=71617).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "70-102",
+   "height_cm": null,
+   "wingspan_cm": "121-160",
+   "weight": "1.5-5.3 kg",
+   "notes": "Species-wide figures; males are typically larger than females (https://en.wikipedia.org/wiki/Great_cormorant)."
+  },
+  "appearance": "Adult: a large, largely black waterbird with bronze-green gloss on the wings and tail. In breeding plumage it has white patches on the thighs and white filament feathers on the head and upper neck, more so in the continental subspecies sinensis; these are shed after breeding, leaving a duller, more uniformly black bird. Juvenile: pale to whitish underparts, becoming browner in the second year; adult plumage at 3-4 years (https://en.wikipedia.org/wiki/Great_cormorant).",
+  "behaviour": [
+   "Catches fish by diving, propelled by its feet; dives last 1-3 minutes and reach up to 9.5 m, most of them to the bottom (https://en.wikipedia.org/wiki/Great_cormorant).",
+   "Winter diet favours larger, mostly torpedo-shaped fish (https://en.wikipedia.org/wiki/Great_cormorant).",
+   "Mostly silent away from breeding colonies, where it makes guttural noises (https://en.wikipedia.org/wiki/Great_cormorant).",
+   "Northern birds move south in winter to escape frozen water, settling on any unfrozen fresh water or coast with plenty of fish (https://en.wikipedia.org/wiki/Great_cormorant).",
+   "Breeds colonially in stick nests in trees, on cliff ledges or on the ground on islands (species in general; not reported for the park) (https://en.wikipedia.org/wiki/Great_cormorant).",
+   "At Plitvice the January counts found 10-18 birds across the lakes and rivers (https://www.novilist.hr/?p=668980; https://np-plitvicka-jezera.hr/en/?p=71617)."
+  ],
+  "seasonality": "At the site: recorded on January counts (10 in 2022, 18 in 2024), so present in midwinter; presence in other months is not sourced (https://www.novilist.hr/?p=668980; https://np-plitvicka-jezera.hr/en/?p=71617). Species in general: white thigh patch and white head filaments are worn in the breeding season and shed afterwards (https://en.wikipedia.org/wiki/Great_cormorant).",
+  "conservation_status": "Least Concern on the IUCN Red List (2018 assessment, amended 2021, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Great_cormorant).",
+  "animation_notes": "INTERPRETATION: A winter-scene bird for the big open lakes (Kozjak, Prošćansko), in ones and twos or a loose group of up to about ten. On the water it rides very low, back awash, with the hooked bill tilted upwards; it slips under with a small forward leap and stays down for a long time, surfacing far from where it dived. Out of the water, place birds upright on a dead branch, a fallen trunk in the lake or a rock, standing with wings half spread to dry. In flight it is goose-like: neck stretched out, steady wingbeats, low over the water after a long splashing take-off run. Silent.",
+  "facts": [
+   {
+    "text": "Ten great cormorants (veliki vranci) were counted in the park in January 2022.",
+    "source": "https://www.novilist.hr/?p=668980"
+   },
+   {
+    "text": "Eighteen great cormorants were counted in the park in January 2024.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=71617"
+   },
+   {
+    "text": "Great cormorant was among the species recorded in smaller numbers on the January 2018 count of the Bijela rijeka and Matica rivers and the Upper and Lower Lakes.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=9153"
+   },
+   {
+    "text": "Species in general: length 70-102 cm, wingspan 121-160 cm, weight 1.5-5.3 kg.",
+    "source": "https://en.wikipedia.org/wiki/Great_cormorant"
+   },
+   {
+    "text": "Foot-propelled dives last 1-3 minutes and reach depths of up to 9.5 m.",
+    "source": "https://en.wikipedia.org/wiki/Great_cormorant"
+   },
+   {
+    "text": "Breeding adults have white thigh patches and white filaments on the head and neck that are shed afterwards; juveniles have pale to whitish underparts.",
+    "source": "https://en.wikipedia.org/wiki/Great_cormorant"
+   },
+   {
+    "text": "It is mostly silent away from breeding colonies.",
+    "source": "https://en.wikipedia.org/wiki/Great_cormorant"
+   },
+   {
+    "text": "iNaturalist records near the site: 15 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/4270"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/4270",
+   "https://www.novilist.hr/?p=668980",
+   "https://np-plitvicka-jezera.hr/en/?p=71617",
+   "https://np-plitvicka-jezera.hr/en/?p=9153",
+   "https://en.wikipedia.org/wiki/Great_cormorant",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name: the Avibase checklist page displayed \"Veliiki vranac\" (an apparent typo); the standard form \"veliki vranac\" is confirmed by the newspaper report, which uses the plural \"veliki vranci\". The 2022 count comes from a newspaper report of the park count. Swimming posture, wing-drying, perching and flight formation were not described in the text of the page fetched (only in picture captions), so those parts of the animation note are my interpretation. The dive figures come from one study cited by Wikipedia and may not apply to Plitvice. Summer presence and breeding at the site are not sourced."
+ },
+ {
+  "slug": "red-backed-shrike",
+  "common_name": "Red-backed Shrike",
+  "scientific_name": "Lanius collurio",
+  "inat_taxon_id": 12038,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "rusi svračak",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "13 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/12038). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native summer visitor: the species is migratory and winters in tropical and southern Africa.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "air-low"
+  ],
+  "habitat": "Species in general: hunts from prominent perches and impales prey on thorns or barbed wire; the habitat is not described on the page fetched (https://en.wikipedia.org/wiki/Red-backed_shrike). At the site: grasslands cover about 23% of the park, including the Homoljačko and Brezovačko fields in the south (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park).",
+  "size": {
+   "length_cm": "16-18",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Length only; wingspan and weight not given on the page fetched (https://en.wikipedia.org/wiki/Red-backed_shrike)."
+  },
+  "appearance": "Male: reddish-brown back, grey head with a black stripe through the eye like a mask, pink-tinged underparts, and a black-and-white tail pattern. Female and young birds: brown upperparts and buff underparts, both finely barred (https://en.wikipedia.org/wiki/Red-backed_shrike).",
+  "behaviour": [
+   "Hunts from prominent perches (https://en.wikipedia.org/wiki/Red-backed_shrike).",
+   "Impales prey on thorns or barbed wire as a larder, which gave shrikes the name \"butcher bird\" (https://en.wikipedia.org/wiki/Red-backed_shrike).",
+   "Eats large insects, small birds, frogs, rodents and lizards (https://en.wikipedia.org/wiki/Red-backed_shrike).",
+   "Migratory: breeds across most of Europe and winters in eastern tropical and southern Africa (https://en.wikipedia.org/wiki/Red-backed_shrike)."
+  ],
+  "seasonality": "Months at the site are not sourced. Species in general: a migrant that breeds in Europe and winters in eastern tropical and southern Africa, so absent in winter (https://en.wikipedia.org/wiki/Red-backed_shrike).",
+  "conservation_status": "Least Concern on the IUCN Red List (2016 assessment, amended 2017, as cited by Wikipedia, which notes steep regional declines) (https://en.wikipedia.org/wiki/Red-backed_shrike).",
+  "animation_notes": "INTERPRETATION: A meadow-edge bird, not a lake or forest bird. Place a single male on the very top of a thorn bush, fence post or tall dead stem in an open hay meadow with scattered scrub. Loop: sitting upright and still, scanning, tail slowly swinging; a sudden drop or short glide to the grass to seize a large insect; return to the same perch. For a telling detail, show a beetle or grasshopper spiked on a thorn in the bush below. A browner, barred female or juvenile can sit lower in the same bush in July-August. One pair per bush clump, widely spaced. Summer scenes only.",
+  "facts": [
+   {
+    "text": "Length 16-18 cm.",
+    "source": "https://en.wikipedia.org/wiki/Red-backed_shrike"
+   },
+   {
+    "text": "The male has a reddish back, grey head and a black stripe through the eye; females and young are brown and finely barred.",
+    "source": "https://en.wikipedia.org/wiki/Red-backed_shrike"
+   },
+   {
+    "text": "It hunts from prominent perches and impales prey on thorns or barbed wire as a larder.",
+    "source": "https://en.wikipedia.org/wiki/Red-backed_shrike"
+   },
+   {
+    "text": "It eats large insects, small birds, frogs, rodents and lizards.",
+    "source": "https://en.wikipedia.org/wiki/Red-backed_shrike"
+   },
+   {
+    "text": "It breeds across most of Europe and winters in eastern tropical and southern Africa.",
+    "source": "https://en.wikipedia.org/wiki/Red-backed_shrike"
+   },
+   {
+    "text": "Grasslands cover about 23% of the park, including the Homoljačko and Brezovačko fields in the south.",
+    "source": "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/"
+   },
+   {
+    "text": "iNaturalist records near the site: 13 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/12038"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/12038",
+   "https://en.wikipedia.org/wiki/Red-backed_shrike",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Thin entry: the Wikipedia page fetched gave no wingspan, weight, calls, nest details, habitat description or migration months, and the hourly fetch limit stopped further sourcing. Arrival and departure months, tail-swinging, pair spacing and the meadow placement are my interpretation; the park does not name this species on the pages fetched."
+ },
+ {
+  "slug": "spotted-flycatcher",
+  "common_name": "Spotted Flycatcher",
+  "scientific_name": "Muscicapa striata",
+  "inat_taxon_id": 12971,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "siva muharica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "11 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/12971). No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Native summer visitor: the species is migratory and winters in Africa.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "canopy",
+   "air-low",
+   "buildings-and-structures"
+  ],
+  "habitat": "Species in general: deciduous woodland, parks and gardens, preferring open areas among trees; nests in a recess, often against a wall (https://en.wikipedia.org/wiki/Spotted_flycatcher). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": 14.5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "14-20 g",
+   "notes": "Species-wide figures; wingspan not given on the page fetched (https://en.wikipedia.org/wiki/Spotted_flycatcher)."
+  },
+  "appearance": "Sexes alike: dull grey-brown above and off-white below, with brown streaks on the crown, throat and breast and pale edges to the wing and tail feathers. Juveniles are browner, with buff spots above and scaly brown spotting below (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+  "behaviour": [
+   "Hunts from a conspicuous perch, flying out to catch passing insects and often returning to the same perch (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+   "Sits with a characteristically upright posture (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+   "The call is a thin, drawn-out, soft, high-pitched note that drops slightly in pitch (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+   "Builds an open nest in a recess, often against a wall, and readily uses open-fronted nest boxes; 4-6 eggs (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+   "Migratory, wintering in Africa south of the Sahara (https://en.wikipedia.org/wiki/Spotted_flycatcher)."
+  ],
+  "seasonality": "Months at the site are not sourced. Species in general: a migrant that breeds across Europe and winters in Africa, so absent in winter (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2019 assessment, as cited by Wikipedia, which notes declines in parts of the range) (https://en.wikipedia.org/wiki/Spotted_flycatcher).",
+  "animation_notes": "INTERPRETATION: A plain grey-brown bird defined entirely by its behaviour. Place one on a bare side branch, dead twig or fence at the edge of a glade or beside a path, sitting bolt upright. Loop: sits still watching; darts out a few metres in a quick looping sally with an audible bill-snap, twists to catch an insect, and returns to exactly the same perch; repeat every 10-30 seconds. Singly or as a pair. Quiet, with only a thin \"tsee\". Summer only (roughly May to September).",
+  "facts": [
+   {
+    "text": "Length about 14.5 cm, weight 14-20 g.",
+    "source": "https://en.wikipedia.org/wiki/Spotted_flycatcher"
+   },
+   {
+    "text": "Sexes are alike: dull grey-brown above, off-white below, with streaks on the crown and breast.",
+    "source": "https://en.wikipedia.org/wiki/Spotted_flycatcher"
+   },
+   {
+    "text": "It hunts from conspicuous perches, sallying after flying insects and often returning to the same perch, and sits upright.",
+    "source": "https://en.wikipedia.org/wiki/Spotted_flycatcher"
+   },
+   {
+    "text": "It nests in an open recess, often against a wall, and uses open-fronted nest boxes.",
+    "source": "https://en.wikipedia.org/wiki/Spotted_flycatcher"
+   },
+   {
+    "text": "It winters in Africa.",
+    "source": "https://en.wikipedia.org/wiki/Spotted_flycatcher"
+   },
+   {
+    "text": "iNaturalist records near the site: 11 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/12971"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/12971",
+   "https://en.wikipedia.org/wiki/Spotted_flycatcher",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. No park, agency or journal page fetched names this species at Plitvice, so presence and frequency here rest only on the iNaturalist record count supplied in the task file (the iNaturalist page itself was not fetched, per the brief). Wingspan not found in the source fetched (null). Arrival and departure months are not sourced; \"roughly May to September\", the sally distance, the interval and the bill-snap in the animation note are my estimates."
+ },
+ {
+  "slug": "collared-flycatcher",
+  "common_name": "Collared Flycatcher",
+  "scientific_name": "Ficedula albicollis",
+  "inat_taxon_id": 13133,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "bjelovrata muharica",
+    "language": "Croatian",
+    "source": "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR"
+   }
+  ],
+  "status_at_site": "One of the two target species (with the red-breasted flycatcher) of the park's forest songbird monitoring, carried out by the BIOM association and Alectoris Birding with the park by listening at points along transects in different parts of the park, in cycles repeated every two to three years; the park says the populations are in good condition (https://np-plitvicka-jezera.hr/en/?p=104666). 10 research-grade iNaturalist records within 8 km (https://www.inaturalist.org/taxa/13133). Native summer visitor that winters in sub-Saharan Africa. No population figure was given on the page fetched.",
+  "where_seen": [
+   "Forest transects in different areas of the park (monitoring points; not named on the park page)"
+  ],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in general: deciduous woodland, parks and gardens, favouring old trees with cavities; nests in tree holes and nest boxes (https://en.wikipedia.org/wiki/Collared_flycatcher). At the site: the park handbook notes that old beech forest is good habitat for hole-nesting birds (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf). At the site: forest covers roughly three-quarters of the park (the park gives 76% in one passage and 80% in another) and the park says bird richness is highest in forest (https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/; https://np-plitvicka-jezera.hr/en/grey-heron/).",
+  "elevation_or_depth_range": "Not sourced for the species. Site context: the park spans 367 m (Korana river bridge) to 1,279 m (Seliški vrh) above sea level (https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park). The park's handbook for its guides puts beech forest at roughly 450-700 m (500-800 m in another passage) and beech-fir forest above about 700 m (750-1,100 m in another passage) (https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf).",
+  "size": {
+   "length_cm": "12-13.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Length only; wingspan and weight not given on the page fetched (https://en.wikipedia.org/wiki/Collared_flycatcher)."
+  },
+  "appearance": "Breeding male: black above and white below, with a complete white collar round the neck, a large white wing patch, a large white forehead patch, a pale rump and a black tail. Female, non-breeding male and juvenile: the black is replaced by pale brown, and they are very hard to tell from other Ficedula flycatchers such as the pied flycatcher (https://en.wikipedia.org/wiki/Collared_flycatcher).",
+  "behaviour": [
+   "Catches insects in flight, and also hunts caterpillars among foliage and eats berries (https://en.wikipedia.org/wiki/Collared_flycatcher).",
+   "The song is a series of slow, strained whistles (https://en.wikipedia.org/wiki/Collared_flycatcher).",
+   "Nests in a tree hole or nest box; usually 5-7 eggs (https://en.wikipedia.org/wiki/Collared_flycatcher).",
+   "Breeds in south-east Europe, from eastern France to the Balkans and Ukraine, and winters in sub-Saharan Africa (https://en.wikipedia.org/wiki/Collared_flycatcher).",
+   "At the site it is censused by ear at listening points along forest transects (https://np-plitvicka-jezera.hr/en/?p=104666)."
+  ],
+  "seasonality": "Months at the site are not sourced. Species in general: a migrant that winters in sub-Saharan Africa, so present only in the breeding season; the park's songbird counts are made by listening for singing birds (https://en.wikipedia.org/wiki/Collared_flycatcher; https://np-plitvicka-jezera.hr/en/?p=104666).",
+  "conservation_status": "Least Concern on the IUCN Red List (BirdLife International 2017 assessment, amended 2019, as cited by Wikipedia) (https://en.wikipedia.org/wiki/Collared_flycatcher). A target species of the park's forest songbird monitoring (https://np-plitvicka-jezera.hr/en/?p=104666).",
+  "animation_notes": "INTERPRETATION: A special bird of the old beech forest in late spring. Place a black-and-white male in the mid canopy below the leaves, near a hole in an old trunk. Loop: perched upright on an open side branch, flicking a wing; a short dash out to take an insect in the air or off a leaf, landing on a different perch; then flying to the nest hole, clinging at the entrance and slipping inside. Slow, thin, drawn-out whistles for the song. A pale brown female can visit the same hole. One pair per group of big trees. Show in May-June; by midsummer it is quiet and hard to see, and it is absent from autumn to early spring.",
+  "facts": [
+   {
+    "text": "Collared flycatcher and red-breasted flycatcher are the target species of forest songbird monitoring in the park, done by point listening along transects in cycles repeated every two to three years.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104666"
+   },
+   {
+    "text": "The park says its forest songbird populations are in good condition, indicating enough food, shelter and nesting places.",
+    "source": "https://np-plitvicka-jezera.hr/en/?p=104666"
+   },
+   {
+    "text": "Length 12-13.5 cm.",
+    "source": "https://en.wikipedia.org/wiki/Collared_flycatcher"
+   },
+   {
+    "text": "The breeding male is black and white with a white collar, a large white wing patch and a large white forehead patch; females and non-breeding birds are pale brown where the male is black.",
+    "source": "https://en.wikipedia.org/wiki/Collared_flycatcher"
+   },
+   {
+    "text": "It takes insects in flight, hunts caterpillars in foliage and nests in tree holes or nest boxes.",
+    "source": "https://en.wikipedia.org/wiki/Collared_flycatcher"
+   },
+   {
+    "text": "The song is described as slow strained whistles.",
+    "source": "https://en.wikipedia.org/wiki/Collared_flycatcher"
+   },
+   {
+    "text": "It breeds in south-east Europe and winters in sub-Saharan Africa.",
+    "source": "https://en.wikipedia.org/wiki/Collared_flycatcher"
+   },
+   {
+    "text": "iNaturalist records near the site: 10 research-grade observations within 8 km.",
+    "source": "https://www.inaturalist.org/taxa/13133"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/13133",
+   "https://np-plitvicka-jezera.hr/en/?p=104666",
+   "https://en.wikipedia.org/wiki/Collared_flycatcher",
+   "https://avibase.bsc-eoc.org/checklist.jsp?region=HR&lang=HR",
+   "https://np-plitvicka-jezera.hr/wp-content/uploads/2023/04/Vodic-za-vodice.pdf",
+   "https://np-plitvicka-jezera.hr/en/natural-and-cultural-heritage/natural-heritage/fauna/",
+   "https://np-plitvicka-jezera.hr/en/grey-heron/",
+   "https://en.wikipedia.org/wiki/Plitvice_Lakes_National_Park"
+  ],
+  "confidence_notes": "Croatian name taken from the Avibase Croatian-language checklist of the birds of Croatia, with capitalisation normalised. Wingspan and weight not found in the source fetched (null). Arrival and departure months are not sourced; the May-June window, wing-flicking, perch height and \"one pair per group of trees\" in the animation note are my interpretation. Females and autumn birds cannot be safely told from pied flycatcher in photos, so some iNaturalist records may be uncertain. The park page gives no numbers or named forest stands."
+ }
+]
