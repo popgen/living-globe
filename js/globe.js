@@ -88,20 +88,55 @@ const fmt = (v,pos,neg) => Math.abs(v).toFixed(3) + '° ' + (v >= 0 ? pos : neg)
 
 function hint(html) { const d = document.createElement('div'); d.id = 'hint'; d.innerHTML = html; $('list').replaceChildren(d); }
 
+const CACHE_LIMIT = 64, CACHE_MS = 15 * 60 * 1000;
+let nextLookup = 0;
+
+function waitForLookup(ms, signal) {
+  return new Promise((resolve, reject) => {
+    const id = setTimeout(() => {
+      signal.removeEventListener('abort', cancel);
+      resolve();
+    }, ms);
+    function cancel() {
+      clearTimeout(id);
+      reject(signal.reason);
+    }
+    signal.addEventListener('abort', cancel, {once:true});
+  });
+}
+
 async function lookup(c, lat, lng, km, signal) {
-  const key = [c.id, lat.toFixed(2), lng.toFixed(2), km].join('|');
-  if (cache.has(key)) return cache.get(key);
   const url = 'https://api.inaturalist.org/v1/observations/species_counts?' + c.q +
     `&lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&radius=${km}&quality_grade=research&per_page=40&locale=en`;
+  signal.throwIfAborted();
+  const hit = cache.get(url);
+  if (hit && hit.expires > Date.now()) return hit.value;
+  cache.delete(url);
+
+  // Only the active panel query should consume the next request slot.
+  while (nextLookup > Date.now()) {
+    await waitForLookup(nextLookup - Date.now(), signal);
+    signal.throwIfAborted();
+  }
+  nextLookup = Date.now() + 1100;
   const r = await fetch(url, {signal});
+  if (r.status === 429) {
+    const retry = r.headers.get('Retry-After');
+    const until = Number(retry) > 0 ? Date.now() + Number(retry) * 1000 : Date.parse(retry);
+    nextLookup = Math.max(nextLookup, until > Date.now() ? until : Date.now() + 60000);
+    throw new Error('rate limit');
+  }
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const j = await r.json();
-  const out = {total: j.total_results || 0, items: j.results || []};
-  cache.set(key, out);
+  signal.throwIfAborted();
+  if (!Array.isArray(j.results)) throw new Error('Invalid species response');
+  const out = {total: j.total_results ?? j.results.length, items: j.results};
+  if (cache.size >= CACHE_LIMIT) cache.delete(cache.keys().next().value);
+  cache.set(url, {value:out, expires:Date.now() + CACHE_MS});
   return out;
 }
 
-async function refresh() {
+async function refresh(retry = true) {
   $('detail').hidden = true;
   if (ctl) ctl.abort();
   const z = map.getZoom(), c = map.getCenter();
@@ -117,25 +152,35 @@ async function refresh() {
   $('title').textContent = C.label + ' recorded here';
   $('where').textContent = `${fmt(c.lat,'N','S')}, ${fmt(c.lng,'E','W')} · within ${km} km`;
   $('status').textContent = 'Looking up records…';
+  $('list').replaceChildren();
   ctl = new AbortController();
+  const {signal} = ctl;
   try {
-    let res = await lookup(C, c.lat, c.lng, km, ctl.signal), widened = false;
+    let res = await lookup(C, c.lat, c.lng, km, signal), widened = false;
+    if (signal.aborted) return;
     if (!res.items.length && km < 150) {
       km = Math.min(150, km * 4); widened = true;
-      res = await lookup(C, c.lat, c.lng, km, ctl.signal);
+      res = await lookup(C, c.lat, c.lng, km, signal);
     }
+    if (signal.aborted) return;
+    $('where').textContent = `${fmt(c.lat,'N','S')}, ${fmt(c.lng,'E','W')} · within ${km} km`;
     if (!res.items.length) {
       $('status').textContent = '';
       hint(`No verified ${C.label.toLowerCase()} records within ${km} km of this spot yet. That means nobody has logged one here, not that none live here. Try another kind of life, or a spot nearer a trail, town or park.`);
       return;
     }
-    $('where').textContent = `${fmt(c.lat,'N','S')}, ${fmt(c.lng,'E','W')} · within ${km} km`;
     $('status').textContent = (widened ? 'Nothing logged in view, so the search was widened. ' : '') +
       `${res.total.toLocaleString()} species recorded` + (res.total > res.items.length ? `, showing the ${res.items.length} most often seen` : '');
     $('list').replaceChildren(...res.items.map(card));
     $('list').scrollTop = 0;
   } catch (e) {
-    if (e.name === 'AbortError') return;
+    if (signal.aborted) return;
+    if (retry && e.message === 'rate limit') {
+      $('status').textContent = 'iNaturalist is busy. Retrying shortly…';
+      await waitForLookup(nextLookup - Date.now(), signal).catch(() => {});
+      if (!signal.aborted) refresh(false);
+      return;
+    }
     $('status').textContent = '';
     hint('Could not reach the species database just now. Check the connection, then move the map a little to try again.');
   }
