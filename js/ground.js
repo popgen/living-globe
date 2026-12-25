@@ -231,12 +231,15 @@ async function enterGround(lat, lng) {
     for (const [sp, list] of bySp) {
       const F = forms[sp.form], n = list.length, it = sp.it;
       const trunk = new T.InstancedMesh(F.trunk, new T.MeshLambertMaterial({color: barkImage ? 0xc7b8a6 : F.bark, map: btex}), n);
-      const crownMap = F.two ? ptex : F.needles ? ntex : ltex;
+      const photoTex = sp.img && typeof photoCrownTexture === 'function' ? photoCrownTexture(sp.img, sp.color, sp.form) : null;
+      if (photoTex && photoTex.userData.photo) photoKinds++;
+      const crownMap = F.two ? (sp.img && typeof palmFrondFromPhoto === 'function' ? palmFrondFromPhoto(sp.img) : ptex) : F.needles ? ntex : (photoTex || ltex);
       const core = new T.InstancedMesh(F.crown, F.two
-        ? new T.MeshLambertMaterial({color: sp.color.clone().multiplyScalar(1.15), map: crownMap, alphaTest: .28, side: T.DoubleSide, emissive: sp.color.clone().multiplyScalar(.32), emissiveIntensity: .9})
-        : new T.MeshLambertMaterial({color: sp.color.clone().multiplyScalar(F.cards ? .55 : 1.15), map: crownMap, emissive: sp.color.clone().multiplyScalar(.12), emissiveIntensity: .45}), n);
+        ? new T.MeshLambertMaterial({color: sp.img ? 0xffffff : sp.color.clone().multiplyScalar(1.15), map: crownMap, alphaTest: .28, side: T.DoubleSide, emissive: sp.color.clone().multiplyScalar(sp.img ? .08 : .32), emissiveIntensity: sp.img ? .35 : .9})
+        : new T.MeshLambertMaterial({color: photoTex ? 0xffffff : sp.color.clone().multiplyScalar(F.cards ? .55 : 1.15), map: crownMap, emissive: sp.color.clone().multiplyScalar(.12), emissiveIntensity: .45}), n);
       let cards = null;
-      if (F.cards) { const tex = leafCluster(sp.img, sp.color); if (tex.userData.real) photoKinds++; cards = new T.InstancedMesh(F.cards, new T.MeshLambertMaterial({map: tex, alphaTest: .28, side: T.DoubleSide, emissive: 0x1c3414, emissiveIntensity: .55}), n); }
+      const cardGeo = photoTex && photoTex.userData.real && F.photoCards ? F.photoCards : F.cards;
+      if (cardGeo) { const tex = photoTex || leafCluster(sp.img, sp.color); cards = new T.InstancedMesh(cardGeo, new T.MeshLambertMaterial({map: tex, alphaTest: .22, side: T.DoubleSide, emissive: photoTex ? 0x000000 : 0x1c3414, emissiveIntensity: photoTex ? 0 : .55}), n); }
       const m4 = new T.Matrix4(), q = new T.Quaternion(), up = new T.Vector3(0, 1, 0), col = new T.Color();
       list.forEach(([x, z], i) => {
         const h = F.h[0] + Math.random() * (F.h[1] - F.h[0]), w = h * (.85 + Math.random() * .4);
@@ -264,7 +267,7 @@ async function enterGround(lat, lng) {
     const lifeOn = !!(window.WorldLife && WorldLife.enabled());
     $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · Space or Jump to hop' +
       (lifeOn ? ' · F or Pick up for grass or rock · E to look at something nearby · tap a tree, plant or animal' : ' · E to look at a nearby tree · tap a tree') +
-      (known && photoKinds ? ` · ${photoKinds} kinds wear leaves from real photos` : '') +
+      (known && photoKinds ? ` · ${photoKinds} kinds are built from local photos` : '') +
       (composition.vegetation === 'none' ? ` · Ground here is ${composition.label}` : known ? ` · Trees here come from local records: ${names.join(', ')}${flora.trees.length > 4 ? ' and ' + (flora.trees.length - 4) + ' more' : ''}` : ' · No tree records here, so the trees are generic for this climate');
 
     // player
