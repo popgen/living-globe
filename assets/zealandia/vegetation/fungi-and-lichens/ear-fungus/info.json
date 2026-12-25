@@ -1,0 +1,576 @@
+{
+ "slug": "ear-fungus",
+ "species_json_slug": "ear-fungus",
+ "common_name": "Ear fungus",
+ "scientific_name": "Auricularia cornea",
+ "inat_taxon_id": 179230,
+ "inat_url": "https://www.inaturalist.org/taxa/179230",
+ "group": "fungi-and-lichens",
+ "folder": "vegetation/fungi-and-lichens/ear-fungus",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 680,
+ "openly_licensed_observations_within_3km": 174,
+ "photos": [
+  {
+   "file": "ear-fungus-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.26749,
+    "lng": 174.7539348997,
+    "km_from_site": 2.49,
+    "date": "2025-03-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/266850443",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479483057/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "ear-fungus-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Zealandia, Wellington, Wellington, NZ",
+    "lat": -41.2908133333,
+    "lng": 174.753205,
+    "km_from_site": 0.09,
+    "date": "2022-12-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/145137466",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249259960/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "ear-fungus-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.266827,
+    "lng": 174.757196,
+    "km_from_site": 2.59,
+    "date": "2026-05-19",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/363182294",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662929614/original.jpg",
+   "width": 482,
+   "height": 640
+  },
+  {
+   "file": "ear-fungus-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "4018841, Mākara, Wellington 6972, New Zealand",
+    "lat": -41.2990233948,
+    "lng": 174.6903090924,
+    "km_from_site": 5.34,
+    "date": "2023-11-24",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/191895825",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336757464/original.jpeg",
+   "width": 640,
+   "height": 527
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/145137466",
+   "observed_on": "2022-12-27",
+   "place": "Zealandia, Wellington, Wellington, NZ",
+   "km_from_site": 0.09,
+   "near_site": true,
+   "observer": "cara-lisa",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249259979/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145137466",
+   "observed_on": "2022-12-27",
+   "place": "Zealandia, Wellington, Wellington, NZ",
+   "km_from_site": 0.09,
+   "near_site": true,
+   "observer": "cara-lisa",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249259991/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15314069",
+   "observed_on": "2018-08-11",
+   "place": "101 Glenmore St, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/22928751/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/103860150",
+   "observed_on": "2021-12-29",
+   "place": "Zealandia, Karori, Wellington, NZ",
+   "km_from_site": 1.31,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/173934338/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/363182294",
+   "observed_on": "2026-05-19",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "geoffr",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/662929913/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/132489407",
+   "observed_on": "2022-08-27",
+   "place": "Karori Wildlife Sanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225617044/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/132489407",
+   "observed_on": "2022-08-27",
+   "place": "Karori Wildlife Sanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225617077/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/132491720",
+   "observed_on": "2022-08-27",
+   "place": "Karori Wildlife Sanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.85,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225621643/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/250999638",
+   "observed_on": "2024-11-09",
+   "place": "Zealandia Eco-Sanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.73,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449024388/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75685015",
+   "observed_on": "2021-04-30",
+   "place": "Highbury, Wellington, New Zealand",
+   "km_from_site": 0.54,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123850903/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75685015",
+   "observed_on": "2021-04-30",
+   "place": "Highbury, Wellington, New Zealand",
+   "km_from_site": 0.54,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123850925/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75685015",
+   "observed_on": "2021-04-30",
+   "place": "Highbury, Wellington, New Zealand",
+   "km_from_site": 0.54,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123850950/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/28273853",
+   "observed_on": "2019-07-06",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.99,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/44063670/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172471182",
+   "observed_on": "2023-07-12",
+   "place": "Wilton Road at Warwick Street, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299414930/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172471182",
+   "observed_on": "2023-07-12",
+   "place": "Wilton Road at Warwick Street, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299414947/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172471182",
+   "observed_on": "2023-07-12",
+   "place": "Wilton Road at Warwick Street, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299414970/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259614082",
+   "observed_on": "2025-01-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.29,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466069264/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259614082",
+   "observed_on": "2025-01-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.29,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466069285/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259614082",
+   "observed_on": "2025-01-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.29,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466069298/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15476120",
+   "observed_on": "2018-08-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.57,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23219232/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15476120",
+   "observed_on": "2018-08-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.57,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23219237/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15476120",
+   "observed_on": "2018-08-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.57,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23219234/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274511105",
+   "observed_on": "2025-04-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.53,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493484812/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/178617304",
+   "observed_on": "2023-08-16",
+   "place": "Zealandia Ecosanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "leyton5",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leyton Ashley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/310841548/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/178617304",
+   "observed_on": "2023-08-16",
+   "place": "Zealandia Ecosanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "leyton5",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leyton Ashley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/310841570/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/178617304",
+   "observed_on": "2023-08-16",
+   "place": "Zealandia Ecosanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "leyton5",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leyton Ashley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/310841595/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/84651055",
+   "observed_on": "2021-06-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/139152524/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/84651055",
+   "observed_on": "2021-06-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/139152548/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/29303820",
+   "observed_on": "2019-07-22",
+   "place": "Zealandia, Karori, Wellington, NZ",
+   "km_from_site": 2.13,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/45728095/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/29303820",
+   "observed_on": "2019-07-22",
+   "place": "Zealandia, Karori, Wellington, NZ",
+   "km_from_site": 2.13,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/45728086/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269407008",
+   "observed_on": "2025-04-09",
+   "place": "Glenmore Street (near 147), Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.74,
+   "near_site": true,
+   "observer": "anna_l1",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Anna L, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/484397891/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269407008",
+   "observed_on": "2025-04-09",
+   "place": "Glenmore Street (near 147), Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.74,
+   "near_site": true,
+   "observer": "anna_l1",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Anna L, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/484397903/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269407008",
+   "observed_on": "2025-04-09",
+   "place": "Glenmore Street (near 147), Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.74,
+   "near_site": true,
+   "observer": "anna_l1",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Anna L, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/484397919/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172075272",
+   "observed_on": "2023-07-10",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/298737494/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172075272",
+   "observed_on": "2023-07-10",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/298737512/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172075272",
+   "observed_on": "2023-07-10",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/298737537/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/93003230",
+   "observed_on": "2021-08-30",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.8,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/154075235/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335872597",
+   "observed_on": "2026-01-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "maxxrandomnumbers",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610251187/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335872597",
+   "observed_on": "2026-01-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "maxxrandomnumbers",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610251213/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335872597",
+   "observed_on": "2026-01-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "maxxrandomnumbers",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610251233/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "ear-fungus",
+  "common_name": "Ear fungus",
+  "scientific_name": "Auricularia cornea",
+  "inat_taxon_id": 179230,
+  "group": "fungus",
+  "local_names": [],
+  "status_at_site": "680 research-grade iNaturalist records within 3 km; this count is the only evidence used. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the species is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced measurements."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: none offered, because no sourced description was read for this species.",
+  "facts": [
+   {
+    "text": "680 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/179230"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/179230"
+  ],
+  "confidence_notes": "NOT RESEARCHED: the shared hourly limit on web fetches ran out before a source page for this species could be read, so every descriptive field is null rather than written from memory. Only the iNaturalist record count is given."
+ },
+ "research_file": "references/research/plants.json"
+}

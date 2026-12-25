@@ -1,0 +1,618 @@
+{
+ "slug": "new-zealand-longfin-eel",
+ "species_json_slug": "new-zealand-longfin-eel",
+ "common_name": "New Zealand Longfin Eel",
+ "scientific_name": "Anguilla dieffenbachii",
+ "inat_taxon_id": 123760,
+ "inat_url": "https://www.inaturalist.org/taxa/123760",
+ "group": "fish",
+ "folder": "wildlife/fish/new-zealand-longfin-eel",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 21,
+ "openly_licensed_observations_within_3km": 5,
+ "photos": [
+  {
+   "file": "new-zealand-longfin-eel-1.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2024-03-23",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/203876415",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360273893/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "new-zealand-longfin-eel-2.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2018-12-16",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/19071268",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29260170/original.jpg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-longfin-eel-3.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2025-03-22",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/266323803",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478501009/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-longfin-eel-4.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2022-03-14",
+    "coordinates_obscured": true
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/124372444",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210802328/original.jpeg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/203876415",
+   "observed_on": "2024-03-23",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/360273905/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/267679098",
+   "observed_on": "2025-03-30",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/481068087/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69597506",
+   "observed_on": "2021-02-15",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112961359/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69597506",
+   "observed_on": "2021-02-15",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112961365/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69597506",
+   "observed_on": "2021-02-15",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112961371/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/266323803",
+   "observed_on": "2025-03-22",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/478501029/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/247248245",
+   "observed_on": "2024-10-14",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441551320/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/247248245",
+   "observed_on": "2024-10-14",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441551349/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/247248245",
+   "observed_on": "2024-10-14",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441551417/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/72417901",
+   "observed_on": "2021-03-28",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/118066698/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/72417901",
+   "observed_on": "2021-03-28",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/118066699/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/188320472",
+   "observed_on": "2023-10-21",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "fvaux",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329572427/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/188320472",
+   "observed_on": "2023-10-21",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "fvaux",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329572553/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67935008",
+   "observed_on": "2021-01-12",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109888396/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67935008",
+   "observed_on": "2021-01-12",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109888420/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67935008",
+   "observed_on": "2021-01-12",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109888549/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148955318",
+   "observed_on": "2023-02-17",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "dougalm",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Doug Miller, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256601106/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148955318",
+   "observed_on": "2023-02-17",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "dougalm",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Doug Miller, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256603006/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148955318",
+   "observed_on": "2023-02-17",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "dougalm",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Doug Miller, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256603011/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/354914103",
+   "observed_on": "2026-04-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647396409/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142889913",
+   "observed_on": "2022-11-25",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/245042338/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142889913",
+   "observed_on": "2022-11-25",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/245044371/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/320488201",
+   "observed_on": "2025-10-10",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/579461962/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/140034092",
+   "observed_on": "2022-10-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239636158/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/140034092",
+   "observed_on": "2022-10-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239636178/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/263255232",
+   "observed_on": "2025-02-16",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "ian_mcallan",
+   "license": "CC BY 4.0",
+   "attribution": "(c) ian_mcallan, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/472904189/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/263255232",
+   "observed_on": "2025-02-16",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "ian_mcallan",
+   "license": "CC BY 4.0",
+   "attribution": "(c) ian_mcallan, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/472904205/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/263255232",
+   "observed_on": "2025-02-16",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "ian_mcallan",
+   "license": "CC BY 4.0",
+   "attribution": "(c) ian_mcallan, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/472904271/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/398044112",
+   "observed_on": "2026-09-01",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "william-harland",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Harland, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/730134632/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/398044112",
+   "observed_on": "2026-09-01",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "william-harland",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Harland, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/730134636/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/398044112",
+   "observed_on": "2026-09-01",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "william-harland",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Harland, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/730134635/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16620611",
+   "observed_on": "2018-09-15",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "zoology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Zoe Anthony Quested, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/25047516/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16620611",
+   "observed_on": "2018-09-15",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "zoology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Zoe Anthony Quested, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/25047517/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/19509863",
+   "observed_on": "2019-01-05",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023150/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/19509863",
+   "observed_on": "2019-01-05",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023138/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189541903",
+   "observed_on": "2023-10-28",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/331896391/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38212333",
+   "observed_on": "2020-02-01",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60698938/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/346050895",
+   "observed_on": "2026-03-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/630736719/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147314014",
+   "observed_on": "2023-01-21",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/253468028/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336559414",
+   "observed_on": "2026-01-28",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611620138/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-longfin-eel",
+  "common_name": "New Zealand Longfin Eel",
+  "scientific_name": "Anguilla dieffenbachii",
+  "inat_taxon_id": 123760,
+  "group": "fish",
+  "local_names": [
+   {
+    "name": "tuna",
+    "language": "te reo Māori (general name for freshwater eels)",
+    "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/"
+   },
+   {
+    "name": "tuna kuwharuwharu",
+    "language": "te reo Māori (longfin eel)",
+    "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"
+   }
+  ],
+  "status_at_site": "Native and living inside the fence: Zealandia names the longfin eel as one of only three native fish recorded in the sanctuary's lakes and streams (with shortfin eel and banded kōkopu; toitoi were added in 2023). 21 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "The sanctuary's lakes and streams, which are the headwaters of the Kaiwharawhara Stream (Zealandia gives no more exact spot in the page fetched)"
+  ],
+  "habitat_zones": [
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Species in general: rivers, streams, lakes, ponds and wetlands throughout New Zealand, mainly inland and favouring clear water.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 100,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "up to 20 kg",
+   "notes": "Often more than 1 m long and can reach 2 m (DOC). The biggest eels are usually old females. Growth is slow, about 15 to 25 mm a year."
+  },
+  "appearance": "A long, thick, dark eel, usually darker than the shortfin. The fin along the back is longer than the one underneath and starts well forward of it. The skin forms big loose wrinkles when the body bends. Unlike the Australian longfin it has no black blotches.",
+  "behaviour": [
+   "Eels are more active at night (eels in general). (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/)",
+   "A carnivore: small eels eat insect larvae, worms and snails, while those over about 40 cm take mostly small fish and crustaceans; large eels also take kōura and small birds. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel)",
+   "Young eels (elvers) get far inland past steep falls, and adults can cross flat, wet grass to move between waterbodies. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel)",
+   "Adults turn silver before migrating downstream and far out into the Pacific to spawn once and die. (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/)"
+  ],
+  "seasonality": "Present all year. Months of the downstream spawning migration were not found in the sources fetched.",
+  "conservation_status": "New Zealand Threat Classification: At Risk – Declining (DOC). IUCN category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Place underwater at the lake or stream margin, close to the bottom and to cover (overhanging bank, sunken branches, the base of a jetty). Loop: a single large dark eel lying still with its head out of cover, then gliding forward with slow, even S-waves along the whole body, nosing along the bottom and turning back under the bank. By day show one, or a head only; at dusk and night two or three can cruise the shallows. From above it reads as a dark ribbon about a metre long.",
+  "facts": [
+   {
+    "text": "Zealandia's lakes and streams hold only three native fish: banded kōkopu, longfin eel and shortfin eel (as written before the 2023 toitoi release).",
+    "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"
+   },
+   {
+    "text": "Longfin eels are often more than 1 m long, can reach 2 m and 20 kg, and are found only in New Zealand.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/"
+   },
+   {
+    "text": "Average lifespan is 35 to 52 years and some reach 100 or more; some females are estimated to be over 90 years old.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/"
+   },
+   {
+    "text": "Seen side-on, the longfin's dorsal fin extends well forward of the anal fin, whereas in the shortfin the two fins are almost the same length.",
+    "source": "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel"
+   },
+   {
+    "text": "Longfin eels migrate downstream to spawn far out to sea, between Tonga and New Caledonia according to Zealandia's article.",
+    "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"
+   },
+   {
+    "text": "21 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/123760"
+   }
+  ],
+  "sources": [
+   "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/",
+   "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel",
+   "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream",
+   "https://www.rnz.co.nz/news/ourchangingworld/547374/freshwater-friends-at-zealandia",
+   "https://www.inaturalist.org/taxa/123760"
+  ],
+  "confidence_notes": "No fetched page says exactly where in the sanctuary visitors see eels or how visible they are. The night-activity statement is about eels in general. Shortfin eel (Anguilla australis) is also present and looks similar; large dark eels are more likely longfins. No IUCN category found."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

@@ -1,0 +1,629 @@
+{
+ "slug": "rewarewa",
+ "species_json_slug": "rewarewa",
+ "common_name": "Rewarewa",
+ "scientific_name": "Knightia excelsa",
+ "inat_taxon_id": 366632,
+ "inat_url": "https://www.inaturalist.org/taxa/366632",
+ "group": "plants",
+ "folder": "vegetation/plants/rewarewa",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 685,
+ "openly_licensed_observations_within_3km": 186,
+ "photos": [
+  {
+   "file": "rewarewa-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.2916416667,
+    "lng": 174.7337166667,
+    "km_from_site": 1.62,
+    "date": "2016-12-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/4683088",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5685190/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "rewarewa-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.2908394,
+    "lng": 174.7402077,
+    "km_from_site": 1.07,
+    "date": "2020-06-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/48189280",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76447513/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "rewarewa-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Stokes Valley, Lower Hutt, New Zealand",
+    "lat": -41.1689694444,
+    "lng": 174.9939277778,
+    "km_from_site": 24.19,
+    "date": "2023-10-08",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/186668522",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326264128/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "rewarewa-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Kelson, Lower Hutt, New Zealand",
+    "lat": -41.1879010282,
+    "lng": 174.9262740467,
+    "km_from_site": 18.37,
+    "date": "2022-10-15",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/138811232",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237310924/original.jpeg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/237594900",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.64,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422868653/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/89556442",
+   "observed_on": "2021-08-01",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147722794/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245866489",
+   "observed_on": "2024-09-22",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438808272/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65366342",
+   "observed_on": "2020-11-22",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105191094/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4683088",
+   "observed_on": "2016-12-02",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5685194/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4683088",
+   "observed_on": "2016-12-02",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5685197/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2455287",
+   "observed_on": "2015-12-03",
+   "place": "Otari-Wilton's Bush, Wellington, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "jon_sullivan",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jon Sullivan, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2745250/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262248341",
+   "observed_on": "2025-02-19",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.44,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471142884/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262248341",
+   "observed_on": "2025-02-19",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.44,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471142895/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262248341",
+   "observed_on": "2025-02-19",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.44,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471142907/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243034775",
+   "observed_on": "2024-09-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433325018/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/234418746",
+   "observed_on": "2024-08-03",
+   "place": "Burrows Avenue Reserve, Wellington, Wellington, NZ",
+   "km_from_site": 1.78,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/416733766/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37390209",
+   "observed_on": "2020-01-08",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59266234/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37390209",
+   "observed_on": "2020-01-08",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59266289/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37390209",
+   "observed_on": "2020-01-08",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59266315/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1146856",
+   "observed_on": "2014-12-26",
+   "place": "Deliverance track, Wellington, New Zealand",
+   "km_from_site": 2.07,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1444094/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76413775",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124983692/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436416",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.44,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268684632/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436416",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.44,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268684640/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436416",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.44,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268684646/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/141863535",
+   "observed_on": "2022-10-16",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.47,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243126146/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243687407",
+   "observed_on": "2024-09-20",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434554869/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/264861775",
+   "observed_on": "2025-03-11",
+   "place": "Prince of Wales Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.42,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475651026/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/264861775",
+   "observed_on": "2025-03-11",
+   "place": "Prince of Wales Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.42,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475651047/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/264861775",
+   "observed_on": "2025-03-11",
+   "place": "Prince of Wales Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.42,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475651065/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/252219966",
+   "observed_on": "2024-09-29",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "nifta",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Keith, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451462228/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209777442",
+   "observed_on": "2024-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371158516/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172261721",
+   "observed_on": "2023-07-11",
+   "place": "Bolton Street Memorial Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.03,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299018550/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172261721",
+   "observed_on": "2023-07-11",
+   "place": "Bolton Street Memorial Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.03,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299024692/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172261721",
+   "observed_on": "2023-07-11",
+   "place": "Bolton Street Memorial Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.03,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299024720/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212827679",
+   "observed_on": "2024-04-27",
+   "place": "Otari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376106472/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322720627",
+   "observed_on": "2025-10-24",
+   "place": "5 Rochester Street, Wilton, Wellington, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "dianne_and_gordon_purdie",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/583863254/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322720627",
+   "observed_on": "2025-10-24",
+   "place": "5 Rochester Street, Wilton, Wellington, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "dianne_and_gordon_purdie",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/583862478/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323111125",
+   "observed_on": "2025-10-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.98,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584622393/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323111125",
+   "observed_on": "2025-10-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.98,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584622458/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/22011205",
+   "observed_on": "2019-04-05",
+   "place": "Wellington Botanic Garden, Kelburn, Wellington, NZ",
+   "km_from_site": 1.42,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/34119338/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336787669",
+   "observed_on": "2026-01-31",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/612092915/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/74985544",
+   "observed_on": "2021-04-24",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.42,
+   "near_site": true,
+   "observer": "stephen_hartley",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Stephen Hartley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/122885574/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/349877812",
+   "observed_on": "2026-04-03",
+   "place": "Wrights Hill Reserve, Wellington, NZ, NZ-WG-WE, NZ-WG, NZ",
+   "km_from_site": 2.04,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/638302313/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210036511",
+   "observed_on": "2024-04-27",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371581871/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "rewarewa",
+  "common_name": "Rewarewa",
+  "scientific_name": "Knightia excelsa",
+  "inat_taxon_id": 366632,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "rewarewa",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   },
+   {
+    "name": "NZ honeysuckle",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. 685 research-grade iNaturalist records within 3 km. Rewarewa is named among the trees present in the valley before clearance (Wikipedia), a 2025 Geographical article describes rewarewa and tawa about 30 m tall on the western slopes in 1990, and it is on the 1996 checklist of indigenous plants of the sanctuary catchment. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [
+   "western slopes of the valley (as described for 1990 in Geographical, 2025)"
+  ],
+  "habitat_zones": [
+   "canopy"
+  ],
+  "habitat": "Species in general: coastal, lowland and lower montane shrubland and regrowth forest, occasionally mature forest.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 3000,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Tree to 30 m with a trunk to 1 m across. Adult leaves 10 to 15 cm long (to 20 cm) and 2.5 to 4 cm wide; juvenile leaves 15 to 30 cm (to 40 cm) long and only 1 to 1.5 cm wide. Flower spikes to 10 cm long (to 18 cm) and 6 cm wide. Seed pods 3 to 4 cm; seeds 1 cm with a 1.5 cm wing."
+  },
+  "appearance": "A tall tree with an upright, narrow, columnar crown. Adult leaves are dark green, stiff and coarsely toothed; young trees have much longer, narrower, yellow-green leaves. Flowers are packed into dense spikes coloured brown and red: dark crimson inside, with crimson stamen stalks and golden-yellow anthers. Woody, hairy seed pods follow.",
+  "behaviour": [
+   "Upright, columnar crown; grows mostly in shrubland and regrowth forest (NZPCN).",
+   "Flowers are popular with nectar-feeding birds (NZPCN); DOC lists rewarewa as a nectar plant from September to December.",
+   "Pods take a year to ripen, so flowers and old pods are often on the tree together (NZPCN).",
+   "Seeds are winged and spread by wind (NZPCN)."
+  ],
+  "seasonality": "Flowers mainly October to December (from September); pods October to January, maturing a year after flowering (NZPCN). DOC shows nectar September to December.",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Use rewarewa as the tall exclamation marks in the forest skyline: slim spires rising well above the rounded māhoe and tree-fern canopy, especially on the valley sides. The stiff leaves should shimmer and rattle rather than billow, and the narrow crown should sway as one column in strong wind. From about October to December add dark red flower spikes along the upper branches with tūī and other nectar feeders working along them; at other times show clusters of brown woody pods.",
+  "facts": [
+   {
+    "text": "Endemic tree to 30 m with a trunk to 1 m across and an upright, columnar habit; the only species in its genus according to NZPCN.",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   },
+   {
+    "text": "Adult leaves are 10 to 15 cm long (to 20 cm), dark green, rigid and coarsely toothed; juvenile leaves are 15 to 30 cm long and only 1 to 1.5 cm wide.",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   },
+   {
+    "text": "Flower spikes reach 10 cm (to 18 cm) long and 6 cm wide; the flower interior and stamen stalks are crimson and the anthers golden-yellow.",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   },
+   {
+    "text": "Flowers mainly October to December and are popular with nectar-feeding birds.",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   },
+   {
+    "text": "Fruit is a woody, hairy pod 3 to 4 cm long that takes a year to mature; seeds are 1 cm long with a 1.5 cm wing and blow on the wind.",
+    "source": "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/"
+   },
+   {
+    "text": "DOC lists rewarewa (red flower) as a nectar source for birds from September to December.",
+    "source": "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/"
+   },
+   {
+    "text": "Rātā, rewarewa and tawa are named among trees present in the valley before clearance.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "A 2025 Geographical article says rewarewa and tawa about 30 m tall covered the valley's western slopes in 1990.",
+    "source": "https://geographical.co.uk/wildlife/into-the-urban-jungle-how-zealandia-became-wellingtons-wild-heart"
+   },
+   {
+    "text": "685 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/366632"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/knightia-excelsa/",
+   "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://geographical.co.uk/wildlife/into-the-urban-jungle-how-zealandia-became-wellingtons-wild-heart",
+   "https://www.inaturalist.org/taxa/366632"
+  ],
+  "confidence_notes": "Which birds take the nectar is given only generically by NZPCN ('nectar-feeding birds'); tūī, korimako, hihi and kākā visits were not confirmed in a fetched source. The Geographical statement about 30 m rewarewa and tawa on the western slopes is journalism and sits awkwardly with Wikipedia's description of a young, early-succession forest; treat tree height at the site as uncertain."
+ },
+ "research_file": "references/research/plants.json"
+}

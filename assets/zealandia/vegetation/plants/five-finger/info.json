@@ -1,0 +1,621 @@
+{
+ "slug": "five-finger",
+ "species_json_slug": "five-finger",
+ "common_name": "five finger",
+ "scientific_name": "Pseudopanax arboreus",
+ "inat_taxon_id": 126181,
+ "inat_url": "https://www.inaturalist.org/taxa/126181",
+ "group": "plants",
+ "folder": "vegetation/plants/five-finger",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 506,
+ "openly_licensed_observations_within_3km": 156,
+ "photos": [
+  {
+   "file": "five-finger-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "The Terrace (near 230), Wellington Central, Wellington 6011, New Zealand",
+    "lat": -41.2875433333,
+    "lng": 174.77087,
+    "km_from_site": 1.52,
+    "date": "2026-04-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/353347503",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644750860/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "five-finger-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2651095294,
+    "lng": 174.75412872,
+    "km_from_site": 2.75,
+    "date": "2026-04-24",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/352484343",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643346413/original.jpg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "five-finger-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Northland, Wellington 6012, New Zealand",
+    "lat": -41.2774654571,
+    "lng": 174.7631930932,
+    "km_from_site": 1.63,
+    "date": "2025-04-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/274345952",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/493232752/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "five-finger-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Scorching Bay, Wellington",
+    "lat": -41.2960383333,
+    "lng": 174.83426,
+    "km_from_site": 6.83,
+    "date": "2015-01-14",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/1179599",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1489189/original.JPG",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/57707123",
+   "observed_on": "2020-08-27",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/92073575/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/61929882",
+   "observed_on": "2020-10-07",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.36,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99160747/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157838540",
+   "observed_on": "2023-04-30",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272850820/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274345952",
+   "observed_on": "2025-04-27",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.63,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493233001/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76413979",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124987671/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75719614",
+   "observed_on": "2021-04-30",
+   "place": "Otari-Wilton's Bush, Wilton, Wellington, NZ",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123910859/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/321967761",
+   "observed_on": "2025-10-20",
+   "place": "Aro Valley, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/582354614/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/353387958",
+   "observed_on": "2026-04-25",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.51,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/644799733/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37502888",
+   "observed_on": "2020-01-12",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.86,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59462343/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37502888",
+   "observed_on": "2020-01-12",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.86,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59464068/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233595763",
+   "observed_on": "2024-08-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/415156722/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233595763",
+   "observed_on": "2024-08-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/415156750/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/250516551",
+   "observed_on": "2024-11-01",
+   "place": "Polhill Gully Recreation Reserve, Wellington, Wellington, NZ",
+   "km_from_site": 0.96,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/448058272/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/387075386",
+   "observed_on": "2026-08-01",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.34,
+   "near_site": true,
+   "observer": "emily_mcgoldrick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily McGoldrick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/708762556/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/387075386",
+   "observed_on": "2026-08-01",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.34,
+   "near_site": true,
+   "observer": "emily_mcgoldrick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily McGoldrick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/708762605/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/188326179",
+   "observed_on": "2023-10-21",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 1.31,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329584339/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554492",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.13,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418835582/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554492",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.13,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418835589/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/277317323",
+   "observed_on": "2025-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497947771/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/277317323",
+   "observed_on": "2025-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497947773/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323593176",
+   "observed_on": "2025-09-28",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.51,
+   "near_site": true,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585545606/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323593176",
+   "observed_on": "2025-09-28",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.51,
+   "near_site": true,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585545618/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/304194250",
+   "observed_on": "2025-08-02",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.98,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/548316160/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44226207",
+   "observed_on": "2020-04-29",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70119005/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113272771",
+   "observed_on": "2022-04-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.11,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191395251/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/315948184",
+   "observed_on": "2025-09-13",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.87,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/570803900/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/315948184",
+   "observed_on": "2025-09-13",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.87,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/570803898/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233597447",
+   "observed_on": "2024-08-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.63,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/415160120/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63454908",
+   "observed_on": "2020-10-25",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.8,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/101836613/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66596038",
+   "observed_on": "2020-12-15",
+   "place": "Park Street, Thorndon, Wellington, NZ",
+   "km_from_site": 2.99,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107393328/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66596038",
+   "observed_on": "2020-12-15",
+   "place": "Park Street, Thorndon, Wellington, NZ",
+   "km_from_site": 2.99,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107393359/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66596038",
+   "observed_on": "2020-12-15",
+   "place": "Park Street, Thorndon, Wellington, NZ",
+   "km_from_site": 2.99,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107393387/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/240491358",
+   "observed_on": "2024-09-08",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.47,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428469105/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/240491358",
+   "observed_on": "2024-09-08",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.47,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428469127/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/240491358",
+   "observed_on": "2024-09-08",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.47,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428469144/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/300078815",
+   "observed_on": "2025-07-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540127768/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298136330",
+   "observed_on": "2018-07-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.5,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/536989457/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210712639",
+   "observed_on": "2024-04-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.49,
+   "near_site": true,
+   "observer": "corli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Corli du Toit Smith, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/372654347/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10015518",
+   "observed_on": "2018-02-27",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13774383/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15865965",
+   "observed_on": "2018-08-25",
+   "place": "15 Birdwood St, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.36,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23721946/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "five-finger",
+  "common_name": "Five finger",
+  "scientific_name": "Pseudopanax arboreus",
+  "inat_taxon_id": 126181,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "whauwhaupaku",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   },
+   {
+    "name": "fivefinger",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. 506 research-grade iNaturalist records within 3 km. Listed on a partial checklist of indigenous vascular plants of the Karori Wildlife Sanctuary catchment compiled in 1996 by A.P. and H.M. Druce, C. Horne and B. Mitcalfe (ferns revised 1998), so it was already in the valley before the fence was built. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: moist broadleaf forest, common in regrowth, at streamsides and forest margins; often grows as an epiphyte perched on other plants.",
+  "elevation_or_depth_range": "Species in general: 10 to 750 m above sea level (NZPCN).",
+  "size": {
+   "length_cm": null,
+   "height_cm": 800,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Small bushy tree to 8 m. Leaves hand-shaped with 5 to 7 leaflets (usually 5), each 10 to 20 cm long and 4 to 7 cm wide, on a main stalk 15 to 20 cm long. Flowers about 5 mm across in sprays with rays to 10 cm. Fruit 5 to 8 mm."
+  },
+  "appearance": "A small, bushy, much-branched tree whose leaves look like an open hand: five (sometimes up to seven) leaflets radiating from the end of a long stalk. In winter the branch tips carry large branched heads of small sweet-scented flowers, followed by clusters of very dark purple, slightly flattened berries.",
+  "behaviour": [
+   "Often grows as an epiphyte on other trees as well as on the ground (NZPCN).",
+   "Branches are brittle (NZPCN).",
+   "Flowers are sweet-scented and open in winter, June to August (NZPCN).",
+   "DOC lists five-finger as a bird-food plant with black fruit from February to May.",
+   "Where possums are present they chew through the leaflet stalks and litter the ground with leaflets (NZPCN)."
+  ],
+  "seasonality": "Flowers June to August; fruit August to February (NZPCN). DOC shows fruit February to May.",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A 3 to 6 m round-headed tree for forest margins and regrowth, and also as a young plant perched in the crown of a tree fern. The hand-shaped leaves on long stalks bob and rotate individually in wind, a distinctive 'waving hands' motion. In June to August add domed flower heads at the branch tips with insects and nectar-feeding birds; from late winter add heavy heads of purple-black berries with tūī, silvereyes and kererū feeding (bird pairing inferred, not from a fetched observation).",
+  "facts": [
+   {
+    "text": "Endemic small bushy tree to 8 m, widespread in both main islands from 10 to 750 m, common in secondary forest, streamsides and margins and often epiphytic.",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   },
+   {
+    "text": "Leaves are palmate with 5 to 7 leaflets (usually 5), each 10 to 20 cm long and 4 to 7 cm wide, on a stalk 15 to 20 cm long.",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   },
+   {
+    "text": "Flowers are about 5 mm across and sweet-scented, in large terminal sprays with 8 to 20 rays up to 10 cm long; flowering June to August.",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   },
+   {
+    "text": "Fruit is fleshy, 5 to 8 mm across and very dark purple; fruiting August to February.",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   },
+   {
+    "text": "Possums eat the leaflet stalks, which can leave the forest floor littered with leaflets.",
+    "source": "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/"
+   },
+   {
+    "text": "DOC lists five-finger (black fruit) as a bird-food plant fruiting February to May.",
+    "source": "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/"
+   },
+   {
+    "text": "506 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/126181"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/pseudopanax-arboreus/",
+   "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/",
+   "https://www.inaturalist.org/taxa/126181"
+  ],
+  "confidence_notes": "Flower colour is given by NZPCN only as 'red/pink or white'. Fruiting months differ between NZPCN and DOC. Specific bird and insect visitors were not found in a fetched source."
+ },
+ "research_file": "references/research/plants.json"
+}

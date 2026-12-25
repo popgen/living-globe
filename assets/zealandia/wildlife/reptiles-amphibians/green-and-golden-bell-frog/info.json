@@ -1,0 +1,603 @@
+{
+ "slug": "green-and-golden-bell-frog",
+ "species_json_slug": "green-and-golden-bell-frog",
+ "common_name": "Green-and-Golden Bell Frog",
+ "scientific_name": "Ranoidea aurea",
+ "inat_taxon_id": 517069,
+ "inat_url": "https://www.inaturalist.org/taxa/517069",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/green-and-golden-bell-frog",
+ "origin": {
+  "status": "introduced",
+  "introduced": true,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": true,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 9,
+ "openly_licensed_observations_within_3km": 6,
+ "photos": [
+  {
+   "file": "green-and-golden-bell-frog-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+    "lat": -41.2671009,
+    "lng": 174.757129,
+    "km_from_site": 2.56,
+    "date": "2019-11-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/36177594",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57156094/original.jpeg",
+   "width": 640,
+   "height": 575
+  },
+  {
+   "file": "green-and-golden-bell-frog-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "16 Morrington Terrace, Witherlea, Blenheim 7201, New Zealand",
+    "lat": -41.5424324,
+    "lng": 173.9571923,
+    "km_from_site": 72.18,
+    "date": "2017-04-07",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) anna-mac, some rights reserved (CC BY)",
+   "source_url": "http://naturewatch.org.nz/observations/5621404",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6950143/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "green-and-golden-bell-frog-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Peka Peka Road boat ramp carpark, Peka Peka, New Zealand",
+    "lat": -40.8320070776,
+    "lng": 175.0553457755,
+    "km_from_site": 56.6,
+    "date": "2022-08-09",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Doug Miller, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/130352995",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221672149/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "green-and-golden-bell-frog-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Oropi 3173, New Zealand",
+    "lat": -37.7782905577,
+    "lng": 176.1390143894,
+    "km_from_site": 405.23,
+    "date": "2026-01-31",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andrew Poad, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/340118772",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618878733/original.jpg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/35971906",
+   "observed_on": "2019-11-23",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56796678/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/61927424",
+   "observed_on": "2020-10-06",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.53,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99154479/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35971905",
+   "observed_on": "2019-11-23",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56796665/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35971901",
+   "observed_on": "2019-11-23",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56796624/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35971893",
+   "observed_on": "2019-11-23",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56796564/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/409741118",
+   "observed_on": "2026-10-20",
+   "place": "E. Gippsland - Orbost, AU-VI, AU",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "brycewattsparker",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Bryce Watts-Parker, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/753443936/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352192614",
+   "observed_on": "2026-04-23",
+   "place": "Waikato, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "marsupialsoup",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Mark Stluka, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642808100/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352192614",
+   "observed_on": "2026-04-23",
+   "place": "Waikato, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "marsupialsoup",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Mark Stluka, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642808102/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352192614",
+   "observed_on": "2026-04-23",
+   "place": "Waikato, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "marsupialsoup",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Mark Stluka, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642808107/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259384913",
+   "observed_on": "2025-01-07",
+   "place": "Vanuatu",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "dominik_ramik",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Dominik Maximilián Ramík, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465603060/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/3119902",
+   "observed_on": "2016-05-07",
+   "place": "Waitomo District, Hauturu Road, Hollow Hill Cave by Mortuary Slab",
+   "km_from_site": 338.0,
+   "near_site": false,
+   "observer": "pjd1",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3607910/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/3119902",
+   "observed_on": "2016-05-07",
+   "place": "Waitomo District, Hauturu Road, Hollow Hill Cave by Mortuary Slab",
+   "km_from_site": 338.0,
+   "near_site": false,
+   "observer": "pjd1",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3607911/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66729426",
+   "observed_on": "2020-12-04",
+   "place": "Rotorua District, Bay of Plenty, New Zealand",
+   "km_from_site": 361.03,
+   "near_site": false,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107569388/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66729426",
+   "observed_on": "2020-12-04",
+   "place": "Rotorua District, Bay of Plenty, New Zealand",
+   "km_from_site": 361.03,
+   "near_site": false,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107569399/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/358051",
+   "observed_on": "2013-04-22",
+   "place": "31–61 Ruahine Road",
+   "km_from_site": 384.44,
+   "near_site": false,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1211120/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/358051",
+   "observed_on": "2013-04-22",
+   "place": "31–61 Ruahine Road",
+   "km_from_site": 384.44,
+   "near_site": false,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1211117/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/358051",
+   "observed_on": "2013-04-22",
+   "place": "31–61 Ruahine Road",
+   "km_from_site": 384.44,
+   "near_site": false,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1211119/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147500501",
+   "observed_on": "2023-01-28",
+   "place": "Hamilton Lake, Hamilton, New Zealand",
+   "km_from_site": 388.03,
+   "near_site": false,
+   "observer": "zngow",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/253821163/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147500501",
+   "observed_on": "2023-01-28",
+   "place": "Hamilton Lake, Hamilton, New Zealand",
+   "km_from_site": 388.03,
+   "near_site": false,
+   "observer": "zngow",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/253821174/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/376162023",
+   "observed_on": "2017-04-22",
+   "place": "Hamilton, New Zealand",
+   "km_from_site": 390.06,
+   "near_site": false,
+   "observer": "smallbiology",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Lauren H, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/687747529/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/376162023",
+   "observed_on": "2017-04-22",
+   "place": "Hamilton, New Zealand",
+   "km_from_site": 390.06,
+   "near_site": false,
+   "observer": "smallbiology",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Lauren H, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/687747510/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/345433637",
+   "observed_on": "2026-03-27",
+   "place": "Turakina Rise, Hamilton (outside Woolworths), Rototuna North, Hamilton 3210, New Zealand",
+   "km_from_site": 396.74,
+   "near_site": false,
+   "observer": "marshall_nz",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/629530405/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/345433637",
+   "observed_on": "2026-03-27",
+   "place": "Turakina Rise, Hamilton (outside Woolworths), Rototuna North, Hamilton 3210, New Zealand",
+   "km_from_site": 396.74,
+   "near_site": false,
+   "observer": "marshall_nz",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/629530418/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/345433637",
+   "observed_on": "2026-03-27",
+   "place": "Turakina Rise, Hamilton (outside Woolworths), Rototuna North, Hamilton 3210, New Zealand",
+   "km_from_site": 396.74,
+   "near_site": false,
+   "observer": "marshall_nz",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/629530489/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/328105146",
+   "observed_on": "2025-11-25",
+   "place": "North Island, Gisborne, Gisborne, NZ",
+   "km_from_site": 399.56,
+   "near_site": false,
+   "observer": "liamclaytonmedia",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/594482576/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254979979",
+   "observed_on": "2024-12-13",
+   "place": "Oropi 3173, New Zealand",
+   "km_from_site": 405.22,
+   "near_site": false,
+   "observer": "andrew_poad",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andrew Poad, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456842623/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/340118772",
+   "observed_on": "2026-01-31",
+   "place": "Oropi 3173, New Zealand",
+   "km_from_site": 405.23,
+   "near_site": false,
+   "observer": "andrew_poad",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andrew Poad, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618878723/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/330933569",
+   "observed_on": "2025-12-15",
+   "place": "Oropi 3173, New Zealand",
+   "km_from_site": 405.23,
+   "near_site": false,
+   "observer": "andrew_poad",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andrew Poad, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600218006/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/330933569",
+   "observed_on": "2025-12-15",
+   "place": "Oropi 3173, New Zealand",
+   "km_from_site": 405.23,
+   "near_site": false,
+   "observer": "andrew_poad",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andrew Poad, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600218011/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/343604161",
+   "observed_on": "2026-03-18",
+   "place": "Emerald Shores Drive - Opposite Nautilus Drive, Papamoa Beach, Tauranga 3118, New Zealand",
+   "km_from_site": 416.69,
+   "near_site": false,
+   "observer": "bipbarratt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Barbara Barratt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/625947202/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/96193449",
+   "observed_on": "2021-09-26",
+   "place": "Aongatete, New Zealand",
+   "km_from_site": 417.85,
+   "near_site": false,
+   "observer": "jacqui-nz",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jacqui Geux, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159777149/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/96193449",
+   "observed_on": "2021-09-26",
+   "place": "Aongatete, New Zealand",
+   "km_from_site": 417.85,
+   "near_site": false,
+   "observer": "jacqui-nz",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jacqui Geux, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159777177/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/96193449",
+   "observed_on": "2021-09-26",
+   "place": "Aongatete, New Zealand",
+   "km_from_site": 417.85,
+   "near_site": false,
+   "observer": "jacqui-nz",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jacqui Geux, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159777199/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147686113",
+   "observed_on": "2023-01-30",
+   "place": "Katikati, New Zealand",
+   "km_from_site": 424.25,
+   "near_site": false,
+   "observer": "robert_briggs",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Briggs, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/254174108/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147686113",
+   "observed_on": "2023-01-30",
+   "place": "Katikati, New Zealand",
+   "km_from_site": 424.25,
+   "near_site": false,
+   "observer": "robert_briggs",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Briggs, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/254174113/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147686113",
+   "observed_on": "2023-01-30",
+   "place": "Katikati, New Zealand",
+   "km_from_site": 424.25,
+   "near_site": false,
+   "observer": "robert_briggs",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Briggs, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/254174114/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/320552609",
+   "observed_on": "2025-10-13",
+   "place": "Huntly, Waikato, NZ",
+   "km_from_site": 425.99,
+   "near_site": false,
+   "observer": "grahamsurrey",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Graham Surrey, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/579587165/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/293080524",
+   "observed_on": "2025-06-27",
+   "place": "Kohanga Rd, Onewhero, Waikato, NZ",
+   "km_from_site": 438.63,
+   "near_site": false,
+   "observer": "cara-lisa",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527483085/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/153661740",
+   "observed_on": "2023-04-06",
+   "place": "Waihi Beach 3611, New Zealand",
+   "km_from_site": 439.85,
+   "near_site": false,
+   "observer": "haydenj",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Hayden Jones, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/265428140/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/333826076",
+   "observed_on": "2026-01-06",
+   "place": "Robert Findlay Wildlife Reserve, Pūkorokoro / Miranda, New Zealand",
+   "km_from_site": 456.85,
+   "near_site": false,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/606090912/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "green-and-golden-bell-frog",
+  "common_name": "Green-and-Golden Bell Frog",
+  "scientific_name": "Ranoidea aurea",
+  "inat_taxon_id": 517069,
+  "group": "amphibian",
+  "local_names": [
+   {
+    "name": "golden bell frog",
+    "language": "English (alternative name)",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"
+   }
+  ],
+  "status_at_site": "Introduced (an Australian frog brought to New Zealand in the 1860s), not a native. The only evidence for this site is the iNaturalist count: 9 research-grade records within 3 km, a radius that includes the surrounding suburb. Nationally its main range is the northern North Island, with only isolated populations in the Wellington region. None of the Zealandia pages fetched mentions this frog, so whether it lives inside the predator fence is not established.",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "open-water",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Species in New Zealand generally: semi-aquatic, mainly around ponds and streams, also swamps, ditches, farmland and urban areas with water nearby.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 9,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "up to 50 g",
+   "notes": "Snout-vent length: females 90 mm or more, males up to 60 mm. Newly metamorphosed froglets are 22 to 28 mm; tadpoles grow to 100 mm."
+  },
+  "appearance": "A large, smooth-skinned green frog with gold or bronze patches and a cream stripe from the eye to the groin. The underside is creamy white, with bright blue on the back of the thighs and groin. It has enlarged toe pads and webbing on the back feet only. Breeding males have a grey to yellowish-brown throat and rusty-orange legs.",
+  "behaviour": [
+   "Semi-aquatic and mostly nocturnal, but often active and basking beside water during the day. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+   "Climbs well and can be found up to 2 m above the ground. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+   "Goes into torpor in winter, becoming active only in warm weather or after rain. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+   "Males gather at water and call with a deep, guttural croak of three or four syllables. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+   "Adults eat invertebrates and also other frogs and lizards. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)"
+  ],
+  "seasonality": "Species in New Zealand generally: breeds October to March; winter torpor.",
+  "conservation_status": "IUCN Vulnerable (as listed on the NZ Herpetological Society page; year not given). New Zealand: Introduced and Naturalised. Endangered in its native Australian range.",
+  "animation_notes": "INTERPRETATION: The least certain of the frogs for this site; leave it out unless the coordinator confirms it. If used, treat it exactly like the southern bell frog but with smooth, glossy skin: one frog basking on a reed stem or at the pond edge in sun, then a long leap into the water.",
+  "facts": [
+   {
+    "text": "Females reach 90 mm or more snout to vent and males up to 60 mm; weight reaches 50 g.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"
+   },
+   {
+    "text": "It was introduced by the Auckland Acclimatisation Society in the 1860s; it now ranges from about Whanganui and Gisborne northwards, with isolated populations in the Wellington region and Southland.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"
+   },
+   {
+    "text": "It has smooth skin, whereas the similar southern bell frog has warty skin.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"
+   },
+   {
+    "text": "9 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/517069"
+   }
+  ],
+  "sources": [
+   "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea",
+   "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis",
+   "https://www.inaturalist.org/taxa/517069"
+  ],
+  "confidence_notes": "No site-specific source. Wellington is outside this frog's main New Zealand range (isolated populations only), and it is easily confused with the southern bell frog, so the nine local records deserve caution. Also known as Litoria aurea. IUCN year not found."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

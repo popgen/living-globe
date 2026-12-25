@@ -1,0 +1,649 @@
+{
+ "slug": "tuatara",
+ "species_json_slug": "tuatara",
+ "common_name": "Tuatara",
+ "scientific_name": "Sphenodon punctatus",
+ "inat_taxon_id": 200834,
+ "inat_url": "https://www.inaturalist.org/taxa/200834",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/tuatara",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 126,
+ "openly_licensed_observations_within_3km": 25,
+ "photos": [
+  {
+   "file": "tuatara-1.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2024-12-12",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Flavien Saboureau, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/267955789",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481595508/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "tuatara-2.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2026-02-07",
+    "coordinates_obscured": true
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/337640599",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613837568/original.jpg",
+   "width": 360,
+   "height": 640
+  },
+  {
+   "file": "tuatara-3.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2020-12-15",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/66602640",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107405384/original.jpeg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "tuatara-4.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2017-01-17",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ed Wilson, some rights reserved (CC BY)",
+   "source_url": "http://naturewatch.org.nz/observations/4969540",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6064105/original.jpeg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/72664623",
+   "observed_on": "2021-03-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/118513237/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248411356",
+   "observed_on": "2024-10-21",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443851296/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256917983",
+   "observed_on": "2024-12-18",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "jasonleduc",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460751141/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256917983",
+   "observed_on": "2024-12-18",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "jasonleduc",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460751133/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256917983",
+   "observed_on": "2024-12-18",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "jasonleduc",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460751114/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/317716469",
+   "observed_on": "2025-09-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/574141122/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/317716469",
+   "observed_on": "2025-09-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/574141206/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/214356420",
+   "observed_on": "2018-11-11",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/378883696/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416069723",
+   "observed_on": "2024-12-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "patricklam2",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Lam, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/766201876/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/32040355",
+   "observed_on": "2019-09-03",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/50213686/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/32040355",
+   "observed_on": "2019-09-03",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/50213739/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/98645765",
+   "observed_on": "2021-10-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/164282609/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/98645765",
+   "observed_on": "2021-10-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/164282544/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39996104",
+   "observed_on": "2020-03-14",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63458586/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/354899745",
+   "observed_on": "2026-04-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "loralee",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Loralee Hyde, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647372435/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265324226",
+   "observed_on": "2025-03-14",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476559626/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198370320",
+   "observed_on": "2024-02-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349621410/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198370320",
+   "observed_on": "2024-02-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349621393/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198370320",
+   "observed_on": "2024-02-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349621395/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70240012",
+   "observed_on": "2021-02-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114144019/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70240012",
+   "observed_on": "2021-02-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114144023/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15946724",
+   "observed_on": "2018-02-24",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23852297/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/61997663",
+   "observed_on": "2020-10-08",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99274942/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/364126355",
+   "observed_on": "2026-05-21",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tarkiwi",
+   "license": "CC BY 4.0",
+   "attribution": "(c) tarkiwi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/664711253/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202120514",
+   "observed_on": "2022-11-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tomfeild",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356909262/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202120514",
+   "observed_on": "2022-11-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tomfeild",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356909299/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65571461",
+   "observed_on": "2020-11-25",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105561784/original.jpeg"
+  },
+  {
+   "obs": "http://www.inaturalist.org/observations/4478071",
+   "observed_on": "2016-11-02",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "kblankley",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5405386/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262675974",
+   "observed_on": "2024-11-09",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471740823/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38097849",
+   "observed_on": "2020-01-28",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60500934/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/71977734",
+   "observed_on": "2021-03-24",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/117272015/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303673232",
+   "observed_on": "2017-09-23",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547363737/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/28279144",
+   "observed_on": "2019-03-11",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/44072682/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331781373",
+   "observed_on": "2025-12-22",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "celllo",
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601959867/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149027306",
+   "observed_on": "2023-02-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "xpda",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256737479/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149027306",
+   "observed_on": "2023-02-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "xpda",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256737485/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251811367",
+   "observed_on": "2024-11-15",
+   "place": "Nelson, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "chel123",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450639239/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251811367",
+   "observed_on": "2024-11-15",
+   "place": "Nelson, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "chel123",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450639255/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18977000",
+   "observed_on": "2018-12-12",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29095028/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18977000",
+   "observed_on": "2018-12-12",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29095043/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "tuatara",
+  "common_name": "Tuatara",
+  "scientific_name": "Sphenodon punctatus",
+  "inat_taxon_id": 200834,
+  "group": "reptile",
+  "local_names": [
+   {
+    "name": "tuatara",
+    "language": "te reo Māori (the name means 'spiny back' or 'peaks on the back')",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"
+   }
+  ],
+  "status_at_site": "Reintroduced; a breeding wild population lives inside the predator fence only. 70 tuatara from Takapourewa (Stephens Island), gifted by Ngāti Koata, were released in 2005 (60 into a fenced, mouse-free 'research area' and 10 outside it with radio transmitters) and 130 more from the same island in 2007. Breeding was first recorded in 2009, the wild population is now described as 'in the hundreds', and tuatara are seen and breed both inside and outside the research area. 126 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "The fenced, mouse-free 'research area': by day tuatara are often found basking in sunny patches of the bank behind the mouse-proof fence; magnetic tuatara stickers on that fence mark recent volunteer sightings",
+   "Throughout the valley, including some grassed areas; in spring and summer often in the middle of tracks",
+   "On the ground near burrow entrances across the sanctuary"
+  ],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "boardwalk-and-trail-edge",
+   "grass-and-low-plants"
+  ],
+  "habitat": "At Zealandia: the forest floor, earth banks, track edges and some grassed areas throughout the valley, usually close to a burrow. Species in general: coastal forest and clearings on offshore islands, living in burrows that it digs itself or takes over from seabirds.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 50,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "males up to 1.5 kg (Zealandia and DOC); the NZ Herpetological Society gives males up to 1 kg and females up to 0.5 kg",
+   "notes": "50 cm is the total length of an adult male (Zealandia: 'reach 50 cm'; DOC: 'about 0.5 metres'). Snout-vent length is 200 to 280 mm with the tail equal to or slightly longer than the body (NZ Herpetological Society). Males are larger than females. Hatchlings are about 10 cm long. Tuatara keep growing until about 35 years old."
+  },
+  "appearance": "A stocky, lizard-like reptile and New Zealand's largest. Olive-green to slate grey, ochre or burnt orange, often with fine speckles, streaks or blotches; the soft skin is shed at least once a year and the colour can change over a lifetime. A crest of soft spines runs along the back of the head, the back and the tail: larger in males, smaller and neater in females. Adults have a ridge from each eye to the snout and no external ear hole. Founder animals at Zealandia can be identified by beads at the back of the neck. Hatchlings are about 10 cm long.",
+  "behaviour": [
+   "At Zealandia it is most active at night, when it hunts, but is often seen basking during the day when it is warm. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/)",
+   "Adults are nocturnal but will sun-bask; young tuatara are active by day, which is linked to adults eating young (species in general). (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+   "An ambush hunter: it keeps still and relies on camouflage, which makes it hard to spot. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/)",
+   "Lives in a burrow and is usually seen on the ground near it, often basking near the burrow entrance. (https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm)",
+   "In spring and summer it is often seen in the middle of tracks, and scrambles into the undergrowth when disturbed. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/)",
+   "Solitary, though several may share a burrow system; both sexes fiercely defend their own tunnel section and territory, and males croak during confrontations. (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+   "Basks in sunny places and stays in its burrow when temperatures are low; it can be active in cool weather and does not thrive in constant temperatures above 25 °C. (https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/)",
+   "Can be active at temperatures as low as 5 °C and commonly hibernates in winter (species in general). (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+   "Eats mainly invertebrates: wētā, beetles, worms, millipedes and spiders; also lizards, and sometimes its own young. (https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/)",
+   "In the midsummer mating season males raise the crest, deepen in colour and display to females. (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+   "When researchers probed burrows with a wire, tuatara took it for a predator and bolted straight out of the burrow. (https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well)"
+  ],
+  "seasonality": "Present all year. Zealandia says tuatara are often seen on tracks in spring and summer and bask by day when it is warm. Species in general: mating in midsummer; commonly hibernates in winter and stays in the burrow when it is cold.",
+  "conservation_status": "New Zealand Threat Classification: 'At Risk – Relict' on DOC's species page; Zealandia and the NZ Herpetological Society give 'At Risk – Uncommon'. IUCN category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Place single adults on the ground at a burrow mouth in a sunny earth bank, or at the edge or middle of a track; never in trees or water. Daytime loop: almost motionless basking, belly flat on the ground and head slightly raised, with only slow breathing, an occasional blink and a slow head turn; every few minutes a slow, deliberate walk of a body length or two to follow the sun. If the viewer comes very close, a sudden fast scramble into undergrowth or down the burrow. Show one animal per burrow, with any second animal several metres away, since both sexes defend their own patch. At night it sits at the burrow entrance and makes a short lunge at a passing wētā or beetle. Warm, sunny spring and summer days are the best match for a visible tuatara; on a cold winter day show an empty burrow mouth instead. Small juveniles (10 to 20 cm) can be shown active by day, well away from adults. Scale check: an adult male is about half a metre long including the tail.",
+  "facts": [
+   {
+    "text": "70 tuatara from Takapourewa (Stephens Island) were released at Zealandia in 2005 and another 130 in 2007.",
+    "source": "https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well"
+   },
+   {
+    "text": "The 2005 animals were split: 60 went into a fenced, mouse-free research area and 10, wearing transmitters, were released outside it. This was the first translocation of tuatara back to the New Zealand mainland.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"
+   },
+   {
+    "text": "The tuatara were gifted by Ngāti Koata; successful breeding was first recorded in 2009 and the wild population is now 'in the hundreds'.",
+    "source": "https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm"
+   },
+   {
+    "text": "A three-day survey in December 2015 found 69 tuatara, 21 of them born in the sanctuary, plus females carrying eggs.",
+    "source": "https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well"
+   },
+   {
+    "text": "Adult males reach about 50 cm and up to 1.5 kg; hatchlings are about 10 cm long.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"
+   },
+   {
+    "text": "Snout-vent length is 200 to 280 mm; females weigh up to 0.5 kg and males up to 1 kg (a lower male figure than Zealandia's and DOC's).",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus"
+   },
+   {
+    "text": "Average lifespan is about 60 years and they can live to 100; they keep growing until about 35.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/"
+   },
+   {
+    "text": "Females lay a clutch only every four years and young take about 13 years to mature; warmer incubation produces more males.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"
+   },
+   {
+    "text": "Founder tuatara can be identified by beads at the back of the neck, and every translocated animal carries a PIT tag.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"
+   },
+   {
+    "text": "Tuatara are the only living members of the order Rhynchocephalia and are not lizards; the light-sensitive 'third eye' on top of the head is not used for seeing.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"
+   },
+   {
+    "text": "Zealandia was the first mainland site to establish a successful wild tuatara population, and visitors can readily meet them on walks.",
+    "source": "https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm"
+   },
+   {
+    "text": "126 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/200834"
+   }
+  ],
+  "sources": [
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/",
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/",
+   "https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus",
+   "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/",
+   "https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well",
+   "https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm",
+   "https://www.inaturalist.org/taxa/200834"
+  ],
+  "confidence_notes": "Male weight conflicts between sources: 1.5 kg (Zealandia, DOC) versus 1 kg (NZ Herpetological Society). New Zealand threat category conflicts: DOC's page says At Risk – Relict, the other two say At Risk – Uncommon. No IUCN category was found in fetched pages. No current population count for Zealandia was found beyond 'in the hundreds'. Zealandia's page does not name the tracks where tuatara are seen; the 'research area' is the only named spot. The Scoop item is a Zealandia and Wellington Zoo press release."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

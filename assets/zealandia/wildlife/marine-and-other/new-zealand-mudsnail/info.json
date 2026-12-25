@@ -1,0 +1,612 @@
+{
+ "slug": "new-zealand-mudsnail",
+ "species_json_slug": "new-zealand-mudsnail",
+ "common_name": "New Zealand Mudsnail",
+ "scientific_name": "Potamopyrgus antipodarum",
+ "inat_taxon_id": 129201,
+ "inat_url": "https://www.inaturalist.org/taxa/129201",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/new-zealand-mudsnail",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 118,
+ "openly_licensed_observations_within_3km": 96,
+ "photos": [
+  {
+   "file": "new-zealand-mudsnail-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2943807426,
+    "lng": 174.7316979244,
+    "km_from_site": 1.85,
+    "date": "2025-04-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/269765465",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485081736/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "new-zealand-mudsnail-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+    "lat": -41.2730667,
+    "lng": 174.7705537,
+    "km_from_site": 2.38,
+    "date": "2024-04-28",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/210612485",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/372495159/original.jpeg",
+   "width": 640,
+   "height": 637
+  },
+  {
+   "file": "new-zealand-mudsnail-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.267128808,
+    "lng": 174.7506605683,
+    "km_from_site": 2.54,
+    "date": "2023-07-12",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/172663289",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299751731/original.jpeg",
+   "width": 640,
+   "height": 428
+  },
+  {
+   "file": "new-zealand-mudsnail-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Croydon Street, Karori, Wellington 6012, New Zealand",
+    "lat": -41.271415525,
+    "lng": 174.7424609587,
+    "km_from_site": 2.24,
+    "date": "2022-10-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/140338324",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240216779/original.jpeg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/269765465",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.85,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485081752/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37150157",
+   "observed_on": "2020-01-01",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58846290/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44950228",
+   "observed_on": "2020-05-04",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71261422/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37054479",
+   "observed_on": "2019-12-29",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58677459/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554547",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837523/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/140338324",
+   "observed_on": "2022-10-29",
+   "place": "Croydon Street, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.24,
+   "near_site": true,
+   "observer": "peter_kelly",
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/240216825/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75773218",
+   "observed_on": "2021-04-30",
+   "place": "Ōtari-Wilton's Bush",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123999124/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/45334883",
+   "observed_on": "2020-05-09",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71883328/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44686322",
+   "observed_on": "2020-05-03",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.89,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70845938/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548821",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.75,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229358941/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548821",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.75,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229358949/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548821",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.75,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229358957/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110958182",
+   "observed_on": "2022-04-10",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187252773/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110958182",
+   "observed_on": "2022-04-10",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187252766/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37326173",
+   "observed_on": "2020-01-06",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.89,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59152189/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37419597",
+   "observed_on": "2020-01-09",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.86,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59317289/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10693925",
+   "observed_on": "2018-04-08",
+   "place": "Wellington Writers Walk, Te Aro, Wellington, NZ",
+   "km_from_site": 2.41,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14934336/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10693925",
+   "observed_on": "2018-04-08",
+   "place": "Wellington Writers Walk, Te Aro, Wellington, NZ",
+   "km_from_site": 2.41,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14934328/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10693925",
+   "observed_on": "2018-04-08",
+   "place": "Wellington Writers Walk, Te Aro, Wellington, NZ",
+   "km_from_site": 2.41,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14934330/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39634974",
+   "observed_on": "2020-03-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "peter_kelly",
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62900589/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39634974",
+   "observed_on": "2020-03-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "peter_kelly",
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62900594/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39634974",
+   "observed_on": "2020-03-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "peter_kelly",
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62900600/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/56493771",
+   "observed_on": "2020-08-15",
+   "place": "150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/90034265/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142894196",
+   "observed_on": "2022-11-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/245045499/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76028732",
+   "observed_on": "2021-05-01",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124395305/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/270120194",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.61,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485750226/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10693955",
+   "observed_on": "2018-04-08",
+   "place": "Te Aro, Te Aro, Wellington, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14934384/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57707152",
+   "observed_on": "2020-08-27",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/92073729/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548835",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229360302/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37939316",
+   "observed_on": "2020-01-25",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60221828/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/83620207",
+   "observed_on": "2021-06-19",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137353511/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/83620207",
+   "observed_on": "2021-06-19",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137353513/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/83620207",
+   "observed_on": "2021-06-19",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137353553/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203557911",
+   "observed_on": "2023-12-01",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.18,
+   "near_site": true,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359669322/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352484412",
+   "observed_on": "2026-04-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643346677/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/83620210",
+   "observed_on": "2021-06-19",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137354821/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/83620210",
+   "observed_on": "2021-06-19",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137354829/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/83620210",
+   "observed_on": "2021-06-19",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137353796/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113358037",
+   "observed_on": "2022-04-29",
+   "place": "Wrights Hill Reserve, Wellington, NZ, NZ-WG-WE, NZ-WG, NZ",
+   "km_from_site": 1.69,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191535999/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44686314",
+   "observed_on": "2020-05-03",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.89,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70845905/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-mudsnail",
+  "common_name": "New Zealand Mudsnail",
+  "scientific_name": "Potamopyrgus antipodarum",
+  "inat_taxon_id": 129201,
+  "group": "other invertebrate (freshwater snail, Mollusca)",
+  "local_names": [],
+  "status_at_site": "Native to New Zealand and found throughout the country in fresh water (it is an invasive pest overseas, not here). Evidence for this site is the iNaturalist count only: 118 research-grade records within 3 km; the count does not show whether they are from streams and ponds inside the sanctuary or from waterways and brackish shore outside it.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Fresh water: streams and lakes, favouring lake shallows and slow streams with silt and organic matter; copes with fast flow by burrowing into sediment and tolerates brackish water (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 0.5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shell height averages about 5 mm, with a maximum of about 12 mm. The value given is the average, not the maximum."
+  },
+  "appearance": "A tiny, slender, pointed spiral shell of 7 to 8 whorls with deep grooves between them, grey to dark or light brown. To a viewer it looks like dark grains scattered over stones and mud under water.",
+  "behaviour": [
+   "Grazes and scrapes films of algae, diatoms and decaying plant and animal matter from surfaces.",
+   "Moves to the undersides of rocks when it senses the smell of predatory fish.",
+   "Tends to move upstream against the current: recorded travelling 60 m upstream in 3 months.",
+   "Can float, alone or on mats of algae.",
+   "Bears live young; females can reproduce without males, and in native populations males make up under 5 percent.",
+   "Can reach enormous densities (hundreds of thousands per square metre have been recorded overseas)."
+  ],
+  "seasonality": "Reproduces in spring and summer, with an annual life cycle.",
+  "conservation_status": "IUCN Least Concern (via Wikipedia).",
+  "animation_notes": "INTERPRETATION: Background texture, not a character. In a close-up of a stream bed, pond edge or weir, sprinkle dozens to hundreds of 5 mm dark brown pointed shells over submerged stones, silt and water plants, most of them still, a few creeping at a barely visible pace. No need to animate individuals beyond a slow drift of position. Not visible at normal walking-view distance.",
+  "facts": [
+   {
+    "text": "Shell height averages about 5 mm, with a maximum of about 12 mm, and the shell has 7 to 8 whorls separated by deep grooves.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "Shell colour ranges from grey and dark brown to light brown.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It is native to freshwater streams and lakes throughout New Zealand and prefers lake shallows or slow streams with silt and organic matter.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It is a grazer-scraper that eats plant and animal detritus, algae and diatoms.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It bears live young and can reproduce parthenogenetically; females carry 20 to 120 embryos and produce about 230 young a year, mainly in spring and summer.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It responds to the odour of predatory fish by moving to the undersides of rocks, and was recorded moving 60 m upstream in 3 months.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "Outside New Zealand it is invasive, with densities above 300,000 per square metre recorded in the Madison River in the United States.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "118 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/129201"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Zealand_mud_snail",
+   "https://www.inaturalist.org/taxa/129201"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), much of it written about invasive populations overseas; the density figures are not from New Zealand. Whether it lives in the sanctuary's own streams and lakes is not confirmed by any fetched source. The schema has no group for freshwater molluscs, so the group value is outside the listed options. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

@@ -1,0 +1,649 @@
+{
+ "slug": "stitchbird",
+ "species_json_slug": "stitchbird",
+ "common_name": "Stitchbird",
+ "scientific_name": "Notiomystis cincta",
+ "inat_taxon_id": 117209,
+ "inat_url": "https://www.inaturalist.org/taxa/117209",
+ "group": "birds",
+ "folder": "wildlife/birds/stitchbird",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 444,
+ "openly_licensed_observations_within_3km": 155,
+ "photos": [
+  {
+   "file": "stitchbird-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.30337,
+    "lng": 174.74016,
+    "km_from_site": 1.83,
+    "date": "2022-09-10",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/134548826",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229359265/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "stitchbird-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.3001244333,
+    "lng": 174.7423494333,
+    "km_from_site": 1.43,
+    "date": "2025-11-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Lam, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/326159403",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590666732/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "stitchbird-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.2915076944,
+    "lng": 174.7527923333,
+    "km_from_site": 0.17,
+    "date": "2020-08-14",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/56396053",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89872359/original.jpeg",
+   "width": 479,
+   "height": 640
+  },
+  {
+   "file": "stitchbird-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2943421076,
+    "lng": 174.7498821736,
+    "km_from_site": 0.55,
+    "date": "2015-08-08",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Oscar Dove, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/98595401",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164190888/original.jpeg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/134548826",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.83,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229359337/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548826",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.83,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229359342/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/22509300",
+   "observed_on": "2019-04-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.8,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/34872524/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31903051",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982092/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31903051",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982093/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/56396053",
+   "observed_on": "2020-08-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.17,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/89872370/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/56396053",
+   "observed_on": "2020-08-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.17,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/89872386/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/162852762",
+   "observed_on": "2023-05-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.78,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281614688/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/162852762",
+   "observed_on": "2023-05-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.78,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281614711/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/162852762",
+   "observed_on": "2023-05-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.78,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281614723/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216977971",
+   "observed_on": "2024-05-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.04,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/383793584/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216977971",
+   "observed_on": "2024-05-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.04,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/383793599/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216977971",
+   "observed_on": "2024-05-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.04,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/383793624/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554524",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837115/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554524",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837104/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/255252112",
+   "observed_on": "2024-12-16",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.41,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/457394624/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202899506",
+   "observed_on": "2024-03-18",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.03,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358405386/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202899506",
+   "observed_on": "2024-03-18",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.03,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358405418/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248410228",
+   "observed_on": "2024-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.43,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443848795/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/253852106",
+   "observed_on": "2024-12-02",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.41,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/454613722/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/253852106",
+   "observed_on": "2024-12-02",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.41,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/454613738/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35301795",
+   "observed_on": "2019-11-04",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/55651140/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142412126",
+   "observed_on": "2022-11-20",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244145803/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142412126",
+   "observed_on": "2022-11-20",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244145876/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142412674",
+   "observed_on": "2022-11-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.06,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244146815/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/142412674",
+   "observed_on": "2022-11-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.06,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244146849/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/17539248",
+   "observed_on": "2018-10-15",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26699404/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259744679",
+   "observed_on": "2025-01-27",
+   "place": "Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466334302/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259744679",
+   "observed_on": "2025-01-27",
+   "place": "Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466334316/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262179219",
+   "observed_on": "2025-02-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.73,
+   "near_site": true,
+   "observer": "alamettyr",
+   "license": "CC BY 4.0",
+   "attribution": "(c) alamettyr, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471060594/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/338205158",
+   "observed_on": "2026-01-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.57,
+   "near_site": true,
+   "observer": "somethingfishy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614911699/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/338205158",
+   "observed_on": "2026-01-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.57,
+   "near_site": true,
+   "observer": "somethingfishy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614911703/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/338205158",
+   "observed_on": "2026-01-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.57,
+   "near_site": true,
+   "observer": "somethingfishy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614911702/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202899629",
+   "observed_on": "2024-03-18",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.44,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358405676/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202899629",
+   "observed_on": "2024-03-18",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.44,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358405709/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/313296868",
+   "observed_on": "2025-09-12",
+   "place": "PP2W+WP Hanging Bridge, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "lewispeach",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Lewis, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/565763018/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349327",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482349695/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349327",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482349702/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331781363",
+   "observed_on": "2025-12-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "celllo",
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601960847/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332568504",
+   "observed_on": "2025-12-29",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.43,
+   "near_site": true,
+   "observer": "slob973",
+   "license": "CC BY 4.0",
+   "attribution": "(c) slob973, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603581492/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "stitchbird",
+  "common_name": "Stitchbird",
+  "scientific_name": "Notiomystis cincta",
+  "inat_taxon_id": 117209,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Hihi",
+    "language": "Māori (Zealandia glosses it as 'rays of the sun')",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   }
+  ],
+  "status_at_site": "Reintroduced; a small, managed resident population of fewer than 60 birds inside the fence, supported with sugar-water feeders and nest boxes (444 research-grade iNaturalist records within 3 km). The first release was in 2005: 61 birds from Tiritiri Matangi Island and 4 from Pūkaha National Wildlife Centre, with top-up transfers from 2006 to 2012 bringing the total to 122. Endemic to New Zealand; the only surviving natural population is on Te Hauturu-o-Toi (Little Barrier Island) and about 2,000 birds exist nationwide.",
+  "where_seen": [
+   "Sugar-water feeding sites on the Beech Track",
+   "Sugar-water feeding sites in the Discovery Area",
+   "Sugar-water feeding sites on the Round the Lake Track",
+   "Sugar-water feeding sites on the Turbine Track",
+   "Mid to high branches anywhere in the valley, usually moving fast",
+   "Nest boxes provided in the forest"
+  ],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "canopy",
+   "shrubs-and-understorey",
+   "buildings-and-structures",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: mature native forest; younger regenerating forest is used only where supplementary food is provided, which is needed at every release site.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 18,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "male 36.5 g, female 30 g",
+   "notes": "NZ Birds Online (species in general). No wingspan given."
+  },
+  "appearance": "A small, alert songbird that holds its tail cocked up like a wren. The male has a black head with white ear tufts, a yellow band across the neck and shoulders, a white wing-bar and a grey-brown body. The female is plain grey-brown with the white wing-bar. Juveniles look like females; young males take a few months to gain the bright yellow.",
+  "behaviour": [
+   "Cocks its tail upright like a wren and moves quickly through the middle of the canopy. [https://www.nzbirdsonline.org.nz/species/stitchbird]",
+   "At Zealandia: flicks the erect tail and is usually seen on mid to high branches, moving fast. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/]",
+   "Often curious, coming close to people while giving its warning call. [https://www.nzbirdsonline.org.nz/species/stitchbird]",
+   "Feeds on nectar, fruit and invertebrates; at Zealandia comes to sugar-water feeders. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/; https://www.nzbirdsonline.org.nz/species/stitchbird]",
+   "Call: a sharp, high 'titch' or 'stitch' note that gives the bird its English name; males also give two- and three-note whistles and both sexes a quiet warble. [https://www.nzbirdsonline.org.nz/species/stitchbird; https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/]",
+   "Socially complex: fledglings gather in creches, and in winter adult males form groups with juveniles. [https://www.nzbirdsonline.org.nz/species/stitchbird]",
+   "Unusual breeding: males mate with several females, and pairs sometimes mate face to face. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/]",
+   "Nests in tree holes (and nest boxes at Zealandia); the female builds alone. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/]",
+   "At Zealandia: a daytime bird, rarely seen on night tours and only sometimes on twilight tours. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/]"
+  ],
+  "seasonality": "Resident all year. Breeds in spring and summer with 2-3 clutches of 3-5 eggs a season.",
+  "conservation_status": "New Zealand Threat Classification: Threatened - Nationally Vulnerable (moved from Nationally Endangered in 2013) (NZ Birds Online; Zealandia).",
+  "animation_notes": "INTERPRETATION: Rare and quick, so use sparingly: one male and one or two females near a feeder station, not scattered through every scene. Place a sugar-water feeder beside the track (Beech, Round the Lake, Turbine tracks or the Discovery Area) with birds arriving along mid-level branches. A loop: the male lands on a side branch with tail cocked almost vertical and white ear tufts raised, flicks the tail, calls a sharp 'titch', darts into the feeder to drink for a few seconds, pops out and dashes off through the mid-canopy in fast, direct flight. Females behave the same but are plain grey-brown with a white wing-bar. Bellbirds and tūī are bigger and will displace them, so a hihi giving way to a bellbird is realistic (dominance order is my inference).",
+  "facts": [
+   {
+    "text": "Length 18 cm; males about 36.5 g, females about 30 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/stitchbird"
+   },
+   {
+    "text": "Hihi were released at Zealandia in 2005: 61 birds from Tiritiri Matangi Island and 4 from Pūkaha National Wildlife Centre in the Wairarapa; top-up transfers from 2006 to 2012 brought the total to 122.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   },
+   {
+    "text": "Wikipedia's Zealandia article records 30 hihi released on 17 February 2005.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "NZ Birds Online lists translocations to Karori Sanctuary (Zealandia) in 2005-06, 2008 and 2010.",
+    "source": "https://www.nzbirdsonline.org.nz/species/stitchbird"
+   },
+   {
+    "text": "There are fewer than 60 hihi inside Zealandia's fence and about 2,000 across New Zealand; the sole remnant population is on Te Hauturu-o-Toi (Little Barrier Island) and the last mainland sighting was in 1883.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   },
+   {
+    "text": "At Zealandia hihi use sugar-water sites on the Beech, Discovery, Round the Lake and Turbine tracks, and nest boxes, though they range throughout the valley.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   },
+   {
+    "text": "Males have a black head, white ear tufts, a yellow neck and shoulder band and white wing bars; females and juveniles are grey-brown with white wing bars.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   },
+   {
+    "text": "Hihi cock the tail like a wren and move quickly in the mid-canopy.",
+    "source": "https://www.nzbirdsonline.org.nz/species/stitchbird"
+   },
+   {
+    "text": "Hihi sometimes mate face to face, and males mate with more than one female.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   },
+   {
+    "text": "Females build the nest alone in a tree hole on a base of twigs, using tree-fern (mamaku) fibre and sometimes a feather lining.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/"
+   },
+   {
+    "text": "Supplementary feeding is currently needed at all hihi release sites.",
+    "source": "https://www.nzbirdsonline.org.nz/species/stitchbird"
+   },
+   {
+    "text": "iNaturalist records near the site: 444 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/117209"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/stitchbird",
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/stitchbird/",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://www.inaturalist.org/taxa/117209"
+  ],
+  "confidence_notes": "First-release numbers differ: Zealandia gives 61 + 4 birds in 2005, Wikipedia gives 30 released on 17 Feb 2005 (probably the first batch). The population figure (fewer than 60) is from Zealandia's page and may change year to year. No wingspan found."
+ },
+ "research_file": "references/research/birds.json"
+}

@@ -1,0 +1,619 @@
+{
+ "slug": "new-zealand-peripatus",
+ "species_json_slug": "new-zealand-peripatus",
+ "common_name": "New Zealand peripatus",
+ "scientific_name": "Peripatoides novaezealandiae",
+ "inat_taxon_id": 394827,
+ "inat_url": "https://www.inaturalist.org/taxa/394827",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/new-zealand-peripatus",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 248,
+ "openly_licensed_observations_within_3km": 87,
+ "photos": [
+  {
+   "file": "new-zealand-peripatus-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, Neuseeland",
+    "lat": -41.2668244924,
+    "lng": 174.7560321312,
+    "km_from_site": 2.58,
+    "date": "2022-01-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/105486552",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177001423/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "new-zealand-peripatus-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Otari-Wilton's Bush, Wellington, North Island, New Zealand",
+    "lat": -41.2666216667,
+    "lng": 174.7590866667,
+    "km_from_site": 2.63,
+    "date": "2023-11-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/203406624",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359376207/original.jpg",
+   "width": 640,
+   "height": 371
+  },
+  {
+   "file": "new-zealand-peripatus-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2638461251,
+    "lng": 174.755180019,
+    "km_from_site": 2.9,
+    "date": "2023-05-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/159387897",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275368137/original.jpeg",
+   "width": 427,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-peripatus-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2663883518,
+    "lng": 174.7509384084,
+    "km_from_site": 2.62,
+    "date": "2021-10-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Luca Davenport-Thomas, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/99293729",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165494594/original.jpeg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/105486552",
+   "observed_on": "2022-01-22",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177001437/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203406624",
+   "observed_on": "2023-11-30",
+   "place": "Otari-Wilton's Bush, Wellington, North Island, New Zealand",
+   "km_from_site": 2.63,
+   "near_site": true,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359376484/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203406624",
+   "observed_on": "2023-11-30",
+   "place": "Otari-Wilton's Bush, Wellington, North Island, New Zealand",
+   "km_from_site": 2.63,
+   "near_site": true,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359376490/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159387897",
+   "observed_on": "2023-05-01",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.9,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275368162/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159387897",
+   "observed_on": "2023-05-01",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.9,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275368195/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99293729",
+   "observed_on": "2021-10-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "luca_dt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Luca Davenport-Thomas, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165494696/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99293729",
+   "observed_on": "2021-10-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "luca_dt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Luca Davenport-Thomas, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165494684/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/190478972",
+   "observed_on": "2023-11-08",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333925350/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/190478972",
+   "observed_on": "2023-11-08",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333925359/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/239919962",
+   "observed_on": "2024-09-03",
+   "place": "46 Mana Street, Vogeltown, Wellington 6021, New Zealand",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/427371169/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/370079",
+   "observed_on": "2013-09-12",
+   "place": "Wright's Hill, Karori, Wellington",
+   "km_from_site": 0.98,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1225095/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/370079",
+   "observed_on": "2013-09-12",
+   "place": "Wright's Hill, Karori, Wellington",
+   "km_from_site": 0.98,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1225096/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/370079",
+   "observed_on": "2013-09-12",
+   "place": "Wright's Hill, Karori, Wellington",
+   "km_from_site": 0.98,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1225097/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/112834151",
+   "observed_on": "2022-04-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190612643/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/112834151",
+   "observed_on": "2022-04-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190612635/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/112834151",
+   "observed_on": "2022-04-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190612667/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172663304",
+   "observed_on": "2023-07-12",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299751874/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172663304",
+   "observed_on": "2023-07-12",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299751893/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172663304",
+   "observed_on": "2023-07-12",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299751917/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/48856184",
+   "observed_on": "2020-06-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77537696/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/48856184",
+   "observed_on": "2020-06-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77537806/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/48856184",
+   "observed_on": "2020-06-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77537870/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/392327591",
+   "observed_on": "2026-08-08",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/718437425/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/370283313",
+   "observed_on": "2026-06-08",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "luca_dt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Luca Davenport-Thomas, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/676445916/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251995412",
+   "observed_on": "2024-04-13",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.22,
+   "near_site": true,
+   "observer": "jacobl",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451009417/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251995412",
+   "observed_on": "2024-04-13",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.22,
+   "near_site": true,
+   "observer": "jacobl",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451007776/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251995412",
+   "observed_on": "2024-04-13",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.22,
+   "near_site": true,
+   "observer": "jacobl",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451007817/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256675479",
+   "observed_on": "2024-12-30",
+   "place": "Wellington",
+   "km_from_site": 1.88,
+   "near_site": true,
+   "observer": "simonwaterfield",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Simon Waterfield, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460263186/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/300078853",
+   "observed_on": "2025-07-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.81,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540130964/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347693281",
+   "observed_on": "2026-04-05",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633992431/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/375327526",
+   "observed_on": "2026-06-18",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/685857242/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/375327526",
+   "observed_on": "2026-06-18",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/685857270/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/375327526",
+   "observed_on": "2026-06-18",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/685857547/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/374874927",
+   "observed_on": "2026-06-22",
+   "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "emily_mcgoldrick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily McGoldrick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/685251825/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/374874927",
+   "observed_on": "2026-06-22",
+   "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "emily_mcgoldrick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily McGoldrick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/685251863/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148500206",
+   "observed_on": "2023-02-10",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255736788/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148500206",
+   "observed_on": "2023-02-10",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255736803/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/206923264",
+   "observed_on": "2024-04-13",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.28,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/365958925/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75735524",
+   "observed_on": "2021-04-30",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "phil_sirvid",
+   "license": "CC BY 4.0",
+   "attribution": "(c) phil_sirvid, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123938116/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/190478762",
+   "observed_on": "2023-11-08",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.78,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333924776/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-peripatus",
+  "common_name": "New Zealand peripatus",
+  "scientific_name": "Peripatoides novaezealandiae",
+  "inat_taxon_id": 394827,
+  "group": "other invertebrate (velvet worm, Onychophora)",
+  "local_names": [
+   {
+    "name": "ngaokeoke",
+    "language": "Māori (appears on the page only in a cited reference title, 'New Zealand peripatus/ngaokeoke')",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand; this species is limited to the Wellington, Wairarapa and southern Hawke's Bay regions. Evidence for this site is the iNaturalist count only: 248 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Usually inside or underneath rotting logs (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body length 2.5 to 5 cm; value given is the top of the range."
+  },
+  "appearance": "A soft, velvety, caterpillar-like animal, brownish red to purplish black, usually with a thin black stripe down the back, walking on fifteen pairs of stubby, unjointed legs.",
+  "behaviour": [
+   "A nocturnal predator.",
+   "Catches prey by squirting sticky slime from a pair of nozzles beside the mouth; the slime thickens in air into a net-like tangle around the prey.",
+   "Bites through the prey's skin, injects digestive juices and sucks up the liquefied contents.",
+   "Gives birth to live young; the embryos are fed by yolk inside the mother."
+  ],
+  "seasonality": null,
+  "conservation_status": "New Zealand Threat Classification System: Not Threatened (via Wikipedia, which notes this partly reflects how little is known about the undescribed species in the complex). No IUCN category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Rarely seen unless a log is rolled or broken open. Place 1 to 3 on the damp underside or inside of a rotting log, or crossing wet leaf litter beside one on a damp night. Movement is a slow, smooth glide with a ripple of stubby legs passing down the body and the two antennae gently tapping ahead; the body stretches and shortens as it goes. Hunting loop: antennae touch a small insect, the head lifts, two thin white threads of slime shoot out and tangle the prey, the animal moves in and feeds. Never in the open in dry daylight. The antennae and the gliding gait are general velvet-worm traits, not stated in the source. Body 2.5 to 5 cm.",
+  "facts": [
+   {
+    "text": "Body length is 2.5 to 5 cm.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It has fifteen pairs of unjointed, hollow legs; the related Peripatoides suteri has sixteen.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is brownish red to purplish black, usually with a thin black stripe along the back, and its skin is velvety.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is usually found within or beneath rotting logs.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is a nocturnal predator that shoots sticky slime from its oral papillae; the slime thickens on contact with air into a net-like structure around the prey.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It bears live young, with embryos nourished by yolk inside the ovary.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is endemic to New Zealand and limited to the Wellington, Wairarapa and southern Hawke's Bay regions.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is one of several look-alike species in the Peripatoides novaezealandiae complex that were separated by genetic (allozyme) differences.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "248 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/394827"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae",
+   "https://www.inaturalist.org/taxa/394827"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia); the Department of Conservation peripatus page could not be fetched. The schema has no group for velvet worms, so the group value is outside the listed options. Species in this complex cannot be told apart by eye, so iNaturalist identifications near Wellington are largely by locality. The Māori name is sourced only from a reference title on the Wikipedia page. No size of slime jet, lifespan or seasonal data found. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

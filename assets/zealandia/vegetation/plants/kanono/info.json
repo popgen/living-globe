@@ -1,0 +1,627 @@
+{
+ "slug": "kanono",
+ "species_json_slug": "kanono",
+ "common_name": "Kanono",
+ "scientific_name": "Coprosma grandifolia",
+ "inat_taxon_id": 70238,
+ "inat_url": "https://www.inaturalist.org/taxa/70238",
+ "group": "plants",
+ "folder": "vegetation/plants/kanono",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 600,
+ "openly_licensed_observations_within_3km": 227,
+ "photos": [
+  {
+   "file": "kanono-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.3010166667,
+    "lng": 174.7416333333,
+    "km_from_site": 1.55,
+    "date": "2025-09-28",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/323398618",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585162313/original.jpg",
+   "width": 360,
+   "height": 640
+  },
+  {
+   "file": "kanono-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, New Zealand",
+    "lat": -41.3087452561,
+    "lng": 174.7708134782,
+    "km_from_site": 2.55,
+    "date": "2020-09-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/60796897",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97235305/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "kanono-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Northland, Wellington 6012, New Zealand",
+    "lat": -41.2750091,
+    "lng": 174.7653808,
+    "km_from_site": 1.95,
+    "date": "2020-01-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/63616322",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102128678/original.jpg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "kanono-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.2953616667,
+    "lng": 174.7416433333,
+    "km_from_site": 1.12,
+    "date": "2017-06-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/6604774",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8386576/original.jpeg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/323398618",
+   "observed_on": "2025-09-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585162327/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60796897",
+   "observed_on": "2020-09-26",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97235313/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60796897",
+   "observed_on": "2020-09-26",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97235323/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6604774",
+   "observed_on": "2017-06-11",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8477399/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6604774",
+   "observed_on": "2017-06-11",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8477401/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/112773108",
+   "observed_on": "2022-04-25",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190504287/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33465266",
+   "observed_on": "2019-08-20",
+   "place": "Te Ahumairangi",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52563152/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33689957",
+   "observed_on": "2019-10-01",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52940654/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33689957",
+   "observed_on": "2019-10-01",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52940689/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436434",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.68,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268684856/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436434",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.68,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268684858/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/339210879",
+   "observed_on": "2026-02-14",
+   "place": "Salamanca Rd, Wellington, Wellington, NZ",
+   "km_from_site": 1.46,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/617018884/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/355048046",
+   "observed_on": "2026-04-27",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647636934/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/355048046",
+   "observed_on": "2026-04-27",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647637016/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/48189877",
+   "observed_on": "2020-06-01",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.31,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/76448743/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44341587",
+   "observed_on": "2020-04-30",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70300609/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44226344",
+   "observed_on": "2020-04-29",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70119812/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/129841090",
+   "observed_on": "2022-08-07",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.96,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/220645228/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/129841090",
+   "observed_on": "2022-08-07",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.96,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/220645257/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/129841090",
+   "observed_on": "2022-08-07",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.96,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/220645249/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/353766948",
+   "observed_on": "2026-04-25",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/645427020/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/353766948",
+   "observed_on": "2026-04-25",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/645427182/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/357323955",
+   "observed_on": "2026-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.82,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/651302813/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/359719609",
+   "observed_on": "2026-05-02",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.9,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/656292627/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/359719609",
+   "observed_on": "2026-05-02",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.9,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/656292651/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159296290",
+   "observed_on": "2023-04-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275213250/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2275712",
+   "observed_on": "2015-09-29",
+   "place": "George Denton Park, Brooklyn, Wellington, NZ",
+   "km_from_site": 1.13,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2555772/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/250777749",
+   "observed_on": "2024-11-07",
+   "place": "46 Mana Street, Vogeltown, Wellington 6021, New Zealand",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/448584789/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/250777749",
+   "observed_on": "2024-11-07",
+   "place": "46 Mana Street, Vogeltown, Wellington 6021, New Zealand",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/448584798/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/77207489",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126253320/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172478112",
+   "observed_on": "2023-07-12",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.58,
+   "near_site": true,
+   "observer": "rich_fuller",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299428269/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10634368",
+   "observed_on": "2018-04-05",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14834907/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/92872930",
+   "observed_on": "2021-08-29",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/153843174/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/277317307",
+   "observed_on": "2025-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497946806/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/277317307",
+   "observed_on": "2025-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497946804/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157981443",
+   "observed_on": "2023-04-30",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.06,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273088716/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157981443",
+   "observed_on": "2023-04-30",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.06,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273088745/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157981443",
+   "observed_on": "2023-04-30",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.06,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273088783/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37090269",
+   "observed_on": "2019-12-30",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58742440/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33689991",
+   "observed_on": "2019-10-01",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52940723/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "kanono",
+  "common_name": "Kanono",
+  "scientific_name": "Coprosma grandifolia",
+  "inat_taxon_id": 70238,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "kanono",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "name": "manono",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "name": "raurekau",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "name": "large-leaved coprosma",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. 600 research-grade iNaturalist records within 3 km. Listed on a partial checklist of indigenous vascular plants of the Karori Wildlife Sanctuary catchment compiled in 1996 by A.P. and H.M. Druce, C. Horne and B. Mitcalfe (ferns revised 1998), so it was already in the valley before the fence was built. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: forest understorey and sheltered shady places from the coast to montane forest; common along tracks and roadsides and in regenerating forest.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 600,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shrub or small tree to about 6 m. Leaf blades 10 to 30 cm long and 5 to 10 cm wide (mostly 15 cm or more) on 2 to 3 cm stalks. Fruit 7 to 9 mm long."
+  },
+  "appearance": "A shrub or small tree of shady places, single-trunked or much-branched from the base, with very large, broad leaves (its English name is large-leaved coprosma). Flowers are small and green to white on branched stalks. The fruit is an oblong, reddish-orange berry-like drupe carried on obvious stalks in open bunches.",
+  "behaviour": [
+   "Grows in shade under the canopy and along track edges in regenerating forest (NZPCN).",
+   "Fruit hangs in open clusters on clear stalks (NZPCN).",
+   "DOC lists kanono as a bird-food plant with orange fruit from February to May."
+  ],
+  "seasonality": "Flowers mainly March or April to June (occasionally September); fruit September or October to January, sometimes to April (NZPCN). DOC shows fruit February to May.",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A 2 to 5 m shrub of damp, shaded gullies and track sides with very large paired leaves that droop slightly and wave slowly, like small paddles. Show loose bunches of orange-red fruit beneath the leaves in summer to autumn with small fruit-eating birds (hihi, silvereye, tūī) hopping through to pick them; the bird pairing is my inference from DOC's general fruit-eater list, not a fetched observation.",
+  "facts": [
+   {
+    "text": "Endemic shrub or small tree to about 6 m, found in forest understorey and shady places and common along tracks and in regenerating forest.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "text": "Leaf blades are 10 to 30 cm long and 5 to 10 cm wide, on stalks 2 to 3 cm long.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "text": "Fruit is an oblong reddish-orange drupe 7 to 9 mm long, on obvious stalks in open clusters.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "text": "Flowers mainly March or April to June; fruit September or October to January, occasionally to April.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "text": "DOC lists kanono (orange fruit) as a bird-food plant fruiting February to May.",
+    "source": "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/"
+   },
+   {
+    "text": "The name is contested: NZPCN notes Coprosma autumnalis as a synonym that has been swapped back and forth with C. grandifolia.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/"
+   },
+   {
+    "text": "600 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/70238"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/coprosma-grandifolia/",
+   "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/",
+   "https://www.inaturalist.org/taxa/70238"
+  ],
+  "confidence_notes": "Fruiting months conflict between NZPCN (spring to mid-summer) and DOC (February to May). Taxonomy: some sources call this plant Coprosma autumnalis. No source fetched names the bird species feeding on it at the site."
+ },
+ "research_file": "references/research/plants.json"
+}

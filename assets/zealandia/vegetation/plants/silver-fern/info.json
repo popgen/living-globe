@@ -1,0 +1,613 @@
+{
+ "slug": "silver-fern",
+ "species_json_slug": "silver-fern",
+ "common_name": "silver fern",
+ "scientific_name": "Cyathea dealbata",
+ "inat_taxon_id": 131669,
+ "inat_url": "https://www.inaturalist.org/taxa/131669",
+ "group": "plants",
+ "folder": "vegetation/plants/silver-fern",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 457,
+ "openly_licensed_observations_within_3km": 129,
+ "photos": [
+  {
+   "file": "silver-fern-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Te Ahumairangi",
+    "lat": -41.271215,
+    "lng": 174.77046,
+    "km_from_site": 2.54,
+    "date": "2020-04-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/44341598",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70300784/original.jpeg",
+   "width": 640,
+   "height": 596
+  },
+  {
+   "file": "silver-fern-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Thorndon, Wellington 6011, New Zealand",
+    "lat": -41.2703586092,
+    "lng": 174.7718332931,
+    "km_from_site": 2.68,
+    "date": "2018-06-24",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Potter Butler, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/15969239",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23903800/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "silver-fern-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, NZ-WG, NZ",
+    "lat": -41.3096907735,
+    "lng": 174.771557143,
+    "km_from_site": 2.67,
+    "date": "2026-04-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/355041047",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647625406/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "silver-fern-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Mount Cook, Wellington, New Zealand",
+    "lat": -41.3088266,
+    "lng": 174.77050002,
+    "km_from_site": 2.54,
+    "date": "2023-04-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/157327029",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272033666/original.jpeg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/15969239",
+   "observed_on": "2018-06-24",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.68,
+   "near_site": true,
+   "observer": "joepb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Potter Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23903804/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157327029",
+   "observed_on": "2023-04-29",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272033755/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157327029",
+   "observed_on": "2023-04-29",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272033835/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44341598",
+   "observed_on": "2020-04-30",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70302640/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44341598",
+   "observed_on": "2020-04-30",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70302681/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64157518",
+   "observed_on": "2020-11-04",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103100106/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64157518",
+   "observed_on": "2020-11-04",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103100098/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64157518",
+   "observed_on": "2020-11-04",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103100090/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/355041047",
+   "observed_on": "2026-04-27",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.67,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647625623/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/355041047",
+   "observed_on": "2026-04-27",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.67,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647625719/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76846300",
+   "observed_on": "2021-05-03",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.17,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/125685017/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76846300",
+   "observed_on": "2021-05-03",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.17,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/125685077/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208280961",
+   "observed_on": "2024-02-16",
+   "place": "Aro Valley, Wellington, New Zealand",
+   "km_from_site": 0.82,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368498665/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208280961",
+   "observed_on": "2024-02-16",
+   "place": "Aro Valley, Wellington, New Zealand",
+   "km_from_site": 0.82,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368498661/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113696389",
+   "observed_on": "2022-04-30",
+   "place": "Otari School - Otari-Wilton's Bush, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192074540/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222800149",
+   "observed_on": "2024-06-15",
+   "place": "Chaytor Street at Joll Street, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "keen2learn",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394707030/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222800149",
+   "observed_on": "2024-06-15",
+   "place": "Chaytor Street at Joll Street, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "keen2learn",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394707049/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222800149",
+   "observed_on": "2024-06-15",
+   "place": "Chaytor Street at Joll Street, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "keen2learn",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394707066/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212847366",
+   "observed_on": "2024-04-28",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376138378/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148203282",
+   "observed_on": "2023-02-05",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "richarddimon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Dimon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255168231/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148203282",
+   "observed_on": "2023-02-05",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "richarddimon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Dimon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255168245/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148203282",
+   "observed_on": "2023-02-05",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "richarddimon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Dimon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255168284/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251698120",
+   "observed_on": "2024-11-08",
+   "place": "Town Belt, Wellington, Wellington, NZ",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450412808/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60796879",
+   "observed_on": "2020-09-26",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97234464/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60796879",
+   "observed_on": "2020-09-26",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97234479/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60796879",
+   "observed_on": "2020-09-26",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97234493/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64080185",
+   "observed_on": "2020-11-03",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102959336/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64080185",
+   "observed_on": "2020-11-03",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102959354/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64080185",
+   "observed_on": "2020-11-03",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102959360/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212086847",
+   "observed_on": "2024-04-28",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "corli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Corli du Toit Smith, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374816839/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212086847",
+   "observed_on": "2024-04-28",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "corli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Corli du Toit Smith, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374816838/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212086847",
+   "observed_on": "2024-04-28",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "corli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Corli du Toit Smith, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374817027/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243687563",
+   "observed_on": "2024-09-20",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434556356/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243925027",
+   "observed_on": "2024-09-21",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435025072/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99506197",
+   "observed_on": "2021-10-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165891081/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99506197",
+   "observed_on": "2021-10-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165891077/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99506197",
+   "observed_on": "2021-10-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165891098/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/349935964",
+   "observed_on": "2026-04-03",
+   "place": "Landsdowne Tce, Wellington, Wellington, NZ",
+   "km_from_site": 1.96,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/638417160/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/353348578",
+   "observed_on": "2026-04-25",
+   "place": "The Terrace (near 230), Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 1.5,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/644752573/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198773677",
+   "observed_on": "2024-02-08",
+   "place": "Wellington Botanic Garden, Wellington, Wellington, NZ",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/350414134/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "silver-fern",
+  "common_name": "Silver fern",
+  "scientific_name": "Cyathea dealbata",
+  "inat_taxon_id": 131669,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "ponga",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/"
+   },
+   {
+    "name": "silver fern",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. 457 research-grade iNaturalist records within 3 km. Listed on a partial checklist of indigenous vascular plants of the Karori Wildlife Sanctuary catchment compiled in 1996 by A.P. and H.M. Druce, C. Horne and B. Mitcalfe (ferns revised 1998), so it was already in the valley before the fence was built. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: mainly coastal and lowland, reaching lower montane; prefers dry forest and shrubland and is often found under pines.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 1000,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Tree fern to 10 m tall. Fronds to 4 m long, with the longest side branches 30 to 55 cm long."
+  },
+  "appearance": "A tree fern to 10 m whose trunk is clothed in the persistent bases of old frond stalks. The fronds, up to 4 m long, are white to silvery-white underneath, which shows whenever a frond is seen from below or turned over. Young frond stalks are silvery-white, ageing to pale brown, and are covered in pale brown scales.",
+  "behaviour": [
+   "Frond undersides are white or silvery-white (very rarely pale green) (NZPCN).",
+   "The trunk keeps the bases of old frond stalks (NZPCN).",
+   "Favours drier forest and shrubland than the black tree fern, and often grows under pines (NZPCN)."
+  ],
+  "seasonality": "Evergreen; no seasonal change given in the source fetched.",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Put silver ferns on the drier slopes and ridges and under the remnant pines, as 2 to 6 m tree ferns with a flatter, more horizontal crown than the mamaku. The animation hook is the underside: when wind lifts a frond or the viewer looks up from below, the fronds flash matt silver-white. Fronds move as springy fans; the stubby trunk does not move.",
+  "facts": [
+   {
+    "text": "NZPCN now uses the name Alsophila dealbata; Cyathea dealbata is the older name.",
+    "source": "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/"
+   },
+   {
+    "text": "Endemic tree fern to 10 m with fronds to 4 m long.",
+    "source": "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/"
+   },
+   {
+    "text": "Frond undersides are white or silvery-white; young stalks are silvery-white and mature pale brown.",
+    "source": "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/"
+   },
+   {
+    "text": "Prefers dry forest and shrubland and is often found under pines.",
+    "source": "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/"
+   },
+   {
+    "text": "Listed as Cyathea dealbata on the 1996 checklist (ferns revised 1998) of indigenous plants of the Karori Wildlife Sanctuary catchment.",
+    "source": "https://www.nzpcn.org.nz/site/assets/files/0/12/316/plant_list_for_karori_wildlife_sanctuary_catchment.pdf"
+   },
+   {
+    "text": "457 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/131669"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/cyathea-dealbata/",
+   "https://www.nzpcn.org.nz/site/assets/files/0/12/316/plant_list_for_karori_wildlife_sanctuary_catchment.pdf",
+   "https://www.inaturalist.org/taxa/131669"
+  ],
+  "confidence_notes": "Scientific name follows the species file; NZPCN uses Alsophila dealbata. Trunk diameter not given."
+ },
+ "research_file": "references/research/plants.json"
+}

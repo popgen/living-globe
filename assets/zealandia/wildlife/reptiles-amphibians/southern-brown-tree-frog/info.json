@@ -1,0 +1,602 @@
+{
+ "slug": "southern-brown-tree-frog",
+ "species_json_slug": "southern-brown-tree-frog",
+ "common_name": "Southern Brown Tree Frog",
+ "scientific_name": "Rawlinsonia ewingii",
+ "inat_taxon_id": 1633164,
+ "inat_url": "https://www.inaturalist.org/taxa/1633164",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/southern-brown-tree-frog",
+ "origin": {
+  "status": "introduced",
+  "introduced": true,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": true,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 18,
+ "openly_licensed_observations_within_3km": 3,
+ "photos": [
+  {
+   "file": "southern-brown-tree-frog-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington Botanic Garden, Kelburn, Wellington, NZ",
+    "lat": -41.2831931297,
+    "lng": 174.7659386422,
+    "km_from_site": 1.32,
+    "date": "2021-09-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/93555325",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155077322/original.jpg",
+   "width": 360,
+   "height": 640
+  },
+  {
+   "file": "southern-brown-tree-frog-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Aro Valley, Wellington, New Zealand",
+    "lat": -41.2890699152,
+    "lng": 174.769690074,
+    "km_from_site": 1.4,
+    "date": "2023-07-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Mark Anderson, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/174832775",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303780117/original.jpeg",
+   "width": 473,
+   "height": 640
+  },
+  {
+   "file": "southern-brown-tree-frog-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Kelburn - Cable Car Station, Kelburn, Wellington 6012, New Zealand",
+    "lat": -41.2853233,
+    "lng": 174.7674431,
+    "km_from_site": 1.31,
+    "date": "2023-10-19",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/188052279",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329013450/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "southern-brown-tree-frog-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Korokoro, Lower Hutt 5012, Neuseeland",
+    "lat": -41.2156861747,
+    "lng": 174.8770281926,
+    "km_from_site": 13.23,
+    "date": "2019-09-21",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/33163176",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52061993/original.jpeg",
+   "width": 427,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/188052279",
+   "observed_on": "2023-10-19",
+   "place": "Kelburn - Cable Car Station, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.31,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329036274/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/400654597",
+   "observed_on": "2026-09-15",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/735276683/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/400654597",
+   "observed_on": "2026-09-15",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/735276689/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/400654597",
+   "observed_on": "2026-09-15",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/735276285/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/400660757",
+   "observed_on": "2026-09-15",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/735289916/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/400654787",
+   "observed_on": "2026-09-15",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/735277263/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/230366180",
+   "observed_on": "2024-07-19",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409030520/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/230366180",
+   "observed_on": "2024-07-19",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409030554/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/230366180",
+   "observed_on": "2024-07-19",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/409030528/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331456226",
+   "observed_on": "2025-12-20",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601300242/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331456226",
+   "observed_on": "2025-12-20",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601300245/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331456226",
+   "observed_on": "2025-12-20",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601300249/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/301453541",
+   "observed_on": "2025-07-27",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.89,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543217832/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/301453541",
+   "observed_on": "2025-07-27",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.89,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543217896/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/301453541",
+   "observed_on": "2025-07-27",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.89,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543217948/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269102085",
+   "observed_on": "2025-04-07",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.97,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/483803697/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269102086",
+   "observed_on": "2025-04-07",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.97,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/483803743/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269102086",
+   "observed_on": "2025-04-07",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.97,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/483803759/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269102086",
+   "observed_on": "2025-04-07",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.97,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/483803752/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/319526921",
+   "observed_on": "2025-10-08",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.98,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/577605106/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/319526921",
+   "observed_on": "2025-10-08",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 4.98,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/577605120/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/238391157",
+   "observed_on": "2024-08-28",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 5.03,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/424409691/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/238391157",
+   "observed_on": "2024-08-28",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 5.03,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/424409714/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/238391157",
+   "observed_on": "2024-08-28",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 5.03,
+   "near_site": false,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/424409748/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/381630195",
+   "observed_on": "2026-07-15",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 13.15,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/698318341/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/381630195",
+   "observed_on": "2026-07-15",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 13.15,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/698318335/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/381840373",
+   "observed_on": "2026-07-15",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 13.16,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/698722173/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/381840373",
+   "observed_on": "2026-07-15",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 13.16,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/698722475/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/381630124",
+   "observed_on": "2026-07-15",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 13.19,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/698318056/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/218091991",
+   "observed_on": "2024-05-25",
+   "place": "Korokoro, Lower Hutt 5012, Neuseeland",
+   "km_from_site": 13.2,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/385895301/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/218091991",
+   "observed_on": "2024-05-25",
+   "place": "Korokoro, Lower Hutt 5012, Neuseeland",
+   "km_from_site": 13.2,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/385895307/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/84830496",
+   "observed_on": "2021-06-28",
+   "place": "Korokoro, Lower Hutt, Neuseeland",
+   "km_from_site": 13.2,
+   "near_site": false,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/139475175/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2456034",
+   "observed_on": "2015-12-05",
+   "place": "Lower Hutt, Wellington Region, New Zealand",
+   "km_from_site": 13.91,
+   "near_site": false,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2746257/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329788600",
+   "observed_on": "2025-12-07",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 19.02,
+   "near_site": false,
+   "observer": "pdbellbutler",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Paul Bell-Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/597868782/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329788600",
+   "observed_on": "2025-12-07",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 19.02,
+   "near_site": false,
+   "observer": "pdbellbutler",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Paul Bell-Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/597868815/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329788600",
+   "observed_on": "2025-12-07",
+   "place": "Hutt city, Wellington, New Zealand",
+   "km_from_site": 19.02,
+   "near_site": false,
+   "observer": "pdbellbutler",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Paul Bell-Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/597868795/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/249133372",
+   "observed_on": "2024-10-20",
+   "place": "Naenae, Lower Hutt 5011, New Zealand",
+   "km_from_site": 20.53,
+   "near_site": false,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/445285880/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/109334634",
+   "observed_on": "2022-03-23",
+   "place": "Stokes Valley, Lower Hutt, New Zealand",
+   "km_from_site": 24.08,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/184256767/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/109334634",
+   "observed_on": "2022-03-23",
+   "place": "Stokes Valley, Lower Hutt, New Zealand",
+   "km_from_site": 24.08,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/184256784/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/109334634",
+   "observed_on": "2022-03-23",
+   "place": "Stokes Valley, Lower Hutt, New Zealand",
+   "km_from_site": 24.08,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/184256805/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "southern-brown-tree-frog",
+  "common_name": "Southern Brown Tree Frog",
+  "scientific_name": "Rawlinsonia ewingii",
+  "inat_taxon_id": 1633164,
+  "group": "amphibian",
+  "local_names": [
+   {
+    "name": "whistling tree frog; brown tree frog",
+    "language": "English (alternative names)",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"
+   }
+  ],
+  "status_at_site": "Introduced (an Australian frog brought to New Zealand in 1875), not a native. The only evidence for this site is the iNaturalist count: 18 research-grade records within 3 km, a radius that includes the surrounding suburb. None of the Zealandia pages fetched mentions this frog, so whether it lives inside the predator fence is not established.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "water-edge"
+  ],
+  "habitat": "Species in New Zealand generally: semi-aquatic but mostly on land or in low vegetation 1 to 2 m above the ground; swamps, forest, farmland and urban areas.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Snout-vent length: females up to 50 mm, males up to 40 mm. Newly metamorphosed froglets are 13 to 15 mm; tadpoles grow to 60 mm. The source lists weight as unknown."
+  },
+  "appearance": "A small frog, the smallest of the three Australian frogs naturalised in New Zealand. The back is whitish-grey to dark brown, the underside white or cream, and the thighs are often bright orange. The feet have toe pads but no webbing. Breeding males have a dark brown throat. It has a visible external eardrum.",
+  "behaviour": [
+   "Mostly nocturnal but known to be active by day. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+   "Lives mostly on land and in low vegetation, often 1 to 2 m above the ground. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+   "Males call from vegetation near water with a cricket-like, high-pitched trill repeated five or six times, the first note longest. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+   "Unlike the other introduced frogs it can stay active in winter and breeds year-round in New Zealand, usually after rain. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+   "Adults eat insects and spiders. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)"
+  ],
+  "seasonality": "Species in New Zealand generally: breeds and calls year-round, usually after rain; can be active in winter.",
+  "conservation_status": "IUCN Least Concern (as reported by the NZ Herpetological Society page; year not given). New Zealand: Introduced and Naturalised.",
+  "animation_notes": "INTERPRETATION: More likely heard than seen; a daytime visitor would rarely see one. If shown, place one small brown frog clinging to a flax or sedge leaf 1 to 2 m up beside a pond or damp seep, sitting still with its throat pulsing. Its main contribution is sound: a rising cricket-like trill on damp nights and after rain, from a few scattered callers. Movement is a short hop or a slow climb using its toe pads.",
+  "facts": [
+   {
+    "text": "Females reach 50 mm and males 40 mm snout to vent.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"
+   },
+   {
+    "text": "It was introduced to Greymouth in 1875 and is now found throughout New Zealand south of Taupō.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"
+   },
+   {
+    "text": "Females lay 500 to 700 eggs in clumps among submerged vegetation; the tadpole stage lasts about 7 to 9 weeks.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"
+   },
+   {
+    "text": "18 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/1633164"
+   }
+  ],
+  "sources": [
+   "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii",
+   "https://www.inaturalist.org/taxa/1633164"
+  ],
+  "confidence_notes": "No site-specific source: presence inside the fence is unconfirmed. Also known as Litoria ewingii. Weight not available. IUCN year not found."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

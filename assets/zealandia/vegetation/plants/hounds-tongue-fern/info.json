@@ -1,0 +1,581 @@
+{
+ "slug": "hounds-tongue-fern",
+ "species_json_slug": "hounds-tongue-fern",
+ "common_name": "hound's tongue fern",
+ "scientific_name": "Microsorum pustulatum",
+ "inat_taxon_id": 64060,
+ "inat_url": "https://www.inaturalist.org/taxa/64060",
+ "group": "plants",
+ "folder": "vegetation/plants/hounds-tongue-fern",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "not flagged on iNaturalist; classified by the pack lead from general knowledge",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 799,
+ "openly_licensed_observations_within_3km": 274,
+ "photos": [
+  {
+   "file": "hounds-tongue-fern-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Town Belt, Wellington, Wellington, NZ",
+    "lat": -41.2713333333,
+    "lng": 174.771805,
+    "km_from_site": 2.6,
+    "date": "2023-11-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/192659591",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338262375/original.jpg",
+   "width": 640,
+   "height": 407
+  },
+  {
+   "file": "hounds-tongue-fern-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "George Denton Park, Brooklyn, Wellington, NZ",
+    "lat": -41.3018,
+    "lng": 174.7521366667,
+    "km_from_site": 1.31,
+    "date": "2018-05-03",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/12071330",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17310542/original.jpg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "hounds-tongue-fern-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Campbell Street to Wright's Hill track, Karori, Wellington",
+    "lat": -41.2953812922,
+    "lng": 174.7439432144,
+    "km_from_site": 0.96,
+    "date": "2005-12-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/405980",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1263447/original.",
+   "width": 479,
+   "height": 640
+  },
+  {
+   "file": "hounds-tongue-fern-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, New Zealand",
+    "lat": -41.271557926,
+    "lng": 174.7700585725,
+    "km_from_site": 2.49,
+    "date": "2020-10-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/63218158",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101423072/original.jpeg",
+   "width": 640,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/192659591",
+   "observed_on": "2023-11-26",
+   "place": "Town Belt, Wellington, Wellington, NZ",
+   "km_from_site": 2.6,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/338262342/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/12071330",
+   "observed_on": "2018-05-03",
+   "place": "George Denton Park, Brooklyn, Wellington, NZ",
+   "km_from_site": 1.31,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17310526/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/12071330",
+   "observed_on": "2018-05-03",
+   "place": "George Denton Park, Brooklyn, Wellington, NZ",
+   "km_from_site": 1.31,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17310533/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/405980",
+   "observed_on": "2005-12-27",
+   "place": "Campbell Street to Wright's Hill track, Karori, Wellington",
+   "km_from_site": 0.96,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1263448/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/188319899",
+   "observed_on": "2023-10-21",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.92,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329571099/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/88090430",
+   "observed_on": "2021-07-22",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/145300034/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/88090430",
+   "observed_on": "2021-07-22",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/145300047/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/88090430",
+   "observed_on": "2021-07-22",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/145300054/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/234081952",
+   "observed_on": "2024-08-03",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 1.66,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/416085484/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64010475",
+   "observed_on": "2020-11-02",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.83,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102829600/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67292504",
+   "observed_on": "2020-12-25",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "javiercc",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Javier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108685058/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67292504",
+   "observed_on": "2020-12-25",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "javiercc",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Javier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108685061/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243911332",
+   "observed_on": "2024-09-21",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434997396/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243757127",
+   "observed_on": "2024-09-20",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434701701/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/412318049",
+   "observed_on": "2026-10-24",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.52,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/758665887/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44226318",
+   "observed_on": "2020-04-29",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70119715/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/292530467",
+   "observed_on": "2025-06-21",
+   "place": "Berkshire Ave, Wellington, Wellington, NZ",
+   "km_from_site": 1.88,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/526438482/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/138943400",
+   "observed_on": "2022-10-16",
+   "place": "Ōwhiro Bay, Wellington, New Zealand",
+   "km_from_site": 2.6,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/237552222/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243925172",
+   "observed_on": "2024-09-21",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435025920/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209869970",
+   "observed_on": "2024-04-27",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371311568/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213069526",
+   "observed_on": "2024-04-26",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376528503/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254164326",
+   "observed_on": "2024-12-05",
+   "place": "Brooklyn Road opposite Washington Avenue, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "edward234",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Edward Abraham, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455195172/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254164326",
+   "observed_on": "2024-12-05",
+   "place": "Brooklyn Road opposite Washington Avenue, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "edward234",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Edward Abraham, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455195194/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210487634",
+   "observed_on": "2024-04-28",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/372291352/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245324604",
+   "observed_on": "2024-09-30",
+   "place": "Central Park, Wellington, Wellington, NZ",
+   "km_from_site": 1.6,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/437748982/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279331675",
+   "observed_on": "2025-05-03",
+   "place": "Hōniana Te Puni St, Wellington, Wellington, NZ",
+   "km_from_site": 1.34,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/501592389/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1142545",
+   "observed_on": "2014-12-21",
+   "place": "Burrows track, Wellington",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1437526/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1142545",
+   "observed_on": "2014-12-21",
+   "place": "Burrows track, Wellington",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1437543/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1142545",
+   "observed_on": "2014-12-21",
+   "place": "Burrows track, Wellington",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1437544/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210667793",
+   "observed_on": "2024-04-28",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/372593578/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/394872205",
+   "observed_on": "2026-08-27",
+   "place": "Laura Ave, Wellington, Wellington, NZ",
+   "km_from_site": 1.3,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/723966983/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/394872205",
+   "observed_on": "2026-08-27",
+   "place": "Laura Ave, Wellington, Wellington, NZ",
+   "km_from_site": 1.3,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/723966987/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/394872205",
+   "observed_on": "2026-08-27",
+   "place": "Laura Ave, Wellington, Wellington, NZ",
+   "km_from_site": 1.3,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/723966986/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63861043",
+   "observed_on": "2020-10-31",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102564900/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65366356",
+   "observed_on": "2020-11-22",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.94,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105191600/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209515639",
+   "observed_on": "2024-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370751780/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203310784",
+   "observed_on": "2024-03-16",
+   "place": "Karori Pool, Wellington, Wellington, NZ",
+   "km_from_site": 1.11,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359193761/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/255757776",
+   "observed_on": "2024-12-17",
+   "place": "Central Park, Wellington, Wellington, NZ",
+   "km_from_site": 1.68,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/458409918/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248042506",
+   "observed_on": "2024-10-19",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443121991/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37122765",
+   "observed_on": "2019-12-31",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58798772/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "hounds-tongue-fern",
+  "common_name": "Hound's tongue fern",
+  "scientific_name": "Microsorum pustulatum",
+  "inat_taxon_id": 64060,
+  "group": "plant",
+  "local_names": [],
+  "status_at_site": "799 research-grade iNaturalist records within 3 km; this count is the only evidence used. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the species is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced measurements."
+  },
+  "appearance": null,
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: none offered, because no sourced description was read for this species.",
+  "facts": [
+   {
+    "text": "Listed (as Phymatosorus pustulatus) on the 1996 checklist, ferns revised 1998, of indigenous plants of the Karori Wildlife Sanctuary catchment.",
+    "source": "https://www.nzpcn.org.nz/site/assets/files/0/12/316/plant_list_for_karori_wildlife_sanctuary_catchment.pdf"
+   },
+   {
+    "text": "799 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/64060"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/site/assets/files/0/12/316/plant_list_for_karori_wildlife_sanctuary_catchment.pdf",
+   "https://www.inaturalist.org/taxa/64060"
+  ],
+  "confidence_notes": "NOT RESEARCHED: the shared hourly limit on web fetches ran out before a source page for this species could be read, so every descriptive field is null rather than written from memory. Only the iNaturalist record count is given. Taxonomy: the same fern is called Phymatosorus pustulatus, Zealandia pustulata or Lecanopteris pustulata in other sources."
+ },
+ "research_file": "references/research/plants.json"
+}

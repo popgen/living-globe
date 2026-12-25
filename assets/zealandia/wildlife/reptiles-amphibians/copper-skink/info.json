@@ -1,0 +1,608 @@
+{
+ "slug": "copper-skink",
+ "species_json_slug": "copper-skink",
+ "common_name": "Copper Skink",
+ "scientific_name": "Oligosoma aeneum",
+ "inat_taxon_id": 146313,
+ "inat_url": "https://www.inaturalist.org/taxa/146313",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/copper-skink",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 10,
+ "openly_licensed_observations_within_3km": 2,
+ "photos": [
+  {
+   "file": "copper-skink-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+    "lat": -41.2960664533,
+    "lng": 174.7478723153,
+    "km_from_site": 0.8,
+    "date": "2026-02-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) chrystal1914, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/338167712",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615669494/original.jpg",
+   "width": 288,
+   "height": 640
+  },
+  {
+   "file": "copper-skink-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2904567023,
+    "lng": 174.7542167851,
+    "km_from_site": 0.11,
+    "date": "2026-05-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/365381587",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667095729/original.jpg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "copper-skink-3.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "Wellington, NZ",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2018-06-30",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/13907560",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20543425/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "copper-skink-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Mana Island Scientific Reserve, Western Ward/Titahi Rangituhi Porirua ki te uru, Wellington, NZ",
+    "lat": -41.0925861667,
+    "lng": 174.7821966667,
+    "km_from_site": 21.96,
+    "date": "2020-02-09",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/214363513",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378899769/original.jpg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/365381587",
+   "observed_on": "2026-05-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "carey_knox_southern_scales",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/667095711/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/13907560",
+   "observed_on": "2018-06-30",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20543490/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/13907560",
+   "observed_on": "2018-06-30",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20543577/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145249496",
+   "observed_on": "2022-12-24",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249475470/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145249496",
+   "observed_on": "2022-12-24",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249475476/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145249496",
+   "observed_on": "2022-12-24",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249475479/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/13907626",
+   "observed_on": "2018-06-30",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20543747/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145741906",
+   "observed_on": "2023-01-02",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250402829/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145741906",
+   "observed_on": "2023-01-02",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250402837/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145741906",
+   "observed_on": "2023-01-02",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250402844/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903573",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784191/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903573",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784202/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903573",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784205/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696619",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054470/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696619",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054471/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696619",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054472/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134525562",
+   "observed_on": "2022-09-11",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229326837/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134525562",
+   "observed_on": "2022-09-11",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229326852/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696639",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054517/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696639",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054518/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696639",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054519/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145322851",
+   "observed_on": "2022-12-22",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249616714/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145322851",
+   "observed_on": "2022-12-22",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249616725/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145322851",
+   "observed_on": "2022-12-22",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249616733/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145175609",
+   "observed_on": "2022-12-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249336658/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145175609",
+   "observed_on": "2022-12-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249336651/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145175609",
+   "observed_on": "2022-12-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249336645/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696636",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054510/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696636",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054511/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1696636",
+   "observed_on": "2015-06-27",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2054512/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145175940",
+   "observed_on": "2022-12-24",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249337448/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145175940",
+   "observed_on": "2022-12-24",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249337454/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145175940",
+   "observed_on": "2022-12-24",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249337460/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1734947",
+   "observed_on": "2015-07-07",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2102789/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1734947",
+   "observed_on": "2015-07-07",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2102790/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1734947",
+   "observed_on": "2015-07-07",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2102791/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903570",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784152/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903570",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784129/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903571",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784135/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15903571",
+   "observed_on": "2018-08-25",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23784174/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "copper-skink",
+  "common_name": "Copper Skink",
+  "scientific_name": "Oligosoma aeneum",
+  "inat_taxon_id": 146313,
+  "group": "reptile",
+  "local_names": [
+   {
+    "name": "mokomoko",
+    "language": "te reo Māori (general word for skinks and geckos, not specific to this species)",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"
+   }
+  ],
+  "status_at_site": "Native and present inside the sanctuary: Zealandia's reptile page shows a copper skink photographed on Swamp Track. It is secretive and no count for the sanctuary was found. 10 research-grade iNaturalist records near the site. No reintroduction is mentioned in the sources fetched.",
+  "where_seen": [
+   "Swamp Track (photo caption on Zealandia's reptile page)"
+  ],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: forest with good ground cover, dense undergrowth or deep leaf litter; also thick grass, compost heaps and under rocks, logs and debris in urban areas, and coastal areas near the high-tide line.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 15,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "5 g",
+   "notes": "Sourced figure is snout-vent length (SVL) up to 76 mm with the tail equal to or slightly longer than the body, so about 15 cm in total for a large adult with an intact tail; the total is derived, not quoted."
+  },
+  "appearance": "A small, glossy skink with a reddish to dark-brown back, often flecked light or dark, and a bright copper stripe along the upper sides, often from behind the eye onto the tail. The throat is usually white with heavy black spotting; the belly is cream to bright yellow or yellow-green, often orange near the base of the tail.",
+  "behaviour": [
+   "Cathemeral: active by day or night whenever conditions suit (species in general). (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)",
+   "Keeps to dense ground cover, deep litter and the undersides of rocks, logs and debris rather than open basking spots. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)",
+   "Mainly solitary with a fairly small home range; several sometimes share one retreat. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)",
+   "Eats small invertebrates such as beetles, spiders and mites. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)"
+  ],
+  "seasonality": "Species in general: mates in spring; 3 to 7 live young born in January or February. Months of activity at the site were not found.",
+  "conservation_status": "New Zealand Threat Classification: At Risk – Declining (NZ Herpetological Society page; previously Not Threatened). IUCN category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A daytime visitor would rarely see this skink in the open; it is a litter dweller. Place it at ground level in damp leaf litter, at the base of sedges or beside a rotting log, mostly hidden. Loop: a glimpse of a small coppery-brown skink threading through leaf litter with a sinuous, close-to-the-ground wriggle, pausing with only its head showing, then vanishing under a leaf or log. One at a time. Unlike the grass skink it should not sit out exposed on a sunny rock.",
+  "facts": [
+   {
+    "text": "Zealandia's reptile page illustrates the copper skink with a photo taken on Swamp Track.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"
+   },
+   {
+    "text": "Snout-vent length reaches 76 mm, the tail is equal to or slightly longer than the body, and weight is about 5 g (species in general).",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum"
+   },
+   {
+    "text": "It is found only in the North Island, from just south of the Aupōuri Peninsula to Wellington.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum"
+   },
+   {
+    "text": "It is cathemeral, active day and night when conditions are suitable.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum"
+   },
+   {
+    "text": "10 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/146313"
+   }
+  ],
+  "sources": [
+   "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum",
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/",
+   "https://www.inaturalist.org/taxa/146313"
+  ],
+  "confidence_notes": "Zealandia's own skink page could not be fetched; the only site-specific evidence is the Swamp Track photo caption and the iNaturalist count. Lifespan is described by the source as largely unknown. Total length is derived from SVL. The source does not mention basking."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

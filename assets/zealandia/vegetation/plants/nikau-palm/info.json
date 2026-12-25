@@ -1,0 +1,612 @@
+{
+ "slug": "nikau-palm",
+ "species_json_slug": "n-kau-palm",
+ "common_name": "Nīkau palm",
+ "scientific_name": "Rhopalostylis sapida",
+ "inat_taxon_id": 85274,
+ "inat_url": "https://www.inaturalist.org/taxa/85274",
+ "group": "plants",
+ "folder": "vegetation/plants/nikau-palm",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 527,
+ "openly_licensed_observations_within_3km": 79,
+ "photos": [
+  {
+   "file": "nikau-palm-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2671,
+    "lng": 174.7586444444,
+    "km_from_site": 2.58,
+    "date": "2025-11-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Martin Kalfatovic, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/325595195",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589535235/original.jpg",
+   "width": 482,
+   "height": 640
+  },
+  {
+   "file": "nikau-palm-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Birdwood Reserve, Wellington, Wellington, NZ",
+    "lat": -41.2890033333,
+    "lng": 174.7536783333,
+    "km_from_site": 0.12,
+    "date": "2025-07-06",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/295614008",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532194951/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "nikau-palm-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Eastbourne, Lower Hutt 5013, New Zealand",
+    "lat": -41.2983526107,
+    "lng": 174.9041682992,
+    "km_from_site": 12.68,
+    "date": "2023-09-17",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/183601528",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320334571/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "nikau-palm-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.294645,
+    "lng": 174.7495979722,
+    "km_from_site": 0.59,
+    "date": "2025-04-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/276540296",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496604796/original.jpeg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/112772872",
+   "observed_on": "2022-04-25",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190503814/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216256360",
+   "observed_on": "2024-05-17",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/382443171/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/296851580",
+   "observed_on": "2025-07-06",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/534317704/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276540296",
+   "observed_on": "2025-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.59,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/496604854/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436463",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268685169/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243872616",
+   "observed_on": "2024-09-20",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434915213/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203297476",
+   "observed_on": "2024-03-16",
+   "place": "Johnston Hill Scenic Reserve, Wellington, Wellington, NZ",
+   "km_from_site": 1.7,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359166729/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/255972612",
+   "observed_on": "2024-12-23",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 0.39,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/458832285/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210696055",
+   "observed_on": "2024-04-28",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/372639736/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192659316",
+   "observed_on": "2023-11-26",
+   "place": "Town Belt, Wellington, Wellington, NZ",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/338261083/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192659316",
+   "observed_on": "2023-11-26",
+   "place": "Town Belt, Wellington, Wellington, NZ",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/338261106/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/62244905",
+   "observed_on": "2020-10-11",
+   "place": "Wellington 6021, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99703070/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352486916",
+   "observed_on": "2026-04-24",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643352769/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2457967",
+   "observed_on": "2015-12-07",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.98,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2749320/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66058924",
+   "observed_on": "2020-12-04",
+   "place": "Central Park (opposite), Wellington 6011, New Zealand",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "tim-mcnamara",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim McNamara, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106413290/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/5178564",
+   "observed_on": "2017-02-26",
+   "place": "43 Versailles Street Karori Wellington 6012",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6386860/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2457966",
+   "observed_on": "2015-12-07",
+   "place": "Sanctuary Fence Loop Track, Makara, Wellington, NZ",
+   "km_from_site": 2.9,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2749319/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2457966",
+   "observed_on": "2015-12-07",
+   "place": "Sanctuary Fence Loop Track, Makara, Wellington, NZ",
+   "km_from_site": 2.9,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2749317/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/418044306",
+   "observed_on": "2026-11-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.84,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770147004/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157310927",
+   "observed_on": "2023-04-29",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272008191/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114039082",
+   "observed_on": "2022-04-30",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192606863/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/42213236",
+   "observed_on": "2020-04-15",
+   "place": "Johnston Hill, Karori, Wellington, NZ",
+   "km_from_site": 1.65,
+   "near_site": true,
+   "observer": "stephen_hartley",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Stephen Hartley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/67012994/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/241793193",
+   "observed_on": "2024-09-13",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.6,
+   "near_site": true,
+   "observer": "peggydnew",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Peggy Newman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/430981772/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243757098",
+   "observed_on": "2024-09-20",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434701541/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233419065",
+   "observed_on": "2024-08-03",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.57,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/414828228/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/341496294",
+   "observed_on": "2026-03-01",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.75,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621692956/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/241786693",
+   "observed_on": "2024-09-14",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/430967786/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10214674",
+   "observed_on": "2018-03-13",
+   "place": "Kelburn Park, Kelburn, Wellington, NZ",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "chrystal1914",
+   "license": "CC BY 4.0",
+   "attribution": "(c) chrystal1914, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14113952/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57798772",
+   "observed_on": "2020-08-28",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/92224359/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/244060178",
+   "observed_on": "2024-09-21",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435290308/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/418817377",
+   "observed_on": "2026-11-28",
+   "place": "The Glen, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/771696138/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64343090",
+   "observed_on": "2020-11-07",
+   "place": "Wellington 6021, New Zealand",
+   "km_from_site": 2.45,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103429337/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10015531",
+   "observed_on": "2018-02-27",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.6,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13774413/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172479379",
+   "observed_on": "2023-07-12",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.96,
+   "near_site": true,
+   "observer": "rich_fuller",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299430310/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279660854",
+   "observed_on": "2025-05-08",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/502215652/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279660854",
+   "observed_on": "2025-05-08",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/502215661/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279660854",
+   "observed_on": "2025-05-08",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/502215657/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/92328980",
+   "observed_on": "2021-08-24",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.78,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/152862800/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209409884",
+   "observed_on": "2024-04-26",
+   "place": "Warwick Street at Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.51,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370588761/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/283838959",
+   "observed_on": "2025-05-25",
+   "place": "Glenmore St, Wellington, Wellington, NZ",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "frankashwood",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Frank Ashwood, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/510050663/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "n-kau-palm",
+  "common_name": "Nīkau palm",
+  "scientific_name": "Rhopalostylis sapida",
+  "inat_taxon_id": 85274,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "nīkau",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. 527 research-grade iNaturalist records within 3 km. Nīkau is named among the trees common in the valley before clearance (Wikipedia) and is on the 1996 checklist of indigenous plants of the sanctuary catchment. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy"
+  ],
+  "habitat": "Species in general: coastal to lowland forest in the warmer parts of New Zealand.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 1500,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Palm to 15 m. Bulging crownshaft 0.6 to 1 m long. Fronds to 3 m long with leaflets to 1 m. Flower sprays 20 to 40 cm long, emerging from sheaths about 30 cm by 15 cm. Fruit about 10 mm by 7 mm."
+  },
+  "appearance": "A palm with a stout green trunk ringed by grey-green leaf scars, topped by a smooth, bulging, dark green crownshaft that carries fronds up to 3 m long with closely set, upward-angled leaflets. Much-branched sprays of lilac to pink flowers emerge at the top of the trunk, followed by small fruit with red flesh.",
+  "behaviour": [
+   "Leaflets are closely set, sometimes overlapping, and held ascending rather than drooping (NZPCN).",
+   "Flower sprays are many-branched and sit at the top of the trunk (NZPCN).",
+   "Flowering and fruiting are spread over most of the year, so sprays at different stages can be present together (NZPCN months)."
+  ],
+  "seasonality": "Flowers November to April; fruit February to November (NZPCN).",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Place nīkau in sheltered gullies and damp lower slopes, mostly as young trunkless or short-trunked palms a few metres tall with a few taller ringed trunks. Draw the crown as an upswept shuttlecock of stiff fronds: in wind the whole frond rocks from its base and the leaflets rustle and clatter, but the trunk does not bend. Add a skirt of pinkish flower sprays or red fruit bunches under the crownshaft, with a kererū perched on the spray eating fruit (a pairing I am inferring, not from a fetched source) and insects around the flowers.",
+  "facts": [
+   {
+    "text": "Endemic palm of coastal and lowland forest in warmer districts, reaching 15 m.",
+    "source": "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/"
+   },
+   {
+    "text": "The trunk is green with grey-green ring scars; the crownshaft is 0.6 to 1 m long, dark green, smooth and bulging.",
+    "source": "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/"
+   },
+   {
+    "text": "Fronds reach 3 m with leaflets to 1 m that are closely set and held ascending.",
+    "source": "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/"
+   },
+   {
+    "text": "Flowers are lilac to pink on many-branched sprays 20 to 40 cm long at the top of the trunk, November to April.",
+    "source": "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/"
+   },
+   {
+    "text": "Fruit is about 10 mm by 7 mm with red flesh, February to November.",
+    "source": "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/"
+   },
+   {
+    "text": "Nīkau is named among the trees that were common in the valley before clearance.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "527 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/85274"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/rhopalostylis-sapida/",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://www.inaturalist.org/taxa/85274"
+  ],
+  "confidence_notes": "No fetched source names the birds or insects using nīkau flowers and fruit, and none describes where nīkau grows inside the sanctuary or how large the plants there are; many of the 527 records could be young or planted palms."
+ },
+ "research_file": "references/research/plants.json"
+}

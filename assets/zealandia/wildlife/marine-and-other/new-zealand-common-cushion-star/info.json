@@ -1,0 +1,608 @@
+{
+ "slug": "new-zealand-common-cushion-star",
+ "species_json_slug": "new-zealand-common-cushion-star",
+ "common_name": "New Zealand Common Cushion Star",
+ "scientific_name": "Patiriella regularis",
+ "inat_taxon_id": 354820,
+ "inat_url": "https://www.inaturalist.org/taxa/354820",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/new-zealand-common-cushion-star",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "not flagged on iNaturalist; classified by the pack lead from general knowledge",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 134,
+ "openly_licensed_observations_within_3km": 56,
+ "photos": [
+  {
+   "file": "new-zealand-common-cushion-star-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+    "lat": -41.2885633333,
+    "lng": 174.7799216667,
+    "km_from_site": 2.26,
+    "date": "2024-07-07",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/227677096",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403932776/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-common-cushion-star-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, New Zealand",
+    "lat": -41.2864603,
+    "lng": 174.776236,
+    "km_from_site": 1.98,
+    "date": "2018-07-20",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/16562392",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24941992/original.jpg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-common-cushion-star-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Lambton Harbour, Wellington 6011, New Zealand",
+    "lat": -41.2880670015,
+    "lng": 174.7795703262,
+    "km_from_site": 2.23,
+    "date": "2023-11-04",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/189913352",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332803911/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "new-zealand-common-cushion-star-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington Central, Wellington 6011, New Zealand",
+    "lat": -41.2886166667,
+    "lng": 174.7784,
+    "km_from_site": 2.13,
+    "date": "2024-04-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/211849356",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374446701/original.jpeg",
+   "width": 360,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/76481517",
+   "observed_on": "2021-05-02",
+   "place": "Wellington City, Wellington, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/125105344/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16545862",
+   "observed_on": "2018-06-23",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 1.98,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24913995/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/143457348",
+   "observed_on": "2022-12-01",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.33,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/246028359/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16545860",
+   "observed_on": "2018-07-20",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 1.98,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24913976/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114017938",
+   "observed_on": "2022-05-01",
+   "place": "Wellington Central, Wellington, New Zealand",
+   "km_from_site": 2.31,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192575985/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332568882",
+   "observed_on": "2025-12-29",
+   "place": "Jervois Quay, Lambton Ward, Wellington, NZ",
+   "km_from_site": 2.21,
+   "near_site": true,
+   "observer": "slob973",
+   "license": "CC BY 4.0",
+   "attribution": "(c) slob973, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603582549/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332568882",
+   "observed_on": "2025-12-29",
+   "place": "Jervois Quay, Lambton Ward, Wellington, NZ",
+   "km_from_site": 2.21,
+   "near_site": true,
+   "observer": "slob973",
+   "license": "CC BY 4.0",
+   "attribution": "(c) slob973, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603582548/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/273670521",
+   "observed_on": "2025-04-26",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.32,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/492161468/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/226088206",
+   "observed_on": "2024-06-30",
+   "place": "Oriental Bay, Wellington 6011, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/400917948/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888886",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852088/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/12290060",
+   "observed_on": "2018-04-28",
+   "place": "Wellington Harbour, Wellington",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "jacobl",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17677913/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888894",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852105/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888905",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852121/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888909",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852127/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269921777",
+   "observed_on": "2025-04-12",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.22,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485374776/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192176656",
+   "observed_on": "2023-11-26",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/337308902/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168843",
+   "observed_on": "2020-08-22",
+   "place": "Wellington 6011, New Zealand",
+   "km_from_site": 2.26,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165384/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168843",
+   "observed_on": "2020-08-22",
+   "place": "Wellington 6011, New Zealand",
+   "km_from_site": 2.26,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165398/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168843",
+   "observed_on": "2020-08-22",
+   "place": "Wellington 6011, New Zealand",
+   "km_from_site": 2.26,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165418/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168952",
+   "observed_on": "2020-08-22",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165818/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168952",
+   "observed_on": "2020-08-22",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165848/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168952",
+   "observed_on": "2020-08-22",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165871/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157509258",
+   "observed_on": "2023-04-29",
+   "place": "Taranaki Street Wharf Wellington Wellington Waterfront, Wellington 6011, New Zealand",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "katie931",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272331829/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157509258",
+   "observed_on": "2023-04-29",
+   "place": "Taranaki Street Wharf Wellington Wellington Waterfront, Wellington 6011, New Zealand",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "katie931",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272331873/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888881",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852073/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/211830902",
+   "observed_on": "2024-04-29",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.18,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374417642/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57164201",
+   "observed_on": "2020-08-21",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.28,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91157427/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57164201",
+   "observed_on": "2020-08-21",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.28,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91157444/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/226088161",
+   "observed_on": "2024-06-30",
+   "place": "Oriental Bay, Wellington 6011, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/400917322/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213266584",
+   "observed_on": "2024-05-03",
+   "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+   "km_from_site": 2.26,
+   "near_site": true,
+   "observer": "sigridjakob",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376892647/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210059696",
+   "observed_on": "2024-04-27",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371609868/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332568849",
+   "observed_on": "2025-12-29",
+   "place": "Jervois Quay, Lambton Ward, Wellington, NZ",
+   "km_from_site": 2.21,
+   "near_site": true,
+   "observer": "slob973",
+   "license": "CC BY 4.0",
+   "attribution": "(c) slob973, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603582455/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332568849",
+   "observed_on": "2025-12-29",
+   "place": "Jervois Quay, Lambton Ward, Wellington, NZ",
+   "km_from_site": 2.21,
+   "near_site": true,
+   "observer": "slob973",
+   "license": "CC BY 4.0",
+   "attribution": "(c) slob973, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603582456/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/77344159",
+   "observed_on": "2021-05-02",
+   "place": "Wellington Central, Wellington, New Zealand",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126482731/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888914",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852137/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/273672931",
+   "observed_on": "2025-04-26",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.32,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/492164949/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888940",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852188/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245888889",
+   "observed_on": "2024-09-23",
+   "place": "Lambton Harbour, Wellington 6011, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438852091/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18397051",
+   "observed_on": "2018-11-14",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "rosawoodsii",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Hilary Rose Dawson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28118933/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212525753",
+   "observed_on": "2024-04-27",
+   "place": "Wellington City Council, Wellington, New Zealand",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/375573017/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-common-cushion-star",
+  "common_name": "New Zealand Common Cushion Star",
+  "scientific_name": "Patiriella regularis",
+  "inat_taxon_id": 354820,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary. This is a sea animal, so the 134 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius, not from Zealandia's fenced inland valley. Native to New Zealand, found from North Cape to Stewart Island.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "rocks-and-cliffs",
+   "water-edge",
+   "mudflat-or-beach"
+  ],
+  "habitat": "Marine: shallow rocky reefs and sandy areas near the coast, cobble fields between the tides, and shallow to moderately deep rock pools (species in general).",
+  "elevation_or_depth_range": "Intertidal and shallow water; the page gives less than 1 m to 12 m for the low-salinity surface layer",
+  "size": {
+   "length_cm": 10,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Typically up to 10 cm across, with sizes varying greatly; the same page also says arm spread can reach 60 mm, so the two figures do not agree."
+  },
+  "appearance": "A flat, five-sided 'cushion' with five very short arms, so it looks like a pentagon more than a star. Most are blue, green or brown; orange, red and mottled ones also occur. About 2 percent have 4, 6, 7 or 8 arms.",
+  "behaviour": [
+   "An omnivore that mostly grazes crusts of coralline algae and micro-organisms off rock; also scavenges dead animals and eats sponges, worms, snails, bivalves, crustaceans and sea squirts.",
+   "Feeds by pushing its stomach out through its mouth and digesting food outside its body.",
+   "Spawns just after the longest day of the southern year, towards the end of December; egg production peaks in December to January.",
+   "Can also reproduce by splitting."
+  ],
+  "seasonality": "Present all year; spawning late December, with ovarian activity peaking December to January.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Use only in a coastal scene, never inside the sanctuary. Scatter 3 to 15 over the floor of a rock pool or on rocks and cobbles in very shallow water, in mixed colours (blue-green, brown, a few orange). Essentially still at viewing speed; at most a barely visible creep. Small: up to about 10 cm, most smaller, about the size of a biscuit.",
+  "facts": [
+   {
+    "text": "It is typically up to 10 cm across, pentagonal, with five short arms; about 2 percent of animals have 4, 6, 7 or 8 arms.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "Blues, greens and browns are the commonest colours; orange, red and mottled forms also occur.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "It lives on shallow rocky reefs and sandy areas near the coast, intertidal cobble fields and rock pools.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "It is an omnivore feeding mainly on crustose coralline algae and micro-organisms, and can evert its stomach to digest food outside the body.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "Spawning takes place towards the end of December, just after the southern hemisphere's longest day.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "It ranges from North Cape to Stewart Island and has spread to southern Australia and Tasmania, probably with nineteenth-century shellfish shipments.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "134 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/354820"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patiriella_regularis",
+   "https://www.inaturalist.org/taxa/354820"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), which gives no detail for Wellington and contains two size figures that do not agree (up to 10 cm across; arm spread to 60 mm). That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief. Movement is not described in the source."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

@@ -1,0 +1,1010 @@
+[
+  {
+    "slug": "house-mouse",
+    "common_name": "House Mouse",
+    "scientific_name": "Mus musculus",
+    "inat_taxon_id": 44705,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Introduced pest, and the only pest mammal living inside the predator fence. Mice were eradicated with the other mammals in 1999 to 2000 but were the one species that got back in, probably through small defects in the mesh; their numbers inside are monitored and controlled. A small fenced 'research area' inside the sanctuary is kept mouse-free for tuatara. 238 research-grade iNaturalist records within 3 km, a radius that also covers the surrounding suburb.",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "grass-and-low-plants", "boardwalk-and-trail-edge", "buildings-and-structures"],
+    "habitat": "Species in general: hidden places close to food, in nests built of soft material; lives alongside people as well as in the wild.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 10,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "11 to 30 g",
+      "notes": "length_cm is the upper end of head-and-body length (7.5 to 10 cm); the almost hairless tail adds another 5 to 10 cm."
+    },
+    "appearance": "A very small rodent with a pointed snout, large rounded ears and a long, almost hairless tail. Wild mice are grey or light brown to black, some with a paler belly.",
+    "behaviour": [
+      "Mostly active at dusk and at night, and avoids bright light. (https://en.wikipedia.org/wiki/House_mouse)",
+      "Moves at a run with a stride of about 4.5 cm; a good climber, swimmer and jumper that can leap about 45 cm straight up. (https://en.wikipedia.org/wiki/House_mouse)",
+      "Often rears up on its hind legs, propped on its tail, to look around. (https://en.wikipedia.org/wiki/House_mouse)",
+      "Omnivorous but eats mainly plant matter. (https://en.wikipedia.org/wiki/House_mouse)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (Wikipedia infobox; year not given). An introduced pest in New Zealand.",
+    "animation_notes": "INTERPRETATION: A daytime visitor would rarely see one. If shown at all, use it at dusk or night only: one tiny grey-brown shape running in short, fast bursts along the base of a log, a track edge or the foot of the fence, stopping to rear up and sniff, then vanishing into leaf litter. Never place it inside the mouse-free tuatara research area. It is a pest here, so keep it incidental rather than a featured animal.",
+    "facts": [
+      {"text": "House mice are the only excluded mammal that got back inside Zealandia's fence, probably through small mesh defects left from construction; their numbers are monitored and controlled.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "The 8.6 km fence, completed in 1999, has mouse-sized mesh, a curved top cap and an underground skirt, and was designed to exclude 14 introduced land mammals from deer down to mice.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "Zealandia's first tuatara were released into a separately fenced, mouse-free research area inside the sanctuary.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"},
+      {"text": "Head-and-body length is 7.5 to 10 cm, tail 5 to 10 cm and weight typically 11 to 30 g.", "source": "https://en.wikipedia.org/wiki/House_mouse"},
+      {"text": "238 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/44705"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/House_mouse",
+      "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/",
+      "https://www.inaturalist.org/taxa/44705"
+    ],
+    "confidence_notes": "Site status comes from Wikipedia's Zealandia article, not from Zealandia itself: Zealandia's own pages on mice and on the fence (news-stories/mice-and-conservation and news-stories/first-line-of-de-fence) could not be fetched. Sizes are for the species worldwide (Wikipedia). No figure for mouse numbers inside the fence was found."
+  },
+  {
+    "slug": "european-rabbit",
+    "common_name": "European Rabbit",
+    "scientific_name": "Oryctolagus cuniculus",
+    "inat_taxon_id": 43151,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Introduced pest, kept out by the fence. Rabbits are one of the 14 mammals the fence is designed to exclude, and all pest mammals inside were removed in 1999 to 2000; only mice are reported to have got back in. The 134 research-grade iNaturalist records within 3 km should therefore come from the suburb and reserves outside the fence (unverified: no fetched source discusses rabbits at the site).",
+    "where_seen": [],
+    "habitat_zones": ["grass-and-low-plants", "ground-and-leaf-litter"],
+    "habitat": "Species in general: grassy ground with burrow systems (warrens), most often dug into slopes and banks.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 38,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "1.5 to 3 kg",
+      "notes": "length_cm is the upper end of adult body length (36 to 38 cm). Tail 6.5 to 7 cm; ears 7 to 8 cm."
+    },
+    "appearance": "Greyish-brown fur with white or grey underparts and a brown patch on the chest. The underside of the short tail is white and shows clearly when the animal runs from danger.",
+    "behaviour": [
+      "Moves mainly by hopping, powered by hind legs much longer and stronger than the front legs. (https://en.wikipedia.org/wiki/European_rabbit)",
+      "Lives in warrens with entrances 10 to 50 cm across; a warren holds one to five adult males and one to eight adult females. (https://en.wikipedia.org/wiki/European_rabbit)",
+      "Grazes mainly on grasses and leaves. (https://en.wikipedia.org/wiki/European_rabbit)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Near Threatened in its native range (Wikipedia infobox). An introduced pest in New Zealand.",
+    "animation_notes": "INTERPRETATION: Do not place inside the sanctuary. Only relevant if the build shows the grass verges and hillsides outside the fence: two or three rabbits grazing on short grass near a bank, heads down with ears up, moving in short hops; when alarmed they bolt for a burrow with the white tail underside flashing.",
+    "facts": [
+      {"text": "Rabbits are among the 14 introduced mammals that Zealandia's fence is designed to exclude; all mammal pests inside were eradicated over about nine months from late 1999, and house mice are the only species reported to have re-entered.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "Adults are 36 to 38 cm long with a 6.5 to 7 cm tail and 7 to 8 cm ears, and weigh 1.5 to 3 kg.", "source": "https://en.wikipedia.org/wiki/European_rabbit"},
+      {"text": "134 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/43151"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/European_rabbit",
+      "https://www.inaturalist.org/taxa/43151"
+    ],
+    "confidence_notes": "Outside-the-fence status is inferred from the fence's design list and the eradication, both from Wikipedia; it is unverified against Zealandia's own pages, which could not be fetched. The Wikipedia page did not state the time of day rabbits are active. Sizes are for the species worldwide."
+  },
+  {
+    "slug": "black-rat",
+    "common_name": "Black Rat",
+    "scientific_name": "Rattus rattus",
+    "inat_taxon_id": 44575,
+    "group": "mammal",
+    "local_names": [
+      {"name": "ship rat", "language": "English (usual New Zealand name)", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"}
+    ],
+    "status_at_site": "Introduced pest, kept out by the fence. Ship rats are one of the 14 mammals the fence is designed to exclude and were eradicated inside it in 1999 to 2000. Rats occasionally breach the fence, often after storm-felled trees damage it, and are detected with tracking tunnels. The 127 research-grade iNaturalist records within 3 km are best read as coming from the suburb and reserves outside the fence.",
+    "where_seen": [],
+    "habitat_zones": ["tree-trunks-and-branches", "canopy", "ground-and-leaf-litter", "buildings-and-structures"],
+    "habitat": "Species in general: a climbing rat that prefers trees, nesting above ground; in towns it uses the dry upper levels of buildings.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 18,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "75 to 230 g",
+      "notes": "length_cm is the upper end of head-and-body length (12.75 to 18.25 cm). The tail is 15 to 22 cm, typically longer than the head and body together."
+    },
+    "appearance": "A slender rat, black to light brown with a paler underside, and a tail longer than its head and body.",
+    "behaviour": [
+      "Tends to forage after sunset. (https://en.wikipedia.org/wiki/Black_rat)",
+      "A very good climber that prefers trees, where it builds ball-shaped nests of shredded sticks and leaves. (https://en.wikipedia.org/wiki/Black_rat)",
+      "A generalist omnivore eating seeds, fruit, leaves, fungi, invertebrates and some vertebrates; in New Zealand it raids the nests of native birds. (https://en.wikipedia.org/wiki/Black_rat)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (Wikipedia infobox, citing a 2021 assessment). An introduced pest in New Zealand.",
+    "animation_notes": "INTERPRETATION: Do not place inside the sanctuary; its absence is the point of the fence. Only relevant for a night scene outside the fence: a single dark rat running along a branch or fence rail with its long tail held out for balance.",
+    "facts": [
+      {"text": "Ship rats are among the 14 introduced mammals Zealandia's fence is designed to exclude; occasional breaches by rats and weasels, often after storm-felled trees, are picked up with tracking tunnels.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "Head-and-body length is 12.75 to 18.25 cm, the tail 15 to 22 cm and weight 75 to 230 g.", "source": "https://en.wikipedia.org/wiki/Black_rat"},
+      {"text": "Black rats spread across the North Island from about the early 1860s and became New Zealand's dominant rat; they destroy native birds' nests.", "source": "https://en.wikipedia.org/wiki/Black_rat"},
+      {"text": "127 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/44575"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/Black_rat",
+      "https://www.inaturalist.org/taxa/44575"
+    ],
+    "confidence_notes": "Site status is from Wikipedia's Zealandia article; Zealandia's own fence pages could not be fetched. The article does not say which rat species breach the fence. Sizes are for the species worldwide."
+  },
+  {
+    "slug": "brown-rat",
+    "common_name": "Brown Rat",
+    "scientific_name": "Rattus norvegicus",
+    "inat_taxon_id": 44576,
+    "group": "mammal",
+    "local_names": [
+      {"name": "Norway rat", "language": "English (usual New Zealand name)", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"}
+    ],
+    "status_at_site": "Introduced pest, kept out by the fence. Norway rats are one of the 14 mammals the fence is designed to exclude and were eradicated inside it in 1999 to 2000. Rats occasionally breach the fence and are detected with tracking tunnels. The 112 research-grade iNaturalist records within 3 km are best read as coming from the city and suburb outside the fence.",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "water-edge", "buildings-and-structures"],
+    "habitat": "Species in general: damp places such as river banks, and above all human-made places such as sewers, alleys, cellars and buildings; it digs burrow systems.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 28,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "140 to 500 g; breeding wild rats are often under 300 g",
+      "notes": "length_cm is the upper end of head-and-body length (15 to 28 cm). The tail is 10.5 to 24 cm, shorter than the head and body, which separates it from the black (ship) rat."
+    },
+    "appearance": "A heavy-bodied rat, brown or dark grey above with paler grey or brown underparts, and a tail shorter than its head and body. It can weigh twice as much as a black rat.",
+    "behaviour": [
+      "Nocturnal. (https://en.wikipedia.org/wiki/Brown_rat)",
+      "A good swimmer both on the surface and underwater, and a strong digger that makes extensive burrow systems. (https://en.wikipedia.org/wiki/Brown_rat)",
+      "Lives in large groups with a hierarchy, in burrows or below-ground spaces such as sewers and cellars. (https://en.wikipedia.org/wiki/Brown_rat)",
+      "A true omnivore; in cities it mostly eats discarded human food. (https://en.wikipedia.org/wiki/Brown_rat)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (Wikipedia infobox; year not given). An introduced pest in New Zealand.",
+    "animation_notes": "INTERPRETATION: Do not place inside the sanctuary. Only relevant for a night scene outside the fence, near buildings, drains or a stream bank: one bulky brown rat moving low along the ground beside a wall or the water's edge, pausing to sniff, able to slip into water and swim.",
+    "facts": [
+      {"text": "Norway rats are among the 14 introduced mammals Zealandia's fence is designed to exclude; all mammal pests inside were eradicated over about nine months from late 1999.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "Head-and-body length is 15 to 28 cm, the tail 10.5 to 24 cm and weight 140 to 500 g.", "source": "https://en.wikipedia.org/wiki/Brown_rat"},
+      {"text": "Brown rats probably reached New Zealand before 1800.", "source": "https://en.wikipedia.org/wiki/Brown_rat"},
+      {"text": "112 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/44576"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/Brown_rat",
+      "https://www.inaturalist.org/taxa/44576"
+    ],
+    "confidence_notes": "Site status is from Wikipedia's Zealandia article; Zealandia's own fence pages could not be fetched. The article does not say which rat species breach the fence. Sizes are for the species worldwide."
+  },
+  {
+    "slug": "common-hedgehog",
+    "common_name": "Common Hedgehog",
+    "scientific_name": "Erinaceus europaeus",
+    "inat_taxon_id": 43042,
+    "group": "mammal",
+    "local_names": [
+      {"name": "European hedgehog", "language": "English (alternative name)", "source": "https://en.wikipedia.org/wiki/European_hedgehog"}
+    ],
+    "status_at_site": "Introduced pest, kept out by the fence. Hedgehogs are one of the 14 mammals the fence is designed to exclude and were eradicated inside it in 1999 to 2000; only mice are reported to have got back in. The 109 research-grade iNaturalist records within 3 km are best read as coming from the gardens and reserves of the suburb outside the fence.",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "grass-and-low-plants"],
+    "habitat": "Species in general: ground dweller that rests by day in a nest, often under roots or branches.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 26,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "adults average about 800 g in summer and can exceed 1,100 g; few wild animals pass 1,600 g",
+      "notes": "length_cm is head-and-body length of a large adult (260 mm or more). Tail 2 to 3 cm."
+    },
+    "appearance": "A rounded, brownish animal covered over most of its body with up to 6,000 brown and white spines.",
+    "behaviour": [
+      "Largely nocturnal, walking with a hesitant gait and often stopping to smell the air. (https://en.wikipedia.org/wiki/European_hedgehog)",
+      "Rolls into a spiny ball when alarmed. (https://en.wikipedia.org/wiki/European_hedgehog)",
+      "Eats mostly earthworms, snails, slugs, beetles and other insects, and also some eggs, lizards and frogs. (https://en.wikipedia.org/wiki/European_hedgehog)",
+      "In New Zealand hibernation lasts only about three months a year. (https://en.wikipedia.org/wiki/European_hedgehog)"
+    ],
+    "seasonality": "In New Zealand it hibernates for only about three months a year (months not given in the source).",
+    "conservation_status": "IUCN Near Threatened in its native range (2024 assessment, per Wikipedia). An introduced pest in New Zealand.",
+    "animation_notes": "INTERPRETATION: Do not place inside the sanctuary. Only relevant for a night scene in the suburb outside the fence: one hedgehog shuffling slowly across a lawn with its nose down, stopping often to sniff, and curling into a ball if approached.",
+    "facts": [
+      {"text": "Hedgehogs are among the 14 introduced mammals Zealandia's fence is designed to exclude; all mammal pests inside were eradicated over about nine months from late 1999.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "Large adults reach 260 mm or more in head-and-body length; summer adults average about 800 g.", "source": "https://en.wikipedia.org/wiki/European_hedgehog"},
+      {"text": "Hedgehogs were brought to New Zealand from England and Scotland between the 1860s and 1890s.", "source": "https://en.wikipedia.org/wiki/European_hedgehog"},
+      {"text": "109 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/43042"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/European_hedgehog",
+      "https://www.inaturalist.org/taxa/43042"
+    ],
+    "confidence_notes": "Site status is from Wikipedia's Zealandia article; Zealandia's own fence pages could not be fetched. Sizes are for the species in general, mostly from European data."
+  },
+  {
+    "slug": "long-nosed-fur-seal",
+    "common_name": "Long-nosed Fur Seal",
+    "scientific_name": "Arctocephalus forsteri",
+    "inat_taxon_id": 41752,
+    "group": "mammal",
+    "local_names": [
+      {"name": "kekeno", "language": "te reo Māori", "source": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/"},
+      {"name": "New Zealand fur seal", "language": "English (usual New Zealand name)", "source": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/"}
+    ],
+    "status_at_site": "Native marine mammal that does not occur in the sanctuary. Zealandia is a fenced inland valley with freshwater reservoirs, and fur seals live on rocky sea shores; the 90 research-grade iNaturalist records attributed to the site's surroundings must come from the Wellington coastline, not from inside or beside the fence (which stretch of coast is unverified).",
+    "where_seen": [],
+    "habitat_zones": ["rocks-and-cliffs", "open-water", "underwater"],
+    "habitat": "Species in general: rocky sea shores around mainland New Zealand and its offshore islands, and the sea beyond.",
+    "elevation_or_depth_range": "Sea level; dives of about 312 m (females) and 380 m (males) are recorded",
+    "size": {
+      "length_cm": 200,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males up to 160 kg (average about 126 kg); females 30 to 50 kg",
+      "notes": "length_cm is for a large male (up to 2 m); females reach about 1.5 m."
+    },
+    "appearance": "A seal with a pointed nose, long pale whiskers and small external ears. The coat is grey-brown on the back and paler on the belly, with white-tipped hairs that can make it look silvery. The hind flippers turn forward. Males are far bigger than females.",
+    "behaviour": [
+      "Rests on rocky shores; a strong swimmer, and young animals sometimes turn up in backyards, drains and streets. (https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/)",
+      "Most dives last one to two minutes, though long deep dives are recorded. (https://en.wikipedia.org/wiki/Arctocephalus_forsteri)",
+      "Eats squid, octopus, fish and some birds. (https://en.wikipedia.org/wiki/Arctocephalus_forsteri)"
+    ],
+    "seasonality": "Species in general: males claim breeding territories in late October and females come ashore between November and January.",
+    "conservation_status": "IUCN Least Concern (2015 assessment, per Wikipedia). New Zealand: Not Threatened (DOC).",
+    "animation_notes": "INTERPRETATION: Leave out of the Zealandia scene entirely; it is a coastal animal and would be wrong anywhere in the valley. If a Wellington shoreline scene is ever built: one or two seals lying on wave-washed rocks, mostly asleep, occasionally lifting the head, scratching with a flipper or shuffling a few steps on all four flippers.",
+    "facts": [
+      {"text": "Kekeno are New Zealand's most common seal, live on rocky shores and have a growing population; the last total estimate was 200,000 in 2001.", "source": "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/"},
+      {"text": "Males can reach 2 m and 160 kg; females reach about 1.5 m and average 30 to 50 kg.", "source": "https://en.wikipedia.org/wiki/Arctocephalus_forsteri"},
+      {"text": "Zealandia is a 225 ha valley enclosed by an 8.6 km fence, holding two former water-supply reservoirs.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "90 research-grade iNaturalist records near the site (within the record search radius).", "source": "https://www.inaturalist.org/taxa/41752"}
+    ],
+    "sources": [
+      "https://www.doc.govt.nz/nature/native-animals/marine-mammals/seals/nz-fur-seal/",
+      "https://en.wikipedia.org/wiki/Arctocephalus_forsteri",
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://www.inaturalist.org/taxa/41752"
+    ],
+    "confidence_notes": "No source ties fur seals to a particular spot near the sanctuary; the 90 records must come from whatever part of the Wellington shoreline falls inside the record radius (probably the harbour waterfront, which is unverified). Not relevant to the sanctuary itself. Sizes are from Wikipedia; DOC's page gives none."
+  },
+  {
+    "slug": "common-brushtail-possum",
+    "common_name": "Common Brushtail Possum",
+    "scientific_name": "Trichosurus vulpecula",
+    "inat_taxon_id": 42808,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Introduced pest (from Australia), kept out by the fence. Possums are one of the 14 mammals the fence is designed to exclude and were eradicated inside it in 1999 to 2000; only mice are reported to have got back in. The 65 research-grade iNaturalist records within 3 km are best read as coming from the suburb and reserves outside the fence.",
+    "where_seen": [],
+    "habitat_zones": ["tree-trunks-and-branches", "canopy", "buildings-and-structures"],
+    "habitat": "Species in general: lives largely in trees, denning by day in tree hollows, caves and the roof spaces of houses.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 58,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "1.2 to 4.5 kg",
+      "notes": "length_cm is the upper end of head-and-body length (32 to 58 cm); the bushy tail adds 24 to 40 cm. Males are generally larger."
+    },
+    "appearance": "A cat-sized marsupial with large pointed ears and a bushy, gripping tail that is bare underneath at the tip. Fur colour varies: silver-grey, brown, black or gold.",
+    "behaviour": [
+      "Nocturnal and largely tree-living. (https://en.wikipedia.org/wiki/Common_brushtail_possum)",
+      "Mostly solitary, keeping others away with scent marks and calls: clicks, grunts, hisses, chattering, coughs and screeches. (https://en.wikipedia.org/wiki/Common_brushtail_possum)",
+      "Eats mainly leaves, plus flowers, shoots, fruit, seeds, insects, and birds' eggs and chicks. (https://en.wikipedia.org/wiki/Common_brushtail_possum)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (Wikipedia infobox; year not given). An introduced pest in New Zealand.",
+    "animation_notes": "INTERPRETATION: Do not place inside the sanctuary; keeping it out is the point of the fence. Only relevant for a night scene outside the fence: a single possum sitting in a tree fork or walking along a branch or fence top, tail curled round a branch, eyes shining in torchlight.",
+    "facts": [
+      {"text": "Possums are among the 14 introduced mammals Zealandia's fence is designed to exclude; all mammal pests inside were eradicated over about nine months from late 1999.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "Head-and-body length is 32 to 58 cm, the tail 24 to 40 cm and weight 1.2 to 4.5 kg.", "source": "https://en.wikipedia.org/wiki/Common_brushtail_possum"},
+      {"text": "Possums were introduced to New Zealand in the 1850s for a fur industry and are now a major threat to native forests and birds, with an estimated 30 million animals.", "source": "https://en.wikipedia.org/wiki/Common_brushtail_possum"},
+      {"text": "65 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/42808"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/Common_brushtail_possum",
+      "https://www.inaturalist.org/taxa/42808"
+    ],
+    "confidence_notes": "Site status is from Wikipedia's Zealandia article; Zealandia's own fence pages could not be fetched. No Māori name was found in the pages fetched. Sizes are for the species across its range."
+  },
+  {
+    "slug": "domestic-cat",
+    "common_name": "Domestic Cat",
+    "scientific_name": "Felis catus",
+    "inat_taxon_id": 118552,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Introduced predator, kept out by the fence. 'Wild cats' are one of the 14 mammals the fence is designed to exclude, and all pest mammals inside were removed in 1999 to 2000. The 34 research-grade iNaturalist records within 3 km are from the surrounding suburb, outside the fence (unverified whether they are pets or feral cats).",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "grass-and-low-plants", "buildings-and-structures"],
+    "habitat": "Species in general: lives alongside people; outdoor cats hunt in gardens, scrub and open ground and like high perches.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 46,
+      "height_cm": 24,
+      "wingspan_cm": null,
+      "weight": "4 to 5 kg",
+      "notes": "length_cm is average head-and-body length (about 46 cm); the tail adds about 30 cm. Shoulder height is 23 to 25 cm."
+    },
+    "appearance": "The familiar house cat; coat colour and pattern vary widely.",
+    "behaviour": [
+      "Most active around dawn and dusk; outdoor cats are active day and night, a little more at night. (https://en.wikipedia.org/wiki/Cat)",
+      "Hunts alone, either stalking prey or waiting in ambush; it tends to stalk birds. (https://en.wikipedia.org/wiki/Cat)",
+      "Likes to perch in high places such as tree branches, and sleeps 12 to 16 hours a day. (https://en.wikipedia.org/wiki/Cat)"
+    ],
+    "seasonality": null,
+    "conservation_status": "Domesticated species; no IUCN category found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Do not place inside the sanctuary. Cats are one of the predators the fence exists to keep away from ground-living birds, lizards and tuatara. Only relevant, if at all, as a pet sitting on a wall or lawn in a suburban scene outside the fence.",
+    "facts": [
+      {"text": "Wild cats are among the 14 introduced mammals Zealandia's fence is designed to exclude; the fence has a curved top cap to stop animals climbing over.", "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"},
+      {"text": "An adult domestic cat averages about 46 cm in head-and-body length, 23 to 25 cm at the shoulder, with a tail of about 30 cm, and weighs 4 to 5 kg.", "source": "https://en.wikipedia.org/wiki/Cat"},
+      {"text": "34 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/118552"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+      "https://en.wikipedia.org/wiki/Cat",
+      "https://www.inaturalist.org/taxa/118552"
+    ],
+    "confidence_notes": "Site status is from Wikipedia's Zealandia article; Zealandia's own fence pages could not be fetched. No source was fetched on cats in the suburbs around the sanctuary. Sizes are general averages for domestic cats."
+  },
+  {
+    "slug": "new-zealand-grass-skink",
+    "common_name": "New Zealand Grass Skink",
+    "scientific_name": "Oligosoma polychroma",
+    "inat_taxon_id": 37864,
+    "group": "reptile",
+    "local_names": [
+      {"name": "mokomoko", "language": "te reo Māori (general word for skinks and geckos, not specific to this species)", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"},
+      {"name": "northern grass skink; common skink", "language": "English (alternative names)", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma"}
+    ],
+    "status_at_site": "Native. The evidence for this site is mainly the iNaturalist count: 272 research-grade records within 3 km, the most of any reptile in this list. That radius takes in the surrounding suburb, so not all records are inside the predator fence. Zealandia's reptile page says skinks and geckos sun themselves in vegetation along the track sides by day, but the Zealandia pages fetched do not name this species. Wellington is inside its natural range and it also lives in suburban habitats (species in general).",
+    "where_seen": [
+      "Vegetation along the sides of tracks, by day (Zealandia's statement about skinks and geckos in general, not about this species by name)"
+    ],
+    "habitat_zones": ["grass-and-low-plants", "ground-and-leaf-litter", "boardwalk-and-trail-edge", "rocks-and-cliffs"],
+    "habitat": "Species in general: coastal vegetation, rock piles, grassland, flaxland, shrubland, scree, forest margins, tussock and suburban habitats. When inactive it shelters in dense vegetation or under rocks and logs.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 16,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to at least 5 g",
+      "notes": "Sourced figure is snout-vent length (SVL) up to 80 mm, with a tail equal to or slightly longer than the body. The 16 cm total is derived from that ratio and is a maximum for a large adult with an intact tail; it is not a quoted figure."
+    },
+    "appearance": "A small, slim brown skink with a short blunt snout. The pattern varies a lot: brown back, cream or pale-brown stripes along the upper sides and a broad dark-brown stripe along each flank. The belly is plain grey, brown or yellow with no speckling.",
+    "behaviour": [
+      "Active by day, bold and strongly sun-loving; often seen basking fully exposed in sunny spots (species in general). (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma)",
+      "At Zealandia, skinks and geckos sun themselves in vegetation along the sides of tracks during the day and are well camouflaged. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/)",
+      "An active hunter of small invertebrates such as spiders, insects, isopods and molluscs; also eats berries and fruit of native plants. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma)",
+      "Thought to be largely solitary but often lives in high-density colonies, so several can be visible in one sunny patch. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma)",
+      "Retreats into dense vegetation or under rocks and logs when not active. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma)"
+    ],
+    "seasonality": "Species in general: mating reported in March; females give birth once a year to up to six live young in mid to late summer (January to February). Months of activity at the site were not found in the sources fetched.",
+    "conservation_status": "New Zealand Threat Classification: Not Threatened (NZ Herpetological Society page). IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: The lizard a daytime visitor is most likely to notice. Place it low down on sunny track edges, grass tussocks, flax bases, log tops and rock piles, never high in trees. Loop: lying flat and still in a sun patch with head up, then a sudden fast dart of 20 to 50 cm, stop, tongue flick, another dart. When the viewer comes within a metre or two it shoots into the nearest clump of grass or under a log. Show two to five scattered through one sunny bank rather than a single animal, each keeping its own basking spot. Do not show it out in cold, wet or dark conditions.",
+    "facts": [
+      {"text": "Snout-vent length reaches 80 mm, the tail is equal to or slightly longer than the body, and weight reaches at least 5 g (species in general).", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma"},
+      {"text": "It is diurnal, bold and strongly heliothermic, often basking fully exposed in sunny areas (species in general).", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma"},
+      {"text": "Its range runs from the central North Island to Wellington and, in the South Island, from Nelson down the West Coast to Hokitika.", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma"},
+      {"text": "It lives up to four years in the wild and up to six in captivity.", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma"},
+      {"text": "At Zealandia, lizards are prey for native birds and tuatara, and act as pollinators, seed dispersers and insect predators.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"},
+      {"text": "272 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/37864"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-polychroma",
+      "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/",
+      "https://www.inaturalist.org/taxa/37864"
+    ],
+    "confidence_notes": "Zealandia's own skink page (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/skinks/) could not be fetched, so there is no Zealandia statement naming this species or its numbers inside the fence. This species is one member of a group formerly lumped as the 'common skink' (Oligosoma nigriplantare polychroma). Total length is derived from the SVL and tail ratio, not quoted. No IUCN category was found."
+  },
+  {
+    "slug": "tuatara",
+    "common_name": "Tuatara",
+    "scientific_name": "Sphenodon punctatus",
+    "inat_taxon_id": 200834,
+    "group": "reptile",
+    "local_names": [
+      {"name": "tuatara", "language": "te reo Māori (the name means 'spiny back' or 'peaks on the back')", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"}
+    ],
+    "status_at_site": "Reintroduced; a breeding wild population lives inside the predator fence only. 70 tuatara from Takapourewa (Stephens Island), gifted by Ngāti Koata, were released in 2005 (60 into a fenced, mouse-free 'research area' and 10 outside it with radio transmitters) and 130 more from the same island in 2007. Breeding was first recorded in 2009, the wild population is now described as 'in the hundreds', and tuatara are seen and breed both inside and outside the research area. 126 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "The fenced, mouse-free 'research area': by day tuatara are often found basking in sunny patches of the bank behind the mouse-proof fence; magnetic tuatara stickers on that fence mark recent volunteer sightings",
+      "Throughout the valley, including some grassed areas; in spring and summer often in the middle of tracks",
+      "On the ground near burrow entrances across the sanctuary"
+    ],
+    "habitat_zones": ["ground-and-leaf-litter", "boardwalk-and-trail-edge", "grass-and-low-plants"],
+    "habitat": "At Zealandia: the forest floor, earth banks, track edges and some grassed areas throughout the valley, usually close to a burrow. Species in general: coastal forest and clearings on offshore islands, living in burrows that it digs itself or takes over from seabirds.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 50,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males up to 1.5 kg (Zealandia and DOC); the NZ Herpetological Society gives males up to 1 kg and females up to 0.5 kg",
+      "notes": "50 cm is the total length of an adult male (Zealandia: 'reach 50 cm'; DOC: 'about 0.5 metres'). Snout-vent length is 200 to 280 mm with the tail equal to or slightly longer than the body (NZ Herpetological Society). Males are larger than females. Hatchlings are about 10 cm long. Tuatara keep growing until about 35 years old."
+    },
+    "appearance": "A stocky, lizard-like reptile and New Zealand's largest. Olive-green to slate grey, ochre or burnt orange, often with fine speckles, streaks or blotches; the soft skin is shed at least once a year and the colour can change over a lifetime. A crest of soft spines runs along the back of the head, the back and the tail: larger in males, smaller and neater in females. Adults have a ridge from each eye to the snout and no external ear hole. Founder animals at Zealandia can be identified by beads at the back of the neck. Hatchlings are about 10 cm long.",
+    "behaviour": [
+      "At Zealandia it is most active at night, when it hunts, but is often seen basking during the day when it is warm. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/)",
+      "Adults are nocturnal but will sun-bask; young tuatara are active by day, which is linked to adults eating young (species in general). (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+      "An ambush hunter: it keeps still and relies on camouflage, which makes it hard to spot. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/)",
+      "Lives in a burrow and is usually seen on the ground near it, often basking near the burrow entrance. (https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm)",
+      "In spring and summer it is often seen in the middle of tracks, and scrambles into the undergrowth when disturbed. (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/)",
+      "Solitary, though several may share a burrow system; both sexes fiercely defend their own tunnel section and territory, and males croak during confrontations. (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+      "Basks in sunny places and stays in its burrow when temperatures are low; it can be active in cool weather and does not thrive in constant temperatures above 25 °C. (https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/)",
+      "Can be active at temperatures as low as 5 °C and commonly hibernates in winter (species in general). (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+      "Eats mainly invertebrates: wētā, beetles, worms, millipedes and spiders; also lizards, and sometimes its own young. (https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/)",
+      "In the midsummer mating season males raise the crest, deepen in colour and display to females. (https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus)",
+      "When researchers probed burrows with a wire, tuatara took it for a predator and bolted straight out of the burrow. (https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well)"
+    ],
+    "seasonality": "Present all year. Zealandia says tuatara are often seen on tracks in spring and summer and bask by day when it is warm. Species in general: mating in midsummer; commonly hibernates in winter and stays in the burrow when it is cold.",
+    "conservation_status": "New Zealand Threat Classification: 'At Risk – Relict' on DOC's species page; Zealandia and the NZ Herpetological Society give 'At Risk – Uncommon'. IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Place single adults on the ground at a burrow mouth in a sunny earth bank, or at the edge or middle of a track; never in trees or water. Daytime loop: almost motionless basking, belly flat on the ground and head slightly raised, with only slow breathing, an occasional blink and a slow head turn; every few minutes a slow, deliberate walk of a body length or two to follow the sun. If the viewer comes very close, a sudden fast scramble into undergrowth or down the burrow. Show one animal per burrow, with any second animal several metres away, since both sexes defend their own patch. At night it sits at the burrow entrance and makes a short lunge at a passing wētā or beetle. Warm, sunny spring and summer days are the best match for a visible tuatara; on a cold winter day show an empty burrow mouth instead. Small juveniles (10 to 20 cm) can be shown active by day, well away from adults. Scale check: an adult male is about half a metre long including the tail.",
+    "facts": [
+      {"text": "70 tuatara from Takapourewa (Stephens Island) were released at Zealandia in 2005 and another 130 in 2007.", "source": "https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well"},
+      {"text": "The 2005 animals were split: 60 went into a fenced, mouse-free research area and 10, wearing transmitters, were released outside it. This was the first translocation of tuatara back to the New Zealand mainland.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"},
+      {"text": "The tuatara were gifted by Ngāti Koata; successful breeding was first recorded in 2009 and the wild population is now 'in the hundreds'.", "source": "https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm"},
+      {"text": "A three-day survey in December 2015 found 69 tuatara, 21 of them born in the sanctuary, plus females carrying eggs.", "source": "https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well"},
+      {"text": "Adult males reach about 50 cm and up to 1.5 kg; hatchlings are about 10 cm long.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"},
+      {"text": "Snout-vent length is 200 to 280 mm; females weigh up to 0.5 kg and males up to 1 kg (a lower male figure than Zealandia's and DOC's).", "source": "https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus"},
+      {"text": "Average lifespan is about 60 years and they can live to 100; they keep growing until about 35.", "source": "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/"},
+      {"text": "Females lay a clutch only every four years and young take about 13 years to mature; warmer incubation produces more males.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"},
+      {"text": "Founder tuatara can be identified by beads at the back of the neck, and every translocated animal carries a PIT tag.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"},
+      {"text": "Tuatara are the only living members of the order Rhynchocephalia and are not lizards; the light-sensitive 'third eye' on top of the head is not used for seeing.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/"},
+      {"text": "Zealandia was the first mainland site to establish a successful wild tuatara population, and visitors can readily meet them on walks.", "source": "https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm"},
+      {"text": "126 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/200834"}
+    ],
+    "sources": [
+      "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/tuatara/",
+      "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/",
+      "https://www.reptiles.org.nz/herpetofauna/native/sphenodon-punctatus",
+      "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/",
+      "https://www.rnz.co.nz/news/national/293692/last-survivors-of-reptilian-order-doing-well",
+      "https://www.scoop.co.nz/stories/AK2312/S00012/tuatara-siblings-move-to-wellington-zoo-as-zealandia-ecosanctuarys-wild-population-flourishes.htm",
+      "https://www.inaturalist.org/taxa/200834"
+    ],
+    "confidence_notes": "Male weight conflicts between sources: 1.5 kg (Zealandia, DOC) versus 1 kg (NZ Herpetological Society). New Zealand threat category conflicts: DOC's page says At Risk – Relict, the other two say At Risk – Uncommon. No IUCN category was found in fetched pages. No current population count for Zealandia was found beyond 'in the hundreds'. Zealandia's page does not name the tracks where tuatara are seen; the 'research area' is the only named spot. The Scoop item is a Zealandia and Wellington Zoo press release."
+  },
+  {
+    "slug": "ngahere-gecko",
+    "common_name": "Ngahere Gecko",
+    "scientific_name": "Mokopirirakau southern north island",
+    "inat_taxon_id": 384811,
+    "group": "reptile",
+    "local_names": [
+      {"name": "ngahere gecko (ngahere is the Māori word for forest)", "language": "te reo Māori / English", "source": "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island"},
+      {"name": "mokomoko", "language": "te reo Māori (general word for skinks and geckos)", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"},
+      {"name": "Southern North Island forest gecko", "language": "English (alternative name)", "source": "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island"}
+    ],
+    "status_at_site": "Native and naturally present: Zealandia says surveys have confirmed it in the sanctuary and that it is local to Wellington. It is cryptic, numbers inside the fence are unknown, and lizards can move in and out through the fence on their own. 35 research-grade iNaturalist records near the site. No reintroduction is mentioned in the sources fetched.",
+    "where_seen": [
+      "A rock crack (photo on Zealandia's reptile page; the spot is not named)"
+    ],
+    "habitat_zones": ["tree-trunks-and-branches", "shrubs-and-understorey", "rocks-and-cliffs"],
+    "habitat": "Species in general: swamps, scrubland and mature beech, podocarp and broadleaf forest; mainly lives in trees and shrubs.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 19,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Sourced figure is snout-vent length (SVL) up to 96 mm with the tail longer than the body, so a large adult with an intact tail is a little over 19 cm in total; the total is derived, not quoted. The source lists weight as unknown."
+    },
+    "appearance": "A bark-patterned gecko, light grey to dark brown or reddish brown, with rows of V or W shaped blotches along the back. The belly is white, beige or cream speckled with brown. The inside of the mouth is bright orange and the tongue orange-pink, which shows when it gapes.",
+    "behaviour": [
+      "Mainly nocturnal, but also active by day as a strong sun-basker (species in general). (https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island)",
+      "Mostly lives in trees and shrubs, using its strongly prehensile tail as a climbing aid like a third limb. (https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island)",
+      "When threatened it may gape, showing the orange mouth, and give a high-pitched squeal. (https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island)",
+      "Solitary; only rarely found sharing a refuge. Males are aggressive to other males, especially in the breeding season. (https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island)",
+      "Eats mostly flying insects (moths, flies, beetles) and small spiders, plus nectar, small fruits and honeydew from scale insects when in season. (https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island)",
+      "Zealandia describes its geckos as cryptic and inconspicuous. (https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures)"
+    ],
+    "seasonality": "Species in general: breeding about June to August; one or two live young born usually from around February. Months of activity at the site were not found.",
+    "conservation_status": "New Zealand Threat Classification: At Risk – Declining (NZ Herpetological Society page). IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: A daytime visitor would rarely see this gecko; it is mainly a night animal and superbly camouflaged. Place a single animal pressed flat against a lichen-covered trunk, branch fork or rock crack, 1 to 4 m up, with the tail curled around a twig. Daytime loop: motionless, half out of a crevice in a sun fleck, with a slow eye-lick or tiny shift of the head once in a long while. Night loop: slow, deliberate climbing along a branch with the tail gripping, pausing to lap at flowers or honeydew or to snap at a moth. One per tree; never in groups. If a threat display is wanted, a brief open-mouth gape showing bright orange.",
+    "facts": [
+      {"text": "Zealandia surveys have confirmed ngahere gecko in the sanctuary; it is light grey to dark brown with rows of V or W shaped blotches and a bright orange mouth and tongue.", "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"},
+      {"text": "Geckos are cryptic, so Zealandia does not know how many are in the sanctuary, and lizards can move in and out through the fence on their own.", "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"},
+      {"text": "Snout-vent length reaches 96 mm and the tail is longer than the body (species in general).", "source": "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island"},
+      {"text": "It is found in the south-eastern North Island from East Cape to Whanganui and through the Wellington region, including Kapiti Island; it has been translocated to Mana and Matiu/Somes islands.", "source": "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island"},
+      {"text": "Captive animals have reached about 30 years.", "source": "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island"},
+      {"text": "It gives birth to one or two live young rather than laying eggs.", "source": "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island"},
+      {"text": "35 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/384811"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/native/mokopirirakau-southern-north-island",
+      "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures",
+      "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/",
+      "https://www.inaturalist.org/taxa/384811"
+    ],
+    "confidence_notes": "This is an undescribed species with a tag name ('southern North Island'), formerly treated as part of the forest gecko. Zealandia's current gecko page (https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/geckos/) could not be fetched; site facts come from an older Zealandia news article that gives no locations or counts. Weight is unknown per the source. Total length is derived from SVL. The NZ Herpetological Society page does not say where it shelters by day."
+  },
+  {
+    "slug": "southern-bell-frog",
+    "common_name": "Southern Bell Frog",
+    "scientific_name": "Ranoidea raniformis",
+    "inat_taxon_id": 517107,
+    "group": "amphibian",
+    "local_names": [
+      {"name": "growling grass frog", "language": "English (Australian name)", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"}
+    ],
+    "status_at_site": "Introduced (an Australian frog naturalised in New Zealand since the 1860s), not a native. The only evidence for this site is the iNaturalist count: 20 research-grade records within 3 km, a radius that includes the surrounding suburb. None of the Zealandia pages fetched mentions this frog, so whether it lives inside the predator fence is not established.",
+    "where_seen": [],
+    "habitat_zones": ["water-edge", "open-water", "grass-and-low-plants"],
+    "habitat": "Species in New Zealand generally: semi-aquatic, around ponds, streams, swamps, ditches, farmland and urban areas with water nearby.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 10,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 50 g",
+      "notes": "Snout-vent length: females 100 mm or more, males up to 65 mm. Newly metamorphosed froglets are 25 to 35 mm. Tadpoles grow to as much as 150 mm."
+    },
+    "appearance": "A large green frog with bronze or brown patches and warty (not smooth) skin on the back, a pale green stripe down the middle of the back and a cream to brownish stripe from the eye to the groin edged below with a thin black line. The underside is creamy white and granular; the back of the thighs and groin are blue or turquoise. No enlarged toe pads; only the back feet are webbed. Females are much larger than males.",
+    "behaviour": [
+      "Semi-aquatic and generally nocturnal, but fairly active by day and often basks at the water's edge. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+      "Goes into torpor in winter and is then active only in warm weather or after rain. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+      "Can climb to about 2 m, move up to 3 km between habitats and be found up to 400 m from water. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+      "Mostly solitary and territorial; breeding males call in choruses with a deep, growling croak of three or four syllables. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+      "Adults eat invertebrates and also other frogs and lizards, including geckos and skinks. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+      "Tadpoles form schools. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)"
+    ],
+    "seasonality": "Species in New Zealand generally: breeds September to February; winter torpor.",
+    "conservation_status": "New Zealand: Introduced and Naturalised. Listed as threatened in its native Australian range (the source gives 'Endangered, Threatened, or Vulnerable' by jurisdiction). IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Only use if the build covers pond margins; treat as an introduced species and an uncommon sight. Place one frog sitting at the waterline of a still pond or on floating vegetation in sun, mostly motionless with throat pulsing. Loop: sit, slow turn, then a single long leap into the water with a splash and a short glide under the surface. On warm spring and summer evenings, add a growling three or four note call from several hidden males. Absent from view in winter.",
+    "facts": [
+      {"text": "Females reach 100 mm or more snout to vent and males up to 65 mm; weight reaches 50 g.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"},
+      {"text": "It was introduced to Canterbury from Tasmania by the Canterbury Acclimatisation Society in the late 1860s and is now found through both main islands.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"},
+      {"text": "It differs from the green and golden bell frog in having warty rather than smooth skin and darker, more extensive bronze patterning.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"},
+      {"text": "20 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/517107"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis",
+      "https://www.inaturalist.org/taxa/517107"
+    ],
+    "confidence_notes": "No site-specific source: presence inside the fence is unconfirmed and the record count may come from ponds in the surrounding suburb. Also known as Litoria raniformis. The two bell frogs are easily confused, so some local records of one may be the other. IUCN category not found."
+  },
+  {
+    "slug": "southern-brown-tree-frog",
+    "common_name": "Southern Brown Tree Frog",
+    "scientific_name": "Rawlinsonia ewingii",
+    "inat_taxon_id": 1633164,
+    "group": "amphibian",
+    "local_names": [
+      {"name": "whistling tree frog; brown tree frog", "language": "English (alternative names)", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"}
+    ],
+    "status_at_site": "Introduced (an Australian frog brought to New Zealand in 1875), not a native. The only evidence for this site is the iNaturalist count: 18 research-grade records within 3 km, a radius that includes the surrounding suburb. None of the Zealandia pages fetched mentions this frog, so whether it lives inside the predator fence is not established.",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "grass-and-low-plants", "water-edge"],
+    "habitat": "Species in New Zealand generally: semi-aquatic but mostly on land or in low vegetation 1 to 2 m above the ground; swamps, forest, farmland and urban areas.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Snout-vent length: females up to 50 mm, males up to 40 mm. Newly metamorphosed froglets are 13 to 15 mm; tadpoles grow to 60 mm. The source lists weight as unknown."
+    },
+    "appearance": "A small frog, the smallest of the three Australian frogs naturalised in New Zealand. The back is whitish-grey to dark brown, the underside white or cream, and the thighs are often bright orange. The feet have toe pads but no webbing. Breeding males have a dark brown throat. It has a visible external eardrum.",
+    "behaviour": [
+      "Mostly nocturnal but known to be active by day. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+      "Lives mostly on land and in low vegetation, often 1 to 2 m above the ground. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+      "Males call from vegetation near water with a cricket-like, high-pitched trill repeated five or six times, the first note longest. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+      "Unlike the other introduced frogs it can stay active in winter and breeds year-round in New Zealand, usually after rain. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)",
+      "Adults eat insects and spiders. (https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii)"
+    ],
+    "seasonality": "Species in New Zealand generally: breeds and calls year-round, usually after rain; can be active in winter.",
+    "conservation_status": "IUCN Least Concern (as reported by the NZ Herpetological Society page; year not given). New Zealand: Introduced and Naturalised.",
+    "animation_notes": "INTERPRETATION: More likely heard than seen; a daytime visitor would rarely see one. If shown, place one small brown frog clinging to a flax or sedge leaf 1 to 2 m up beside a pond or damp seep, sitting still with its throat pulsing. Its main contribution is sound: a rising cricket-like trill on damp nights and after rain, from a few scattered callers. Movement is a short hop or a slow climb using its toe pads.",
+    "facts": [
+      {"text": "Females reach 50 mm and males 40 mm snout to vent.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"},
+      {"text": "It was introduced to Greymouth in 1875 and is now found throughout New Zealand south of Taupō.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"},
+      {"text": "Females lay 500 to 700 eggs in clumps among submerged vegetation; the tadpole stage lasts about 7 to 9 weeks.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii"},
+      {"text": "18 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/1633164"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/non-native/rawlinsonia-ewingii",
+      "https://www.inaturalist.org/taxa/1633164"
+    ],
+    "confidence_notes": "No site-specific source: presence inside the fence is unconfirmed. Also known as Litoria ewingii. Weight not available. IUCN year not found."
+  },
+  {
+    "slug": "raukawa-gecko",
+    "common_name": "Raukawa Gecko",
+    "scientific_name": "Woodworthia maculata",
+    "inat_taxon_id": 738036,
+    "group": "reptile",
+    "local_names": [
+      {"name": "moko pāpā", "language": "te reo Māori", "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"},
+      {"name": "raukawa gecko", "language": "te reo Māori / English", "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"},
+      {"name": "common gecko; matua gecko", "language": "English (alternative names)", "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"}
+    ],
+    "status_at_site": "Native and naturally present: Zealandia says surveys have confirmed it in the sanctuary. It is cryptic, numbers inside the fence are unknown, and lizards can move in and out through the fence on their own. 11 research-grade iNaturalist records near the site. No reintroduction is mentioned in the sources fetched.",
+    "where_seen": [],
+    "habitat_zones": ["rocks-and-cliffs", "ground-and-leaf-litter", "tree-trunks-and-branches", "shrubs-and-understorey"],
+    "habitat": "Species in general: mainly on the ground and among rocks, from rocky or sandy coasts to inland beech and broadleaf forest; found under objects on the ground and in rock crevices, though many populations also forage on shrub and tree trunks and foliage.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 18,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 14 g",
+      "notes": "Sourced figure is snout-vent length (SVL) up to 89 mm with the tail equal to or longer than the body, so about 18 cm in total for a large adult with an intact tail; the total is derived, not quoted."
+    },
+    "appearance": "A grey to brown gecko coloured like rock, with black speckling or lichen-like markings in black, white, yellow-orange and olive green. The belly is usually plain and pale. The inside of the mouth is pink with a pink-grey tongue (the ngahere gecko's is orange).",
+    "behaviour": [
+      "Nocturnal; by day it basks cryptically at the edge of its retreat, often partly under cover (species in general). (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)",
+      "Mainly a ground and rock dweller, though many populations also forage on shrub and tree trunks and foliage. (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)",
+      "Zealandia describes it as normally found on the ground. (https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures)",
+      "Highly gregarious, forming large groups where there are suitable retreats; males are territorial, especially when breeding. (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)",
+      "Eats mainly insects, plus nectar, small fruits and scale-insect honeydew; often associated with flowering flax and pōhutukawa. (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)"
+    ],
+    "seasonality": "Species in general: one or two live young born each year in late summer. Months of activity at the site were not found.",
+    "conservation_status": "New Zealand Threat Classification: Not Threatened (NZ Herpetological Society page). IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: A daytime visitor would rarely see this gecko. By day, show at most a head and forelegs at the mouth of a rock crevice or under the edge of a log or loose bark, catching sun while the body stays hidden; motionless apart from an eye-lick. At night, show several (three to six) emerging from the same crevice or rock pile and walking slowly over rock faces, banks and low trunks, with some climbing flax flower stalks to lap nectar. Movement is a steady creeping walk with pauses, then a quick dash into the crevice if lit or approached.",
+    "facts": [
+      {"text": "Zealandia surveys have confirmed raukawa gecko in the sanctuary; it is grey-brown with irregular markings and a pink mouth and tongue, and is normally found on the ground.", "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"},
+      {"text": "Snout-vent length reaches 89 mm, the tail is equal to or longer than the body, and weight reaches 14 g (species in general).", "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"},
+      {"text": "It is highly gregarious and forms large aggregations where good retreats exist.", "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"},
+      {"text": "Captive records suggest a lifespan of at least 37 years.", "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"},
+      {"text": "Barking gecko had not yet been found in the sanctuary, and Pacific and gold-stripe geckos, though local to Wellington, had not been seen inside it, when Zealandia's article was written.", "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"},
+      {"text": "11 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/738036"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata",
+      "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures",
+      "https://www.inaturalist.org/taxa/738036"
+    ],
+    "confidence_notes": "Formerly Hoplodactylus maculatus ('common gecko'), a name that covered several species now split. Zealandia's current gecko page could not be fetched; site facts come from an older Zealandia news article with no locations or counts. Total length is derived from SVL."
+  },
+  {
+    "slug": "copper-skink",
+    "common_name": "Copper Skink",
+    "scientific_name": "Oligosoma aeneum",
+    "inat_taxon_id": 146313,
+    "group": "reptile",
+    "local_names": [
+      {"name": "mokomoko", "language": "te reo Māori (general word for skinks and geckos, not specific to this species)", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"}
+    ],
+    "status_at_site": "Native and present inside the sanctuary: Zealandia's reptile page shows a copper skink photographed on Swamp Track. It is secretive and no count for the sanctuary was found. 10 research-grade iNaturalist records near the site. No reintroduction is mentioned in the sources fetched.",
+    "where_seen": [
+      "Swamp Track (photo caption on Zealandia's reptile page)"
+    ],
+    "habitat_zones": ["ground-and-leaf-litter", "grass-and-low-plants", "boardwalk-and-trail-edge"],
+    "habitat": "Species in general: forest with good ground cover, dense undergrowth or deep leaf litter; also thick grass, compost heaps and under rocks, logs and debris in urban areas, and coastal areas near the high-tide line.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 15,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "5 g",
+      "notes": "Sourced figure is snout-vent length (SVL) up to 76 mm with the tail equal to or slightly longer than the body, so about 15 cm in total for a large adult with an intact tail; the total is derived, not quoted."
+    },
+    "appearance": "A small, glossy skink with a reddish to dark-brown back, often flecked light or dark, and a bright copper stripe along the upper sides, often from behind the eye onto the tail. The throat is usually white with heavy black spotting; the belly is cream to bright yellow or yellow-green, often orange near the base of the tail.",
+    "behaviour": [
+      "Cathemeral: active by day or night whenever conditions suit (species in general). (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)",
+      "Keeps to dense ground cover, deep litter and the undersides of rocks, logs and debris rather than open basking spots. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)",
+      "Mainly solitary with a fairly small home range; several sometimes share one retreat. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)",
+      "Eats small invertebrates such as beetles, spiders and mites. (https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum)"
+    ],
+    "seasonality": "Species in general: mates in spring; 3 to 7 live young born in January or February. Months of activity at the site were not found.",
+    "conservation_status": "New Zealand Threat Classification: At Risk – Declining (NZ Herpetological Society page; previously Not Threatened). IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: A daytime visitor would rarely see this skink in the open; it is a litter dweller. Place it at ground level in damp leaf litter, at the base of sedges or beside a rotting log, mostly hidden. Loop: a glimpse of a small coppery-brown skink threading through leaf litter with a sinuous, close-to-the-ground wriggle, pausing with only its head showing, then vanishing under a leaf or log. One at a time. Unlike the grass skink it should not sit out exposed on a sunny rock.",
+    "facts": [
+      {"text": "Zealandia's reptile page illustrates the copper skink with a photo taken on Swamp Track.", "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/"},
+      {"text": "Snout-vent length reaches 76 mm, the tail is equal to or slightly longer than the body, and weight is about 5 g (species in general).", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum"},
+      {"text": "It is found only in the North Island, from just south of the Aupōuri Peninsula to Wellington.", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum"},
+      {"text": "It is cathemeral, active day and night when conditions are suitable.", "source": "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum"},
+      {"text": "10 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/146313"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/native/oligosoma-aeneum",
+      "https://www.visitzealandia.com/learn/nature-and-wildlife/reptiles/",
+      "https://www.inaturalist.org/taxa/146313"
+    ],
+    "confidence_notes": "Zealandia's own skink page could not be fetched; the only site-specific evidence is the Swamp Track photo caption and the iNaturalist count. Lifespan is described by the source as largely unknown. Total length is derived from SVL. The source does not mention basking."
+  },
+  {
+    "slug": "green-and-golden-bell-frog",
+    "common_name": "Green-and-Golden Bell Frog",
+    "scientific_name": "Ranoidea aurea",
+    "inat_taxon_id": 517069,
+    "group": "amphibian",
+    "local_names": [
+      {"name": "golden bell frog", "language": "English (alternative name)", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"}
+    ],
+    "status_at_site": "Introduced (an Australian frog brought to New Zealand in the 1860s), not a native. The only evidence for this site is the iNaturalist count: 9 research-grade records within 3 km, a radius that includes the surrounding suburb. Nationally its main range is the northern North Island, with only isolated populations in the Wellington region. None of the Zealandia pages fetched mentions this frog, so whether it lives inside the predator fence is not established.",
+    "where_seen": [],
+    "habitat_zones": ["water-edge", "open-water", "grass-and-low-plants"],
+    "habitat": "Species in New Zealand generally: semi-aquatic, mainly around ponds and streams, also swamps, ditches, farmland and urban areas with water nearby.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 9,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 50 g",
+      "notes": "Snout-vent length: females 90 mm or more, males up to 60 mm. Newly metamorphosed froglets are 22 to 28 mm; tadpoles grow to 100 mm."
+    },
+    "appearance": "A large, smooth-skinned green frog with gold or bronze patches and a cream stripe from the eye to the groin. The underside is creamy white, with bright blue on the back of the thighs and groin. It has enlarged toe pads and webbing on the back feet only. Breeding males have a grey to yellowish-brown throat and rusty-orange legs.",
+    "behaviour": [
+      "Semi-aquatic and mostly nocturnal, but often active and basking beside water during the day. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+      "Climbs well and can be found up to 2 m above the ground. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+      "Goes into torpor in winter, becoming active only in warm weather or after rain. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+      "Males gather at water and call with a deep, guttural croak of three or four syllables. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)",
+      "Adults eat invertebrates and also other frogs and lizards. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea)"
+    ],
+    "seasonality": "Species in New Zealand generally: breeds October to March; winter torpor.",
+    "conservation_status": "IUCN Vulnerable (as listed on the NZ Herpetological Society page; year not given). New Zealand: Introduced and Naturalised. Endangered in its native Australian range.",
+    "animation_notes": "INTERPRETATION: The least certain of the frogs for this site; leave it out unless the coordinator confirms it. If used, treat it exactly like the southern bell frog but with smooth, glossy skin: one frog basking on a reed stem or at the pond edge in sun, then a long leap into the water.",
+    "facts": [
+      {"text": "Females reach 90 mm or more snout to vent and males up to 60 mm; weight reaches 50 g.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"},
+      {"text": "It was introduced by the Auckland Acclimatisation Society in the 1860s; it now ranges from about Whanganui and Gisborne northwards, with isolated populations in the Wellington region and Southland.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"},
+      {"text": "It has smooth skin, whereas the similar southern bell frog has warty skin.", "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea"},
+      {"text": "9 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/517069"}
+    ],
+    "sources": [
+      "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-aurea",
+      "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis",
+      "https://www.inaturalist.org/taxa/517069"
+    ],
+    "confidence_notes": "No site-specific source. Wellington is outside this frog's main New Zealand range (isolated populations only), and it is easily confused with the southern bell frog, so the nine local records deserve caution. Also known as Litoria aurea. IUCN year not found."
+  },
+  {
+    "slug": "banded-k-kopu",
+    "common_name": "Banded Kōkopu",
+    "scientific_name": "Galaxias fasciatus",
+    "inat_taxon_id": 410547,
+    "group": "fish",
+    "local_names": [
+      {"name": "kōkopu", "language": "te reo Māori", "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/"}
+    ],
+    "status_at_site": "Native and living inside the fence: Zealandia names banded kōkopu as one of only three native fish recorded in the sanctuary's lakes and streams (with longfin and shortfin eels; toitoi were added in 2023). 145 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "The sanctuary's lakes and streams, which are the headwaters of the Kaiwharawhara Stream (Zealandia gives no more exact spot in the page fetched)"
+    ],
+    "habitat_zones": ["underwater", "water-edge"],
+    "habitat": "Species in general: pools in very small, clear streams with almost complete overhead cover of vegetation (native or not), and with in-stream cover such as undercut banks, logs, boulders or wood debris.",
+    "elevation_or_depth_range": "Species in general: found up to 550 m above sea level, generally near the sea",
+    "size": {
+      "length_cm": 20,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Adults grow to about 200 mm and can reach 260 mm (DOC). No weight was found."
+    },
+    "appearance": "A stout, scaleless brown to reddish-brown fish with thin pale vertical bands across the sides and over the back. Juveniles (whitebait) are golden.",
+    "behaviour": [
+      "Lives in pools and stays close to cover such as undercut banks, logs and boulders. (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/)",
+      "Feeds largely on land insects that fall on the water: it senses the ripples made by a trapped moth or fly, swims up and swallows it at the surface. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu)",
+      "Juveniles are very good climbers and can wriggle up the wet sides of a bucket; adults are also good climbers. (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/)",
+      "One of the migratory whitebait species whose young enter rivers from the sea each spring and move upstream. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu)"
+    ],
+    "seasonality": "Species in general: juveniles (whitebait) enter rivers from the sea each spring. Spawning months were not found in the sources fetched.",
+    "conservation_status": "IUCN Least Concern (as reported on DOC's species page; year not given). New Zealand Threat Classification: 'At Risk – Naturally Uncommon' on DOC's page, while Zealandia's older article lists it as not threatened.",
+    "animation_notes": "INTERPRETATION: Place below the surface in a small, shaded stream pool, never in open sunny water. Loop: one to three fish hanging almost motionless near the bottom beside an undercut bank or a sunken log, fins fanning gently; when an insect lands on the surface, one fish rises in a quick curve, takes it with a small swirl and sinks back to cover. A daytime visitor looking down from the bank would see little more than a dark banded shape in the shadows, so keep them subtle.",
+    "facts": [
+      {"text": "Zealandia's lakes and streams hold only three native fish: banded kōkopu, longfin eel and shortfin eel (as written before the 2023 toitoi release).", "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"},
+      {"text": "The Kaiwharawhara Stream rises at the top of the sanctuary, collects in Roto Māhanga (the upper reservoir), flows through a man-made wetland to Roto Kawau (the lower reservoir) and then runs through the western suburbs to Wellington Harbour.", "source": "https://www.rnz.co.nz/news/ourchangingworld/547374/freshwater-friends-at-zealandia"},
+      {"text": "Adults grow to about 200 mm and can reach 260 mm.", "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/"},
+      {"text": "It will live in urban streams and under pine plantations as long as the stream is shaded.", "source": "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu"},
+      {"text": "It is found only in New Zealand and is one of the species whose juveniles are caught as whitebait.", "source": "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu"},
+      {"text": "145 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/410547"}
+    ],
+    "sources": [
+      "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/",
+      "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu",
+      "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream",
+      "https://www.rnz.co.nz/news/ourchangingworld/547374/freshwater-friends-at-zealandia",
+      "https://www.inaturalist.org/taxa/410547"
+    ],
+    "confidence_notes": "Neither DOC nor NIWA states the time of day it is active, and no weight was found. No fetched page says exactly where in the sanctuary visitors see kōkopu or how visible they are. Threat category differs between DOC's page and Zealandia's older article."
+  },
+  {
+    "slug": "twister",
+    "common_name": "Twister",
+    "scientific_name": "Bellapiscis medius",
+    "inat_taxon_id": 445691,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Native (found only in New Zealand) sea fish of coastal rock pools. It does not occur in the sanctuary, whose waters are fresh; the 38 research-grade iNaturalist records attributed to the site's surroundings must come from the Wellington shoreline (which stretch is unverified).",
+    "where_seen": [],
+    "habitat_zones": ["underwater", "rocks-and-cliffs"],
+    "habitat": "Species in general: rock pools and wave-washed surge zones of rocky sea shores.",
+    "elevation_or_depth_range": "0 to 5 m depth",
+    "size": {
+      "length_cm": 7.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Maximum 7.5 cm standard length (FishBase); Wikipedia gives a length of 5 to 10 cm. No weight found."
+    },
+    "appearance": "A small, spindle-shaped rock-pool fish (a triplefin). Colour and markings were not described in the pages fetched.",
+    "behaviour": [
+      "Lives in rock pools and surge zones and can breathe air, staying out of water under rocks or seaweed. (https://www.fishbase.se/summary/Bellapiscis-medius.html)",
+      "Escapes predators by alternating between stillness and quick darts. (https://www.fishbase.se/summary/Bellapiscis-medius.html)",
+      "Feeds mainly on molluscs and small crustaceans, including barnacles. (https://www.fishbase.se/summary/Bellapiscis-medius.html)",
+      "Eggs are laid on the underside of rocks and guarded by the male. (https://www.fishbase.se/summary/Bellapiscis-medius.html)",
+      "Less abundant in tidal pools in winter. (https://en.wikipedia.org/wiki/Bellapiscis_medius)"
+    ],
+    "seasonality": "Numbers in tidal pools drop during winter.",
+    "conservation_status": "IUCN Least Concern (assessed 4 May 2010, per FishBase).",
+    "animation_notes": "INTERPRETATION: Leave out of the Zealandia scene; it is a sea fish and would be wrong in the sanctuary's lakes or streams. If a Wellington rocky-shore scene is ever built: one or two tiny fish resting motionless on the rock floor of a tide pool, then darting a few centimetres and freezing again.",
+    "facts": [
+      {"text": "The twister is described as the only triplefin that lives in the intertidal zone as an adult.", "source": "https://en.wikipedia.org/wiki/Bellapiscis_medius"},
+      {"text": "Maximum length is 7.5 cm standard length, at depths of 0 to 5 m, and it is found only in New Zealand.", "source": "https://www.fishbase.se/summary/Bellapiscis-medius.html"},
+      {"text": "38 research-grade iNaturalist records near the site (within the record search radius).", "source": "https://www.inaturalist.org/taxa/445691"}
+    ],
+    "sources": [
+      "https://www.fishbase.se/summary/Bellapiscis-medius.html",
+      "https://en.wikipedia.org/wiki/Bellapiscis_medius",
+      "https://www.inaturalist.org/taxa/445691"
+    ],
+    "confidence_notes": "Marine species, not part of the sanctuary's fauna; the records must come from whatever part of the Wellington shoreline falls inside the record radius (unverified). No description of colour was found and no weight. Not relevant to the fenced valley."
+  },
+  {
+    "slug": "common-triplefin",
+    "common_name": "Common Triplefin",
+    "scientific_name": "Forsterygion lapillum",
+    "inat_taxon_id": 410520,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Native sea fish of shallow rocky and cobble coasts. It does not occur in the sanctuary, whose waters are fresh; the 23 research-grade iNaturalist records attributed to the site's surroundings must come from the Wellington shoreline (which stretch is unverified).",
+    "where_seen": [],
+    "habitat_zones": ["underwater", "rocks-and-cliffs"],
+    "habitat": "Species in general: temperate coastal waters, often over cobbles; occasionally in rock pools at low tide.",
+    "elevation_or_depth_range": "Most abundant from the low-tide mark to 5 m depth; recorded to 30 m",
+    "size": {
+      "length_cm": 7,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Maximum length about 70 mm. No weight found."
+    },
+    "appearance": "A small fish, dappled light brown with a white underside; females and younger males may have a black stripe along the side. Breeding males turn completely black, with a pale blue streak on the anal fin.",
+    "behaviour": [
+      "An opportunistic predator that stalks its prey, pauses, then lunges. (https://en.wikipedia.org/wiki/Common_triplefin)",
+      "Breeding males defend territories aggressively and guard the eggs, which females lay under the sloping surfaces of rocks. (https://en.wikipedia.org/wiki/Common_triplefin)",
+      "Eats mostly small invertebrates such as amphipods, ostracods, limpets and bristle worms. (https://en.wikipedia.org/wiki/Common_triplefin)"
+    ],
+    "seasonality": "Breeding at Wellington is reported within July to February, with different studies giving different spans (for example August to November).",
+    "conservation_status": "IUCN Least Concern (Wikipedia infobox; year not given).",
+    "animation_notes": "INTERPRETATION: Leave out of the Zealandia scene; it is a sea fish and would be wrong in the sanctuary's lakes or streams. If a Wellington rocky-shore scene is ever built: several small mottled fish resting on cobbles in shallow water, each making a short stalk, a pause and a quick lunge; in the second half of the year add an all-black male holding station by one rock.",
+    "facts": [
+      {"text": "It grows to about 70 mm, is most abundant in water up to 5 m deep, and lives around most of New Zealand's mainland coast.", "source": "https://en.wikipedia.org/wiki/Common_triplefin"},
+      {"text": "Breeding males turn completely black with a pale blue streak on the anal fin.", "source": "https://en.wikipedia.org/wiki/Common_triplefin"},
+      {"text": "23 research-grade iNaturalist records near the site (within the record search radius).", "source": "https://www.inaturalist.org/taxa/410520"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Common_triplefin",
+      "https://www.inaturalist.org/taxa/410520"
+    ],
+    "confidence_notes": "Marine species, not part of the sanctuary's fauna. Single source (Wikipedia). Not relevant to the fenced valley."
+  },
+  {
+    "slug": "new-zealand-longfin-eel",
+    "common_name": "New Zealand Longfin Eel",
+    "scientific_name": "Anguilla dieffenbachii",
+    "inat_taxon_id": 123760,
+    "group": "fish",
+    "local_names": [
+      {"name": "tuna", "language": "te reo Māori (general name for freshwater eels)", "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/"},
+      {"name": "tuna kuwharuwharu", "language": "te reo Māori (longfin eel)", "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"}
+    ],
+    "status_at_site": "Native and living inside the fence: Zealandia names the longfin eel as one of only three native fish recorded in the sanctuary's lakes and streams (with shortfin eel and banded kōkopu; toitoi were added in 2023). 21 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "The sanctuary's lakes and streams, which are the headwaters of the Kaiwharawhara Stream (Zealandia gives no more exact spot in the page fetched)"
+    ],
+    "habitat_zones": ["underwater", "water-edge"],
+    "habitat": "Species in general: rivers, streams, lakes, ponds and wetlands throughout New Zealand, mainly inland and favouring clear water.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 100,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 20 kg",
+      "notes": "Often more than 1 m long and can reach 2 m (DOC). The biggest eels are usually old females. Growth is slow, about 15 to 25 mm a year."
+    },
+    "appearance": "A long, thick, dark eel, usually darker than the shortfin. The fin along the back is longer than the one underneath and starts well forward of it. The skin forms big loose wrinkles when the body bends. Unlike the Australian longfin it has no black blotches.",
+    "behaviour": [
+      "Eels are more active at night (eels in general). (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/)",
+      "A carnivore: small eels eat insect larvae, worms and snails, while those over about 40 cm take mostly small fish and crustaceans; large eels also take kōura and small birds. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel)",
+      "Young eels (elvers) get far inland past steep falls, and adults can cross flat, wet grass to move between waterbodies. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel)",
+      "Adults turn silver before migrating downstream and far out into the Pacific to spawn once and die. (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/)"
+    ],
+    "seasonality": "Present all year. Months of the downstream spawning migration were not found in the sources fetched.",
+    "conservation_status": "New Zealand Threat Classification: At Risk – Declining (DOC). IUCN category not found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Place underwater at the lake or stream margin, close to the bottom and to cover (overhanging bank, sunken branches, the base of a jetty). Loop: a single large dark eel lying still with its head out of cover, then gliding forward with slow, even S-waves along the whole body, nosing along the bottom and turning back under the bank. By day show one, or a head only; at dusk and night two or three can cruise the shallows. From above it reads as a dark ribbon about a metre long.",
+    "facts": [
+      {"text": "Zealandia's lakes and streams hold only three native fish: banded kōkopu, longfin eel and shortfin eel (as written before the 2023 toitoi release).", "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"},
+      {"text": "Longfin eels are often more than 1 m long, can reach 2 m and 20 kg, and are found only in New Zealand.", "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/"},
+      {"text": "Average lifespan is 35 to 52 years and some reach 100 or more; some females are estimated to be over 90 years old.", "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/"},
+      {"text": "Seen side-on, the longfin's dorsal fin extends well forward of the anal fin, whereas in the shortfin the two fins are almost the same length.", "source": "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel"},
+      {"text": "Longfin eels migrate downstream to spawn far out to sea, between Tonga and New Caledonia according to Zealandia's article.", "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"},
+      {"text": "21 research-grade iNaturalist records near the site (within 3 km).", "source": "https://www.inaturalist.org/taxa/123760"}
+    ],
+    "sources": [
+      "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/eels/",
+      "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/longfin_eel",
+      "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream",
+      "https://www.rnz.co.nz/news/ourchangingworld/547374/freshwater-friends-at-zealandia",
+      "https://www.inaturalist.org/taxa/123760"
+    ],
+    "confidence_notes": "No fetched page says exactly where in the sanctuary visitors see eels or how visible they are. The night-activity statement is about eels in general. Shortfin eel (Anguilla australis) is also present and looks similar; large dark eels are more likely longfins. No IUCN category found."
+  },
+  {
+    "slug": "deepwater-burrfish",
+    "common_name": "Deepwater Burrfish",
+    "scientific_name": "Allomycterus pilatus",
+    "inat_taxon_id": 93673,
+    "group": "fish",
+    "local_names": [
+      {"name": "porcupine fish", "language": "English (name used by Te Papa)", "source": "https://blog.tepapa.govt.nz/2009/08/19/porcupine-fish-on-petone-foreshore/"}
+    ],
+    "status_at_site": "Native sea fish of deeper water off the coast. It does not occur in the sanctuary. The 15 research-grade iNaturalist records attributed to the site's surroundings are most likely dead fish washed up on Wellington beaches (unverified): Te Papa notes that most specimens are found dead on beaches or caught in nets, and has identified this species from the Petone foreshore.",
+    "where_seen": [],
+    "habitat_zones": ["underwater", "mudflat-or-beach"],
+    "habitat": "Species in general: offshore waters at 40 to 270 m depth (Wikipedia); Te Papa also describes porcupine fish around inshore reefs.",
+    "elevation_or_depth_range": "40 to 270 m depth",
+    "size": {
+      "length_cm": 50,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 50 cm total length (Wikipedia). A Te Papa specimen from Petone measured 185 mm standard length. No weight found."
+    },
+    "appearance": "A spiny relative of the pufferfish. It can blow itself up by swallowing water or air, which makes the spines stand out. Colour was not described in the pages fetched.",
+    "behaviour": [
+      "Inflates its body by swallowing water or air so that the spines stand erect. (https://blog.tepapa.govt.nz/2009/08/19/porcupine-fish-on-petone-foreshore/)",
+      "Most are met as dead fish on beaches or as accidental net catches. (https://blog.tepapa.govt.nz/2009/08/19/porcupine-fish-on-petone-foreshore/)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Data Deficient (Wikipedia infobox; year not given).",
+    "animation_notes": "INTERPRETATION: Leave out of the Zealandia scene entirely. It would only ever appear near Wellington as a dead, spiny, ball-shaped fish on a beach strandline, which is not an animation subject.",
+    "facts": [
+      {"text": "It lives at 40 to 270 m off southern Australia and central and northern New Zealand and grows to 50 cm.", "source": "https://en.wikipedia.org/wiki/Deepwater_burrfish"},
+      {"text": "The family carries tetrodotoxin, a fast-acting nerve poison, and Te Papa's advice for beach-cast fish is not to touch them.", "source": "https://blog.tepapa.govt.nz/2009/08/19/porcupine-fish-on-petone-foreshore/"},
+      {"text": "15 research-grade iNaturalist records near the site (within the record search radius).", "source": "https://www.inaturalist.org/taxa/93673"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepwater_burrfish",
+      "https://blog.tepapa.govt.nz/2009/08/19/porcupine-fish-on-petone-foreshore/",
+      "https://www.inaturalist.org/taxa/93673"
+    ],
+    "confidence_notes": "Marine species, not part of the sanctuary's fauna. That the local records are beach-cast fish is an inference from Te Papa's blog post, not checked against the records. Te Papa's specimen came from the Petone foreshore, which is elsewhere on the Wellington coast and not beside the sanctuary (location from general knowledge, not a fetched page). The two sources differ on habitat: deep offshore water versus inshore reefs. Not relevant to the fenced valley."
+  },
+  {
+    "slug": "olive-rockfish",
+    "common_name": "Olive Rockfish",
+    "scientific_name": "Acanthoclinus fuscus",
+    "inat_taxon_id": 410713,
+    "group": "fish",
+    "local_names": [
+      {"name": "taumaka", "language": "te reo Māori", "source": "https://en.wikipedia.org/wiki/Olive_rockfish"}
+    ],
+    "status_at_site": "Native (found only in New Zealand) sea fish of rock pools on the shore. It does not occur in the sanctuary, whose waters are fresh; the 15 research-grade iNaturalist records attributed to the site's surroundings must come from the Wellington shoreline (which stretch is unverified).",
+    "where_seen": [],
+    "habitat_zones": ["underwater", "rocks-and-cliffs"],
+    "habitat": "Species in general: a permanent resident of the zone between the tides, in pools among rocks and boulders.",
+    "elevation_or_depth_range": "0 to 4 m depth",
+    "size": {
+      "length_cm": 30,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Maximum 30 cm total length. No weight found."
+    },
+    "appearance": "A long-bodied fish, black with a distinctive white band on the head.",
+    "behaviour": [
+      "Lives under rocks and boulders in tide pools, can breathe air, and may leave a pool if conditions turn bad. (https://www.fishbase.se/summary/12865)",
+      "Swims with a sinuous, eel-like motion and returns to its home pool. (https://en.wikipedia.org/wiki/Olive_rockfish)",
+      "Eats mostly crustaceans and molluscs. (https://www.fishbase.se/summary/12865)",
+      "The male guards a nest of about 10,000 eggs under a boulder; they hatch after about ten days. (https://www.fishbase.se/summary/12865)"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Not Evaluated (per FishBase, Red List version 2025-2).",
+    "animation_notes": "INTERPRETATION: Leave out of the Zealandia scene; it is a sea fish and would be wrong in the sanctuary's lakes or streams. If a Wellington rocky-shore scene is ever built: a dark, eel-like fish glimpsed sliding between boulders in a tide pool with slow side-to-side body waves, mostly hidden under a rock.",
+    "facts": [
+      {"text": "It grows to 30 cm, lives at 0 to 4 m depth, can live for nine years and is found only in New Zealand.", "source": "https://www.fishbase.se/summary/12865"},
+      {"text": "It is black with a distinctive white band on the head, shows homing behaviour and can breathe air.", "source": "https://en.wikipedia.org/wiki/Olive_rockfish"},
+      {"text": "15 research-grade iNaturalist records near the site (within the record search radius).", "source": "https://www.inaturalist.org/taxa/410713"}
+    ],
+    "sources": [
+      "https://www.fishbase.se/summary/12865",
+      "https://en.wikipedia.org/wiki/Olive_rockfish",
+      "https://www.inaturalist.org/taxa/410713"
+    ],
+    "confidence_notes": "Marine species, not part of the sanctuary's fauna. Colour description is from Wikipedia only. Not relevant to the fenced valley."
+  }
+]

@@ -1,0 +1,603 @@
+{
+ "slug": "southern-bell-frog",
+ "species_json_slug": "southern-bell-frog",
+ "common_name": "Southern Bell Frog",
+ "scientific_name": "Ranoidea raniformis",
+ "inat_taxon_id": 517107,
+ "inat_url": "https://www.inaturalist.org/taxa/517107",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/southern-bell-frog",
+ "origin": {
+  "status": "introduced",
+  "introduced": true,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": true,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 20,
+ "openly_licensed_observations_within_3km": 15,
+ "photos": [
+  {
+   "file": "southern-bell-frog-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2818773652,
+    "lng": 174.7533916309,
+    "km_from_site": 0.9,
+    "date": "2025-10-03",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/320576395",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579636855/original.jpg",
+   "width": 502,
+   "height": 335
+  },
+  {
+   "file": "southern-bell-frog-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+    "lat": -41.2671009,
+    "lng": 174.757129,
+    "km_from_site": 2.56,
+    "date": "2019-11-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/36177595",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57156098/original.jpeg",
+   "width": 640,
+   "height": 595
+  },
+  {
+   "file": "southern-bell-frog-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Outer boundary fenceline track, Zealandia",
+    "lat": -41.3064074805,
+    "lng": 174.7334182262,
+    "km_from_site": 2.44,
+    "date": "2008-01-05",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) naturewatch1, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/352366",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1185909/original.jpg",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "file": "southern-bell-frog-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Ōtari-Wilton's Bush, Wellington, Wellington, NZ",
+    "lat": -41.267605,
+    "lng": 174.7563783333,
+    "km_from_site": 2.49,
+    "date": "2026-11-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Stephen Hartley, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/414081020",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762220657/original.jpg",
+   "width": 397,
+   "height": 404
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/320576395",
+   "observed_on": "2025-10-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "juliette_f",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/579636878/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35971902",
+   "observed_on": "2019-11-23",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56796666/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/352366",
+   "observed_on": "2008-01-05",
+   "place": "Outer boundary fenceline track, Zealandia",
+   "km_from_site": 2.44,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) naturewatch1, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1185910/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/352366",
+   "observed_on": "2008-01-05",
+   "place": "Outer boundary fenceline track, Zealandia",
+   "km_from_site": 2.44,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) naturewatch1, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1185911/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/244060147",
+   "observed_on": "2024-09-21",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435289849/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43792909",
+   "observed_on": "2020-04-27",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.39,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69455223/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43792909",
+   "observed_on": "2020-04-27",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.39,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69456299/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43792909",
+   "observed_on": "2020-04-27",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.39,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69456324/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37939301",
+   "observed_on": "2020-01-25",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60221732/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/244060149",
+   "observed_on": "2024-09-21",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435289932/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35116427",
+   "observed_on": "2019-10-31",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/55355259/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/244060148",
+   "observed_on": "2024-09-21",
+   "place": "Ōtari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435289855/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35116426",
+   "observed_on": "2019-10-31",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/55355251/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18691431",
+   "observed_on": "2018-11-28",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28616924/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/318582786",
+   "observed_on": "2025-10-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/575801522/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/318582786",
+   "observed_on": "2025-10-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/575801538/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/318582786",
+   "observed_on": "2025-10-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/575801533/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66404870",
+   "observed_on": "2020-12-11",
+   "place": "150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107043588/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/281195777",
+   "observed_on": "2025-05-15",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/505115941/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38054037",
+   "observed_on": "2020-01-18",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60423949/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38631734",
+   "observed_on": "2020-02-14",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61426199/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1577165",
+   "observed_on": "2015-06-02",
+   "place": "Carterton, NZ-WG, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1949513/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1577165",
+   "observed_on": "2015-06-02",
+   "place": "Carterton, NZ-WG, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1949514/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38631735",
+   "observed_on": "2020-02-14",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61426208/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38631735",
+   "observed_on": "2020-02-14",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61426207/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38631735",
+   "observed_on": "2020-02-14",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61426201/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/250824341",
+   "observed_on": "2024-11-08",
+   "place": "4018841, Mākara, Wellington 6972, New Zealand",
+   "km_from_site": 5.38,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/448675421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/150558080",
+   "observed_on": "2023-03-08",
+   "place": "Mākara, Wellington, New Zealand",
+   "km_from_site": 5.38,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259637156/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/150558080",
+   "observed_on": "2023-03-08",
+   "place": "Mākara, Wellington, New Zealand",
+   "km_from_site": 5.38,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259637163/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/150558080",
+   "observed_on": "2023-03-08",
+   "place": "Mākara, Wellington, New Zealand",
+   "km_from_site": 5.38,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259637170/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335814649",
+   "observed_on": "2026-01-23",
+   "place": "4018841, Mākara, Wellington 6972, New Zealand",
+   "km_from_site": 5.39,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610133608/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335814677",
+   "observed_on": "2026-01-23",
+   "place": "4018841, Mākara, Wellington 6972, New Zealand",
+   "km_from_site": 5.42,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610133700/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18424114",
+   "observed_on": "2018-11-16",
+   "place": "361 South Makara Road, Makara, Wellington, NZ",
+   "km_from_site": 5.43,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28164845/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18424114",
+   "observed_on": "2018-11-16",
+   "place": "361 South Makara Road, Makara, Wellington, NZ",
+   "km_from_site": 5.43,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28164843/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18424114",
+   "observed_on": "2018-11-16",
+   "place": "361 South Makara Road, Makara, Wellington, NZ",
+   "km_from_site": 5.43,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28164849/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145552815",
+   "observed_on": "2023-01-01",
+   "place": "4018841, Mākara, Wellington 6972, New Zealand",
+   "km_from_site": 5.43,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250037533/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145552815",
+   "observed_on": "2023-01-01",
+   "place": "4018841, Mākara, Wellington 6972, New Zealand",
+   "km_from_site": 5.43,
+   "near_site": false,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250037548/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/341646490",
+   "observed_on": "2026-03-07",
+   "place": "Pencarrow Head, Lower Hutt 5013, New Zealand",
+   "km_from_site": 10.45,
+   "near_site": false,
+   "observer": "henryahh",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/622001045/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/341646490",
+   "observed_on": "2026-03-07",
+   "place": "Pencarrow Head, Lower Hutt 5013, New Zealand",
+   "km_from_site": 10.45,
+   "near_site": false,
+   "observer": "henryahh",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/622001061/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/375792885",
+   "observed_on": "2026-06-13",
+   "place": "Pencarrow Head, Lower Hutt 5013, New Zealand",
+   "km_from_site": 10.6,
+   "near_site": false,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/687038986/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "southern-bell-frog",
+  "common_name": "Southern Bell Frog",
+  "scientific_name": "Ranoidea raniformis",
+  "inat_taxon_id": 517107,
+  "group": "amphibian",
+  "local_names": [
+   {
+    "name": "growling grass frog",
+    "language": "English (Australian name)",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"
+   }
+  ],
+  "status_at_site": "Introduced (an Australian frog naturalised in New Zealand since the 1860s), not a native. The only evidence for this site is the iNaturalist count: 20 research-grade records within 3 km, a radius that includes the surrounding suburb. None of the Zealandia pages fetched mentions this frog, so whether it lives inside the predator fence is not established.",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "open-water",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Species in New Zealand generally: semi-aquatic, around ponds, streams, swamps, ditches, farmland and urban areas with water nearby.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 10,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "up to 50 g",
+   "notes": "Snout-vent length: females 100 mm or more, males up to 65 mm. Newly metamorphosed froglets are 25 to 35 mm. Tadpoles grow to as much as 150 mm."
+  },
+  "appearance": "A large green frog with bronze or brown patches and warty (not smooth) skin on the back, a pale green stripe down the middle of the back and a cream to brownish stripe from the eye to the groin edged below with a thin black line. The underside is creamy white and granular; the back of the thighs and groin are blue or turquoise. No enlarged toe pads; only the back feet are webbed. Females are much larger than males.",
+  "behaviour": [
+   "Semi-aquatic and generally nocturnal, but fairly active by day and often basks at the water's edge. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+   "Goes into torpor in winter and is then active only in warm weather or after rain. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+   "Can climb to about 2 m, move up to 3 km between habitats and be found up to 400 m from water. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+   "Mostly solitary and territorial; breeding males call in choruses with a deep, growling croak of three or four syllables. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+   "Adults eat invertebrates and also other frogs and lizards, including geckos and skinks. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)",
+   "Tadpoles form schools. (https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis)"
+  ],
+  "seasonality": "Species in New Zealand generally: breeds September to February; winter torpor.",
+  "conservation_status": "New Zealand: Introduced and Naturalised. Listed as threatened in its native Australian range (the source gives 'Endangered, Threatened, or Vulnerable' by jurisdiction). IUCN category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Only use if the build covers pond margins; treat as an introduced species and an uncommon sight. Place one frog sitting at the waterline of a still pond or on floating vegetation in sun, mostly motionless with throat pulsing. Loop: sit, slow turn, then a single long leap into the water with a splash and a short glide under the surface. On warm spring and summer evenings, add a growling three or four note call from several hidden males. Absent from view in winter.",
+  "facts": [
+   {
+    "text": "Females reach 100 mm or more snout to vent and males up to 65 mm; weight reaches 50 g.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"
+   },
+   {
+    "text": "It was introduced to Canterbury from Tasmania by the Canterbury Acclimatisation Society in the late 1860s and is now found through both main islands.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"
+   },
+   {
+    "text": "It differs from the green and golden bell frog in having warty rather than smooth skin and darker, more extensive bronze patterning.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis"
+   },
+   {
+    "text": "20 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/517107"
+   }
+  ],
+  "sources": [
+   "https://www.reptiles.org.nz/herpetofauna/non-native/ranoidea-raniformis",
+   "https://www.inaturalist.org/taxa/517107"
+  ],
+  "confidence_notes": "No site-specific source: presence inside the fence is unconfirmed and the record count may come from ponds in the surrounding suburb. Also known as Litoria raniformis. The two bell frogs are easily confused, so some local records of one may be the other. IUCN category not found."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

@@ -1,0 +1,341 @@
+{
+ "slug": "wellington-green-gecko",
+ "species_json_slug": null,
+ "common_name": "Wellington Green Gecko",
+ "scientific_name": "Naultinus punctatus",
+ "inat_taxon_id": 121130,
+ "inat_url": "https://www.inaturalist.org/taxa/121130",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/wellington-green-gecko",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "not flagged on iNaturalist; classified by the pack lead from general knowledge",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": true,
+ "inat_research_grade_records_within_3km": null,
+ "openly_licensed_observations_within_3km": 0,
+ "photos": [
+  {
+   "file": "wellington-green-gecko-1.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "Wellington, NZ",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2022-11-01",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/141352666",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242137912/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "wellington-green-gecko-2.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "Wellington, NZ",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2026-10-31",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/411874502",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757768709/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "wellington-green-gecko-3.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "Manawatu-Wanganui, NZ",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2021-11-20",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) strewick, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/101665116",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169792627/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "wellington-green-gecko-4.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2017-04-10",
+    "coordinates_obscured": true
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "http://naturewatch.org.nz/observations/5894319",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7348112/original.jpg",
+   "width": 603,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/141352666",
+   "observed_on": "2022-11-01",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242137924/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/141352666",
+   "observed_on": "2022-11-01",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242137936/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/411874502",
+   "observed_on": "2026-10-31",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "jacobl",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/757768712/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/411874502",
+   "observed_on": "2026-10-31",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "jacobl",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/757768683/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/101665116",
+   "observed_on": "2021-11-20",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "strewick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) strewick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/169792617/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5894319",
+   "observed_on": "2017-04-10",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "pjd1",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7348113/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5894319",
+   "observed_on": "2017-04-10",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "pjd1",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7352924/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/356363",
+   "observed_on": "2008-02-06",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1209808/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/356363",
+   "observed_on": "2008-02-06",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1209809/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/366203396",
+   "observed_on": "2026-05-26",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "carey_knox_southern_scales",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/668661023/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/164365261",
+   "observed_on": "2023-05-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "carey_knox_southern_scales",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/284380474/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/356315",
+   "observed_on": "2008-02-01",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1209749/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/356315",
+   "observed_on": "2008-02-01",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1209750/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/356315",
+   "observed_on": "2008-02-01",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1209751/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/146809540",
+   "observed_on": "2023-01-18",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richarddavies1",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Davies, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252492231/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/34375697",
+   "observed_on": "2019-10-15",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "strewick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) strewick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/54092759/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/34375697",
+   "observed_on": "2019-10-15",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "strewick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) strewick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/54094027/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/102862091",
+   "observed_on": "2018-09-11",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "carey_knox_southern_scales",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/172037711/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/214496494",
+   "observed_on": "2020-02-09",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/379140261/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248835063",
+   "observed_on": "2024-10-23",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/444702331/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39598680",
+   "observed_on": "2020-02-29",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "zoology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Zoe Anthony Quested, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62839075/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99272853",
+   "observed_on": "2018-09-11",
+   "place": "Manawatu-Wanganui, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "carey_knox_southern_scales",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165454098/original.jpg"
+  }
+ ],
+ "research": null,
+ "research_file": null
+}

@@ -1,0 +1,682 @@
+{
+ "slug": "pied-cormorant",
+ "species_json_slug": "pied-cormorant",
+ "common_name": "Pied Cormorant",
+ "scientific_name": "Phalacrocorax varius",
+ "inat_taxon_id": 4304,
+ "inat_url": "https://www.inaturalist.org/taxa/4304",
+ "group": "birds",
+ "folder": "wildlife/birds/pied-cormorant",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 1245,
+ "openly_licensed_observations_within_3km": 224,
+ "photos": [
+  {
+   "file": "pied-cormorant-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2939498,
+    "lng": 174.7508941,
+    "km_from_site": 0.47,
+    "date": "2025-12-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) norcalmc, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/331749469",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601895507/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "pied-cormorant-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.2938923044,
+    "lng": 174.7504700403,
+    "km_from_site": 0.48,
+    "date": "2019-08-31",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/31902995",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49980728/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "pied-cormorant-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, New Zealand",
+    "lat": -41.2850367773,
+    "lng": 174.7795394323,
+    "km_from_site": 2.29,
+    "date": "2019-06-21",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/28419869",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44303152/original.jpeg",
+   "width": 640,
+   "height": 544
+  },
+  {
+   "file": "pied-cormorant-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington",
+    "lat": -41.28646,
+    "lng": 174.776236,
+    "km_from_site": 1.98,
+    "date": "2011-03-23",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/1373215",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1697921/original.JPG",
+   "width": 640,
+   "height": 533
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "pied-cormorant-cutout-standing.webp",
+   "pose": "standing",
+   "faces": "right",
+   "derived_from": "pied-cormorant-1.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) norcalmc, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/331749469",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601895507/original.jpg",
+   "width": 231,
+   "height": 361
+  },
+  {
+   "file": "pied-cormorant-cutout-flying.webp",
+   "pose": "flying",
+   "faces": "right",
+   "derived_from": "pied-cormorant-2.jpg",
+   "taken_near_site": true,
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/31902995",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49980728/original.jpeg",
+   "width": 290,
+   "height": 237
+  },
+  {
+   "file": "pied-cormorant-cutout-resting.webp",
+   "pose": "resting",
+   "faces": "left",
+   "derived_from": "pied-cormorant-3.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/28419869",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44303152/original.jpeg",
+   "width": 640,
+   "height": 419
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/162852811",
+   "observed_on": "2023-05-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281617148/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/211968138",
+   "observed_on": "2024-04-29",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.53,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374630546/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99293516",
+   "observed_on": "2021-10-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.37,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165494108/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/214104148",
+   "observed_on": "2024-05-07",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/378408603/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/214104148",
+   "observed_on": "2024-05-07",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/378408625/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336029086",
+   "observed_on": "2026-01-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610555961/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/342891949",
+   "observed_on": "2026-03-14",
+   "place": "Highbury Road at Disley Street, Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 0.18,
+   "near_site": true,
+   "observer": "emily_mcgoldrick",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily McGoldrick, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/624499280/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/100339554",
+   "observed_on": "2021-11-05",
+   "place": "Frank Kitts Park, Wellington, Wellington, NZ",
+   "km_from_site": 2.22,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/167454666/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33412428",
+   "observed_on": "2019-06-16",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52476532/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31157384",
+   "observed_on": "2019-06-14",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/48738140/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/17995798",
+   "observed_on": "2018-08-28",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27508590/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/17995798",
+   "observed_on": "2018-08-28",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27508640/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208018740",
+   "observed_on": "2024-04-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368010182/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208018740",
+   "observed_on": "2024-04-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368010218/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208018740",
+   "observed_on": "2024-04-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368010240/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331749469",
+   "observed_on": "2025-12-22",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "norcalmc",
+   "license": "CC BY 4.0",
+   "attribution": "(c) norcalmc, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601895533/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331749469",
+   "observed_on": "2025-12-22",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "norcalmc",
+   "license": "CC BY 4.0",
+   "attribution": "(c) norcalmc, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601895576/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262745223",
+   "observed_on": "2025-01-15",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471879312/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1373188",
+   "observed_on": "2014-08-05",
+   "place": "Karori Wildlife Sanctuary, Wellington",
+   "km_from_site": 0.45,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1697894/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1373202",
+   "observed_on": "2011-10-07",
+   "place": "Karori Wildlife Sanctuary, Wellington",
+   "km_from_site": 0.46,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1697908/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5739145",
+   "observed_on": "2016-11-21",
+   "place": "Karori Wildlife Sanctuary, Karori, Wellington, NZ",
+   "km_from_site": 0.07,
+   "near_site": true,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7119564/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5739145",
+   "observed_on": "2016-11-21",
+   "place": "Karori Wildlife Sanctuary, Karori, Wellington, NZ",
+   "km_from_site": 0.07,
+   "near_site": true,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7119574/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33412429",
+   "observed_on": "2019-06-16",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52476523/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33465267",
+   "observed_on": "2019-08-19",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52563223/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/73781908",
+   "observed_on": "2021-04-12",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120502799/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/73781908",
+   "observed_on": "2021-04-12",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120502771/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/73781908",
+   "observed_on": "2021-04-12",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120503438/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36842753",
+   "observed_on": "2019-12-21",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58304898/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208018938",
+   "observed_on": "2024-04-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368010388/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208018938",
+   "observed_on": "2024-04-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368010410/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157980176",
+   "observed_on": "2023-04-30",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273086606/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538961",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707737663/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538961",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707737666/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1373234",
+   "observed_on": "2007-01-20",
+   "place": "Karori Wildlife Sanctuary, Wellington",
+   "km_from_site": 0.31,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1697940/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/50980609",
+   "observed_on": "2020-06-07",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.39,
+   "near_site": true,
+   "observer": "daan_hoffmann",
+   "license": "CC BY 4.0",
+   "attribution": "(c) daan_hoffmann, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/80978442/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/344107975",
+   "observed_on": "2026-03-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.44,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/626943156/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/344107975",
+   "observed_on": "2026-03-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.44,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/626943190/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/344107975",
+   "observed_on": "2026-03-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.44,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/626943220/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202876857",
+   "observed_on": "2024-03-18",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.49,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358361097/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/361112500",
+   "observed_on": "2026-05-13",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 0.18,
+   "near_site": true,
+   "observer": "pampasorro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) PampaSorro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/659008325/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "pied-cormorant",
+  "common_name": "Pied Cormorant",
+  "scientific_name": "Phalacrocorax varius",
+  "inat_taxon_id": 4304,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kāruhiruhi",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "name": "Pied shag",
+    "language": "English (New Zealand name)",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   }
+  ],
+  "status_at_site": "Native; arrived on its own (not transferred) and breeds in the sanctuary: NZ Birds Online shows a courting pair and adults feeding chicks photographed at Karori Sanctuary / Zealandia in 2013. Present all year on and around the lakes; 1,245 research-grade iNaturalist records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "open-water",
+   "underwater",
+   "water-edge",
+   "tree-trunks-and-branches",
+   "air-low",
+   "air-high"
+  ],
+  "habitat": "Species in general: mainly coastal (harbours, estuaries), occasionally freshwater lakes and ponds near the coast; nests in trees on coastal cliffs and, at a few sites, in trees beside freshwater lakes.",
+  "elevation_or_depth_range": "Forages mostly in water less than 10 m deep (species in general)",
+  "size": {
+   "length_cm": "65-85",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "1.3-2.1 kg",
+   "notes": "NZ Birds Online (species in general). No wingspan given there."
+  },
+  "appearance": "A large black-and-white shag: black crown, back, wings and tail with clean white face, throat and underparts. Breeding adults have yellow skin in front of the eye, pink-red skin at the base of the bill and a blue eye-ring; these colours are paler outside breeding. Sexes are alike in plumage. Juveniles and immatures are brown above, with white underparts mottled brown to a varying degree and duller facial skin.",
+  "behaviour": [
+   "Usually fishes alone, sometimes in small groups where prey is plentiful. [https://www.nzbirdsonline.org.nz/species/pied-shag]",
+   "Swims slowly on the surface paddling with alternate feet; under water it kicks with both feet together. [https://www.nzbirdsonline.org.nz/species/pied-shag]",
+   "Rests by day on undisturbed shores, rocks, trees and structures, and returns to its colony or a tree roost beside water in the late afternoon or evening. [https://www.nzbirdsonline.org.nz/species/pied-shag]",
+   "Unusually confiding for a shag: allows close approach when roosting or nesting in trees. [https://www.nzbirdsonline.org.nz/species/pied-shag]",
+   "Nests are raised stick platforms in trees; colonies are noisy during pairing, nest building and change-overs. [https://www.nzbirdsonline.org.nz/species/pied-shag]",
+   "Mostly silent away from the colony. At the nest females give wheezy 'haa' calls and males louder 'aark', 'kerlick' and 'whee-eh-eh-eh' calls. [https://www.nzbirdsonline.org.nz/species/pied-shag]",
+   "Adults are largely sedentary; some juveniles disperse widely. [https://www.nzbirdsonline.org.nz/species/pied-shag]"
+  ],
+  "seasonality": "Resident all year. Eggs have been recorded in every month, with peaks in February-April and August-October; chicks fledge at about 47-60 days (species in general).",
+  "conservation_status": "New Zealand Threat Classification: Recovering (NZ Birds Online).",
+  "animation_notes": "INTERPRETATION: The big black-and-white bird of the lake. Place a nesting/roosting group in lakeside trees overhanging the water (stick platforms, white-splashed branches, several birds standing upright), one or two birds swimming low in the water, and one standing on a log or bank with wings held half open to dry (wing-drying appears in photo captions rather than text). A fishing loop: the bird swims slowly with only the back and neck above water, leaps forward into a dive, stays under for a while, surfaces some metres away, sometimes with a fish. Flight: heavy take-off pattering along the surface, then steady direct flight low over the lake with neck outstretched (flight style is not described in the source). At the colony, chicks beg noisily and adults greet each other.",
+  "facts": [
+   {
+    "text": "Length 65-85 cm, weight 1.3-2.1 kg (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "Breeding adults have a black crown, back, wings and tail, white face, throat and underparts, yellow skin in front of the eye, pink-red at the bill base and a blue eye-ring; juveniles are brown above with brown-mottled white underparts.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "Forages mostly in water under 10 m deep, usually alone.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "Swims slowly at the surface using alternating feet and uses both feet together under water.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "Returns to colonies or tree roosts near water in the late afternoon or evening.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "Eggs are laid in all months, peaking February-April and August-October; clutch 2-5 (mean 3.3), incubation 25-33 days, fledging at about 47-60 days.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "NZ Birds Online shows photographs from Karori Sanctuary / Zealandia in 2013 of a courting pair and of adults feeding chicks.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "Wikipedia's Zealandia article lists the pied shag among native species present without having been transferred.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "Zealandia's bird pages include the pied shag under the Māori name kāruhiruhi.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/"
+   },
+   {
+    "text": "Pied shag populations are increasing in central New Zealand, which includes Wellington.",
+    "source": "https://www.nzbirdsonline.org.nz/species/pied-shag"
+   },
+   {
+    "text": "iNaturalist records near the site: 1,245 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/4304"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/pied-shag",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/",
+   "https://www.inaturalist.org/taxa/4304"
+  ],
+  "confidence_notes": "Zealandia's own kāruhiruhi page could not be fetched (site error), so the exact nesting trees and lake are not sourced and where_seen is empty. iNaturalist calls this Pied Cormorant; New Zealand sources call it pied shag. Dive duration not given in the source."
+ },
+ "research_file": "references/research/birds.json"
+}

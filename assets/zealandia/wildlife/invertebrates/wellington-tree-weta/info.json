@@ -1,0 +1,652 @@
+{
+ "slug": "wellington-tree-weta",
+ "species_json_slug": "wellington-tree-w-t",
+ "common_name": "Wellington Tree Wētā",
+ "scientific_name": "Hemideina crassidens",
+ "inat_taxon_id": 85227,
+ "inat_url": "https://www.inaturalist.org/taxa/85227",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/wellington-tree-weta",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 1231,
+ "openly_licensed_observations_within_3km": 377,
+ "photos": [
+  {
+   "file": "wellington-tree-weta-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2963316667,
+    "lng": 174.751495,
+    "km_from_site": 0.71,
+    "date": "2025-04-28",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/276939169",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497289475/original.jpeg",
+   "width": 361,
+   "height": 640
+  },
+  {
+   "file": "wellington-tree-weta-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2966966667,
+    "lng": 174.7514066667,
+    "km_from_site": 0.75,
+    "date": "2026-05-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/366595431",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669408328/original.jpg",
+   "width": 427,
+   "height": 640
+  },
+  {
+   "file": "wellington-tree-weta-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.29483,
+    "lng": 174.744458,
+    "km_from_site": 0.89,
+    "date": "2023-05-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/164517575",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284660769/original.gif",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "wellington-tree-weta-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2900868,
+    "lng": 174.7520861,
+    "km_from_site": 0.08,
+    "date": "2026-06-24",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Loralee Hyde, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/374823850",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685152603/original.jpg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/366595431",
+   "observed_on": "2026-05-30",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.75,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/669408357/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66282207",
+   "observed_on": "2020-12-08",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106814432/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276953938",
+   "observed_on": "2025-04-28",
+   "place": "Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497315163/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/370747",
+   "observed_on": "2008-03-09",
+   "place": "Outer boundary fenceline track, Zealandia, Wellington",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1226113/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67990508",
+   "observed_on": "2021-01-10",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109989439/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75771820",
+   "observed_on": "2021-04-30",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.75,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123997214/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157038705",
+   "observed_on": "2023-04-28",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271587234/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157038705",
+   "observed_on": "2023-04-28",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271587320/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347377242",
+   "observed_on": "2026-04-04",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.87,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633365432/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347377242",
+   "observed_on": "2026-04-04",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.87,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633365435/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347377557",
+   "observed_on": "2026-04-04",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633366001/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329737507",
+   "observed_on": "2025-12-06",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.64,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/597768499/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335937988",
+   "observed_on": "2026-01-24",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.62,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610380358/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57098618",
+   "observed_on": "2020-08-21",
+   "place": "150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91050028/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/317207834",
+   "observed_on": "2025-09-28",
+   "place": "PP2W+WP Hanging Bridge, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.0,
+   "near_site": true,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/573173036/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416708154",
+   "observed_on": "2026-11-20",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "bmacro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) bmacro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/767471928/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416708154",
+   "observed_on": "2026-11-20",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "bmacro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) bmacro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/767471921/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416708154",
+   "observed_on": "2026-11-20",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "bmacro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) bmacro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/767471935/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113276842",
+   "observed_on": "2022-04-29",
+   "place": "Washington Avenue, Brooklyn, Wellington, NZ",
+   "km_from_site": 2.12,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191402013/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/188467345",
+   "observed_on": "2023-10-22",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/329870933/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276958318",
+   "observed_on": "2025-04-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.67,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497320038/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209512286",
+   "observed_on": "2024-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370746217/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/163430508",
+   "observed_on": "2023-05-23",
+   "place": "Highbury Road Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.34,
+   "near_site": true,
+   "observer": "joshuaangell",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Josh Angell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/282668637/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/103656004",
+   "observed_on": "2021-12-26",
+   "place": "Mount Victoria",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "tarkiwi",
+   "license": "CC BY 4.0",
+   "attribution": "(c) tarkiwi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/173537058/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75757183",
+   "observed_on": "2021-04-30",
+   "place": "Ōtari-Wilton's Bush",
+   "km_from_site": 2.46,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123974805/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/122272180",
+   "observed_on": "2022-06-17",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.27,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/206994275/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259457565",
+   "observed_on": "2025-01-13",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.87,
+   "near_site": true,
+   "observer": "juliette_f",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465756714/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259457565",
+   "observed_on": "2025-01-13",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.87,
+   "near_site": true,
+   "observer": "juliette_f",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465756726/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5228683",
+   "observed_on": "2017-03-05",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.37,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6462636/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5228683",
+   "observed_on": "2017-03-05",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.37,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6462637/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5228683",
+   "observed_on": "2017-03-05",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.37,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6462641/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/80079957",
+   "observed_on": "2021-05-19",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 2.06,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/131219366/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/370633",
+   "observed_on": "2011-02-03",
+   "place": "Outer boundary fenceline track, Zealandia, Wellington",
+   "km_from_site": 0.73,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1225981/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/370633",
+   "observed_on": "2011-02-03",
+   "place": "Outer boundary fenceline track, Zealandia, Wellington",
+   "km_from_site": 0.73,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1225982/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/403566",
+   "observed_on": "2014-05-13",
+   "place": "170 parkvale road",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "peter_kelly",
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1260473/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/403566",
+   "observed_on": "2014-05-13",
+   "place": "170 parkvale road",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "peter_kelly",
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1260480/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/54030145",
+   "observed_on": "2020-07-22",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/85953142/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243875384",
+   "observed_on": "2024-09-20",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434925905/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256591058",
+   "observed_on": "2024-12-23",
+   "place": "Karori, Wellington, Neuseeland",
+   "km_from_site": 0.86,
+   "near_site": true,
+   "observer": "eliasfreyhof36614",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elias Freyhof, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460094282/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/206911088",
+   "observed_on": "2024-04-13",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.52,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/365936885/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "wellington-tree-w-t",
+  "common_name": "Wellington Tree Wētā",
+  "scientific_name": "Hemideina crassidens",
+  "inat_taxon_id": 85227,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "wētā",
+    "language": "Māori (name for the whole group, not this species alone)",
+    "source": "https://teara.govt.nz/en/weta/page-1"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), resident all year. Zealandia's own species page names this as the tree wētā living in the sanctuary and says visitors can see it in wooden wētā 'hotels' along the tracks. It is the most-recorded invertebrate on this list: 1,231 research-grade iNaturalist records within 3 km, a radius that also includes surrounding suburbs, where tree wētā live in gardens as well as bush (Te Ara, genus-level).",
+  "where_seen": [
+   "Wooden wētā 'hotels' designed by Dr George Gibbs, set along the sanctuary tracks (Zealandia's page does not name which tracks)"
+  ],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Tree-dwelling. By day it sits inside a hole in a living tree: a natural crevice or an old tunnel bored by large wood-boring larvae such as Aenetus virescens, with an entrance about 20 mm across. Favoured trees include mānuka, kānuka, ngaio, kohekohe and māhoe; living timber is preferred to fallen or rotten logs. Where trees are scarce some populations use rock refuges. Eggs go into soil.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 6,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Zealandia gives adults as around 4 to 6 cm long and Te Ara gives 4 to 6 cm for tree wētā as a genus; Wikipedia says this species can exceed 6.5 cm at maturity. The value 6 is the top of the Zealandia range. None of the sources says whether legs and antennae are included. Gallery entrance about 2 cm wide. No weight found."
+  },
+  "appearance": "A stout, wingless, smooth and shiny insect with the abdomen ringed in dark brown-black and yellow bands and a pale underside. Long antennae and heavily spined hind shins. Adult males have a hugely enlarged head and long jaws (three size classes of male head exist); females have a small head and a long egg-laying spike (ovipositor) at the rear.",
+  "behaviour": [
+   "Nocturnal: hides in a tree hole by day and comes out after dark to forage in trees (Wikipedia; Zealandia).",
+   "Goes into its gallery head first and backs out, so the spiny hind legs face the entrance; occupied entrances are kept neatly nibbled (Wikipedia).",
+   "Eats mainly leaves, fruit and flowers, plus some animal food such as live or freshly dead invertebrates (Wikipedia; DOC says wētā are mainly herbivorous but also eat insects).",
+   "Seldom alone: groups share tree tunnels (Zealandia; Te Ara, genus-level). A male guards a harem of females in a gallery (Wikipedia).",
+   "Males fight with head and jaws for galleries and mates, often through the night; they can settle a contest without fighting by opening their jaws and comparing gape. Small-headed males mate outside galleries or sneak in (Wikipedia; Zealandia).",
+   "Sound: rasps by scraping pegs on the hind legs across comb-like ridges on the body; many can be heard at night, which Zealandia compares to cicadas in summer.",
+   "Defence: the spined hind shins are used in defensive postures (Wikipedia) and the big jaws can give a painful bite if handled (Zealandia).",
+   "Stays put: individuals often keep to the same gallery for long periods (Wikipedia)."
+  ],
+  "seasonality": "Present all year (lifespan about 3 years, of which about 18 months is spent immature). Most mating and egg-laying is in summer and autumn; eggs hatch in spring; young reach adulthood the following summer (Wikipedia). Zealandia says a young wētā may moult 10 times over 1 to 2 years before adulthood.",
+  "conservation_status": "New Zealand Threat Classification System: Not Threatened (2022), population considered stable (via Wikipedia). No IUCN Red List category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION: This is a night animal. In daytime scenes show it only at rest: a wētā hotel beside a track opened to reveal 2 to 6 animals packed in a dark slot (one big-headed male with several females), or just spiny hind legs and antenna tips at a 2 cm hole in a mānuka or māhoe trunk. In night scenes place single animals walking slowly and deliberately up trunks and along branches at head height and above, long antennae sweeping ahead, stopping to chew a leaf or fruit. A good loop: a large male sits at a gallery entrance, a rival approaches, both open their jaws wide to compare gape, the smaller one backs away; or a disturbed animal lifts its spiny hind legs over its back. Add a faint dry rasping from several directions after dark. True scale is about the length of an adult's finger joint to a little over half a finger: 4 to 6 cm of body.",
+  "facts": [
+   {
+    "text": "Zealandia's species page names the Wellington tree wētā, Hemideina crassidens, as the tree wētā found in the sanctuary; it is one of seven tree wētā species in New Zealand.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "At Zealandia it can be seen in wooden wētā 'hotels' designed by Dr George Gibbs and placed along the tracks; the sanctuary warns that keeping a hotel open for long periods may keep the wētā away.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "Zealandia gives the adult length as around 4 to 6 cm.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "Wikipedia says the body can exceed 6.5 cm at maturity.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "The body is smooth and shiny, with the abdomen banded dark brown-black and yellow and a pale underside.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Males have greatly enlarged heads and jaws and fall into three head sizes, depending on whether they matured at the 8th, 9th or 10th instar; females have a small head, a long ovipositor and mature only at the 10th instar.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "It shelters by day in holes in living trees, often old tunnels of wood-boring larvae, with an entrance about 20 mm in diameter, entering head first so its spined hind legs face outward.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "It is nocturnal and arboreal, feeding at night mainly on leaves, fruit and flowers with some animal matter.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Males guard harems of females in galleries and fight rivals with their heads and jaws; large-headed males dominate gallery contests.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Tree wētā make sound by scraping pegs on the hind legs over comb-like ridges on the body, and many can be heard calling at night.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "Eggs are laid upright about 10 mm deep in soil, mostly in summer and autumn, and hatch in spring; young take about 18 months to mature and the normal lifespan is about 3 years.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Tree wētā as a genus are seldom found alone and often share space in tree tunnels; adults are 4 to 6 cm long and are found in gardens or bush in most regions.",
+    "source": "https://teara.govt.nz/en/weta/page-2"
+   },
+   {
+    "text": "Wētā as a group are nocturnal, and are threatened by introduced rats, mustelids, cats and hedgehogs and by habitat destruction (group-level).",
+    "source": "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/"
+   },
+   {
+    "text": "1,231 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/85227"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hemideina_crassidens",
+   "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta",
+   "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/",
+   "https://teara.govt.nz/en/weta/page-1",
+   "https://teara.govt.nz/en/weta/page-2",
+   "https://www.inaturalist.org/taxa/85227"
+  ],
+  "confidence_notes": "Size conflict: Zealandia and Te Ara give 4 to 6 cm, Wikipedia says more than 6.5 cm at maturity. No weight found. The species-specific Māori name was not found in a fetched page, so only the group name wētā is given. Zealandia's page lists the conservation status field as blank; the Not Threatened (2022) status comes from Wikipedia. The Te Ara pages returned only their summary text. Which tracks hold the wētā hotels is not stated by Zealandia."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

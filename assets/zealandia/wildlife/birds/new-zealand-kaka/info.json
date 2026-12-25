@@ -1,0 +1,683 @@
+{
+ "slug": "new-zealand-kaka",
+ "species_json_slug": "new-zealand-kaka",
+ "common_name": "New Zealand Kaka",
+ "scientific_name": "Nestor meridionalis",
+ "inat_taxon_id": 18943,
+ "inat_url": "https://www.inaturalist.org/taxa/18943",
+ "group": "birds",
+ "folder": "wildlife/birds/new-zealand-kaka",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 2796,
+ "openly_licensed_observations_within_3km": 690,
+ "photos": [
+  {
+   "file": "new-zealand-kaka-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2975318733,
+    "lng": 174.743881735,
+    "km_from_site": 1.13,
+    "date": "2025-12-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/331781357",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601960769/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "new-zealand-kaka-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2963274,
+    "lng": 174.7475597,
+    "km_from_site": 0.83,
+    "date": "2024-09-13",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Peggy Newman, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/241794355",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/430984395/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-kaka-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2994141522,
+    "lng": 174.7454318715,
+    "km_from_site": 1.22,
+    "date": "2024-08-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/235554494",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418835947/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "new-zealand-kaka-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Moana Road, Kelburn, Wellington 6012, New Zealand",
+    "lat": -41.2891666667,
+    "lng": 174.755,
+    "km_from_site": 0.19,
+    "date": "2017-04-24",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kerry Paul, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/43268212",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68677617/original.jpg",
+   "width": 360,
+   "height": 640
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "new-zealand-kaka-cutout-flying.webp",
+   "pose": "flying",
+   "faces": "left",
+   "derived_from": "new-zealand-kaka-1.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/331781357",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601960769/original.jpg",
+   "width": 521,
+   "height": 344
+  },
+  {
+   "file": "new-zealand-kaka-cutout-perched.webp",
+   "pose": "perched",
+   "faces": "right",
+   "derived_from": "new-zealand-kaka-2.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) Peggy Newman, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/241794355",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/430984395/original.jpeg",
+   "width": 371,
+   "height": 444
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/134548803",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.24,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229352372/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548803",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.24,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229352377/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/134548803",
+   "observed_on": "2022-09-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.24,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229352365/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5671167",
+   "observed_on": "2017-04-12",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.84,
+   "near_site": true,
+   "observer": "shaun-lee",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Lee, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7022252/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5671167",
+   "observed_on": "2017-04-12",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.84,
+   "near_site": true,
+   "observer": "shaun-lee",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Lee, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7022263/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1069763",
+   "observed_on": "2014-11-12",
+   "place": "Valley view track, Zealandia, Wellington",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1341046/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1069763",
+   "observed_on": "2014-11-12",
+   "place": "Valley view track, Zealandia, Wellington",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1341047/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1069763",
+   "observed_on": "2014-11-12",
+   "place": "Valley view track, Zealandia, Wellington",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1341048/original.gif"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66036439",
+   "observed_on": "2020-12-03",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106371213/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66036439",
+   "observed_on": "2020-12-03",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106371214/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66036439",
+   "observed_on": "2020-12-03",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106371217/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189088773",
+   "observed_on": "2023-10-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.85,
+   "near_site": true,
+   "observer": "tyler_mcbeth",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/331138899/original.png"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538998",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707738379/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538998",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707738397/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538998",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707738406/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189688197",
+   "observed_on": "2023-10-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332362270/original.gif"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235448511",
+   "observed_on": "2024-08-13",
+   "place": "Wellington Botanic Garden, Wellington, Wellington, NZ",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418733615/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235448511",
+   "observed_on": "2024-08-13",
+   "place": "Wellington Botanic Garden, Wellington, Wellington, NZ",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418733645/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298133129",
+   "observed_on": "2018-08-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.05,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/536984025/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298133129",
+   "observed_on": "2018-08-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.05,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/536984076/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298133129",
+   "observed_on": "2018-08-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.05,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/536984075/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43268212",
+   "observed_on": "2017-04-24",
+   "place": "Moana Road, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.19,
+   "near_site": true,
+   "observer": "hominoidcreamhorn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kerry Paul, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68677604/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189402331",
+   "observed_on": "2023-10-30",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.87,
+   "near_site": true,
+   "observer": "portedison",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Piet van Leeuwen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/331806688/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33681798",
+   "observed_on": "2019-09-30",
+   "place": "Eccleston Hill, Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "dougalm",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Doug Miller, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52925938/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189716062",
+   "observed_on": "2023-09-28",
+   "place": "karori wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332418901/original.gif"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189716062",
+   "observed_on": "2023-09-28",
+   "place": "karori wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332419208/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/326159634",
+   "observed_on": "2025-11-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.62,
+   "near_site": true,
+   "observer": "bevan",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Bevan Weir, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590667022/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/300109322",
+   "observed_on": "2017-11-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.94,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540703043/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/305732696",
+   "observed_on": "2017-05-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.05,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/551278134/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/301476545",
+   "observed_on": "2017-10-15",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543249227/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/286229492",
+   "observed_on": "2025-05-30",
+   "place": "PP2W+WP Hanging Bridge, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.83,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514551976/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/286229492",
+   "observed_on": "2025-05-30",
+   "place": "PP2W+WP Hanging Bridge, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.83,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514552006/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/150472254",
+   "observed_on": "2023-02-09",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, Neuseeland",
+   "km_from_site": 0.81,
+   "near_site": true,
+   "observer": "michael_baden",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Andresek, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259472045/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/150472254",
+   "observed_on": "2023-02-09",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, Neuseeland",
+   "km_from_site": 0.81,
+   "near_site": true,
+   "observer": "michael_baden",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Andresek, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259472049/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329946074",
+   "observed_on": "2025-12-08",
+   "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.76,
+   "near_site": true,
+   "observer": "mdrogge",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598194052/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329946074",
+   "observed_on": "2025-12-08",
+   "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.76,
+   "near_site": true,
+   "observer": "mdrogge",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598194077/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329946074",
+   "observed_on": "2025-12-08",
+   "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.76,
+   "near_site": true,
+   "observer": "mdrogge",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598194103/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335791780",
+   "observed_on": "2026-01-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.56,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610084698/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/307900961",
+   "observed_on": "2025-07-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.11,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/555433952/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/307900961",
+   "observed_on": "2025-07-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.11,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/555433958/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-kaka",
+  "common_name": "New Zealand Kaka",
+  "scientific_name": "Nestor meridionalis",
+  "inat_taxon_id": 18943,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kākā",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/kaka"
+   },
+   {
+    "name": "North Island kākā",
+    "language": "English (name used by Zealandia)",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   }
+  ],
+  "status_at_site": "Reintroduced, now an abundant breeding resident and the most-recorded bird near the site on iNaturalist (2,796 research-grade records within 3 km). Kākā had been effectively extinct around Wellington for about a century when Zealandia began releasing captive-bred juveniles from Auckland Zoo in 2002; the 1,000th chick was banded in the 2018-19 season and birds now range across Wellington city. Endemic to New Zealand.",
+  "where_seen": [
+   "All over the sanctuary, alone, in small groups or in flocks",
+   "Tops of the pines above Lake Road at the northern end of the valley",
+   "Along Lake Road, where birds fly low past walkers",
+   "At ridge level around the valley",
+   "Upper Kākā Feeders near the upper dam (marked on the 2024 visitor map; Zealandia's species page reports these supplementary feeding stations have since been closed because of H5 bird flu)"
+  ],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "air-high",
+   "air-low"
+  ],
+  "habitat": "Species in general: native forest, including podocarp and beech forest. At Zealandia: regenerating valley forest, old pines along Lake Road and the ridges; birds also use the Wellington city green belt outside the fence.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "38-44",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "340-400 g",
+   "notes": "Length and weight from NZ Birds Online (species in general, sexes not separated). Males have a larger head and a longer, deeper upper bill than females."
+  },
+  "appearance": "A large olive-brown parrot with a grey-white crown, crimson belly and red-orange underwings that flash in flight. The sexes look alike: males have a bigger head and a longer, deeper upper mandible, but this only shows when a pair sit side by side. None of the sources fetched describes a distinct juvenile plumage.",
+  "behaviour": [
+   "Species in general: a strong, agile flier that weaves between trunks and branches and will cross open water. [https://www.nzbirdsonline.org.nz/species/kaka]",
+   "Species in general: birds gather at concentrated food such as flowering rātā but often forage alone. [https://www.nzbirdsonline.org.nz/species/kaka]",
+   "At Zealandia: seen alone, in small groups or in flocks; groups are communal and often noisy. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/]",
+   "At Zealandia: an acrobatic feeder that often hangs upside down to reach food. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/]",
+   "At Zealandia: birds fly straight along Lake Road towards people and veer around anyone who stands still. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/]",
+   "Diet: seeds, fruit, nectar, sap, honeydew and wood-boring invertebrates. [https://www.nzbirdsonline.org.nz/species/kaka]",
+   "Calls: a harsh, repeated 'ka-aa' given in flight above the canopy, a 'kraak' alarm, and musical whistles that differ from place to place; displaying males give 'tsee-tsee-tsee' and begging females and juveniles a guttural 'aa-aa'. [https://www.nzbirdsonline.org.nz/species/kaka]",
+   "At Zealandia: usually heard before it is seen, typically screeching; sanctuary-bred birds also give a wolf whistle that a zoo staff member taught the founding birds. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/]"
+  ],
+  "seasonality": "Resident all year. Breeds mainly in spring and summer, with occasional second broods running into winter; first breeds at about 3 years old, usually one clutch averaging four eggs.",
+  "conservation_status": "New Zealand Threat Classification: At Risk - Recovering (NZ Birds Online; Zealandia).",
+  "animation_notes": "INTERPRETATION: The signature bird of the valley. Place singles, pairs and noisy groups of 3-8 high in the canopy and on big exposed limbs and pine tops, with occasional loose flocks crossing at ridge height. A loop: a bird walks and sidles along a branch, swings underneath to hang upside down while feeding, rights itself, then launches with a harsh 'ka-aa' and flies fast and direct across the valley, showing the red-orange underwing on each beat. Along Lake Road, add an occasional low, straight fly-past that swerves around the viewer at the last moment. Parrot-style climbing with the bill is assumed, not described in the sources fetched. The feeder stations by the upper dam were a classic gathering point but are reported closed, so do not rely on a feeder scene.",
+  "facts": [
+   {
+    "text": "Length 38-44 cm and weight 340-400 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/kaka"
+   },
+   {
+    "text": "Zealandia's species page says kākā were reintroduced to the sanctuary in 2002 with 14 captive-bred juveniles from Auckland Zoo, after about a century of being effectively extinct in the area.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "Wikipedia's Zealandia article records three kākā released on 24 August 2002.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "The 1,000th kākā chick was banded at Zealandia in the 2018-19 season.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "Kākā are now a common sight in Wellington city and its green belt, having spread from Zealandia.",
+    "source": "https://www.nzbirdsonline.org.nz/species/kaka"
+   },
+   {
+    "text": "Good places at Zealandia: the tops of the pines above Lake Road at the northern end, along Lake Road, and at ridge level; they occur all over the sanctuary alone, in small groups or in flocks.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "The 2024 visitor map marks the 'Upper Kākā Feeders' as the turning point of the easy 1-2 hour walks from the Visitor Centre.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   },
+   {
+    "text": "Zealandia's species page (copy retrieved October 2026) reports that the supplementary feeding stations at the upper dam were closed because of H5 bird flu, with feeding offered until July 2026; monthly dawn-to-dusk census counts had been made at those feeders.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "Olive-brown with a grey-white crown, crimson belly and red-orange underwings; males have larger heads and longer bills than females, visible only side by side.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "Sanctuary-bred kākā give a wolf whistle taught to the first released birds by a zoo staff member.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "Breeds in spring to summer, first at about 3 years old, usually one clutch (occasionally two) averaging four eggs; some females produced eight or more chicks in a year after release.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/"
+   },
+   {
+    "text": "Diet is seeds, fruit, nectar, sap, honeydew and wood-boring invertebrates; there are two records of kākā taking eggs of small passerines.",
+    "source": "https://www.nzbirdsonline.org.nz/species/kaka"
+   },
+   {
+    "text": "iNaturalist records near the site: 2,796 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/18943"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/kaka",
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/north-island-k%C4%81k%C4%81/",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf",
+   "https://www.inaturalist.org/taxa/18943"
+  ],
+  "confidence_notes": "Founder numbers conflict: Zealandia's page gives 14 captive-bred juveniles from Auckland Zoo in 2002, Wikipedia's Zealandia article gives three released on 24 Aug 2002 (possibly the first release of a multi-year series). No current population figure was found. Feeder status changed in 2026 (closed for H5 bird flu) so older descriptions of feeder viewing may be out of date."
+ },
+ "research_file": "references/research/birds.json"
+}

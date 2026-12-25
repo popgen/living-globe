@@ -1,0 +1,611 @@
+{
+ "slug": "southern-eagle-ray",
+ "species_json_slug": "southern-eagle-ray",
+ "common_name": "Southern Eagle Ray",
+ "scientific_name": "Myliobatis tenuicaudata",
+ "inat_taxon_id": 1556594,
+ "inat_url": "https://www.inaturalist.org/taxa/1556594",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/southern-eagle-ray",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 120,
+ "openly_licensed_observations_within_3km": 62,
+ "photos": [
+  {
+   "file": "southern-eagle-ray-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington Central, Wellington 6011, New Zealand",
+    "lat": -41.2880555556,
+    "lng": 174.7784638889,
+    "km_from_site": 2.14,
+    "date": "2023-12-19",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/194325797",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341556171/original.jpeg",
+   "width": 360,
+   "height": 640
+  },
+  {
+   "file": "southern-eagle-ray-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington City, Wellington Region, New Zealand",
+    "lat": -41.2885957425,
+    "lng": 174.7788931707,
+    "km_from_site": 2.17,
+    "date": "2017-12-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/299157690",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538947727/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "southern-eagle-ray-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Te Aro, Wellington 6011, New Zealand",
+    "lat": -41.2905502222,
+    "lng": 174.7845306389,
+    "km_from_site": 2.64,
+    "date": "2020-08-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/57168712",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91335496/original.jpeg",
+   "width": 640,
+   "height": 428
+  },
+  {
+   "file": "southern-eagle-ray-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Te Aro, Wellington 6011, New Zealand",
+    "lat": -41.291131394,
+    "lng": 174.7870281599,
+    "km_from_site": 2.85,
+    "date": "2019-01-09",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/19528397",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30053477/original.jpg",
+   "width": 640,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/194325797",
+   "observed_on": "2023-12-19",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341556187/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194325797",
+   "observed_on": "2023-12-19",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341556204/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/196931272",
+   "observed_on": "2024-01-18",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346716001/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/196931272",
+   "observed_on": "2024-01-18",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346716007/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/196931272",
+   "observed_on": "2024-01-18",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346716017/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/299157690",
+   "observed_on": "2017-12-30",
+   "place": "Wellington City, Wellington Region, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538948412/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/299157690",
+   "observed_on": "2017-12-30",
+   "place": "Wellington City, Wellington Region, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538948419/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168712",
+   "observed_on": "2020-08-22",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165213/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57168712",
+   "observed_on": "2020-08-22",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91165231/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254233503",
+   "observed_on": "2024-12-06",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455334019/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254233503",
+   "observed_on": "2024-12-06",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455334055/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147565062",
+   "observed_on": "2023-01-29",
+   "place": "Chaffers Marina, Wellington, Wellington, NZ",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/253942270/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/147565062",
+   "observed_on": "2023-01-29",
+   "place": "Chaffers Marina, Wellington, Wellington, NZ",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/253942300/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/144256383",
+   "observed_on": "2022-12-13",
+   "place": "Wellington Central, Wellington, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247553031/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/144256383",
+   "observed_on": "2022-12-13",
+   "place": "Wellington Central, Wellington, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247553045/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193356794",
+   "observed_on": "2023-12-08",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.22,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339658044/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2496477",
+   "observed_on": "2015-11-29",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2802978/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/103858569",
+   "observed_on": "2021-12-29",
+   "place": "Oriental Bay, Wellington 6011, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/173930797/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254667472",
+   "observed_on": "2024-12-10",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456205565/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254667472",
+   "observed_on": "2024-12-10",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456205575/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192658582",
+   "observed_on": "2023-12-01",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/338259771/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16304165",
+   "observed_on": "2018-02-25",
+   "place": "Wellington, 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24490477/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18796293",
+   "observed_on": "2018-12-03",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.82,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28790556/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18796293",
+   "observed_on": "2018-12-03",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.82,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28790598/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/144256965",
+   "observed_on": "2022-12-13",
+   "place": "Wellington Central, Wellington, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247554046/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/196263377",
+   "observed_on": "2024-01-09",
+   "place": "Oriental Bay, Wellington 6011, New Zealand",
+   "km_from_site": 2.83,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345489397/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/196263377",
+   "observed_on": "2024-01-09",
+   "place": "Oriental Bay, Wellington 6011, New Zealand",
+   "km_from_site": 2.83,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345489403/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/196263377",
+   "observed_on": "2024-01-09",
+   "place": "Oriental Bay, Wellington 6011, New Zealand",
+   "km_from_site": 2.83,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345489411/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256477980",
+   "observed_on": "2024-12-28",
+   "place": "Whairepo Lagoon, Wellington, Wellington, NZ",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "rosawoodsii",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Hilary Rose Dawson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/459863046/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/191028852",
+   "observed_on": "2023-11-15",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 1.92,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335016890/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251515782",
+   "observed_on": "2024-11-13",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450051924/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251515782",
+   "observed_on": "2024-11-13",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450072952/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194314616",
+   "observed_on": "2023-12-19",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341531536/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194314616",
+   "observed_on": "2023-12-19",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341531555/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194792964",
+   "observed_on": "2023-12-25",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.22,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342504139/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332252298",
+   "observed_on": "2025-12-27",
+   "place": "Jervois Quay at Frank Kitts Park, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602932067/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332252298",
+   "observed_on": "2025-12-27",
+   "place": "Jervois Quay at Frank Kitts Park, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602932080/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332252298",
+   "observed_on": "2025-12-27",
+   "place": "Jervois Quay at Frank Kitts Park, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602932093/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149964679",
+   "observed_on": "2023-03-01",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "darmozrac",
+   "license": "CC BY 4.0",
+   "attribution": "(c) darmozrac, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258500569/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149964679",
+   "observed_on": "2023-03-01",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "darmozrac",
+   "license": "CC BY 4.0",
+   "attribution": "(c) darmozrac, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258500735/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "southern-eagle-ray",
+  "common_name": "Southern Eagle Ray",
+  "scientific_name": "Myliobatis tenuicaudata",
+  "inat_taxon_id": 1556594,
+  "group": "fish",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary, and not an invertebrate: this is a sea fish. The 120 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius. Native; found around both main islands of New Zealand.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "open-water",
+   "water-edge"
+  ],
+  "habitat": "Marine: bays, estuaries, sandy flats, seagrass meadows and around rocky reefs on the inner continental shelf; usually shallow, though recorded as deep as 422 m (species in general).",
+  "elevation_or_depth_range": "Usually shallow; recorded down to 422 m",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 150,
+   "weight": null,
+   "notes": "The 'wingspan' value is maximum disc width: about 150 cm, with females rather larger than males. Newborn young are 20 to 30 cm across. Total length and weight not given in the source."
+  },
+  "appearance": "A ray with a head that sticks out in front of the body like a frog's, large fleshy wing-like fins, and a long thin tail armed with a spine. Olive-green, dark brown or yellowish above with grey or pale blue markings; white below.",
+  "behaviour": [
+   "Swims by beating its wing-like fins up and down, so that it seems to fly through the water.",
+   "Feeds on clams, oysters, crabs and worms, which it finds buried in sand or mud using electro-sensors on its head and crushes with its teeth.",
+   "Digs steep-sided feeding pits up to 30 cm across in the sea bed; these pits are often visible in shallow water in summer.",
+   "Bears live young, two to twenty in a litter, six on average."
+  ],
+  "seasonality": "Feeding pits are often seen in shallow water in summer; no months given in the source.",
+  "conservation_status": "IUCN Least Concern (2016 assessment, via Wikipedia).",
+  "animation_notes": "INTERPRETATION: Use only in a harbour or coastal scene, never inside the sanctuary. Seen from above in clear shallow water on a summer day: one to several rays up to about 1 m across cruising in slow loops with a graceful bird-like wingbeat, the pale blue markings catching the light, long whip tail trailing. Feeding loop: the ray stops, tilts head-down on the sand, flaps to blow a puff of sediment and leaves a round pit about 30 cm wide. Dot the sandy bottom with such pits. Contrast it with the stingray, which ripples its disc edge instead of flapping.",
+  "facts": [
+   {
+    "text": "The disc reaches about 150 cm wide, with females rather larger than males.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "The upper side is olive-green, dark brown or yellowish with grey or pale blue markings, and the underside is white.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It has a projecting, frog-like head, large fleshy pectoral fins and a long tail armed with a spine.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "Its pectoral fins beat up and down so that the fish appears to fly through the water.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It eats clams, oysters, crabs and worms, and digs steep-sided feeding pits up to 30 cm across that are often seen in shallow water in summer.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It lives in bays, estuaries, sandy flats and seagrass and near rocky reefs, usually in shallow water but as deep as 422 m.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It is found around the North and South Islands, the Kermadec Islands and Norfolk Island, and is listed as Least Concern by IUCN (2016).",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "120 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/1556594"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray",
+   "https://www.inaturalist.org/taxa/1556594"
+  ],
+  "confidence_notes": "This row is a fish (a ray), not an invertebrate; it reached this list through the 'marine-and-other' grouping. Single descriptive source (Wikipedia, under the title New Zealand eagle ray), with no Wellington detail. That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief. No Māori name, weight or total length found in a fetched page."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

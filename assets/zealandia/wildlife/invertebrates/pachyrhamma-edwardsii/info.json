@@ -1,0 +1,636 @@
+{
+ "slug": "pachyrhamma-edwardsii",
+ "species_json_slug": "pachyrhamma-edwardsii",
+ "common_name": "Pachyrhamma edwardsii",
+ "scientific_name": "Pachyrhamma edwardsii",
+ "inat_taxon_id": 85149,
+ "inat_url": "https://www.inaturalist.org/taxa/85149",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/pachyrhamma-edwardsii",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 280,
+ "openly_licensed_observations_within_3km": 117,
+ "photos": [
+  {
+   "file": "pachyrhamma-edwardsii-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.26647,
+    "lng": 174.75679,
+    "km_from_site": 2.62,
+    "date": "2026-05-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/366595399",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669404782/original.jpg",
+   "width": 640,
+   "height": 428
+  },
+  {
+   "file": "pachyrhamma-edwardsii-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2930673048,
+    "lng": 174.7481338275,
+    "km_from_site": 0.53,
+    "date": "2022-04-10",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/111185204",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187658601/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "pachyrhamma-edwardsii-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2909623344,
+    "lng": 174.7527066618,
+    "km_from_site": 0.11,
+    "date": "2024-04-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/210077549",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371643763/original.jpeg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "pachyrhamma-edwardsii-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, Wellington, New Zealand",
+    "lat": -41.265495,
+    "lng": 174.7592886111,
+    "km_from_site": 2.76,
+    "date": "2026-08-08",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/389499923",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713465054/original.jpg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/366595399",
+   "observed_on": "2026-05-30",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/669404828/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/366595399",
+   "observed_on": "2026-05-30",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/669404826/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111185204",
+   "observed_on": "2022-04-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.53,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187658654/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111185204",
+   "observed_on": "2022-04-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.53,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187658636/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159387927",
+   "observed_on": "2023-05-01",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.6,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275369200/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/341727894",
+   "observed_on": "2026-03-07",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.64,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/622162417/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/249432446",
+   "observed_on": "2024-10-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.33,
+   "near_site": true,
+   "observer": "nbir012",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Neil Birrell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/445881847/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/249432446",
+   "observed_on": "2024-10-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.33,
+   "near_site": true,
+   "observer": "nbir012",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Neil Birrell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/445881891/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/218073859",
+   "observed_on": "2024-05-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/385863167/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/218073859",
+   "observed_on": "2024-05-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/385863211/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/218073859",
+   "observed_on": "2024-05-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/385863248/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15946635",
+   "observed_on": "2018-03-20",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.57,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23850748/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/163284014",
+   "observed_on": "2023-05-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.25,
+   "near_site": true,
+   "observer": "chrisangell",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Chris Angell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/282401782/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/330386162",
+   "observed_on": "2025-12-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.41,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/599089993/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265324677",
+   "observed_on": "2025-03-14",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.94,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476560334/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265324677",
+   "observed_on": "2025-03-14",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.94,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476560360/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269874868",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485284951/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269874868",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485284964/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222853680",
+   "observed_on": "2024-06-13",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394756276/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222853680",
+   "observed_on": "2024-06-13",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394756282/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/396532518",
+   "observed_on": "2026-09-01",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.22,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/727192214/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/163283665",
+   "observed_on": "2023-05-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.25,
+   "near_site": true,
+   "observer": "chrisangell",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Chris Angell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/282401239/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/219963076",
+   "observed_on": "2024-06-02",
+   "place": "Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/389387526/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/366595435",
+   "observed_on": "2026-05-30",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.19,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/669408813/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/122272245",
+   "observed_on": "2022-06-17",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.41,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/206996266/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/122272245",
+   "observed_on": "2022-06-17",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.41,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/206996278/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347695308",
+   "observed_on": "2026-04-05",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633996448/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269873388",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.24,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485282505/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269873388",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.24,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485282530/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/269873388",
+   "observed_on": "2025-04-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.24,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/485282537/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/341500385",
+   "observed_on": "2026-02-19",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.67,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621694007/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/163430532",
+   "observed_on": "2023-05-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.54,
+   "near_site": true,
+   "observer": "joshuaangell",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Josh Angell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/282668674/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/141973910",
+   "observed_on": "2021-09-11",
+   "place": "Zealandia Te Māra a Tāne, Wellington, Wellington, NZ",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243331558/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43748524",
+   "observed_on": "2014-04-27",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.09,
+   "near_site": true,
+   "observer": "hominoidcreamhorn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kerry Paul, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69388742/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43748524",
+   "observed_on": "2014-04-27",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.09,
+   "near_site": true,
+   "observer": "hominoidcreamhorn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kerry Paul, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69388808/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/330386164",
+   "observed_on": "2025-12-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.41,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/599090019/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/330386164",
+   "observed_on": "2025-12-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.41,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/599090005/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212031490",
+   "observed_on": "2024-04-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.69,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374718626/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110080002",
+   "observed_on": "2022-04-01",
+   "place": "Highbury, Wellington, New Zealand",
+   "km_from_site": 0.8,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185639730/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352394437",
+   "observed_on": "2026-04-24",
+   "place": "Moana Road, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.54,
+   "near_site": true,
+   "observer": "chrystal1914",
+   "license": "CC BY 4.0",
+   "attribution": "(c) chrystal1914, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643182264/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "pachyrhamma-edwardsii",
+  "common_name": "Cave wētā (Pachyrhamma edwardsii)",
+  "scientific_name": "Pachyrhamma edwardsii",
+  "inat_taxon_id": 85149,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "wētā",
+    "language": "Māori (name for the whole group, not this species alone)",
+    "source": "https://teara.govt.nz/en/weta/page-1"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand, widespread in central New Zealand from Waikato to Nelson. 280 research-grade iNaturalist records within 3 km. Zealandia has a cave wētā page among its wildlife pages, but that page is about the cave wētā family in general and does not name this species or a place in the sanctuary, so the species-level evidence for the site is the iNaturalist count.",
+  "where_seen": [],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "buildings-and-structures"
+  ],
+  "habitat": "Caves and cave-like cavities with high humidity; common in man-made rock tunnels and limestone caves, and also found in forest and stony stream beds. By day it stays on cave walls, in hollow logs or under stones; at night it can be found out in the forest and around cave entrances (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 4.1,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body up to about 41 mm, averaging 35 mm. Hind legs are about 3.17 times body length (roughly 11 cm on an average adult, my arithmetic) and antennae 4.5 to 5 times body length (roughly 16 to 17 cm, my arithmetic), so the whole animal spans far more than its body. No weight found."
+  },
+  "appearance": "A humped, wingless, long-legged insect that looks spidery at first glance: a brown body with dark, almost black bands across the rear edge of each abdominal segment, a sparse coat of golden hairs, medium-brown antennae several times longer than the body, and very long hind legs. Females carry a deep reddish-brown egg-laying spike. Young are light brown, orange and beige.",
+  "behaviour": [
+   "Nocturnal and flightless: stays motionless by day on cave or tunnel walls, in hollow logs or under stones, and leaves its shelter at night to feed (Wikipedia; Zealandia, family-level).",
+   "Feels its way in the dark with its very long antennae (Wikipedia).",
+   "Uses its long legs to walk, to climb trees for food and to jump away from danger (Wikipedia). Zealandia says cave wētā can leap up to 3 m (family-level).",
+   "Gathers in caves in colonies that include adult males and females and dozens of juveniles, but the animals are not social (Wikipedia).",
+   "Eats plants, fungi, lichens and scavenged animal remains (Wikipedia); Zealandia says cave wētā eat plants other than leaves, fungi and dead insects (family-level).",
+   "Has no ears but is very sensitive to ground vibration through pads on its feet (Zealandia, family-level).",
+   "Cannibalism is common in the mating season and can follow moulting; females push eggs into soil and cave walls with the ovipositor (Wikipedia)."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION: By day place them only in dark, damp shelter: clustered on the walls and ceiling of a tunnel, mine entrance, rock overhang, culvert or hollow log, anywhere from a few to several dozen hanging still with legs splayed and antennae slowly waving; small pale juveniles among larger banded adults. When a light or a visitor comes close, the nearest ones flick away in a sudden long jump, others stay frozen. At night show single animals out on tree trunks, banks and the forest floor near such shelters, walking delicately on stilt-like legs with the antennae sweeping wide arcs ahead. Silent. Body 3.5 to 4 cm but leg and antenna span makes it look hand-sized.",
+  "facts": [
+   {
+    "text": "Body length is up to about 41 mm, averaging 35 mm; the hind legs are 3.17 times body length and the antennae 4.5 to 5 times body length.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "Adults are brown with dark or nearly black bands across the rear margins of the abdominal segments and a sparse covering of golden hairs; nymphs are light brown, orange and beige.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It lives in humid caves and cave-like cavities, is common in man-made rock tunnels and limestone caves, and also occurs in forest and stony stream beds.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It is flightless and nocturnal, staying motionless by day on cave walls, in hollow logs or under stones, and can be found at night in forest and near cave entrances.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "A colony includes mature males and females and dozens of juveniles, though the animals are solitary in behaviour.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It eats plants, fungi, lichens and scavenged animal material.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It is widespread in central New Zealand from Waikato to Nelson, including Mana and Kapiti Islands near Wellington.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "Cave wētā as a family shelter in tunnels, hollow tree trunks and under stones by day, leave at night to feed, and can leap up to 3 m.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Cave-Weta"
+   },
+   {
+    "text": "Cave wētā lack hearing organs but sense ground vibrations through pads on their feet (family-level).",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Cave-Weta"
+   },
+   {
+    "text": "Wētā are normally found in dark, damp tunnels in hollow trees, rock cavities or soil, and have powerful hind legs for jumping (group-level).",
+    "source": "https://teara.govt.nz/en/weta/page-1"
+   },
+   {
+    "text": "280 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/85149"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii",
+   "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Cave-Weta",
+   "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/",
+   "https://teara.govt.nz/en/weta/page-1",
+   "https://www.inaturalist.org/taxa/85149"
+  ],
+  "confidence_notes": "No English common name was supplied; 'cave wētā' is the family name used by Zealandia. Zealandia's cave wētā page is family-level and names neither this species nor a location, so I have not named a tunnel or mine in the sanctuary. The Māori name for cave wētā was not found in a fetched page. The Wikipedia summary returned an implausible ovipositor length ratio, which I left out. Leg and antenna lengths in centimetres are my arithmetic from the published ratios. No seasonality or conservation status found. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

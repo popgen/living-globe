@@ -1,0 +1,612 @@
+{
+ "slug": "sycamore-maple",
+ "species_json_slug": "sycamore-maple",
+ "common_name": "sycamore maple",
+ "scientific_name": "Acer pseudoplatanus",
+ "inat_taxon_id": 119791,
+ "inat_url": "https://www.inaturalist.org/taxa/119791",
+ "group": "plants",
+ "folder": "vegetation/plants/sycamore-maple",
+ "origin": {
+  "status": "introduced",
+  "introduced": true,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": true,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 433,
+ "openly_licensed_observations_within_3km": 257,
+ "photos": [
+  {
+   "file": "sycamore-maple-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Aro St, Wellington, Wellington, NZ",
+    "lat": -41.2954333333,
+    "lng": 174.7678833333,
+    "km_from_site": 1.38,
+    "date": "2025-03-21",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Hannah Whittall, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/266152126",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478174291/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "sycamore-maple-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Te Aro, Wellington 6011, New Zealand",
+    "lat": -41.2888281774,
+    "lng": 174.7725404934,
+    "km_from_site": 1.64,
+    "date": "2021-04-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/75790179",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124020324/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "sycamore-maple-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Hill Road, Belmont, Wellington, NZ",
+    "lat": -41.19177,
+    "lng": 174.92576667,
+    "km_from_site": 18.08,
+    "date": "2020-05-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/45615968",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72338707/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "sycamore-maple-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Wellington, Wellington, New Zealand",
+    "lat": -41.32561111,
+    "lng": 174.79069444,
+    "km_from_site": 5.04,
+    "date": "2023-05-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Keith, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/158459958",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273855084/original.png",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/92419660",
+   "observed_on": "2021-08-25",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/153021864/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/246076733",
+   "observed_on": "2024-09-22",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/439227717/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/246076767",
+   "observed_on": "2024-09-22",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/439227815/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64784233",
+   "observed_on": "2020-11-13",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104210615/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63745690",
+   "observed_on": "2020-10-29",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102357473/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63745690",
+   "observed_on": "2020-10-29",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102357533/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63683747",
+   "observed_on": "2020-10-28",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102248413/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66211567",
+   "observed_on": "2020-01-06",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.89,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59152209/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66211567",
+   "observed_on": "2020-01-06",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.89,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106682137/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64080199",
+   "observed_on": "2020-11-03",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102959540/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/337637791",
+   "observed_on": "2026-02-07",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 2.41,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613832133/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44226264",
+   "observed_on": "2020-04-29",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70119376/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216256376",
+   "observed_on": "2024-05-17",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/382443206/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63942909",
+   "observed_on": "2020-11-01",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102709300/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63942909",
+   "observed_on": "2020-11-01",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102709291/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44084036",
+   "observed_on": "2020-04-28",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.53,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69896931/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64280316",
+   "observed_on": "2020-11-06",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103316388/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64280316",
+   "observed_on": "2020-11-06",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103316395/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63745694",
+   "observed_on": "2020-10-29",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102357486/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63745697",
+   "observed_on": "2020-10-29",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102357501/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/92419663",
+   "observed_on": "2021-08-25",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.79,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/153021989/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36989298",
+   "observed_on": "2019-12-27",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 2.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58562674/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114039009",
+   "observed_on": "2022-04-30",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.42,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192604131/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/407385315",
+   "observed_on": "2026-10-11",
+   "place": "Tinakori Road opposite St Mary Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.72,
+   "near_site": true,
+   "observer": "meurkc",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Colin Meurk, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748627723/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65176785",
+   "observed_on": "2020-11-19",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.74,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104860265/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/62087930",
+   "observed_on": "2020-10-09",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.71,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99433321/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63942441",
+   "observed_on": "2020-11-01",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102708945/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64080173",
+   "observed_on": "2020-11-03",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102959135/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63861025",
+   "observed_on": "2020-10-31",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102564753/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63861025",
+   "observed_on": "2020-10-31",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102564707/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57976105",
+   "observed_on": "2020-08-30",
+   "place": "Brooklyn Road at Nairn Street, Wellington 6011, New Zealand",
+   "km_from_site": 1.75,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/92521604/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/75790217",
+   "observed_on": "2021-04-30",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.64,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124020839/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/187072419",
+   "observed_on": "2023-10-11",
+   "place": "Stellin Memorial Park, Wellington, Wellington, NZ",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/327074425/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323054184",
+   "observed_on": "2025-10-25",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 0.78,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584506580/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/77507040",
+   "observed_on": "2021-05-01",
+   "place": "89 Fitzherbert Terrace, Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.98,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126762270/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76414239",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124992885/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/44524705",
+   "observed_on": "2020-05-01",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70587245/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/396292571",
+   "observed_on": "2026-09-01",
+   "place": "Laura Ave, Wellington, Wellington, NZ",
+   "km_from_site": 1.3,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/726752283/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/396292571",
+   "observed_on": "2026-09-01",
+   "place": "Laura Ave, Wellington, Wellington, NZ",
+   "km_from_site": 1.3,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/726752284/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194554253",
+   "observed_on": "2023-12-22",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342015750/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "sycamore-maple",
+  "common_name": "Sycamore maple",
+  "scientific_name": "Acer pseudoplatanus",
+  "inat_taxon_id": 119791,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "sycamore",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   }
+  ],
+  "status_at_site": "Introduced weed tree (native to central and southern Europe), deciduous: in leaf from spring to autumn and bare in winter. 433 research-grade iNaturalist records within 3 km, the only evidence found for how common it is. The count covers a 3 km radius that includes suburbs, roadsides and reserves outside the fence, where weeds are more likely to be photographed; no fetched source says how much of it grows inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "In New Zealand: fertile coastal and lowland sites, in open forest and scrub with moderately high light.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 2000,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Tree to 20 m. Leaves up to 20 cm long on stalks up to 15 cm. Seeds 0.5 to 1 cm long with wings up to 4 cm."
+  },
+  "appearance": "A large deciduous tree with smooth grey bark and big, five-lobed leaves on slender reddish stalks. Small green flowers appear in dense clusters in spring. Winged seeds follow in bunches of up to 40 and ripen in late summer to early autumn. Being deciduous, it is bare in winter, unlike the evergreen native forest around it.",
+  "behaviour": [
+   "Deciduous: bare in winter (NZPCN).",
+   "Seeds are winged and spread by gravity and wind, up to about 100 m (NZPCN).",
+   "A tree probably produces more than 10,000 seeds a year, in bunches of up to 40 (NZPCN)."
+  ],
+  "seasonality": "Flowers October and November; seeds ripen late summer to early autumn (NZPCN).",
+  "conservation_status": "Not applicable (introduced). On DOC's 2024 list of environmental weeds (NZPCN).",
+  "animation_notes": "INTERPRETATION: Place a few on the valley margins, near the entrance and suburb edges, or as saplings in light gaps; it is a weed, so keep it out of the showcase forest. The broad leaves on long stalks flap and show paler undersides in wind, a much busier movement than the native evergreens. Seasonal loop: fresh green leaves and dangling green flower tassels in October, bunches of winged seeds in late summer, seeds spiralling down and leaves falling in autumn, bare grey branches in winter.",
+  "facts": [
+   {
+    "text": "Native to central and southern Europe; introduced as an ornamental and naturalised in New Zealand by 1880.",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   },
+   {
+    "text": "A large deciduous tree to 20 m with smooth grey bark.",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   },
+   {
+    "text": "Leaves are five-lobed, up to 20 cm long, on slender reddish stalks up to 15 cm long.",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   },
+   {
+    "text": "Flowers are small and green in dense clusters, October and November.",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   },
+   {
+    "text": "Seeds are 0.5 to 1 cm long with wings up to 4 cm, in bunches of up to 40; a tree probably makes more than 10,000 a year and wind carries them up to 100 m.",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   },
+   {
+    "text": "Named an environmental weed by DOC (2024).",
+    "source": "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/"
+   },
+   {
+    "text": "433 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/119791"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/acer-pseudoplatanus/",
+   "https://www.inaturalist.org/taxa/119791"
+  ],
+  "confidence_notes": "Single source (NZPCN). Autumn leaf colour and the spinning flight of the seeds, used in the animation notes, are general knowledge of the species, not statements on the fetched page. Presence inside the fence not confirmed."
+ },
+ "research_file": "references/research/plants.json"
+}

@@ -1,0 +1,616 @@
+{
+ "slug": "australian-common-garden-katydid",
+ "species_json_slug": "australian-common-garden-katydid",
+ "common_name": "Australian Common Garden Katydid",
+ "scientific_name": "Caedicia simplex",
+ "inat_taxon_id": 210942,
+ "inat_url": "https://www.inaturalist.org/taxa/210942",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/australian-common-garden-katydid",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 320,
+ "openly_licensed_observations_within_3km": 181,
+ "photos": [
+  {
+   "file": "australian-common-garden-katydid-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Northland, Wellington 6012, New Zealand",
+    "lat": -41.2750227,
+    "lng": 174.7653553,
+    "km_from_site": 1.95,
+    "date": "2019-12-19",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/36770578",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58177996/original.jpeg",
+   "width": 640,
+   "height": 630
+  },
+  {
+   "file": "australian-common-garden-katydid-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Outer boundary track, Zealandia, Wellington",
+    "lat": -41.3015781089,
+    "lng": 174.7492218018,
+    "km_from_site": 1.32,
+    "date": "2006-04-18",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/4644225",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5622184/original.jpeg",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "file": "australian-common-garden-katydid-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "7 Campbell St, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2849697373,
+    "lng": 174.7393569723,
+    "km_from_site": 1.27,
+    "date": "2018-12-11",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) peter_kelly, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/18966173",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29077084/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "australian-common-garden-katydid-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, Wellington, New Zealand",
+    "lat": -41.2991963889,
+    "lng": 174.7499413889,
+    "km_from_site": 1.05,
+    "date": "2026-04-10",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/348893776",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636381534/original.jpg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/51178163",
+   "observed_on": "2020-06-28",
+   "place": "150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/81296382/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/361889304",
+   "observed_on": "2026-05-15",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.6,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/660481840/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322171974",
+   "observed_on": "2025-10-21",
+   "place": "Coolidge St, Wellington, Wellington, NZ",
+   "km_from_site": 2.46,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/582767677/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322171974",
+   "observed_on": "2025-10-21",
+   "place": "Coolidge St, Wellington, Wellington, NZ",
+   "km_from_site": 2.46,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/582767682/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322171974",
+   "observed_on": "2025-10-21",
+   "place": "Coolidge St, Wellington, Wellington, NZ",
+   "km_from_site": 2.46,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/582767683/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/151103259",
+   "observed_on": "2023-03-14",
+   "place": "Wellington",
+   "km_from_site": 1.88,
+   "near_site": true,
+   "observer": "simonwaterfield",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Simon Waterfield, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/260667848/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36400331",
+   "observed_on": "2019-12-06",
+   "place": "Te Ahumairangi",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57535226/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113577760",
+   "observed_on": "2022-04-30",
+   "place": "Central Park, Brooklyn, Wellington, NZ",
+   "km_from_site": 1.66,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191874244/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113577760",
+   "observed_on": "2022-04-30",
+   "place": "Central Park, Brooklyn, Wellington, NZ",
+   "km_from_site": 1.66,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191874743/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113577760",
+   "observed_on": "2022-04-30",
+   "place": "Central Park, Brooklyn, Wellington, NZ",
+   "km_from_site": 1.66,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191874789/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/41808279",
+   "observed_on": "2020-04-10",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66338556/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/42297238",
+   "observed_on": "2020-04-16",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/67152863/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10541669",
+   "observed_on": "2018-04-01",
+   "place": "Waimapihi Reserve Trail, Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.01,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14678762/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10541669",
+   "observed_on": "2018-04-01",
+   "place": "Waimapihi Reserve Trail, Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.01,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14678769/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/42297260",
+   "observed_on": "2020-04-16",
+   "place": "89 Fitzherbert Terrace, Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.98,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/67152980/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/41886220",
+   "observed_on": "2020-04-11",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66467409/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37090412",
+   "observed_on": "2019-12-30",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.36,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58742694/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416048115",
+   "observed_on": "2026-11-20",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/766158694/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/350126998",
+   "observed_on": "2026-04-15",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.68,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/638787133/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/42926469",
+   "observed_on": "2020-04-23",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68162299/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/200324497",
+   "observed_on": "2024-02-23",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.62,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/353410592/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76028775",
+   "observed_on": "2021-05-01",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124395896/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/407147450",
+   "observed_on": "2026-10-10",
+   "place": "Botanic Garden - Glenmore Street (opposite), Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 1.46,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748148619/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/407147450",
+   "observed_on": "2026-10-10",
+   "place": "Botanic Garden - Glenmore Street (opposite), Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 1.46,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748148661/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/58227872",
+   "observed_on": "2020-08-31",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/92943265/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20975967",
+   "observed_on": "2019-03-02",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32390983/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36207863",
+   "observed_on": "2019-11-30",
+   "place": "Te Ahumairangi",
+   "km_from_site": 2.8,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57206828/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/41886212",
+   "observed_on": "2020-04-11",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66467379/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157983843",
+   "observed_on": "2023-04-30",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273092571/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20176661",
+   "observed_on": "2019-02-07",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31134949/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20176661",
+   "observed_on": "2019-02-07",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31135007/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/61758177",
+   "observed_on": "2020-09-14",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98861244/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/204825099",
+   "observed_on": "2024-03-31",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/362079438/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/289697410",
+   "observed_on": "2025-06-14",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/521073066/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/42297234",
+   "observed_on": "2020-04-16",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/67152793/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/41886221",
+   "observed_on": "2020-04-11",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66467421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/61647724",
+   "observed_on": "2020-10-02",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98668984/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213848622",
+   "observed_on": "2024-05-04",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "pdbellbutler",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Paul Bell-Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/377933630/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213848622",
+   "observed_on": "2024-05-04",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "pdbellbutler",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Paul Bell-Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/377933611/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213848622",
+   "observed_on": "2024-05-04",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.56,
+   "near_site": true,
+   "observer": "pdbellbutler",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Paul Bell-Butler, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/377933662/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "australian-common-garden-katydid",
+  "common_name": "Australian Common Garden Katydid",
+  "scientific_name": "Caedicia simplex",
+  "inat_taxon_id": 210942,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Occurs in both Australia and New Zealand; the fetched Wikipedia page calls it native to both, while the iNaturalist common name labels it Australian (see confidence notes). Common in gardens and forested areas. Evidence for this site is the iNaturalist count only: 320 research-grade records within 3 km, a radius that includes suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "canopy"
+  ],
+  "habitat": "Foliage of shrubs and trees in gardens and forest. New Zealand food plants listed include peach, pine, eucalypt, rose and acacia, plus the natives māhoe, southern beech and mānuka; it prefers flowers and flowering plants (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 6,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adults measure about 4 to 6 cm."
+  },
+  "appearance": "A grass-green katydid that looks very like a small leaf, with a velvety green head, bright orange-red eyes and a yellow stripe on the shield behind the head (pronotum). Long, thin legs. Young (nymphs) are sometimes a vivid red-pink and lack the leaf look.",
+  "behaviour": [
+   "Moves about its plant mainly at night.",
+   "Described as a sluggish insect, though its long thin hind legs let it jump long distances.",
+   "Males make the 'katydid' call by rubbing a file on the left forewing against a raised vein on the right forewing, not by rubbing the legs.",
+   "Eats plants, favouring flowers, but can grow normally on green leaves alone.",
+   "Eggs are laid in the ground or in a plant stem and are the only stage that survives winter, hatching in spring."
+  ],
+  "seasonality": "One generation a year: eggs overwinter and hatch in spring; adults mate in autumn and die off as winter arrives. No months given in the source.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Place single animals on the leaves and flowers of shrubs at waist to head height, perfectly still by day and passing for a leaf: the viewer should notice it only on a close look. At night it walks slowly over foliage, long antennae waving, and chews on petals. If disturbed, one long jump to another branch. A soft repeated ticking call from males on late-summer and autumn nights. Small pink-red nymphs on flowers suit spring and early summer scenes. Body 4 to 6 cm.",
+  "facts": [
+   {
+    "text": "Adults measure about 4 to 6 cm.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "It is grass-green, strongly resembles a small leaf, and has a velvety green head, bright orange-red eyes and a yellow stripe on the pronotum.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "Nymphs are sometimes a vibrant red-pink and do not look leaf-like.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "It moves about its vegetation mainly at night and has been described as a sluggish insect.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "Males call by rubbing a stridulatory file on the left forewing against a raised vein on the right forewing.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "It prefers flowers and flowering plants; New Zealand food plants include peach, rose, māhoe, southern beech and mānuka.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "Eggs are the only stage to survive winter; adults mate in autumn and die as winter arrives.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "The Wikipedia page describes it as native to New Zealand and Australia and common in gardens and forested areas.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "320 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/210942"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caedicia_simplex",
+   "https://www.inaturalist.org/taxa/210942"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). Native-or-introduced is unresolved: the page says native to both countries, the supplied common name says Australian, and I found no fetched source settling whether it arrived in New Zealand by itself. No Māori name was found in a fetched page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

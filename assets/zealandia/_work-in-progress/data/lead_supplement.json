@@ -1,0 +1,761 @@
+[
+ {
+  "slug": "takahe",
+  "common_name": "Takahē (South Island takahē)",
+  "scientific_name": "Porphyrio hochstetteri",
+  "inat_taxon_id": 424597,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "takahē",
+    "language": "Māori",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   }
+  ],
+  "status_at_site": "Endemic to New Zealand and not native to the Wellington valley: Zealandia holds a small advocacy group moved here by the Department of Conservation's recovery programme. In August 2023 a male (Bendigo) and a female (Waitaa) arrived from the Burwood Takahē Breeding Centre in Te Anau, joining two takahē already in the sanctuary. They were sent as a non-breeding pair, but hatched a chick in November 2025. iNaturalist has only 6 openly licensed research-grade observations within 3 km, so this species was not on the automatic list; it was added because the sanctuary is known for it.",
+  "where_seen": [
+   "The upper valley past the dam, on back-country-style tracks (where the 2023 pair were to live)",
+   "A pen near the perimeter fence was used to settle the new birds in; in late 2025 the chick was in a closed-off area"
+  ],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "ground-and-leaf-litter",
+   "water-edge",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Native grasslands in the wild, with territories of 4 to 100 ha depending on food (species in general). At Zealandia the birds live on grass and track edges in the upper valley.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "2.3-3.8 kg",
+   "notes": "DOC gives weight only and calls it the world's largest living rail, much larger than a pūkeko. No sourced length or height was fetched."
+  },
+  "appearance": "A heavy, round, flightless rail with stout red legs and a large, strong red beak. Head, neck and breast are dark royal blue, the shoulders peacock blue, and the wings and back iridescent turquoise and olive green. Chicks are covered in down rather than waterproof feathers.",
+  "behaviour": [
+   "Flightless: it has wings but uses them only in courtship display or aggression (DOC).",
+   "Feeds mostly on the starchy leaf bases of tussock and sedge, and on tussock seed when available (DOC, species in general).",
+   "Pairs defend their territory fiercely and will take on any threat (DOC; RNZ 2023).",
+   "Keeps to itself and roams; the Zealandia pair were described as attentive parents making soft calls to a cheeping chick (RNZ 2025).",
+   "On release the 2023 birds explored their pond, food and shelter along the fence line (RNZ 2023)."
+  ],
+  "seasonality": "Present all year. Breeds once a year, raising 1 or 2 chicks (species in general); the Zealandia chick hatched in November 2025.",
+  "conservation_status": "New Zealand Threat Classification: Threatened, Nationally Vulnerable; about 500 birds as of October 2023 (DOC). No IUCN category was fetched.",
+  "animation_notes": "INTERPRETATION. Place one or two adults on open grass or a track edge in the upper valley, never in trees or on water and never flying. A loop: slow deliberate walk with the head low, stop, pull at a grass base with the beak, lift the head and look around, walk on. The pair stay within a few metres of each other. A downy chick, if shown, stays beside a parent.",
+  "facts": [
+   {
+    "text": "Two takahē, a three-year-old female named Waitaa and a six-year-old male named Bendigo, were flown from the Burwood Takahē Breeding Centre in Te Anau and released at Zealandia in August 2023, joining two takahē already living there.",
+    "source": "https://www.rnz.co.nz/news/top/496785/two-new-takahe-released-at-zealandia-in-wellington"
+   },
+   {
+    "text": "The 2023 birds were first held in a pen near the perimeter fence and were to live on back-country-style tracks in the upper valley past the dam.",
+    "source": "https://www.rnz.co.nz/news/top/496785/two-new-takahe-released-at-zealandia-in-wellington"
+   },
+   {
+    "text": "Bendigo and Waitaa, sent to Zealandia as a non-breeding pair, hatched a chick in November 2025; staff had thought the male infertile.",
+    "source": "https://www.rnz.co.nz/news/top/582469/takahe-pair-thought-to-be-infertile-hatch-chick-at-zealandia"
+   },
+   {
+    "text": "Zealandia introduces about 140,000 people a year to takahē.",
+    "source": "https://www.rnz.co.nz/news/top/582469/takahe-pair-thought-to-be-infertile-hatch-chick-at-zealandia"
+   },
+   {
+    "text": "Takahē weigh 2.3 to 3.8 kg and are the world's largest living rail.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   },
+   {
+    "text": "Takahē are flightless and use their wings only for courtship display or aggression.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   },
+   {
+    "text": "They eat mostly the starchy leaf bases of tussock and sedge, plus tussock seed.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   },
+   {
+    "text": "They live 16 to 18 years in the wild and 20 to 22 years at sanctuary sites, and raise 1 or 2 chicks a year.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   },
+   {
+    "text": "Presumed extinct for nearly 50 years, takahē were rediscovered in 1948 in the Murchison Mountains of Fiordland by Geoffrey Orbell.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   },
+   {
+    "text": "The population was around 500 in October 2023 and the species is classed Threatened, Nationally Vulnerable.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/"
+   }
+  ],
+  "sources": [
+   "https://www.rnz.co.nz/news/top/496785/two-new-takahe-released-at-zealandia-in-wellington",
+   "https://www.rnz.co.nz/news/top/582469/takahe-pair-thought-to-be-infertile-hatch-chick-at-zealandia",
+   "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/takahe/",
+   "https://www.inaturalist.org/taxa/424597"
+  ],
+  "confidence_notes": "Written by the pack lead from three fetched pages, not by the bird researcher. No sourced body length or height. How many takahē are at Zealandia now is not stated in the pages fetched (two residents plus two arrivals in 2023, a chick in late 2025 that is due to be moved on). The older residents' names and the first arrival of takahē at the sanctuary were not fetched. Both RNZ pages are news reports."
+ },
+ {
+  "slug": "wellington-green-gecko",
+  "common_name": "Wellington green gecko (barking gecko)",
+  "scientific_name": "Naultinus punctatus",
+  "inat_taxon_id": 121130,
+  "group": "reptile",
+  "local_names": [
+   {
+    "name": "moko kākāriki",
+    "language": "Māori",
+    "source": "https://visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Wellington-Green-Gecko"
+   },
+   {
+    "name": "barking gecko",
+    "language": "English",
+    "source": "https://reptiles.org.nz/node/57"
+   }
+  ],
+  "status_at_site": "Endemic to the lower North Island, but NOT a free-living animal a visitor will meet in the valley: Zealandia's own page is headed as no longer found at Zealandia and says wild barking geckos are extremely rare in the sanctuary, with one confirmed sighting, in 2010, after a male was moved in from outside the fence in 2008. Captive-bred geckos have been on display at the sanctuary since 2010 in a programme with the Department of Conservation, staying about a year before going to Matiu/Somes and Mana islands. iNaturalist has no openly licensed research-grade observation within 3 km (positions of this species are hidden). Added to the pack because it is one of the animals the sanctuary is known for.",
+  "where_seen": [
+   "On display (captive-bred juveniles), not in the open forest"
+  ],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "buildings-and-structures"
+  ],
+  "habitat": "Primarily arboreal, sometimes low in prostrate vegetation; swamps, scrubland, sub-alpine scrub and mature forest, favouring scrubby or regenerating habitat (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 9.5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "9.5 cm is snout-to-vent length (up to 95 mm); the tail is longer than the body, so total length is roughly double. Weight is listed as unknown by the NZ Herpetological Society."
+  },
+  "appearance": "A robust, bright to pale green gecko, sometimes with white or yellowish stripes or blotches and sometimes black speckling on the back. Mature males often have pale blue flanks. The mouth lining is blue and the tongue black; the soles of the feet are yellow. Rare all-yellow individuals are reported.",
+  "behaviour": [
+   "Active by day and a strong sun-basker; Zealandia says it is most active at 31 degrees Celsius.",
+   "Lives in the foliage of shrubs and trees, gripping with toe pads that hold even on glass.",
+   "When threatened it can be aggressive and gives a barking call, which is the source of the name barking gecko.",
+   "Mainly eats insects (moths, flies, beetles) and small spiders, and also takes nectar, small fruit and scale-insect honeydew; it helps pollinate flax and pōhutukawa and spreads seed.",
+   "Solitary; males are aggressive to each other in the breeding season; newborns stay near the mother for their first months."
+  ],
+  "seasonality": "Gives birth to one or two live young a year, from about late March to May; mating is July to September (species in general).",
+  "conservation_status": "New Zealand Threat Classification: At Risk, Declining (NZ Herpetological Society; Zealandia). No IUCN category was fetched.",
+  "animation_notes": "INTERPRETATION. Do not scatter this gecko through the forest scene. If it is shown at all, show a single animal motionless along a sunlit twig or among mānuka-like foliage at about head height, as a rare find or as the display animal. A loop: basking still, a slow head turn, a few deliberate steps along the twig with the tail curled around it, then still again.",
+  "facts": [
+   {
+    "text": "Zealandia says wild barking geckos are extremely rare in the sanctuary: one confirmed sighting, in 2010, after a male was moved in from outside the fence in 2008.",
+    "source": "https://visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Wellington-Green-Gecko"
+   },
+   {
+    "text": "Captive-bred barking geckos have been displayed at Zealandia since 2010 in a programme with the Department of Conservation, staying about a year before release on Matiu/Somes and Mana islands.",
+    "source": "https://visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Wellington-Green-Gecko"
+   },
+   {
+    "text": "The species is found only in the lower North Island, is active by day, likes to sunbathe and is most active at 31 degrees Celsius.",
+    "source": "https://visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Wellington-Green-Gecko"
+   },
+   {
+    "text": "It gives a defensive barking call when threatened.",
+    "source": "https://visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Wellington-Green-Gecko"
+   },
+   {
+    "text": "Snout-to-vent length reaches 95 mm and the tail is longer than the body.",
+    "source": "https://reptiles.org.nz/node/57"
+   },
+   {
+    "text": "It has a blue mouth, a black tongue and yellow soles to the feet; mature males often have pale blue flanks.",
+    "source": "https://reptiles.org.nz/node/57"
+   },
+   {
+    "text": "It bears one or two live young a year, from about late March to May.",
+    "source": "https://reptiles.org.nz/node/57"
+   },
+   {
+    "text": "It is mainly insectivorous but also eats nectar, small fruits and honeydew.",
+    "source": "https://reptiles.org.nz/node/57"
+   },
+   {
+    "text": "Its conservation status is At Risk, Declining; threats are habitat clearance and predation by introduced mammals.",
+    "source": "https://reptiles.org.nz/node/57"
+   }
+  ],
+  "sources": [
+   "https://visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Wellington-Green-Gecko",
+   "https://reptiles.org.nz/node/57",
+   "https://www.inaturalist.org/taxa/121130"
+  ],
+  "confidence_notes": "Written by the pack lead from two fetched pages. Lifespan conflicts: Zealandia says more than 45 years, the NZ Herpetological Society records about 25 years in captivity. Zealandia's page uses the older name Naultinus elegans punctatus. Whether geckos are still on display in 2026 was not checked. None of the photos in the folder can be shown to be from Zealandia, because iNaturalist hides the position of this species."
+ },
+ {
+  "slug": "cook-strait-giant-weta",
+  "common_name": "Cook Strait giant wētā",
+  "scientific_name": "Deinacrida rugosa",
+  "inat_taxon_id": 85235,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "Stephens Island wētā",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   }
+  ],
+  "status_at_site": "Endemic to New Zealand and reintroduced: the species was returned to the mainland at Zealandia in 2007, after being extinct on the mainland for over 100 years. It survives naturally only on a few rat-free islands in Cook Strait. iNaturalist hides the position of this species, so the 36 openly licensed observations that fall near the site cannot be placed exactly. Added to the pack because it is one of the animals the sanctuary is known for.",
+  "where_seen": [
+   "On the ground and in low bushes after dusk (species in general; no named spot at Zealandia was fetched)"
+  ],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Open grassland, shrubland and forest margins (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 7,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body up to 7 cm long; females are significantly larger than males. No sourced weight was fetched."
+  },
+  "appearance": "A bulky, heavily armoured, wingless insect with a brownish-yellow body, black markings on the thick overlapping plates of the back, large jaws, and long hind legs carrying five or six large spines.",
+  "behaviour": [
+   "Nocturnal: hides by day in a temporary refuge at the soil surface or under dead leaves, bark, stones or grass, and comes out just after dusk.",
+   "Forages on the ground and in low bushes and shrubs on the aerial parts of plants, favouring tauhinu flowers.",
+   "Solitary and nomadic; males follow scent and droppings to find females and can travel over 250 m in a night.",
+   "Defence: raises its spiny hind legs over its head and waves them while rubbing its body plates together to make a hissing sound.",
+   "Preyed on by birds and by reptiles such as the tuatara."
+  ],
+  "seasonality": "About a two-year life: eggs laid in soil hatch in spring, and growth to adult takes about nine moults over 12 to 18 months (species in general).",
+  "conservation_status": "IUCN: Vulnerable (old 2.3 criteria, as cited by Wikipedia). New Zealand Threat Classification: At Risk, Relict.",
+  "animation_notes": "INTERPRETATION. A dusk and night animal only. Place single individuals on the ground at a track edge or on a low shrub, far apart from each other. A loop: slow, heavy walking with the long antennae sweeping, a pause to feed on a leaf, then walking on. If disturbed: the hind legs lift above the body and wave. Never show it by day in the open.",
+  "facts": [
+   {
+    "text": "The Cook Strait giant wētā was reintroduced to mainland New Zealand at Zealandia in 2007, having been extinct there for over 100 years.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   },
+   {
+    "text": "It grows up to 7 cm long and the female is significantly larger than the male; both sexes lack wings.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   },
+   {
+    "text": "It is nocturnal, hiding by day under leaves, bark, stones or grass and emerging just after dusk to forage on the ground or low shrubs.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   },
+   {
+    "text": "When threatened it raises its spiked hind legs over its head and makes a hissing sound by rubbing its body plates together.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   },
+   {
+    "text": "Males can travel over 250 metres in a single night in search of females.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   },
+   {
+    "text": "The female lays around 200 eggs in the soil and then dies; the lifespan is about two years.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   },
+   {
+    "text": "It survives naturally only on a few rat-free islands in Cook Strait, and was moved to Mana Island in 1976 and Matiu/Somes Island in 1996.",
+    "source": "https://en.wikipedia.org/wiki/Deinacrida_rugosa"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Deinacrida_rugosa",
+   "https://www.inaturalist.org/taxa/85235"
+  ],
+  "confidence_notes": "Written by the pack lead from one fetched page (Wikipedia). No sourced weight, no number released at Zealandia, and nothing on how well the population has done there or where visitors see it. The IUCN category is from the old 2.3 criteria."
+ },
+ {
+  "slug": "hounds-tongue-fern",
+  "common_name": "Hound's tongue fern",
+  "scientific_name": "Microsorum pustulatum",
+  "inat_taxon_id": 64060,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "kōwaowao",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   },
+   {
+    "name": "pāraharaha",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   },
+   {
+    "name": "kangaroo fern",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   }
+  ],
+  "status_at_site": "Native (also native to eastern Australia). 799 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches",
+   "rocks-and-cliffs",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Wet forest, rainforest and open subalpine settings, preferring gullies in partial to full shade; grows on the ground, on rocks, on fallen logs and up other plants, from the forest floor to the canopy (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "5-50 (fronds)",
+   "height_cm": 30,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Fronds 5 to 50 cm long; plant up to about 30 cm high and 120 cm wide."
+  },
+  "appearance": "Leathery, glossy green fronds with thick wavy margins and 1 to 9 pairs of lobes, held erect to hanging, on long creeping grey-green rhizomes. Large round sori, 3 to 4 mm wide, dot the underside.",
+  "behaviour": [
+   "Creeps and climbs by its rhizome over logs, rocks and tree trunks, so it reads as a glossy apron around the base of trunks and over banks.",
+   "Fronds are stiff and leathery: in wind they nod as whole fronds, they do not flutter."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Use as ground cover on banks and as a climbing skirt on the lower few metres of tree trunks and tree-fern trunks. Glossy highlights on the fronds in forest light; slow nodding in gusts.",
+  "facts": [
+   {
+    "text": "Fronds are lobed, glossy green and leathery with thick wavy margins, 5 to 50 cm long, with 1 to 9 pairs of lobes.",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   },
+   {
+    "text": "Long creeping grey-green rhizomes let it climb over fallen logs, rocks and other plants; it grows from the forest floor to the canopy.",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   },
+   {
+    "text": "Sori are large and circular, about 3 to 4 mm wide, on the underside of the frond.",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   },
+   {
+    "text": "It occurs in eastern Australia and on the North and South Islands and outlying islands of New Zealand.",
+    "source": "https://en.wikipedia.org/wiki/Microsorum_pustulatum"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/64060"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Microsorum_pustulatum",
+   "https://www.inaturalist.org/taxa/64060"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. The Wikipedia page describes only lobed fronds; in life young fronds are often undivided (not sourced). Other names in use: Zealandia pustulata, Lecanopteris pustulata."
+ },
+ {
+  "slug": "thread-fern",
+  "common_name": "Thread fern",
+  "scientific_name": "Blechnum filiforme",
+  "inat_taxon_id": 400028,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "pānoko",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Blechnum_filiforme"
+   }
+  ],
+  "status_at_site": "Endemic to New Zealand. 492 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced frond sizes were fetched."
+  },
+  "appearance": "A creeping and climbing fern with three kinds of frond: short creeping fronds with nearly round leaflets, long climbing fronds with long pointed leaflets, and fertile fronds with thread-like leaflets, which give it its name.",
+  "behaviour": [
+   "Creeps over the forest floor with small fronds, then climbs tree trunks, where the fronds become much longer and hang outwards."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Carpet patches of small round-leaved fronds on the ground near trunks, with long drooping fronds clothing the trunks above. Hanging fronds sway gently as a curtain.",
+  "facts": [
+   {
+    "text": "It is endemic to New Zealand and has a creeping and climbing habit.",
+    "source": "https://en.wikipedia.org/wiki/Blechnum_filiforme"
+   },
+   {
+    "text": "It has three frond types: shorter creeping fronds with nearly round leaves, long climbing fronds with long pointed leaves, and fertile fronds with thread-like leaves.",
+    "source": "https://en.wikipedia.org/wiki/Blechnum_filiforme"
+   },
+   {
+    "text": "It is now often placed in its own genus as Icarus filiformis.",
+    "source": "https://en.wikipedia.org/wiki/Blechnum_filiforme"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/400028"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blechnum_filiforme",
+   "https://www.inaturalist.org/taxa/400028"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. Thin entry: no sizes, habitat or season on the page fetched."
+ },
+ {
+  "slug": "ear-fungus",
+  "common_name": "Ear fungus (hairy wood ear)",
+  "scientific_name": "Auricularia cornea",
+  "inat_taxon_id": 179230,
+  "group": "fungus",
+  "local_names": [
+   {
+    "name": "hakeke",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Auricularia_cornea"
+   }
+  ],
+  "status_at_site": "Native. 680 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Dead fallen or standing wood of broadleaf trees (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 9,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Fruit body up to 9 cm wide and about 2 mm thick."
+  },
+  "appearance": "Ear-shaped, elastic, gelatinous brackets attached at the side to wood, pale brown to reddish brown, densely hairy on the upper side and smooth below.",
+  "behaviour": [
+   "Grows singly or in clusters on dead branches and trunks.",
+   "Rubbery: it does not move in wind, but swells and glistens after rain and shrivels when dry (the swelling is general knowledge of jelly fungi, not from the page)."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Static prop: clusters of brown rubbery ears on dead branches and fallen logs, wet and translucent after rain.",
+  "facts": [
+   {
+    "text": "The fruit body is ear-shaped, up to 9 cm wide and 2 mm thick, pale brown to reddish brown, densely hairy above and smooth below.",
+    "source": "https://en.wikipedia.org/wiki/Auricularia_cornea"
+   },
+   {
+    "text": "It grows on dead fallen or standing wood of broadleaf trees, singly or clustered.",
+    "source": "https://en.wikipedia.org/wiki/Auricularia_cornea"
+   },
+   {
+    "text": "From the 1870s to the 1950s the fungus was collected in New Zealand and exported to China.",
+    "source": "https://en.wikipedia.org/wiki/Auricularia_cornea"
+   },
+   {
+    "text": "Māori traditionally steamed it in an earth oven and ate it with sow thistle and potatoes.",
+    "source": "https://en.wikipedia.org/wiki/Auricularia_cornea"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/179230"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Auricularia_cornea",
+   "https://www.inaturalist.org/taxa/179230"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. "
+ },
+ {
+  "slug": "fly-agaric",
+  "common_name": "Fly agaric",
+  "scientific_name": "Amanita muscaria",
+  "inat_taxon_id": 48715,
+  "group": "fungus",
+  "local_names": [],
+  "status_at_site": "Introduced: a Northern Hemisphere fungus brought to New Zealand with pine seedlings. 514 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants"
+  ],
+  "habitat": "On the ground under host trees it partners with (pine, oak, spruce, fir, birch, cedar); in New Zealand it also forms new partnerships with southern beech.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": "5-20",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Cap 5 to 30 cm across; stem 5 to 20 cm high and 1 to 2 cm wide."
+  },
+  "appearance": "Bright red cap dotted with small white to yellow pyramid-shaped warts, white gills, and a white stem with a ring and a bulbous base ringed with ruffs. Age and rain fade the red and wash the warts off.",
+  "behaviour": [
+   "Fruits on the ground beneath its host trees.",
+   "Contains psychoactive toxins; poisonings are mainly of young children and people seeking its effects, and deaths are extremely rare."
+  ],
+  "seasonality": "Summer and autumn in North America (the page gives no New Zealand season).",
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Static prop for the pine stands in the valley, not for the native forest interior: a few red caps, from closed buttons to flat plates, on needle litter in autumn.",
+  "facts": [
+   {
+    "text": "The cap is bright red with white to yellow warts and 5 to 30 cm across; the stem is white, 5 to 20 cm high.",
+    "source": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+   },
+   {
+    "text": "It was carried to Australia, New Zealand, South Africa and South America with pine seedlings.",
+    "source": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+   },
+   {
+    "text": "In New Zealand it behaves like a weed and forms new associations with southern beech.",
+    "source": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+   },
+   {
+    "text": "It partners with pine, oak, spruce, fir, birch and cedar.",
+    "source": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/48715"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Amanita_muscaria",
+   "https://www.inaturalist.org/taxa/48715"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. Placing it under the pines at Zealandia is the lead's inference from its host trees."
+ },
+ {
+  "slug": "orange-pore-fungus",
+  "common_name": "Orange pore fungus",
+  "scientific_name": "Favolaschia claudopus",
+  "inat_taxon_id": 1367786,
+  "group": "fungus",
+  "local_names": [],
+  "status_at_site": "Introduced and invasive: present in New Zealand since the 1950s. 454 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Dead wood; also disturbed ground along transport routes (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "0.5-3",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Cap 5 to 30 mm across."
+  },
+  "appearance": "Small stalked fans, bright yellow at first and later brownish yellow, usually looking bright orange, with prominent honeycomb pores on the underside (hence the nickname orange ping-pong bat).",
+  "behaviour": [
+   "Lives on dead wood as a decomposer."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Static prop: rows and clusters of small bright orange fans along fallen branches and logs beside the tracks.",
+  "facts": [
+   {
+    "text": "It forms a stalked fan 5 to 30 mm across, bright yellow at first and later brownish yellow, often appearing bright orange, with prominent pores on the underside.",
+    "source": "https://en.wikipedia.org/wiki/Favolaschia_calocera"
+   },
+   {
+    "text": "It has been present in New Zealand since the 1950s, where it became an invasive species.",
+    "source": "https://en.wikipedia.org/wiki/Favolaschia_calocera"
+   },
+   {
+    "text": "It was first observed in Madagascar; whether it is native there or came from Asia is uncertain.",
+    "source": "https://en.wikipedia.org/wiki/Favolaschia_calocera"
+   },
+   {
+    "text": "A recent study places the Oceanian, African and European populations in Favolaschia claudopus, split from Favolaschia calocera.",
+    "source": "https://en.wikipedia.org/wiki/Favolaschia_calocera"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/1367786"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Favolaschia_calocera",
+   "https://www.inaturalist.org/taxa/1367786"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. The page fetched is the one for Favolaschia calocera, the name long used for this fungus; iNaturalist now uses Favolaschia claudopus. That it grows in groups is from the photos, not the page."
+ },
+ {
+  "slug": "tawaka",
+  "common_name": "Tawaka (poplar mushroom)",
+  "scientific_name": "Cyclocybe parasitica",
+  "inat_taxon_id": 815897,
+  "group": "fungus",
+  "local_names": [
+   {
+    "name": "tawaka",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Cyclocybe_parasitica"
+   }
+  ],
+  "status_at_site": "Native. 309 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "On living and dead wood of hardwood trees, where it causes heart rot: tawa, lacebark (Hoheria) and ribbonwood (Plagianthus) among native trees, and also beech, birch and poplar; not on conifers.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced cap size was fetched."
+  },
+  "appearance": "A large buff cap, darker at the centre, on a pale stem with a prominent hanging ring that is often streaked dark brown with spores; gills pink turning dark.",
+  "behaviour": [
+   "Fruits from trunks and branches, sometimes singly but usually in clusters."
+  ],
+  "seasonality": "Found from November to June; fruit bodies usually appear in late summer and autumn.",
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Static prop: a cluster of large pale buff mushrooms sprouting from a wound or branch stub on a lacebark or other hardwood trunk, above head height, in late summer and autumn.",
+  "facts": [
+   {
+    "text": "It grows on living and dead hardwoods, including tawa, Hoheria and Plagianthus, and causes heart rot.",
+    "source": "https://en.wikipedia.org/wiki/Cyclocybe_parasitica"
+   },
+   {
+    "text": "The cap is buff, darker at the centre, and the stem carries a prominent ring often striated with dark brown spores.",
+    "source": "https://en.wikipedia.org/wiki/Cyclocybe_parasitica"
+   },
+   {
+    "text": "Fruit bodies usually appear in late summer and autumn, sometimes singly but usually in clusters.",
+    "source": "https://en.wikipedia.org/wiki/Cyclocybe_parasitica"
+   },
+   {
+    "text": "It is edible and was used by Māori as a traditional medicine.",
+    "source": "https://en.wikipedia.org/wiki/Cyclocybe_parasitica"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/815897"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cyclocybe_parasitica",
+   "https://www.inaturalist.org/taxa/815897"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. "
+ },
+ {
+  "slug": "white-basket-fungus",
+  "common_name": "White basket fungus",
+  "scientific_name": "Ileodictyon cibarium",
+  "inat_taxon_id": 382779,
+  "group": "fungus",
+  "local_names": [
+   {
+    "name": "tūtae kēhua",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   },
+   {
+    "name": "mata kupenga",
+    "language": "Māori",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   }
+  ],
+  "status_at_site": "Native. 271 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "On soil in mulched garden beds, sand dunes, meadows and forests (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "10 (cage, up to 25)",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Egg up to 7 cm across; expanded lattice typically 10 cm across, occasionally 25 cm."
+  },
+  "appearance": "Starts as a white egg, then bursts into a white hollow ball of lattice with 10 to 30 polygonal meshes and arms up to 1 cm wide. The inside of the arms carries sticky olive-brown spore slime that smells of dung.",
+  "behaviour": [
+   "The mature cage can detach from its base and roll like tumbleweed when the wind pushes it."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. A small moving prop: a white lattice ball on leaf litter or wood-chip mulch beside a track, which a gust can free and roll a short way. White eggs half-buried nearby.",
+  "facts": [
+   {
+    "text": "The egg stage is up to 7 cm across and the mature white lattice is typically 10 cm across, occasionally 25 cm, with 10 to 30 polygonal meshes.",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   },
+   {
+    "text": "At maturity the cage can detach from its base and roll like tumbleweed in the wind.",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   },
+   {
+    "text": "The sticky olive-brown spore layer lines the inside of the arms and smells strongly unpleasant.",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   },
+   {
+    "text": "It grows on soil in mulched garden beds, dunes, meadows and forests, and occurs naturally in New Zealand, Australia, Chile and Argentina.",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   },
+   {
+    "text": "One of its many Māori names, tūtae kēhua, means ghost droppings.",
+    "source": "https://en.wikipedia.org/wiki/Ileodictyon_cibarium"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/382779"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ileodictyon_cibarium",
+   "https://www.inaturalist.org/taxa/382779"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. "
+ },
+ {
+  "slug": "scarlet-pouch",
+  "common_name": "Scarlet pouch (red pouch fungus)",
+  "scientific_name": "Leratiomyces erythrocephalus",
+  "inat_taxon_id": 53281,
+  "group": "fungus",
+  "local_names": [],
+  "status_at_site": "Found in New Zealand (native according to iNaturalist). 269 research-grade iNaturalist records within 3 km; no site-specific source was fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter"
+  ],
+  "habitat": null,
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced sizes were fetched."
+  },
+  "appearance": "No sourced description was fetched. The photos in this folder show a small scarlet, pouch-shaped cap that stays closed, on a pale stem, among leaf litter.",
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION. Static prop: scattered small red pouches on a pale stalk in leaf litter and on rotting twigs, based on the photos only.",
+  "facts": [
+   {
+    "text": "It is a secotioid (pouch) fungus of the family Strophariaceae found in New Zealand, commonly known as the red pouch fungus.",
+    "source": "https://en.wikipedia.org/wiki/Leratiomyces_erythrocephalus"
+   },
+   {
+    "text": "It was first described in 1845 as Secotium erythrocephalum and was long known as Weraroa erythrocephala.",
+    "source": "https://en.wikipedia.org/wiki/Leratiomyces_erythrocephalus"
+   },
+   {
+    "text": "iNaturalist has research-grade records of this species within 3 km of the centre of the sanctuary (count in the species index).",
+    "source": "https://www.inaturalist.org/taxa/53281"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leratiomyces_erythrocephalus",
+   "https://www.inaturalist.org/taxa/53281"
+  ],
+  "confidence_notes": "Written by the pack lead from a single fetched Wikipedia page, because the plant researcher ran out of web fetches before reaching this species. Nothing site-specific was found: presence at Zealandia rests on the iNaturalist record count only. Weakest entry: the page fetched covers naming only, so appearance comes from the photos."
+ }
+]

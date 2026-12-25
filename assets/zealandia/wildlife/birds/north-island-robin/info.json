@@ -1,0 +1,677 @@
+{
+ "slug": "north-island-robin",
+ "species_json_slug": "north-island-robin",
+ "common_name": "North Island Robin",
+ "scientific_name": "Petroica longipes",
+ "inat_taxon_id": 492519,
+ "inat_url": "https://www.inaturalist.org/taxa/492519",
+ "group": "birds",
+ "folder": "wildlife/birds/north-island-robin",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 1271,
+ "openly_licensed_observations_within_3km": 388,
+ "photos": [
+  {
+   "file": "north-island-robin-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2949885746,
+    "lng": 174.7491824656,
+    "km_from_site": 0.64,
+    "date": "2022-11-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/202120506",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356909176/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "north-island-robin-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2983329568,
+    "lng": 174.7436160007,
+    "km_from_site": 1.21,
+    "date": "2023-09-16",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/183640065",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320413372/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "north-island-robin-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.3010861111,
+    "lng": 174.7428722222,
+    "km_from_site": 1.49,
+    "date": "2025-07-07",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/295912720",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532765457/original.jpg",
+   "width": 360,
+   "height": 640
+  },
+  {
+   "file": "north-island-robin-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2908984,
+    "lng": 174.7535089,
+    "km_from_site": 0.11,
+    "date": "2022-09-17",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Mark Anderson, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/135755292",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231593236/original.jpeg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "north-island-robin-cutout-standing.webp",
+   "pose": "standing",
+   "faces": "left",
+   "derived_from": "north-island-robin-1.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/202120506",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356909176/original.jpg",
+   "width": 381,
+   "height": 504
+  },
+  {
+   "file": "north-island-robin-cutout-front.webp",
+   "pose": "front",
+   "faces": "right",
+   "derived_from": "north-island-robin-2.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/183640065",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320413372/original.jpeg",
+   "width": 375,
+   "height": 550
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/21415130",
+   "observed_on": "2019-03-18",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.66,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33131714/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/21415130",
+   "observed_on": "2019-03-18",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.66,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33131721/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198370348",
+   "observed_on": "2024-02-04",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.21,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349622078/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248409960",
+   "observed_on": "2024-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.0,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443848192/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298629868",
+   "observed_on": "2018-03-30",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/537932714/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/295912720",
+   "observed_on": "2025-07-07",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/532765488/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/295912720",
+   "observed_on": "2025-07-07",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/532765525/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/236647179",
+   "observed_on": "2024-08-19",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.28,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/421037527/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/236647179",
+   "observed_on": "2024-08-19",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.28,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/421037549/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/26162864",
+   "observed_on": "2019-03-03",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.26,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/40600583/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/26162864",
+   "observed_on": "2019-03-03",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.26,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/40600588/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/26313975",
+   "observed_on": "2018-01-05",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/40852163/original.png"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33549441",
+   "observed_on": "2019-09-28",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52698432/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65990168",
+   "observed_on": "2020-12-02",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106284972/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65990168",
+   "observed_on": "2020-12-02",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106284969/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66602623",
+   "observed_on": "2020-12-15",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107405155/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/139711207",
+   "observed_on": "2022-09-17",
+   "place": "Zealandia Te Māra a Tāne, Wellington, Wellington, NZ",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "joepdeligt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joep de Ligt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239013204/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/139711207",
+   "observed_on": "2022-09-17",
+   "place": "Zealandia Te Māra a Tāne, Wellington, Wellington, NZ",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "joepdeligt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joep de Ligt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239013215/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/139711207",
+   "observed_on": "2022-09-17",
+   "place": "Zealandia Te Māra a Tāne, Wellington, Wellington, NZ",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "joepdeligt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joep de Ligt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239013227/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/154022041",
+   "observed_on": "2023-04-09",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/266087171/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/154022041",
+   "observed_on": "2023-04-09",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/266087201/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/183640065",
+   "observed_on": "2023-09-16",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.21,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/320413382/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/183640065",
+   "observed_on": "2023-09-16",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.21,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/320413376/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192176481",
+   "observed_on": "2023-11-26",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.11,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/337308399/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336029099",
+   "observed_on": "2026-01-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.71,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610556650/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336029099",
+   "observed_on": "2026-01-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.71,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610556685/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336029099",
+   "observed_on": "2026-01-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.71,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610556657/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352486936",
+   "observed_on": "2026-04-24",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643353068/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/240456276",
+   "observed_on": "2024-09-08",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428400336/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/263716580",
+   "observed_on": "2025-03-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/473809616/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248410471",
+   "observed_on": "2024-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.75,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443849570/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248410962",
+   "observed_on": "2024-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.43,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443849976/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349332",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482350105/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349332",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482350107/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/280125354",
+   "observed_on": "2025-05-11",
+   "place": "Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 1.18,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/503085837/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/280125354",
+   "observed_on": "2025-05-11",
+   "place": "Highbury, Wellington 6012, New Zealand",
+   "km_from_site": 1.18,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/503134129/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298639520",
+   "observed_on": "2018-03-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.92,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/537955526/original.jpg"
+  },
+  {
+   "obs": "http://www.inaturalist.org/observations/41359",
+   "observed_on": "2011-11-22",
+   "place": "karori",
+   "km_from_site": 1.03,
+   "near_site": true,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/445943628/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/164140352",
+   "observed_on": "2023-05-28",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.01,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/283969718/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/164140352",
+   "observed_on": "2023-05-28",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.01,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/283969693/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "north-island-robin",
+  "common_name": "North Island Robin",
+  "scientific_name": "Petroica longipes",
+  "inat_taxon_id": 492519,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Toutouwai",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-robin"
+   }
+  ],
+  "status_at_site": "Reintroduced, now a common resident found throughout the sanctuary (1,271 research-grade iNaturalist records within 3 km). Zealandia's page says 76 birds were moved from Kāpiti Island in 2001-2002; Wikipedia's Zealandia article records 40 released on 11 May 2001. In 2007 ten Zealandia robins were moved on to Matiu/Somes Island, the first species translocated out of the sanctuary. Endemic to New Zealand (North Island); birds that leave the fence are soon killed by cats, stoats and rats.",
+  "where_seen": [
+   "Throughout the sanctuary, typically on low branches beside the walking tracks",
+   "Round the Lake Track",
+   "Valley View track",
+   "Lake Road",
+   "Discovery Area"
+  ],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "boardwalk-and-trail-edge",
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "canopy"
+  ],
+  "habitat": "Species in general: mature forest, tall scrub and older exotic plantations, favouring moist places with an open understorey beneath a closed canopy.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 18,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "35 g",
+   "notes": "NZ Birds Online (species in general). Long-legged and upright; Zealandia describes it as slightly bigger than a tomtit with longer legs."
+  },
+  "appearance": "A small, round-headed, long-legged bird that stands very upright. Adult males are dark grey to grey-black with a pale grey-white patch on the lower chest and belly; females and juveniles are paler grey above with grey-white bellies. Males darken over their first two or three moults and most are blackish by about 19-22 months. Both sexes have a small white spot at the base of the bill, usually hidden and flashed during encounters.",
+  "behaviour": [
+   "Spends much of its time on the ground, foraging in leaf litter; stands erect on relatively long legs. [https://www.nzbirdsonline.org.nz/species/north-island-robin]",
+   "Flushes prey by trembling one foot on the litter and by flicking the wings and tail. [https://www.nzbirdsonline.org.nz/species/north-island-robin; https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/]",
+   "At Zealandia: often works leaf litter that walkers have just disturbed, and comes very close to visitors. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/]",
+   "Where people are common on tracks robins become tame, approaching to about a metre; young birds sometimes stand on boots. [https://www.nzbirdsonline.org.nz/species/north-island-robin]",
+   "Stores surplus food in caches to eat later. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/]",
+   "Territorial all year: a male usually holds the same 1-5 ha patch for life; the pair tend to keep apart outside the breeding season. [https://www.nzbirdsonline.org.nz/species/north-island-robin]",
+   "Only males give the loud full song, from high perches in the canopy, especially in the early morning and mostly from August/September to December. [https://www.nzbirdsonline.org.nz/species/north-island-robin; https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/]",
+   "Other calls: a loud single 'chuck' contact note (rapidly repeated as an alarm) and a 3-4 second descending series of chucks given by both sexes, mostly January-August. [https://www.nzbirdsonline.org.nz/species/north-island-robin]",
+   "At Zealandia: active by day; very rarely seen on night tours, sometimes on twilight tours. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/]",
+   "Diet is mostly invertebrates, with small ripe fruit in summer. [https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/]"
+  ],
+  "seasonality": "Resident all year. Nesting starts in September; pairs can raise two or three broods of 2-3 eggs, and fledglings are fed for 5-6 weeks. Full song peaks August/September-December.",
+  "conservation_status": "New Zealand Threat Classification: Declining (NZ Birds Online; Zealandia).",
+  "animation_notes": "INTERPRETATION: The bird most likely to come to the viewer. Place single birds (or a pair a few metres apart) on the track edge, on leaf litter and on low horizontal branches or stumps within a metre or two of the path. A loop: the robin drops from a low perch to the ground, stands tall on long legs, makes a few quick hops (hopping is assumed; the sources say only that it is 'always on the move'), stops, quivers one foot against the litter, cocks its head, stabs a prey item, flicks wings and tail, then flits back up to the low perch and looks at the viewer. Let one approach to within about a metre of the camera. In spring mornings add a male singing from a high canopy perch. One bird per 20-30 m of track is about right for a territorial species.",
+  "facts": [
+   {
+    "text": "Length 18 cm, weight 35 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-robin"
+   },
+   {
+    "text": "76 toutouwai were moved from Kāpiti Island to Zealandia in 2001-2002.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/"
+   },
+   {
+    "text": "Wikipedia's Zealandia article records 40 robins released on 11 May 2001.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "In 2007 ten robins were moved from Zealandia to Matiu/Somes Island in Wellington Harbour; toutouwai were the first species moved out of Zealandia.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/"
+   },
+   {
+    "text": "At Zealandia robins are found throughout the sanctuary, often on low branches beside walking tracks; Round the Lake Track, Valley View, Lake Road and the Discovery Area are named as good spots.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/"
+   },
+   {
+    "text": "Males are dark grey-blue-black with a grey-white lower chest and belly; females and juveniles are paler grey with grey-white bellies; both have a small, usually hidden white patch at the base of the bill.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/"
+   },
+   {
+    "text": "Males darken with each of their first 2-3 moults, most reaching dark grey-black by about 19-22 months.",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-robin"
+   },
+   {
+    "text": "Foot-trembling, wing-flicking and tail-flicking are used to flush prey from leaf litter.",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-robin"
+   },
+   {
+    "text": "Males usually keep the same 1-5 ha territory for life.",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-robin"
+   },
+   {
+    "text": "Breeding starts in September; clutches are 2-3 eggs and pairs can raise two or three broods in a season.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/"
+   },
+   {
+    "text": "Outside the fence robins are quickly killed by cats, stoats and rats.",
+    "source": "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/"
+   },
+   {
+    "text": "iNaturalist records near the site: 1,271 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/492519"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/north-island-robin",
+   "https://www.visitzealandia.com/learn/nature-and-wildlife/birds/toutouwai/",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf",
+   "https://www.inaturalist.org/taxa/492519"
+  ],
+  "confidence_notes": "Founder numbers differ between sources (76 birds over 2001-2002 per Zealandia; 40 on 11 May 2001 per Wikipedia, probably the first release). Hopping gait is not stated in the sources fetched. No wingspan found."
+ },
+ "research_file": "references/research/birds.json"
+}

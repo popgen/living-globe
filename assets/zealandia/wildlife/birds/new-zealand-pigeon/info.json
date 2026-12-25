@@ -1,0 +1,632 @@
+{
+ "slug": "new-zealand-pigeon",
+ "species_json_slug": "new-zealand-pigeon",
+ "common_name": "New Zealand Pigeon",
+ "scientific_name": "Hemiphaga novaeseelandiae",
+ "inat_taxon_id": 204520,
+ "inat_url": "https://www.inaturalist.org/taxa/204520",
+ "group": "birds",
+ "folder": "wildlife/birds/new-zealand-pigeon",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "not flagged on iNaturalist; classified by the pack lead from general knowledge",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 2317,
+ "openly_licensed_observations_within_3km": 504,
+ "photos": [
+  {
+   "file": "new-zealand-pigeon-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.291977935,
+    "lng": 174.7524535371,
+    "km_from_site": 0.22,
+    "date": "2025-12-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/331781321",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601959405/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "new-zealand-pigeon-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Zealandia Ecosanctuary",
+    "lat": -41.291611,
+    "lng": 174.752714,
+    "km_from_site": 0.18,
+    "date": "2019-09-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Loralee Hyde, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/33411968",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52475723/original.jpg",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "file": "new-zealand-pigeon-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2927593508,
+    "lng": 174.7515059325,
+    "km_from_site": 0.33,
+    "date": "2017-04-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/242245246",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431856053/original.jpg",
+   "width": 426,
+   "height": 640
+  },
+  {
+   "file": "new-zealand-pigeon-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, NZ-WG, NZ",
+    "lat": -41.293457835,
+    "lng": 174.7515982391,
+    "km_from_site": 0.4,
+    "date": "2016-11-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "http://www.inaturalist.org/observations/4478068",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5405382/original.jpg",
+   "width": 478,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/295090273",
+   "observed_on": "2018-11-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/531204385/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/295090273",
+   "observed_on": "2018-11-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/531204397/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/295090273",
+   "observed_on": "2018-11-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/531204453/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/197101837",
+   "observed_on": "2024-01-20",
+   "place": "Zealandia Eco-Sanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.54,
+   "near_site": true,
+   "observer": "jimsox",
+   "license": "CC BY 4.0",
+   "attribution": "(c) jimsox, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347062492/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/242245246",
+   "observed_on": "2017-04-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.33,
+   "near_site": true,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/431856039/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/242245246",
+   "observed_on": "2017-04-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.33,
+   "near_site": true,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/431856032/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33359079",
+   "observed_on": "2019-06-05",
+   "place": "101 Glenmore St, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52389860/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323105625",
+   "observed_on": "2025-10-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.13,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584612008/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60236351",
+   "observed_on": "2020-09-21",
+   "place": "Hill Street, Thorndon, Wellington, NZ",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96299076/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60236351",
+   "observed_on": "2020-09-21",
+   "place": "Hill Street, Thorndon, Wellington, NZ",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96299095/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/41086499",
+   "observed_on": "2017-02-10",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.08,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65146413/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/41086499",
+   "observed_on": "2017-02-10",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 2.08,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65146431/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/62766901",
+   "observed_on": "2020-10-17",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.82,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100624796/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/62766902",
+   "observed_on": "2020-10-17",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.82,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100624795/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/310963393",
+   "observed_on": "2025-09-02",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.45,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561289752/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37184751",
+   "observed_on": "2020-01-02",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.76,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58907076/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36795322",
+   "observed_on": "2019-12-20",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "gonodactylus",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Rose Zappa, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58222426/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35153713",
+   "observed_on": "2019-11-01",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/55399692/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31158197",
+   "observed_on": "2019-03-20",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/48739308/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33175676",
+   "observed_on": "2019-09-22",
+   "place": "Pembroke Road, Wilton, Wellington, NZ",
+   "km_from_site": 1.78,
+   "near_site": true,
+   "observer": "marshall55",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) marshall55, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52084086/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33217065",
+   "observed_on": "2019-09-23",
+   "place": "Birdwood Street, Karori, Wellington, NZ",
+   "km_from_site": 0.57,
+   "near_site": true,
+   "observer": "stephen_hartley",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Stephen Hartley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52151928/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/8702502",
+   "observed_on": "2017-11-06",
+   "place": "3 Warwick Street, Wilton, Wellington, NZ",
+   "km_from_site": 2.46,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11668502/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/13019637",
+   "observed_on": "2018-05-30",
+   "place": "Everton Terrace, Kelburn, Wellington, NZ",
+   "km_from_site": 1.74,
+   "near_site": true,
+   "observer": "chrystal1914",
+   "license": "CC BY 4.0",
+   "attribution": "(c) chrystal1914, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/18943967/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/13019637",
+   "observed_on": "2018-05-30",
+   "place": "Everton Terrace, Kelburn, Wellington, NZ",
+   "km_from_site": 1.74,
+   "near_site": true,
+   "observer": "chrystal1914",
+   "license": "CC BY 4.0",
+   "attribution": "(c) chrystal1914, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/19321988/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/13877441",
+   "observed_on": "2018-06-29",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.34,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20488866/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193670850",
+   "observed_on": "2023-12-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.66,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/340237739/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4136108",
+   "observed_on": "2016-09-18",
+   "place": "Zealandia Ecosanctuary",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "loralee",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Loralee Hyde, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4922453/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4136108",
+   "observed_on": "2016-09-18",
+   "place": "Zealandia Ecosanctuary",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "loralee",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Loralee Hyde, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4922454/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4136108",
+   "observed_on": "2016-09-18",
+   "place": "Zealandia Ecosanctuary",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "loralee",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Loralee Hyde, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4922455/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33048455",
+   "observed_on": "2019-09-20",
+   "place": "Warwick Street Play Area, Wilton, Wellington, NZ",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "marshall55",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) marshall55, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/51874939/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210054754",
+   "observed_on": "2024-04-27",
+   "place": "Otari-Wilton's Bush 150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371607448/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243257100",
+   "observed_on": "2024-09-22",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.85,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433744359/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243257100",
+   "observed_on": "2024-09-22",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.85,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433744366/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274477373",
+   "observed_on": "2025-04-27",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.65,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493442523/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298139330",
+   "observed_on": "2018-07-14",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.94,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/536993252/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/182230480",
+   "observed_on": "2023-09-08",
+   "place": "Botanic Gardens, Magpie Lawn, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.13,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/317688570/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/301476521",
+   "observed_on": "2017-10-15",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.55,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543250803/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/408663567",
+   "observed_on": "2026-10-16",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.43,
+   "near_site": true,
+   "observer": "woody832",
+   "license": "CC BY 4.0",
+   "attribution": "(c) woody832, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/751249914/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/408663567",
+   "observed_on": "2026-10-16",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.43,
+   "near_site": true,
+   "observer": "woody832",
+   "license": "CC BY 4.0",
+   "attribution": "(c) woody832, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/751249944/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/96167825",
+   "observed_on": "2021-09-26",
+   "place": "Otari-Wilton's Bush, Wilton, Wellington, NZ",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "marshall55",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) marshall55, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159730478/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-pigeon",
+  "common_name": "New Zealand Pigeon",
+  "scientific_name": "Hemiphaga novaeseelandiae",
+  "inat_taxon_id": 204520,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kererū",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "name": "Kūkupa / kūkū",
+    "language": "Māori (regional names listed by NZ Birds Online as kukupa, kuku)",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   }
+  ],
+  "status_at_site": "Native (endemic) and common: the second most-recorded bird near the site on iNaturalist (2,317 research-grade records within 3 km). Wikipedia's Zealandia article lists 10 kererū released into the sanctuary between 2002 and 2005 (source population not given); the 2024 visitor map includes kererū among the birds visitors can expect.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "air-high",
+   "air-low"
+  ],
+  "habitat": "Species in general: podocarp-broadleaf and beech forest, regenerating native forest and forest remnants, exotic plantations, shelterbelts, urban parks and gardens.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 50,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "630 g",
+   "notes": "NZ Birds Online (species in general). No wingspan given there."
+  },
+  "appearance": "A very large, heavy pigeon. Upperparts blue-green with a purple-bronze sheen on neck, mantle and wing coverts; underparts clean white, with a sharp line across the upper breast where the green bib meets the white. Bill red, sometimes paler or orange at the tip; feet and eyes crimson. Sexes are not separated by plumage in the source. Juveniles are duller, with a smudgy grey-white chest, a ragged border between dark and white, and sometimes a cinnamon wash.",
+  "behaviour": [
+   "Wingbeats are loud and distinctive, so the bird is often heard as it takes off or flies over. [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]",
+   "Often perches in the open on treetops or powerlines. [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]",
+   "Outside the breeding season it is fairly unobtrusive: it feeds, then sits for hours under thick canopy. [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]",
+   "When breeding it perches on treetops, and males make frequent display flights at the start of each nesting cycle. [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]",
+   "Feeding flocks of about 20-50 form at good food (rarely over 100). [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]",
+   "Mostly silent: brief soft 'oo' alarm notes, and longer, quiet 'oooooo' contact calls that rise at the end. [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]",
+   "At the nest the female sits from late afternoon to mid-morning and the male through the middle of the day. [https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon]"
+  ],
+  "seasonality": "Resident all year. Has bred in every month, but most eggs are laid September-April (species in general).",
+  "conservation_status": "New Zealand Threat Classification: Not Threatened (NZ Birds Online).",
+  "animation_notes": "INTERPRETATION: Place one or two big, upright, mostly motionless birds on an exposed treetop or a stout canopy branch, white 'singlet' facing the viewer. A loop: the bird sits still, leans slowly forward to pluck a leaf or fruit, swallows, sits again; every so often it launches with heavy, noisy wingbeats and flies level across a gap. In spring and summer add a male display flight (a steep climb above the canopy followed by a glide down; the stall-and-glide shape is my reading of 'display flight', not described in detail in the source). Mostly silent apart from wing noise.",
+  "facts": [
+   {
+    "text": "Length 50 cm, weight 630 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "text": "Blue-green upperparts with purple-bronze iridescence, white underparts sharply divided from the green upper breast; red bill, crimson feet and eyes; juveniles duller with a smudgy chest.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "text": "Noisy, distinctive wingbeats in flight; often perches conspicuously on treetops or powerlines.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "text": "Feeds in flocks of about 20-50 where food is concentrated, rarely more than 100.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "text": "Most eggs are laid September-April although breeding has been recorded in all months.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "text": "Wikipedia's Zealandia article lists 10 kererū released into the sanctuary from 2002 to 2005.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "Kererū is among the birds named on Zealandia's 2024 visitor map.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   },
+   {
+    "text": "NZ Birds Online carries a photo of an adult taken at Karori Sanctuary / Zealandia in August 2013.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon"
+   },
+   {
+    "text": "iNaturalist records near the site: 2,317 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/204520"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/new-zealand-pigeon",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf",
+   "https://www.inaturalist.org/taxa/204520"
+  ],
+  "confidence_notes": "No Zealandia page for kererū was found, so there are no sourced named spots; where_seen is left empty. Source population for the 2002-2005 releases not found. The task file lists the scientific name as Hemiphaga novaeseelandiae."
+ },
+ "research_file": "references/research/birds.json"
+}

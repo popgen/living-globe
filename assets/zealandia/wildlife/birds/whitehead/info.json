@@ -1,0 +1,626 @@
+{
+ "slug": "whitehead",
+ "species_json_slug": "whitehead",
+ "common_name": "Whitehead",
+ "scientific_name": "Mohoua albicilla",
+ "inat_taxon_id": 8324,
+ "inat_url": "https://www.inaturalist.org/taxa/8324",
+ "group": "birds",
+ "folder": "wildlife/birds/whitehead",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 474,
+ "openly_licensed_observations_within_3km": 144,
+ "photos": [
+  {
+   "file": "whitehead-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, NZ-WG, NZ",
+    "lat": -41.2967833333,
+    "lng": 174.7466277778,
+    "km_from_site": 0.92,
+    "date": "2022-03-06",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/107997940",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181745064/original.jpeg",
+   "width": 360,
+   "height": 640
+  },
+  {
+   "file": "whitehead-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2901575,
+    "lng": 174.7534936,
+    "km_from_site": 0.04,
+    "date": "2019-06-14",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/31159185",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48740987/original.jpeg",
+   "width": 640,
+   "height": 623
+  },
+  {
+   "file": "whitehead-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2958908814,
+    "lng": 174.7484791651,
+    "km_from_site": 0.75,
+    "date": "2026-04-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/353459366",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644924551/original.jpg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "whitehead-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2982022713,
+    "lng": 174.7446725847,
+    "km_from_site": 1.14,
+    "date": "2021-02-05",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/69132765",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112110007/original.jpeg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/175510476",
+   "observed_on": "2023-07-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.13,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/305024493/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/418740",
+   "observed_on": "2014-08-28",
+   "place": "Sanctuary Fence Loop Track, Karori, Wellington, NZ",
+   "km_from_site": 0.15,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1274838/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/175510462",
+   "observed_on": "2023-07-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/305024364/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/175510462",
+   "observed_on": "2023-07-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/305024378/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298643843",
+   "observed_on": "2018-02-24",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.43,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/537962652/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298643843",
+   "observed_on": "2018-02-24",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.43,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/537962736/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/298643843",
+   "observed_on": "2018-02-24",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.43,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/537962775/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386539022",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707738962/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386539022",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707738926/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386539022",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707738916/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554532",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837352/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554532",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837362/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554532",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837376/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/17041476",
+   "observed_on": "2018-09-21",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/25780180/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31536167",
+   "observed_on": "2019-08-26",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49365475/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69132764",
+   "observed_on": "2021-02-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112109981/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69132764",
+   "observed_on": "2021-02-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112109986/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69132764",
+   "observed_on": "2021-02-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112109990/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/107997940",
+   "observed_on": "2022-03-06",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.92,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/181745040/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/107997940",
+   "observed_on": "2022-03-06",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.92,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/181745057/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248411347",
+   "observed_on": "2024-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.23,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443850989/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303673233",
+   "observed_on": "2017-09-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547363773/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259744618",
+   "observed_on": "2025-01-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466334086/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/259744618",
+   "observed_on": "2025-01-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466334097/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/294535674",
+   "observed_on": "2019-03-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.02,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/530151530/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303673228",
+   "observed_on": "2017-09-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.03,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547363662/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303673228",
+   "observed_on": "2017-09-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.03,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547363670/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349870",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482351537/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349870",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482351545/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268349870",
+   "observed_on": "2025-03-31",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482351548/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/291129798",
+   "observed_on": "2025-06-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/523785151/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/291129798",
+   "observed_on": "2025-06-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.15,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/523785180/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/291129873",
+   "observed_on": "2025-06-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.26,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/523785228/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/291129873",
+   "observed_on": "2025-06-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.26,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/523785252/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/22740291",
+   "observed_on": "2019-04-20",
+   "place": "29 Versailles St, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.64,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/35241602/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69132765",
+   "observed_on": "2021-02-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112110011/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69132765",
+   "observed_on": "2021-02-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112110015/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202748801",
+   "observed_on": "2024-03-16",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.93,
+   "near_site": true,
+   "observer": "stellafish",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Stella Fish, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358117462/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209518368",
+   "observed_on": "2024-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370757735/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209518368",
+   "observed_on": "2024-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.11,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370757803/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "whitehead",
+  "common_name": "Whitehead",
+  "scientific_name": "Mohoua albicilla",
+  "inat_taxon_id": 8324,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pōpokotea",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   },
+   {
+    "name": "Pōpokatea",
+    "language": "Māori (alternative spelling)",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   }
+  ],
+  "status_at_site": "Reintroduced, now established: Wikipedia's Zealandia article says whiteheads were released in 2001 and 2002, and NZ Birds Online lists Zealandia / Karori Sanctuary among the places where the species was successfully introduced. 474 research-grade iNaturalist records within 3 km. Endemic to the North Island.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Species in general: mostly the canopy of tall dense forest and dense shrubland, also mature pine plantations; North Island only.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 15,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "15-18 g",
+   "notes": "NZ Birds Online (species in general, sexes not separated). No wingspan given."
+  },
+  "appearance": "A small, compact songbird with a white or whitish head and underparts and brown-grey back, wings and tail; bill, legs and eyes dark. The source fetched does not describe differences between sexes or juveniles.",
+  "behaviour": [
+   "Gregarious: lives in noisy groups of up to 8. [https://www.nzbirdsonline.org.nz/species/whitehead]",
+   "Feeds mostly in the canopy, often hanging upside down from twigs and foliage. [https://www.nzbirdsonline.org.nz/species/whitehead]",
+   "A reluctant flier that nevertheless moves quickly through the canopy. [https://www.nzbirdsonline.org.nz/species/whitehead]",
+   "Groups are sedentary and vocal when breeding; outside the breeding season they may join mixed-species feeding flocks. [https://www.nzbirdsonline.org.nz/species/whitehead]",
+   "Breeds co-operatively, with helpers feeding the sitting female and the young. [https://www.nzbirdsonline.org.nz/species/whitehead]",
+   "Song is a canary-like twitter ('viu viu viu zir zir zir zir'), with assorted chirps and chatters that keep the group in contact. [https://www.nzbirdsonline.org.nz/species/whitehead]"
+  ],
+  "seasonality": "Resident all year. One clutch a season, October-January (species in general).",
+  "conservation_status": "New Zealand Threat Classification: Not Threatened (2021) (NZ Birds Online).",
+  "animation_notes": "INTERPRETATION: Always a busy little party, never a single bird. Place a group of 4-8 moving together through the outer canopy and tall shrubs, each bird a pale-headed dot. A loop: birds hop and flutter from twig to twig in short hops, one hangs upside down under a spray of leaves to pick at it, another clings to a trunk, the whole group drifting in one direction while chattering constantly; individuals make only short fluttering flights across gaps. Add a fantail trailing the flock.",
+  "facts": [
+   {
+    "text": "Length 15 cm, weight 15-18 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   },
+   {
+    "text": "White or whitish head and underparts with brown-grey upperparts, wings and tail.",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   },
+   {
+    "text": "Lives in noisy groups of up to 8 and forages mostly in the canopy, often hanging upside down.",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   },
+   {
+    "text": "Reluctant fliers that move quickly through the canopy.",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   },
+   {
+    "text": "Wikipedia's Zealandia article says whiteheads were released into the sanctuary in 2001 and 2002.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "NZ Birds Online lists Zealandia / Karori Sanctuary among sites where whiteheads have been successfully introduced; Little Barrier and Kapiti Islands are the source populations it names for translocations in general.",
+    "source": "https://www.nzbirdsonline.org.nz/species/whitehead"
+   },
+   {
+    "text": "Pōpokotea / whitehead is named on Zealandia's 2024 visitor map.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   },
+   {
+    "text": "iNaturalist records near the site: 474 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/8324"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/whitehead",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf",
+   "https://www.inaturalist.org/taxa/8324"
+  ],
+  "confidence_notes": "Zealandia's whitehead page could not be fetched (site error): the number released and the source island for Zealandia's birds were not confirmed (NZ Birds Online names Little Barrier and Kapiti as source islands for translocations in general). Sex and juvenile plumage not described in the source. No sourced named viewing spots. No wingspan found."
+ },
+ "research_file": "references/research/birds.json"
+}

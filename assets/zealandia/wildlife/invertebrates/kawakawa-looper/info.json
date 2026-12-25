@@ -1,0 +1,616 @@
+{
+ "slug": "kawakawa-looper",
+ "species_json_slug": "kawakawa-looper",
+ "common_name": "Kawakawa looper",
+ "scientific_name": "Cleora scriptaria",
+ "inat_taxon_id": 387683,
+ "inat_url": "https://www.inaturalist.org/taxa/387683",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/kawakawa-looper",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 310,
+ "openly_licensed_observations_within_3km": 204,
+ "photos": [
+  {
+   "file": "kawakawa-looper-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, Neuseeland",
+    "lat": -41.2963746143,
+    "lng": 174.7453081337,
+    "km_from_site": 0.95,
+    "date": "2019-11-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/35444857",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55888438/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "kawakawa-looper-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, New Zealand",
+    "lat": -41.2864603,
+    "lng": 174.776236,
+    "km_from_site": 1.98,
+    "date": "2012-05-31",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/4634095",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5607501/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "kawakawa-looper-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2976979685,
+    "lng": 174.7436582195,
+    "km_from_site": 1.16,
+    "date": "2021-04-17",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/74229665",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121294972/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "kawakawa-looper-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Northland, Wellington 6012, New Zealand",
+    "lat": -41.2822416852,
+    "lng": 174.7548675165,
+    "km_from_site": 0.87,
+    "date": "2026-09-28",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/403969265",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741836977/original.jpg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "http://naturewatch.org.nz/observations/4634095",
+   "observed_on": "2012-05-31",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 1.98,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5607502/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4634095",
+   "observed_on": "2012-05-31",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 1.98,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5607503/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/403969265",
+   "observed_on": "2026-09-28",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.87,
+   "near_site": true,
+   "observer": "juliette_f",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/741837112/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/154773372",
+   "observed_on": "2023-01-14",
+   "place": "800 Year Rimu, Otari-Wilton's BUsh",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/267461961/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/197850875",
+   "observed_on": "2023-12-02",
+   "place": "Otari-Wilton, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/348572497/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352642600",
+   "observed_on": "2026-04-24",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.44,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643570391/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336521698",
+   "observed_on": "2026-01-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611542826/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336521698",
+   "observed_on": "2026-01-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611542825/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336521698",
+   "observed_on": "2026-01-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611542827/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/420927550",
+   "observed_on": "2026-12-19",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.62,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776007827/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/355997498",
+   "observed_on": "2026-04-27",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.18,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/649199760/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/400502181",
+   "observed_on": "2026-09-14",
+   "place": "Otari School - Otari-Wilton's Bush, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/734961180/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/50204865",
+   "observed_on": "2020-01-25",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/79721261/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/78955015",
+   "observed_on": "2021-05-16",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/129274024/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/68779501",
+   "observed_on": "2020-11-07",
+   "place": "Zealandia Upper Dam",
+   "km_from_site": 1.13,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/111451557/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/199855665",
+   "observed_on": "2024-02-20",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.65,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352507655/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/199855665",
+   "observed_on": "2024-02-20",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.65,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352507669/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203555470",
+   "observed_on": "2023-11-30",
+   "place": "Otari-Wilton's Bush, Wellington, North Island, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359662434/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203555470",
+   "observed_on": "2023-11-30",
+   "place": "Otari-Wilton's Bush, Wellington, North Island, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359662435/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/82387030",
+   "observed_on": "2021-04-17",
+   "place": "Zealandia Upper Dam",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/135213446/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209457665",
+   "observed_on": "2024-04-26",
+   "place": "Zealandia Ecosanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.58,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370662359/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/108277395",
+   "observed_on": "2022-01-22",
+   "place": "Zealandia Upper Dam",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182273142/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111185137",
+   "observed_on": "2022-04-09",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187657619/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111185137",
+   "observed_on": "2022-04-09",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187657680/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111185137",
+   "observed_on": "2022-04-09",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187657691/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36842920",
+   "observed_on": "2019-10-09",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58306497/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/112834161",
+   "observed_on": "2022-04-25",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/190612766/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/397543571",
+   "observed_on": "2026-09-05",
+   "place": "Croydon Street (near 49), Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/729151364/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/169305989",
+   "observed_on": "2023-06-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.76,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/293510414/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/169305989",
+   "observed_on": "2023-06-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.76,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/293510421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233584158",
+   "observed_on": "2024-08-03",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.65,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/415133726/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/7696123",
+   "observed_on": "2017-08-23",
+   "place": "Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/10087403/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/419385263",
+   "observed_on": "2026-12-09",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.11,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/772878532/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/419385263",
+   "observed_on": "2026-12-09",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.11,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/772878554/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/108330131",
+   "observed_on": "2022-01-22",
+   "place": "Zealandia Upper Dam",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182366610/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222853701",
+   "observed_on": "2024-06-13",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.5,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394756665/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/222853701",
+   "observed_on": "2024-06-13",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.5,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/394756690/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216414673",
+   "observed_on": "2024-05-14",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/382737718/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216009588",
+   "observed_on": "2024-02-23",
+   "place": "Otari-Wilton, Moko Tree, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/381973351/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/211470499",
+   "observed_on": "2024-04-29",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.6,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/373860014/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "kawakawa-looper",
+  "common_name": "Kawakawa looper",
+  "scientific_name": "Cleora scriptaria",
+  "inat_taxon_id": 387683,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native and endemic to New Zealand and fairly common across the country. Evidence for this site is the iNaturalist count only: 310 research-grade records within 3 km (records may be of the moth, the caterpillar or its feeding holes in kawakawa leaves; the count does not say which).",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "air-low"
+  ],
+  "habitat": "On and around its food plants, chiefly kawakawa; also horopito, wineberry (makomako), ramarama, akeake and introduced feijoa. Adults rest in leaf litter or on tree trunks (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 1.5,
+   "height_cm": null,
+   "wingspan_cm": 5.5,
+   "weight": null,
+   "notes": "Wingspan 30 to 55 mm; body length 10 to 15 mm. Values given are the tops of those ranges. No caterpillar length in the source."
+  },
+  "appearance": "A mottled moth with scalloped wing edges. Colour varies a lot: most have yellow or brown mottled forewings, some have large yellow patches on darker wings; both sexes have a spot in the middle of each wing, from black to white or cream. Males have feathery antennae, females plain shorter ones. Young caterpillars are pale green with dark or white side stripes; older ones turn pale brown.",
+  "behaviour": [
+   "Caterpillars feed on leaves at night, leaving the well-known pattern of holes in kawakawa leaves; bigger caterpillars cut notches in the leaf edge.",
+   "Caterpillars rest lying as flat as possible along leaf veins and edges.",
+   "Adult moths hide among leaf litter or on tree trunks.",
+   "A newly emerged moth climbs a twig and hangs there while its wings expand and harden."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: The most visible sign is the plant, not the insect: kawakawa shrubs along tracks should have heart-shaped leaves peppered with round holes. By day place a small green or pale brown caterpillar pressed flat along a leaf vein or edge, motionless, and a mottled brown-yellow moth flat against a trunk or on leaf litter. At night show the caterpillar looping along a leaf (arch, stretch, arch) and chewing at a hole edge, and the moth fluttering low among understorey shrubs. One or two per shrub. Moth 3 to 5.5 cm across the wings.",
+  "facts": [
+   {
+    "text": "Wingspan is 30 to 55 mm and body length 10 to 15 mm.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Colour is very variable; the commonest form has yellow or brown mottled forewings, and both sexes have a mid-wing spot ranging from black to white or cream; the wing edges are scalloped.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Males have feathered antennae; females have shorter, unfeathered ones.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Kawakawa is the main food plant; others include horopito, wineberry, ramarama, akeake and introduced feijoa.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Caterpillars feed at night and leave a distinctive pattern of holes in the leaves; larger caterpillars notch the leaf edges.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Young caterpillars are pale green with dark or white side stripes and older ones turn pale brown; they lie flat along leaf veins and edges.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Adults hide in leaf litter or on tree trunks.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "It is endemic to New Zealand and fairly common across the country.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "310 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/387683"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cleora_scriptaria",
+   "https://www.inaturalist.org/taxa/387683"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). No flight months and no statement on whether adults fly by night were on the page; night flight in the animation note is my assumption. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

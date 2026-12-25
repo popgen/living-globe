@@ -1,0 +1,1575 @@
+[
+ {
+  "slug": "wellington-tree-w-t",
+  "common_name": "Wellington Tree Wētā",
+  "scientific_name": "Hemideina crassidens",
+  "inat_taxon_id": 85227,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "wētā",
+    "language": "Māori (name for the whole group, not this species alone)",
+    "source": "https://teara.govt.nz/en/weta/page-1"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), resident all year. Zealandia's own species page names this as the tree wētā living in the sanctuary and says visitors can see it in wooden wētā 'hotels' along the tracks. It is the most-recorded invertebrate on this list: 1,231 research-grade iNaturalist records within 3 km, a radius that also includes surrounding suburbs, where tree wētā live in gardens as well as bush (Te Ara, genus-level).",
+  "where_seen": [
+   "Wooden wētā 'hotels' designed by Dr George Gibbs, set along the sanctuary tracks (Zealandia's page does not name which tracks)"
+  ],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Tree-dwelling. By day it sits inside a hole in a living tree: a natural crevice or an old tunnel bored by large wood-boring larvae such as Aenetus virescens, with an entrance about 20 mm across. Favoured trees include mānuka, kānuka, ngaio, kohekohe and māhoe; living timber is preferred to fallen or rotten logs. Where trees are scarce some populations use rock refuges. Eggs go into soil.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 6,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Zealandia gives adults as around 4 to 6 cm long and Te Ara gives 4 to 6 cm for tree wētā as a genus; Wikipedia says this species can exceed 6.5 cm at maturity. The value 6 is the top of the Zealandia range. None of the sources says whether legs and antennae are included. Gallery entrance about 2 cm wide. No weight found."
+  },
+  "appearance": "A stout, wingless, smooth and shiny insect with the abdomen ringed in dark brown-black and yellow bands and a pale underside. Long antennae and heavily spined hind shins. Adult males have a hugely enlarged head and long jaws (three size classes of male head exist); females have a small head and a long egg-laying spike (ovipositor) at the rear.",
+  "behaviour": [
+   "Nocturnal: hides in a tree hole by day and comes out after dark to forage in trees (Wikipedia; Zealandia).",
+   "Goes into its gallery head first and backs out, so the spiny hind legs face the entrance; occupied entrances are kept neatly nibbled (Wikipedia).",
+   "Eats mainly leaves, fruit and flowers, plus some animal food such as live or freshly dead invertebrates (Wikipedia; DOC says wētā are mainly herbivorous but also eat insects).",
+   "Seldom alone: groups share tree tunnels (Zealandia; Te Ara, genus-level). A male guards a harem of females in a gallery (Wikipedia).",
+   "Males fight with head and jaws for galleries and mates, often through the night; they can settle a contest without fighting by opening their jaws and comparing gape. Small-headed males mate outside galleries or sneak in (Wikipedia; Zealandia).",
+   "Sound: rasps by scraping pegs on the hind legs across comb-like ridges on the body; many can be heard at night, which Zealandia compares to cicadas in summer.",
+   "Defence: the spined hind shins are used in defensive postures (Wikipedia) and the big jaws can give a painful bite if handled (Zealandia).",
+   "Stays put: individuals often keep to the same gallery for long periods (Wikipedia)."
+  ],
+  "seasonality": "Present all year (lifespan about 3 years, of which about 18 months is spent immature). Most mating and egg-laying is in summer and autumn; eggs hatch in spring; young reach adulthood the following summer (Wikipedia). Zealandia says a young wētā may moult 10 times over 1 to 2 years before adulthood.",
+  "conservation_status": "New Zealand Threat Classification System: Not Threatened (2022), population considered stable (via Wikipedia). No IUCN Red List category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION: This is a night animal. In daytime scenes show it only at rest: a wētā hotel beside a track opened to reveal 2 to 6 animals packed in a dark slot (one big-headed male with several females), or just spiny hind legs and antenna tips at a 2 cm hole in a mānuka or māhoe trunk. In night scenes place single animals walking slowly and deliberately up trunks and along branches at head height and above, long antennae sweeping ahead, stopping to chew a leaf or fruit. A good loop: a large male sits at a gallery entrance, a rival approaches, both open their jaws wide to compare gape, the smaller one backs away; or a disturbed animal lifts its spiny hind legs over its back. Add a faint dry rasping from several directions after dark. True scale is about the length of an adult's finger joint to a little over half a finger: 4 to 6 cm of body.",
+  "facts": [
+   {
+    "text": "Zealandia's species page names the Wellington tree wētā, Hemideina crassidens, as the tree wētā found in the sanctuary; it is one of seven tree wētā species in New Zealand.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "At Zealandia it can be seen in wooden wētā 'hotels' designed by Dr George Gibbs and placed along the tracks; the sanctuary warns that keeping a hotel open for long periods may keep the wētā away.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "Zealandia gives the adult length as around 4 to 6 cm.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "Wikipedia says the body can exceed 6.5 cm at maturity.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "The body is smooth and shiny, with the abdomen banded dark brown-black and yellow and a pale underside.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Males have greatly enlarged heads and jaws and fall into three head sizes, depending on whether they matured at the 8th, 9th or 10th instar; females have a small head, a long ovipositor and mature only at the 10th instar.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "It shelters by day in holes in living trees, often old tunnels of wood-boring larvae, with an entrance about 20 mm in diameter, entering head first so its spined hind legs face outward.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "It is nocturnal and arboreal, feeding at night mainly on leaves, fruit and flowers with some animal matter.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Males guard harems of females in galleries and fight rivals with their heads and jaws; large-headed males dominate gallery contests.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Tree wētā make sound by scraping pegs on the hind legs over comb-like ridges on the body, and many can be heard calling at night.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta"
+   },
+   {
+    "text": "Eggs are laid upright about 10 mm deep in soil, mostly in summer and autumn, and hatch in spring; young take about 18 months to mature and the normal lifespan is about 3 years.",
+    "source": "https://en.wikipedia.org/wiki/Hemideina_crassidens"
+   },
+   {
+    "text": "Tree wētā as a genus are seldom found alone and often share space in tree tunnels; adults are 4 to 6 cm long and are found in gardens or bush in most regions.",
+    "source": "https://teara.govt.nz/en/weta/page-2"
+   },
+   {
+    "text": "Wētā as a group are nocturnal, and are threatened by introduced rats, mustelids, cats and hedgehogs and by habitat destruction (group-level).",
+    "source": "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/"
+   },
+   {
+    "text": "1,231 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/85227"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hemideina_crassidens",
+   "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Tree-Weta",
+   "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/",
+   "https://teara.govt.nz/en/weta/page-1",
+   "https://teara.govt.nz/en/weta/page-2",
+   "https://www.inaturalist.org/taxa/85227"
+  ],
+  "confidence_notes": "Size conflict: Zealandia and Te Ara give 4 to 6 cm, Wikipedia says more than 6.5 cm at maturity. No weight found. The species-specific Māori name was not found in a fetched page, so only the group name wētā is given. Zealandia's page lists the conservation status field as blank; the Not Threatened (2022) status comes from Wikipedia. The Te Ara pages returned only their summary text. Which tracks hold the wētā hotels is not stated by Zealandia."
+ },
+ {
+  "slug": "yellow-admiral",
+  "common_name": "Yellow Admiral",
+  "scientific_name": "Vanessa itea",
+  "inat_taxon_id": 194762,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "kahukōwhai",
+    "language": "Māori (translated on the page as 'yellow cloak')",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   }
+  ],
+  "status_at_site": "Native (listed as native to Australia, New Zealand, Lord Howe and Norfolk Islands). The evidence for this site is the iNaturalist count only: 604 research-grade records within 3 km. The species prefers open country, waste ground and gardens, so many of those records are probably from the suburbs around the sanctuary and from its open edges rather than closed forest (inference).",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Open country, waste ground and gardens, wherever its food plants (nettles and relatives) grow; found up to 1000 m above sea level (species in general).",
+  "elevation_or_depth_range": "Up to 1000 m above sea level (species in general)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 5.5,
+   "weight": null,
+   "notes": "Wingspan 48 to 55 mm in New Zealand (48 to 50 mm in Tasmania); the page notes some sites give 60 mm and flags that as needing clarification. Caterpillar about 30 mm long; pupa about 20 mm."
+  },
+  "appearance": "Upperside: forewings dark brown to black at the outer edge with three small white patches and a broad bright yellow bar; the area near the body is dull red. Hindwings dull red with a black border and a row of black circles with light blue centres. Underside: hindwing mottled browns that hide it at rest; forewing shows a blue eyespot on black with yellow above and below. Caterpillar black, grey, yellow-green or brown with pale lines and rows of spines.",
+  "behaviour": [
+   "A strong, fast flier, thought able to survive being blown across the Tasman Sea from Australia.",
+   "Adults drink nectar from whatever flowers are available and sometimes sap seeping from trees; they are drawn to butterfly bush (Buddleja).",
+   "Eggs are laid singly, sometimes in pairs, on nettle leaves.",
+   "Caterpillars feed at night and hide in a curled leaf by day.",
+   "Usually the last brood of the season passes winter as caterpillars; in some areas adults overwinter in a dormant state."
+  ],
+  "seasonality": "Adults fly through all the warmer months, with timing varying by place (November to May in Tasmania, September to April in Victoria); the fetched page gives no New Zealand months. Individuals may live several months.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: A daytime, sunny-weather butterfly. Place one or two at a time, not flocks, along sunny track edges, clearings and flowering shrubs rather than in deep shade. Flight is fast and direct with quick wingbeats, 1 to 3 m above the ground; it then drops onto a flower or a sun-warmed surface and holds its wings open, showing the yellow bars, or closes them to show the mottled brown underside and almost disappear. Loop: fly in, land on a flower head, uncoil the tongue and feed with slow wing opening and closing, dash off. Wingspan about 5 cm, so roughly the width of three fingers.",
+  "facts": [
+   {
+    "text": "Wingspan is 48 to 55 mm in New Zealand and 48 to 50 mm in Tasmania.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "The forewing upperside is dark brown to black with three small white patches and a wide bright yellow bar; the hindwing is dull red with a black border and a row of blue-centred black circles.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "The hindwing underside is cryptic brown, and the forewing underside carries a blue eyespot on a black ground edged with yellow.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "The Māori name is kahukōwhai, translated as yellow cloak.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "It is native to Australia, New Zealand, Lord Howe Island and Norfolk Island.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "Caterpillars eat stinging nettles, especially Urtica incisa and Urtica urens, and related plants such as Parietaria and Soleirolia; they feed at night and shelter in a curled leaf by day.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "Adults feed on flower nectar and sometimes on sap from trees, and fly in all the warmer months.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "It favours open country, wasteland and gardens and occurs up to 1000 m above sea level.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_admiral"
+   },
+   {
+    "text": "604 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/194762"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yellow_admiral",
+   "https://www.inaturalist.org/taxa/194762"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). No New Zealand flight months and no basking behaviour were given on the page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "knobbled-orbweaver",
+  "common_name": "Knobbled Orbweaver",
+  "scientific_name": "Socca pustulosa",
+  "inat_taxon_id": 1430099,
+  "group": "arachnid",
+  "local_names": [],
+  "status_at_site": "Not endemic: native to Australia and thought to have reached New Zealand by itself by ballooning on silk, so it is self-arrived rather than brought by people (the fetched page does not call it introduced). Evidence for this site is the iNaturalist count only: 556 research-grade records within 3 km, a radius that includes suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Builds an orb web among vegetation. In New Zealand it is found on the North and South Islands, the Chatham Islands, Campbell Island and the Bounty Islands (species in general); the fetched source gives no finer habitat detail.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 1.1,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body length: mature females about 11 mm, males about 6 mm. Web diameter not given in the source."
+  },
+  "appearance": "A plump orb-web spider with a roughly triangular abdomen that has two humps towards the front and five pointed knobs on the upper rear end. The abdomen usually carries a leaf-shaped pattern. Colour is very variable: reddish-brown to yellow or green, with some grey, white or black individuals. Females are nearly twice the size of males.",
+  "behaviour": [
+   "Spins a wheel-shaped orb web: a non-sticky frame first, then the sticky spiral.",
+   "Usually builds at night, but sometimes in the middle of the day in dull or overcast weather.",
+   "Rests head-down at the web and drops towards prey when it feels vibration.",
+   "Catches flies, moths, beetles, wasps and mosquitoes.",
+   "Females lay egg sacs in late summer or early autumn, each holding several hundred pink eggs wrapped in olive-green silk; eggs hatch after about seventeen days.",
+   "Mating peaks on warm, humid summer evenings and can carry on into winter if the weather stays mild."
+  ],
+  "seasonality": "Adults appear in summer; egg sacs are laid in late summer or early autumn; mating can continue into a mild winter.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Place a single spider per web, with webs strung vertically between shrubs, flax, fence wires and handrails beside tracks at knee to head height. At dusk and at night show the spider sitting head-down in the middle of a complete web; by day show an empty or tattered web with the spider tucked motionless at the edge, legs drawn in, looking like a knobbly bud (the source says webs are usually built at night but does not describe the daytime retreat). Loop: a moth hits the web, the web shakes, the spider runs down a radius, wraps the prey and carries it back to the hub. Web-building loop: slow circling walk laying the spiral. Body only about 1 cm, so the web is what a viewer sees first.",
+  "facts": [
+   {
+    "text": "Mature females are about 11 mm in body length, nearly twice the size of males at about 6 mm.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "The abdomen is roughly triangular with two humps near the front and five pointed knobs on the upper rear.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "Colour varies from reddish-brown to yellow or green, with some grey, white or black individuals, usually with a leaf-shaped pattern on the abdomen.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "It usually builds its orb web at night, sometimes at midday in dull weather, and rests head-down at the web.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "Prey includes flies, moths, beetles, wasps and mosquitoes.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "Egg sacs laid in late summer or early autumn hold several hundred pink eggs in olive-green silk and hatch after about seventeen days.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "It is native to Australia and presumably reached New Zealand by ballooning; it occurs on both main islands and several outlying islands.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "It was long placed in Eriophora (as E. pustulosa) and was moved to the new genus Socca in 2022.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "556 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/1430099"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Socca_pustulosa",
+   "https://www.inaturalist.org/taxa/1430099"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). Older New Zealand literature uses the name Eriophora pustulosa. Web size and the daytime resting place are not given in the source. Whether to call it native or introduced in New Zealand is a matter of wording: it arrived from Australia unaided, according to the page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "buff-tailed-bumble-bee",
+  "common_name": "Buff-tailed Bumble Bee",
+  "scientific_name": "Bombus terrestris",
+  "inat_taxon_id": 57516,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Not native to New Zealand. The fetched page says only that the species has been commercially reared in New Zealand since the early 1990s; it does not give the date of first introduction. Evidence for this site is the iNaturalist count only: 536 research-grade records within 3 km, including suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Visits flowers; nests are usually underground, for example in abandoned rodent burrows (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 2.2,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "workers 68 to 754 mg",
+   "notes": "Queens 20 to 22 mm long, males 14 to 16 mm, workers 11 to 17 mm. The value 2.2 is the largest queen; most bees seen on flowers are the smaller workers. Wingspan not given in the source."
+  },
+  "appearance": "A large, round, furry black bee with darkish yellow bands and a pale tip to the abdomen: white in workers, buff-white in queens (the 'buff tail' of the name). Queens are much bigger than workers.",
+  "behaviour": [
+   "Social: a colony averages 300 to 400 bees in an underground nest founded by a single queen.",
+   "Workers mostly forage within a few hundred metres of the nest; one mark-recapture study found an average of about 663 m.",
+   "Daytime forager: activity peaks around 7 to 8 am, and foragers prefer air temperatures of about 25 degrees C (studies of the species in general, not at this site).",
+   "A queen that has hibernated emerges in spring, feeds and founds a nest; in temperate zones the colony lasts until autumn; in warm climates queens may skip hibernation."
+  ],
+  "seasonality": "Queens emerge in spring and colonies run until autumn in temperate climates; no months for New Zealand were given in the fetched source.",
+  "conservation_status": "IUCN Least Concern (Wikipedia infobox; the page cites a 2025 European Red List assessment).",
+  "animation_notes": "INTERPRETATION: A daytime flower visitor. Place 1 to 5 bees scattered over any patch of flowers in sun, each working alone: a heavy, slightly wobbling low flight with a steady hum, landing on a flower, clambering over it for a few seconds, then lifting off to the next flower a short hop away. Early morning is a good time to show the most activity. Large queens (about 2 cm) flying low over the ground and investigating holes in banks suit spring scenes; smaller workers (1 to 1.7 cm) suit summer. Do not show it at night.",
+  "facts": [
+   {
+    "text": "Queens are 20 to 22 mm long, males 14 to 16 mm and workers 11 to 17 mm.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Workers have a white-tipped abdomen; queens have the buff-white tail tip that gives the species its name.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Nests are usually underground, for example in abandoned rodent dens, and colonies average 300 to 400 bees.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Most workers forage within a few hundred metres of the nest; a mark-recapture study found an average foraging distance of about 663 m.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Foraging activity peaks around 7 to 8 am and foragers prefer ambient temperatures of about 25 degrees C.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "A hibernated queen emerges in spring and founds a new nest; in temperate zones the colony persists until autumn.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "The species has been commercially reared in New Zealand since the early 1990s.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "536 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/57516"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bombus_terrestris",
+   "https://www.inaturalist.org/taxa/57516"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), which is about the species worldwide. The date and purpose of its introduction to New Zealand were not on the fetched page, so they are left out. No New Zealand seasonal months. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "new-zealand-red-admiral",
+  "common_name": "New Zealand Red Admiral",
+  "scientific_name": "Vanessa gonerilla",
+  "inat_taxon_id": 82538,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "kahukura",
+    "language": "Māori (translated on the page as 'red cloak')",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand, where it is relatively common and widespread. Evidence for this site is the iNaturalist count only: 454 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Wherever its caterpillar food plants grow, chiefly the tree nettle ongaonga (Urtica ferox); adults visit many kinds of flowers and sap flows on southern beech (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 6,
+   "weight": null,
+   "notes": "Wingspan around 50 to 60 mm. Final-stage caterpillar up to 36 mm long."
+  },
+  "appearance": "Upperside: forewings mostly black with a bright red bar across the middle and blue-and-white spots near the tip; hindwings dark reddish brown with a red patch holding four black circles, each with a pale blue centre. Underside of hindwing mottled white, brown and black, which hides the butterfly when its wings are shut. Caterpillar black to dark brown above, pale brown and green below.",
+  "behaviour": [
+   "A strong flier with an erratic path; the wings beat almost constantly with only brief glides.",
+   "Over water it keeps a couple of metres above the surface and flies straight.",
+   "Adults drink nectar from many flowers and sap from southern beech (Nothofagus) trees.",
+   "Caterpillars live on stinging nettles: each folds the tip of a live leaf over and fastens it with silk to make a tent, and feeds inside, protected by the plant's stinging hairs.",
+   "Does not migrate; both caterpillars and adults pass the winter."
+  ],
+  "seasonality": "Adults are most abundant in October; eggs are laid from September to late May. Adults live several months, and possibly up to a year when overwintering. Caterpillar stage lasts five to six weeks and the chrysalis two to three weeks.",
+  "conservation_status": "New Zealand Threat Classification System: mainland subspecies Not Threatened (as of 2025, via Wikipedia). No IUCN category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: A daytime butterfly of sunny gaps. Place single animals, occasionally two, at flowering shrubs, on sunlit tree trunks with sap, and along track edges. Flight should look restless and zig-zag with near-continuous wingbeats and only short glides, then a sudden landing. At rest with wings closed it should nearly vanish against bark (mottled underside); when it opens its wings the red bars flash. Loop: erratic approach, land on a trunk or flower, open and close wings slowly while feeding, lift off. Spring (around October) is the peak time to show it. Wingspan 5 to 6 cm.",
+  "facts": [
+   {
+    "text": "Wingspan is around 50 to 60 mm.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "The upper forewings are mostly black with a central bright red bar and blue and white spots near the tips; the hindwings are dark reddish brown with a red patch containing four black circles with pale blue centres.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "The hindwing underside is a mottled mix of white, brown and black that camouflages the resting butterfly.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "The Māori name is kahukura, meaning red cloak.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "It is endemic to New Zealand and relatively common through most of the country, including Stewart Island.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "The main caterpillar food plant is ongaonga, the tree nettle Urtica ferox; the caterpillar makes a silk-fastened tent from the tip of a living leaf.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "It is a strong, erratic flier whose wings move almost constantly, with only brief glides.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "Adults feed on nectar and on sap of Nothofagus trees, are most abundant in October, and may live up to a year if overwintering.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "At Banks Peninsula the parasitic wasp Echthromorpha intricatoria was found in 67.5 to 82.3 percent of pupae; a decline is suspected but hard to assess because there are no historical abundance records.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_red_admiral"
+   },
+   {
+    "text": "454 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/82538"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Zealand_red_admiral",
+   "https://www.inaturalist.org/taxa/82538"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). Basking and territorial behaviour are not described on the page. The parasitism figures are from Banks Peninsula (South Island), not Wellington. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "common-forest-looper",
+  "common_name": "Common Forest Looper",
+  "scientific_name": "Pseudocoremia suavis",
+  "inat_taxon_id": 410460,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native and endemic to New Zealand, where it is common throughout the country. Evidence for this site is the iNaturalist count only: 445 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey",
+   "canopy",
+   "buildings-and-structures",
+   "air-low"
+  ],
+  "habitat": "Forest and plantation trees and shrubs: caterpillars eat a wide range, including southern beech, podocarps, kānuka and gorse, and have defoliated pine and Douglas fir plantations (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 3,
+   "weight": null,
+   "notes": "Wingspan about 30 mm."
+  },
+  "appearance": "A small moth with a wingspan of about 3 cm. The fetched source gives no colour or pattern description for the adult or the caterpillar; eggs are dark green, turning brownish purple after a week.",
+  "behaviour": [
+   "Caterpillars feed on a wide range of trees and shrubs.",
+   "Adults come to light at night: the first specimens found outside New Zealand were taken at a garden light trap in Cornwall, England, in 2007.",
+   "Eggs reared in Cornwall hatched after seventeen days."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: A night moth. After dark, show a few fluttering weakly around any light (visitor centre windows, torch beams) and settling flat on walls and trunks with wings spread to the sides, as looper (geometrid) moths do; that resting pose is my assumption from the family, not from the source. By day it should be still and hard to see on bark. The caterpillar is a 'looper': if shown, it should move by arching its body into a loop and stretching forward along a twig. Keep it small: 3 cm across the wings. Colours must be taken from the reference photos, since the source gives none.",
+  "facts": [
+   {
+    "text": "Wingspan is about 30 mm.",
+    "source": "https://en.wikipedia.org/wiki/Pseudocoremia_suavis"
+   },
+   {
+    "text": "It is regarded as endemic to New Zealand and is common throughout the country.",
+    "source": "https://en.wikipedia.org/wiki/Pseudocoremia_suavis"
+   },
+   {
+    "text": "Caterpillars feed on a wide range of trees and shrubs, including southern beech, podocarps, kānuka and European gorse, and have caused defoliation in pine and Douglas fir plantations.",
+    "source": "https://en.wikipedia.org/wiki/Pseudocoremia_suavis"
+   },
+   {
+    "text": "It was first found outside New Zealand in 2007 in west Cornwall, Great Britain, at a garden light trap.",
+    "source": "https://en.wikipedia.org/wiki/Pseudocoremia_suavis"
+   },
+   {
+    "text": "Eggs are dark green, turn brownish purple after seven days, and hatched after seventeen days in captive rearing.",
+    "source": "https://en.wikipedia.org/wiki/Pseudocoremia_suavis"
+   },
+   {
+    "text": "445 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/410460"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pseudocoremia_suavis",
+   "https://www.inaturalist.org/taxa/410460"
+  ],
+  "confidence_notes": "Thin entry: the single fetched source (Wikipedia) gives no adult or caterpillar colours, no resting posture and no flight months. The night-flying habit is inferred from the light-trap capture. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "australian-common-garden-katydid",
+  "common_name": "Australian Common Garden Katydid",
+  "scientific_name": "Caedicia simplex",
+  "inat_taxon_id": 210942,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Occurs in both Australia and New Zealand; the fetched Wikipedia page calls it native to both, while the iNaturalist common name labels it Australian (see confidence notes). Common in gardens and forested areas. Evidence for this site is the iNaturalist count only: 320 research-grade records within 3 km, a radius that includes suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "canopy"
+  ],
+  "habitat": "Foliage of shrubs and trees in gardens and forest. New Zealand food plants listed include peach, pine, eucalypt, rose and acacia, plus the natives māhoe, southern beech and mānuka; it prefers flowers and flowering plants (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 6,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adults measure about 4 to 6 cm."
+  },
+  "appearance": "A grass-green katydid that looks very like a small leaf, with a velvety green head, bright orange-red eyes and a yellow stripe on the shield behind the head (pronotum). Long, thin legs. Young (nymphs) are sometimes a vivid red-pink and lack the leaf look.",
+  "behaviour": [
+   "Moves about its plant mainly at night.",
+   "Described as a sluggish insect, though its long thin hind legs let it jump long distances.",
+   "Males make the 'katydid' call by rubbing a file on the left forewing against a raised vein on the right forewing, not by rubbing the legs.",
+   "Eats plants, favouring flowers, but can grow normally on green leaves alone.",
+   "Eggs are laid in the ground or in a plant stem and are the only stage that survives winter, hatching in spring."
+  ],
+  "seasonality": "One generation a year: eggs overwinter and hatch in spring; adults mate in autumn and die off as winter arrives. No months given in the source.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Place single animals on the leaves and flowers of shrubs at waist to head height, perfectly still by day and passing for a leaf: the viewer should notice it only on a close look. At night it walks slowly over foliage, long antennae waving, and chews on petals. If disturbed, one long jump to another branch. A soft repeated ticking call from males on late-summer and autumn nights. Small pink-red nymphs on flowers suit spring and early summer scenes. Body 4 to 6 cm.",
+  "facts": [
+   {
+    "text": "Adults measure about 4 to 6 cm.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "It is grass-green, strongly resembles a small leaf, and has a velvety green head, bright orange-red eyes and a yellow stripe on the pronotum.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "Nymphs are sometimes a vibrant red-pink and do not look leaf-like.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "It moves about its vegetation mainly at night and has been described as a sluggish insect.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "Males call by rubbing a stridulatory file on the left forewing against a raised vein on the right forewing.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "It prefers flowers and flowering plants; New Zealand food plants include peach, rose, māhoe, southern beech and mānuka.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "Eggs are the only stage to survive winter; adults mate in autumn and die as winter arrives.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "The Wikipedia page describes it as native to New Zealand and Australia and common in gardens and forested areas.",
+    "source": "https://en.wikipedia.org/wiki/Caedicia_simplex"
+   },
+   {
+    "text": "320 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/210942"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Caedicia_simplex",
+   "https://www.inaturalist.org/taxa/210942"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). Native-or-introduced is unresolved: the page says native to both countries, the supplied common name says Australian, and I found no fetched source settling whether it arrived in New Zealand by itself. No Māori name was found in a fetched page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "kawakawa-looper",
+  "common_name": "Kawakawa looper",
+  "scientific_name": "Cleora scriptaria",
+  "inat_taxon_id": 387683,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native and endemic to New Zealand and fairly common across the country. Evidence for this site is the iNaturalist count only: 310 research-grade records within 3 km (records may be of the moth, the caterpillar or its feeding holes in kawakawa leaves; the count does not say which).",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "air-low"
+  ],
+  "habitat": "On and around its food plants, chiefly kawakawa; also horopito, wineberry (makomako), ramarama, akeake and introduced feijoa. Adults rest in leaf litter or on tree trunks (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 1.5,
+   "height_cm": null,
+   "wingspan_cm": 5.5,
+   "weight": null,
+   "notes": "Wingspan 30 to 55 mm; body length 10 to 15 mm. Values given are the tops of those ranges. No caterpillar length in the source."
+  },
+  "appearance": "A mottled moth with scalloped wing edges. Colour varies a lot: most have yellow or brown mottled forewings, some have large yellow patches on darker wings; both sexes have a spot in the middle of each wing, from black to white or cream. Males have feathery antennae, females plain shorter ones. Young caterpillars are pale green with dark or white side stripes; older ones turn pale brown.",
+  "behaviour": [
+   "Caterpillars feed on leaves at night, leaving the well-known pattern of holes in kawakawa leaves; bigger caterpillars cut notches in the leaf edge.",
+   "Caterpillars rest lying as flat as possible along leaf veins and edges.",
+   "Adult moths hide among leaf litter or on tree trunks.",
+   "A newly emerged moth climbs a twig and hangs there while its wings expand and harden."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: The most visible sign is the plant, not the insect: kawakawa shrubs along tracks should have heart-shaped leaves peppered with round holes. By day place a small green or pale brown caterpillar pressed flat along a leaf vein or edge, motionless, and a mottled brown-yellow moth flat against a trunk or on leaf litter. At night show the caterpillar looping along a leaf (arch, stretch, arch) and chewing at a hole edge, and the moth fluttering low among understorey shrubs. One or two per shrub. Moth 3 to 5.5 cm across the wings.",
+  "facts": [
+   {
+    "text": "Wingspan is 30 to 55 mm and body length 10 to 15 mm.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Colour is very variable; the commonest form has yellow or brown mottled forewings, and both sexes have a mid-wing spot ranging from black to white or cream; the wing edges are scalloped.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Males have feathered antennae; females have shorter, unfeathered ones.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Kawakawa is the main food plant; others include horopito, wineberry, ramarama, akeake and introduced feijoa.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Caterpillars feed at night and leave a distinctive pattern of holes in the leaves; larger caterpillars notch the leaf edges.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Young caterpillars are pale green with dark or white side stripes and older ones turn pale brown; they lie flat along leaf veins and edges.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "Adults hide in leaf litter or on tree trunks.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "It is endemic to New Zealand and fairly common across the country.",
+    "source": "https://en.wikipedia.org/wiki/Cleora_scriptaria"
+   },
+   {
+    "text": "310 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/387683"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cleora_scriptaria",
+   "https://www.inaturalist.org/taxa/387683"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). No flight months and no statement on whether adults fly by night were on the page; night flight in the animation note is my assumption. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "slender-owlet-moth",
+  "common_name": "Slender owlet moth",
+  "scientific_name": "Rhapsa scotosialis",
+  "inat_taxon_id": 243982,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Native and endemic to New Zealand, found throughout the country and described as one of its most common forest moths. Evidence for this site is the iNaturalist count only: 301 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Native forest. Caterpillars feed on kawakawa (Piper excelsum) and on fallen leaves of various native trees and of radiata pine; the pupa sits in a cocoon hidden in leaf litter on the soil. By day adults shelter in places such as the dead hanging fronds of tree ferns (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 3.5,
+   "weight": null,
+   "notes": "The source gives the wingspan as 1 and 3/8 inches, which converts to about 35 mm (my conversion)."
+  },
+  "appearance": "A small brown moth: males have pale brown forewings, females are considerably darker brown with fainter markings. A small round mark outlined in black (orange or pale grey inside) and a conspicuous kidney-shaped mark sit on each forewing; the male alone has a black blotch between the two. Hindwings are greyish-ochre. Fresh specimens can show a purplish tinge. Males have strongly feathered antennae.",
+  "behaviour": [
+   "Flies at night and comes to light.",
+   "Feeds at night at the blossoms of white rātā.",
+   "Can be flushed by day by beating the dead fronds of tree ferns, where it rests.",
+   "Pupates in a cocoon hidden in leaf litter on the ground."
+  ],
+  "seasonality": "Adults are on the wing throughout the year.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: A year-round night moth of the forest interior. By day it should be invisible unless a tree fern's skirt of dead brown fronds is brushed, when one or two small brown moths flutter out a metre or two and settle again in shade. At night show several fluttering low through the understorey, around flowering climbers and at lights. Small: about 3.5 cm across the wings. Resting posture is not described in the source; copy it from reference photos.",
+  "facts": [
+   {
+    "text": "Wingspan is given as 1 and 3/8 inches (about 35 mm).",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "Male forewings are pale brown and female forewings considerably darker brown; the male has a black blotch between the round and kidney-shaped wing marks that the female lacks.",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "Hindwings are greyish-ochreous, and newly emerged moths can have a purplish tinge.",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "It is endemic to New Zealand, found throughout the country, and is one of the most common moths of native forest.",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "Larvae feed on kawakawa (Piper excelsum) and on fallen leaves of native trees and radiata pine, and pupate in a cocoon hidden in leaf litter.",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "Adults fly at night, are attracted to light, feed at white rātā blossom, and can be disturbed by day from the dead fronds of tree ferns.",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "Adults are on the wing throughout the year.",
+    "source": "https://en.wikipedia.org/wiki/Rhapsa_scotosialis"
+   },
+   {
+    "text": "301 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/243982"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rhapsa_scotosialis",
+   "https://www.inaturalist.org/taxa/243982"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia, which draws on older descriptions; hence the wingspan in inches). Resting posture not described. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "prickly-stick-insect",
+  "common_name": "Prickly Stick Insect",
+  "scientific_name": "Acanthoxyla prasina",
+  "inat_taxon_id": 384872,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "rō",
+    "language": "Māori (general name for stick insects as listed on the page)",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "name": "whe",
+    "language": "Māori (general name for stick insects as listed on the page)",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "name": "wairaka",
+    "language": "Māori (general name for stick insects as listed on the page)",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand, occurring throughout the country in both native and modified habitats, including gardens. Evidence for this site is the iNaturalist count only: 285 research-grade records within 3 km, a radius that includes suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Foliage of trees and shrubs. A generalist feeder on broad-leaved plants and conifers (radiata pine, macrocarpa, cypress) and common garden plants (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 11,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adult body length 7.5 to 11 cm; value given is the top of the range. Eggs about 4.2 mm by 1.8 mm. Wingless."
+  },
+  "appearance": "A long, thin, twig-like insect, either green or brown, covered with black-tipped spines on the head, thorax, abdomen and upper legs, which help it blend into foliage. All individuals are female.",
+  "behaviour": [
+   "Nocturnal, feeding mostly at night.",
+   "Relies on camouflage: cryptic colour, a thorny body and cryptic behaviour protect it among foliage.",
+   "All-female species that reproduces without mating (parthenogenesis); a single male has ever been found, in Cornwall in 2016.",
+   "Females drop their eggs to the ground, where they lie dormant through winter; up to 99 percent fail to hatch.",
+   "Young moult five or six times over roughly six months before maturing."
+  ],
+  "seasonality": "Eggs lie dormant on the ground over winter; nymphs take roughly six months to mature. No months for adults are given in the source.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Place single animals in shrubs and low tree branches, lined up along a twig so the body reads as part of the plant. By day it should be motionless, at most rocking gently as the foliage moves; a viewer should find it only by looking closely. At night it walks very slowly with long careful steps and chews a leaf edge. Never in groups, never fast, never flying. Body 7.5 to 11 cm, about a hand's width, green or brown with visible thorny spines. The gentle rocking is a common stick-insect habit and is my addition, not from the source.",
+  "facts": [
+   {
+    "text": "Adults range from 7.5 to 11 cm in body length.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "It occurs in green and brown forms, with black-tipped spines across the head, thorax, abdomen and femora.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "The species consists entirely of females and reproduces by parthenogenesis; one male was found in Cornwall in 2016.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "It is nocturnal, feeding mostly at night, and eats a wide range of broad-leaved plants, conifers and garden plants.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "Eggs are about 4.2 mm by 1.8 mm, brown-grey and finely spined; females drop them to the ground, where they stay dormant through winter.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "It is endemic to New Zealand and occurs throughout the country, and was accidentally introduced to south-west England around 1910 and later to Ireland.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "Māori names listed for it are rō, whe and wairaka.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "285 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/384872"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acanthoxyla_prasina",
+   "https://www.inaturalist.org/taxa/384872"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). The page lists the Māori names without saying whether they are specific to this species; they are probably general words for stick insects. Swaying behaviour and months of adult activity are not on the page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "black-headed-jumping-spider",
+  "common_name": "Black-headed Jumping Spider",
+  "scientific_name": "Trite planiceps",
+  "inat_taxon_id": 409181,
+  "group": "arachnid",
+  "local_names": [],
+  "status_at_site": "Native and endemic to New Zealand, widespread on the North, South and Stewart Islands, and common around homes. Evidence for this site is the iNaturalist count only: 282 research-grade records within 3 km, a radius that includes houses and gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "buildings-and-structures",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Flax (Phormium) and cabbage trees (Cordyline), where it shelters inside rolled-up leaves 1 to 2 m long and 5 to 10 cm wide; also common around houses (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 1.35,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body length 6 to 13.5 mm in both sexes; value given is the top of the range."
+  },
+  "appearance": "A sleek jumping spider with a jet-black front body (head and thorax) and black first pair of legs, and a golden-brown abdomen with a yellow stripe down the middle, sometimes with a greenish sheen. Large forward-facing eyes.",
+  "behaviour": [
+   "Mainly active by day, hunting by sight; its large front eyes fix on still prey and the side-front eyes are used to chase moving prey.",
+   "Can also seize prey in the dark, probably using vibrations.",
+   "Judges wind speed as well as what it sees before it jumps.",
+   "Shelters in rolled-up flax and cabbage-tree leaves; young spiders build flat silk tubes with a door at each end inside them.",
+   "Adult females make a silk platform about half as long again as the body and two to three times as wide, and lay up to seven batches of 8 to 40 eggs; males do not normally build nests."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: A daytime hunter on flax and cabbage-tree leaves, handrails, fence posts and building walls in sun. Place one spider at a time. Movement is the giveaway: short quick runs, a dead stop, a swivel of the whole front body to look at something, then a sudden jump of several body lengths, trailing a silk safety line. Loop: walk along a flax leaf, stop and turn to face a fly, creep closer, pause, leap. Between hunts it slips into the curled dead tip of a flax leaf. Body about 1 cm: black front, golden rear.",
+  "facts": [
+   {
+    "text": "Males and females are both 6 to 13.5 mm in body length.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "The cephalothorax and first pair of legs are jet black; the abdomen is golden brown with a central yellow stripe and sometimes a greenish sheen.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "It often lives in flax and cabbage trees, sheltering in rolled-up leaves 1 to 2 m long and 5 to 10 cm wide, and is common around homes.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "It is mainly active by day and hunts using acute eyesight, but can also capture prey in the dark, probably through vibration cues.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "It assesses wind speed along with visual cues before jumping.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "Females lay up to seven batches of 8 to 40 eggs on a silk platform inside a rolled leaf.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "It is endemic to New Zealand, one of about 150 jumping spider species there, and is widespread on the North, South and Stewart Islands.",
+    "source": "https://en.wikipedia.org/wiki/Trite_planiceps"
+   },
+   {
+    "text": "282 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/409181"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trite_planiceps",
+   "https://www.inaturalist.org/taxa/409181"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). No seasonal pattern given. The silk safety line in the animation note is a general jumping-spider trait, not from the source. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "pachyrhamma-edwardsii",
+  "common_name": "Cave wētā (Pachyrhamma edwardsii)",
+  "scientific_name": "Pachyrhamma edwardsii",
+  "inat_taxon_id": 85149,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "wētā",
+    "language": "Māori (name for the whole group, not this species alone)",
+    "source": "https://teara.govt.nz/en/weta/page-1"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand, widespread in central New Zealand from Waikato to Nelson. 280 research-grade iNaturalist records within 3 km. Zealandia has a cave wētā page among its wildlife pages, but that page is about the cave wētā family in general and does not name this species or a place in the sanctuary, so the species-level evidence for the site is the iNaturalist count.",
+  "where_seen": [],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "buildings-and-structures"
+  ],
+  "habitat": "Caves and cave-like cavities with high humidity; common in man-made rock tunnels and limestone caves, and also found in forest and stony stream beds. By day it stays on cave walls, in hollow logs or under stones; at night it can be found out in the forest and around cave entrances (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 4.1,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body up to about 41 mm, averaging 35 mm. Hind legs are about 3.17 times body length (roughly 11 cm on an average adult, my arithmetic) and antennae 4.5 to 5 times body length (roughly 16 to 17 cm, my arithmetic), so the whole animal spans far more than its body. No weight found."
+  },
+  "appearance": "A humped, wingless, long-legged insect that looks spidery at first glance: a brown body with dark, almost black bands across the rear edge of each abdominal segment, a sparse coat of golden hairs, medium-brown antennae several times longer than the body, and very long hind legs. Females carry a deep reddish-brown egg-laying spike. Young are light brown, orange and beige.",
+  "behaviour": [
+   "Nocturnal and flightless: stays motionless by day on cave or tunnel walls, in hollow logs or under stones, and leaves its shelter at night to feed (Wikipedia; Zealandia, family-level).",
+   "Feels its way in the dark with its very long antennae (Wikipedia).",
+   "Uses its long legs to walk, to climb trees for food and to jump away from danger (Wikipedia). Zealandia says cave wētā can leap up to 3 m (family-level).",
+   "Gathers in caves in colonies that include adult males and females and dozens of juveniles, but the animals are not social (Wikipedia).",
+   "Eats plants, fungi, lichens and scavenged animal remains (Wikipedia); Zealandia says cave wētā eat plants other than leaves, fungi and dead insects (family-level).",
+   "Has no ears but is very sensitive to ground vibration through pads on its feet (Zealandia, family-level).",
+   "Cannibalism is common in the mating season and can follow moulting; females push eggs into soil and cave walls with the ovipositor (Wikipedia)."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION: By day place them only in dark, damp shelter: clustered on the walls and ceiling of a tunnel, mine entrance, rock overhang, culvert or hollow log, anywhere from a few to several dozen hanging still with legs splayed and antennae slowly waving; small pale juveniles among larger banded adults. When a light or a visitor comes close, the nearest ones flick away in a sudden long jump, others stay frozen. At night show single animals out on tree trunks, banks and the forest floor near such shelters, walking delicately on stilt-like legs with the antennae sweeping wide arcs ahead. Silent. Body 3.5 to 4 cm but leg and antenna span makes it look hand-sized.",
+  "facts": [
+   {
+    "text": "Body length is up to about 41 mm, averaging 35 mm; the hind legs are 3.17 times body length and the antennae 4.5 to 5 times body length.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "Adults are brown with dark or nearly black bands across the rear margins of the abdominal segments and a sparse covering of golden hairs; nymphs are light brown, orange and beige.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It lives in humid caves and cave-like cavities, is common in man-made rock tunnels and limestone caves, and also occurs in forest and stony stream beds.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It is flightless and nocturnal, staying motionless by day on cave walls, in hollow logs or under stones, and can be found at night in forest and near cave entrances.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "A colony includes mature males and females and dozens of juveniles, though the animals are solitary in behaviour.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It eats plants, fungi, lichens and scavenged animal material.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "It is widespread in central New Zealand from Waikato to Nelson, including Mana and Kapiti Islands near Wellington.",
+    "source": "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii"
+   },
+   {
+    "text": "Cave wētā as a family shelter in tunnels, hollow tree trunks and under stones by day, leave at night to feed, and can leap up to 3 m.",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Cave-Weta"
+   },
+   {
+    "text": "Cave wētā lack hearing organs but sense ground vibrations through pads on their feet (family-level).",
+    "source": "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Cave-Weta"
+   },
+   {
+    "text": "Wētā are normally found in dark, damp tunnels in hollow trees, rock cavities or soil, and have powerful hind legs for jumping (group-level).",
+    "source": "https://teara.govt.nz/en/weta/page-1"
+   },
+   {
+    "text": "280 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/85149"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pachyrhamma_edwardsii",
+   "https://www.visitzealandia.com/About/The-Wildlife/Reptiles-Frogs-Invertebrates/Cave-Weta",
+   "https://www.doc.govt.nz/nature/native-animals/invertebrates/weta/",
+   "https://teara.govt.nz/en/weta/page-1",
+   "https://www.inaturalist.org/taxa/85149"
+  ],
+  "confidence_notes": "No English common name was supplied; 'cave wētā' is the family name used by Zealandia. Zealandia's cave wētā page is family-level and names neither this species nor a location, so I have not named a tunnel or mine in the sanctuary. The Māori name for cave wētā was not found in a fetched page. The Wikipedia summary returned an implausible ovipositor length ratio, which I left out. Leg and antenna lengths in centimetres are my arithmetic from the published ratios. No seasonality or conservation status found. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "new-zealand-peripatus",
+  "common_name": "New Zealand peripatus",
+  "scientific_name": "Peripatoides novaezealandiae",
+  "inat_taxon_id": 394827,
+  "group": "other invertebrate (velvet worm, Onychophora)",
+  "local_names": [
+   {
+    "name": "ngaokeoke",
+    "language": "Māori (appears on the page only in a cited reference title, 'New Zealand peripatus/ngaokeoke')",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand; this species is limited to the Wellington, Wairarapa and southern Hawke's Bay regions. Evidence for this site is the iNaturalist count only: 248 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Usually inside or underneath rotting logs (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body length 2.5 to 5 cm; value given is the top of the range."
+  },
+  "appearance": "A soft, velvety, caterpillar-like animal, brownish red to purplish black, usually with a thin black stripe down the back, walking on fifteen pairs of stubby, unjointed legs.",
+  "behaviour": [
+   "A nocturnal predator.",
+   "Catches prey by squirting sticky slime from a pair of nozzles beside the mouth; the slime thickens in air into a net-like tangle around the prey.",
+   "Bites through the prey's skin, injects digestive juices and sucks up the liquefied contents.",
+   "Gives birth to live young; the embryos are fed by yolk inside the mother."
+  ],
+  "seasonality": null,
+  "conservation_status": "New Zealand Threat Classification System: Not Threatened (via Wikipedia, which notes this partly reflects how little is known about the undescribed species in the complex). No IUCN category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Rarely seen unless a log is rolled or broken open. Place 1 to 3 on the damp underside or inside of a rotting log, or crossing wet leaf litter beside one on a damp night. Movement is a slow, smooth glide with a ripple of stubby legs passing down the body and the two antennae gently tapping ahead; the body stretches and shortens as it goes. Hunting loop: antennae touch a small insect, the head lifts, two thin white threads of slime shoot out and tangle the prey, the animal moves in and feeds. Never in the open in dry daylight. The antennae and the gliding gait are general velvet-worm traits, not stated in the source. Body 2.5 to 5 cm.",
+  "facts": [
+   {
+    "text": "Body length is 2.5 to 5 cm.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It has fifteen pairs of unjointed, hollow legs; the related Peripatoides suteri has sixteen.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is brownish red to purplish black, usually with a thin black stripe along the back, and its skin is velvety.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is usually found within or beneath rotting logs.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is a nocturnal predator that shoots sticky slime from its oral papillae; the slime thickens on contact with air into a net-like structure around the prey.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It bears live young, with embryos nourished by yolk inside the ovary.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is endemic to New Zealand and limited to the Wellington, Wairarapa and southern Hawke's Bay regions.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "It is one of several look-alike species in the Peripatoides novaezealandiae complex that were separated by genetic (allozyme) differences.",
+    "source": "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae"
+   },
+   {
+    "text": "248 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/394827"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Peripatoides_novaezealandiae",
+   "https://www.inaturalist.org/taxa/394827"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia); the Department of Conservation peripatus page could not be fetched. The schema has no group for velvet worms, so the group value is outside the listed options. Species in this complex cannot be told apart by eye, so iNaturalist identifications near Wellington are largely by locality. The Māori name is sourced only from a reference title on the Wikipedia page. No size of slime jet, lifespan or seasonal data found. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "garden-snail",
+  "common_name": "Garden Snail",
+  "scientific_name": "Cornu aspersum",
+  "inat_taxon_id": 480298,
+  "group": "other invertebrate (land snail, Mollusca)",
+  "local_names": [],
+  "status_at_site": "Not native: a European species (its IUCN assessment is the European regional one) that the fetched page lists as present in New Zealand, without a date of arrival. Evidence for this site is the iNaturalist count only: 245 research-grade records within 3 km, a radius that includes suburban gardens, which is its typical habitat.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "boardwalk-and-trail-edge",
+   "buildings-and-structures"
+  ],
+  "habitat": "Gardens and cultivated ground: feeds on fruit trees, vegetables, roses, garden flowers and cereals, and on rotting plant material; lays eggs in crevices in topsoil or under stones (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 4,
+   "height_cm": 3.5,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shell diameter 25 to 40 mm and shell height 25 to 35 mm; values given are the tops of those ranges. Eggs 3 mm."
+  },
+  "appearance": "A rounded shell of four or five whorls, patterned in a net of dark brown, golden brown or chestnut with yellow flecks and streaks; the brown bands are broken up rather than continuous. The soft body is brownish-grey.",
+  "behaviour": [
+   "Very slow: a much-quoted figure is 1.3 cm per second (0.03 mph) but the page says it has been questioned, and snails in races have reached about 2.4 mm per second.",
+   "Mainly a plant eater; also scavenges rotting plants and occasionally animal matter, and eats soil for shell calcium.",
+   "In hot, dry or cold weather it withdraws and seals the shell opening with a film of dried mucus (an epiphragm); it sits out summer drought and winter this way.",
+   "Lays batches averaging 50 pearly-white eggs in soil crevices or under stones, about six batches a year."
+  ],
+  "seasonality": "Inactive and sealed in its shell during heat, drought and winter cold; no months given in the source.",
+  "conservation_status": "IUCN Least Concern (European regional assessment, via Wikipedia).",
+  "animation_notes": "INTERPRETATION: Mostly an animal of the suburb and the sanctuary's built edges, not the deep forest. Place 1 to 5 on damp walls, fence bases, garden plants and path edges on wet nights or after rain, gliding almost imperceptibly (a few millimetres a second) with two long eye-stalks extended and slowly waving, leaving a shiny trail. In dry daytime scenes show them clamped motionless in a cluster in a shaded crevice or under a ledge, withdrawn into the shell. That it is active on damp nights is common knowledge rather than from the fetched page. Shell 2.5 to 4 cm across.",
+  "facts": [
+   {
+    "text": "The shell is 25 to 40 mm in diameter and 25 to 35 mm high, with four or five whorls.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "The shell has a net-like pattern of dark brown, brownish-golden or chestnut with yellow stripes, flecks or streaks, and interrupted brown bands; the body is brownish-grey.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "It is mainly herbivorous, feeding on fruit trees, vegetable crops, roses, garden flowers and cereals, and also scavenges rotting plant material.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "During dry or cold weather it seals the shell opening with a membrane of dried mucus called an epiphragm.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "A widely quoted speed of 1.3 cm per second has been questioned; competition snails have reached about 2.4 mm per second.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "It lays batches of about 50 white, 3 mm eggs in topsoil crevices or under stones, roughly six batches a year.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "Its IUCN status is Least Concern in the Europe regional assessment, and New Zealand is among the places where it is present.",
+    "source": "https://en.wikipedia.org/wiki/Cornu_aspersum"
+   },
+   {
+    "text": "245 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/480298"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cornu_aspersum",
+   "https://www.inaturalist.org/taxa/480298"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). The page did not give the date of arrival in New Zealand, and my summary of it did not include an explicit statement of native range; 'European' rests on the European regional assessment. Night and wet-weather activity is not stated on the page. The schema has no group for land molluscs, so the group value is outside the listed options. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "eleven-armed-sea-star",
+  "common_name": "Eleven-armed Sea Star",
+  "scientific_name": "Coscinasterias muricata",
+  "inat_taxon_id": 355874,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary. This is a sea animal, so the 138 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius, not from Zealandia's fenced inland valley. Native to southern Australia and New Zealand, where it is common.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "rocks-and-cliffs",
+   "water-edge"
+  ],
+  "habitat": "Marine: on rocks, under boulders and on sandy bottoms, often on mussel beds, from the shore down to about 150 m (species in general).",
+  "elevation_or_depth_range": "Shore to about 150 m depth (species in general)",
+  "size": {
+   "length_cm": 50,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to 50 cm across (arm tip to arm tip); described as the largest starfish in southern Australia. 7 to 14 arms, most often 11."
+  },
+  "appearance": "A large, many-armed sea star with 7 to 14 arms, usually 11. Orange, mottled with blue, green, grey and reddish-brown, with rows of short spines running along the upper side of each arm.",
+  "behaviour": [
+   "A specialist predator of bivalve shellfish, often found on mussel beds; also eats crabs and scavenges dead animals.",
+   "Small individuals often reproduce by splitting the central disc in two, each half regrowing the missing arms.",
+   "Larger individuals release eggs and sperm into the water in spring and summer; the drifting larvae settle among coralline algae."
+  ],
+  "seasonality": "Present all year; spawning in spring and summer.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Use only in a coastal or underwater scene, never inside the sanctuary. Place 1 to 3 on wharf piles, rocks and mussel-covered surfaces just below the low-tide line, and on the sandy bottom nearby. It is close to motionless at viewing speed: a very slow creep, arms flexing at the tips, with one humped over a mussel while feeding. Some should have arms of clearly unequal length, the sign of regrowth after splitting. Up to 50 cm across, so larger than a dinner plate.",
+  "facts": [
+   {
+    "text": "It grows up to 50 cm in diameter and has 7 to 14 arms, with 11 the most common number.",
+    "source": "https://en.wikipedia.org/wiki/Coscinasterias_muricata"
+   },
+   {
+    "text": "It is orange, mottled with blue, green, grey and reddish-brown, with rows of short spines along the upper surface.",
+    "source": "https://en.wikipedia.org/wiki/Coscinasterias_muricata"
+   },
+   {
+    "text": "It lives on rocks, under boulders and on sandy bottoms down to about 150 m and is common around southern Australia and New Zealand.",
+    "source": "https://en.wikipedia.org/wiki/Coscinasterias_muricata"
+   },
+   {
+    "text": "It is a specialist feeder on bivalves, often found on mussel beds, and also eats crabs and carrion.",
+    "source": "https://en.wikipedia.org/wiki/Coscinasterias_muricata"
+   },
+   {
+    "text": "Smaller individuals often reproduce by binary fission of the disc; larger ones spawn in spring and summer.",
+    "source": "https://en.wikipedia.org/wiki/Coscinasterias_muricata"
+   },
+   {
+    "text": "138 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/355874"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coscinasterias_muricata",
+   "https://www.inaturalist.org/taxa/355874"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), which gives no detail for Wellington. That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief, which says the 3 km radius reaches the coast. Movement is not described in the source."
+ },
+ {
+  "slug": "new-zealand-common-cushion-star",
+  "common_name": "New Zealand Common Cushion Star",
+  "scientific_name": "Patiriella regularis",
+  "inat_taxon_id": 354820,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary. This is a sea animal, so the 134 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius, not from Zealandia's fenced inland valley. Native to New Zealand, found from North Cape to Stewart Island.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "rocks-and-cliffs",
+   "water-edge",
+   "mudflat-or-beach"
+  ],
+  "habitat": "Marine: shallow rocky reefs and sandy areas near the coast, cobble fields between the tides, and shallow to moderately deep rock pools (species in general).",
+  "elevation_or_depth_range": "Intertidal and shallow water; the page gives less than 1 m to 12 m for the low-salinity surface layer",
+  "size": {
+   "length_cm": 10,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Typically up to 10 cm across, with sizes varying greatly; the same page also says arm spread can reach 60 mm, so the two figures do not agree."
+  },
+  "appearance": "A flat, five-sided 'cushion' with five very short arms, so it looks like a pentagon more than a star. Most are blue, green or brown; orange, red and mottled ones also occur. About 2 percent have 4, 6, 7 or 8 arms.",
+  "behaviour": [
+   "An omnivore that mostly grazes crusts of coralline algae and micro-organisms off rock; also scavenges dead animals and eats sponges, worms, snails, bivalves, crustaceans and sea squirts.",
+   "Feeds by pushing its stomach out through its mouth and digesting food outside its body.",
+   "Spawns just after the longest day of the southern year, towards the end of December; egg production peaks in December to January.",
+   "Can also reproduce by splitting."
+  ],
+  "seasonality": "Present all year; spawning late December, with ovarian activity peaking December to January.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Use only in a coastal scene, never inside the sanctuary. Scatter 3 to 15 over the floor of a rock pool or on rocks and cobbles in very shallow water, in mixed colours (blue-green, brown, a few orange). Essentially still at viewing speed; at most a barely visible creep. Small: up to about 10 cm, most smaller, about the size of a biscuit.",
+  "facts": [
+   {
+    "text": "It is typically up to 10 cm across, pentagonal, with five short arms; about 2 percent of animals have 4, 6, 7 or 8 arms.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "Blues, greens and browns are the commonest colours; orange, red and mottled forms also occur.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "It lives on shallow rocky reefs and sandy areas near the coast, intertidal cobble fields and rock pools.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "It is an omnivore feeding mainly on crustose coralline algae and micro-organisms, and can evert its stomach to digest food outside the body.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "Spawning takes place towards the end of December, just after the southern hemisphere's longest day.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "It ranges from North Cape to Stewart Island and has spread to southern Australia and Tasmania, probably with nineteenth-century shellfish shipments.",
+    "source": "https://en.wikipedia.org/wiki/Patiriella_regularis"
+   },
+   {
+    "text": "134 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/354820"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Patiriella_regularis",
+   "https://www.inaturalist.org/taxa/354820"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), which gives no detail for Wellington and contains two size figures that do not agree (up to 10 cm across; arm spread to 60 mm). That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief. Movement is not described in the source."
+ },
+ {
+  "slug": "athoracophorus-papillatus",
+  "common_name": "Leaf-veined slug (Athoracophorus papillatus)",
+  "scientific_name": "Athoracophorus papillatus",
+  "inat_taxon_id": 1361744,
+  "group": "other invertebrate (land slug, Mollusca)",
+  "local_names": [],
+  "status_at_site": "Native: a New Zealand leaf-veined slug (family Athoracophoridae, which has more than 23 native species). Evidence for this site is the iNaturalist count only: 133 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Family-level information: native leaf-veined slugs are found in bush and natural areas, where they graze fungi and algae from leaf surfaces.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 4,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Family-level figure, not measured for this species: Landcare Research's identification page gives about 40 mm long for a native veined slug."
+  },
+  "appearance": "No sourced description of this species was found. It belongs to the leaf-veined slugs, a family named for the leaf-like pattern of grooves on the back; take colour and pattern from the reference photos.",
+  "behaviour": [
+   "Nocturnal (family-level, Landcare Research).",
+   "Grazes fungi and algae off leaf surfaces rather than eating the leaves themselves (family-level, Landcare Research).",
+   "An air-breathing land slug (Wikipedia)."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION: A night animal of damp bush. Place single slugs on the upper surface of broad leaves, on fern fronds, flax leaves and mossy trunks at knee to head height on wet nights, gliding very slowly with tentacles out, leaving no feeding holes (it cleans the leaf surface instead of chewing it). By day it should be out of sight, tucked into leaf bases or under bark; that daytime hiding place is my assumption. About 4 cm long. Copy the back pattern from photographs, since no written description was found.",
+  "facts": [
+   {
+    "text": "Landcare Research's bug identification page describes a native veined slug as about 40 mm long, nocturnal, found in bush or natural areas, and grazing fungi and algae on leaf surfaces; it is one of more than 23 native species in its family (family-level).",
+    "source": "https://oldwww.landcareresearch.co.nz/resources/identification/animals/bug-id/taxonomic-list-of-bugs/pulmonata/veined-slug"
+   },
+   {
+    "text": "Wikipedia treats the species under the name Pseudaneitea papillata (Hutton, 1879), an air-breathing land slug in the leaf-veined slug family Athoracophoridae.",
+    "source": "https://en.wikipedia.org/wiki/Pseudaneitea_papillata"
+   },
+   {
+    "text": "The Wikipedia page notes the species is sometimes called the New Zealand pickle slug online.",
+    "source": "https://en.wikipedia.org/wiki/Pseudaneitea_papillata"
+   },
+   {
+    "text": "133 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/1361744"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pseudaneitea_papillata",
+   "https://oldwww.landcareresearch.co.nz/resources/identification/animals/bug-id/taxonomic-list-of-bugs/pulmonata/veined-slug",
+   "https://www.inaturalist.org/taxa/1361744"
+  ],
+  "confidence_notes": "Weakest entry. No species-level description, size, range or behaviour was found; size, diet and night activity are family-level from Landcare Research. Taxonomy: iNaturalist uses Athoracophorus papillatus while Wikipedia has a page for Pseudaneitea papillata (Hutton, 1879); I take these to be the same species under two genus placements because the species name and author match, but the fetched Wikipedia page does not list the synonymy, so treat that as unconfirmed. No common name was supplied. The schema has no group for land molluscs, so the group value is outside the listed options. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ {
+  "slug": "short-tail-stingray",
+  "common_name": "Short-tail Stingray",
+  "scientific_name": "Bathytoshia brevicaudata",
+  "inat_taxon_id": 623821,
+  "group": "fish",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary, and not an invertebrate: this is a large sea fish. The 124 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius. Native; in New Zealand it occurs off the North Island and Chatham Islands and is rare off the South Island.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "open-water",
+   "water-edge"
+  ],
+  "habitat": "Marine: brackish estuaries, sheltered bays and inlets, sandy flats, rocky reefs and the outer continental shelf; around Australia and New Zealand from the intertidal zone to no deeper than 156 m (species in general).",
+  "elevation_or_depth_range": "Intertidal to 156 m depth around Australia and New Zealand (180 to 480 m off southern Africa)",
+  "size": {
+   "length_cm": 430,
+   "height_cm": null,
+   "wingspan_cm": 210,
+   "weight": "350 kg",
+   "notes": "The 'wingspan' value is disc width: at least 2.1 m, with sightings off New Zealand of animals almost 3 m across. Total length at least 4.3 m. These are maximum sizes; most animals seen are smaller. The tail sting can exceed 30 cm."
+  },
+  "appearance": "A very large, thick, smooth ray with a rounded diamond-shaped disc. Greyish brown above, darker towards the tail tip and above the eyes, with white pores beside the head (it can look dark grey or black with rows of white spots along each wing); whitish below, darkening at the fin edges. The tail is thick at the base, usually shorter than the disc, with one or sometimes two serrated spines about halfway along.",
+  "behaviour": [
+   "Mostly a bottom-dweller, but regularly swims up into mid-water.",
+   "Usually slow-moving; can burst away by beating its wings hard enough to make an audible bang in the water.",
+   "Forages by day and by night, mainly on bottom fish and on shellfish and crustaceans; it senses buried clams and worms and sucks them out of the sand.",
+   "Some populations ride the rising tide into very shallow water.",
+   "Most abundant in the shallows in summer; tracking of two New Zealand rays suggests a move to deeper water in winter without long migration.",
+   "Individuals keep to a home range less than 25 km in radius.",
+   "Gathers in numbers at the Poor Knights Islands (northern New Zealand) from January to April."
+  ],
+  "seasonality": "Most abundant in shallow water in summer, moving deeper in winter (Australia and New Zealand in general).",
+  "conservation_status": "IUCN Least Concern (2021 assessment). New Zealand Department of Conservation (2018): Not Threatened, Secure Overseas.",
+  "animation_notes": "INTERPRETATION: Use only in a harbour or coastal scene, never inside the sanctuary. Seen from a wharf or seawall in summer: a single dark, rounded shape 1 to 2 m across gliding slowly just above a sandy or muddy bottom in a few metres of water, the edges of its disc rippling in a smooth wave, tail trailing straight behind. It may settle on the bottom and stay still, or nose along a wall base feeding. Occasionally two or three in view. On a rising tide it can come into water barely deep enough to cover it. No fast movement unless startled. Scale it against people: adult disc is wider than an adult is tall at the largest.",
+  "facts": [
+   {
+    "text": "It reaches at least 2.1 m in disc width, 4.3 m in length and 350 kg, with sightings off New Zealand of rays almost 3 m across.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "It is greyish brown above, darkening towards the tail tip and above the eyes, with white pores beside the head, and whitish below.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "The tail is usually shorter than the disc and carries one or two serrated stinging spines; the sting can exceed 30 cm.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "Around Australia and New Zealand it lives from the intertidal zone to 156 m, in estuaries, sheltered bays, sandy flats and rocky reefs.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "It is usually slow-moving and bottom-dwelling, forages by day and night, and feeds mainly on bottom-living fish, molluscs and crustaceans.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "It is most abundant in the shallows in summer; some populations move into very shallow water with the rising tide.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "In New Zealand it occurs off the North Island and Chatham Islands and only rarely off the South Island and Kermadec Islands.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "IUCN lists it as Least Concern (2021), and New Zealand's Department of Conservation classed it as Not Threatened, Secure Overseas, in 2018.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "124 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/623821"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Short-tail_stingray",
+   "https://www.inaturalist.org/taxa/623821"
+  ],
+  "confidence_notes": "This row is a fish (a ray), not an invertebrate; it reached this list through the 'marine-and-other' grouping. Single descriptive source (Wikipedia), with no Wellington detail. That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief. No Māori name found in a fetched page."
+ },
+ {
+  "slug": "southern-eagle-ray",
+  "common_name": "Southern Eagle Ray",
+  "scientific_name": "Myliobatis tenuicaudata",
+  "inat_taxon_id": 1556594,
+  "group": "fish",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary, and not an invertebrate: this is a sea fish. The 120 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius. Native; found around both main islands of New Zealand.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "open-water",
+   "water-edge"
+  ],
+  "habitat": "Marine: bays, estuaries, sandy flats, seagrass meadows and around rocky reefs on the inner continental shelf; usually shallow, though recorded as deep as 422 m (species in general).",
+  "elevation_or_depth_range": "Usually shallow; recorded down to 422 m",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 150,
+   "weight": null,
+   "notes": "The 'wingspan' value is maximum disc width: about 150 cm, with females rather larger than males. Newborn young are 20 to 30 cm across. Total length and weight not given in the source."
+  },
+  "appearance": "A ray with a head that sticks out in front of the body like a frog's, large fleshy wing-like fins, and a long thin tail armed with a spine. Olive-green, dark brown or yellowish above with grey or pale blue markings; white below.",
+  "behaviour": [
+   "Swims by beating its wing-like fins up and down, so that it seems to fly through the water.",
+   "Feeds on clams, oysters, crabs and worms, which it finds buried in sand or mud using electro-sensors on its head and crushes with its teeth.",
+   "Digs steep-sided feeding pits up to 30 cm across in the sea bed; these pits are often visible in shallow water in summer.",
+   "Bears live young, two to twenty in a litter, six on average."
+  ],
+  "seasonality": "Feeding pits are often seen in shallow water in summer; no months given in the source.",
+  "conservation_status": "IUCN Least Concern (2016 assessment, via Wikipedia).",
+  "animation_notes": "INTERPRETATION: Use only in a harbour or coastal scene, never inside the sanctuary. Seen from above in clear shallow water on a summer day: one to several rays up to about 1 m across cruising in slow loops with a graceful bird-like wingbeat, the pale blue markings catching the light, long whip tail trailing. Feeding loop: the ray stops, tilts head-down on the sand, flaps to blow a puff of sediment and leaves a round pit about 30 cm wide. Dot the sandy bottom with such pits. Contrast it with the stingray, which ripples its disc edge instead of flapping.",
+  "facts": [
+   {
+    "text": "The disc reaches about 150 cm wide, with females rather larger than males.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "The upper side is olive-green, dark brown or yellowish with grey or pale blue markings, and the underside is white.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It has a projecting, frog-like head, large fleshy pectoral fins and a long tail armed with a spine.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "Its pectoral fins beat up and down so that the fish appears to fly through the water.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It eats clams, oysters, crabs and worms, and digs steep-sided feeding pits up to 30 cm across that are often seen in shallow water in summer.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It lives in bays, estuaries, sandy flats and seagrass and near rocky reefs, usually in shallow water but as deep as 422 m.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "It is found around the North and South Islands, the Kermadec Islands and Norfolk Island, and is listed as Least Concern by IUCN (2016).",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray"
+   },
+   {
+    "text": "120 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/1556594"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Zealand_eagle_ray",
+   "https://www.inaturalist.org/taxa/1556594"
+  ],
+  "confidence_notes": "This row is a fish (a ray), not an invertebrate; it reached this list through the 'marine-and-other' grouping. Single descriptive source (Wikipedia, under the title New Zealand eagle ray), with no Wellington detail. That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief. No Māori name, weight or total length found in a fetched page."
+ },
+ {
+  "slug": "new-zealand-mudsnail",
+  "common_name": "New Zealand Mudsnail",
+  "scientific_name": "Potamopyrgus antipodarum",
+  "inat_taxon_id": 129201,
+  "group": "other invertebrate (freshwater snail, Mollusca)",
+  "local_names": [],
+  "status_at_site": "Native to New Zealand and found throughout the country in fresh water (it is an invasive pest overseas, not here). Evidence for this site is the iNaturalist count only: 118 research-grade records within 3 km; the count does not show whether they are from streams and ponds inside the sanctuary or from waterways and brackish shore outside it.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Fresh water: streams and lakes, favouring lake shallows and slow streams with silt and organic matter; copes with fast flow by burrowing into sediment and tolerates brackish water (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 0.5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shell height averages about 5 mm, with a maximum of about 12 mm. The value given is the average, not the maximum."
+  },
+  "appearance": "A tiny, slender, pointed spiral shell of 7 to 8 whorls with deep grooves between them, grey to dark or light brown. To a viewer it looks like dark grains scattered over stones and mud under water.",
+  "behaviour": [
+   "Grazes and scrapes films of algae, diatoms and decaying plant and animal matter from surfaces.",
+   "Moves to the undersides of rocks when it senses the smell of predatory fish.",
+   "Tends to move upstream against the current: recorded travelling 60 m upstream in 3 months.",
+   "Can float, alone or on mats of algae.",
+   "Bears live young; females can reproduce without males, and in native populations males make up under 5 percent.",
+   "Can reach enormous densities (hundreds of thousands per square metre have been recorded overseas)."
+  ],
+  "seasonality": "Reproduces in spring and summer, with an annual life cycle.",
+  "conservation_status": "IUCN Least Concern (via Wikipedia).",
+  "animation_notes": "INTERPRETATION: Background texture, not a character. In a close-up of a stream bed, pond edge or weir, sprinkle dozens to hundreds of 5 mm dark brown pointed shells over submerged stones, silt and water plants, most of them still, a few creeping at a barely visible pace. No need to animate individuals beyond a slow drift of position. Not visible at normal walking-view distance.",
+  "facts": [
+   {
+    "text": "Shell height averages about 5 mm, with a maximum of about 12 mm, and the shell has 7 to 8 whorls separated by deep grooves.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "Shell colour ranges from grey and dark brown to light brown.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It is native to freshwater streams and lakes throughout New Zealand and prefers lake shallows or slow streams with silt and organic matter.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It is a grazer-scraper that eats plant and animal detritus, algae and diatoms.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It bears live young and can reproduce parthenogenetically; females carry 20 to 120 embryos and produce about 230 young a year, mainly in spring and summer.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "It responds to the odour of predatory fish by moving to the undersides of rocks, and was recorded moving 60 m upstream in 3 months.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "Outside New Zealand it is invasive, with densities above 300,000 per square metre recorded in the Madison River in the United States.",
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_mud_snail"
+   },
+   {
+    "text": "118 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/129201"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Zealand_mud_snail",
+   "https://www.inaturalist.org/taxa/129201"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), much of it written about invasive populations overseas; the density figures are not from New Zealand. Whether it lives in the sanctuary's own streams and lakes is not confirmed by any fetched source. The schema has no group for freshwater molluscs, so the group value is outside the listed options. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ }
+]

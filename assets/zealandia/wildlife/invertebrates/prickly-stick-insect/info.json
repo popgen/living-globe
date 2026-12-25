@@ -1,0 +1,628 @@
+{
+ "slug": "prickly-stick-insect",
+ "species_json_slug": "prickly-stick-insect",
+ "common_name": "Prickly Stick Insect",
+ "scientific_name": "Acanthoxyla prasina",
+ "inat_taxon_id": 384872,
+ "inat_url": "https://www.inaturalist.org/taxa/384872",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/prickly-stick-insect",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 285,
+ "openly_licensed_observations_within_3km": 127,
+ "photos": [
+  {
+   "file": "prickly-stick-insect-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2676026397,
+    "lng": 174.7568233923,
+    "km_from_site": 2.5,
+    "date": "2020-11-15",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/70351507",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114349197/original.jpeg",
+   "width": 266,
+   "height": 640
+  },
+  {
+   "file": "prickly-stick-insect-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+    "lat": -41.2671009,
+    "lng": 174.757129,
+    "km_from_site": 2.56,
+    "date": "2019-10-07",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/33998606",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53458871/original.jpeg",
+   "width": 579,
+   "height": 640
+  },
+  {
+   "file": "prickly-stick-insect-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Otari-Wilton's Bush, Wilton, Wellington, NZ",
+    "lat": -41.26785,
+    "lng": 174.7577216667,
+    "km_from_site": 2.48,
+    "date": "2021-11-17",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/101494122",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169510349/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "prickly-stick-insect-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2668912227,
+    "lng": 174.7577597068,
+    "km_from_site": 2.59,
+    "date": "2026-11-20",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) bmacro, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/416708172",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767472133/original.jpg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/70351507",
+   "observed_on": "2020-11-15",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114349286/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70351507",
+   "observed_on": "2020-11-15",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114349342/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33998606",
+   "observed_on": "2019-10-07",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53459181/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416708172",
+   "observed_on": "2026-11-20",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "bmacro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) bmacro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/767472131/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/416708172",
+   "observed_on": "2026-11-20",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "bmacro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) bmacro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/767472134/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/5177321",
+   "observed_on": "2017-02-26",
+   "place": "80 Highbury Road Karori Wellington 6012",
+   "km_from_site": 0.66,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6384985/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/5177321",
+   "observed_on": "2017-02-26",
+   "place": "80 Highbury Road Karori Wellington 6012",
+   "km_from_site": 0.66,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6925603/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/5177321",
+   "observed_on": "2017-02-26",
+   "place": "80 Highbury Road Karori Wellington 6012",
+   "km_from_site": 0.66,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6925613/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/168224375",
+   "observed_on": "2023-06-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/291514484/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/168224375",
+   "observed_on": "2023-06-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/291514527/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336904982",
+   "observed_on": "2026-01-30",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.51,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/612328993/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/219635588",
+   "observed_on": "2024-05-31",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/388775902/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/219635588",
+   "observed_on": "2024-05-31",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/388775915/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332361831",
+   "observed_on": "2025-12-27",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603154699/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332361831",
+   "observed_on": "2025-12-27",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603154703/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/266866940",
+   "observed_on": "2025-03-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.83,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/479515919/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/146562156",
+   "observed_on": "2023-01-13",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.51,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252002960/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/146562156",
+   "observed_on": "2023-01-13",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.51,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252002971/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/366203420",
+   "observed_on": "2026-05-28",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/668661473/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303049190",
+   "observed_on": "2025-07-26",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/546193200/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303049190",
+   "observed_on": "2025-07-26",
+   "place": "Wilton, Wellington, Neuseeland",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/546193197/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/391268144",
+   "observed_on": "2026-08-12",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/716918708/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/391268144",
+   "observed_on": "2026-08-12",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/716919331/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/391268144",
+   "observed_on": "2026-08-12",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/716919330/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70356171",
+   "observed_on": "2020-11-15",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358342/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70356171",
+   "observed_on": "2020-11-15",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358396/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70356171",
+   "observed_on": "2020-11-15",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.57,
+   "near_site": true,
+   "observer": "andrew-simpson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) andrew-simpson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114358472/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/281972995",
+   "observed_on": "2025-05-16",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.52,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/506543160/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332072187",
+   "observed_on": "2025-12-24",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.6,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602559076/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332072187",
+   "observed_on": "2025-12-24",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.6,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602558535/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/361912565",
+   "observed_on": "2026-05-15",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/660526183/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/200496567",
+   "observed_on": "2024-02-23",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/353748306/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213073494",
+   "observed_on": "2024-05-03",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.21,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376549439/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213073494",
+   "observed_on": "2024-05-03",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.21,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376556032/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213073494",
+   "observed_on": "2024-05-03",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.21,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376556057/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/389509454",
+   "observed_on": "2026-08-08",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/713483733/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/389509454",
+   "observed_on": "2026-08-08",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/713483909/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/339636533",
+   "observed_on": "2026-02-21",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/617886577/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/402934602",
+   "observed_on": "2026-09-23",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/739754063/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/361886165",
+   "observed_on": "2026-05-15",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.51,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/660475454/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "prickly-stick-insect",
+  "common_name": "Prickly Stick Insect",
+  "scientific_name": "Acanthoxyla prasina",
+  "inat_taxon_id": 384872,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "rō",
+    "language": "Māori (general name for stick insects as listed on the page)",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "name": "whe",
+    "language": "Māori (general name for stick insects as listed on the page)",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "name": "wairaka",
+    "language": "Māori (general name for stick insects as listed on the page)",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   }
+  ],
+  "status_at_site": "Native and endemic to New Zealand, occurring throughout the country in both native and modified habitats, including gardens. Evidence for this site is the iNaturalist count only: 285 research-grade records within 3 km, a radius that includes suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Foliage of trees and shrubs. A generalist feeder on broad-leaved plants and conifers (radiata pine, macrocarpa, cypress) and common garden plants (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 11,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adult body length 7.5 to 11 cm; value given is the top of the range. Eggs about 4.2 mm by 1.8 mm. Wingless."
+  },
+  "appearance": "A long, thin, twig-like insect, either green or brown, covered with black-tipped spines on the head, thorax, abdomen and upper legs, which help it blend into foliage. All individuals are female.",
+  "behaviour": [
+   "Nocturnal, feeding mostly at night.",
+   "Relies on camouflage: cryptic colour, a thorny body and cryptic behaviour protect it among foliage.",
+   "All-female species that reproduces without mating (parthenogenesis); a single male has ever been found, in Cornwall in 2016.",
+   "Females drop their eggs to the ground, where they lie dormant through winter; up to 99 percent fail to hatch.",
+   "Young moult five or six times over roughly six months before maturing."
+  ],
+  "seasonality": "Eggs lie dormant on the ground over winter; nymphs take roughly six months to mature. No months for adults are given in the source.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Place single animals in shrubs and low tree branches, lined up along a twig so the body reads as part of the plant. By day it should be motionless, at most rocking gently as the foliage moves; a viewer should find it only by looking closely. At night it walks very slowly with long careful steps and chews a leaf edge. Never in groups, never fast, never flying. Body 7.5 to 11 cm, about a hand's width, green or brown with visible thorny spines. The gentle rocking is a common stick-insect habit and is my addition, not from the source.",
+  "facts": [
+   {
+    "text": "Adults range from 7.5 to 11 cm in body length.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "It occurs in green and brown forms, with black-tipped spines across the head, thorax, abdomen and femora.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "The species consists entirely of females and reproduces by parthenogenesis; one male was found in Cornwall in 2016.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "It is nocturnal, feeding mostly at night, and eats a wide range of broad-leaved plants, conifers and garden plants.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "Eggs are about 4.2 mm by 1.8 mm, brown-grey and finely spined; females drop them to the ground, where they stay dormant through winter.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "It is endemic to New Zealand and occurs throughout the country, and was accidentally introduced to south-west England around 1910 and later to Ireland.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "Māori names listed for it are rō, whe and wairaka.",
+    "source": "https://en.wikipedia.org/wiki/Acanthoxyla_prasina"
+   },
+   {
+    "text": "285 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/384872"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Acanthoxyla_prasina",
+   "https://www.inaturalist.org/taxa/384872"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). The page lists the Māori names without saying whether they are specific to this species; they are probably general words for stick insects. Swaying behaviour and months of adult activity are not on the page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

@@ -1,0 +1,147 @@
+{
+ "climate": {
+  "summary": "No climate table has been fetched yet for Wellington (Kelburn is the nearest long-record station). NOT YET CONFIRMED from a fetched page; treat as unverified.",
+  "monthly_table": null,
+  "facts": [],
+  "scene_notes": "INTERPRETATION: pending sourced climate data."
+ },
+ "water": {
+  "summary": "Two still freshwater lakes on the Kaiwharawhara Stream, both former reservoirs. No tides. The upper lake has been held below its design level since the early 1990s, leaving a visible old shoreline; the lower lake still fills to the dam and was temporarily drawn down 6 m in 2021 to remove perch.",
+  "facts": [
+   {
+    "text": "The upper reservoir was partially emptied in 1992, and its lower vegetation line shows the former water level.",
+    "source": "https://www.heritage.org.nz/the-list/details/7749"
+   },
+   {
+    "text": "The lower dam stopped supplying water in 1997 but still holds water; siltation has reduced its original 207 million litre capacity.",
+    "source": "https://www.heritage.org.nz/list-details/7750/Lower%20Karori%20Dam"
+   },
+   {
+    "text": "In 2021 the lower reservoir was lowered by 6 m to remove European perch.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "A tunnel bypasses the lower reservoir to carry flood flows from the upper dam.",
+    "source": "https://www.heritage.org.nz/the-list/details/7749"
+   },
+   {
+    "text": "The upper dam's top water level is 177.2 m above sea level.",
+    "source": "https://www.heritage.org.nz/the-list/details/7749"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: render both lakes as calm, sheltered, dark water with forest reflections and small wind ripples; no waves or tidal change. On the upper lake show a bare or lightly vegetated band between the water and the mature bush line."
+ },
+ "sky_and_weather": {
+  "summary": "No weather source has been fetched yet. NOT YET CONFIRMED from a fetched page; treat as unverified.",
+  "facts": [
+   {
+    "text": "The sanctuary's electric boat on the lower lake runs only when the weather allows.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: pending sourced weather data."
+ },
+ "sun_and_light": {
+  "summary": "No sourced sun table has been fetched yet; the figures below are computed. NOT YET CONFIRMED from a fetched page; treat as unverified.",
+  "facts": [],
+  "computed_not_sourced": {
+   "method": "Standard NOAA solar-position approximation for latitude -41.29, longitude 174.753, flat horizon, in New Zealand clock time (NZDT in December and March, NZST in June and September). Not from a published table.",
+   "december_solstice": {
+    "sunrise": "05:45",
+    "sunset": "20:54",
+    "day_length_hours": 15.2,
+    "civil_dawn": "05:11",
+    "civil_dusk": "21:28",
+    "sunrise_azimuth_deg": 122,
+    "sunset_azimuth_deg": 238,
+    "noon_sun_altitude_deg": 72
+   },
+   "march_equinox": {
+    "sunrise": "07:24",
+    "sunset": "19:34",
+    "day_length_hours": 12.2,
+    "civil_dawn": "06:57",
+    "civil_dusk": "20:01",
+    "sunrise_azimuth_deg": 90,
+    "sunset_azimuth_deg": 270,
+    "noon_sun_altitude_deg": 49
+   },
+   "june_solstice": {
+    "sunrise": "07:47",
+    "sunset": "16:58",
+    "day_length_hours": 9.2,
+    "civil_dawn": "07:15",
+    "civil_dusk": "17:29",
+    "sunrise_azimuth_deg": 58,
+    "sunset_azimuth_deg": 302,
+    "noon_sun_altitude_deg": 25
+   },
+   "september_equinox": {
+    "sunrise": "06:10",
+    "sunset": "18:17",
+    "day_length_hours": 12.1,
+    "civil_dawn": "05:42",
+    "civil_dusk": "18:44",
+    "sunrise_azimuth_deg": 90,
+    "sunset_azimuth_deg": 270,
+    "noon_sun_altitude_deg": 49
+   },
+   "note": "In the southern hemisphere the midday sun stands in the north. The valley's steep sides will delay direct sun on the valley floor after sunrise and cut it off before sunset."
+  },
+  "scene_notes": "INTERPRETATION: the sun arcs through the northern sky. The valley runs roughly north to south with the entrance at the north end, so midday light comes down the valley from behind a visitor walking in. In midwinter the sun is only about 25 degrees up at noon, so much of the valley floor stays in shade; in midsummer it is high (about 72 degrees) and light reaches the forest floor in bright flecks."
+ },
+ "seasonal_calendar": {
+  "summary": "Not yet researched from fetched pages. NOT YET CONFIRMED from a fetched page; treat as unverified.",
+  "facts": [
+   {
+    "text": "Tuatara are often seen basking in the research area on sunny days.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: pending."
+ },
+ "sound": {
+  "summary": "Thin so far: only the entrance gate is described in a fetched source. NOT YET CONFIRMED from a fetched page; treat as unverified.",
+  "facts": [
+   {
+    "text": "The front gate in the fence clangs shut behind visitors.",
+    "source": "https://www.rnz.co.nz/news/top/562496/world-renowned-zealandia-fence-to-be-replaced-25-years-after-being-built"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: pending."
+ },
+ "visitor_conditions": {
+  "summary": "Paid entry through the visitor centre; open daily except Christmas Day, 9am to 5pm per Wikipedia (read December 2026). Easy routes take 1 to 3 hours; hiking tracks 2 hours or more. The sanctuary is smoke and vape free. Night and dawn tours are guided.",
+  "facts": [
+   {
+    "text": "Open 9am to 5pm daily except 25 December (Wikipedia, read December 2026).",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "Open daily except Christmas Day, with a free shuttle from near the central city (page read December 2026).",
+    "source": "https://www.sanctuariesnz.org/projects/zealandia/"
+   },
+   {
+    "text": "The sanctuary is smoke and vape free.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   },
+   {
+    "text": "Suggested routes: 1 to 2 hours on the level Lake Road to the upper kākā feeders (suitable for wheelchairs and mobility scooters); 2 to 3 hours to the upper dam; 2 hours or more for the steeper yellow-marked hiking tracks.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   },
+   {
+    "text": "Guided tours, often led by volunteers, include night tours on which kiwi sightings are common and dawn chorus tours.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "Visitors are asked not to lean anything against the outside of the fence, even briefly.",
+    "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/495/Help-protect-endangered-species-by-protecting-the-fence"
+   },
+   {
+    "text": "Limited free parking at the visitor centre; a free electric shuttle runs from Wakefield Street and the top of the Cable Car.",
+    "source": "https://visitzealandia.com/Visit"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: visitors keep to formed tracks, mostly in small groups; the level Lake Road carries most people, with far fewer on the upper-valley hiking tracks."
+ }
+}

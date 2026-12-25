@@ -1,0 +1,672 @@
+{
+ "slug": "north-island-saddleback",
+ "species_json_slug": "north-island-saddleback",
+ "common_name": "North Island Saddleback",
+ "scientific_name": "Philesturnus rufusater",
+ "inat_taxon_id": 464301,
+ "inat_url": "https://www.inaturalist.org/taxa/464301",
+ "group": "birds",
+ "folder": "wildlife/birds/north-island-saddleback",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 790,
+ "openly_licensed_observations_within_3km": 204,
+ "photos": [
+  {
+   "file": "north-island-saddleback-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2960439717,
+    "lng": 174.7482361805,
+    "km_from_site": 0.78,
+    "date": "2023-02-06",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/148171531",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255106788/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "north-island-saddleback-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2901575,
+    "lng": 174.7534936,
+    "km_from_site": 0.04,
+    "date": "2019-09-16",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/33514639",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52643463/original.jpeg",
+   "width": 552,
+   "height": 640
+  },
+  {
+   "file": "north-island-saddleback-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2961339228,
+    "lng": 174.7481479281,
+    "km_from_site": 0.79,
+    "date": "2026-07-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/386538978",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707737891/original.jpg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "north-island-saddleback-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.279981659,
+    "lng": 174.7529762238,
+    "km_from_site": 1.11,
+    "date": "2024-11-10",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/251107846",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449239164/original.jpeg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "north-island-saddleback-cutout-perched.webp",
+   "pose": "perched",
+   "faces": "left",
+   "derived_from": "north-island-saddleback-1.jpg",
+   "taken_near_site": true,
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/148171531",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255106788/original.jpeg",
+   "width": 609,
+   "height": 490
+  },
+  {
+   "file": "north-island-saddleback-cutout-rear.webp",
+   "pose": "rear",
+   "faces": "left",
+   "derived_from": "north-island-saddleback-2.jpg",
+   "taken_near_site": true,
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/33514639",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52643463/original.jpeg",
+   "width": 241,
+   "height": 459
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/31903054",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982226/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31903054",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982266/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31903054",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982297/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148171531",
+   "observed_on": "2023-02-06",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.78,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255106827/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148171531",
+   "observed_on": "2023-02-06",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.78,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255106833/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113298369",
+   "observed_on": "2022-04-29",
+   "place": "New Zealand",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194261831/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/113298369",
+   "observed_on": "2022-04-29",
+   "place": "New Zealand",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191440982/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235044657",
+   "observed_on": "2024-08-04",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/417950625/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/71672969",
+   "observed_on": "2021-03-21",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.71,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/116725421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/71672969",
+   "observed_on": "2021-03-21",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.71,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/116725432/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/71672969",
+   "observed_on": "2021-03-21",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.71,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/116725443/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31903050",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982041/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31903050",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49982087/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251107846",
+   "observed_on": "2024-11-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.11,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449239199/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/251107846",
+   "observed_on": "2024-11-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.11,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449239210/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538978",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707737895/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/386538978",
+   "observed_on": "2026-07-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.79,
+   "near_site": true,
+   "observer": "wilsowildlife",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Thomas Wilson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/707737897/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/275371987",
+   "observed_on": "2025-04-27",
+   "place": "Zealandia Ecosanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "suzannedoig",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) suzannedoig, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/494850223/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/275371987",
+   "observed_on": "2025-04-27",
+   "place": "Zealandia Ecosanctuary, Wellington, Wellington, NZ",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "suzannedoig",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) suzannedoig, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/494850221/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/305971177",
+   "observed_on": "2017-02-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/551728399/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/305971177",
+   "observed_on": "2017-02-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/551728357/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/305971177",
+   "observed_on": "2017-02-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.09,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/551728366/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33549446",
+   "observed_on": "2019-09-28",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52698729/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/77212664",
+   "observed_on": "2021-05-03",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126263145/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/22740178",
+   "observed_on": "2019-04-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/35241376/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/22740178",
+   "observed_on": "2019-04-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/35241391/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/35301798",
+   "observed_on": "2019-11-04",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/55651165/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39996185",
+   "observed_on": "2020-03-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63459022/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/39996185",
+   "observed_on": "2020-03-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63459023/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/105806906",
+   "observed_on": "2022-01-30",
+   "place": "Highbury Road Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.5,
+   "near_site": true,
+   "observer": "finnillsleykemp",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Finn Illsley-Kemp, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177613760/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/105806906",
+   "observed_on": "2022-01-30",
+   "place": "Highbury Road Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.5,
+   "near_site": true,
+   "observer": "finnillsleykemp",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Finn Illsley-Kemp, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177613777/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/155436866",
+   "observed_on": "2023-04-18",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.19,
+   "near_site": true,
+   "observer": "jupal04",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268688566/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554531",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837198/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554531",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837309/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554531",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.45,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418837301/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1083614",
+   "observed_on": "2011-04-17",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1361052/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1083614",
+   "observed_on": "2011-04-17",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1361200/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/300101497",
+   "observed_on": "2017-11-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540695772/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/300101497",
+   "observed_on": "2017-11-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540695768/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/300101497",
+   "observed_on": "2017-11-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.36,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540695786/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "north-island-saddleback",
+  "common_name": "North Island Saddleback",
+  "scientific_name": "Philesturnus rufusater",
+  "inat_taxon_id": 464301,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Tīeke",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-saddleback"
+   },
+   {
+    "name": "Tiaki",
+    "language": "Māori (alternative name listed by NZ Birds Online)",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-saddleback"
+   }
+  ],
+  "status_at_site": "Reintroduced, now a common resident inside the fence (790 research-grade iNaturalist records within 3 km). 39 birds from Tiritiri Matangi Island were released in June 2002, the first translocation of tīeke to a mainland sanctuary. The first breeding season produced more than fifty fledglings; numbers then fell to five breeding pairs before recovering steadily over the next ten years. Birds now also nest outside the fence, including in Polhill Reserve, but only in nearby trapped reserves. Endemic to New Zealand.",
+  "where_seen": [
+   "Throughout the forest inside the fence, from the forest floor to the low canopy (Zealandia describes them as a common sight in the sanctuary)"
+  ],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey",
+   "canopy",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: coastal and inland forest, especially scrubby regenerating forest, from sea level to over 600 m.",
+  "elevation_or_depth_range": "Sea level to over 600 m (species in general)",
+  "size": {
+   "length_cm": 25,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "70 g",
+   "notes": "NZ Birds Online (species in general, sexes not separated). No wingspan given; a relatively weak flier with stout legs."
+  },
+  "appearance": "A glossy black bird with a bright rufous-chestnut 'saddle' across the back and rump, a thin pale yellow line along the front edge of the saddle, and fleshy reddish-orange wattles hanging at the base of the bill that grow larger with age. Sexes look alike, though males usually have bigger wattles. Juveniles lack the gloss, have dusty brown feather tips, no yellow line and only small wattles.",
+  "behaviour": [
+   "A very active, noisy forager that works every level from the forest floor to the canopy. [https://www.nzbirdsonline.org.nz/species/north-island-saddleback]",
+   "A relatively weak flier: it gets about by bounding through the vegetation on stout legs. [https://www.nzbirdsonline.org.nz/species/north-island-saddleback]",
+   "At Zealandia: hops along the ground and forages for invertebrates in the low canopy. [https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke]",
+   "Chips at rotten wood with its bill, probes under the dead-leaf skirts of cabbage trees and digs into leaf litter. [https://www.nzbirdsonline.org.nz/species/north-island-saddleback]",
+   "Often has fantails and whiteheads foraging alongside it. [https://www.nzbirdsonline.org.nz/species/north-island-saddleback]",
+   "Lives in monogamous pairs. [https://www.nzbirdsonline.org.nz/species/north-island-saddleback]",
+   "Call: a loud chattering 'cheet te-te-te-te' given throughout the day; territorial males also sing rhythmical songs (over 200 song types recorded), and both sexes give soft flute-like notes. [https://www.nzbirdsonline.org.nz/species/north-island-saddleback]",
+   "Often nests on or near the ground, which makes it vulnerable to predators outside the fence. [https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke]"
+  ],
+  "seasonality": "Resident all year. Breeds in spring and summer: clutches of 1-4, up to four broods in a season (species in general).",
+  "conservation_status": "New Zealand Threat Classification: Relict (NZ Birds Online).",
+  "animation_notes": "INTERPRETATION: A loud, restless pair moving through the lower forest. Place two birds a few metres apart on the forest floor, on fallen logs, low trunks and in the shrub layer beside the track. A loop: the bird bounds across the litter in big springy hops, tosses leaves aside, hops up onto a rotten log and hammers and prises at the wood, then bounds up a sloping trunk branch by branch rather than flying; flights are short, low and fluttering between nearby perches. Every 20-30 seconds one throws its head forward and gives the loud 'cheet te-te-te-te' chatter, answered by its mate. A fantail hawking insects just behind the pair is a nice true-to-life touch.",
+  "facts": [
+   {
+    "text": "Length 25 cm, weight 70 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-saddleback"
+   },
+   {
+    "text": "39 tīeke from Tiritiri Matangi Island were released at Zealandia in June 2002, the first translocation of the species to a mainland sanctuary.",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke"
+   },
+   {
+    "text": "Wikipedia's Zealandia article gives the release as 39 birds on 16 June 2002.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "The first breeding season at Zealandia produced over fifty fledglings; the population later fell to five breeding pairs and then recovered steadily over the following ten years.",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke"
+   },
+   {
+    "text": "In 2014 a tīeke nest was found outside Zealandia's fence, the first mainland nest outside a sanctuary in more than 100 years; they have since bred in Polhill Reserve.",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke"
+   },
+   {
+    "text": "Outside the fence tīeke persist only in forested reserves within a couple of kilometres of Zealandia that have trapping networks; cats and stoats are the main risk.",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke"
+   },
+   {
+    "text": "Adults are black with a rufous-chestnut saddle edged with a thin pale yellow band, and reddish-orange wattles that enlarge with age; juveniles are duller with small wattles and no yellow band.",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-saddleback"
+   },
+   {
+    "text": "A relatively weak flier that uses its stout legs to bound through vegetation.",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-saddleback"
+   },
+   {
+    "text": "The loud chattering 'cheet te-te-te-te' call is given throughout the day; over 200 male song types have been recorded.",
+    "source": "https://www.nzbirdsonline.org.nz/species/north-island-saddleback"
+   },
+   {
+    "text": "One of the walking tracks on Zealandia's visitor map is named the Tīeke track.",
+    "source": "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf"
+   },
+   {
+    "text": "iNaturalist records near the site: 790 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/464301"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/north-island-saddleback",
+   "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/414/Twenty-years-of-t%C4%ABeke",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://d1xuswh6q35c7x.cloudfront.net/media/documents/2024_Zealandia_Visitor_Map.pdf",
+   "https://www.inaturalist.org/taxa/464301"
+  ],
+  "confidence_notes": "Zealandia's own tīeke species page could not be fetched (site error), so there are no sourced named viewing spots beyond 'common inside the sanctuary'. No current population figure found. No wingspan found."
+ },
+ "research_file": "references/research/birds.json"
+}

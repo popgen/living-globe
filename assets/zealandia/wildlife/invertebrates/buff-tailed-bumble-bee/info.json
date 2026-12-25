@@ -1,0 +1,612 @@
+{
+ "slug": "buff-tailed-bumble-bee",
+ "species_json_slug": "buff-tailed-bumble-bee",
+ "common_name": "Buff-tailed Bumble Bee",
+ "scientific_name": "Bombus terrestris",
+ "inat_taxon_id": 57516,
+ "inat_url": "https://www.inaturalist.org/taxa/57516",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/buff-tailed-bumble-bee",
+ "origin": {
+  "status": "introduced",
+  "introduced": true,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": true,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 536,
+ "openly_licensed_observations_within_3km": 309,
+ "photos": [
+  {
+   "file": "buff-tailed-bumble-bee-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wrights Hill, Wellington",
+    "lat": -41.296066,
+    "lng": 174.736297,
+    "km_from_site": 1.55,
+    "date": "2009-09-26",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/1108028",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392985/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "buff-tailed-bumble-bee-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Aro Valley, Wellington 6021, New Zealand",
+    "lat": -41.2978833,
+    "lng": 174.7609333,
+    "km_from_site": 1.1,
+    "date": "2017-08-13",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "source_url": "http://naturewatch.org.nz/observations/7490170",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9755295/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "buff-tailed-bumble-bee-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.291038,
+    "lng": 174.753353,
+    "km_from_site": 0.12,
+    "date": "2024-11-09",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/252135796",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451292677/original.jpg",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "file": "buff-tailed-bumble-bee-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Zealandia Te Māra a Tāne Wildlife Refuge, 53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2917690162,
+    "lng": 174.7513631328,
+    "km_from_site": 0.24,
+    "date": "2024-12-18",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/256916610",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460748689/original.jpeg",
+   "width": 640,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "http://naturewatch.org.nz/observations/1108029",
+   "observed_on": "2014-11-06",
+   "place": "Wrights Hill, Wellington",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392986/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1090236",
+   "observed_on": "2008-12-13",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1370243/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1090236",
+   "observed_on": "2008-12-13",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1370244/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086093",
+   "observed_on": "2009-06-03",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1364314/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086093",
+   "observed_on": "2009-06-03",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1369141/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086132",
+   "observed_on": "2009-01-19",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1364356/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086132",
+   "observed_on": "2009-01-19",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1369151/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20176514",
+   "observed_on": "2019-02-06",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31134737/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274308745",
+   "observed_on": "2025-04-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.59,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493172316/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274308745",
+   "observed_on": "2025-04-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.59,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493172421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/211184931",
+   "observed_on": "2024-04-29",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/373409658/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/211184931",
+   "observed_on": "2024-04-29",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/373409736/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/211184931",
+   "observed_on": "2024-04-29",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/373409806/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149027117",
+   "observed_on": "2023-02-17",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.58,
+   "near_site": true,
+   "observer": "xpda",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256737316/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149027117",
+   "observed_on": "2023-02-17",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.58,
+   "near_site": true,
+   "observer": "xpda",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/256737327/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63683817",
+   "observed_on": "2020-10-28",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102249063/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/281580355",
+   "observed_on": "2012-11-26",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.63,
+   "near_site": true,
+   "observer": "chrisyesson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Chris Yesson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/505833111/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1111853",
+   "observed_on": "2009-09-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.94,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1397520/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1127512",
+   "observed_on": "2010-04-20",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1417340/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/2628873",
+   "observed_on": "2016-01-15",
+   "place": "Wellington, Wellington Region, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2945062/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/256243567",
+   "observed_on": "2024-12-26",
+   "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+   "km_from_site": 2.18,
+   "near_site": true,
+   "observer": "rosawoodsii",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Hilary Rose Dawson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/459387793/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1107772",
+   "observed_on": "2008-12-28",
+   "place": "Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392694/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1108033",
+   "observed_on": "2008-01-01",
+   "place": "Wrights Hill, Wellington",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392990/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1108037",
+   "observed_on": "2009-02-05",
+   "place": "Wrights Hill, Wellington",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1392994/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1124846",
+   "observed_on": "2010-01-13",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.01,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1414099/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20136605",
+   "observed_on": "2019-01-31",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31055773/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/101494029",
+   "observed_on": "2021-11-18",
+   "place": "Otari-Wilton's Bush, Wilton, Wellington, NZ",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/169510152/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/4716508",
+   "observed_on": "2009-01-03",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5699730/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086089",
+   "observed_on": "2009-05-05",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1364310/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086091",
+   "observed_on": "2009-05-05",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1364312/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086135",
+   "observed_on": "2009-01-19",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1364359/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086153",
+   "observed_on": "2008-11-25",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1364378/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086153",
+   "observed_on": "2008-11-25",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1395218/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/248581615",
+   "observed_on": "2024-10-19",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/444189791/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/164155236",
+   "observed_on": "2014-11-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/283999968/original.gif"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64822736",
+   "observed_on": "2020-11-14",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.82,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104274840/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64822736",
+   "observed_on": "2020-11-14",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.82,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104274834/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/67034901",
+   "observed_on": "2020-12-25",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108206137/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/143807462",
+   "observed_on": "2022-12-07",
+   "place": "Newtown, Wellington, New Zealand",
+   "km_from_site": 2.78,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/246698302/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/143807462",
+   "observed_on": "2022-12-07",
+   "place": "Newtown, Wellington, New Zealand",
+   "km_from_site": 2.78,
+   "near_site": true,
+   "observer": "heidimeudt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Heidi Meudt, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/246698319/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "buff-tailed-bumble-bee",
+  "common_name": "Buff-tailed Bumble Bee",
+  "scientific_name": "Bombus terrestris",
+  "inat_taxon_id": 57516,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Not native to New Zealand. The fetched page says only that the species has been commercially reared in New Zealand since the early 1990s; it does not give the date of first introduction. Evidence for this site is the iNaturalist count only: 536 research-grade records within 3 km, including suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Visits flowers; nests are usually underground, for example in abandoned rodent burrows (species in general).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 2.2,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "workers 68 to 754 mg",
+   "notes": "Queens 20 to 22 mm long, males 14 to 16 mm, workers 11 to 17 mm. The value 2.2 is the largest queen; most bees seen on flowers are the smaller workers. Wingspan not given in the source."
+  },
+  "appearance": "A large, round, furry black bee with darkish yellow bands and a pale tip to the abdomen: white in workers, buff-white in queens (the 'buff tail' of the name). Queens are much bigger than workers.",
+  "behaviour": [
+   "Social: a colony averages 300 to 400 bees in an underground nest founded by a single queen.",
+   "Workers mostly forage within a few hundred metres of the nest; one mark-recapture study found an average of about 663 m.",
+   "Daytime forager: activity peaks around 7 to 8 am, and foragers prefer air temperatures of about 25 degrees C (studies of the species in general, not at this site).",
+   "A queen that has hibernated emerges in spring, feeds and founds a nest; in temperate zones the colony lasts until autumn; in warm climates queens may skip hibernation."
+  ],
+  "seasonality": "Queens emerge in spring and colonies run until autumn in temperate climates; no months for New Zealand were given in the fetched source.",
+  "conservation_status": "IUCN Least Concern (Wikipedia infobox; the page cites a 2025 European Red List assessment).",
+  "animation_notes": "INTERPRETATION: A daytime flower visitor. Place 1 to 5 bees scattered over any patch of flowers in sun, each working alone: a heavy, slightly wobbling low flight with a steady hum, landing on a flower, clambering over it for a few seconds, then lifting off to the next flower a short hop away. Early morning is a good time to show the most activity. Large queens (about 2 cm) flying low over the ground and investigating holes in banks suit spring scenes; smaller workers (1 to 1.7 cm) suit summer. Do not show it at night.",
+  "facts": [
+   {
+    "text": "Queens are 20 to 22 mm long, males 14 to 16 mm and workers 11 to 17 mm.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Workers have a white-tipped abdomen; queens have the buff-white tail tip that gives the species its name.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Nests are usually underground, for example in abandoned rodent dens, and colonies average 300 to 400 bees.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Most workers forage within a few hundred metres of the nest; a mark-recapture study found an average foraging distance of about 663 m.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "Foraging activity peaks around 7 to 8 am and foragers prefer ambient temperatures of about 25 degrees C.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "A hibernated queen emerges in spring and founds a new nest; in temperate zones the colony persists until autumn.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "The species has been commercially reared in New Zealand since the early 1990s.",
+    "source": "https://en.wikipedia.org/wiki/Bombus_terrestris"
+   },
+   {
+    "text": "536 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/57516"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bombus_terrestris",
+   "https://www.inaturalist.org/taxa/57516"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia), which is about the species worldwide. The date and purpose of its introduction to New Zealand were not on the fetched page, so they are left out. No New Zealand seasonal months. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

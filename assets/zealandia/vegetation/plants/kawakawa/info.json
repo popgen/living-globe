@@ -1,0 +1,624 @@
+{
+ "slug": "kawakawa",
+ "species_json_slug": "kawakawa",
+ "common_name": "Kawakawa",
+ "scientific_name": "Piper excelsum",
+ "inat_taxon_id": 404899,
+ "inat_url": "https://www.inaturalist.org/taxa/404899",
+ "group": "plants",
+ "folder": "vegetation/plants/kawakawa",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "not flagged on iNaturalist; classified by the pack lead from general knowledge",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 1111,
+ "openly_licensed_observations_within_3km": 329,
+ "photos": [
+  {
+   "file": "kawakawa-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Thorndon, Wellington 6011, New Zealand",
+    "lat": -41.2706361306,
+    "lng": 174.7710630408,
+    "km_from_site": 2.62,
+    "date": "2020-01-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/37838718",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60063120/original.jpeg",
+   "width": 640,
+   "height": 609
+  },
+  {
+   "file": "kawakawa-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Ohiro Rd, Wellington, Wellington, NZ",
+    "lat": -41.2990366667,
+    "lng": 174.7653966667,
+    "km_from_site": 1.44,
+    "date": "2025-05-03",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/279338276",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501605000/original.jpg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "kawakawa-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.2954934558,
+    "lng": 174.7425052831,
+    "km_from_site": 1.07,
+    "date": "2009-03-16",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/53091827",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84426615/original.jpeg",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "file": "kawakawa-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+    "lat": -41.33942,
+    "lng": 174.7606666667,
+    "km_from_site": 5.5,
+    "date": "2023-07-16",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/173094760",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300562625/original.jpg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/399441272",
+   "observed_on": "2026-09-06",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.37,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/732855759/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212847474",
+   "observed_on": "2024-04-28",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376138734/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/57081978",
+   "observed_on": "2020-08-21",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.25,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91020809/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/255014530",
+   "observed_on": "2024-11-02",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.51,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456909929/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/255014530",
+   "observed_on": "2024-11-02",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.51,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456909957/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/245866351",
+   "observed_on": "2024-09-22",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438808012/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/53091827",
+   "observed_on": "2009-03-16",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84426635/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/53091827",
+   "observed_on": "2009-03-16",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84426652/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/77538999",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126815268/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243890983",
+   "observed_on": "2024-09-21",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434954497/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/311154168",
+   "observed_on": "2025-09-03",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.88,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561663983/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/311154168",
+   "observed_on": "2025-09-03",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.88,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561664018/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/311154168",
+   "observed_on": "2025-09-03",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.88,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561664049/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/412267691",
+   "observed_on": "2026-10-24",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.53,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/758561842/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329944167",
+   "observed_on": "2025-12-08",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.08,
+   "near_site": true,
+   "observer": "mdrogge",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598190820/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213069507",
+   "observed_on": "2024-04-26",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376528412/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233597948",
+   "observed_on": "2024-08-04",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/415161319/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/237594905",
+   "observed_on": "2024-08-06",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.38,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422868740/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/237594905",
+   "observed_on": "2024-08-06",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.38,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422868738/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/237594907",
+   "observed_on": "2024-08-06",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 0.3,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422868745/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/237594907",
+   "observed_on": "2024-08-06",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 0.3,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422868749/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243925114",
+   "observed_on": "2024-09-21",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435025432/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/246090186",
+   "observed_on": "2024-09-22",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/439254409/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159291907",
+   "observed_on": "2023-04-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.86,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275206730/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/348383921",
+   "observed_on": "2026-04-03",
+   "place": "Hathaway Ave, Wellington, Wellington, NZ",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/635362686/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/314484871",
+   "observed_on": "2025-09-13",
+   "place": "Whitehead Rd, Wellington, Wellington, NZ",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/568009069/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/318582778",
+   "observed_on": "2025-10-03",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 0.82,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/575801484/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/172469960",
+   "observed_on": "2023-07-12",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.45,
+   "near_site": true,
+   "observer": "rich_fuller",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/299412466/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114104073",
+   "observed_on": "2022-04-30",
+   "place": "46 Mana Street, Vogeltown, Wellington 6021, New Zealand",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192719629/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63683720",
+   "observed_on": "2020-10-28",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102248159/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/141863370",
+   "observed_on": "2022-10-16",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243125532/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/209353458",
+   "observed_on": "2024-04-26",
+   "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+   "km_from_site": 2.41,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370488019/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/286196153",
+   "observed_on": "2025-05-13",
+   "place": "The Glen, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.15,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514487457/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/266668481",
+   "observed_on": "2025-03-24",
+   "place": "Wesley Rd, Wellington, Wellington, NZ",
+   "km_from_site": 1.78,
+   "near_site": true,
+   "observer": "hannah_whittall",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Hannah Whittall, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/479135237/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1180667",
+   "observed_on": "2015-01-13",
+   "place": "Deliverance track, Wrights Hill, Karori, Wellington",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1490689/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1180667",
+   "observed_on": "2015-01-13",
+   "place": "Deliverance track, Wrights Hill, Karori, Wellington",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1490722/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210667828",
+   "observed_on": "2024-04-28",
+   "place": "Te Ahumairangi Hill loops, Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/372593761/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157033620",
+   "observed_on": "2023-04-28",
+   "place": "Northland, Wellington, New Zealand",
+   "km_from_site": 1.35,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271579790/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66058043",
+   "observed_on": "2020-12-04",
+   "place": "Brooklyn Road near Central Park Entrance, Wellington 6011, New Zealand",
+   "km_from_site": 1.59,
+   "near_site": true,
+   "observer": "edward234",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Edward Abraham, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106411515/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65198722",
+   "observed_on": "2020-11-19",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.83,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104900455/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "kawakawa",
+  "common_name": "Kawakawa",
+  "scientific_name": "Piper excelsum",
+  "inat_taxon_id": 404899,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "kawakawa",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   },
+   {
+    "name": "kōkopere",
+    "language": "Moriori",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   },
+   {
+    "name": "pepper tree",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. One of the most recorded plants around the site: 1111 research-grade iNaturalist records within 3 km. Listed (under its older name Macropiper excelsum) on a partial checklist of indigenous vascular plants of the Karori Wildlife Sanctuary catchment compiled in 1996 by A.P. and H.M. Druce, C. Horne and B. Mitcalfe (ferns revised 1998), so it was already in the valley before the fence was built. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: coastal and lowland forest, where it is usually an important understorey plant.",
+  "elevation_or_depth_range": "Species in general: coastal to lowland, up to about 500 m in warmer areas (NZPCN). Site-specific range not found.",
+  "size": {
+   "length_cm": null,
+   "height_cm": 500,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Small tree or fleshy shrub to at least 5 m. Leaf blades to about 10 cm across (occasionally 12 cm) on stalks to about 4 cm. Female flower spikes to 6 cm (rarely 10 cm) long and about 6 mm wide; male spikes to about 11 cm. Ripe fruiting spikes about 1 cm across."
+  },
+  "appearance": "A fleshy shrub or small tree with erect stems and dark green, glossy, heart-shaped leaves with 5 to 8 main veins radiating across the blade. The leaves often carry insect holes. Flowers are narrow green spikes; ripe fruiting spikes are orange.",
+  "behaviour": [
+   "Evergreen understorey shrub; the stems are erect and occasionally layer (root where they touch the ground), so it forms loose clumps (NZPCN).",
+   "Leaves are commonly holed by insects (NZPCN).",
+   "Flower spikes are green and narrow; male and female spikes differ in length (male to about 11 cm, female to 6 cm) (NZPCN).",
+   "Ripe fruiting spikes are orange; DOC lists kawakawa as a bird-food plant with orange fruit in January and February."
+  ],
+  "seasonality": "Flowers August to November; fruit can be found throughout the year (NZPCN). DOC's bird-food calendar shows the fruit in January and February.",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Place it as a waist-to-head-high shrub (most plants well under the 5 m maximum) in shade beside tracks and under the māhoe and kohekohe canopy, in loose clumps of a few stems. The big heart-shaped leaves sit on short stalks and should nod and flap individually in a breeze while the stems barely move. Give most leaves ragged holes. Flower and fruit spikes are stiff little rods among the leaves; show them green in spring and a few orange ones in mid to late summer, when small fruit-eating birds can be shown picking at them.",
+  "facts": [
+   {
+    "text": "Endemic to New Zealand and found on both main islands, from Te Paki south to about Okarito, North Canterbury and Banks Peninsula.",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   },
+   {
+    "text": "A small tree to at least 5 m with erect stems; heart-shaped glossy dark green leaves to about 10 cm (occasionally 12 cm) across.",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   },
+   {
+    "text": "Leaves often carry insect holes.",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   },
+   {
+    "text": "Flowers are green spikes (female to 6 cm, rarely 10 cm; male to about 11 cm), August to November; fruit is orange and can be present all year.",
+    "source": "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/"
+   },
+   {
+    "text": "DOC's guide to planting for birds lists kawakawa for its orange fruit, with fruit shown in January and February.",
+    "source": "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/"
+   },
+   {
+    "text": "Listed as Macropiper excelsum on the 1996 checklist of indigenous plants of the Karori Wildlife Sanctuary catchment.",
+    "source": "https://www.nzpcn.org.nz/site/assets/files/0/12/316/plant_list_for_karori_wildlife_sanctuary_catchment.pdf"
+   },
+   {
+    "text": "1111 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/404899"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/piper-excelsum-subsp-excelsum/",
+   "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/",
+   "https://www.nzpcn.org.nz/site/assets/files/0/12/316/plant_list_for_karori_wildlife_sanctuary_catchment.pdf",
+   "https://www.inaturalist.org/taxa/404899"
+  ],
+  "confidence_notes": "Sizes and months are from the NZPCN page for subsp. excelsum (the mainland subspecies). The insect responsible for the leaf holes and the particular birds that eat the fruit were not confirmed in a fetched source. No Zealandia page naming kawakawa locations was found, so where_seen is empty."
+ },
+ "research_file": "references/research/plants.json"
+}

@@ -1,0 +1,622 @@
+{
+ "slug": "raukawa-gecko",
+ "species_json_slug": "raukawa-gecko",
+ "common_name": "Raukawa Gecko",
+ "scientific_name": "Woodworthia maculata",
+ "inat_taxon_id": 738036,
+ "inat_url": "https://www.inaturalist.org/taxa/738036",
+ "group": "reptiles-amphibians",
+ "folder": "wildlife/reptiles-amphibians/raukawa-gecko",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 11,
+ "openly_licensed_observations_within_3km": 1,
+ "photos": [
+  {
+   "file": "raukawa-gecko-1.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2023-05-01",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/158312329",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273606071/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "raukawa-gecko-2.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2023-11-30",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/203379046",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359323171/original.jpg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "raukawa-gecko-3.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "Wellington, NZ",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2019-05-03",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/24579550",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38010321/original.png",
+   "width": 628,
+   "height": 640
+  },
+  {
+   "file": "raukawa-gecko-4.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "New Zealand",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2024-03-15",
+    "coordinates_obscured": true
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/202953936",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358512557/original.jpeg",
+   "width": 640,
+   "height": 428
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/203379046",
+   "observed_on": "2023-11-30",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358652661/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203379046",
+   "observed_on": "2023-11-30",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "invertebratist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358652813/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/24579550",
+   "observed_on": "2019-05-03",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/38010323/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202953936",
+   "observed_on": "2024-03-15",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358512571/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202953936",
+   "observed_on": "2024-03-15",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358512609/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203213406",
+   "observed_on": "2024-03-16",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359003692/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203213406",
+   "observed_on": "2024-03-16",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359003696/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/203213406",
+   "observed_on": "2024-03-16",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359003753/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/28977315",
+   "observed_on": "2019-02-08",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/45200109/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/28977315",
+   "observed_on": "2019-02-08",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/45200156/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/214363483",
+   "observed_on": "2022-06-18",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/378896282/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70405931",
+   "observed_on": "2021-02-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114409565/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70405931",
+   "observed_on": "2021-02-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114409568/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/214361555",
+   "observed_on": "2018-11-30",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/378892916/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/252132345",
+   "observed_on": "2024-11-17",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451285763/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268599554",
+   "observed_on": "2025-04-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "henryahh",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482825539/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268599554",
+   "observed_on": "2025-04-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "henryahh",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482825575/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/268599554",
+   "observed_on": "2025-04-04",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "henryahh",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/482825604/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15614376",
+   "observed_on": "2018-08-18",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23339741/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15614376",
+   "observed_on": "2018-08-18",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23339771/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/24661303",
+   "observed_on": "2019-05-01",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/38134681/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/24661303",
+   "observed_on": "2019-05-01",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/38134685/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/24661303",
+   "observed_on": "2019-05-01",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/38134690/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37582470",
+   "observed_on": "2020-01-05",
+   "place": "Marlborough, NZ-MA-MB, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59605079/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37582470",
+   "observed_on": "2020-01-05",
+   "place": "Marlborough, NZ-MA-MB, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59605080/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37582470",
+   "observed_on": "2020-01-05",
+   "place": "Marlborough, NZ-MA-MB, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59605083/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254188655",
+   "observed_on": "2024-12-05",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455244651/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/254188655",
+   "observed_on": "2024-12-05",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/455244658/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/403444305",
+   "observed_on": "2026-09-26",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/740754452/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/144650898",
+   "observed_on": "2022-12-19",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "taylor_dc",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Taylor Davies-Colley, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248313507/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1207658",
+   "observed_on": "2015-02-02",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1525532/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1207658",
+   "observed_on": "2015-02-02",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1525533/original.JPG"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1207658",
+   "observed_on": "2015-02-02",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "lisa_bennett",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lisa Bennett, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1525534/original.JPG"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/141018606",
+   "observed_on": "2022-11-04",
+   "place": "Wellington, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/241482808/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60304819",
+   "observed_on": "2020-09-19",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96415823/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60304819",
+   "observed_on": "2020-09-19",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96415834/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/60304819",
+   "observed_on": "2020-09-19",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/96415844/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/182853629",
+   "observed_on": "2023-09-08",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/318781273/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/51147313",
+   "observed_on": "2020-06-27",
+   "place": "New Zealand",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/81246743/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/144646951",
+   "observed_on": "2022-12-19",
+   "place": "Marlborough, NZ-MA-MB, NZ",
+   "km_from_site": null,
+   "near_site": null,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248305107/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "raukawa-gecko",
+  "common_name": "Raukawa Gecko",
+  "scientific_name": "Woodworthia maculata",
+  "inat_taxon_id": 738036,
+  "group": "reptile",
+  "local_names": [
+   {
+    "name": "moko pāpā",
+    "language": "te reo Māori",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"
+   },
+   {
+    "name": "raukawa gecko",
+    "language": "te reo Māori / English",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"
+   },
+   {
+    "name": "common gecko; matua gecko",
+    "language": "English (alternative names)",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"
+   }
+  ],
+  "status_at_site": "Native and naturally present: Zealandia says surveys have confirmed it in the sanctuary. It is cryptic, numbers inside the fence are unknown, and lizards can move in and out through the fence on their own. 11 research-grade iNaturalist records near the site. No reintroduction is mentioned in the sources fetched.",
+  "where_seen": [],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "ground-and-leaf-litter",
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Species in general: mainly on the ground and among rocks, from rocky or sandy coasts to inland beech and broadleaf forest; found under objects on the ground and in rock crevices, though many populations also forage on shrub and tree trunks and foliage.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 18,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "up to 14 g",
+   "notes": "Sourced figure is snout-vent length (SVL) up to 89 mm with the tail equal to or longer than the body, so about 18 cm in total for a large adult with an intact tail; the total is derived, not quoted."
+  },
+  "appearance": "A grey to brown gecko coloured like rock, with black speckling or lichen-like markings in black, white, yellow-orange and olive green. The belly is usually plain and pale. The inside of the mouth is pink with a pink-grey tongue (the ngahere gecko's is orange).",
+  "behaviour": [
+   "Nocturnal; by day it basks cryptically at the edge of its retreat, often partly under cover (species in general). (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)",
+   "Mainly a ground and rock dweller, though many populations also forage on shrub and tree trunks and foliage. (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)",
+   "Zealandia describes it as normally found on the ground. (https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures)",
+   "Highly gregarious, forming large groups where there are suitable retreats; males are territorial, especially when breeding. (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)",
+   "Eats mainly insects, plus nectar, small fruits and scale-insect honeydew; often associated with flowering flax and pōhutukawa. (https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata)"
+  ],
+  "seasonality": "Species in general: one or two live young born each year in late summer. Months of activity at the site were not found.",
+  "conservation_status": "New Zealand Threat Classification: Not Threatened (NZ Herpetological Society page). IUCN category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A daytime visitor would rarely see this gecko. By day, show at most a head and forelegs at the mouth of a rock crevice or under the edge of a log or loose bark, catching sun while the body stays hidden; motionless apart from an eye-lick. At night, show several (three to six) emerging from the same crevice or rock pile and walking slowly over rock faces, banks and low trunks, with some climbing flax flower stalks to lap nectar. Movement is a steady creeping walk with pauses, then a quick dash into the crevice if lit or approached.",
+  "facts": [
+   {
+    "text": "Zealandia surveys have confirmed raukawa gecko in the sanctuary; it is grey-brown with irregular markings and a pink mouth and tongue, and is normally found on the ground.",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"
+   },
+   {
+    "text": "Snout-vent length reaches 89 mm, the tail is equal to or longer than the body, and weight reaches 14 g (species in general).",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"
+   },
+   {
+    "text": "It is highly gregarious and forms large aggregations where good retreats exist.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"
+   },
+   {
+    "text": "Captive records suggest a lifespan of at least 37 years.",
+    "source": "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata"
+   },
+   {
+    "text": "Barking gecko had not yet been found in the sanctuary, and Pacific and gold-stripe geckos, though local to Wellington, had not been seen inside it, when Zealandia's article was written.",
+    "source": "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures"
+   },
+   {
+    "text": "11 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/738036"
+   }
+  ],
+  "sources": [
+   "https://www.reptiles.org.nz/herpetofauna/native/woodworthia-maculata",
+   "https://www.visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/469/Geckos-Cryptic-Creatures",
+   "https://www.inaturalist.org/taxa/738036"
+  ],
+  "confidence_notes": "Formerly Hoplodactylus maculatus ('common gecko'), a name that covered several species now split. Zealandia's current gecko page could not be fetched; site facts come from an older Zealandia news article with no locations or counts. Total length is derived from SVL."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

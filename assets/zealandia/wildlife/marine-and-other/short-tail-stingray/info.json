@@ -1,0 +1,618 @@
+{
+ "slug": "short-tail-stingray",
+ "species_json_slug": "short-tail-stingray",
+ "common_name": "Short-tail Stingray",
+ "scientific_name": "Bathytoshia brevicaudata",
+ "inat_taxon_id": 623821,
+ "inat_url": "https://www.inaturalist.org/taxa/623821",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/short-tail-stingray",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 124,
+ "openly_licensed_observations_within_3km": 58,
+ "photos": [
+  {
+   "file": "short-tail-stingray-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+    "lat": -41.2905533333,
+    "lng": 174.78505,
+    "km_from_site": 2.68,
+    "date": "2025-02-15",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/261945402",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470687790/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "short-tail-stingray-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+    "lat": -41.2839199957,
+    "lng": 174.7789269799,
+    "km_from_site": 2.27,
+    "date": "2023-02-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) chrystal1914, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/147913857",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254612482/original.jpg",
+   "width": 296,
+   "height": 640
+  },
+  {
+   "file": "short-tail-stingray-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Queens Wharf, Wellington 6011, New Zealand",
+    "lat": -41.2832026135,
+    "lng": 174.7793081403,
+    "km_from_site": 2.33,
+    "date": "2022-11-13",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/141833825",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243067489/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "short-tail-stingray-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, Wellington, New Zealand",
+    "lat": -41.282506,
+    "lng": 174.779276,
+    "km_from_site": 2.35,
+    "date": "2023-11-18",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/191411265",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335778800/original.jpeg",
+   "width": 640,
+   "height": 480
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/191411265",
+   "observed_on": "2023-11-18",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.35,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335778823/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111589108",
+   "observed_on": "2021-12-16",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.31,
+   "near_site": true,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188393276/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/111589108",
+   "observed_on": "2021-12-16",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.31,
+   "near_site": true,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188393298/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/197258311",
+   "observed_on": "2024-01-22",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347377297/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/197258311",
+   "observed_on": "2024-01-22",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347377307/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110218958",
+   "observed_on": "2022-04-03",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185894355/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110218958",
+   "observed_on": "2022-04-03",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185894376/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110218958",
+   "observed_on": "2022-04-03",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185894392/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265785981",
+   "observed_on": "2025-03-18",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.33,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477466977/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265785981",
+   "observed_on": "2025-03-18",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.33,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477467012/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/149988935",
+   "observed_on": "2023-03-01",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "darmozrac",
+   "license": "CC BY 4.0",
+   "attribution": "(c) darmozrac, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258545930/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198766424",
+   "observed_on": "2024-02-09",
+   "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+   "km_from_site": 2.26,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/350399325/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/198766424",
+   "observed_on": "2024-02-09",
+   "place": "Wellington Waterfront Walk, Wellington, Wellington, NZ",
+   "km_from_site": 2.26,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/350399340/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/148167364",
+   "observed_on": "2023-02-06",
+   "place": "Wellington City Council, Wellington, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255099871/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193097234",
+   "observed_on": "2023-12-05",
+   "place": "Taranaki Street Wharf Wellington Wellington Waterfront, Wellington 6011, New Zealand",
+   "km_from_site": 2.24,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339143821/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265650980",
+   "observed_on": "2025-03-17",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477199695/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265650980",
+   "observed_on": "2025-03-17",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477199718/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265650980",
+   "observed_on": "2025-03-17",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.27,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477199742/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/19526774",
+   "observed_on": "2019-01-09",
+   "place": "Days Bay Ferry Access, Wellington, Wellington, NZ",
+   "km_from_site": 2.28,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30050747/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/197423458",
+   "observed_on": "2024-01-24",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/347712726/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193414338",
+   "observed_on": "2023-12-09",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.28,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339763874/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193414338",
+   "observed_on": "2023-12-09",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.28,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339763895/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193414338",
+   "observed_on": "2023-12-09",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.28,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339763912/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/208170203",
+   "observed_on": "2024-04-20",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368288765/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/299158977",
+   "observed_on": "2017-12-29",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.24,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538950053/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/280973581",
+   "observed_on": "2020-01-26",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/504696774/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/280973581",
+   "observed_on": "2020-01-26",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/504696784/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/191331291",
+   "observed_on": "2023-11-18",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335626251/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/191331291",
+   "observed_on": "2023-11-18",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335626268/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192176705",
+   "observed_on": "2023-11-26",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.18,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/337308995/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194793022",
+   "observed_on": "2023-12-25",
+   "place": "Wellington City Council, Wellington, New Zealand",
+   "km_from_site": 2.16,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342504352/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194795274",
+   "observed_on": "2023-12-25",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342508854/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194795274",
+   "observed_on": "2023-12-25",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342508861/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65731171",
+   "observed_on": "2020-11-28",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105844527/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65731171",
+   "observed_on": "2020-11-28",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "eyrezer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) eyrezer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105844539/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159585945",
+   "observed_on": "2023-05-03",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "katie931",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275733450/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159585945",
+   "observed_on": "2023-05-03",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "katie931",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275733486/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/159585945",
+   "observed_on": "2023-05-03",
+   "place": "Frank Kitts Park Boat Shed 8, The Lagoon, Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.19,
+   "near_site": true,
+   "observer": "katie931",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275733532/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192590210",
+   "observed_on": "2023-11-30",
+   "place": "Wellington Central, Wellington 6011, New Zealand",
+   "km_from_site": 2.2,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/338122639/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110218738",
+   "observed_on": "2022-04-03",
+   "place": "Queens Wharf, Wellington 6011, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185893990/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "short-tail-stingray",
+  "common_name": "Short-tail Stingray",
+  "scientific_name": "Bathytoshia brevicaudata",
+  "inat_taxon_id": 623821,
+  "group": "fish",
+  "local_names": [],
+  "status_at_site": "Not in the sanctuary, and not an invertebrate: this is a large sea fish. The 124 research-grade iNaturalist records within 3 km must come from the stretch of coast that falls inside the search radius. Native; in New Zealand it occurs off the North Island and Chatham Islands and is rare off the South Island.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "open-water",
+   "water-edge"
+  ],
+  "habitat": "Marine: brackish estuaries, sheltered bays and inlets, sandy flats, rocky reefs and the outer continental shelf; around Australia and New Zealand from the intertidal zone to no deeper than 156 m (species in general).",
+  "elevation_or_depth_range": "Intertidal to 156 m depth around Australia and New Zealand (180 to 480 m off southern Africa)",
+  "size": {
+   "length_cm": 430,
+   "height_cm": null,
+   "wingspan_cm": 210,
+   "weight": "350 kg",
+   "notes": "The 'wingspan' value is disc width: at least 2.1 m, with sightings off New Zealand of animals almost 3 m across. Total length at least 4.3 m. These are maximum sizes; most animals seen are smaller. The tail sting can exceed 30 cm."
+  },
+  "appearance": "A very large, thick, smooth ray with a rounded diamond-shaped disc. Greyish brown above, darker towards the tail tip and above the eyes, with white pores beside the head (it can look dark grey or black with rows of white spots along each wing); whitish below, darkening at the fin edges. The tail is thick at the base, usually shorter than the disc, with one or sometimes two serrated spines about halfway along.",
+  "behaviour": [
+   "Mostly a bottom-dweller, but regularly swims up into mid-water.",
+   "Usually slow-moving; can burst away by beating its wings hard enough to make an audible bang in the water.",
+   "Forages by day and by night, mainly on bottom fish and on shellfish and crustaceans; it senses buried clams and worms and sucks them out of the sand.",
+   "Some populations ride the rising tide into very shallow water.",
+   "Most abundant in the shallows in summer; tracking of two New Zealand rays suggests a move to deeper water in winter without long migration.",
+   "Individuals keep to a home range less than 25 km in radius.",
+   "Gathers in numbers at the Poor Knights Islands (northern New Zealand) from January to April."
+  ],
+  "seasonality": "Most abundant in shallow water in summer, moving deeper in winter (Australia and New Zealand in general).",
+  "conservation_status": "IUCN Least Concern (2021 assessment). New Zealand Department of Conservation (2018): Not Threatened, Secure Overseas.",
+  "animation_notes": "INTERPRETATION: Use only in a harbour or coastal scene, never inside the sanctuary. Seen from a wharf or seawall in summer: a single dark, rounded shape 1 to 2 m across gliding slowly just above a sandy or muddy bottom in a few metres of water, the edges of its disc rippling in a smooth wave, tail trailing straight behind. It may settle on the bottom and stay still, or nose along a wall base feeding. Occasionally two or three in view. On a rising tide it can come into water barely deep enough to cover it. No fast movement unless startled. Scale it against people: adult disc is wider than an adult is tall at the largest.",
+  "facts": [
+   {
+    "text": "It reaches at least 2.1 m in disc width, 4.3 m in length and 350 kg, with sightings off New Zealand of rays almost 3 m across.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "It is greyish brown above, darkening towards the tail tip and above the eyes, with white pores beside the head, and whitish below.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "The tail is usually shorter than the disc and carries one or two serrated stinging spines; the sting can exceed 30 cm.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "Around Australia and New Zealand it lives from the intertidal zone to 156 m, in estuaries, sheltered bays, sandy flats and rocky reefs.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "It is usually slow-moving and bottom-dwelling, forages by day and night, and feeds mainly on bottom-living fish, molluscs and crustaceans.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "It is most abundant in the shallows in summer; some populations move into very shallow water with the rising tide.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "In New Zealand it occurs off the North Island and Chatham Islands and only rarely off the South Island and Kermadec Islands.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "IUCN lists it as Least Concern (2021), and New Zealand's Department of Conservation classed it as Not Threatened, Secure Overseas, in 2018.",
+    "source": "https://en.wikipedia.org/wiki/Short-tail_stingray"
+   },
+   {
+    "text": "124 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/623821"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Short-tail_stingray",
+   "https://www.inaturalist.org/taxa/623821"
+  ],
+  "confidence_notes": "This row is a fish (a ray), not an invertebrate; it reached this list through the 'marine-and-other' grouping. Single descriptive source (Wikipedia), with no Wellington detail. That the records come from the coast and not the sanctuary is an inference from the animal being marine and from the task brief. No Māori name found in a fetched page."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

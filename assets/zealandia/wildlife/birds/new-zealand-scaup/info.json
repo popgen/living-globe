@@ -1,0 +1,617 @@
+{
+ "slug": "new-zealand-scaup",
+ "species_json_slug": "new-zealand-scaup",
+ "common_name": "New Zealand Scaup",
+ "scientific_name": "Aythya novaeseelandiae",
+ "inat_taxon_id": 7058,
+ "inat_url": "https://www.inaturalist.org/taxa/7058",
+ "group": "birds",
+ "folder": "wildlife/birds/new-zealand-scaup",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 364,
+ "openly_licensed_observations_within_3km": 96,
+ "photos": [
+  {
+   "file": "new-zealand-scaup-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2916336142,
+    "lng": 174.7518581582,
+    "km_from_site": 0.2,
+    "date": "2026-01-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/336029078",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610555707/original.jpg",
+   "width": 640,
+   "height": 365
+  },
+  {
+   "file": "new-zealand-scaup-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2911053133,
+    "lng": 174.7533768467,
+    "km_from_site": 0.13,
+    "date": "2025-12-22",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/331781378",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601959878/original.jpg",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "file": "new-zealand-scaup-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2973917389,
+    "lng": 174.7473065378,
+    "km_from_site": 0.95,
+    "date": "2021-02-05",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/69132762",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112109939/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "new-zealand-scaup-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2916656796,
+    "lng": 174.7522044182,
+    "km_from_site": 0.2,
+    "date": "2024-05-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/218056061",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385831181/original.jpeg",
+   "width": 640,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/69132762",
+   "observed_on": "2021-02-05",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.95,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112109943/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323105630",
+   "observed_on": "2025-10-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.13,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584612028/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/413214721",
+   "observed_on": "2026-11-06",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/760478503/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329941418",
+   "observed_on": "2025-12-08",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "jacmoy123",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598184273/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329941418",
+   "observed_on": "2025-12-08",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "jacmoy123",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598184282/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/252814130",
+   "observed_on": "2024-11-24",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/452606962/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331781348",
+   "observed_on": "2025-12-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "celllo",
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601959563/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202914522",
+   "observed_on": "2024-03-18",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358436634/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/202914522",
+   "observed_on": "2024-03-18",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358436664/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/417480259",
+   "observed_on": "2026-11-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.1,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/769004650/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554667",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.49,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418840139/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/235554667",
+   "observed_on": "2024-08-11",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.49,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418840155/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329946791",
+   "observed_on": "2025-12-08",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.45,
+   "near_site": true,
+   "observer": "mdrogge",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598195348/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/329946791",
+   "observed_on": "2025-12-08",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.45,
+   "near_site": true,
+   "observer": "mdrogge",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598195378/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/5751869",
+   "observed_on": "2015-11-15",
+   "place": "Karori Wildlife Sanctuary, Karori, Wellington, NZ",
+   "km_from_site": 0.14,
+   "near_site": true,
+   "observer": "jacog",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7139161/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76046506",
+   "observed_on": "2021-05-01",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.18,
+   "near_site": true,
+   "observer": "rempson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) rempson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124427298/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262675996",
+   "observed_on": "2024-11-09",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471740904/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/45300785",
+   "observed_on": "2012-10-29",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.1,
+   "near_site": true,
+   "observer": "chrisyesson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Chris Yesson, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71828151/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/31902999",
+   "observed_on": "2019-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/49980909/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216977552",
+   "observed_on": "2024-05-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/383792948/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/216977552",
+   "observed_on": "2024-05-20",
+   "place": "Upper Reservoir, Karori,, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/383793146/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/17018232",
+   "observed_on": "2018-08-30",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/25738315/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/192176548",
+   "observed_on": "2023-11-26",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.49,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/337308597/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335791777",
+   "observed_on": "2026-01-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.56,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610084675/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335791777",
+   "observed_on": "2026-01-19",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.56,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/610084681/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/331781374",
+   "observed_on": "2025-12-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.4,
+   "near_site": true,
+   "observer": "celllo",
+   "license": "CC BY 4.0",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601959843/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145376664",
+   "observed_on": "2022-12-30",
+   "place": "Northland, Wellington, New Zealand",
+   "km_from_site": 1.68,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249708577/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145376664",
+   "observed_on": "2022-12-30",
+   "place": "Northland, Wellington, New Zealand",
+   "km_from_site": 1.68,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249708722/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/162852812",
+   "observed_on": "2023-05-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281617153/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/162852812",
+   "observed_on": "2023-05-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281617129/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/294535676",
+   "observed_on": "2019-03-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.17,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/530151572/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33409601",
+   "observed_on": "2019-06-14",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52471292/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/262745218",
+   "observed_on": "2025-01-15",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/471879281/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/267949957",
+   "observed_on": "2024-12-13",
+   "place": "Karori, Wellington, Nouvelle-Zélande",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "flaviensaboureau",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Flavien Saboureau, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/481584367/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303673221",
+   "observed_on": "2017-09-23",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547363529/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/227032836",
+   "observed_on": "2024-07-03",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "oscar_dove",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Oscar Dove, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/402716279/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/227032836",
+   "observed_on": "2024-07-03",
+   "place": "Highbury - Terminus, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "oscar_dove",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Oscar Dove, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/402716304/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/191199846",
+   "observed_on": "2023-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.5,
+   "near_site": true,
+   "observer": "abnatural",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Alan Bell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335363949/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/191199846",
+   "observed_on": "2023-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.5,
+   "near_site": true,
+   "observer": "abnatural",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Alan Bell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335364290/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/191199846",
+   "observed_on": "2023-10-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.5,
+   "near_site": true,
+   "observer": "abnatural",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Alan Bell, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335364297/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "new-zealand-scaup",
+  "common_name": "New Zealand Scaup",
+  "scientific_name": "Aythya novaeseelandiae",
+  "inat_taxon_id": 7058,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pāpango",
+    "language": "Māori",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-scaup"
+   }
+  ],
+  "status_at_site": "Reintroduced, established resident on the lakes: Wikipedia's Zealandia article records one pair released on 3 May 2002. 364 research-grade iNaturalist records within 3 km. Endemic to New Zealand.",
+  "where_seen": [
+   "The lake and the wetlands area (named for scaup by a birding-site guide to Zealandia)"
+  ],
+  "habitat_zones": [
+   "open-water",
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Species in general: dune lakes, inland and hydro lakes, shallow lowland lakes and slow rivers.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 40,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "male 695 g, female 610 g",
+   "notes": "NZ Birds Online (species in general). No wingspan given."
+  },
+  "appearance": "A small, very dark diving duck. The male is black-brown with a blue-green gloss on the head and wings, a yellow eye and a blue-grey bill. The female is duller chocolate brown with a brown eye and a ring of white feathers at the base of the grey bill. Juveniles look like females; young males' eyes turn yellow at about 12 weeks.",
+  "behaviour": [
+   "A diving duck that spends much of its time under water and can travel a long way submerged. [https://www.nzbirdsonline.org.nz/species/new-zealand-scaup]",
+   "Gathers in dense rafts on open water, especially in autumn and winter. [https://www.nzbirdsonline.org.nz/species/new-zealand-scaup]",
+   "Flies with fast wingbeats, often just above the water. [https://www.nzbirdsonline.org.nz/species/new-zealand-scaup]",
+   "Males give a high-pitched whistle; females a low, quiet 'wack wack'. [https://www.nzbirdsonline.org.nz/species/new-zealand-scaup]"
+  ],
+  "seasonality": "Resident all year. Breeds mainly October-March (species in general).",
+  "conservation_status": "New Zealand Threat Classification: Not Threatened (NZ Birds Online).",
+  "animation_notes": "INTERPRETATION: Small black 'bath-toy' ducks out on the open lake. Place a loose group of 4-10 floating high on open water, away from the banks. A loop: a bird bobs on the surface, makes a small forward jump and dives cleanly, leaving rings; it resurfaces many seconds later some distance away like a cork, shakes, and dives again; others preen or doze with the bill tucked back. Give males the yellow eye and females the white patch at the bill base. Flights are rare: a fast, whirring, low dash across the water.",
+  "facts": [
+   {
+    "text": "Length 40 cm; males about 695 g, females about 610 g (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-scaup"
+   },
+   {
+    "text": "Males are dark black-brown with an iridescent blue-green head and wings, yellow iris and blue-grey bill; females are duller chocolate brown with a brown iris and white feathers at the bill base.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-scaup"
+   },
+   {
+    "text": "Spends a lot of time under water and can travel considerable distances there.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-scaup"
+   },
+   {
+    "text": "Forms dense rafts, especially in autumn and winter; flight is fast-winged and often just above the water.",
+    "source": "https://www.nzbirdsonline.org.nz/species/new-zealand-scaup"
+   },
+   {
+    "text": "One pair of scaup was released at Zealandia on 3 May 2002.",
+    "source": "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)"
+   },
+   {
+    "text": "A birding-site guide to Zealandia (birdingplaces.eu, user-contributed) names the wetlands and lake as the place for New Zealand scaup.",
+    "source": "https://www.birdingplaces.eu/birdingplaces/new-zealand/zealandia"
+   },
+   {
+    "text": "iNaturalist records near the site: 364 research-grade observations within 3 km of the sanctuary centre.",
+    "source": "https://www.inaturalist.org/taxa/7058"
+   }
+  ],
+  "sources": [
+   "https://www.nzbirdsonline.org.nz/species/new-zealand-scaup",
+   "https://en.wikipedia.org/wiki/Zealandia_(wildlife_sanctuary)",
+   "https://www.birdingplaces.eu/birdingplaces/new-zealand/zealandia",
+   "https://www.inaturalist.org/taxa/7058"
+  ],
+  "confidence_notes": "No Zealandia page for scaup was found; the founding pair's origin is not sourced. where_seen rests on a user-contributed birding guide (birdingplaces.eu). Dive depth and duration are not given in the source. No wingspan found."
+ },
+ "research_file": "references/research/birds.json"
+}

@@ -1,0 +1,617 @@
+{
+ "slug": "knobbled-orbweaver",
+ "species_json_slug": "knobbled-orbweaver",
+ "common_name": "Knobbled Orbweaver",
+ "scientific_name": "Socca pustulosa",
+ "inat_taxon_id": 1430099,
+ "inat_url": "https://www.inaturalist.org/taxa/1430099",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/knobbled-orbweaver",
+ "origin": {
+  "status": "native",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 556,
+ "openly_licensed_observations_within_3km": 231,
+ "photos": [
+  {
+   "file": "knobbled-orbweaver-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "71B Washington Ave, Brooklyn, Wellington 6021, New Zealand",
+    "lat": -41.3061103821,
+    "lng": 174.7672271729,
+    "km_from_site": 2.14,
+    "date": "2017-10-21",
+    "coordinates_obscured": false
+   },
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/8481478",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11310496/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "knobbled-orbweaver-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.295676,
+    "lng": 174.751942,
+    "km_from_site": 0.63,
+    "date": "2025-07-20",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/299462173",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539507406/original.jpg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "knobbled-orbweaver-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2929045649,
+    "lng": 174.7514731367,
+    "km_from_site": 0.35,
+    "date": "2024-11-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/250102186",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447216986/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "knobbled-orbweaver-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Highbury, Wellington 6012, New Zealand",
+    "lat": -41.2978421177,
+    "lng": 174.7501039429,
+    "km_from_site": 0.9,
+    "date": "2024-10-10",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/246861875",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440779409/original.jpeg",
+   "width": 434,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/250102186",
+   "observed_on": "2024-11-02",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.35,
+   "near_site": true,
+   "observer": "juliette_f",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Juliette Fuehrhop, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/447216997/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157524032",
+   "observed_on": "2023-04-29",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.91,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272351671/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243875347",
+   "observed_on": "2024-09-20",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434925481/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/417534759",
+   "observed_on": "2026-11-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/769131200/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/415804472",
+   "observed_on": "2016-06-04",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/765697790/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/415804472",
+   "observed_on": "2016-06-04",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/765697791/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/40340898",
+   "observed_on": "2020-03-21",
+   "place": "Zealandia, Karori, Wellington, NZ",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/64074537/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/40340898",
+   "observed_on": "2020-03-21",
+   "place": "Zealandia, Karori, Wellington, NZ",
+   "km_from_site": 2.97,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/64074575/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243890832",
+   "observed_on": "2024-09-21",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.66,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434953355/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276721218",
+   "observed_on": "2025-04-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.6,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/496904337/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276721218",
+   "observed_on": "2025-04-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.6,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/496904380/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276918929",
+   "observed_on": "2025-04-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.63,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497254398/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33394814",
+   "observed_on": "2019-09-26",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 2.14,
+   "near_site": true,
+   "observer": "siobhanleachman",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52446444/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086701",
+   "observed_on": "2014-05-09",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1365049/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/1086728",
+   "observed_on": "2013-09-09",
+   "place": "Croydon Park, Karori, Wellington",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1365085/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6900571",
+   "observed_on": "2017-07-02",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8806069/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6900571",
+   "observed_on": "2017-07-02",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8806070/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/51178165",
+   "observed_on": "2020-06-28",
+   "place": "150 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.5,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/81296421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76096755",
+   "observed_on": "2021-05-01",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.94,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124502263/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347380733",
+   "observed_on": "2026-04-04",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.28,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633372726/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352642506",
+   "observed_on": "2026-04-24",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.61,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643569385/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332516714",
+   "observed_on": "2025-12-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.37,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/603469288/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76096761",
+   "observed_on": "2021-05-01",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.93,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124502905/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76096761",
+   "observed_on": "2021-05-01",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.93,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124502952/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157534179",
+   "observed_on": "2023-04-29",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.6,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272368849/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15946627",
+   "observed_on": "2018-03-20",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.88,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23850657/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/42926465",
+   "observed_on": "2020-04-23",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68162273/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37701347",
+   "observed_on": "2020-01-18",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59821216/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38097857",
+   "observed_on": "2020-01-28",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60500970/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/59400947",
+   "observed_on": "2020-09-13",
+   "place": "Wellington, New Zealand",
+   "km_from_site": 2.7,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/94909325/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/210034266",
+   "observed_on": "2024-04-27",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.28,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371578187/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/205443015",
+   "observed_on": "2024-04-05",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.69,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/363261475/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/205443015",
+   "observed_on": "2024-04-05",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.69,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/363261578/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/205443015",
+   "observed_on": "2024-04-05",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 1.69,
+   "near_site": true,
+   "observer": "robert42956",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/363296177/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/332012597",
+   "observed_on": "2025-12-25",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 2.05,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602437849/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/315221361",
+   "observed_on": "2025-09-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.0,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/569427606/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/315221361",
+   "observed_on": "2025-09-20",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.0,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/569427649/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/190478845",
+   "observed_on": "2023-11-08",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.61,
+   "near_site": true,
+   "observer": "britt_fb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333925039/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/260456866",
+   "observed_on": "2025-02-02",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/467744490/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/243042835",
+   "observed_on": "2024-09-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.07,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433339718/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "knobbled-orbweaver",
+  "common_name": "Knobbled Orbweaver",
+  "scientific_name": "Socca pustulosa",
+  "inat_taxon_id": 1430099,
+  "group": "arachnid",
+  "local_names": [],
+  "status_at_site": "Not endemic: native to Australia and thought to have reached New Zealand by itself by ballooning on silk, so it is self-arrived rather than brought by people (the fetched page does not call it introduced). Evidence for this site is the iNaturalist count only: 556 research-grade records within 3 km, a radius that includes suburban gardens.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Builds an orb web among vegetation. In New Zealand it is found on the North and South Islands, the Chatham Islands, Campbell Island and the Bounty Islands (species in general); the fetched source gives no finer habitat detail.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 1.1,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body length: mature females about 11 mm, males about 6 mm. Web diameter not given in the source."
+  },
+  "appearance": "A plump orb-web spider with a roughly triangular abdomen that has two humps towards the front and five pointed knobs on the upper rear end. The abdomen usually carries a leaf-shaped pattern. Colour is very variable: reddish-brown to yellow or green, with some grey, white or black individuals. Females are nearly twice the size of males.",
+  "behaviour": [
+   "Spins a wheel-shaped orb web: a non-sticky frame first, then the sticky spiral.",
+   "Usually builds at night, but sometimes in the middle of the day in dull or overcast weather.",
+   "Rests head-down at the web and drops towards prey when it feels vibration.",
+   "Catches flies, moths, beetles, wasps and mosquitoes.",
+   "Females lay egg sacs in late summer or early autumn, each holding several hundred pink eggs wrapped in olive-green silk; eggs hatch after about seventeen days.",
+   "Mating peaks on warm, humid summer evenings and can carry on into winter if the weather stays mild."
+  ],
+  "seasonality": "Adults appear in summer; egg sacs are laid in late summer or early autumn; mating can continue into a mild winter.",
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched source.",
+  "animation_notes": "INTERPRETATION: Place a single spider per web, with webs strung vertically between shrubs, flax, fence wires and handrails beside tracks at knee to head height. At dusk and at night show the spider sitting head-down in the middle of a complete web; by day show an empty or tattered web with the spider tucked motionless at the edge, legs drawn in, looking like a knobbly bud (the source says webs are usually built at night but does not describe the daytime retreat). Loop: a moth hits the web, the web shakes, the spider runs down a radius, wraps the prey and carries it back to the hub. Web-building loop: slow circling walk laying the spiral. Body only about 1 cm, so the web is what a viewer sees first.",
+  "facts": [
+   {
+    "text": "Mature females are about 11 mm in body length, nearly twice the size of males at about 6 mm.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "The abdomen is roughly triangular with two humps near the front and five pointed knobs on the upper rear.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "Colour varies from reddish-brown to yellow or green, with some grey, white or black individuals, usually with a leaf-shaped pattern on the abdomen.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "It usually builds its orb web at night, sometimes at midday in dull weather, and rests head-down at the web.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "Prey includes flies, moths, beetles, wasps and mosquitoes.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "Egg sacs laid in late summer or early autumn hold several hundred pink eggs in olive-green silk and hatch after about seventeen days.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "It is native to Australia and presumably reached New Zealand by ballooning; it occurs on both main islands and several outlying islands.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "It was long placed in Eriophora (as E. pustulosa) and was moved to the new genus Socca in 2022.",
+    "source": "https://en.wikipedia.org/wiki/Socca_pustulosa"
+   },
+   {
+    "text": "556 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/1430099"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Socca_pustulosa",
+   "https://www.inaturalist.org/taxa/1430099"
+  ],
+  "confidence_notes": "Single descriptive source (Wikipedia). Older New Zealand literature uses the name Eriophora pustulosa. Web size and the daytime resting place are not given in the source. Whether to call it native or introduced in New Zealand is a matter of wording: it arrived from Australia unaided, according to the page. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

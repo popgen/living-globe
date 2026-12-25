@@ -1,0 +1,608 @@
+{
+ "slug": "old-mans-beard",
+ "species_json_slug": "old-mans-beard",
+ "common_name": "Old man's beard",
+ "scientific_name": "Clematis vitalba",
+ "inat_taxon_id": 160697,
+ "inat_url": "https://www.inaturalist.org/taxa/160697",
+ "group": "plants",
+ "folder": "vegetation/plants/old-mans-beard",
+ "origin": {
+  "status": "introduced",
+  "introduced": true,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": true,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 2471,
+ "openly_licensed_observations_within_3km": 474,
+ "photos": [
+  {
+   "file": "old-mans-beard-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Northland, Wellington 6012, New Zealand",
+    "lat": -41.2750091,
+    "lng": 174.7653808,
+    "km_from_site": 1.95,
+    "date": "2021-05-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/76414198",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124991776/original.jpeg",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "file": "old-mans-beard-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Chaytor Street opposite Joll Street, Karori, Wellington 6012, New Zealand",
+    "lat": -41.2805392402,
+    "lng": 174.7531381622,
+    "km_from_site": 1.05,
+    "date": "2026-01-19",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/335341734",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609177757/original.jpg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "old-mans-beard-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "North Island, Wellington, Wellington, NZ",
+    "lat": -41.2885966667,
+    "lng": 174.7729633333,
+    "km_from_site": 1.68,
+    "date": "2026-02-08",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) sarah-wilcox, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/337761413",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614084538/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "old-mans-beard-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wellington, New Zealand",
+    "lat": -41.2702354652,
+    "lng": 174.7717751863,
+    "km_from_site": 2.69,
+    "date": "2020-10-09",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/63553314",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102014142/original.jpeg",
+   "width": 640,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/340115867",
+   "observed_on": "2026-02-25",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "sarah-wilcox",
+   "license": "CC BY 4.0",
+   "attribution": "(c) sarah-wilcox, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618872666/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/340115867",
+   "observed_on": "2026-02-25",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "sarah-wilcox",
+   "license": "CC BY 4.0",
+   "attribution": "(c) sarah-wilcox, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618872687/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/337394291",
+   "observed_on": "2026-02-05",
+   "place": "Washington Avenue at Connaught Terrace (near 151), Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 2.55,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613329895/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/335341734",
+   "observed_on": "2026-01-19",
+   "place": "Chaytor Street opposite Joll Street, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.05,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/609177769/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64154228",
+   "observed_on": "2020-11-04",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103094057/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/64154228",
+   "observed_on": "2020-11-04",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103094049/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/62247928",
+   "observed_on": "2020-10-11",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99708434/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/62247928",
+   "observed_on": "2020-10-11",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99708452/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37572963",
+   "observed_on": "2020-01-14",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59588941/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37609736",
+   "observed_on": "2020-01-15",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59654294/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37978585",
+   "observed_on": "2020-01-26",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.31,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60291768/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37978585",
+   "observed_on": "2020-01-26",
+   "place": "Thorndon, Wellington 6011, New Zealand",
+   "km_from_site": 2.31,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60291859/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322865649",
+   "observed_on": "2025-10-25",
+   "place": "Coolidge St, Wellington, Wellington, NZ",
+   "km_from_site": 2.53,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584144292/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322865649",
+   "observed_on": "2025-10-25",
+   "place": "Coolidge St, Wellington, Wellington, NZ",
+   "km_from_site": 2.53,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584144298/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/322865649",
+   "observed_on": "2025-10-25",
+   "place": "Coolidge St, Wellington, Wellington, NZ",
+   "km_from_site": 2.53,
+   "near_site": true,
+   "observer": "pluckytree",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christopher Hynes, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584144297/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323621339",
+   "observed_on": "2025-10-25",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "melanienewfield",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Melanie Newfield, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585603951/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323621339",
+   "observed_on": "2025-10-25",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "melanienewfield",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Melanie Newfield, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585603909/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/323621339",
+   "observed_on": "2025-10-25",
+   "place": "North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.62,
+   "near_site": true,
+   "observer": "melanienewfield",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Melanie Newfield, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585603933/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/193097945",
+   "observed_on": "2023-12-05",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.25,
+   "near_site": true,
+   "observer": "sarah-wilcox",
+   "license": "CC BY 4.0",
+   "attribution": "(c) sarah-wilcox, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339145828/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265186796",
+   "observed_on": "2025-03-13",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476289835/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/265186796",
+   "observed_on": "2025-03-13",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 2.29,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476289851/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/255651592",
+   "observed_on": "2024-12-20",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.41,
+   "near_site": true,
+   "observer": "kiwialli",
+   "license": "CC BY 4.0",
+   "attribution": "(c) kiwialli, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/458192356/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189802768",
+   "observed_on": "2023-11-03",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332593513/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/189802768",
+   "observed_on": "2023-11-03",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332593531/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/207116448",
+   "observed_on": "2024-04-13",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/366318713/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/207116448",
+   "observed_on": "2024-04-13",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 1.49,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/366318712/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/167801938",
+   "observed_on": "2023-06-17",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/290733894/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/167801938",
+   "observed_on": "2023-06-17",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.71,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/290733918/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65118424",
+   "observed_on": "2020-11-18",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104772418/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/65118424",
+   "observed_on": "2020-11-18",
+   "place": "Te Aro, Wellington 6011, New Zealand",
+   "km_from_site": 1.55,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104772430/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/326115679",
+   "observed_on": "2025-11-12",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590575119/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/326115679",
+   "observed_on": "2025-11-12",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.43,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590575224/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/354153618",
+   "observed_on": "2026-04-26",
+   "place": "Kelburn, Wellington, New Zealand",
+   "km_from_site": 0.34,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/646119785/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/63145855",
+   "observed_on": "2020-10-21",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 2.69,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/101295023/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145126385",
+   "observed_on": "2022-12-27",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.51,
+   "near_site": true,
+   "observer": "cara-lisa",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249238628/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145126385",
+   "observed_on": "2022-12-27",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.51,
+   "near_site": true,
+   "observer": "cara-lisa",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249238637/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/145126385",
+   "observed_on": "2022-12-27",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 1.51,
+   "near_site": true,
+   "observer": "cara-lisa",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cara-Lisa Schloots, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249238652/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76413818",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124984067/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76413820",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124984144/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/76414228",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124992651/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "old-mans-beard",
+  "common_name": "Old man's beard",
+  "scientific_name": "Clematis vitalba",
+  "inat_taxon_id": 160697,
+  "group": "plant",
+  "local_names": [],
+  "status_at_site": "Introduced invasive weed (native to Europe and south-west Asia), deciduous. It has the highest record count on this list: 2471 research-grade iNaturalist records within 3 km, the only evidence found for how common it is. The count covers a 3 km radius that includes suburbs, roadsides and reserves outside the fence, where weeds are more likely to be photographed; no fetched source says how much of it grows inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "In New Zealand: forest, scrub and shrubland, forest margins and stream sides, on fertile, well-drained ground in coastal and lowland areas.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 2000,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Climbing vine reaching 20 m up into trees. Flowers 2 to 3 cm across. Seeds 2 to 3 mm long, each with a white feathery plume 3 to 4 cm long."
+  },
+  "appearance": "A woody vine with six-ribbed stems that climbs as much as 20 m up into trees. Leaves are in opposite pairs, each with five thin, papery leaflets. From summer it carries creamy-white, scented flowers 2 to 3 cm across; these become dense, fluffy clusters of white-plumed seeds that stay on the leafless vines through winter.",
+  "behaviour": [
+   "Deciduous: leaves fall in autumn, leaving bare vines draped with seed heads (NZPCN).",
+   "Climbs to 20 m and layers (roots where stems touch the ground) (NZPCN).",
+   "Each seed carries a white plume 3 to 4 cm long; the fluffy clusters persist through winter (NZPCN).",
+   "Seed is spread by wind, water, gravity, birds and people (for example on footwear) (NZPCN).",
+   "Native clematis differ in being evergreen, usually with three leaflets and unfurrowed stems, and flowering August to December (NZPCN)."
+  ],
+  "seasonality": "Flowers December to May; seed heads March to October; leafless in winter (NZPCN).",
+  "conservation_status": "Not applicable (introduced). Listed in New Zealand's 2020 National Pest Plant Accord and on DOC's 2024 list of environmental weeds (NZPCN).",
+  "animation_notes": "INTERPRETATION: Use it only where a weed-infested edge is wanted, for example on the fence line, the valley rim or roadside scrub outside the sanctuary, not in the restored forest interior. Drape it as curtains over the tops of shrubs and small trees. Summer: sheets of cream flowers with bees. Autumn to winter: leafless brown ropes covered in grey-white fluff that shivers in the wind and releases single plumed seeds drifting downwind. The curtain as a whole swings slowly like hanging netting.",
+  "facts": [
+   {
+    "text": "Native to Europe and south-west Asia; introduced to New Zealand as an ornamental and naturalised by 1940.",
+    "source": "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/"
+   },
+   {
+    "text": "A deciduous, layering, woody climber reaching 20 m, with six prominent ribs on the stems.",
+    "source": "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/"
+   },
+   {
+    "text": "Leaves are opposite with 5 (rarely 3) thin, papery leaflets, and fall in autumn.",
+    "source": "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/"
+   },
+   {
+    "text": "Flowers are 2 to 3 cm across, creamy white and fragrant, December to May.",
+    "source": "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/"
+   },
+   {
+    "text": "Seeds are 2 to 3 mm long, grey and hairy, each with a white plume 3 to 4 cm long, in fluffy clusters that persist over winter; seeding March to October.",
+    "source": "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/"
+   },
+   {
+    "text": "Listed in the 2020 National Pest Plant Accord and named an environmental weed by DOC (2024).",
+    "source": "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/"
+   },
+   {
+    "text": "2471 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/160697"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/clematis-vitalba/",
+   "https://www.inaturalist.org/taxa/160697"
+  ],
+  "confidence_notes": "No Māori name was given by NZPCN. Whether and where it grows inside the fence was not confirmed in a fetched source (an RNZ item titled 'Clearing Old Man's Beard from the Zealandia fence line' exists but could not be fetched: https://www.rnz.co.nz/national/programmes/afternoons/audio/2018919718/clearing-old-man-s-beard-from-the-zealandia-fence-line). The very high record count may reflect weed-mapping effort around Wellington rather than abundance; that is my guess."
+ },
+ "research_file": "references/research/plants.json"
+}

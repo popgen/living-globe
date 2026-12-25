@@ -1,0 +1,613 @@
+{
+ "slug": "banded-kokopu",
+ "species_json_slug": "banded-k-kopu",
+ "common_name": "Banded Kōkopu",
+ "scientific_name": "Galaxias fasciatus",
+ "inat_taxon_id": 410547,
+ "inat_url": "https://www.inaturalist.org/taxa/410547",
+ "group": "fish",
+ "folder": "wildlife/fish/banded-kokopu",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 145,
+ "openly_licensed_observations_within_3km": 73,
+ "photos": [
+  {
+   "file": "banded-kokopu-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Brooklyn, Wellington, New Zealand",
+    "lat": -41.298814121,
+    "lng": 174.7678516197,
+    "km_from_site": 1.58,
+    "date": "2025-04-27",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/274495692",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/493460494/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "banded-kokopu-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Brooklyn, Wellington, New Zealand",
+    "lat": -41.3002992148,
+    "lng": 174.7664189452,
+    "km_from_site": 1.6,
+    "date": "2024-04-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/212019762",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374708566/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "banded-kokopu-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.265713,
+    "lng": 174.754452,
+    "km_from_site": 2.69,
+    "date": "2023-05-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/159387907",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275368476/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "banded-kokopu-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+    "lat": -41.2671009,
+    "lng": 174.757129,
+    "km_from_site": 2.56,
+    "date": "2019-12-05",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/36368951",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57481855/original.jpeg",
+   "width": 640,
+   "height": 634
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/274495692",
+   "observed_on": "2025-04-27",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.58,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493460501/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212019762",
+   "observed_on": "2024-04-29",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.6,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374708580/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/212019762",
+   "observed_on": "2024-04-29",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.6,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374708539/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/184485856",
+   "observed_on": "2023-09-22",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.68,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/322038476/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/184485856",
+   "observed_on": "2023-09-22",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.68,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/322038483/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/275491814",
+   "observed_on": "2025-04-28",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/495026264/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/275491814",
+   "observed_on": "2025-04-28",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/495026333/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/275491814",
+   "observed_on": "2025-04-28",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.4,
+   "near_site": true,
+   "observer": "nigel_charman",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nigel Charman, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/495026406/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/283329548",
+   "observed_on": "2025-05-20",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "sarah-wilcox",
+   "license": "CC BY 4.0",
+   "attribution": "(c) sarah-wilcox, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/509095903/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18990513",
+   "observed_on": "2018-12-13",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29118628/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18990513",
+   "observed_on": "2018-12-13",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29118649/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18990513",
+   "observed_on": "2018-12-13",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29118652/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6520675",
+   "observed_on": "2017-06-02",
+   "place": "Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8259338/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6520675",
+   "observed_on": "2017-06-02",
+   "place": "Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8259343/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/6520675",
+   "observed_on": "2017-06-02",
+   "place": "Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8259351/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69185632",
+   "observed_on": "2021-02-04",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112208378/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/69185632",
+   "observed_on": "2021-02-04",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112208380/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/19009018",
+   "observed_on": "2018-12-14",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29150402/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36371012",
+   "observed_on": "2019-12-05",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57486303/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/36371015",
+   "observed_on": "2019-12-05",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57486309/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37389573",
+   "observed_on": "2020-01-08",
+   "place": "The Glen, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59265118/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37389573",
+   "observed_on": "2020-01-08",
+   "place": "The Glen, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59265236/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37389573",
+   "observed_on": "2020-01-08",
+   "place": "The Glen, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.14,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59265248/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/283330005",
+   "observed_on": "2025-05-20",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "sarah-wilcox",
+   "license": "CC BY 4.0",
+   "attribution": "(c) sarah-wilcox, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/509096604/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/28278868",
+   "observed_on": "2019-04-26",
+   "place": "160 Wilton Rd, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/44072277/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20213292",
+   "observed_on": "2019-02-08",
+   "place": "Highbury Rd, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 1.18,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31200482/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/20213292",
+   "observed_on": "2019-02-08",
+   "place": "Highbury Rd, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 1.18,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31200487/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/201853292",
+   "observed_on": "2024-03-10",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.83,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356391998/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/9902092",
+   "observed_on": "2018-02-09",
+   "place": "Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13578095/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/9902092",
+   "observed_on": "2018-02-09",
+   "place": "Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.64,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13578100/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194462201",
+   "observed_on": "2023-12-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.64,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341828547/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/194462201",
+   "observed_on": "2023-12-21",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.64,
+   "near_site": true,
+   "observer": "svendhansen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Svend Hansen, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341828585/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18990538",
+   "observed_on": "2018-12-13",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29118659/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18990538",
+   "observed_on": "2018-12-13",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29118679/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/18990538",
+   "observed_on": "2018-12-13",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29118684/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38110917",
+   "observed_on": "2020-01-30",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60523876/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38110917",
+   "observed_on": "2020-01-30",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60523911/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/38110917",
+   "observed_on": "2020-01-30",
+   "place": "160 Wilton Road, Wilton, Wellington 6012, New Zealand",
+   "km_from_site": 2.56,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60523934/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37860710",
+   "observed_on": "2020-01-23",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60102194/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/37860710",
+   "observed_on": "2020-01-23",
+   "place": "101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.48,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60102596/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "banded-k-kopu",
+  "common_name": "Banded Kōkopu",
+  "scientific_name": "Galaxias fasciatus",
+  "inat_taxon_id": 410547,
+  "group": "fish",
+  "local_names": [
+   {
+    "name": "kōkopu",
+    "language": "te reo Māori",
+    "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/"
+   }
+  ],
+  "status_at_site": "Native and living inside the fence: Zealandia names banded kōkopu as one of only three native fish recorded in the sanctuary's lakes and streams (with longfin and shortfin eels; toitoi were added in 2023). 145 research-grade iNaturalist records near the site.",
+  "where_seen": [
+   "The sanctuary's lakes and streams, which are the headwaters of the Kaiwharawhara Stream (Zealandia gives no more exact spot in the page fetched)"
+  ],
+  "habitat_zones": [
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Species in general: pools in very small, clear streams with almost complete overhead cover of vegetation (native or not), and with in-stream cover such as undercut banks, logs, boulders or wood debris.",
+  "elevation_or_depth_range": "Species in general: found up to 550 m above sea level, generally near the sea",
+  "size": {
+   "length_cm": 20,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adults grow to about 200 mm and can reach 260 mm (DOC). No weight was found."
+  },
+  "appearance": "A stout, scaleless brown to reddish-brown fish with thin pale vertical bands across the sides and over the back. Juveniles (whitebait) are golden.",
+  "behaviour": [
+   "Lives in pools and stays close to cover such as undercut banks, logs and boulders. (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/)",
+   "Feeds largely on land insects that fall on the water: it senses the ripples made by a trapped moth or fly, swims up and swallows it at the surface. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu)",
+   "Juveniles are very good climbers and can wriggle up the wet sides of a bucket; adults are also good climbers. (https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/)",
+   "One of the migratory whitebait species whose young enter rivers from the sea each spring and move upstream. (https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu)"
+  ],
+  "seasonality": "Species in general: juveniles (whitebait) enter rivers from the sea each spring. Spawning months were not found in the sources fetched.",
+  "conservation_status": "IUCN Least Concern (as reported on DOC's species page; year not given). New Zealand Threat Classification: 'At Risk – Naturally Uncommon' on DOC's page, while Zealandia's older article lists it as not threatened.",
+  "animation_notes": "INTERPRETATION: Place below the surface in a small, shaded stream pool, never in open sunny water. Loop: one to three fish hanging almost motionless near the bottom beside an undercut bank or a sunken log, fins fanning gently; when an insect lands on the surface, one fish rises in a quick curve, takes it with a small swirl and sinks back to cover. A daytime visitor looking down from the bank would see little more than a dark banded shape in the shadows, so keep them subtle.",
+  "facts": [
+   {
+    "text": "Zealandia's lakes and streams hold only three native fish: banded kōkopu, longfin eel and shortfin eel (as written before the 2023 toitoi release).",
+    "source": "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream"
+   },
+   {
+    "text": "The Kaiwharawhara Stream rises at the top of the sanctuary, collects in Roto Māhanga (the upper reservoir), flows through a man-made wetland to Roto Kawau (the lower reservoir) and then runs through the western suburbs to Wellington Harbour.",
+    "source": "https://www.rnz.co.nz/news/ourchangingworld/547374/freshwater-friends-at-zealandia"
+   },
+   {
+    "text": "Adults grow to about 200 mm and can reach 260 mm.",
+    "source": "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/"
+   },
+   {
+    "text": "It will live in urban streams and under pine plantations as long as the stream is shaded.",
+    "source": "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu"
+   },
+   {
+    "text": "It is found only in New Zealand and is one of the species whose juveniles are caught as whitebait.",
+    "source": "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu"
+   },
+   {
+    "text": "145 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/410547"
+   }
+  ],
+  "sources": [
+   "https://www.doc.govt.nz/nature/native-animals/freshwater-fish/banded-kokopu/",
+   "https://niwa.co.nz/freshwater/nzffd/NIWA-fish-atlas/fish-species/banded_kokopu",
+   "https://visitzealandia.com/Whats-On/ArtMID/1150/ArticleID/198/Native-fish-%e2%80%98hidden-treasures%e2%80%99-in-the-Kaiwharawhara-Stream",
+   "https://www.rnz.co.nz/news/ourchangingworld/547374/freshwater-friends-at-zealandia",
+   "https://www.inaturalist.org/taxa/410547"
+  ],
+  "confidence_notes": "Neither DOC nor NIWA states the time of day it is active, and no weight was found. No fetched page says exactly where in the sanctuary visitors see kōkopu or how visible they are. Threat category differs between DOC's page and Zealandia's older article."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

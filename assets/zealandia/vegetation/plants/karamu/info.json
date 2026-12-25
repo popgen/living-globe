@@ -1,0 +1,613 @@
+{
+ "slug": "karamu",
+ "species_json_slug": "karam",
+ "common_name": "Karamū",
+ "scientific_name": "Coprosma robusta",
+ "inat_taxon_id": 366661,
+ "inat_url": "https://www.inaturalist.org/taxa/366661",
+ "group": "plants",
+ "folder": "vegetation/plants/karamu",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 527,
+ "openly_licensed_observations_within_3km": 144,
+ "photos": [
+  {
+   "file": "karamu-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilton, Wellington, New Zealand",
+    "lat": -41.2678277778,
+    "lng": 174.7596111111,
+    "km_from_site": 2.51,
+    "date": "2024-09-29",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Keith, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/252219955",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451462191/original.jpeg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "karamu-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Te Ahumairangi",
+    "lat": -41.270828,
+    "lng": 174.770889,
+    "km_from_site": 2.59,
+    "date": "2020-04-30",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/44341523",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70299911/original.jpeg",
+   "width": 640,
+   "height": 616
+  },
+  {
+   "file": "karamu-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington 6012, New Zealand",
+    "lat": -41.294856,
+    "lng": 174.744334,
+    "km_from_site": 0.9,
+    "date": "2021-10-25",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/99441635",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165769283/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "karamu-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Wellington, Wellington, NZ",
+    "lat": -41.16445,
+    "lng": 174.81197,
+    "km_from_site": 14.73,
+    "date": "2026-01-17",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/336521174",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611543957/original.jpg",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/242194948",
+   "observed_on": "2024-09-12",
+   "place": "Raroa Road at Cluny Avenue, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.36,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/431755144/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99441635",
+   "observed_on": "2021-10-25",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165769301/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/99441635",
+   "observed_on": "2021-10-25",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.9,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165769316/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10634138",
+   "observed_on": "2018-04-05",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.96,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14834634/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66217992",
+   "observed_on": "2019-05-03",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106694064/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66217992",
+   "observed_on": "2019-05-03",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106694074/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/66217992",
+   "observed_on": "2019-05-03",
+   "place": "53 Waiapu Road, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.08,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106694052/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213069518",
+   "observed_on": "2024-04-26",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376528448/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/213069568",
+   "observed_on": "2024-04-26",
+   "place": "Wellington Botanic Garden 101 Glenmore Street, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 1.38,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/376528684/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/77539035",
+   "observed_on": "2021-05-02",
+   "place": "Northland, Wellington 6012, New Zealand",
+   "km_from_site": 1.95,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126815527/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/70656084",
+   "observed_on": "2021-03-06",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.49,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114903785/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/87968049",
+   "observed_on": "2021-07-14",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.59,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/145090702/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274332625",
+   "observed_on": "2025-04-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "elaumasi",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493211173/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/274332625",
+   "observed_on": "2025-04-27",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.17,
+   "near_site": true,
+   "observer": "elaumasi",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/493211261/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/95930443",
+   "observed_on": "2021-09-24",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159314448/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/95930443",
+   "observed_on": "2021-09-24",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159314462/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/95930443",
+   "observed_on": "2021-09-24",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.54,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159314470/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/129841108",
+   "observed_on": "2022-08-07",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/220645501/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/129841108",
+   "observed_on": "2022-08-07",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.72,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/220645494/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279593036",
+   "observed_on": "2025-05-03",
+   "place": "Tanera Cres, Wellington, Wellington, NZ",
+   "km_from_site": 1.54,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/502085194/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279114208",
+   "observed_on": "2025-05-03",
+   "place": "Hōniana Te Puni St, Wellington, Wellington, NZ",
+   "km_from_site": 1.35,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/501195605/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/314708575",
+   "observed_on": "2025-09-13",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 1.51,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/568437238/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/233368452",
+   "observed_on": "2024-08-03",
+   "place": "North Island / Te Ika-a-Māui, Wellington, Wellington, NZ",
+   "km_from_site": 1.65,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/414731706/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/156942361",
+   "observed_on": "2023-04-28",
+   "place": "Mount Cook, Wellington, New Zealand",
+   "km_from_site": 2.39,
+   "near_site": true,
+   "observer": "kate_mcalpine",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kate McAlpine, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271422222/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/6082049",
+   "observed_on": "2017-05-04",
+   "place": "21 Saint Mary Street Thorndon Wellington 6011",
+   "km_from_site": 1.76,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7607876/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/352484428",
+   "observed_on": "2026-04-24",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.75,
+   "near_site": true,
+   "observer": "shaun_thompson",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/643346924/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/341496263",
+   "observed_on": "2026-03-01",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.42,
+   "near_site": true,
+   "observer": "richardlitt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621692851/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/5180595",
+   "observed_on": "2017-02-26",
+   "place": "Karori Wellington 6012",
+   "km_from_site": 0.62,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6390148/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/182858690",
+   "observed_on": "2023-09-12",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/318907352/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/182858690",
+   "observed_on": "2023-09-12",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/318907374/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/182858690",
+   "observed_on": "2023-09-12",
+   "place": "Te Ika-a-Māui/North Island, Wellington, Wellington, NZ",
+   "km_from_site": 2.3,
+   "near_site": true,
+   "observer": "berardom",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Berardozzi, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/318907402/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10694310",
+   "observed_on": "2018-04-08",
+   "place": "Wellington Writers Walk, Te Aro, Wellington, NZ",
+   "km_from_site": 2.36,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14935081/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/183906582",
+   "observed_on": "2023-09-16",
+   "place": "Karori Cemetery, Wellington, Wellington, NZ",
+   "km_from_site": 1.78,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/320924089/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/183906582",
+   "observed_on": "2023-09-16",
+   "place": "Karori Cemetery, Wellington, Wellington, NZ",
+   "km_from_site": 1.78,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/320924143/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/303931949",
+   "observed_on": "2017-02-25",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.46,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547857011/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/8715481",
+   "observed_on": "2017-11-07",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.69,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11688335/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/8715481",
+   "observed_on": "2017-11-07",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 1.69,
+   "near_site": true,
+   "observer": "andymckay",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Andy McKay, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11688338/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279333754",
+   "observed_on": "2025-05-03",
+   "place": "Mortimer Tce, Wellington, Wellington, NZ",
+   "km_from_site": 1.33,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/501596355/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279333754",
+   "observed_on": "2025-05-03",
+   "place": "Mortimer Tce, Wellington, Wellington, NZ",
+   "km_from_site": 1.33,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/501596366/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/279337714",
+   "observed_on": "2025-05-03",
+   "place": "Hōniana Te Puni St, Wellington, Wellington, NZ",
+   "km_from_site": 1.41,
+   "near_site": true,
+   "observer": "tom_beard",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tom Beard, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/501603810/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "karam",
+  "common_name": "Karamū",
+  "scientific_name": "Coprosma robusta",
+  "inat_taxon_id": 366661,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "karamū",
+    "language": "Māori",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"
+   },
+   {
+    "name": "glossy karamū",
+    "language": "English",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"
+   }
+  ],
+  "status_at_site": "Native (endemic to New Zealand), evergreen and present all year. 527 research-grade iNaturalist records within 3 km. Listed on a partial checklist of indigenous vascular plants of the Karori Wildlife Sanctuary catchment compiled in 1996 by A.P. and H.M. Druce, C. Horne and B. Mitcalfe (ferns revised 1998), so it was already in the valley before the fence was built. The count covers a 3 km radius that includes suburbs and reserves outside the fence, so it shows the plant is common in and around the valley rather than giving a density inside the sanctuary.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: coastal, lowland and lower montane shrubland and open, sunny sites within forest.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 600,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Bushy shrub or small tree to 6 m. Leaves 7 to 12 cm long and 3 to 5 cm wide on 1 to 2 cm stalks. Fruit about 8 mm long and 4 to 5 mm wide."
+  },
+  "appearance": "A large bushy shrub or small tree with many stout, upright to spreading branches and leathery leaves that are dark green above and paler beneath (the English name is glossy karamū). Flowers are small, green and white; male flowers show 4 to 5 prominent stamens. The fruit is a dark orange, oblong drupe about 8 mm long.",
+  "behaviour": [
+   "Grows in open, sunny spots and shrubland rather than deep shade (NZPCN).",
+   "Male flowers sit in clusters in the leaf axils and show 4 to 5 prominent stamens; female flowers are in compound clusters on short stalks (NZPCN).",
+   "Fruit is spread by birds (NZPCN); DOC lists karamū as a bird-food plant fruiting mostly February to May."
+  ],
+  "seasonality": "Flowers mainly August to September (July to November); fruit mainly April to May (March to July) (NZPCN). DOC shows fruit mostly February to May.",
+  "conservation_status": "New Zealand Threat Classification System (2023 assessment): Not Threatened, per NZPCN. IUCN Red List category not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A 2 to 5 m glossy shrub for sunny track edges, clearings, the dam faces and lake margins. Stiff, leathery leaves give sharp highlights and move little; the whole bush shudders in gusts. In autumn pack the twigs of some bushes (not all) with bright orange fruit and bring in flocks of small fruit eaters; silvereyes, tūī and hihi are reasonable choices but the specific birds are not from a fetched source.",
+  "facts": [
+   {
+    "text": "Endemic bushy shrub or small tree to 6 m, common in shrubland and open sites within forest in the North Island and south to Banks Peninsula.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"
+   },
+   {
+    "text": "Leaves are leathery, 7 to 12 cm long and 3 to 5 cm wide, dark green above and paler beneath.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"
+   },
+   {
+    "text": "Fruit is a dark orange (rarely yellow) oblong drupe about 8 mm long, dispersed by birds; fruiting mainly April to May.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"
+   },
+   {
+    "text": "Flowers mainly August to September; male flowers show 4 to 5 prominent stamens.",
+    "source": "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/"
+   },
+   {
+    "text": "DOC lists karamū (Coprosma robusta and relatives) as bird-food plants fruiting mostly February to May.",
+    "source": "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/"
+   },
+   {
+    "text": "527 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site; the radius also takes in suburbs and reserves outside the fence).",
+    "source": "https://www.inaturalist.org/taxa/366661"
+   }
+  ],
+  "sources": [
+   "https://www.nzpcn.org.nz/flora/species/coprosma-robusta/",
+   "https://doc.govt.nz/get-involved/conservation-activities/attract-birds-to-your-garden/what-to-plant/",
+   "https://www.inaturalist.org/taxa/366661"
+  ],
+  "confidence_notes": "The fruit length on the NZPCN page has a typo ('8–8 × 4–5 mm'); about 8 mm is used. Bird species at the site not sourced."
+ },
+ "research_file": "references/research/plants.json"
+}

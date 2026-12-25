@@ -1,0 +1,595 @@
+{
+ "slug": "athoracophorus-papillatus",
+ "species_json_slug": "athoracophorus-papillatus",
+ "common_name": "Athoracophorus papillatus",
+ "scientific_name": "Athoracophorus papillatus",
+ "inat_taxon_id": 1361744,
+ "inat_url": "https://www.inaturalist.org/taxa/1361744",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/athoracophorus-papillatus",
+ "origin": {
+  "status": "endemic",
+  "introduced": false,
+  "basis": "iNaturalist establishment means for New Zealand",
+  "note": null
+ },
+ "introduced": false,
+ "added_as_signature_species": false,
+ "inat_research_grade_records_within_3km": 133,
+ "openly_licensed_observations_within_3km": 57,
+ "photos": [
+  {
+   "file": "athoracophorus-papillatus-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Croydon Park, Karori, Wellington ",
+    "lat": -41.295427,
+    "lng": 174.745099,
+    "km_from_site": 0.89,
+    "date": "2014-05-15",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "source_url": "http://naturewatch.org.nz/observations/1086829",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1365214/original.jpeg",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "athoracophorus-papillatus-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Highbury, Wellington, New Zealand",
+    "lat": -41.2971900807,
+    "lng": 174.7515190053,
+    "km_from_site": 0.8,
+    "date": "2022-04-01",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/110080027",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185639959/original.jpeg",
+   "width": 640,
+   "height": 427
+  },
+  {
+   "file": "athoracophorus-papillatus-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Zealandia, Karori, Wellington, NZ",
+    "lat": -41.30732167,
+    "lng": 174.73515333,
+    "km_from_site": 2.43,
+    "date": "2020-06-02",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY 4.0",
+   "attribution": "(c) britt_fb, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/48208047",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76482221/original.jpg",
+   "width": 480,
+   "height": 640
+  },
+  {
+   "file": "athoracophorus-papillatus-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Karori, Wellington, New Zealand",
+    "lat": -41.2955305881,
+    "lng": 174.7412289644,
+    "km_from_site": 1.16,
+    "date": "2022-06-17",
+    "coordinates_obscured": false
+   },
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/122272260",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206996747/original.jpeg",
+   "width": 640,
+   "height": 427
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "obs": "https://www.inaturalist.org/observations/122272260",
+   "observed_on": "2022-06-17",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.16,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/206996756/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/43268145",
+   "observed_on": "2017-04-24",
+   "place": "Glenmore Street at Kelburn Viaduct, Kelburn, Wellington 6012, New Zealand",
+   "km_from_site": 0.47,
+   "near_site": true,
+   "observer": "hominoidcreamhorn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kerry Paul, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68677544/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/188984063",
+   "observed_on": "2023-10-20",
+   "place": "Wilton, Wellington, New Zealand",
+   "km_from_site": 2.52,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/330924638/original.jpeg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/368002",
+   "observed_on": "2013-08-14",
+   "place": "Wright's Hill, Karori, Wellington",
+   "km_from_site": 1.12,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1222535/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/317202898",
+   "observed_on": "2025-09-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.7,
+   "near_site": true,
+   "observer": "benkeen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/573164256/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/50139646",
+   "observed_on": "2020-06-19",
+   "place": "Zealandia, Karori, Wellington, NZ",
+   "km_from_site": 0.74,
+   "near_site": true,
+   "observer": "parkecology",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Tim Park, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/79617824/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/360014296",
+   "observed_on": "2026-05-09",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.68,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/656899081/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336336980",
+   "observed_on": "2026-01-27",
+   "place": "MPRX+Q4, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 2.23,
+   "near_site": true,
+   "observer": "somethingfishy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611175413/original.jpg"
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/391609",
+   "observed_on": "2014-03-08",
+   "place": "Karori, Wellington",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1248290/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/391609",
+   "observed_on": "2014-03-08",
+   "place": "Karori, Wellington",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1248291/original."
+  },
+  {
+   "obs": "http://naturewatch.org.nz/observations/391609",
+   "observed_on": "2014-03-08",
+   "place": "Karori, Wellington",
+   "km_from_site": 0.97,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1248292/original."
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/33413466",
+   "observed_on": "2019-06-17",
+   "place": "53 Waiapu Rd, Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.04,
+   "near_site": true,
+   "observer": "wild_wind",
+   "license": "CC BY 4.0",
+   "attribution": "(c) wild_wind, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52478336/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/347691986",
+   "observed_on": "2026-04-05",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.82,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633990157/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157517103",
+   "observed_on": "2023-04-29",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.72,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272342940/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/157517103",
+   "observed_on": "2023-04-29",
+   "place": "Brooklyn, Wellington, New Zealand",
+   "km_from_site": 1.72,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272342978/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/361112608",
+   "observed_on": "2026-05-13",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 0.75,
+   "near_site": true,
+   "observer": "pampasorro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) PampaSorro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/659008482/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/361112453",
+   "observed_on": "2026-05-13",
+   "place": "Wellington, Wellington, NZ",
+   "km_from_site": 0.48,
+   "near_site": true,
+   "observer": "pampasorro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) PampaSorro, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/659008227/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/12600682",
+   "observed_on": "2018-05-19",
+   "place": "Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/18216249/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/74229644",
+   "observed_on": "2021-04-17",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/121294854/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114162916",
+   "observed_on": "2022-05-01",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192814367/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114162916",
+   "observed_on": "2022-05-01",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192814421/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/114162916",
+   "observed_on": "2022-05-01",
+   "place": "Thorndon, Wellington, New Zealand",
+   "km_from_site": 2.91,
+   "near_site": true,
+   "observer": "naturewatchwidow",
+   "license": "CC BY 4.0",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192814465/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/349714515",
+   "observed_on": "2026-04-13",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 0.91,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/637991238/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/354259795",
+   "observed_on": "2026-04-26",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 2.74,
+   "near_site": true,
+   "observer": "leonperrie",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Leon Perrie, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/646259643/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/372547558",
+   "observed_on": "2026-05-03",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.58,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/680772425/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15946529",
+   "observed_on": "2018-04-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23849600/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/15946529",
+   "observed_on": "2018-04-14",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 0.89,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23849602/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/169327223",
+   "observed_on": "2023-06-22",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.25,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/293539849/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336336939",
+   "observed_on": "2026-01-27",
+   "place": "MPRX+Q4, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 2.23,
+   "near_site": true,
+   "observer": "somethingfishy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611175379/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/401714161",
+   "observed_on": "2026-09-18",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.6,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/737347103/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/366206433",
+   "observed_on": "2026-05-28",
+   "place": "Wellington, Wellington, New Zealand",
+   "km_from_site": 2.58,
+   "near_site": true,
+   "observer": "schneehagen",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Uwe Schneehagen, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/668665433/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/74229652",
+   "observed_on": "2021-04-17",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 1.07,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/121294905/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/276721205",
+   "observed_on": "2025-04-28",
+   "place": "Karori, Wellington, New Zealand",
+   "km_from_site": 0.57,
+   "near_site": true,
+   "observer": "henry_id",
+   "license": "CC BY 4.0",
+   "attribution": "(c) henry_id, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/496898643/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/10557286",
+   "observed_on": "2018-03-28",
+   "place": "Aro Valley, Wellington 6021, New Zealand",
+   "km_from_site": 1.1,
+   "near_site": true,
+   "observer": "williambrockelsby",
+   "license": "CC BY 4.0",
+   "attribution": "(c) William Brockelsby, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14705378/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/336336971",
+   "observed_on": "2026-01-27",
+   "place": "MPRX+Q4, Brooklyn, Wellington 6021, New Zealand",
+   "km_from_site": 2.23,
+   "near_site": true,
+   "observer": "somethingfishy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611175399/original.jpg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110080021",
+   "observed_on": "2022-04-01",
+   "place": "Highbury, Wellington, New Zealand",
+   "km_from_site": 0.8,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185639891/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/110080021",
+   "observed_on": "2022-04-01",
+   "place": "Highbury, Wellington, New Zealand",
+   "km_from_site": 0.8,
+   "near_site": true,
+   "observer": "joedillon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe Dillon, some rights reserved (CC BY)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185639900/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/17454481",
+   "observed_on": "2018-10-13",
+   "place": "Wellington, NZ-WG, NZ",
+   "km_from_site": 0.93,
+   "near_site": true,
+   "observer": "christopherstephens",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/26536635/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16077801",
+   "observed_on": "2018-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.08,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24079191/original.jpeg"
+  },
+  {
+   "obs": "https://www.inaturalist.org/observations/16077801",
+   "observed_on": "2018-08-31",
+   "place": "Karori, Wellington 6012, New Zealand",
+   "km_from_site": 1.08,
+   "near_site": true,
+   "observer": "tony_wills",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24079197/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "athoracophorus-papillatus",
+  "common_name": "Leaf-veined slug (Athoracophorus papillatus)",
+  "scientific_name": "Athoracophorus papillatus",
+  "inat_taxon_id": 1361744,
+  "group": "other invertebrate (land slug, Mollusca)",
+  "local_names": [],
+  "status_at_site": "Native: a New Zealand leaf-veined slug (family Athoracophoridae, which has more than 23 native species). Evidence for this site is the iNaturalist count only: 133 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Family-level information: native leaf-veined slugs are found in bush and natural areas, where they graze fungi and algae from leaf surfaces.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 4,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Family-level figure, not measured for this species: Landcare Research's identification page gives about 40 mm long for a native veined slug."
+  },
+  "appearance": "No sourced description of this species was found. It belongs to the leaf-veined slugs, a family named for the leaf-like pattern of grooves on the back; take colour and pattern from the reference photos.",
+  "behaviour": [
+   "Nocturnal (family-level, Landcare Research).",
+   "Grazes fungi and algae off leaf surfaces rather than eating the leaves themselves (family-level, Landcare Research).",
+   "An air-breathing land slug (Wikipedia)."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN or New Zealand threat category found in the fetched sources.",
+  "animation_notes": "INTERPRETATION: A night animal of damp bush. Place single slugs on the upper surface of broad leaves, on fern fronds, flax leaves and mossy trunks at knee to head height on wet nights, gliding very slowly with tentacles out, leaving no feeding holes (it cleans the leaf surface instead of chewing it). By day it should be out of sight, tucked into leaf bases or under bark; that daytime hiding place is my assumption. About 4 cm long. Copy the back pattern from photographs, since no written description was found.",
+  "facts": [
+   {
+    "text": "Landcare Research's bug identification page describes a native veined slug as about 40 mm long, nocturnal, found in bush or natural areas, and grazing fungi and algae on leaf surfaces; it is one of more than 23 native species in its family (family-level).",
+    "source": "https://oldwww.landcareresearch.co.nz/resources/identification/animals/bug-id/taxonomic-list-of-bugs/pulmonata/veined-slug"
+   },
+   {
+    "text": "Wikipedia treats the species under the name Pseudaneitea papillata (Hutton, 1879), an air-breathing land slug in the leaf-veined slug family Athoracophoridae.",
+    "source": "https://en.wikipedia.org/wiki/Pseudaneitea_papillata"
+   },
+   {
+    "text": "The Wikipedia page notes the species is sometimes called the New Zealand pickle slug online.",
+    "source": "https://en.wikipedia.org/wiki/Pseudaneitea_papillata"
+   },
+   {
+    "text": "133 research-grade iNaturalist records near the site (within 3 km of the centre).",
+    "source": "https://www.inaturalist.org/taxa/1361744"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pseudaneitea_papillata",
+   "https://oldwww.landcareresearch.co.nz/resources/identification/animals/bug-id/taxonomic-list-of-bugs/pulmonata/veined-slug",
+   "https://www.inaturalist.org/taxa/1361744"
+  ],
+  "confidence_notes": "Weakest entry. No species-level description, size, range or behaviour was found; size, diet and night activity are family-level from Landcare Research. Taxonomy: iNaturalist uses Athoracophorus papillatus while Wikipedia has a page for Pseudaneitea papillata (Hutton, 1879); I take these to be the same species under two genus placements because the species name and author match, but the fetched Wikipedia page does not list the synonymy, so treat that as unconfirmed. No common name was supplied. The schema has no group for land molluscs, so the group value is outside the listed options. Presence inside the sanctuary rests on the iNaturalist count only. The record count covers a 3 km radius around the site centre, which also takes in surrounding suburbs and a stretch of coast, so it is not a count for the fenced sanctuary alone."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}
