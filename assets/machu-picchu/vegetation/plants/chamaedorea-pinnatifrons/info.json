@@ -1,0 +1,86 @@
+{
+ "slug": "chamaedorea-pinnatifrons",
+ "common_name": "Chamaedorea pinnatifrons",
+ "scientific_name": "Chamaedorea pinnatifrons",
+ "inat_taxon_id": 206288,
+ "inat_url": "https://www.inaturalist.org/taxa/206288",
+ "folder": "vegetation/plants/chamaedorea-pinnatifrons",
+ "photos": [
+  "chamaedorea-pinnatifrons-1.jpg",
+  "chamaedorea-pinnatifrons-2.jpg",
+  "chamaedorea-pinnatifrons-3.jpg",
+  "chamaedorea-pinnatifrons-4.jpg",
+  "chamaedorea-pinnatifrons-5.jpg",
+  "chamaedorea-pinnatifrons-6.jpg",
+  "chamaedorea-pinnatifrons-7.jpg",
+  "chamaedorea-pinnatifrons-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "chamaedorea-understorey-palm",
+  "common_name": "Understorey chamaedorea palm",
+  "scientific_name": "Chamaedorea pinnatifrons",
+  "inat_taxon_id": 206288,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "27 research-grade iNaturalist records within 8 km, almost all low down: on the forested slope between the river and the citadel (10), around Machu Picchu Pueblo (9) and along the railway downstream (3), with a single record near the citadel. It is not in the 2021 tree catalogue, which lists the palms Ceroxylon pityrophyllum and Geonoma undata instead; Ochoa (2012) counts four palm species in the sanctuary.",
+  "where_seen": [
+   "hiram-bingham-road-forest",
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens"
+  ],
+  "habitat": "Shaded understorey of wet forest (Kew: grows primarily in the wet tropical biome).",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 450,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to about 4-4.5 m tall with a single cane-like stem 0.5-3 cm thick; 4-10 leaves each 0.8-1.5 m long; leaflets 15-40 cm long and 2.5-12 cm wide; fruit up to about 2 cm. Stem and leaf figures are from a low-quality compilation."
+  },
+  "appearance": "A small, slender, single-stemmed palm with a thin cane-like stem, sometimes leaning and often propped on stilt roots, topped by a few feather-shaped leaves with broad lance-shaped leaflets. The flower stalks are described as bright orange to cream and hang under the weight of small berries that ripen yellow, orange or red and finally black.",
+  "behaviour": [
+   "Solitary and slender, growing in the shade beneath the canopy rather than reaching it.",
+   "Stems are erect but sometimes lean or lie along the ground; stilt roots are frequent.",
+   "The fruiting stalk becomes pendulous when heavy with fruit."
+  ],
+  "seasonality": "Not found. iNaturalist records near the citadel are few and peak in October (7) and November (6) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: use as understorey dressing in the dark forest along the Hiram Bingham footpath and the river trails: single thin-stemmed palms 1.5-4 m tall, a few per scene, under taller trees. Fronds lift and fall slowly as whole units in light air and drip steadily in mist; individual leaflets twist. Add a hanging orange fruit stalk with dark berries to one plant in ten. Keep it out of the open citadel and the high trails, where records are lacking.",
+  "facts": [
+   {
+    "text": "Kew's Plants of the World Online gives a native range from central Mexico to southern tropical America, including Peru, and calls it a shrub or tree of the wet tropical biome.",
+    "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665826-1"
+   },
+   {
+    "text": "Encyclopedia of Life states that individuals can grow to 4.5 m.",
+    "source": "https://eol.org/pages/1091015"
+   },
+   {
+    "text": "An unattributed compilation describes a solitary stem to 4 m tall and 0.5-3 cm thick, often with stilt roots, 4-10 leaves 0.8-1.5 m long and fruit ripening yellow, orange or red and then black.",
+    "source": "https://www.earth.com/plant-encyclopedia/Angiosperms/Arecaceae/chamaedorea-pinnatifrons/en/"
+   },
+   {
+    "text": "Monteagudo et al. (2021) do not list Chamaedorea among the sanctuary's trees; their palms are Ceroxylon pityrophyllum (2,653 m) and Geonoma undata (2,200 m).",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "27 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/206288"
+   }
+  ],
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665826-1",
+   "https://eol.org/pages/1091015",
+   "https://www.earth.com/plant-encyclopedia/Angiosperms/Arecaceae/chamaedorea-pinnatifrons/en/",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://www.inaturalist.org/taxa/206288",
+   "https://api.inaturalist.org/v1/observations?taxon_id=206288&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Weakest-sourced entry for morphology: the detailed measurements come from an unattributed, partly garbled web compilation and should be replaced by a palm monograph (Palmweb, Henderson or Hodel) if one can be accessed; Palmpedia was behind a sign-in. No elevation range found. Presence at Machu Picchu rests on iNaturalist identifications only. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

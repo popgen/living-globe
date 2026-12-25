@@ -1,0 +1,84 @@
+{
+ "slug": "pacarana",
+ "common_name": "Pacarana",
+ "scientific_name": "Dinomys branickii",
+ "inat_taxon_id": 43837,
+ "inat_url": "https://www.inaturalist.org/taxa/43837",
+ "folder": "wildlife/mammals/pacarana",
+ "photos": [],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "pacarana",
+  "common_name": "Pacarana",
+  "scientific_name": "Dinomys branickii",
+  "inat_taxon_id": 43837,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "picuro mama",
+    "language": "Spanish",
+    "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+   },
+   {
+    "name": "machetero",
+    "language": "Spanish",
+    "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+   }
+  ],
+  "status_at_machu_picchu": "Rare and nocturnal. Sernanp announced it as a new mammal for the sanctuary in December 2023, from camera traps. Three research-grade iNaturalist records within 8 km (one labelled Mandor at 01:11, one near Aguas Calientes, one to the north-west). A daytime visitor would almost never see one.",
+  "where_seen": [
+   "mandor-gardens",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Slopes and valleys of Andean rainforest.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": "head-body 73-79; tail about 19",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "10-15 kg",
+   "notes": "One of the largest living rodents; elevation range not found in the sources fetched."
+  },
+  "appearance": "Heavy, chunky rodent with a large head, short curved ears, a deeply cleft upper lip and many long grey whiskers. Dark brown to blackish above with two broken white stripes along the back and rows of white spots down each side; thick furry tail; flat-footed with four long strong claws on each foot.",
+  "behaviour": [
+   "Mainly nocturnal.",
+   "Slow-moving and mostly ground-living, though it climbs.",
+   "Sits on its haunches to eat, holding food in the forepaws.",
+   "Eats fruits, leaves and stems.",
+   "Solitary or in pairs (ADW); family groups of four or five (Wikipedia).",
+   "Stamps its forefeet, chatters its teeth, whines and hisses."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, 2017 assessment, per Wikipedia and iNaturalist); Animal Diversity Web still shows the older Vulnerable listing.",
+  "animation_notes": "INTERPRETATION: Night scenes in the Mandor or lower riverside forest only. One animal or a pair, moving with a slow, deliberate, flat-footed waddle over rocks and roots; stops, sits back on its haunches like a giant guinea pig and feeds from its forepaws. The white stripes and spots on the dark coat are the identifying feature in torchlight. Scale: body 73-79 cm, as heavy as a medium dog.",
+  "facts": [
+   {
+    "text": "Three research-grade iNaturalist records within 8 km of the citadel, one labelled Mandor and timed 01:11.",
+    "source": "https://www.inaturalist.org/taxa/43837"
+   },
+   {
+    "text": "Sernanp reported Dinomys branickii ('picuro mama' or 'machetero') as a new record for the sanctuary in December 2023, from about 200 camera traps.",
+    "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+   },
+   {
+    "text": "Head-body 730-790 mm, tail about 190 mm, mass 10-15 kg; mainly nocturnal; sits on hind legs to eat; two broken white back stripes and rows of white spots.",
+    "source": "https://animaldiversity.org/accounts/Dinomys_branickii/"
+   },
+   {
+    "text": "Described as slow-moving and climbing; family groups of four or five; Least Concern (2017 assessment).",
+    "source": "https://en.wikipedia.org/wiki/Pacarana"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/43837",
+   "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx",
+   "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/",
+   "https://animaldiversity.org/accounts/Dinomys_branickii/",
+   "https://en.wikipedia.org/wiki/Pacarana"
+  ],
+  "confidence_notes": "Group size conflicts between sources (solitary or pairs versus families of four or five). Conservation category conflicts between ADW (older, Vulnerable) and the current listing. Not in the 2020 Ministry mammal list, consistent with the 2023 first record. No elevation range or shoulder height found. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

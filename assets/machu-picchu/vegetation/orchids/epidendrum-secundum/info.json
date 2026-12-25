@@ -1,0 +1,358 @@
+{
+ "slug": "epidendrum-secundum",
+ "common_name": "Epidendrum secundum",
+ "scientific_name": "Epidendrum secundum",
+ "inat_taxon_id": 1484554,
+ "inat_url": "https://www.inaturalist.org/taxa/1484554",
+ "folder": "vegetation/orchids/epidendrum-secundum",
+ "photos": [
+  "epidendrum-secundum-1.jpg",
+  "epidendrum-secundum-2.jpg",
+  "epidendrum-secundum-3.jpg",
+  "epidendrum-secundum-4.jpg",
+  "epidendrum-secundum-5.jpg",
+  "epidendrum-secundum-6.jpg",
+  "epidendrum-secundum-7.jpg",
+  "epidendrum-secundum-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311125327",
+   "observed_on": "2025-09-02",
+   "place": "Bajada a Mallapampa, Pasco",
+   "km_from_citadel": 452.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 561629944,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561629944/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311125327",
+   "observed_on": "2025-09-02",
+   "place": "Bajada a Mallapampa, Pasco",
+   "km_from_citadel": 452.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 561658989,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561658989/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311125327",
+   "observed_on": "2025-09-02",
+   "place": "Bajada a Mallapampa, Pasco",
+   "km_from_citadel": 452.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 561667092,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/561667092/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/326990956",
+   "observed_on": "2025-11-17",
+   "place": "CDS Oxapampa",
+   "km_from_citadel": 422.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 592320774,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/592320774/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/326990956",
+   "observed_on": "2025-11-17",
+   "place": "CDS Oxapampa",
+   "km_from_citadel": 422.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 592320821,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/592320821/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/326990956",
+   "observed_on": "2025-11-17",
+   "place": "CDS Oxapampa",
+   "km_from_citadel": 422.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 592320851,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/592320851/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/137819291",
+   "observed_on": "2022-08-24",
+   "place": "Hacienda Armorique, La Merced",
+   "km_from_citadel": 385.8,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 235444102,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235444102/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/137819291",
+   "observed_on": "2022-08-24",
+   "place": "Hacienda Armorique, La Merced",
+   "km_from_citadel": 385.8,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 235444147,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235444147/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/137819291",
+   "observed_on": "2022-08-24",
+   "place": "Hacienda Armorique, La Merced",
+   "km_from_citadel": 385.8,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 235444204,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/235444204/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/175661902",
+   "observed_on": "2023-07-29",
+   "place": "Amazilia Bioreserva, Amazonas",
+   "km_from_citadel": 942.8,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 305295855,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/305295855/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/286177879",
+   "observed_on": "2025-06-01",
+   "place": "Ventanillas de Combayo, Cajamarca",
+   "km_from_citadel": 927.4,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 514451029,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514451029/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/286177879",
+   "observed_on": "2025-06-01",
+   "place": "Ventanillas de Combayo, Cajamarca",
+   "km_from_citadel": 927.4,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 514451059,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514451059/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/286177879",
+   "observed_on": "2025-06-01",
+   "place": "Ventanillas de Combayo, Cajamarca",
+   "km_from_citadel": 927.4,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 514451081,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514451081/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/252658106",
+   "observed_on": "2024-11-22",
+   "place": "06225, Perú",
+   "km_from_citadel": 924.4,
+   "observer": "wilart",
+   "license": "cc-by",
+   "attribution": "(c) Wilson Alexander Arteaga Mejía, some rights reserved (CC BY)",
+   "photo_id": 452322272,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/452322272/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/252658106",
+   "observed_on": "2024-11-22",
+   "place": "06225, Perú",
+   "km_from_citadel": 924.4,
+   "observer": "wilart",
+   "license": "cc-by",
+   "attribution": "(c) Wilson Alexander Arteaga Mejía, some rights reserved (CC BY)",
+   "photo_id": 452322290,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/452322290/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/252658106",
+   "observed_on": "2024-11-22",
+   "place": "06225, Perú",
+   "km_from_citadel": 924.4,
+   "observer": "wilart",
+   "license": "cc-by",
+   "attribution": "(c) Wilson Alexander Arteaga Mejía, some rights reserved (CC BY)",
+   "photo_id": 452322306,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/452322306/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/301362846",
+   "observed_on": "2025-07-26",
+   "place": "Leymebamba, Amazonas",
+   "km_from_citadel": 911.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 543043642,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543043642/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/301362846",
+   "observed_on": "2025-07-26",
+   "place": "Leymebamba, Amazonas",
+   "km_from_citadel": 911.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 543043702,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543043702/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/301362846",
+   "observed_on": "2025-07-26",
+   "place": "Leymebamba, Amazonas",
+   "km_from_citadel": 911.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 543043761,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/543043761/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/81520804",
+   "observed_on": "2021-06-02",
+   "place": "Jirón Bolívar, Moyobamba, Departamento de San Martín, PE",
+   "km_from_citadel": 922.7,
+   "observer": "manimiranda",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
+   "photo_id": 133723882,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/133723882/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/81520804",
+   "observed_on": "2021-06-02",
+   "place": "Jirón Bolívar, Moyobamba, Departamento de San Martín, PE",
+   "km_from_citadel": 922.7,
+   "observer": "manimiranda",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
+   "photo_id": 133723894,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/133723894/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "winay-wayna-crucifix-orchid",
+  "common_name": "Wiñay Wayna (crucifix orchid, lopsided star orchid)",
+  "scientific_name": "Epidendrum secundum",
+  "inat_taxon_id": 130068,
+  "group": "orchid",
+  "local_names": [
+   {
+    "name": "Wiñay Wayna",
+    "language": "Quechua",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Published surveys rank it as the commonest orchid on the access routes: the 2024 Wiñaywayna-sector survey found it the most abundant (125 plants, 9.75% of all orchids counted) and most frequent species (8 of 11 routes), and the 2003 Wiñay Wayna study names it among the near year-round bloomers. Inkaterra lists the local plant as 'Epidendrum aff. secundum'. By contrast iNaturalist has only 2 research-grade records (7 records of any grade) within 8 km of the citadel as of 2026-12-24, probably because local plants are identified there under other names in the group. The specific claim that it is common on the citadel's walls was NOT confirmed by any source fetched.",
+  "where_seen": [
+   "sanctuary-wide",
+   "winay-wayna",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Reed-stemmed orchid that usually grows in the ground or on rock, sometimes on trees, in montane forest and on disturbed, open ground such as roadsides (species in general). At Machu Picchu Pueblo: terrestrial / lithophytic, sometimes epiphytic (Inkaterra guide).",
+  "elevation_range_m": "600-3200",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Large plant; stem height not found. Flower 2.8 x 2.5 cm on the Machu Picchu plant (Inkaterra guide, 'aff. secundum'); about 1.2 cm (orchidspecies.com); sepals about 14 x 4 mm in Brazil (Pansarin and Amaral 2008). Flower head on a stalk up to 40 cm (Inkaterra guide). Leaf length not found."
+  },
+  "appearance": "Clump of thin, erect, leafy reed-like stems, each ending in a long bare stalk topped by a dense rounded cluster of many small star-shaped flowers held with the fringed three-lobed lip uppermost. Colour varies across the species (lilac, pink, red, orange, yellow, white); the plants studied in Brazil are pink with a white lip callus. The colour of the Machu Picchu plants was not stated in the text sources fetched.",
+  "behaviour": [
+   "Flowers open a few at a time over a long period: in Brazil one stem carried up to about 130 flowers in total and each flower lasted about 7 days (Pansarin and Amaral 2008).",
+   "Pollinated by deceit: the flower has a nectar-like tube but no nectar; in Brazil day-flying butterflies (skippers and nymphalids, some pierids and lycaenids) were the pollinators, bumblebees and a bee-fly visited without removing pollen, and no hummingbirds were seen, although older reports elsewhere mention hummingbirds (Pansarin and Amaral 2008; not Machu Picchu data).",
+   "Often grows terrestrially and colonises disturbed, open ground; tolerates light frost (Wikipedia)."
+  ],
+  "seasonality": "Machu Picchu: flowers almost year-round (Inkaterra guide; all 12 months in Inkaterra's calendar; nearly year-round at Wiñay Wayna, Moscoso et al. 2003). Brazil: year-round with a peak September-January. orchidspecies.com: any time of year.",
+  "conservation_status": "No IUCN assessment found on the pages fetched (iNaturalist lists no conservation status).",
+  "animation_notes": "Interpretation: use as the default background orchid of sunny trail edges, rocky banks and open slopes across the sanctuary, in loose stands of several stems, in flower in any month. Stems are stiff and the ball of flowers bobs on its long stalk in wind. Butterflies settling briefly on the flower heads are the best-supported visitor (from Brazil). Showing it rooted in the citadel's Inca walls is plausible given its rock-growing habit but is not confirmed by the sources read; check site photos first.",
+  "facts": [
+   {
+    "text": "Known at Machu Picchu as Wiñay Wayna, Quechua for 'forever young'; the local plant (listed as Epidendrum aff. secundum) is terrestrial / lithophytic, sometimes epiphytic, with an apical raceme up to 40 cm and flowers 2.8 x 2.5 cm, blooming almost year-round.",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "text": "Most abundant (125 plants, 9.75% relative abundance) and most frequent (8 of 11 routes) orchid in a 2024 survey of access routes in the Wiñaywayna sector.",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026"
+   },
+   {
+    "text": "Named among the orchids that flower almost all year at Wiñay Wayna.",
+    "source": "https://www.lyonia.org/Archives/Lyonia%203(2)%202003(145-308)/Moscoso%20Zambrano,%20D.,%20%20N.%20Salinas%20Revilla%20&%20W.%20Nauray%20Huari%201%3B%20Lyonia%203(2)%202003(273-282).pdf"
+   },
+   {
+    "text": "The flower was mentioned by Garcilaso de la Vega, and in 1942 Julio C. Tello named the Wiñay Wayna archaeological complex after the orchids abundant there.",
+    "source": "https://andina.pe/ingles/noticia-machu-picchu-conoce-diversidad-orquideas-alberga-santuario-historico-669060.aspx"
+   },
+   {
+    "text": "A reed-stemmed species complex with dozens of varieties, some possibly deserving species rank; flowers lilac, red, orange or yellow, non-resupinate, in a congested raceme; occurs in montane forest including Cusco.",
+    "source": "https://en.wikipedia.org/wiki/Epidendrum_secundum"
+   },
+   {
+    "text": "Large reed-stem terrestrial at 600-3200 m with a long terminal, densely many-flowered inflorescence; blooms at any time of year; red, white, light yellow and rose forms are pictured.",
+    "source": "https://orchidspecies.com/episecundum.htm"
+   },
+   {
+    "text": "In Brazil it is pollinated by butterflies through deceit (no nectar), is self-compatible but needs a pollinator, and sets few fruits (about 4.6-7.5%).",
+    "source": "https://sites.ffclrp.usp.br/lbmbp/app/webroot/arquivos/papers/Artigo_Epidendrum_secundum.pdf"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/130068",
+   "https://orchidspecies.com/episecundum.htm",
+   "https://en.wikipedia.org/wiki/Epidendrum_secundum",
+   "https://sites.ffclrp.usp.br/lbmbp/app/webroot/arquivos/papers/Artigo_Epidendrum_secundum.pdf",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://inkaterra.com/newsletters/2014/Mayo/ING/MP_ORQUIDEAS_calendarioe.pdf",
+   "https://www.inkaterra.com/newsletters/2015/mayo/Orquideas_PDF_SE.pdf",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://www.lyonia.org/Archives/Lyonia%203(2)%202003(145-308)/Moscoso%20Zambrano,%20D.,%20%20N.%20Salinas%20Revilla%20&%20W.%20Nauray%20Huari%201%3B%20Lyonia%203(2)%202003(273-282).pdf",
+   "https://andina.pe/ingles/noticia-machu-picchu-conoce-diversidad-orquideas-alberga-santuario-historico-669060.aspx",
+   "https://www.peru-explorer.com/inca_trail/inca_trail_orchids.htm",
+   "https://api.inaturalist.org/v1/observations?taxon_id=130068&lat=-13.1631&lng=-72.545&radius=8"
+  ],
+  "confidence_notes": "iNaturalist taxon id 130068 was found by name search. Taxonomy doubt: E. secundum is a species complex; Inkaterra's botanists label the Machu Picchu plant 'aff. secundum' (close to, not certainly, that species), and iNaturalist identifiers file most similar local plants under other names (for example E. syringothyrsus, 49 records), so 'common' rests on the two field surveys, not on iNaturalist. The 'common on the citadel's walls' statement is unverified. orchidspecies.com marks Peru with a question mark in the range. Flower-size figures differ widely between sources, consistent with more than one entity. Pollination data are from Brazil. Stem height and leaf length not found."
+ },
+ "research_file": "references/research/orchids.json"
+}

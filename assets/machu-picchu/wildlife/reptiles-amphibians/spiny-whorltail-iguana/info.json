@@ -1,0 +1,583 @@
+{
+ "slug": "spiny-whorltail-iguana",
+ "common_name": "Spiny Whorltail Iguana",
+ "scientific_name": "Stenocercus crassicaudatus",
+ "inat_taxon_id": 39040,
+ "inat_url": "https://www.inaturalist.org/taxa/39040",
+ "folder": "wildlife/reptiles-amphibians/spiny-whorltail-iguana",
+ "photos": [
+  "spiny-whorltail-iguana-1.jpg",
+  "spiny-whorltail-iguana-2.jpg",
+  "spiny-whorltail-iguana-3.jpg",
+  "spiny-whorltail-iguana-4.jpg",
+  "spiny-whorltail-iguana-5.jpg",
+  "spiny-whorltail-iguana-6.jpg",
+  "spiny-whorltail-iguana-7.jpg",
+  "spiny-whorltail-iguana-8.jpg"
+ ],
+ "cutout": "spiny-whorltail-iguana-cutout.webp",
+ "openly_licensed_local_observations": 54,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/36609495",
+   "observed_on": "2010-12-17",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "matthias55",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 57892032,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57892032/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/36609495",
+   "observed_on": "2010-12-17",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "matthias55",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 57892035,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57892035/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19796439",
+   "observed_on": "2009-09-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "steven-cyclist",
+   "license": "cc-by",
+   "attribution": "(c) Steven Bodzin, some rights reserved (CC BY)",
+   "photo_id": 30511082,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30511082/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95334696",
+   "observed_on": "2021-09-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 158255261,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158255261/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/227632341",
+   "observed_on": "1999-07-06",
+   "place": null,
+   "km_from_citadel": null,
+   "observer": "robhallock",
+   "license": "cc-by",
+   "attribution": "(c) Robert M Hallock, some rights reserved (CC BY)",
+   "photo_id": 403845253,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/403845253/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/204281451",
+   "observed_on": "2017-06-08",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "dieterschulten",
+   "license": "cc-by",
+   "attribution": "(c) Dieter Schulten, some rights reserved (CC BY)",
+   "photo_id": 361056681,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/361056681/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/413720555",
+   "observed_on": "2026-11-05",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "lil_ashmoney",
+   "license": "cc-by",
+   "attribution": "(c) lil_ashmoney, some rights reserved (CC BY)",
+   "photo_id": 761505606,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/761505606/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/369546163",
+   "observed_on": "2026-05-09",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "wairambar_rainforest",
+   "license": "cc-by",
+   "attribution": "(c) Wairambar Rainforest, some rights reserved (CC BY)",
+   "photo_id": 675032267,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/675032267/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/369546163",
+   "observed_on": "2026-05-09",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "wairambar_rainforest",
+   "license": "cc-by",
+   "attribution": "(c) Wairambar Rainforest, some rights reserved (CC BY)",
+   "photo_id": 675033674,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/675033674/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/327551898",
+   "observed_on": "2025-11-05",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "andre_ambrozio",
+   "license": "cc-by",
+   "attribution": "(c) André Ambrozio, some rights reserved (CC BY)",
+   "photo_id": 593437986,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/593437986/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/327551898",
+   "observed_on": "2025-11-05",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "andre_ambrozio",
+   "license": "cc-by",
+   "attribution": "(c) André Ambrozio, some rights reserved (CC BY)",
+   "photo_id": 593437937,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/593437937/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883453",
+   "observed_on": "2025-02-24",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474139368,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474139368/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/251389486",
+   "observed_on": "2024-11-11",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "ingvildriska",
+   "license": "cc-by",
+   "attribution": "(c) Ingvild Riska, some rights reserved (CC BY)",
+   "photo_id": 449803037,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449803037/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/251389486",
+   "observed_on": "2024-11-11",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "ingvildriska",
+   "license": "cc-by",
+   "attribution": "(c) Ingvild Riska, some rights reserved (CC BY)",
+   "photo_id": 449803062,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449803062/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/65712621",
+   "observed_on": "2020-11-22",
+   "place": "La Convención, PE-CS, PE",
+   "km_from_citadel": null,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 105810336,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105810336/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/131506849",
+   "observed_on": "2012-11-14",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "lokal_profil",
+   "license": "cc-by",
+   "attribution": "(c) Lokal_Profil, some rights reserved (CC BY)",
+   "photo_id": 223805542,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/223805542/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883516",
+   "observed_on": "2025-02-24",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474141056,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474141056/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/36609501",
+   "observed_on": "2010-12-17",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "matthias55",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 57892058,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57892058/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "http://www.inaturalist.org/observations/513839",
+   "observed_on": "2014-01-27",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "loarie",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 654409,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/654409/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/228717723",
+   "observed_on": "2024-07-07",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "ansnz",
+   "license": "cc-by",
+   "attribution": "(c) Ana Sánchez, some rights reserved (CC BY)",
+   "photo_id": 405902738,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/405902738/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/362598218",
+   "observed_on": "2026-03-08",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 661801536,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/661801536/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/362598218",
+   "observed_on": "2026-03-08",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 661801585,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/661801585/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313377",
+   "observed_on": "2013-01-06",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29690858,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29690858/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313377",
+   "observed_on": "2013-01-06",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29690857,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29690857/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/342407784",
+   "observed_on": "2026-02-21",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 623537216,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/623537216/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/329466611",
+   "observed_on": "2024-08-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "djrodriguez13",
+   "license": "cc-by",
+   "attribution": "(c) Diego Rodriguez, some rights reserved (CC BY)",
+   "photo_id": 597224005,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/597224005/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/249723319",
+   "observed_on": "2024-07-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 446461512,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/446461512/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/249723319",
+   "observed_on": "2024-07-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 446461510,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/446461510/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/101066279",
+   "observed_on": "2021-11-13",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "stekkelpak",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 168743833,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168743833/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/201068260",
+   "observed_on": "2022-05-17",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "gonrome",
+   "license": "cc-by",
+   "attribution": "(c) Gonzalo Romero, some rights reserved (CC BY)",
+   "photo_id": 354867097,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/354867097/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883502",
+   "observed_on": "2025-02-24",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474140779,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474140779/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/101082404",
+   "observed_on": "2021-11-13",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "stekkelpak",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 168773462,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168773462/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883522",
+   "observed_on": "2025-02-24",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474141159,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474141159/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/367848341",
+   "observed_on": "2026-06-02",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "marina_d",
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "photo_id": 671799534,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/671799534/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/367848341",
+   "observed_on": "2026-06-02",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "marina_d",
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "photo_id": 671799547,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/671799547/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/142210803",
+   "observed_on": "2022-11-14",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "seanvanderluit",
+   "license": "cc-by",
+   "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+   "photo_id": 243778226,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243778226/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/38377497",
+   "observed_on": "2005-09-25",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "sandykeller",
+   "license": "cc-by",
+   "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+   "photo_id": 60985766,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60985766/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/306053404",
+   "observed_on": "2025-08-13",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "opaxonfire",
+   "license": "cc-by",
+   "attribution": "(c) Jacob Roetscher, some rights reserved (CC BY)",
+   "photo_id": 551961815,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/551961815/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/362598224",
+   "observed_on": "2026-03-08",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 661801696,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/661801696/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/362598224",
+   "observed_on": "2026-03-08",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 661801699,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/661801699/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "spiny-whorltail-iguana",
+  "common_name": "Spiny Whorltail Iguana",
+  "scientific_name": "Stenocercus crassicaudatus",
+  "inat_taxon_id": 39040,
+  "group": "reptile",
+  "local_names": [],
+  "status_at_machu_picchu": "The reptile most often recorded at the site: 262 research-grade iNaturalist records within 8 km, in every month. iNaturalist hides the coordinates of all of them, so position within the site comes only from observer notes, which mention lizards sunning on the stone blocks of the sanctuary, on a rock wall, in the temple area, and also in hotel grounds in Aguas Calientes. Evidence of abundance is iNaturalist counts only.",
+  "where_seen": [
+   "agricultural-terraces",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Large rock piles and rocky cliffs in the upper Urubamba valley; at Machu Picchu, stone walls and boulders.",
+  "elevation_range_m": "1060-2404 (Torres-Carvajal 2007); the citadel is at 2430",
+  "size": {
+   "length_cm": "snout-vent up to 9.5 (males) or 8.5 (females); total about 22-25 with tail",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Total length is my arithmetic from the published tail share (57-62% of total length) applied to the largest male; one observer independently estimated 20-25 cm. No weight found."
+  },
+  "appearance": "Stout grey or brown lizard densely marked with black spots, with a thick tail ringed by whorls of spiny scales (the name means 'thick-tailed'). The tail is longer than the body and not flattened sideways. Sex differences in colour are not described in the source read.",
+  "behaviour": [
+   "Basks in sunny spots on stones and wall blocks at Machu Picchu.",
+   "Local records are strongly daytime: 83% of 213 local-time-stamped records fall between 07:00 and 14:59, peaking 09:00-11:59.",
+   "Lives on rock: the species is associated with large rock piles and cliffs.",
+   "One observer photographed two wrestling in the morning (08:07).",
+   "Lays eggs."
+  ],
+  "seasonality": "Recorded in every month; fewest records in January (6) against 21-32 per month from May to December, which may reflect weather or visitor numbers rather than the lizard.",
+  "conservation_status": "Least Concern (IUCN, 2016 assessment); known only from Cusco region, Peru.",
+  "animation_notes": "INTERPRETATION: The default small animal of the walls. Place single lizards (occasionally two near each other) flat against sun-facing granite blocks, wall tops and boulder faces, 0.3-2 m up, from mid-morning once the stone is in sun; none in rain or dense mist. Pose: body pressed to the rock, head raised, motionless for long spells, with an occasional head-bob or short push-up. Movement: a sudden straight dart of a metre or so into a joint between stones when a shadow passes, then a head reappearing. Rarely, two males face off and grapple. Scale: about a hand's length including tail (22-25 cm).",
+  "facts": [
+   {
+    "text": "262 research-grade iNaturalist records within 8 km of the citadel, all with obscured coordinates.",
+    "source": "https://www.inaturalist.org/taxa/39040"
+   },
+   {
+    "text": "Maximum snout-vent length 95 mm in males and 85 mm in females; tail 57-62% of total length with spinose scales in whorls; grey or brown with numerous black spots; found on large rock piles and rocky cliffs at 1,060-2,404 m; occurs together with S. ochoai.",
+    "source": "https://tb.plazi.org/GgServer/xml/467D8791FFA1FF8BFD61FD7514BCFB1E"
+   },
+   {
+    "text": "Known from south-east Peru (Cusco); type locality given as Urubamba; egg-laying; the name refers to its thick tail.",
+    "source": "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=crassicaudatus"
+   },
+   {
+    "text": "Described by Tschudi in 1845; Least Concern on the 2016 assessment.",
+    "source": "https://en.wikipedia.org/wiki/Stenocercus_crassicaudatus"
+   },
+   {
+    "text": "An observer noted them sunning on the stone blocks of the sanctuary.",
+    "source": "https://www.inaturalist.org/observations/2362097"
+   },
+   {
+    "text": "An observer noted one on a rock wall at Machu Picchu, the only live reptile seen in eight days in Peru.",
+    "source": "https://www.inaturalist.org/observations/104012278"
+   },
+   {
+    "text": "An observer recorded the same lizards at a hotel in Machu Picchu Pueblo as well as at the ruins.",
+    "source": "https://www.inaturalist.org/observations/48310047"
+   },
+   {
+    "text": "A nature blogger describes them basking in sunny spots on the stones of Machu Picchu.",
+    "source": "https://earthstar.blog/2016/10/26/lizards-of-machu-picchu/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/39040",
+   "https://tb.plazi.org/GgServer/xml/467D8791FFA1FF8BFD61FD7514BCFB1E",
+   "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=crassicaudatus",
+   "https://en.wikipedia.org/wiki/Stenocercus_crassicaudatus",
+   "https://earthstar.blog/2016/10/26/lizards-of-machu-picchu/",
+   "https://www.inaturalist.org/observations/2362097",
+   "https://www.inaturalist.org/observations/104012278",
+   "https://www.inaturalist.org/observations/48310047",
+   "https://www.inaturalist.org/observations/227594888",
+   "https://www.inaturalist.org/observations/406009402"
+  ],
+  "confidence_notes": "The 2007 revision's upper elevation (2,404 m) is just below the citadel (2,430 m), and it does not list Machu Picchu as a locality; the identification at the ruins rests on iNaturalist community IDs. S. ochoai also occurs here and the two can be confused: this species has spiny tail whorls and no green, while male S. ochoai show lime-green sides. Diet, clutch size and male or female colours were not found (the Reptile Database has withdrawn its descriptions). 'agricultural-terraces' is my inferred placement for 'stone walls of the ruins'; no source names a sector. No local name found. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "brugmansia-arborea",
+ "common_name": "Angel's Trumpet",
+ "scientific_name": "Brugmansia arborea",
+ "inat_taxon_id": 126914,
+ "inat_url": "https://www.inaturalist.org/taxa/126914",
+ "folder": "vegetation/plants/brugmansia-arborea",
+ "photos": [
+  "brugmansia-arborea-1.jpg",
+  "brugmansia-arborea-2.jpg",
+  "brugmansia-arborea-3.jpg",
+  "brugmansia-arborea-4.jpg",
+  "brugmansia-arborea-5.jpg",
+  "brugmansia-arborea-6.jpg",
+  "brugmansia-arborea-7.jpg",
+  "brugmansia-arborea-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 5,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/98809985",
+   "observed_on": "2021-10-20",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 1.7,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 164596211,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/164596211/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/136937639",
+   "observed_on": "2022-09-10",
+   "place": "Chachapoyas Province, Peru",
+   "km_from_citadel": 911.1,
+   "observer": "arneholgersson",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 233785189,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/233785189/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/355789991",
+   "observed_on": "2026-04-27",
+   "place": "368, Huaraz 02002, Peru",
+   "km_from_citadel": 673.6,
+   "observer": "isaaa45",
+   "license": "cc-by-sa",
+   "attribution": "(c) isaaa45, some rights reserved (CC BY-SA)",
+   "photo_id": 648832113,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/648832113/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20150529",
+   "observed_on": "2014-09-26",
+   "place": "Salkantay Trail  Chaullay campsite",
+   "km_from_citadel": 22.2,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31081757,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31081757/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/411977052",
+   "observed_on": "2026-10-31",
+   "place": "Colegio Jean Piaget, Huaraz 02001, Perú",
+   "km_from_citadel": 672.7,
+   "observer": "liz1299",
+   "license": "cc-by-sa",
+   "attribution": "(c) Lizet Mayli Mejía Penadillo, some rights reserved (CC BY-SA)",
+   "photo_id": 757970404,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/757970404/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "angels-trumpet",
+  "common_name": "Angel's trumpet",
+  "scientific_name": "Brugmansia arborea",
+  "inat_taxon_id": 126914,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "21 research-grade iNaturalist records within 8 km, around the citadel margins (8) and Machu Picchu Pueblo (4). The 2021 tree catalogue lists it for the sanctuary at 2,200 m, together with Brugmansia sanguinea. Because the IUCN classes the species as Extinct in the Wild, plants here are best treated as cultivated or persisting from cultivation rather than truly wild.",
+  "where_seen": [
+   "agricultural-terraces",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Andean slopes at 2,000-3,000 m with 400-1,400 mm of rain a year; the hardiest angel's trumpet for cold and drought. Around settlements and paths at Machu Picchu.",
+  "elevation_range_m": "2000-3000",
+  "size": {
+   "length_cm": 17,
+   "height_cm": 700,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shrub or small tree to 7 m. Flowers 12-17 cm long, the shortest in the genus. Fruit egg-shaped, about 6 cm long and 4.5 cm wide."
+  },
+  "appearance": "An evergreen shrub or small tree with ovate, coarsely toothed leaves; leaves, young shoots and flower stalks are covered in fine white down. The trumpet flowers are white to ivory or cream, 12-17 cm long, and held nodding to almost horizontal rather than hanging straight down. The calyx is very long, slit down one side and reaches nearly to the mouth of the trumpet.",
+  "behaviour": [
+   "Flowers nod or sit nearly horizontal; they are not fully pendulous like most other angel's trumpets.",
+   "Flowers are produced almost continuously in small numbers instead of in big flushes.",
+   "The scent strengthens in the evening and the flowers are usually pollinated by moths."
+  ],
+  "seasonality": "Flowers almost continuously through the year (Wikipedia). iNaturalist records near the citadel are spread thinly across almost every month.",
+  "conservation_status": "Extinct in the Wild (IUCN 2014, as cited on Wikipedia; the iNaturalist taxon record also shows EW).",
+  "animation_notes": "INTERPRETATION: place one or two shrubs 2-4 m tall beside buildings, garden edges and path sides at Machu Picchu Pueblo and along the lower trails, not in closed forest. A few white trumpets at a time, held outward and slightly down, swinging gently from the stalk. A dusk scene could show a large hawkmoth hovering at a trumpet, since moth pollination and evening scent are sourced, though no moth species is. Label it as a cultivated or persisting plant.",
+  "facts": [
+   {
+    "text": "Wikipedia describes an evergreen shrub or small tree to 7 m with white to cream, strongly fragrant trumpet flowers 12-17 cm long that are nodding to sub-horizontal.",
+    "source": "https://en.wikipedia.org/wiki/Brugmansia_arborea"
+   },
+   {
+    "text": "It flowers almost continuously in small numbers, its fragrance is strongest in the evening and it is usually moth-pollinated.",
+    "source": "https://en.wikipedia.org/wiki/Brugmansia_arborea"
+   },
+   {
+    "text": "The IUCN lists it as Extinct in the Wild (assessment cited as 2014); the Wikipedia article is flagged for contradicting itself on this, since it also gives a native range in the Andes from southern Colombia to northern Chile at 2,000-3,000 m.",
+    "source": "https://en.wikipedia.org/wiki/Brugmansia_arborea"
+   },
+   {
+    "text": "Monteagudo et al. (2021) list Brugmansia arborea and B. sanguinea for the sanctuary, both at 2,200 m.",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "21 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/126914"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Brugmansia_arborea",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://www.inaturalist.org/taxa/126914",
+   "https://api.inaturalist.org/v1/observations?taxon_id=126914&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Native-or-introduced is genuinely unclear: Andean in origin, but assessed as no longer existing in the wild, so the Machu Picchu plants are probably cultivated or escaped. No source was found on whether site managers regard it as planted. Photographs labelled B. arborea are often other white Brugmansia species or hybrids. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

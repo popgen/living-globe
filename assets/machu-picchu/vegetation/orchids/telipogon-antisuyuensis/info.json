@@ -1,0 +1,169 @@
+{
+ "slug": "telipogon-antisuyuensis",
+ "common_name": "Telipogon antisuyuensis",
+ "scientific_name": "Telipogon antisuyuensis",
+ "inat_taxon_id": 1037253,
+ "inat_url": "https://www.inaturalist.org/taxa/1037253",
+ "folder": "vegetation/orchids/telipogon-antisuyuensis",
+ "photos": [
+  "telipogon-antisuyuensis-1.jpg",
+  "telipogon-antisuyuensis-2.jpg",
+  "telipogon-antisuyuensis-3.jpg",
+  "telipogon-antisuyuensis-4.jpg",
+  "telipogon-antisuyuensis-5.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/300039395",
+   "observed_on": "2022-05-14",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 21.2,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 540579172,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540579172/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/300039395",
+   "observed_on": "2022-05-14",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 21.2,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 540579171,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/540579171/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312681057",
+   "observed_on": "2022-05-22",
+   "place": "Calca, Perú",
+   "km_from_citadel": 55.9,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 564570540,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564570540/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312681057",
+   "observed_on": "2022-05-22",
+   "place": "Calca, Perú",
+   "km_from_citadel": 55.9,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 564570577,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564570577/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/298856409",
+   "observed_on": "2022-04-10",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 16.7,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538351826,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538351826/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/298856409",
+   "observed_on": "2022-04-10",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 16.7,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538351863,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538351863/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/298856409",
+   "observed_on": "2022-04-10",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 16.7,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538351899,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538351899/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "antisuyu-telipogon",
+  "common_name": "Antisuyu telipogon",
+  "scientific_name": "Telipogon antisuyuensis",
+  "inat_taxon_id": 1037253,
+  "group": "orchid",
+  "local_names": [],
+  "status_at_machu_picchu": "Scarce small epiphyte. Five research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), two labelled 'Inca Trail' and one at the Inkaterra hotel. The original 2008 description cites specimens from Wiñay Wayna and Machu Picchu. It is one of the 16 species in Inkaterra's field guide.",
+  "where_seen": [
+   "winay-wayna",
+   "inti-punku-sun-gate",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Tufted epiphyte of cloud forest; recorded hosts include Alnus acuminata, Baccharis, the tree fern Cyathea pallescens, Clusia, Hedyosmum, Miconia and Myrsine (original description). Sometimes terrestrial at Machu Picchu Pueblo (Inkaterra guide).",
+  "elevation_range_m": "2500-3400",
+  "size": {
+   "length_cm": "leaves 5-8",
+   "height_cm": "about 15",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Plant about 15 cm tall, stem to 4 cm. Leaves 5-8 cm long, 1.2-2 cm wide. Flower stalk 5-10 cm with 2-4 flowers, usually 1-2 open at a time. Flower 4.5-5 cm across (original description); 3.7 x 4.3 cm (Inkaterra guide)."
+  },
+  "appearance": "Miniature tufted plant with a few lance-shaped leaves and a short winged stalk bearing one or two open flowers that are large for the plant: flat and roughly triangular, whitish turning lemon-yellow towards the edges with thick purple veins, lime-green sepals behind, and a dark purple, heart-shaped, bristly centre (callus and column).",
+  "behaviour": [
+   "Flowers open in succession, usually one or two at a time out of 2-4 per stalk (original description).",
+   "Grows on trunks and branches of cloud-forest trees and tree ferns (original description).",
+   "Genus level: Telipogon flowers offer no reward and are thought to attract male tachinid flies by sexual deception; in the one studied species (T. peruvianus, Cusco, 2800-3000 m) males circled the flower, touched or landed on it for under about five seconds, and visited only in the morning between about 08:00 and 13:00 (Martel et al. 2016). Not observed for this species."
+  ],
+  "seasonality": "February-June (original description). Machu Picchu Pueblo: March-June and October (Inkaterra guide). iNaturalist research-grade records within 8 km by month: April 1, May 2, July 1, August 1. orchidspecies.com: summer through fall.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "Interpretation: a tiny plant on a mossy branch or tree-fern trunk at about head height in cloud forest near Wiñay Wayna, with a single 5 cm veined flower facing outward. For life, a bristly fly could circle once or twice and touch down on the dark centre for a few seconds on a sunny morning; this is extrapolated from a related species and should be labelled as such.",
+  "facts": [
+   {
+    "text": "Described in 2008 from Valle de Lares, Calca, Cusco (type collected at 2564 m), with further specimens cited from Wiñay Wayna and Machu Picchu and from La Convención at 3400 m; named for Antisuyu, the eastern quarter of the Inca realm.",
+    "source": "https://rjb.revistas.csic.es/index.php/rjb/article/download/247/243/244"
+   },
+   {
+    "text": "Epiphytic, tufted, about 15 cm tall; leaves 5-8 x 1.2-2 cm; flowers 4.5-5 cm across with lime-green sepals, whitish to lemon-yellow petals and lip with thick purple veins, and a dark purple hairy heart-shaped callus; flowers February-June at 2500-3400 m.",
+    "source": "https://rjb.revistas.csic.es/index.php/rjb/article/download/247/243/244"
+   },
+   {
+    "text": "At Machu Picchu Pueblo: small epiphyte, sometimes terrestrial, flower 3.7 x 4.3 cm, blooming March-June and October.",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "text": "Earlier specimens had been misidentified as Telipogon papilio; the page also notes it may be the same as T. vargasii.",
+    "source": "https://orchidspecies.com/telantisuyuensis.htm"
+   },
+   {
+    "text": "In Telipogon peruvianus, only male tachinid flies (Eudejeania) pollinated the flowers, in brief morning visits; the flower's callus and column roughly resemble a female fly.",
+    "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5094723/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/1037253",
+   "https://orchidspecies.com/telantisuyuensis.htm",
+   "https://rjb.revistas.csic.es/index.php/rjb/article/download/247/243/244",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5094723/",
+   "https://www.inkaterra.com/newsletters/2015/mayo/Orquideas_PDF_SE.pdf",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=1037253&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=1037253&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Taxonomy doubt: orchidspecies.com flags possible identity with Telipogon vargasii, and older Machu Picchu material was filed under T. papilio. Flower size differs slightly between the description and the Inkaterra guide. Pollination is extrapolated from another species in the genus. Only five local iNaturalist records, one with obscured coordinates. orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}

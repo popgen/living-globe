@@ -1,0 +1,223 @@
+{
+ "slug": "erythrina-falcata-pisonay",
+ "common_name": "Pisonay (Brazilian coral tree)",
+ "scientific_name": "Erythrina falcata",
+ "inat_taxon_id": 479632,
+ "inat_url": "https://www.inaturalist.org/taxa/479632",
+ "folder": "vegetation/plants/erythrina-falcata-pisonay",
+ "photos": [
+  "erythrina-falcata-pisonay-1.jpg",
+  "erythrina-falcata-pisonay-2.jpg",
+  "erythrina-falcata-pisonay-3.jpg",
+  "erythrina-falcata-pisonay-4.jpg",
+  "erythrina-falcata-pisonay-5.jpg",
+  "erythrina-falcata-pisonay-6.jpg",
+  "erythrina-falcata-pisonay-7.jpg",
+  "erythrina-falcata-pisonay-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20151804",
+   "observed_on": "2014-09-24",
+   "place": "Mollepata town square",
+   "km_from_citadel": 38.3,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31084139,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31084139/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20151804",
+   "observed_on": "2014-09-24",
+   "place": "Mollepata town square",
+   "km_from_citadel": 38.3,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31084140,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31084140/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20151725",
+   "observed_on": "2014-09-24",
+   "place": "Trail above Mollepata to Marqoqasa",
+   "km_from_citadel": 37.7,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31083937,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31083937/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20151725",
+   "observed_on": "2014-09-24",
+   "place": "Trail above Mollepata to Marqoqasa",
+   "km_from_citadel": 37.7,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31083938,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31083938/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20151725",
+   "observed_on": "2014-09-24",
+   "place": "Trail above Mollepata to Marqoqasa",
+   "km_from_citadel": 37.7,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31083939,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31083939/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/94738470",
+   "observed_on": "2021-09-13",
+   "place": "Avenida Ferrocarril, Departamento de Cusco, PE",
+   "km_from_citadel": 32.0,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 157194064,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/157194064/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/94738470",
+   "observed_on": "2021-09-13",
+   "place": "Avenida Ferrocarril, Departamento de Cusco, PE",
+   "km_from_citadel": 32.0,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 157339625,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/157339625/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/301931348",
+   "observed_on": "2025-07-28",
+   "place": "Talavera, Perú",
+   "km_from_citadel": 112.6,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 544111174,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/544111174/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/301931348",
+   "observed_on": "2025-07-28",
+   "place": "Talavera, Perú",
+   "km_from_citadel": 112.6,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 544111258,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/544111258/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/302188087",
+   "observed_on": "2025-07-29",
+   "place": "Talavera, Perú",
+   "km_from_citadel": 112.9,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 544592956,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/544592956/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "pisonay-coral-tree",
+  "common_name": "Pisonay (Brazilian coral tree)",
+  "scientific_name": "Erythrina falcata",
+  "inat_taxon_id": 479632,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "pisonay",
+    "language": "Quechua",
+    "source": "https://es.wikipedia.org/wiki/Erythrina_falcata"
+   },
+   {
+    "name": "ceibo de monte",
+    "language": "Spanish",
+    "source": "https://es.wikipedia.org/wiki/Erythrina_falcata"
+   }
+  ],
+  "status_at_machu_picchu": "A large tree of the valley floor and lower slopes: 19 research-grade iNaturalist records within 8 km, scattered between the river, Machu Picchu Pueblo and the citadel margins. Wikipedia's sanctuary article names pisonay among the characteristic trees, and the 2021 tree catalogue lists a voucher at 2,000 m.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens",
+   "hiram-bingham-road-forest",
+   "agricultural-terraces"
+  ],
+  "habitat": "Semi-deciduous forest on very moist to seasonally flooded alluvial soils at the foot of slopes; both primary forest and second growth (species in general).",
+  "elevation_range_m": "1000-3000 (species, 'commonly'); 2000 for the sanctuary voucher",
+  "size": {
+   "length_cm": null,
+   "height_cm": 3000,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "10-30 m tall (Spanish Wikipedia) or 20-30 m (Useful Tropical Plants), trunk 35-90 cm thick. Leaflets 3-15 cm long and 2-10 cm wide on a 7-15 cm stalk; flower clusters 10-30 cm long; pods 10-25 cm."
+  },
+  "appearance": "A tall, spiny, deciduous tree with a cylindrical grey-barked trunk and an open rounded crown. Leaves are three-parted (trifoliate). Flowers are in racemes 10-30 cm long of about ten flowers, each 2-3.5 cm wide with one large petal and four narrow ones; dark brown pods follow.",
+  "behaviour": [
+   "Deciduous, with an open, globose crown; fast-growing.",
+   "Flowers are adapted to birds; the nectar is reported to attract parrots and parakeets, and insects also visit.",
+   "Favours very moist to seasonally flooded alluvial soils at the base of hillsides."
+  ],
+  "seasonality": "Flowering months were not stated in the fetched pages. The 19 iNaturalist records near the citadel fall between June and December (Jul 5, Sep 6, Nov 4), with none January-May (observation dates reflect when visitors photograph the plant, not a phenology study).",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: use as an emergent landmark tree 15-25 m tall on the river terraces at Machu Picchu Pueblo and Mandor and on the lowest part of the Hiram Bingham slope. In the dry-season scene (Jul-Sep) show it partly leafless with flower clusters and noisy bird traffic, such as a small flock of parakeets clambering among the flowers, which the image pack should confirm; in the wet season show it in full leaf. The whole crown sways slowly; trifoliate leaves flutter. Flower colour is not sourced here (the genus name means red), so take it from photographs.",
+  "facts": [
+   {
+    "text": "Spanish Wikipedia gives a tree 10-30 m tall with a cylindrical trunk 35-80 cm across, trifoliate leaves and racemes 10-30 cm long of flowers 2-3.5 cm wide, and lists pisonay and ceibo de monte among its names.",
+    "source": "https://es.wikipedia.org/wiki/Erythrina_falcata"
+   },
+   {
+    "text": "Useful Tropical Plants describes a spiny deciduous tree 20-30 m tall with an open globose crown, commonly at 1,000-3,000 m, whose bird-adapted flowers attract parrots and parakeets.",
+    "source": "https://tropical.theferns.info/viewtropical.php?id=Erythrina+falcata"
+   },
+   {
+    "text": "English Wikipedia gives its native range as Argentina, Bolivia, Brazil, Paraguay and Peru and calls it attractive to birds.",
+    "source": "https://en.wikipedia.org/wiki/Erythrina_falcata"
+   },
+   {
+    "text": "The sanctuary article names pisonay (Erythrina falcata) among the area's trees.",
+    "source": "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu"
+   },
+   {
+    "text": "Monteagudo et al. (2021) catalogue it for the sanctuary at 2,000 m, alongside Erythrina edulis at 2,200 m.",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "19 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/479632"
+   }
+  ],
+  "sources": [
+   "https://es.wikipedia.org/wiki/Erythrina_falcata",
+   "https://tropical.theferns.info/viewtropical.php?id=Erythrina+falcata",
+   "https://en.wikipedia.org/wiki/Erythrina_falcata",
+   "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://www.inaturalist.org/taxa/479632",
+   "https://api.inaturalist.org/v1/observations?taxon_id=479632&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Flower colour and flowering season are not stated in the fetched pages. Height and trunk figures differ slightly between the two compilations. 'Pisonay' is given as a common name without a language; I have labelled it Quechua by assumption. Erythrina edulis also occurs in the sanctuary and could be confused with it. Native to Peru. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

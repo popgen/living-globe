@@ -1,0 +1,134 @@
+{
+ "slug": "chusquea-bamboo",
+ "common_name": "Chusquea bamboo",
+ "scientific_name": "Chusquea",
+ "inat_taxon_id": 142521,
+ "inat_url": "https://www.inaturalist.org/taxa/142521",
+ "folder": "vegetation/plants/chusquea-bamboo",
+ "photos": [
+  "chusquea-bamboo-1.jpg",
+  "chusquea-bamboo-2.jpg",
+  "chusquea-bamboo-3.jpg",
+  "chusquea-bamboo-4.jpg",
+  "chusquea-bamboo-5.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/331620151",
+   "observed_on": "2025-11-23",
+   "place": "Departamento de Lima, PE",
+   "km_from_citadel": 487.7,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 601629784,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601629784/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/243243384",
+   "observed_on": "2024-09-05",
+   "place": "Choquequirao, Perú",
+   "km_from_citadel": 42.6,
+   "observer": "carancho",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "photo_id": 433706794,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433706794/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "chusquea-bamboo",
+  "common_name": "Chusquea mountain bamboo",
+  "scientific_name": "Chusquea spp. (C. delicatula, C. scandens and C. dombeyana are the names sources give)",
+  "inat_taxon_id": 142521,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "kur-kur",
+    "language": "Quechua",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "CONFIRMED at genus level; the species is not settled. A UNSAAC study lists Chusquea scandens at Kantupata (3,380-3,478 m) and C. dombeyana at Wiñayhuayna; Wikipedia and a bamboo nursery say C. delicatula grows or was collected near Machu Picchu; the UNEP-WCMC datasheet puts Chusquea on ridge tops above the ruins; Ochoa (2012) names Chusquea ('kur-kur') secondary forest as bird habitat. iNaturalist has 106 Chusquea observations within 8 km but none is research grade; most are labelled C. scandens (76), with 2 each as C. delicatula and C. bambusoides and 1 as C. intipaqariy. By my approximate geofencing 43 lie within about 450 m of the citadel centre, 10 around the Sun Gate trail, 7 on the Machu Picchu Mountain side, 5 on the Hiram Bingham slope and 4 at Wiñay Wayna.",
+  "where_seen": [
+   "agricultural-terraces",
+   "inti-punku-sun-gate",
+   "machu-picchu-mountain",
+   "winay-wayna",
+   "hiram-bingham-road-forest",
+   "sanctuary-wide"
+  ],
+  "habitat": "Humid montane forest edges, trail sides, ridge tops and secondary forest.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": 600,
+   "height_cm": 300,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "For C. delicatula: stands about 3 m tall, but the thin culms are given as 10-20 ft (roughly 3-6 m) long and about 0.25 inch (about 6 mm) thick by a nursery, with very small leaves. No measurements found for the other named species."
+  },
+  "appearance": "A fine-textured, vine-like bamboo. Long thin canes arch right over until the tips touch the ground or drape across paths and down banks. At each node a ring of short leafy branches radiates in all directions, giving a starburst look along the cane. Leaves are small, slender and dark green.",
+  "behaviour": [
+   "Culms are strongly arching and viney, with tips that often reach the ground.",
+   "Branches spring from every node and spread in all directions in a star-like whorl.",
+   "Chusquea canes are solid, not hollow like most bamboos.",
+   "The Inca wren, a bird regularly met at Machu Picchu, especially favours dense Chusquea stands and forages near the ground in bamboo in pairs or groups of up to six.",
+   "A visiting grass specialist's blog describes the bamboo lining the sides of the paths and draping over passers-by at Machu Picchu."
+  ],
+  "seasonality": "Evergreen. Nothing on flowering cycles was found for the Machu Picchu species.",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: this is the plant that brushes the walker's shoulder on the upper trails. Hang curtains of thin arching canes over the path edges around the citadel margins, the Inca Trail near Wiñay Wayna, the Sun Gate path and the Machu Picchu Mountain staircase, and fill ridge-top gaps with tangles 2-4 m deep. Motion is the key: each cane is a long whip that bows and springs back with a lag behind the wind, tips tracing slow arcs, and the starburst leaf whorls shiver. In mist every leaf whorl holds droplets that fall together when the cane is knocked. Put Inca wrens in pairs low inside the tangle, heard more than seen (confirm with the bird pack).",
+  "facts": [
+   {
+    "text": "Rodríguez et al. (study period 2009-2010) list Chusquea scandens at Kantupata (3,380-3,478 m) and Chusquea dombeyana at Wiñayhuayna within the sanctuary.",
+    "source": "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+   },
+   {
+    "text": "Wikipedia describes Chusquea delicatula as a highly arching bamboo of the Peruvian Andes including the Machu Picchu area, about 3 m tall, with thin viney culms whose tips often touch the ground and star-like whorls of branches.",
+    "source": "https://en.wikipedia.org/wiki/Chusquea_delicatula"
+   },
+   {
+    "text": "A specialist bamboo nursery states that C. delicatula was collected near Machu Picchu and gives culms 10-20 ft long and 0.25 inch thick with very small delicate leaves.",
+    "source": "https://bamboogarden.com/bamboo/chusquea-delicatula"
+   },
+   {
+    "text": "The UNEP-WCMC datasheet mentions bamboo above the ruins and Chusquea spp. on ridge tops.",
+    "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+   },
+   {
+    "text": "Ochoa (2012) refers to Chusquea ('kur-kur') secondary forest as the habitat of two bird species in the sanctuary.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "text": "The Inca wren especially favours dense stands of Chusquea bamboo, is regularly encountered at Machu Picchu and ranges from 1,700 to 3,350 m.",
+    "source": "https://en.wikipedia.org/wiki/Inca_wren"
+   },
+   {
+    "text": "Chusquea stems are solid rather than hollow; the genus has 193 accepted species from Mexico to Chile and Argentina.",
+    "source": "https://en.wikipedia.org/wiki/Chusquea"
+   },
+   {
+    "text": "iNaturalist holds 106 Chusquea observations within 8 km of the citadel, none research grade (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/142521"
+   }
+  ],
+  "sources": [
+   "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+   "https://en.wikipedia.org/wiki/Chusquea_delicatula",
+   "https://bamboogarden.com/bamboo/chusquea-delicatula",
+   "https://poasession.blogspot.com/2023/04/a-mountain-bamboo-in-machu-picchu.html",
+   "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://en.wikipedia.org/wiki/Inca_wren",
+   "https://en.wikipedia.org/wiki/Chusquea",
+   "https://www.inaturalist.org/taxa/142521",
+   "https://api.inaturalist.org/v1/observations?taxon_id=142521&lat=-13.1631&lng=-72.5450&radius=8"
+  ],
+  "confidence_notes": "SPECIES IDENTITY UNRESOLVED: three different species names are attached to Machu Picchu bamboo by different sources, none of them a taxonomic revision I could fetch, and no iNaturalist record is research grade. The bamboo along the citadel-area paths is most often called C. delicatula in English-language sources, but that rests on Wikipedia, a nursery page and a blog whose author marked the identification with a question mark. Two Chusquea taxonomy papers I fetched did not cover Machu Picchu. 'Kur-kur' is given by Ochoa without a language; Quechua is my assumption. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

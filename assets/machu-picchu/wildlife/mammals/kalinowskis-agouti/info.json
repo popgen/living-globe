@@ -1,0 +1,92 @@
+{
+ "slug": "kalinowskis-agouti",
+ "common_name": "Kalinowski's Agouti",
+ "scientific_name": "Dasyprocta kalinowskii",
+ "inat_taxon_id": 43716,
+ "inat_url": "https://www.inaturalist.org/taxa/43716",
+ "folder": "wildlife/mammals/kalinowskis-agouti",
+ "photos": [],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "kalinowskis-agouti",
+  "common_name": "Kalinowski's Agouti",
+  "scientific_name": "Dasyprocta kalinowskii",
+  "inat_taxon_id": 43716,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "añuje",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "sihuayro",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "agutí de Kalinowski",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "A Peruvian endemic that Sernanp lists among the sanctuary's representative fauna. Five research-grade iNaturalist records within 8 km: three within about 1 km of the centre of Aguas Calientes, one beside the upper zigzag road near the ruins, one in forest to the south-east. A hotel biologist reported a family seen daily for a month behind a garden building in Aguas Calientes. Seen by day in forest gardens near town; unlikely on the open ruins.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Montane tropical forest (Yungas) on steep eastern Andean slopes.",
+  "elevation_range_m": "1000-2000 (HMW); recorded up to 3080 (Wikipedia)",
+  "size": {
+   "length_cm": "head-body 63 (holotype); tail 2.4",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Measurements are of the single type specimen. HMW states no weight data exist."
+  },
+  "appearance": "Large, long-legged, almost tailless rodent. Upperparts banded black and yellowish-rufous; long rump hairs with white bases and black tips; yellowish underparts grizzled with brown; blackish feet.",
+  "behaviour": [
+   "HMW states there is no published information on this species' feeding, activity or social life.",
+   "A hotel biologist's report from Aguas Calientes (low confidence) describes it as active by day, sheltering in burrows at night, becoming nocturnal where people threaten it, eating fruit, seeds, palm nuts, tubers and shoots, and burying seeds for later.",
+   "Local iNaturalist records are timed at 07:03, 07:46, 12:15, 14:36 and 16:53."
+  ],
+  "seasonality": null,
+  "conservation_status": "Data Deficient (IUCN, 2016 assessment); endemic to south-east Peru.",
+  "animation_notes": "INTERPRETATION: One animal or a pair (occasionally with a youngster) on the shaded forest floor or garden edge near Aguas Calientes, early morning or late afternoon. Walks on tiptoe with an arched back, stops to sit upright on its haunches and turn a seed or fruit in the forepaws, then freezes and bolts in a fast straight dash with the long rump hairs raised when disturbed. Never climbing. Scale: about 60 cm long, the size of a large rabbit on longer legs.",
+  "facts": [
+   {
+    "text": "Five research-grade iNaturalist records within 8 km of the citadel, three of them around Aguas Calientes.",
+    "source": "https://www.inaturalist.org/taxa/43716"
+   },
+   {
+    "text": "Listed for the sanctuary as añuje, agutí de Kalinowski or sihuayro; endemic to Peru and Data Deficient.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "Holotype head-body 630 mm and tail 24 mm; lives in montane Yungas forest on steep slopes at 1,000-2,000 m in the Urubamba and Marcapata drainages; nothing published on its ecology.",
+    "source": "https://tb.plazi.org/GgServer/xml/515387FCFFC20D25FF65F92CFD9BF4AF"
+   },
+   {
+    "text": "Occurs up to 3,080 m and is threatened by habitat loss.",
+    "source": "https://en.wikipedia.org/wiki/Kalinowski%27s_agouti"
+   },
+   {
+    "text": "A family was seen repeatedly through July behind the garden house of a hotel in Aguas Calientes.",
+    "source": "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/43716",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://tb.plazi.org/GgServer/xml/515387FCFFC20D25FF65F92CFD9BF4AF",
+   "https://en.wikipedia.org/wiki/Kalinowski%27s_agouti",
+   "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf",
+   "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+  ],
+  "confidence_notes": "Very poorly known species: size is from one specimen, weight is unknown, and behaviour comes only from a hotel newsletter that probably generalises from other agoutis. Elevation ceilings conflict (2,000 m in HMW, 3,080 m in Wikipedia). The source lists 'añuje' and 'sihuayro' without labelling their language (entered as Spanish). Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

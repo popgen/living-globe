@@ -1,0 +1,23 @@
+{
+ "what": "Google Street View coverage at Machu Picchu, probed on 2026-12-24 through the Maps JavaScript API StreetViewService (official Google panoramas only, source 'google'). Useful for building a continuous walk like the Anhinga Trail one.",
+ "citadel_network": {
+  "method": "Breadth-first walk over panorama links starting at the pano nearest -13.16333, -72.54556. The walk was stopped at 704 panoramas with links still unexplored, so the real network is larger than this.",
+  "panoramas_found": 704, "stopped_at_cap": true, "image_date": "2015-08 (all 704)", "copyright": "Google (all 704)",
+  "bounding_box_of_explored_part": {"south": -13.16422, "west": -72.54585, "north": -13.16265, "east": -72.54473},
+  "note": "Panoramas are a few metres apart inside the urban sector. The explored part did not yet reach Huayna Picchu, the Sun Gate or Machu Picchu Mountain; whether those link to the citadel network was not established."
+ },
+ "start_panoramas": [
+  {"location": "main-plaza (site centre)", "pano_id": "ZJFJVfpqqVgC7yLdCiN32g", "lat": -13.16331, "lng": -72.54555, "metres_from_reference_point": 2},
+  {"location": "intihuatana", "pano_id": "byAUMQeFz_FB4bD17mi89Q", "lat": -13.16317, "lng": -72.54568, "metres_from_reference_point": 1},
+  {"location": "temple-of-three-windows", "pano_id": "HV__WJvhnWBZXyNTmFPd_w", "lat": -13.16367, "lng": -72.54549, "metres_from_reference_point": 1},
+  {"location": "temple-of-the-condor", "pano_id": "HzoZ4_5ad2QJCxTH0R4grg", "lat": -13.16328, "lng": -72.54474, "metres_from_reference_point": 27}
+ ],
+ "outlying_points": [
+  {"location": "huayna-picchu", "probe": [-13.1575, -72.54722], "google_pano_within_250m": true, "distance_m": 27, "image_date": "2015-08", "links": 2, "pano_id_prefix": "QOtXNbD4rKV5E3EErgLlRA"},
+  {"location": "machu-picchu-mountain", "probe": [-13.1753, -72.5412], "google_pano_within_250m": true, "distance_m": 55, "image_date": "2015-08", "links": 2, "pano_id_prefix": "T_A0GEMZDYyabVlaxMF86A"},
+  {"location": "winay-wayna", "probe": [-13.19278, -72.53639], "google_pano_within_250m": true, "distance_m": 56, "image_date": "2015-10", "links": 1, "pano_id_prefix": "FMkMzJglzAgSbA4MRnBMHw", "also": "a visitor photo sphere 11 m from the probe point, dated 2016-08, unlinked"},
+  {"location": "aguas-calientes-urubamba-river", "probe": [-13.15472, -72.52528], "google_pano_within_250m": true, "distance_m": 4, "image_date": "2015-08", "links": 4, "pano_id_prefix": "-odJl01dt-2822d4afe93w"}
+ ],
+ "not_probed": ["inti-punku-sun-gate", "inca-bridge", "sacred-rock", "mandor-gardens", "hiram-bingham-road-forest"],
+ "caveats": ["Pano ids can be retired by Google; re-resolve by coordinates at build time.", "Reference points come from references/research/locations.json; several locations there have no sourced coordinates.", "Street View imagery is Google's and is used through the Maps JavaScript API under its terms; it is not part of this pack's files."]
+}

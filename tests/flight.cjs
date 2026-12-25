@@ -15,13 +15,19 @@ for (const mode of ['flutter','dart']) {
   }
 }
 const stub = () => ({style:{},children:[],append(...nodes){this.children.push(...nodes)}});
-const info = vm.runInNewContext(fs.readFileSync('js/immersive.js','utf8')+'\ntrailInfo',{
+// The notes and file prefix now come from the place file, so load the Anhinga Trail place before checking its cards
+const api = vm.runInNewContext(fs.readFileSync('js/immersive.js','utf8')+'\n({trailInfo,usePlace})',{
   $:stub,document:{createElement:stub},fetch:async()=>({ok:false})
 });
-for(const m of require('../assets/wildlife/manifest.json')){
-  const [photo,note,,link] = info(m).children;
-  assert(note.textContent.length>40,m.id);
-  assert(link.href.endsWith('/'+m.taxon_id));
-  photo.onerror();
-  assert(photo.src.endsWith(m.file));
-}
+global.LivingPlaces = require('../js/places.js');
+require('../assets/places/anhinga-trail/place.js');
+LivingPlaces.load('anhinga-trail').then(place => {
+  api.usePlace(place);
+  for(const m of require('../assets/wildlife/manifest.json')){
+    const [photo,note,,link] = api.trailInfo(m).children;
+    assert(note.textContent.length>40,m.id);
+    assert(link.href.endsWith('/'+m.taxon_id));
+    photo.onerror();
+    assert(photo.src.endsWith(m.file));
+  }
+}).catch(e => { console.error(e); process.exitCode = 1; });

@@ -1,0 +1,588 @@
+{
+ "slug": "andean-cock-of-the-rock",
+ "common_name": "Andean Cock-of-the-rock",
+ "scientific_name": "Rupicola peruvianus",
+ "inat_taxon_id": 8877,
+ "inat_url": "https://www.inaturalist.org/taxa/8877",
+ "folder": "wildlife/birds/andean-cock-of-the-rock",
+ "photos": [
+  "andean-cock-of-the-rock-1.jpg",
+  "andean-cock-of-the-rock-2.jpg",
+  "andean-cock-of-the-rock-3.jpg",
+  "andean-cock-of-the-rock-4.jpg",
+  "andean-cock-of-the-rock-5.jpg",
+  "andean-cock-of-the-rock-6.jpg",
+  "andean-cock-of-the-rock-7.jpg",
+  "andean-cock-of-the-rock-8.jpg"
+ ],
+ "cutout": "andean-cock-of-the-rock-cutout.webp",
+ "openly_licensed_local_observations": 14,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/248557651",
+   "observed_on": "2024-09-14",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 2.4,
+   "observer": "carancho",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "photo_id": 444140892,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/444140892/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/344886969",
+   "observed_on": "2013-11-11",
+   "place": "Pueb Machu Picchu, 08681, Peru",
+   "km_from_citadel": 2.2,
+   "observer": "scaup",
+   "license": "cc-by",
+   "attribution": "(c) scaup, some rights reserved (CC BY)",
+   "photo_id": 628437638,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/628437638/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/414501242",
+   "observed_on": "2026-11-12",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 2.1,
+   "observer": "danielkennedy",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Kennedy, some rights reserved (CC BY)",
+   "photo_id": 763074804,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/763074804/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/96705749",
+   "observed_on": "2021-09-30",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 1.9,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 160697117,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160697117/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/249721535",
+   "observed_on": "2024-07-15",
+   "place": "Aguas Calientes 08681, Perú",
+   "km_from_citadel": 2.8,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 446460320,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/446460320/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/249721535",
+   "observed_on": "2024-07-15",
+   "place": "Aguas Calientes 08681, Perú",
+   "km_from_citadel": 2.8,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 446460312,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/446460312/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69673918",
+   "observed_on": "2019-08-22",
+   "place": "Pueb Machu Picchu, 08681, Perú",
+   "km_from_citadel": 2.6,
+   "observer": "pirataber",
+   "license": "cc-by",
+   "attribution": "(c) Pirataber, some rights reserved (CC BY)",
+   "photo_id": 113104483,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113104483/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69673918",
+   "observed_on": "2019-08-22",
+   "place": "Pueb Machu Picchu, 08681, Perú",
+   "km_from_citadel": 2.6,
+   "observer": "pirataber",
+   "license": "cc-by",
+   "attribution": "(c) Pirataber, some rights reserved (CC BY)",
+   "photo_id": 113104488,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113104488/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/342950591",
+   "observed_on": "2026-03-07",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 1.6,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 624614915,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/624614915/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/342950591",
+   "observed_on": "2026-03-07",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 1.6,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 624614951,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/624614951/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/288596267",
+   "observed_on": "2025-06-08",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 1.8,
+   "observer": "asutton1618",
+   "license": "cc-by",
+   "attribution": "(c) Adam Sutton, some rights reserved (CC BY)",
+   "photo_id": 519013428,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/519013428/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/72168689",
+   "observed_on": "2019-10-16",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 113.4,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 117598271,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/117598271/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/72168689",
+   "observed_on": "2019-10-16",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 113.4,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 117598347,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/117598347/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/61435816",
+   "observed_on": "2020-07-11",
+   "place": "PNYC - Huampal",
+   "km_from_citadel": 465.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 98307498,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98307498/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/235937321",
+   "observed_on": "2022-01-25",
+   "place": "Bongará Province, Peru",
+   "km_from_citadel": 978.0,
+   "observer": "jugandoapokemon",
+   "license": "cc-by",
+   "attribution": "(c) Luis Martin Stivanello, some rights reserved (CC BY)",
+   "photo_id": 419669921,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/419669921/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/241148293",
+   "observed_on": "2024-09-07",
+   "place": "Carretera Satipo -- Tramo Calabaza-Mariposa, Perú",
+   "km_from_citadel": 306.6,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 429737918,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/429737918/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/61151597",
+   "observed_on": "2020-07-15",
+   "place": "PNYC - Huampal",
+   "km_from_citadel": 465.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 97820001,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97820001/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/70414807",
+   "observed_on": "2015-09-13",
+   "place": "Oxapampa Province, Peru",
+   "km_from_citadel": 465.0,
+   "observer": "opisska",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "photo_id": 114465764,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114465764/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311749556",
+   "observed_on": "2025-08-20",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 108.3,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 562789088,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/562789088/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/417096830",
+   "observed_on": "2026-10-21",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 107.9,
+   "observer": "monics",
+   "license": "cc-by",
+   "attribution": "(c) Monics Paredes, some rights reserved (CC BY)",
+   "photo_id": 768206161,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/768206161/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/231830027",
+   "observed_on": "2019-09-27",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 106.6,
+   "observer": "tomheijnen",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "photo_id": 411790871,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/411790871/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/317140803",
+   "observed_on": "2025-09-23",
+   "place": "Rioja Province, Peru",
+   "km_from_citadel": 994.4,
+   "observer": "samuel_lee",
+   "license": "cc-by",
+   "attribution": "(c) Samuel Lee, some rights reserved (CC BY)",
+   "photo_id": 573019255,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/573019255/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/317140803",
+   "observed_on": "2025-09-23",
+   "place": "Rioja Province, Peru",
+   "km_from_citadel": 994.4,
+   "observer": "samuel_lee",
+   "license": "cc-by",
+   "attribution": "(c) Samuel Lee, some rights reserved (CC BY)",
+   "photo_id": 573019254,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/573019254/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/237844037",
+   "observed_on": "2024-08-21",
+   "place": "Gocta, Peru",
+   "km_from_citadel": 978.6,
+   "observer": "manuelroncal",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 423351886,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/423351886/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/132201166",
+   "observed_on": "2016-10-19",
+   "place": "Manu, Perú",
+   "km_from_citadel": 163.3,
+   "observer": "saranavarro",
+   "license": "cc-by",
+   "attribution": "(c) Sara Navarro, some rights reserved (CC BY)",
+   "photo_id": 225078342,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225078342/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/336651359",
+   "observed_on": "2026-01-03",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 103.5,
+   "observer": "lucasillanesss",
+   "license": "cc-by",
+   "attribution": "(c) Lucas Illanes-Spoerer Díaz, some rights reserved (CC BY)",
+   "photo_id": 611814989,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611814989/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/336651359",
+   "observed_on": "2026-01-03",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 103.5,
+   "observer": "lucasillanesss",
+   "license": "cc-by",
+   "attribution": "(c) Lucas Illanes-Spoerer Díaz, some rights reserved (CC BY)",
+   "photo_id": 611814998,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611814998/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/281059897",
+   "observed_on": "2025-05-10",
+   "place": "San Damián, Nueva Italia 12855, Perú",
+   "km_from_citadel": 395.0,
+   "observer": "jonathan_chancasana",
+   "license": "cc-by",
+   "attribution": "(c) Jonathan Juan Chancasana Villacorta, some rights reserved (CC BY)",
+   "photo_id": 504848926,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/504848926/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/139931258",
+   "observed_on": "2022-10-03",
+   "place": "Lower Manu Road1050m, Peru",
+   "km_from_citadel": 114.4,
+   "observer": "desertnaturalist",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "photo_id": 239437438,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239437438/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146799510",
+   "observed_on": "2023-01-16",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 109.2,
+   "observer": "microraptor-w",
+   "license": "cc-by",
+   "attribution": "(c) wang cai, some rights reserved (CC BY)",
+   "photo_id": 252470985,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252470985/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/60691826",
+   "observed_on": "2005-07-01",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 104.3,
+   "observer": "cstobie",
+   "license": "cc-by",
+   "attribution": "(c) cstobie, some rights reserved (CC BY)",
+   "photo_id": 97066595,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97066595/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/4842398",
+   "observed_on": "2011-11-13",
+   "place": "Tambo Paititi",
+   "km_from_citadel": 108.9,
+   "observer": "mothmaniac",
+   "license": "cc-by",
+   "attribution": "(c) Doug Macaulay, some rights reserved (CC BY)",
+   "photo_id": 5879345,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5879345/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311749553",
+   "observed_on": "2025-08-20",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 108.3,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 562789063,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/562789063/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311749553",
+   "observed_on": "2025-08-20",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 108.3,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 562789059,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/562789059/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/233199611",
+   "observed_on": "2024-07-01",
+   "place": "Parque Nacional del Manu, Madre de Dios, PE",
+   "km_from_citadel": 168.3,
+   "observer": "bionicpanda",
+   "license": "cc-by",
+   "attribution": "(c) Jackson Meade, some rights reserved (CC BY)",
+   "photo_id": 414410371,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/414410371/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/341356263",
+   "observed_on": "2026-02-12",
+   "place": "17700, Peru",
+   "km_from_citadel": 152.8,
+   "observer": "grauwal",
+   "license": "cc-by-sa",
+   "attribution": "(c) grauwal, some rights reserved (CC BY-SA)",
+   "photo_id": 621405764,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621405764/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/341356263",
+   "observed_on": "2026-02-12",
+   "place": "17700, Peru",
+   "km_from_citadel": 152.8,
+   "observer": "grauwal",
+   "license": "cc-by-sa",
+   "attribution": "(c) grauwal, some rights reserved (CC BY-SA)",
+   "photo_id": 621405774,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621405774/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/417096890",
+   "observed_on": "2026-10-22",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 106.2,
+   "observer": "monics",
+   "license": "cc-by",
+   "attribution": "(c) Monics Paredes, some rights reserved (CC BY)",
+   "photo_id": 768215820,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/768215820/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/60691823",
+   "observed_on": "2005-07-01",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 104.0,
+   "observer": "cstobie",
+   "license": "cc-by",
+   "attribution": "(c) cstobie, some rights reserved (CC BY)",
+   "photo_id": 97066588,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97066588/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/309831913",
+   "observed_on": "2025-08-23",
+   "place": "Bosque nublado de Chihuana, Tayacaja, Huancavelica",
+   "km_from_citadel": 247.9,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 559137781,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/559137781/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "andean-cock-of-the-rock",
+  "common_name": "Andean Cock-of-the-rock",
+  "scientific_name": "Rupicola peruvianus",
+  "inat_taxon_id": 8877,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Tunki",
+    "language": "Quechua",
+    "source": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock"
+   },
+   {
+    "name": "Gallito-de-las-Rocas Andino",
+    "language": "Spanish",
+    "source": "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "A cloud-forest bird of the valley below the citadel, not of the stone city itself. Professional birding trip reports place it in the Mandor valley, around Aguas Calientes and at a small lek on a hotel's forested grounds in Machu Picchu Pueblo; a Cusco researcher calls it the emblematic bird of the sanctuary. 126 research-grade iNaturalist records within 8 km of the citadel (count supplied with the task, not re-queried). Easy to miss in dense foliage despite the colour.",
+  "where_seen": [
+   "mandor-gardens",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Andean cloud forest, mostly ravines and forested streams (species in general).",
+  "elevation_range_m": "500-2400 (Wikipedia, whole range); 1400-2400 on the eastern slope (oiseaux-birds.com)",
+  "size": {
+   "length_cm": "31-32",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "about 265 g, heaviest males about 300 g (Wikipedia); male 266 g, female 213-226 g (oiseaux-birds.com)",
+   "notes": "Males somewhat larger than females. No sourced wingspan found."
+  },
+  "appearance": "Male: brilliant scarlet to orange head and body with a large disc-shaped crest, black wings and tail, pale grey inner wing feathers (tertials/scapulars), pale orange eyes, yellow bill and legs. Female: dark chestnut-brown with a smaller crest, whitish-blue eyes, blackish bill, grey legs.",
+  "behaviour": [
+   "Males gather at communal leks; oiseaux-birds.com gives up to 15 males, each on a perch about 4-6 m up in a tree (species in general).",
+   "At the lek, males face off in pairs: bowing, head-bobbing, jumping, wing-flapping and bill-snapping, with squawking and grunting calls; displays become more intense when a female arrives.",
+   "Females watch from nearby trees, then cross the lek and choose a male; the female alone builds the nest and raises the young.",
+   "Morning and afternoon display periods happen at the same light intensity (Wikipedia); a UK tour operator describes lekking in early morning and late afternoon near Machu Picchu.",
+   "Feeds mainly on fruit, often plucked in flight, plus insects; small frogs and lizards are fed to chicks.",
+   "Shy and often seen only briefly; flight is swift, especially when flying down a valley; gives a loud querulous 'tank?' when disturbed or in flight.",
+   "Nest is a mud cup plastered to a rock face or cave entrance, 3-12 m above ground, usually with two white eggs."
+  ],
+  "seasonality": "Breeding months are sourced only for other countries (Colombia February-July, Ecuador July-February). No sourced month data for Machu Picchu.",
+  "conservation_status": "Least Concern (IUCN, per Wikipedia; assessment year not captured)",
+  "animation_notes": "INTERPRETATION: Place in shaded riverside cloud forest (Mandor, forested slope below the citadel), never on the open citadel lawns. For a lek scene use 3-8 males on separate horizontal branches 4-6 m up, in the dim light just after dawn or before dusk: paired males face each other, bow, bob the head, hop, flap and snap bills in bursts, then freeze. A brown female perched nearby triggers a more frantic burst. Away from the lek, show a single bird crossing a gap with fast direct flight or hovering briefly to pluck a fruit.",
+  "facts": [
+   {
+    "text": "It is the national bird of Peru; its Quechua name is tunki.",
+    "source": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock"
+   },
+   {
+    "text": "A 2012 annotated biodiversity review of the Historic Sanctuary calls it the emblematic and most representative bird of the sanctuary.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Hist%C3%B3rico-de-Machupicchu-especies-end%C3%A9micas-y-amenazadas.pdf"
+   },
+   {
+    "text": "A 2022 birding tour found a small lek of males on forested hotel grounds at Machu Picchu Pueblo.",
+    "source": "https://fieldguides.com/triplists/abm22a.html"
+   },
+   {
+    "text": "A 2019 birding tour saw mostly non-adult-male birds on the Mandor valley hike.",
+    "source": "https://fieldguides.com/triplists/abm19b.html"
+   },
+   {
+    "text": "The male's slender outer primaries can make odd sounds in flight and display.",
+    "source": "https://www.oiseaux-birds.com/card-andean-cock-of-the-rock.html"
+   },
+   {
+    "text": "The female incubates two eggs for about 25-28 days.",
+    "source": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock",
+   "https://www.oiseaux-birds.com/card-andean-cock-of-the-rock.html",
+   "https://www.inaturalist.org/taxa/8877",
+   "https://fieldguides.com/triplists/abm22a.html",
+   "https://fieldguides.com/triplists/abm19b.html",
+   "https://fieldguides.com/triplists/abm21b.html",
+   "https://fieldguides.com/triplists/abm18a.html",
+   "https://naturetrek.co.uk/destinations/south-america/peru/machu-picchu",
+   "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Hist%C3%B3rico-de-Machupicchu-especies-end%C3%A9micas-y-amenazadas.pdf"
+  ],
+  "confidence_notes": "Lek size and perch height are for the species in general (hobbyist reference site oiseaux-birds.com), not measured at Machu Picchu. Lek time of day at Machu Picchu rests on a tour operator page plus Wikipedia's light-intensity remark. The citadel (2,430 m per UNESCO) sits at or above the top of the published elevation range, which fits the species being seen in the valley below. Wingspan not found. Field Guides pages are tour-company trip reports written by professional guides."
+ },
+ "research_file": "references/research/birds.json"
+}

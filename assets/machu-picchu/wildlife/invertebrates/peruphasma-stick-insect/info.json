@@ -1,0 +1,217 @@
+{
+ "slug": "peruphasma-stick-insect",
+ "common_name": "Peruphasma transversatum",
+ "scientific_name": "Peruphasma transversatum",
+ "inat_taxon_id": 732673,
+ "inat_url": "https://www.inaturalist.org/taxa/732673",
+ "folder": "wildlife/invertebrates/peruphasma-stick-insect",
+ "photos": [
+  "peruphasma-stick-insect-1.jpg",
+  "peruphasma-stick-insect-2.jpg",
+  "peruphasma-stick-insect-3.jpg",
+  "peruphasma-stick-insect-4.jpg",
+  "peruphasma-stick-insect-5.jpg",
+  "peruphasma-stick-insect-6.jpg",
+  "peruphasma-stick-insect-7.jpg",
+  "peruphasma-stick-insect-8.jpg"
+ ],
+ "cutout": "peruphasma-stick-insect-cutout.webp",
+ "openly_licensed_local_observations": 13,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/97133476",
+   "observed_on": "2021-10-03",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 1.7,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 161479139,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/161479139/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/73638687",
+   "observed_on": "2017-06-08",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.9,
+   "observer": "dieterschulten",
+   "license": "cc-by",
+   "attribution": "(c) Dieter Schulten, some rights reserved (CC BY)",
+   "photo_id": 120245606,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/120245606/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/17956909",
+   "observed_on": "2018-10-24",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "quillipede",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 27441275,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27441275/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/17956909",
+   "observed_on": "2018-10-24",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "quillipede",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 244393053,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244393053/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95412883",
+   "observed_on": "2021-09-17",
+   "place": "Machupicchu, Departamento de Cusco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 158396749,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158396749/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95412883",
+   "observed_on": "2021-09-17",
+   "place": "Machupicchu, Departamento de Cusco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 158396688,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158396688/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/196689103",
+   "observed_on": "2023-12-13",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.2,
+   "observer": "emilyherriott",
+   "license": "cc-by",
+   "attribution": "(c) Emily Herriott, some rights reserved (CC BY)",
+   "photo_id": 346225819,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346225819/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/132450459",
+   "observed_on": "2022-02-22",
+   "place": "Machu Picchu, Cuzco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "simoncolenutt",
+   "license": "cc-by",
+   "attribution": "(c) Simon Colenutt, some rights reserved (CC BY)",
+   "photo_id": 225545739,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225545739/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/132450459",
+   "observed_on": "2022-02-22",
+   "place": "Machu Picchu, Cuzco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "simoncolenutt",
+   "license": "cc-by",
+   "attribution": "(c) Simon Colenutt, some rights reserved (CC BY)",
+   "photo_id": 225545798,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225545798/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/194282054",
+   "observed_on": "2023-10-28",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 2.7,
+   "observer": "twan3253",
+   "license": "cc-by",
+   "attribution": "(c) Tim, some rights reserved (CC BY)",
+   "photo_id": 341461084,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341461084/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "peruphasma-stick-insect",
+  "common_name": "Peruphasma stick insect (no established English name found)",
+  "scientific_name": "Peruphasma transversatum",
+  "inat_taxon_id": 732673,
+  "group": "insect",
+  "local_names": [],
+  "status_at_machu_picchu": "Evidence is iNaturalist record counts only: 81 research-grade records within 8 km of the citadel (queried 2026-12-24), out of just 92 observations of the species on all of iNaturalist, so Machu Picchu is where almost everyone photographs it. About 64 of the 81 fall in the two grid cells covering the citadel and its immediate surroundings, and observers describe it on the stonework ('in the rocks', 'found in ruins', a mating pair 'on wall').",
+  "where_seen": [
+   "agricultural-terraces",
+   "main-plaza",
+   "citadel-guardhouse-viewpoint",
+   "mandor-gardens"
+  ],
+  "habitat": "Not described in any source fetched. iNaturalist observers at Machu Picchu photograph it on rocks and Inca walls inside the citadel; a few records come from the river side below.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No measurement for P. transversatum was found. Genus-level guide only: the related Peruphasma schultei of northern Peru has females about 5.5 cm and males 3.8-4.3 cm long (Wikipedia). Do not treat as this species' size."
+  },
+  "appearance": "No published description of this species could be fetched. Genus-level only: Peruphasma belongs to the Anisomorphini (striped walkingstick family Pseudophasmatidae); the well-known P. schultei is a black stick insect, and it was described as the first Peruphasma known to have even rudimentary wings, which implies the species known before it (the genus dates from 2002) are wingless. Use the photo pack for the real colour and pattern of the Machu Picchu animal.",
+  "behaviour": [
+   "At Machu Picchu it is photographed in daylight on rock and masonry: observer notes include 'in the rocks at Machu Picchu', 'found in ruins' and a mating pair on a wall (iNaturalist records near the citadel).",
+   "One observer describes a smaller individual riding on the back of a larger one; in stick insects this is typically a male on a female, and a mating pair is noted in another record (the male/female reading is the researcher's inference).",
+   "Record times cluster between 07:00 and 17:00, which matches visitor hours rather than proving day activity (iNaturalist records near the citadel).",
+   "Genus-level (P. schultei, a different species): adults spray an irritating defensive liquid from glands behind the head when disturbed, and feed on Schinus in the wild (Wikipedia)."
+  ],
+  "seasonality": "iNaturalist records near the citadel by month (research grade, queried 2026-12-24): Jan 3, Feb 3, Mar 0, Apr 3, May 5, Jun 2, Jul 5, Aug 4, Sep 17, Oct 11, Nov 7, Dec 21. Present in nearly every month, with most photos September to December; this also reflects visitor numbers and observer effort.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "INTERPRETATION: place one or two motionless individuals on sunlit or shaded granite blocks and wall faces at knee-to-chest height inside the citadel, plus an occasional pair with a smaller insect on top of a larger one. Movement should be slow, deliberate walking with long pauses; no flight (the genus is essentially wingless). Use the genus-level length of roughly 4-5.5 cm only as a placeholder until a measured size is found.",
+  "facts": [
+   {
+    "text": "iNaturalist holds 92 observations of this species in total, and 81 research-grade records lie within 8 km of the Machu Picchu citadel.",
+    "source": "https://www.inaturalist.org/taxa/732673"
+   },
+   {
+    "text": "Among those records 36 are annotated as adults and 2 as nymphs; 15 are annotated female and 6 male.",
+    "source": "https://api.inaturalist.org/v1/observations?taxon_id=732673&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+   },
+   {
+    "text": "Peruphasma was named by Conle and Hennemann in 2002, sits in the tribe Anisomorphini of the family Pseudophasmatidae, and currently has 8 valid species.",
+    "source": "https://phasmida.speciesfile.org/otus/851504"
+   },
+   {
+    "text": "The type species of the genus, Peruphasma pentlandi, has Cusco, Peru as its type locality, so the genus is native to this region.",
+    "source": "https://phasmida.speciesfile.org/otus/851508"
+   },
+   {
+    "text": "Peruphasma schultei (2005, northern Peru) was described as the first member of the genus known to have rudimentary fore and hind wings.",
+    "source": "https://www.mapress.com/zootaxa/2005f/z01068p068f.pdf"
+   },
+   {
+    "text": "Genus-level: P. schultei females reach about 5.5 cm and males 3.8-4.3 cm, are black, eat Schinus in the wild and spray a defensive liquid.",
+    "source": "https://en.wikipedia.org/wiki/Peruphasma_schultei"
+   },
+   {
+    "text": "Pseudophasmatidae are known as striped walkingsticks.",
+    "source": "https://en.wikipedia.org/wiki/Pseudophasmatidae"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/732673",
+   "https://api.inaturalist.org/v1/observations?taxon_id=732673&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+   "https://phasmida.speciesfile.org/otus/851504",
+   "https://phasmida.speciesfile.org/otus/851508",
+   "https://www.mapress.com/zootaxa/2005f/z01068p068f.pdf",
+   "https://en.wikipedia.org/wiki/Peruphasma_schultei",
+   "https://en.wikipedia.org/wiki/Pseudophasmatidae"
+  ],
+  "confidence_notes": "Weakest entry. No species-level description, size, host plant or resting posture could be fetched: the Plazi treatment pages only returned a redirect notice, the Zenodo copy of the genus paper is restricted, and the iNaturalist taxon page has no description. Author and year of the species name were not verified. Host plants at Machu Picchu are unknown (null); Schinus is a host of a different Peruphasma species only. Size and wing condition are genus-level inferences. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+ },
+ "research_file": "references/research/invertebrates.json"
+}

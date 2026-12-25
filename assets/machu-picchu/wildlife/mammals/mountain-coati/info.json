@@ -1,0 +1,105 @@
+{
+ "slug": "mountain-coati",
+ "common_name": "Mountain Coati",
+ "scientific_name": "Nasua olivacea",
+ "inat_taxon_id": 1431872,
+ "inat_url": "https://www.inaturalist.org/taxa/1431872",
+ "folder": "wildlife/mammals/mountain-coati",
+ "photos": [
+  "mountain-coati-1.jpg",
+  "mountain-coati-2.jpg",
+  "mountain-coati-3.jpg",
+  "mountain-coati-4.jpg",
+  "mountain-coati-5.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/306178114",
+   "observed_on": "2025-07-18",
+   "place": "La Convención, PE-CS, PE",
+   "km_from_citadel": null,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 552126171,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/552126171/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/303339497",
+   "observed_on": "2025-07-18",
+   "place": "La Convención, PE-CS, PE",
+   "km_from_citadel": null,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 546731008,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/546731008/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "mountain-coati",
+  "common_name": "Mountain Coati",
+  "scientific_name": "Nasua olivacea",
+  "inat_taxon_id": 1431872,
+  "group": "mammal",
+  "local_names": [],
+  "status_at_machu_picchu": "Evidence is only three research-grade iNaturalist records within 8 km (June 2023, October 2023, June 2025), with coordinates obscured, all in daytime. It is not in the Ministry of Culture's 2020 mammal list or in the Sernanp lists I read. A visitor is very unlikely to see one.",
+  "where_seen": [],
+  "habitat": "High-elevation cloud forest and paramo.",
+  "elevation_range_m": "1300-4250 (Wikipedia); above about 2000 (Animal Diversity Web)",
+  "size": {
+   "length_cm": "head-body 36-39; tail 20-24",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "About half the size of the South American coati. No weight found in the sources fetched."
+  },
+  "appearance": "Small, slender coati with thick olive-brown to rust fur, a long flexible snout and a short yellowish-grey tail ringed with black, often carried upright when walking. Peruvian specimens are described with long greenish-brown fur, a darker stripe down the back, grey forearms and brow, short white-edged ears, cream underparts and blackish feet.",
+  "behaviour": [
+   "Diurnal.",
+   "Forages nose-down, sniffing out and digging for insects and other invertebrates; one group left more than 5,000 small dig holes in an area of about 35 square metres.",
+   "Females and young travel in bands of 5-12; adult males are usually alone.",
+   "Climbs well and can descend trees head first; the tail is used for balance.",
+   "Diet is mostly beetles, grubs, termites and other invertebrates, with occasional frogs, lizards, mice, eggs and fruit."
+  ],
+  "seasonality": null,
+  "conservation_status": "Near Threatened (IUCN, 2016 assessment, as Nasuella olivacea).",
+  "animation_notes": "INTERPRETATION: Optional and rare. If used, place in mossy cloud forest at or above citadel height (Machu Picchu Mountain or Inca Trail forest), not by the river: a single animal or a small band of 4-6 moving in a loose line across the forest floor, tails upright, noses pushed into leaf litter, stopping to dig rapidly with the forepaws. Scale: body under 40 cm, noticeably smaller and shorter-tailed than a South American coati.",
+  "facts": [
+   {
+    "text": "Three research-grade iNaturalist records within 8 km of the citadel, all with obscured coordinates.",
+    "source": "https://www.inaturalist.org/taxa/1431872"
+   },
+   {
+    "text": "Two Peruvian museum specimens are reported from Huanipaca (Apurímac) and from Pacaypata, Vilcabamba, La Convención (Cusco) at 2,200 m.",
+    "source": "https://www.redalyc.org/pdf/1950/195014940002.pdf"
+   },
+   {
+    "text": "The southern Peru population lies more than 1,000 km south of the species' previous limit and may be an undescribed taxon.",
+    "source": "https://en.wikipedia.org/wiki/Western_mountain_coati"
+   },
+   {
+    "text": "Head-body 360-390 mm, tail 200-240 mm; bands of 5-12; diurnal; diet mainly insects.",
+    "source": "https://animaldiversity.org/accounts/Nasuella_olivacea/"
+   },
+   {
+    "text": "The ASM database places it in Nasua (formerly Nasuella) and lists Peru with a question mark.",
+    "source": "https://mammaldiversity.org/taxon/1005889"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/1431872",
+   "https://www.redalyc.org/pdf/1950/195014940002.pdf",
+   "https://en.wikipedia.org/wiki/Western_mountain_coati",
+   "https://animaldiversity.org/accounts/Nasuella_olivacea/",
+   "https://mammaldiversity.org/taxon/1005889",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+  ],
+  "confidence_notes": "TAXONOMY DOUBT: the identity of southern Peruvian mountain coatis is unsettled (possibly undescribed); the genus is given as Nasua by iNaturalist and the ASM database and as Nasuella by Wikipedia and ADW. Behaviour and size data come from Colombia and Ecuador, not Peru. WHICH COATI WHERE: on elevation alone the mountain coati is the more plausible one in cloud forest at and above the citadel (2,430 m), while the South American coati is recorded only up to about 2,500 m and becomes less likely with height, so it fits the river, Mandor and the lower road forest. where_seen is empty because iNaturalist hides the positions and no other source places it. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

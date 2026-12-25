@@ -1,0 +1,96 @@
+{
+ "slug": "goulds-inca",
+ "common_name": "Gould's Inca",
+ "scientific_name": "Coeligena inca",
+ "inat_taxon_id": 1434995,
+ "inat_url": "https://www.inaturalist.org/taxa/1434995",
+ "folder": "wildlife/birds/goulds-inca",
+ "photos": [
+  "goulds-inca-1.jpg",
+  "goulds-inca-2.jpg",
+  "goulds-inca-3.jpg",
+  "goulds-inca-4.jpg",
+  "goulds-inca-5.jpg",
+  "goulds-inca-6.jpg",
+  "goulds-inca-7.jpg"
+ ],
+ "cutout": "goulds-inca-cutout.webp",
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/11504414",
+   "observed_on": "2018-04-16",
+   "place": "Aguas Calientes, Cuzco, Peru",
+   "km_from_citadel": 2.4,
+   "observer": "annikaml",
+   "license": "cc-by",
+   "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+   "photo_id": 16421461,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16421461/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "goulds-inca",
+  "common_name": "Gould's Inca",
+  "scientific_name": "Coeligena inca",
+  "inat_taxon_id": 1434995,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Inca Acollarado",
+    "language": "Spanish",
+    "source": "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Seen at flowers and feeders in forested hotel gardens at Machu Picchu Pueblo: 'great views' at feeders on one tour, and seen by only a few people feeding at Heliconia on another, so regular but not guaranteed. 33 research-grade iNaturalist records within 8 km (count supplied with the task).",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens",
+   "winay-wayna"
+  ],
+  "habitat": "Understory and lower canopy of wet montane forest.",
+  "elevation_range_m": "1600-3200",
+  "size": {
+   "length_cm": "about 14.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "6.8-7.2 g",
+   "notes": "Bill length not found in fetched sources."
+  },
+  "appearance": "Male: velvety black head with a green forehead and a small white spot behind the eye, golden-green back, black throat, broad orange-rufous breast collar, green belly. Female: paler, head spotted golden-green, rufous collar, green breast.",
+  "behaviour": [
+   "Feeds by trap-lining, visiting mostly long tubular flowers on a regular circuit.",
+   "Also catches insects by hawking from a perch or gleaning while hovering.",
+   "Resident year-round as far as known, perhaps with short seasonal movements.",
+   "Nest is a moss cup lined with fern scales, usually on a stick or root projecting from a rocky cliff under a mossy overhang."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, per Wikipedia); restricted range, population believed decreasing",
+  "animation_notes": "INTERPRETATION: A single bird low to mid-level inside shady, wet forest or at red tubular flowers such as Heliconia at the forest edge. It arrives on a straight fast line, hovers with the bill inserted for 1-2 seconds per flower, moves on and leaves; it does not hang around guarding like the coronet. The orange collar should flash against the dark body as it turns.",
+  "facts": [
+   {
+    "text": "Found only from Cusco and Puno in Peru to La Paz and Cochabamba in Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/Gould%27s_inca"
+   },
+   {
+    "text": "Some authorities (the South American Classification Committee) treat it as a subspecies of the Collared Inca; IOC, Clements and HBW treat it as a full species.",
+    "source": "https://en.wikipedia.org/wiki/Gould%27s_inca"
+   },
+   {
+    "text": "Its voice is essentially undescribed; as of early 2023 there was a single recording in the Macaulay Library.",
+    "source": "https://en.wikipedia.org/wiki/Gould%27s_inca"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gould%27s_inca",
+   "https://fieldguides.com/triplists/abm18a.html",
+   "https://fieldguides.com/triplists/abm19b.html",
+   "https://fieldguides.com/triplists/abm22a.html",
+   "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf",
+   "https://www.inaturalist.org/taxa/1434995"
+  ],
+  "confidence_notes": "Taxonomy: split from Collared Inca (Coeligena torquata) by some lists only; older Machu Picchu checklists file it as Collared Inca, and the Spanish name given is the one that checklist uses for Collared Inca. The winay-wayna and mandor slugs are inferred from wet montane forest habitat, not sourced. Voice and breeding season unknown. iNaturalist taxon page not fetched."
+ },
+ "research_file": "references/research/birds.json"
+}

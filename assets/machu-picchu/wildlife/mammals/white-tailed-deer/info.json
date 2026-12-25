@@ -1,0 +1,170 @@
+{
+ "slug": "white-tailed-deer",
+ "common_name": "White-tailed Deer",
+ "scientific_name": "Odocoileus virginianus",
+ "inat_taxon_id": 42223,
+ "inat_url": "https://www.inaturalist.org/taxa/42223",
+ "folder": "wildlife/mammals/white-tailed-deer",
+ "photos": [
+  "white-tailed-deer-1.jpg",
+  "white-tailed-deer-2.jpg",
+  "white-tailed-deer-3.jpg",
+  "white-tailed-deer-4.jpg",
+  "white-tailed-deer-5.jpg",
+  "white-tailed-deer-6.jpg",
+  "white-tailed-deer-7.jpg",
+  "white-tailed-deer-8.jpg"
+ ],
+ "cutout": "white-tailed-deer-cutout.webp",
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/148518935",
+   "observed_on": "2023-02-02",
+   "place": "La Peña, Salas, Lambayeque",
+   "km_from_citadel": 1072.7,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 255775209,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255775209/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/148518935",
+   "observed_on": "2023-02-02",
+   "place": "La Peña, Salas, Lambayeque",
+   "km_from_citadel": 1072.7,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 255775234,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255775234/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265479272",
+   "observed_on": "2025-03-14",
+   "place": "PE-28G, Cuzco, PE",
+   "km_from_citadel": 72.5,
+   "observer": "danielkennedy",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Kennedy, some rights reserved (CC BY)",
+   "photo_id": 476862824,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476862824/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/89304454",
+   "observed_on": "2021-07-30",
+   "place": "Departamento de Cajamarca, PE",
+   "km_from_citadel": 1039.7,
+   "observer": "manimiranda",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
+   "photo_id": 147463147,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147463147/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/89304454",
+   "observed_on": "2021-07-30",
+   "place": "Departamento de Cajamarca, PE",
+   "km_from_citadel": 1039.7,
+   "observer": "manimiranda",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
+   "photo_id": 147463073,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147463073/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "white-tailed-deer",
+  "common_name": "White-tailed Deer",
+  "scientific_name": "Odocoileus virginianus",
+  "inat_taxon_id": 42223,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "venado de cola blanca",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "venado gris",
+    "language": "Spanish",
+    "source": "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx"
+   },
+   {
+    "name": "luychu",
+    "language": "Quechua",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Present in the sanctuary but not a citadel animal on the evidence found. Six research-grade iNaturalist records within 8 km, all identified as the Andean subspecies O. v. peruvianus and all along the Inca Trail south of the ruins (one near Wiñay Wayna, others farther south), none within 1.2 km of the citadel centre. Sernanp camera traps also record it. A daytime visitor to the ruins is unlikely to see one.",
+  "where_seen": [
+   "winay-wayna"
+  ],
+  "habitat": "High-elevation mountain grassland and mixed forest in the Andes (Andean populations); forest edges generally.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": "95-220 including a 10-37 cm tail (species-wide)",
+   "height_cm": "53-120 at the shoulder (species-wide)",
+   "wingspan_cm": null,
+   "weight": "species-wide: tropical forms 35-50 kg, North American bucks 68-136 kg; no Andean-specific figure found",
+   "notes": "Wikipedia says Andean deer are larger than other tropical white-tails; no measurements for the Peruvian form were found, so treat scale as mid-range."
+  },
+  "appearance": "Slender deer with a white underside to the tail that is raised like a flag in alarm. Andean animals keep a grey, thick, slightly woolly coat year-round. White around the eyes, muzzle, throat and inner legs. Only males carry antlers; fawns are spotted.",
+  "behaviour": [
+   "Crepuscular: feeds from before dawn for a few hours and again from late afternoon to dusk, resting in between (species in general).",
+   "A browser of leaves, shoots and grasses, mostly at forest edges.",
+   "When startled it runs with the tail down or bounds in a zig-zag with the white tail raised; snorts and whistles when disturbed.",
+   "Usually alone or a doe with her fawns; males may form groups of 2-4 outside the rut.",
+   "Local iNaturalist records are timed between 08:00 and 15:00."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, 2016 assessment). The sanctuary's master-plan diagnosis lists Odocoileus peruvianus among large mammals in critical local condition.",
+  "animation_notes": "INTERPRETATION: Use only in Inca Trail or high grassland-edge scenes, not on the citadel. One doe, or a doe with a fawn, standing half-hidden at the forest edge in early morning or late afternoon mist, head up and ears turning, then walking with deliberate high steps while browsing shrubs. Alarm: freezes, snorts, then bounds away with the white tail flagged. Grey coat, not the reddish coat of lowland deer.",
+  "facts": [
+   {
+    "text": "Six research-grade iNaturalist records within 8 km of the citadel, identified to the subspecies O. v. peruvianus, all south of the ruins along the Inca Trail.",
+    "source": "https://www.inaturalist.org/taxa/42223"
+   },
+   {
+    "text": "Sernanp's camera-trap study in the sanctuary lists 'venado gris (Odocoileus peruvianus)' among the mammals recorded.",
+    "source": "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx"
+   },
+   {
+    "text": "Listed for the sanctuary as venado de cola blanca or luychu.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "The master-plan diagnosis says the sanctuary holds up to four of Peru's eight deer species and lists Odocoileus peruvianus as critical.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+   },
+   {
+    "text": "O. v. peruvianus is the Andean form found in Peru; Andean deer keep grey, thick, slightly woolly coats and live in mountain grassland and mixed forest.",
+    "source": "https://en.wikipedia.org/wiki/White-tailed_deer"
+   },
+   {
+    "text": "Shoulder height 53-120 cm; crepuscular; raises the white tail underside as an alarm signal.",
+    "source": "https://en.wikipedia.org/wiki/White-tailed_deer"
+   },
+   {
+    "text": "Generally solitary; the basic unit is a doe and her fawns; bucks form transient groups of 2-4.",
+    "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/42223",
+   "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "https://en.wikipedia.org/wiki/White-tailed_deer",
+   "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+  ],
+  "confidence_notes": "TAXONOMY: iNaturalist and Wikipedia treat the Andean deer as a subspecies (O. v. peruvianus); Sernanp and the master-plan diagnosis write it as a full species, Odocoileus peruvianus. No size, elevation range or behaviour data specific to the Peruvian form were found; behaviour is species-wide and mostly North American. The language of 'luychu' is not labelled in the source (I have entered Quechua). Other sanctuary deer (dwarf brocket, pudu) could be confused with it in the field. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

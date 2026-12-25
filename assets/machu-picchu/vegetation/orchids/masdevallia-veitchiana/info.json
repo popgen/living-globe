@@ -1,0 +1,553 @@
+{
+ "slug": "masdevallia-veitchiana",
+ "common_name": "Masdevallia veitchiana",
+ "scientific_name": "Masdevallia veitchiana",
+ "inat_taxon_id": 429506,
+ "inat_url": "https://www.inaturalist.org/taxa/429506",
+ "folder": "vegetation/orchids/masdevallia-veitchiana",
+ "photos": [
+  "masdevallia-veitchiana-1.jpg",
+  "masdevallia-veitchiana-2.jpg",
+  "masdevallia-veitchiana-3.jpg",
+  "masdevallia-veitchiana-4.jpg",
+  "masdevallia-veitchiana-5.jpg",
+  "masdevallia-veitchiana-6.jpg",
+  "masdevallia-veitchiana-7.jpg",
+  "masdevallia-veitchiana-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 24,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/339237919",
+   "observed_on": "2026-02-18",
+   "place": "Wiñay Huayna, Cuzco",
+   "km_from_citadel": 2.7,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 617076879,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/617076879/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/109426133",
+   "observed_on": "2022-03-23",
+   "place": "Dipartimento di Cusco, PE",
+   "km_from_citadel": 0.7,
+   "observer": "menchettistefano",
+   "license": "cc-by-sa",
+   "attribution": "(c) Stefano Menchetti, some rights reserved (CC BY-SA)",
+   "photo_id": 184426218,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/184426218/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/98480591",
+   "observed_on": "2021-10-15",
+   "place": "Manuel Chavez Ballon-museet, Departamento de Cusco, PE",
+   "km_from_citadel": 0.7,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 163972624,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163972624/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/98480591",
+   "observed_on": "2021-10-15",
+   "place": "Manuel Chavez Ballon-museet, Departamento de Cusco, PE",
+   "km_from_citadel": 0.7,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 163973222,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163973222/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195773673",
+   "observed_on": "2023-12-30",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 2.9,
+   "observer": "alanbedfordshaw",
+   "license": "cc-by-sa",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "photo_id": 344861165,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344861165/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195773673",
+   "observed_on": "2023-12-30",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 2.9,
+   "observer": "alanbedfordshaw",
+   "license": "cc-by-sa",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "photo_id": 344861183,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344861183/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/367840841",
+   "observed_on": "2026-06-02",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "marina_d",
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "photo_id": 671785722,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/671785722/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/135338767",
+   "observed_on": "2021-12-12",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.7,
+   "observer": "bombustapirus",
+   "license": "cc-by",
+   "attribution": "(c) Andrés Pereira, some rights reserved (CC BY)",
+   "photo_id": 230819117,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/230819117/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/266262598",
+   "observed_on": "2025-03-21",
+   "place": "Circuit 4, Cuzco, PE",
+   "km_from_citadel": 0.4,
+   "observer": "danielkennedy",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Kennedy, some rights reserved (CC BY)",
+   "photo_id": 478381353,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/478381353/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/98486538",
+   "observed_on": "2021-10-15",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.7,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 163979923,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163979923/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/98486538",
+   "observed_on": "2021-10-15",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.7,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 163979925,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163979925/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/98486538",
+   "observed_on": "2021-10-15",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.7,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 163979941,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163979941/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/266280034",
+   "observed_on": "2025-03-19",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 478410568,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/478410568/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/342950460",
+   "observed_on": "2026-03-08",
+   "place": "Circuit 1, Departamento de Cusco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 624614620,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/624614620/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/342950460",
+   "observed_on": "2026-03-08",
+   "place": "Circuit 1, Departamento de Cusco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 624614678,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/624614678/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/101082619",
+   "observed_on": "2021-11-13",
+   "place": "Ent. Principal, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "stekkelpak",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 168773628,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168773628/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/338272563",
+   "observed_on": "2025-12-02",
+   "place": "Machu Picchu station, Aguas Calientes 08681, Peru",
+   "km_from_citadel": 2.6,
+   "observer": "yunao",
+   "license": "cc-by-sa",
+   "attribution": "(c) Yu, some rights reserved (CC BY-SA)",
+   "photo_id": 615130704,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/615130704/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/339842926",
+   "observed_on": "2026-02-22",
+   "place": "Montaña Machu Picchu, Cuzco",
+   "km_from_citadel": 1.3,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 618308865,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618308865/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/270407030",
+   "observed_on": "2025-04-13",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "dinalab",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 486303890,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/486303890/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/270407030",
+   "observed_on": "2025-04-13",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "dinalab",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 486303924,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/486303924/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/197949449",
+   "observed_on": "2022-05-15",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 2.5,
+   "observer": "daniel3417",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Z, some rights reserved (CC BY)",
+   "photo_id": 348774873,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/348774873/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/256649621",
+   "observed_on": "2024-12-29",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "bmac922",
+   "license": "cc-by",
+   "attribution": "(c) Brandon McCracken, some rights reserved (CC BY)",
+   "photo_id": 460212087,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460212087/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/256649621",
+   "observed_on": "2024-12-29",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "bmac922",
+   "license": "cc-by",
+   "attribution": "(c) Brandon McCracken, some rights reserved (CC BY)",
+   "photo_id": 460219526,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460219526/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263881804",
+   "observed_on": "2025-02-24",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.3,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474137495,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474137495/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/342338727",
+   "observed_on": "2026-03-10",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 0.0,
+   "observer": "allan7",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 623393448,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/623393448/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/40911176",
+   "observed_on": "2015-06-29",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "frankdietze",
+   "license": "cc-by",
+   "attribution": "(c) Frank Dietze, some rights reserved (CC BY)",
+   "photo_id": 64859653,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/64859653/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/367841240",
+   "observed_on": "2026-06-02",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "marina_d",
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "photo_id": 671786433,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/671786433/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/367841240",
+   "observed_on": "2026-06-02",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "marina_d",
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "photo_id": 671786512,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/671786512/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/367841240",
+   "observed_on": "2026-06-02",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "marina_d",
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "photo_id": 671786317,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/671786317/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/347859935",
+   "observed_on": "2013-11-13",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 27.5,
+   "observer": "scaup",
+   "license": "cc-by",
+   "attribution": "(c) scaup, some rights reserved (CC BY)",
+   "photo_id": 634296270,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/634296270/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/141508673",
+   "observed_on": "2022-10-28",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 42.0,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 242446785,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242446785/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/141508679",
+   "observed_on": "2022-10-28",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 42.0,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 242446874,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242446874/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/347859930",
+   "observed_on": "2013-11-13",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 27.3,
+   "observer": "scaup",
+   "license": "cc-by",
+   "attribution": "(c) scaup, some rights reserved (CC BY)",
+   "photo_id": 634296265,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/634296265/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265696980",
+   "observed_on": "2025-03-14",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 41.5,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477285269,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477285269/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265696980",
+   "observed_on": "2025-03-14",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 41.5,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477285280,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477285280/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265696980",
+   "observed_on": "2025-03-14",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 41.5,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477285289,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477285289/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "waqanki-masdevallia",
+  "common_name": "Waqanki (Veitch's masdevallia)",
+  "scientific_name": "Masdevallia veitchiana",
+  "inat_taxon_id": 429506,
+  "group": "orchid",
+  "local_names": [
+   {
+    "name": "Waqanki",
+    "language": "Quechua",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "name": "Llorarás",
+    "language": "Spanish",
+    "source": "https://inkaterra.com/newsletters/2014/Mayo/ING/MP_ORQUIDEAS_calendarioe.pdf"
+   },
+   {
+    "name": "Gallo-gallo",
+    "language": "Spanish",
+    "source": "https://en.wikipedia.org/wiki/Masdevallia_veitchiana"
+   }
+  ],
+  "status_at_machu_picchu": "Second most-recorded orchid near the citadel on iNaturalist: 205 research-grade records within 8 km (queried 2026-12-24), about 100 within roughly 0.45 km of the citadel centre (the largest precise cluster sits at the southern, entrance / terrace / guardhouse end), about 30 on the Huayna Picchu side, and others on the Machu Picchu Mountain side and towards Wiñay Wayna. The 2024 route survey counted 29 plants (Torrepata 25, Montaña Machupicchu 3, Wiñaywayna 1). Inkaterra Asociación has proposed it as the symbol orchid of the Historic Sanctuary. Sources describe it as found in the wild only in Peru, around Machu Picchu.",
+  "where_seen": [
+   "citadel-guardhouse-viewpoint",
+   "agricultural-terraces",
+   "huayna-picchu",
+   "machu-picchu-mountain",
+   "winay-wayna",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Steep rocky slopes covered with grasses and shrubs, growing in full sun with the leaves sheltered by the grass; also in rock crevices with little soil. Mainly terrestrial, sometimes lithophytic, rarely epiphytic (orchidspecies.com, Wikipedia). Kew lists the life form as epiphyte.",
+  "elevation_range_m": "2000-4000",
+  "size": {
+   "length_cm": null,
+   "height_cm": "about 39-44 (flower stem)",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Flower stem erect, 39-44 cm, one flower, held well above the leaves (Wikipedia, orchidspecies.com). Flower size: up to 20 cm tip to tip (orchidspecies.com, Gardens by the Bay); 4 x 2.5 cm to 20 x 6 cm with strong variation (Inkaterra guide); about 5 x 15 cm (Wikipedia). Leaf length not found."
+  },
+  "appearance": "Low tuft of erect, thick, narrow leaves with a single large flower on a tall slender stem. Three sepals with long tails form a triangular flower of vivid orange to reddish-orange; fine purple hairs on the sepals make the colour shift and sparkle as the viewing angle or the breeze changes. Form and colour vary a lot between plants.",
+  "behaviour": [
+   "Tufted plant hidden among grass on open slopes, with one flower per stem standing clear of the foliage (Wikipedia, orchidspecies.com).",
+   "Purple sepal hairs give an iridescent effect that changes with viewing angle and in breezes (Wikipedia, Gardens by the Bay).",
+   "Offers no nectar; once assumed to be hummingbird-pollinated because of its colour, but observations of flies suggest flies or other insects are the pollinators (Gardens by the Bay; pollinator not settled).",
+   "Flowers last a long time; in poor light the stems weaken and droop (cultivation note, Wikipedia)."
+  ],
+  "seasonality": "Machu Picchu: flowers year-round (Inkaterra guide); nearly year-round at Wiñay Wayna (Moscoso et al. 2003). iNaturalist research-grade records within 8 km by month, Jan-Dec: 30, 24, 30, 33, 23, 6, 5, 2, 2, 4, 15, 31 (most from November to May, few June-October). orchidspecies.com / Wikipedia: spring and early summer.",
+  "conservation_status": "No IUCN category found on the pages fetched. Wikipedia says heavy wild collection has made it rare in trade as wild plants.",
+  "animation_notes": "Interpretation: scatter single orange flowers on 30-45 cm stems poking out of bunch grass on steep, sunny rock-and-grass banks beside terraces and trails, a few plants per square metre at most, not on trees. Flowers nod slightly in wind; add a subtle orange-to-magenta shimmer as the camera moves to mimic the purple hairs. Small flies visiting would be defensible; do not show hummingbirds feeding at it.",
+  "facts": [
+   {
+    "text": "Quechua name Waqanki, translated as 'you will cry'; proposed by Inkaterra Asociación as the symbol orchid of the Historic Sanctuary; flowers year-round there.",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "text": "Cold-growing, tufted, mainly terrestrial (sometimes lithophytic, rarely epiphytic) orchid of Cusco, found around Machu Picchu at 2000-4000 m on steep rocky slopes with grass and shrubs; flower to 20 cm.",
+    "source": "https://orchidspecies.com/masveitchiana.htm"
+   },
+   {
+    "text": "Orange flower covered in tiny purple hairs that give an iridescent effect; erect single-flowered stem 39-44 cm; named for Harry Veitch and first collected for the Veitch nursery in the 1860s.",
+    "source": "https://en.wikipedia.org/wiki/Masdevallia_veitchiana"
+   },
+   {
+    "text": "No nectar reward; fly observations suggest flies or other insects pollinate it rather than hummingbirds. A Quechua tale links the flower to the tears of an Inca princess.",
+    "source": "https://www.gardensbythebay.com.sg/en/learn-with-us/explore-resources/whats-blooming/waqanki-masdevallia-veitchiana.html"
+   },
+   {
+    "text": "Accepted species, native range Peru only.",
+    "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:643195-1"
+   },
+   {
+    "text": "Counted on the 2024 route survey: 25 plants at Torrepata, 3 at Montaña Machupicchu, 1 at Wiñaywayna.",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026"
+   },
+   {
+    "text": "Named with Epidendrum secundum among the orchids that flower almost all year at Wiñay Wayna.",
+    "source": "https://www.lyonia.org/Archives/Lyonia%203(2)%202003(145-308)/Moscoso%20Zambrano,%20D.,%20%20N.%20Salinas%20Revilla%20&%20W.%20Nauray%20Huari%201%3B%20Lyonia%203(2)%202003(273-282).pdf"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/429506",
+   "https://orchidspecies.com/masveitchiana.htm",
+   "https://en.wikipedia.org/wiki/Masdevallia_veitchiana",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:643195-1",
+   "https://www.gardensbythebay.com.sg/en/learn-with-us/explore-resources/whats-blooming/waqanki-masdevallia-veitchiana.html",
+   "https://www.gardensbythebay.com.sg/content/dam/gbb-2021/image/about-us/media-room/2023/orchids-of-machu-picchu/Annex.pdf",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://inkaterra.com/newsletters/2014/Mayo/ING/MP_ORQUIDEAS_calendarioe.pdf",
+   "https://www.inkaterra.com/newsletters/2015/mayo/Orquideas_PDF_SE.pdf",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://www.lyonia.org/Archives/Lyonia%203(2)%202003(145-308)/Moscoso%20Zambrano,%20D.,%20%20N.%20Salinas%20Revilla%20&%20W.%20Nauray%20Huari%201%3B%20Lyonia%203(2)%202003(273-282).pdf",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=429506&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=429506&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "NAME CHECK: the task list labelled this species the 'Wiñay Wayna' orchid, but every source read gives its Quechua name as Waqanki (also spelt Wakanki / Wajanki); 'Wiñay Wayna' is applied to Epidendrum (aff.) secundum. Flower-size figures disagree (5 x 15 cm vs up to 20 cm). orchidspecies.com's inch figure for the stem (12-19 in) does not match its own 39-44 cm. Kew's 'epiphyte' life form conflicts with the terrestrial / lithophytic habit given elsewhere. Discovery date differs within Wikipedia (1866 vs 1867). Pollinator is not established by a study I could read. Leaf length not found. orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}
