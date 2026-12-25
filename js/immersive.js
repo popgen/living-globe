@@ -37,6 +37,7 @@ async function openPlace() {
     const kinds = new Set(IM.actors.map(a => a.m.common)).size;
     $('svcount').textContent = IM.actors.length + ' animals of ' + kinds + ' kinds, cut out from real photos taken here and placed where each kind has been recorded. Tap one.';
     cancelAnimationFrame(IM.raf); IM.raf = requestAnimationFrame(tick);
+    connectPlaceEnvironment(pano, run);
   } catch (e) { if (run === SV.run) { $('svmsg').textContent = 'Could not open the ' + PLACE.name + ' just now. Check the connection and try again.'; $('svmsg').hidden = false; } }
 }
 
@@ -229,6 +230,23 @@ function miniMap(pano) {
   setTimeout(() => IM.mini.resize(), 50);
   pano.addListener('position_changed', () => { const p = pano.getPosition(); if (!p || !IM.mini) return; IM.marker.setLngLat([p.lng(), p.lat()]); IM.mini.easeTo({center: [p.lng(), p.lat()], duration: 400}); });
 }
-function closePlace() { IM.on = false; cancelAnimationFrame(IM.raf); IM.actors = []; IM.pano = null; $('svfx').replaceChildren(); $('svmini').hidden = true; $('svcard').hidden = true; $('sv').classList.remove('place'); }
+function closePlace() { if (IM.stopEnvironment) { IM.stopEnvironment(); IM.stopEnvironment = null; }  IM.on = false; cancelAnimationFrame(IM.raf); IM.actors = []; IM.pano = null; $('svfx').replaceChildren(); $('svmini').hidden = true; $('svcard').hidden = true; $('sv').classList.remove('place'); }
 $('b-place').onclick = openPlace;
 
+
+async function connectPlaceEnvironment(pano, run) {
+  try {
+    const response = await fetch('assets/environment/manifest.json');
+    if (!response.ok) return;
+    const manifest = await response.json();
+    if (run !== SV.run || !IM.on || IM.pano !== pano || !Array.isArray(manifest.layers)) return;
+    if (IM.stopEnvironment) IM.stopEnvironment();
+    const box = $('svfx');
+    IM.stopEnvironment = LivingEnvironment.mount(box, () => {
+      if (!IM.on || IM.pano !== pano) return null;
+      const pov = pano.getPov();
+      return {heading:pov.heading,pitch:pov.pitch,pano:pano.getPano(),
+        width:box.clientWidth,height:box.clientHeight,fov:180/Math.pow(2,pano.getZoom() || 1)};
+    }, manifest.layers.filter(layer => typeof layer.pano === 'string' && layer.pano.length > 0));
+  } catch (error) { console.warn('Optional environment unavailable', error); }
+}
