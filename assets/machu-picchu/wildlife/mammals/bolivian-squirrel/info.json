@@ -1,0 +1,458 @@
+{
+ "slug": "bolivian-squirrel",
+ "common_name": "Bolivian Squirrel",
+ "scientific_name": "Sciurus ignitus",
+ "inat_taxon_id": 46002,
+ "inat_url": "https://www.inaturalist.org/taxa/46002",
+ "folder": "wildlife/mammals/bolivian-squirrel",
+ "photos": [
+  "bolivian-squirrel-1.jpg",
+  "bolivian-squirrel-2.jpg",
+  "bolivian-squirrel-3.jpg",
+  "bolivian-squirrel-4.jpg",
+  "bolivian-squirrel-5.jpg",
+  "bolivian-squirrel-6.jpg",
+  "bolivian-squirrel-7.jpg",
+  "bolivian-squirrel-8.jpg"
+ ],
+ "cutout": "bolivian-squirrel-cutout.webp",
+ "openly_licensed_local_observations": 2,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/65712234",
+   "observed_on": "2020-11-21",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.4,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 105809525,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105809525/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/236805066",
+   "observed_on": "2024-07-03",
+   "place": "Parque Nacional del Manu, Madre de Dios, PE",
+   "km_from_citadel": 173.2,
+   "observer": "bionicpanda",
+   "license": "cc-by",
+   "attribution": "(c) Jackson Meade, some rights reserved (CC BY)",
+   "photo_id": 421342684,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/421342684/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/196753261",
+   "observed_on": "2023-09-08",
+   "place": "ARCC, Lago Soledad, Tambopata, Peru",
+   "km_from_citadel": 334.9,
+   "observer": "jackieriley",
+   "license": "cc-by",
+   "attribution": "(c) Jackie Riley, some rights reserved (CC BY)",
+   "photo_id": 346355621,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346355621/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/303901594",
+   "observed_on": "2025-07-18",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 16.3,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 547799674,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547799674/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/420024438",
+   "observed_on": "2026-10-09",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 16.5,
+   "observer": "darth_schrader",
+   "license": "cc-by",
+   "attribution": "(c) Lucas Schrader, some rights reserved (CC BY)",
+   "photo_id": 774179364,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/774179364/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194764121",
+   "observed_on": "2023-08-23",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 342409683,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342409683/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194764121",
+   "observed_on": "2023-08-23",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 342409737,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342409737/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/122085016",
+   "observed_on": "2022-06-08",
+   "place": "Estancia Bello Horizonte, Madre de Dios, Peru",
+   "km_from_citadel": 382.7,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 206662804,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/206662804/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194763972",
+   "observed_on": "2023-08-23",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 342398277,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342398277/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194763972",
+   "observed_on": "2023-08-23",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 342398364,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342398364/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/195162337",
+   "observed_on": "2023-08-24",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 130.4,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 343258812,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343258812/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/195162337",
+   "observed_on": "2023-08-24",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 130.4,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 343258831,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343258831/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/41900805",
+   "observed_on": "2020-03-15",
+   "place": "PNYC - San Alberto",
+   "km_from_citadel": 419.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 66489896,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66489896/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146162090",
+   "observed_on": "2022-11-18",
+   "place": "Allpahuayo Research Center",
+   "km_from_citadel": 1021.6,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 251206492,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251206492/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146162090",
+   "observed_on": "2022-11-18",
+   "place": "Allpahuayo Research Center",
+   "km_from_citadel": 1021.6,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 251206330,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251206330/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/249513839",
+   "observed_on": "2024-10-28",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 273.7,
+   "observer": "kalyanvarma",
+   "license": "cc-by",
+   "attribution": "(c) kalyanvarma, some rights reserved (CC BY)",
+   "photo_id": 446042709,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/446042709/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/60839490",
+   "observed_on": "2020-07-18",
+   "place": "PNYC - Huampal",
+   "km_from_citadel": 465.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 97304709,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/97304709/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/65425960",
+   "observed_on": "2020-11-17",
+   "place": "Puente Chivis - Puerto Bermudez",
+   "km_from_citadel": 405.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 105301162,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105301162/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/103884408",
+   "observed_on": "2021-11-17",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 109.0,
+   "observer": "rogerritt",
+   "license": "cc-by",
+   "attribution": "(c) Roger Rittmaster, some rights reserved (CC BY)",
+   "photo_id": 173980289,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/173980289/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/27755325",
+   "observed_on": "2016-08-08",
+   "place": "Cock of the Rock Lodge - Inkanatura Travel, Carretera a Manu, Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "charliefarrell2",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 43218097,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/43218097/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/417098271",
+   "observed_on": "2026-10-23",
+   "place": "Las Cruces 08145, Perú",
+   "km_from_citadel": 108.9,
+   "observer": "monics",
+   "license": "cc-by",
+   "attribution": "(c) Monics Paredes, some rights reserved (CC BY)",
+   "photo_id": 768227061,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/768227061/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/417096877",
+   "observed_on": "2026-10-22",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 105.7,
+   "observer": "monics",
+   "license": "cc-by",
+   "attribution": "(c) Monics Paredes, some rights reserved (CC BY)",
+   "photo_id": 768214921,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/768214921/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/132910751",
+   "observed_on": "2022-08-26",
+   "place": "El Oconal, Villa Rica",
+   "km_from_citadel": 397.6,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 226311956,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/226311956/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311749560",
+   "observed_on": "2025-08-20",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 108.3,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 562789174,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/562789174/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/338109350",
+   "observed_on": "2026-01-30",
+   "place": "Carretera Manu, Madre de Dios, PE",
+   "km_from_citadel": 130.4,
+   "observer": "henriquep",
+   "license": "cc-by",
+   "attribution": "(c) Henrique Pacheco, some rights reserved (CC BY)",
+   "photo_id": 614796193,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/614796193/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/303903240",
+   "observed_on": "2025-07-18",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 16.3,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 547803154,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547803154/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/141673012",
+   "observed_on": "2022-11-01",
+   "place": "Manu, Perú",
+   "km_from_citadel": 132.0,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 242758996,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242758996/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/186319362",
+   "observed_on": "2023-09-04",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 325580600,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/325580600/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/195759841",
+   "observed_on": "2023-11-01",
+   "place": "Estación Biológica Los Amigos, Madre de Dios",
+   "km_from_citadel": 273.0,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 344476165,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344476165/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/195759841",
+   "observed_on": "2023-11-01",
+   "place": "Estación Biológica Los Amigos, Madre de Dios",
+   "km_from_citadel": 273.0,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 344476207,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344476207/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "bolivian-squirrel",
+  "common_name": "Bolivian Squirrel",
+  "scientific_name": "Sciurus ignitus",
+  "inat_taxon_id": 46002,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "ardilla",
+    "language": "Spanish",
+    "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+   }
+  ],
+  "status_at_machu_picchu": "A squirrel of the lower forest and town edge, not of the ruins. Eleven research-grade iNaturalist records within 8 km: eight within about 1 km of the centre of Aguas Calientes, two labelled Mandor, none on the citadel; most were logged in 2024-2026. Sernanp announced its first squirrel record for the sanctuary only in December 2023 and named it to genus (Hadrosciurus), so the species name here rests on iNaturalist community identifications.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens"
+  ],
+  "habitat": "Understory and subcanopy of lowland and montane rain forest, disturbed or mature; relatively common along riversides in dense liana tangles.",
+  "elevation_range_m": "200-2700",
+  "size": {
+   "length_cm": "head-body 14-22; tail 15-23 (total 31.5-45)",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "183-242 g",
+   "notes": "A small tree squirrel; tail about as long as the body."
+  },
+  "appearance": "Small squirrel with short, soft, dark olive fur flecked black and yellow, pale grey to whitish or yellowish underparts, a faint buff eye-ring and distinct buff patches behind the ears, which stand above the crown.",
+  "behaviour": [
+   "Diurnal and usually solitary.",
+   "Works the understory and subcanopy rather than the high canopy.",
+   "Eats nuts, fruits, fungi and insects; also takes cocoa and maize in Peru.",
+   "Builds a round nest of green leaves and twigs 6-10 m up, hidden in palms or vine tangles.",
+   "Local records are spread through the day, mostly 07:00-17:00."
+  ],
+  "seasonality": "Local records in most months. Elsewhere, juveniles caught in June-July and pregnant females in August suggest dry-season breeding.",
+  "conservation_status": "Least Concern (IUCN, 2019 assessment cited by Wikipedia); the 2014 Mammalian Species account gave Data Deficient.",
+  "animation_notes": "INTERPRETATION: One animal at a time in riverside trees, vine tangles and hotel-garden trees near Aguas Calientes or Mandor, 2-10 m up. Quick stop-start runs along branches and lianas, tail flicking; pauses upright to gnaw a fruit held in the forepaws; spirals to the far side of a trunk when watched. Do not place on the citadel walls. Scale: body about the length of a hand, 14-22 cm, plus an equally long tail.",
+  "facts": [
+   {
+    "text": "Eleven research-grade iNaturalist records within 8 km of the citadel, eight of them around Aguas Calientes and two at Mandor.",
+    "source": "https://www.inaturalist.org/taxa/46002"
+   },
+   {
+    "text": "Sernanp reported in December 2023 that rangers had recorded a squirrel, the first member of family Sciuridae for the sanctuary.",
+    "source": "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+   },
+   {
+    "text": "The same announcement, as reported by Andina, named the squirrel only to genus Hadrosciurus.",
+    "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+   },
+   {
+    "text": "Head-body 140-220 mm, tail 150-230 mm, mass 183-242 g; diurnal; usually solitary; nests 6-10 m above ground.",
+    "source": "https://cales.arizona.edu/research/redsquirrel/res_pdf/MammSpeciesSciurus_ignitus14.pdf"
+   },
+   {
+    "text": "Occurs from about 200 to 2,700 m along the eastern Andean slope in Peru, Bolivia, Brazil and northern Argentina.",
+    "source": "https://en.wikipedia.org/wiki/Bolivian_squirrel"
+   },
+   {
+    "text": "The ASM database keeps it as Sciurus ignitus (subgenus Hadrosciurus) and notes it may in future be merged into S. pucheranii.",
+    "source": "https://www.mammaldiversity.org/taxon/1001687"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/46002",
+   "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/",
+   "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx",
+   "https://cales.arizona.edu/research/redsquirrel/res_pdf/MammSpeciesSciurus_ignitus14.pdf",
+   "https://en.wikipedia.org/wiki/Bolivian_squirrel",
+   "https://www.mammaldiversity.org/taxon/1001687",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+  ],
+  "confidence_notes": "TAXONOMY DOUBT: the official sanctuary record is genus-level only; S. ignitus may be a species complex and may be folded into S. pucheranii or moved to Hadrosciurus. The 2020 Ministry mammal list has no squirrel. Shoulder height not applicable or not found. No behaviour data specific to Machu Picchu beyond record times and places. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

@@ -1,0 +1,285 @@
+{
+ "slug": "burchells-army-ant",
+ "common_name": "Burchell's Army Ant",
+ "scientific_name": "Eciton burchellii",
+ "inat_taxon_id": 126838,
+ "inat_url": "https://www.inaturalist.org/taxa/126838",
+ "folder": "wildlife/invertebrates/burchells-army-ant",
+ "photos": [
+  "burchells-army-ant-1.jpg",
+  "burchells-army-ant-2.jpg",
+  "burchells-army-ant-3.jpg",
+  "burchells-army-ant-4.jpg",
+  "burchells-army-ant-5.jpg",
+  "burchells-army-ant-6.jpg",
+  "burchells-army-ant-7.jpg",
+  "burchells-army-ant-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/108345876",
+   "observed_on": "2019-11-05",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 131.6,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 182400515,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182400515/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/108345876",
+   "observed_on": "2019-11-05",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 131.6,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 182400510,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182400510/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/58400431",
+   "observed_on": "2019-09-21",
+   "place": "10250, Peru",
+   "km_from_citadel": 469.8,
+   "observer": "dieterschulten",
+   "license": "cc-by",
+   "attribution": "(c) Dieter Schulten, some rights reserved (CC BY)",
+   "photo_id": 93237363,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/93237363/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/142537840",
+   "observed_on": "2022-11-20",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 130.3,
+   "observer": "seanvanderluit",
+   "license": "cc-by",
+   "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+   "photo_id": 244388070,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244388070/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/142537840",
+   "observed_on": "2022-11-20",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 130.3,
+   "observer": "seanvanderluit",
+   "license": "cc-by",
+   "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+   "photo_id": 244388097,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244388097/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/234220228",
+   "observed_on": "2024-08-06",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 392.9,
+   "observer": "betagamma",
+   "license": "cc-by",
+   "attribution": "(c) Ben G., some rights reserved (CC BY)",
+   "photo_id": 416345934,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/416345934/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/234220228",
+   "observed_on": "2024-08-06",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 392.9,
+   "observer": "betagamma",
+   "license": "cc-by",
+   "attribution": "(c) Ben G., some rights reserved (CC BY)",
+   "photo_id": 416345732,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/416345732/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/372630603",
+   "observed_on": "2026-06-17",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 374.4,
+   "observer": "archer_birding",
+   "license": "cc-by",
+   "attribution": "(c) Archer Silverman, some rights reserved (CC BY)",
+   "photo_id": 680936110,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/680936110/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/252122433",
+   "observed_on": "2022-10-01",
+   "place": "Tapiche Reserve",
+   "km_from_citadel": 845.9,
+   "observer": "anarchia",
+   "license": "cc-by",
+   "attribution": "(c) Chia/Ma'ayan (they/them), some rights reserved (CC BY)",
+   "photo_id": 451265916,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451265916/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/316299707",
+   "observed_on": "2025-09-22",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": 99.6,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 571462008,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/571462008/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/316299707",
+   "observed_on": "2025-09-22",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": 99.6,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 571462064,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/571462064/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/232943230",
+   "observed_on": "2024-07-31",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 332.5,
+   "observer": "rajanrao",
+   "license": "cc-by",
+   "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
+   "photo_id": 413917184,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/413917184/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/255301811",
+   "observed_on": "2024-12-06",
+   "place": "Hacienda Armorique, Junín, Perú",
+   "km_from_citadel": 386.8,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 457499194,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/457499194/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/255301811",
+   "observed_on": "2024-12-06",
+   "place": "Hacienda Armorique, Junín, Perú",
+   "km_from_citadel": 386.8,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 457499189,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/457499189/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/235135969",
+   "observed_on": "2024-08-11",
+   "place": "Rio Madre de Dios, Madre de Dios, PE",
+   "km_from_citadel": 393.0,
+   "observer": "betagamma",
+   "license": "cc-by",
+   "attribution": "(c) Ben G., some rights reserved (CC BY)",
+   "photo_id": 418125401,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418125401/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/235135969",
+   "observed_on": "2024-08-11",
+   "place": "Rio Madre de Dios, Madre de Dios, PE",
+   "km_from_citadel": 393.0,
+   "observer": "betagamma",
+   "license": "cc-by",
+   "attribution": "(c) Ben G., some rights reserved (CC BY)",
+   "photo_id": 418125241,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/418125241/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "burchells-army-ant",
+  "common_name": "Burchell's Army Ant",
+  "scientific_name": "Eciton burchellii",
+  "inat_taxon_id": 126838,
+  "group": "insect",
+  "local_names": [],
+  "status_at_machu_picchu": "Only 7 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), on the Hiram Bingham road slope, the river road and the citadel-area grid cells. Evidence is iNaturalist counts only; treat as present but seldom noticed.",
+  "where_seen": [
+   "hiram-bingham-road-forest",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Tropical forest from Mexico to Paraguay, mainly heavily forested areas (Wikipedia; Animal Diversity Web).",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": "0.3-1.2 (workers)",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Workers 3-12 mm depending on caste. Scene scale: foraging column 2-3 cm wide (up to 15 cm during colony moves); swarm front 15 m or more wide and 1-2 m deep; trail back to the nest can exceed 200 m."
+  },
+  "appearance": "Ants from deep golden to dull dark brown, in several sizes mixed together; the largest (soldiers) have big heads and long, sickle-shaped jaws. Seen as a dense moving carpet or a narrow rope of running ants across the trail.",
+  "behaviour": [
+   "Swarm raids start at dawn and are mostly by day: the ants advance as a broad front 15 m or more across and 1-2 m deep, fed from behind by branching columns that join one trunk trail to the nest (AntWiki).",
+   "The front shifts direction with flanking movements every 5-20 minutes and the raid extends from the nest at up to about 20 m per hour (AntWiki).",
+   "A normal column of running workers is 2-3 cm wide, widening to as much as 15 cm just before the queen moves during an emigration (AntWiki).",
+   "Emigrations to a new nest site begin around dusk and are usually over by midnight (AntWiki).",
+   "The nest is a bivouac, a hanging ball of the ants' own linked bodies up to about 1 m across, in hollow logs, burrows or on trunks (AntWiki; Wikipedia).",
+   "Colonies alternate a nomadic phase with daily raids and nightly moves (about 15 days) and a stationary phase of about 20 days with a raid roughly every other day (Wikipedia).",
+   "Prey flushed and carried off includes spiders, scorpions, beetles, roaches and grasshoppers; antbirds follow the front to catch escaping insects, and ithomiine butterflies fly over it to feed on the birds' droppings (Animal Diversity Web; AntWiki).",
+   "Surface raids become less frequent at higher elevations, and the ants abandon a path when it gets hotter than 43 C (Wikipedia)."
+  ],
+  "seasonality": "iNaturalist records near the citadel: Apr 1, May 1, Jun 3, Dec 2 (7 records; no season can be inferred).",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "INTERPRETATION: given few records at this altitude, show the modest version: a 2-3 cm wide, fast, two-way column of mixed-size brown ants crossing the Hiram Bingham footpath or a forest-floor log, with large-headed soldiers along the edges, some workers carrying prey pieces back. A full 15 m swarm front with fleeing insects and attendant birds is realistic for the species but is a lowland spectacle; use it sparingly here, in the morning, in forest and not on the stonework.",
+  "facts": [
+   {
+    "text": "Workers measure 3-12 mm and colonies hold roughly 100,000-600,000 adult workers (Wikipedia); Animal Diversity Web gives up to 2,000,000.",
+    "source": "https://en.wikipedia.org/wiki/Eciton_burchellii"
+   },
+   {
+    "text": "A raid can involve up to 200,000 ants and reach 200 m long and 20 m wide.",
+    "source": "https://en.wikipedia.org/wiki/Eciton_burchellii"
+   },
+   {
+    "text": "The single column linking the swarm to the bivouac can extend more than 200 m; colour ranges from deep golden to dull brown.",
+    "source": "https://animaldiversity.org/accounts/Eciton_burchellii/"
+   },
+   {
+    "text": "The raid front is described as a rectangle 15 m or more wide and 1-2 m deep; ordinary columns are 2-3 cm wide.",
+    "source": "https://www.antwiki.org/wiki/Eciton_burchellii"
+   },
+   {
+    "text": "A colony moves at most 100-200 m in a day and not at all on about half of days.",
+    "source": "https://www.antwiki.org/wiki/Eciton_burchellii"
+   },
+   {
+    "text": "Several hundred animal species have been recorded associating with the ants, including 21 antbird species that check bivouacs.",
+    "source": "https://en.wikipedia.org/wiki/Eciton_burchellii"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/126838",
+   "https://api.inaturalist.org/v1/observations?taxon_id=126838&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+   "https://en.wikipedia.org/wiki/Eciton_burchellii",
+   "https://animaldiversity.org/accounts/Eciton_burchellii/",
+   "https://www.antwiki.org/wiki/Eciton_burchellii"
+  ],
+  "confidence_notes": "All behaviour and dimensions come from lowland studies (largely Barro Colorado Island, Panama). No source on its upper elevation limit or its behaviour in Andean cloud forest could be fetched (one relevant University of Washington page was unreachable); Wikipedia only says above-ground raids become rarer with elevation. With only 7 records, identification at Machu Picchu deserves some caution. Subspecies in Peru not determined. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+ },
+ "research_file": "references/research/invertebrates.json"
+}

@@ -1,0 +1,117 @@
+{
+ "slug": "spectacled-bear",
+ "common_name": "Spectacled Bear",
+ "scientific_name": "Tremarctos ornatus",
+ "inat_taxon_id": 41657,
+ "inat_url": "https://www.inaturalist.org/taxa/41657",
+ "folder": "wildlife/mammals/spectacled-bear",
+ "photos": [
+  "spectacled-bear-1.jpg",
+  "spectacled-bear-2.jpg",
+  "spectacled-bear-3.jpg",
+  "spectacled-bear-4.jpg",
+  "spectacled-bear-5.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "spectacled-bear",
+  "common_name": "Spectacled Bear (Andean Bear)",
+  "scientific_name": "Tremarctos ornatus",
+  "inat_taxon_id": 41657,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "oso de anteojos",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "oso andino",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "ukuku",
+    "language": "Quechua",
+    "source": "https://en.wikipedia.org/wiki/Spectacled_bear"
+   }
+  ],
+  "status_at_machu_picchu": "Resident in the sanctuary's forests but rarely seen at the citadel; a daytime visitor should not expect one. Sernanp and Spectacled Bear Conservation estimate about 70 bears using more than 87% of the protected area. Documented citadel appearances: an adult coming down the terraces (November 2015), a cub in the archaeological complex (September 2017), a cub on the slope below the citadel filmed by rangers (April 2020), and a mother and cub climbing the terraces and walking along Inca walls before entering the forest (reported January 2021). Only 4 research-grade iNaturalist records within 8 km, with coordinates obscured.",
+  "where_seen": [
+   "agricultural-terraces",
+   "hiram-bingham-road-forest",
+   "sanctuary-wide"
+  ],
+  "habitat": "Humid montane and cloud forest, also paramo and high grassland (species in general); at Machu Picchu the montane forest around the citadel and on both banks of the Vilcanota.",
+  "elevation_range_m": "about 200-4750 overall (Andina); best habitat 1000-2700 (Wikipedia); species in general",
+  "size": {
+   "length_cm": "head-body 120-200; tail about 7-10",
+   "height_cm": "70-90 at the shoulder",
+   "wingspan_cm": null,
+   "weight": "males 100-200 kg; females 35-82 kg",
+   "notes": "Males are markedly larger than females."
+  },
+  "appearance": "Stocky black to dark brown bear with a short stout muzzle and small round ears. Cream or ginger markings ring the eyes and run down the throat and chest like a bib; the pattern differs on every animal and some lack it. Cubs are small copies of the adults.",
+  "behaviour": [
+   "Active by day and night in cloud forest; sources disagree on whether it is mainly diurnal and crepuscular.",
+   "A habitual tree climber that builds platforms of bent branches in feeding trees, used for eating and resting.",
+   "Mostly plant-eating: bromeliads (Puya, Tillandsia, Guzmania), fruit, bamboo hearts, palm, orchid bulbs and moss; meat is only about 5-7% of the diet.",
+   "Solitary apart from a mother with one to three cubs (usually two), which stay with her for about a year.",
+   "Wary of people: sanctuary staff said bears approached the ruins when few visitors were present during the 2020 closure.",
+   "At Machu Picchu bears cross the railway and move between both banks of the Vilcanota River."
+  ],
+  "seasonality": "Wild births mainly December-February; mating can occur year-round, peaking April-June (species in general). The four dated citadel sightings fall in November, September, April and January.",
+  "conservation_status": "Vulnerable (IUCN, 2017 assessment); CITES Appendix I.",
+  "animation_notes": "INTERPRETATION: Do not place a bear in an ordinary daytime citadel scene. Use it as a rare event at the forest edge: one adult, or a mother with a single cub, walking steadily along a terrace wall line or down the terrace steps at dawn, dusk or in mist, then disappearing into the trees. In cloud-forest scenes, show one bear up a tree on a rough platform of broken branches, pulling apart a bromeliad and chewing the pale leaf bases, or climbing a trunk hand-over-hand. Gait is a slow, rolling plantigrade walk. Scale: shoulder 70-90 cm, about waist-high to a person.",
+  "facts": [
+   {
+    "text": "About 70 bears live in the sanctuary and bears use more than 87% of it, according to Sernanp monitoring with Spectacled Bear Conservation (reported May 2026).",
+    "source": "https://elbuho.pe/2026/05/una-osa-andina-y-su-cria-son-registradas-en-los-bosques-de-machupicchu-uno-de-los-principales-refugios-de-la-especie-en-el-peru/"
+   },
+   {
+    "text": "Tourists saw an adult bear coming down the terraces in November 2015 and filmed a cub in the archaeological complex in September 2017; rangers filmed a cub on the slope below the citadel in April 2020.",
+    "source": "https://andina.pe/ingles/noticia-machu-picchu-guardaparques-comparten-un-nuevo-registro-oso-anteojos-video-794391.aspx"
+   },
+   {
+    "text": "The Ministry of Culture released video of a mother and cub climbing the terraces and moving along Inca walls before entering the forest (reported 17 January 2021).",
+    "source": "https://www.ultimahora.com/avistan-osos-anteojos-ciudadela-inca-machu-picchu-n2923371"
+   },
+   {
+    "text": "A sow with two cubs was recorded near the railway at Parahuachayoq; monitoring shows bears cross between both banks of the Vilcanota.",
+    "source": "https://elbuho.pe/2026/05/una-osa-andina-y-su-cria-son-registradas-en-los-bosques-de-machupicchu-uno-de-los-principales-refugios-de-la-especie-en-el-peru/"
+   },
+   {
+    "text": "Head-body 1.2-2 m, shoulder height 70-90 cm, males 100-200 kg, females 35-82 kg.",
+    "source": "https://en.wikipedia.org/wiki/Spectacled_bear"
+   },
+   {
+    "text": "Builds tree platforms for feeding and sleeping; prefers bromeliads and fruit.",
+    "source": "https://animaldiversity.org/accounts/Tremarctos_ornatus/"
+   },
+   {
+    "text": "Listed for the sanctuary as oso de anteojos, oso andino or ukuku; Vulnerable and CITES Appendix I.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "Four research-grade iNaturalist records within 8 km of the citadel, all with obscured coordinates.",
+    "source": "https://www.inaturalist.org/taxa/41657"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/41657",
+   "https://elbuho.pe/2026/05/una-osa-andina-y-su-cria-son-registradas-en-los-bosques-de-machupicchu-uno-de-los-principales-refugios-de-la-especie-en-el-peru/",
+   "https://andina.pe/ingles/noticia-machu-picchu-guardaparques-comparten-un-nuevo-registro-oso-anteojos-video-794391.aspx",
+   "https://www.ultimahora.com/avistan-osos-anteojos-ciudadela-inca-machu-picchu-n2923371",
+   "https://en.wikipedia.org/wiki/Spectacled_bear",
+   "https://animaldiversity.org/accounts/Tremarctos_ornatus/",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+  ],
+  "confidence_notes": "Citadel sightings come from news reports (Andina state agency; Ultima Hora reporting a Ministry of Culture video); exact sectors within the ruins are not named beyond 'terraces' and 'Inca walls'. The 70-bear and 87% figures are from a regional news site quoting Sernanp, not from a published study I fetched. The older master-plan diagnosis describes bear numbers as minimal, which predates or conflicts with the 2026 estimate. Diet at Machu Picchu specifically was not found; diet points are for the species in general. iNaturalist positions are obscured so no sub-site can be read from them."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

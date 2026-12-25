@@ -1,0 +1,591 @@
+{
+ "slug": "sobralia-dichotoma",
+ "common_name": "Sobralia dichotoma",
+ "scientific_name": "Sobralia dichotoma",
+ "inat_taxon_id": 487697,
+ "inat_url": "https://www.inaturalist.org/taxa/487697",
+ "folder": "vegetation/orchids/sobralia-dichotoma",
+ "photos": [
+  "sobralia-dichotoma-1.jpg",
+  "sobralia-dichotoma-2.jpg",
+  "sobralia-dichotoma-3.jpg",
+  "sobralia-dichotoma-4.jpg",
+  "sobralia-dichotoma-5.jpg",
+  "sobralia-dichotoma-6.jpg",
+  "sobralia-dichotoma-7.jpg",
+  "sobralia-dichotoma-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 38,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/56266251",
+   "observed_on": "2006-04-18",
+   "place": "Machu Picchu, Urubamba, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "desertnaturalist",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "photo_id": 89653498,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/89653498/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/34066146",
+   "observed_on": "2019-09-25",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 9.9,
+   "observer": "jakearmstrong",
+   "license": "cc-by",
+   "attribution": "(c) Jake Armstrong, some rights reserved (CC BY)",
+   "photo_id": 53568713,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53568713/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95468773",
+   "observed_on": "2021-09-17",
+   "place": "Machupicchu, Departamento de Cusco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 158495207,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158495207/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95468773",
+   "observed_on": "2021-09-17",
+   "place": "Machupicchu, Departamento de Cusco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 158495341,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158495341/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95468773",
+   "observed_on": "2021-09-17",
+   "place": "Machupicchu, Departamento de Cusco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "line114",
+   "license": "cc-by",
+   "attribution": "(c) Line Juul Nielsen, some rights reserved (CC BY)",
+   "photo_id": 158495436,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158495436/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/34085737",
+   "observed_on": "2019-09-24",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 8.5,
+   "observer": "jakearmstrong",
+   "license": "cc-by",
+   "attribution": "(c) Jake Armstrong, some rights reserved (CC BY)",
+   "photo_id": 53600201,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53600201/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/34085737",
+   "observed_on": "2019-09-24",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 8.5,
+   "observer": "jakearmstrong",
+   "license": "cc-by",
+   "attribution": "(c) Jake Armstrong, some rights reserved (CC BY)",
+   "photo_id": 53600215,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53600215/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/34085737",
+   "observed_on": "2019-09-24",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 8.5,
+   "observer": "jakearmstrong",
+   "license": "cc-by",
+   "attribution": "(c) Jake Armstrong, some rights reserved (CC BY)",
+   "photo_id": 53600184,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53600184/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/298856388",
+   "observed_on": "2022-04-07",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 10.9,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538348616,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538348616/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/298856388",
+   "observed_on": "2022-04-07",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 10.9,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538348668,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538348668/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/298856388",
+   "observed_on": "2022-04-07",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 10.9,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538348640,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538348640/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/102655102",
+   "observed_on": "2012-01-11",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "cback",
+   "license": "cc-by",
+   "attribution": "(c) Christian Back, some rights reserved (CC BY)",
+   "photo_id": 171650242,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/171650242/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153266",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Hidroelectrica to Aguas Calientes along Rio Vilcanota",
+   "km_from_citadel": 1.5,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086933,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086933/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153266",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Hidroelectrica to Aguas Calientes along Rio Vilcanota",
+   "km_from_citadel": 1.5,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086934,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086934/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153385",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087143,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087143/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153385",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087144,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087144/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/120506819",
+   "observed_on": "2009-05-05",
+   "place": "Calle Wakanki Nº 609, 08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "pburka",
+   "license": "cc-by-sa",
+   "attribution": "(c) Peter Burka, some rights reserved (CC BY-SA)",
+   "photo_id": 203828328,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/203828328/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/197949459",
+   "observed_on": "2022-05-16",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 2.3,
+   "observer": "daniel3417",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Z, some rights reserved (CC BY)",
+   "photo_id": 348774933,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/348774933/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/340023712",
+   "observed_on": "2026-02-23",
+   "place": "Choquesuysuy, Cuzco",
+   "km_from_citadel": 2.9,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 618679102,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618679102/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/340023712",
+   "observed_on": "2026-02-23",
+   "place": "Choquesuysuy, Cuzco",
+   "km_from_citadel": 2.9,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 618679119,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618679119/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/108076583",
+   "observed_on": "2016-09-16",
+   "place": "Urubamba, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "celsobio",
+   "license": "cc-by",
+   "attribution": "(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",
+   "photo_id": 181893656,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/181893656/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/108076583",
+   "observed_on": "2016-09-16",
+   "place": "Urubamba, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "celsobio",
+   "license": "cc-by",
+   "attribution": "(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",
+   "photo_id": 181895400,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/181895400/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/108076583",
+   "observed_on": "2016-09-16",
+   "place": "Urubamba, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "celsobio",
+   "license": "cc-by",
+   "attribution": "(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",
+   "photo_id": 181895455,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/181895455/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69323267",
+   "observed_on": "2006-08-04",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.5,
+   "observer": "lallen",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 112470726,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112470726/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69323267",
+   "observed_on": "2006-08-04",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.5,
+   "observer": "lallen",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 112470743,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112470743/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/259075138",
+   "observed_on": "2007-05-05",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.2,
+   "observer": "huracan",
+   "license": "cc-by",
+   "attribution": "(c) Neptalí Ramírez Marcial, some rights reserved (CC BY)",
+   "photo_id": 464980760,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/464980760/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/259075138",
+   "observed_on": "2007-05-05",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.2,
+   "observer": "huracan",
+   "license": "cc-by",
+   "attribution": "(c) Neptalí Ramírez Marcial, some rights reserved (CC BY)",
+   "photo_id": 464980759,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/464980759/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/259075138",
+   "observed_on": "2007-05-05",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.2,
+   "observer": "huracan",
+   "license": "cc-by",
+   "attribution": "(c) Neptalí Ramírez Marcial, some rights reserved (CC BY)",
+   "photo_id": 464980757,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/464980757/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/132188039",
+   "observed_on": "2016-10-17",
+   "place": "Sector Mandor, Aguas Calientes 08680, Perú",
+   "km_from_citadel": 1.7,
+   "observer": "saranavarro",
+   "license": "cc-by",
+   "attribution": "(c) Sara Navarro, some rights reserved (CC BY)",
+   "photo_id": 225068672,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/225068672/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/53985007",
+   "observed_on": "2019-04-19",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.3,
+   "observer": "eldirko",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 85877465,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/85877465/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153254",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Hidroelectrica to Aguas Calientes along Rio Vilcanota",
+   "km_from_citadel": 1.6,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086909,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086909/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/243431234",
+   "observed_on": "2011-08-07",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "wachzim",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 434069473,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434069473/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20152687",
+   "observed_on": "2014-09-26",
+   "place": "Salkantay Trail  Chaullay to Playa lower",
+   "km_from_citadel": 10.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31085719,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31085719/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20152687",
+   "observed_on": "2014-09-26",
+   "place": "Salkantay Trail  Chaullay to Playa lower",
+   "km_from_citadel": 10.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31085720,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31085720/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20152687",
+   "observed_on": "2014-09-26",
+   "place": "Salkantay Trail  Chaullay to Playa lower",
+   "km_from_citadel": 10.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31085721,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31085721/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20152910",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Playa to Llactapata",
+   "km_from_citadel": 7.5,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086230,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086230/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69735341",
+   "observed_on": "2015-08-16",
+   "place": "Location: -13.170006, -72.540756",
+   "km_from_citadel": 0.9,
+   "observer": "zacpeterson",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+   "photo_id": 113225715,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113225715/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69735341",
+   "observed_on": "2015-08-16",
+   "place": "Location: -13.170006, -72.540756",
+   "km_from_citadel": 0.9,
+   "observer": "zacpeterson",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+   "photo_id": 113221571,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113221571/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/69735341",
+   "observed_on": "2015-08-16",
+   "place": "Location: -13.170006, -72.540756",
+   "km_from_citadel": 0.9,
+   "observer": "zacpeterson",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+   "photo_id": 113224065,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113224065/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/120513676",
+   "observed_on": "2009-05-06",
+   "place": "Calle Wakanki Nº 609, 08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "pburka",
+   "license": "cc-by-sa",
+   "attribution": "(c) Peter Burka, some rights reserved (CC BY-SA)",
+   "photo_id": 203840066,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/203840066/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "flor-del-paraiso-sobralia",
+  "common_name": "Flower of paradise (flor del paraíso) cane orchid",
+  "scientific_name": "Sobralia dichotoma",
+  "inat_taxon_id": 487697,
+  "group": "orchid",
+  "local_names": [
+   {
+    "name": "Flor del paraíso",
+    "language": "Spanish",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "The most-recorded orchid near the citadel on iNaturalist: 235 research-grade records within 8 km (queried 2026-12-24), about 100 of them within roughly 0.45 km of the citadel centre, with further groups along the Sun Gate side, the Machu Picchu Mountain side, the Huayna Picchu side and the Inca Trail / Wiñay Wayna side. A 2024 route survey of the Wiñaywayna sector counted it on four access routes (Chachabamba 16 plants, Choquesuysuy 4, Intipunku 3, Montaña Machupicchu 1). It is also one of the 16 species in Inkaterra's field guide for its Machu Picchu Pueblo grounds.",
+  "where_seen": [
+   "citadel-guardhouse-viewpoint",
+   "agricultural-terraces",
+   "inti-punku-sun-gate",
+   "machu-picchu-mountain",
+   "huayna-picchu",
+   "winay-wayna",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Terrestrial or lithophytic cane orchid of open woodland and rock outcrops (species in general, orchidspecies.com); recorded as an epiphyte in Ecuador (sobralia.autrevie.com). At Machu Picchu the Inkaterra guide lists it as terrestrial / lithophytic. Light: orchidspecies.com page icons indicate partial shade.",
+  "elevation_range_m": "750-2800 (species in general, orchidspecies.com); 2000-3600 around Machu Picchu (sobralia.autrevie.com, hobbyist site)",
+  "size": {
+   "length_cm": null,
+   "height_cm": "150-500",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Plant height: canes 4-5 m at Machu Picchu Pueblo (Inkaterra guide); 1.5-3 m typical with a 4 m plant noted in Colombia (sobralia.autrevie.com); a pictured plant over 3.5 m (orchidspecies.com). Flower: 9 x 9 cm (Inkaterra); more than 10 cm (orchidspecies.com); 6-7 cm (sobralia.autrevie.com). Inflorescence about 20 cm, forked (orchidspecies.com). Leaf length not found."
+  },
+  "appearance": "Tall clump of stout, reed-like canes resembling sugar cane, clothed in rigid, pleated, narrowly lance-shaped leaves with long points. Fleshy flowers are carried on short forked sprays from the axils of the upper leaves and open one after another. One source describes the flowers as red-brown edged with lighter red and pale violet; no page fetched gave a sepal / petal / lip colour breakdown.",
+  "behaviour": [
+   "Forms tufted clumps of erect canes; flowers arise from the axils of the upper four leaves on a forked, successively opening inflorescence (orchidspecies.com).",
+   "Flowers open one after another, often six or more in succession as each fades (sobralia.autrevie.com).",
+   "Lightly vanilla-scented flowers (Inkaterra guide); listed among fragrant species of the sanctuary (Soto Vargas).",
+   "Appears to produce no nectar; in the genus most species are pollinated by large bees through food deception, and anthesis is brief, often a single day (genus-level statements, Neubig et al. 2015)."
+  ],
+  "seasonality": "Machu Picchu Pueblo (Inkaterra guide): flowers January-March and June-October. iNaturalist research-grade records within 8 km of the citadel by month, Jan-Dec: 1, 2, 21, 49, 35, 4, 19, 52, 38, 13, 1, 0 (peaks April-May and August-September). orchidspecies.com: summer and fall.",
+  "conservation_status": "No IUCN assessment found on the pages fetched (iNaturalist lists no conservation status).",
+  "animation_notes": "Interpretation: place as tall cane thickets (2-5 m, well above head height) on sunny trail banks, rocky road cuts and slope edges around the citadel and along the Sun Gate and Inca Trail paths, never on trees. Canes sway stiffly in wind like bamboo; show only one or two large open flowers per cane tip at a time with spent flowers below, since they open in succession. Large bees approaching and entering the lip would be consistent with the genus, but no pollinator has been documented for this species in the sources read.",
+  "facts": [
+   {
+    "text": "Accepted species native to Bolivia, Colombia, Ecuador and Peru; first published by Ruiz and Pavón in 1798.",
+    "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:657879-1"
+   },
+   {
+    "text": "At Machu Picchu Pueblo its cane-like stems reach 4-5 m and the flower measures about 9 x 9 cm with a light vanilla scent; it is known as the flower of paradise.",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "text": "Terrestrial, tufted, stout-stemmed plant of open woodland on granite outcrops at 750-2800 m, with a forked terminal inflorescence about 20 cm long whose fleshy, fragrant flowers open in succession (species in general).",
+    "source": "http://www.orchidspecies.com/sobdichotoma.htm"
+   },
+   {
+    "text": "Canes are usually 1.5-3 m; flowers open one after another, often six or more in a row; the site gives 2000-3600 m for the Machu Picchu area.",
+    "source": "https://sobralia.autrevie.com/Sobralia_dichotoma.html"
+   },
+   {
+    "text": "Listed among Sobralia species that appear to lack nectar; most of the genus is bee-pollinated by deceit and flowers often last only a day (genus level).",
+    "source": "https://lankesteriana.org/lankesteriana/Lankesteriana 15(2) 2015/06_neubig_et_al.pdf"
+   },
+   {
+    "text": "A 2024 survey of access routes in the Wiñaywayna sector recorded it at Chachabamba (16), Choquesuysuy (4), Intipunku (3) and Montaña Machupicchu (1).",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026"
+   },
+   {
+    "text": "235 research-grade iNaturalist records within 8 km of the citadel as of 2026-12-24, the highest of any orchid there.",
+    "source": "https://api.inaturalist.org/v1/observations/species_counts?taxon_id=47217&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/487697",
+   "http://www.orchidspecies.com/sobdichotoma.htm",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:657879-1",
+   "https://sobralia.autrevie.com/Sobralia_dichotoma.html",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://www.inkaterra.com/newsletters/2021/enero/publicacion_orquidea.pdf",
+   "https://lankesteriana.org/lankesteriana/Lankesteriana 15(2) 2015/06_neubig_et_al.pdf",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=487697&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=487697&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research",
+   "https://api.inaturalist.org/v1/observations/species_counts?taxon_id=47217&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research",
+   "https://en.wikipedia.org/wiki/Sobralia_dichotoma"
+  ],
+  "confidence_notes": "Plant height and flower size differ between sources (see size.notes). Flower colour is from one hobbyist site only. The Spanish name is given here as 'flor del paraíso'; the fetched summary of the bilingual Inkaterra guide reported it in English as 'flower of paradise'. No pollinator study for this species was found; pollination points are genus-level. Leaf length not found. orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}

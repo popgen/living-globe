@@ -1,0 +1,94 @@
+{
+ "slug": "ochoa-whorltail-iguana",
+ "common_name": "Ochoa Whorltail Iguana",
+ "scientific_name": "Stenocercus ochoai",
+ "inat_taxon_id": 39015,
+ "inat_url": "https://www.inaturalist.org/taxa/39015",
+ "folder": "wildlife/reptiles-amphibians/ochoa-whorltail-iguana",
+ "photos": [
+  "ochoa-whorltail-iguana-1.jpg",
+  "ochoa-whorltail-iguana-2.jpg",
+  "ochoa-whorltail-iguana-3.jpg",
+  "ochoa-whorltail-iguana-4.jpg",
+  "ochoa-whorltail-iguana-5.jpg",
+  "ochoa-whorltail-iguana-6.jpg",
+  "ochoa-whorltail-iguana-7.jpg",
+  "ochoa-whorltail-iguana-8.jpg"
+ ],
+ "cutout": "ochoa-whorltail-iguana-cutout.webp",
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/302699487",
+   "observed_on": "2025-07-29",
+   "place": "Andahuaylas, Perú",
+   "km_from_citadel": 113.0,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 545521991,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/545521991/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "ochoa-whorltail-iguana",
+  "common_name": "Ochoa Whorltail Iguana",
+  "scientific_name": "Stenocercus ochoai",
+  "inat_taxon_id": 39015,
+  "group": "reptile",
+  "local_names": [],
+  "status_at_machu_picchu": "Regular but far less recorded than the spiny whorltail: 38 research-grade iNaturalist records within 8 km. They are spread along the trails more than in the ruins: a cluster on the Machu Picchu Mountain trail south of the citadel, others labelled Carretera Hiram Bingham, Wiñay Wayna and Intipata, a few near Aguas Calientes, and nine within about 0.5 km of the citadel centre. Evidence is iNaturalist counts only.",
+  "where_seen": [
+   "machu-picchu-mountain",
+   "hiram-bingham-road-forest",
+   "winay-wayna",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Ground and rock surfaces in the upper Urubamba and Apurímac valleys.",
+  "elevation_range_m": "2000-3000",
+  "size": {
+   "length_cm": "snout-vent up to 9.2 (males) or 7.4 (females); total about 25-28 with tail",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Total length is my arithmetic from the published tail share (63-67% of total length) applied to the largest male. No weight found."
+  },
+  "appearance": "Males: brown back with small black blotches, a lime-green wash on the flanks, limbs and tail, greenish-yellow lower sides, yellow throat clouded with black and a dull black belly edged yellow. Females: brown with beige or pale grey scales, greyish-brown lower sides tinged bronze or reddish-orange, beige-white belly. Tail long (about two-thirds of total length), its scales not spiny.",
+  "behaviour": [
+   "Active on the ground and on rocks.",
+   "Local records are all daytime, 08:00-15:59 apart from one, peaking 10:00-13:59.",
+   "Lays eggs.",
+   "Shares its range in Cusco with the spiny whorltail iguana."
+  ],
+  "seasonality": "24 of the 38 local records are from June to August (dry season); whether that reflects the lizard or hiker numbers is unknown.",
+  "conservation_status": "Least Concern (IUCN; assessment year not found). Restricted to Cusco and Apurímac, Peru.",
+  "animation_notes": "INTERPRETATION: The trail-side lizard. Place single animals on sunlit trail steps, path-edge rocks, low retaining walls and bare earth banks on the Machu Picchu Mountain path, the zigzag footpath and the Inca Trail near Wiñay Wayna, late morning to early afternoon in sun. Males show green flanks; females are plain brown. Behaviour: basking with the long tail trailing, then a fast run across the ground into grass or a rock gap; more ground-running than the wall-hugging spiny whorltail. Scale: 25-28 cm overall, two-thirds of it tail.",
+  "facts": [
+   {
+    "text": "38 research-grade iNaturalist records within 8 km of the citadel, with observer place labels including Machu Picchu Mountain, Carretera Hiram Bingham, Wiñay Wayna and the ruins of Intipata.",
+    "source": "https://www.inaturalist.org/taxa/39015"
+   },
+   {
+    "text": "Maximum snout-vent length 92 mm in males and 74 mm in females; tail 63-67% of total length, not spinose; males with lime-green suffusion and black belly, females brown with bronze or reddish-orange lower sides; 2,000-3,000 m; active on ground and rock.",
+    "source": "https://tb.plazi.org/GgServer/xml/467D8791FFFBFFD6FEBEFCEC17EFFDE0"
+   },
+   {
+    "text": "Type locality is about 10 km north-west of Ollantaytambo at 2,700 m; named for the Peruvian ornithologist Oscar Ochoa; egg-laying.",
+    "source": "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=ochoai"
+   },
+   {
+    "text": "A 1996 study of this lizard's summer diet is cited in the sanctuary biodiversity chapter.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/39015",
+   "https://tb.plazi.org/GgServer/xml/467D8791FFFBFFD6FEBEFCEC17EFFDE0",
+   "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=ochoai",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+  ],
+  "confidence_notes": "Diet and clutch size not found (the cited 1996 diet study was not accessible). The 2007 revision does not name Machu Picchu as a locality; presence here rests on iNaturalist community IDs. IUCN assessment year not confirmed. Sub-site assignment uses observer place labels plus my reading of coordinates; the nine records near the citadel centre carry no sector label, so no citadel slug is listed. No local name found. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

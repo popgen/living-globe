@@ -1,0 +1,499 @@
+{
+ "slug": "fasciated-tiger-heron",
+ "common_name": "Fasciated Tiger-Heron",
+ "scientific_name": "Tigrisoma fasciatum",
+ "inat_taxon_id": 5050,
+ "inat_url": "https://www.inaturalist.org/taxa/5050",
+ "folder": "wildlife/birds/fasciated-tiger-heron",
+ "photos": [
+  "fasciated-tiger-heron-1.jpg",
+  "fasciated-tiger-heron-2.jpg",
+  "fasciated-tiger-heron-3.jpg",
+  "fasciated-tiger-heron-4.jpg",
+  "fasciated-tiger-heron-5.jpg",
+  "fasciated-tiger-heron-6.jpg",
+  "fasciated-tiger-heron-7.jpg",
+  "fasciated-tiger-heron-8.jpg"
+ ],
+ "cutout": "fasciated-tiger-heron-cutout.webp",
+ "openly_licensed_local_observations": 8,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195577390",
+   "observed_on": "2023-08-27",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.2,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 344105937,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344105937/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195577390",
+   "observed_on": "2023-08-27",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.2,
+   "observer": "claudekolwelter",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "photo_id": 344105945,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344105945/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/206275181",
+   "observed_on": "2024-03-21",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.8,
+   "observer": "cuihenggang",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 364819632,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/364819632/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/239723091",
+   "observed_on": "2024-08-19",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.0,
+   "observer": "andrewwcampbell",
+   "license": "cc-by",
+   "attribution": "(c) Andrew Campbell, some rights reserved (CC BY)",
+   "photo_id": 426992492,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426992492/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146799694",
+   "observed_on": "2023-01-09",
+   "place": "Manu, Madre de Dios, Peru",
+   "km_from_citadel": 132.3,
+   "observer": "agujaceratops",
+   "license": "cc-by",
+   "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
+   "photo_id": 252471702,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252471702/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/231882360",
+   "observed_on": "2019-09-28",
+   "place": "Manú Province, Peru",
+   "km_from_citadel": 132.7,
+   "observer": "tomheijnen",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "photo_id": 411883018,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/411883018/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/306029327",
+   "observed_on": "2024-06-26",
+   "place": "Manú Province, Peru",
+   "km_from_citadel": 187.6,
+   "observer": "isaac_krone",
+   "license": "cc-by",
+   "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+   "photo_id": 551832152,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/551832152/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/242956472",
+   "observed_on": "2024-09-04",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 43.9,
+   "observer": "carancho",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "photo_id": 433166942,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433166942/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/242956472",
+   "observed_on": "2024-09-04",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 43.9,
+   "observer": "carancho",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "photo_id": 433166971,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433166971/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/141577592",
+   "observed_on": "2022-11-02",
+   "place": "Quebrada cerca de Lodge Cock of the Rock, Cusco, Perú",
+   "km_from_citadel": 109.2,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 242578793,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242578793/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/204089940",
+   "observed_on": "2024-03-21",
+   "place": "Bongará, PE-AM, PE",
+   "km_from_citadel": 996.4,
+   "observer": "tlaloc27",
+   "license": "cc-by",
+   "attribution": "(c) tlaloc27, some rights reserved (CC BY)",
+   "photo_id": 360687990,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/360687990/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/231953744",
+   "observed_on": "2019-10-06",
+   "place": "Manú Province, Peru",
+   "km_from_citadel": 140.8,
+   "observer": "tomheijnen",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "photo_id": 412031251,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/412031251/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/231953744",
+   "observed_on": "2019-10-06",
+   "place": "Manú Province, Peru",
+   "km_from_citadel": 140.8,
+   "observer": "tomheijnen",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "photo_id": 412031298,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/412031298/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/191751962",
+   "observed_on": "2023-10-01",
+   "place": "Colapón, Colasay, Jaén, Peru",
+   "km_from_citadel": 1062.7,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 336468108,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336468108/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146896464",
+   "observed_on": "2023-01-09",
+   "place": "Manú Province, Peru",
+   "km_from_citadel": 144.6,
+   "observer": "microraptor-w",
+   "license": "cc-by",
+   "attribution": "(c) wang cai, some rights reserved (CC BY)",
+   "photo_id": 252662242,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252662242/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/4866556",
+   "observed_on": "2011-11-13",
+   "place": "Tambo Paititi",
+   "km_from_citadel": 108.5,
+   "observer": "mothmaniac",
+   "license": "cc-by",
+   "attribution": "(c) Doug Macaulay, some rights reserved (CC BY)",
+   "photo_id": 5911523,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5911523/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/199696321",
+   "observed_on": "2015-09-13",
+   "place": "Oxapampa Province, Peru",
+   "km_from_citadel": 465.0,
+   "observer": "opisska",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "photo_id": 352200750,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352200750/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/308345371",
+   "observed_on": "2025-01-29",
+   "place": "Ferreñafe Province, Peru",
+   "km_from_citadel": 1062.5,
+   "observer": "connorconnollymoyls",
+   "license": "cc-by",
+   "attribution": "(c) Connor Connolly-Moyls, some rights reserved (CC BY)",
+   "photo_id": 556283513,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/556283513/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/202018988",
+   "observed_on": "2024-03-10",
+   "place": "Celendín Province, Peru",
+   "km_from_citadel": 930.3,
+   "observer": "manuelroncal",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 356713273,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356713273/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/89432269",
+   "observed_on": "2019-10-26",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 133.6,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 147684715,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147684715/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/89432269",
+   "observed_on": "2019-10-26",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 133.6,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 147684594,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147684594/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311787449",
+   "observed_on": "2025-08-21",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 120.0,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 562860761,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/562860761/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/311787449",
+   "observed_on": "2025-08-21",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 120.0,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 562860762,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/562860762/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/49403588",
+   "observed_on": "2020-02-01",
+   "place": "Laguna Verde, Gramazú",
+   "km_from_citadel": 432.0,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 78425527,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/78425527/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/199696350",
+   "observed_on": "2015-09-15",
+   "place": "Chanchamayo Province, Peru",
+   "km_from_citadel": 376.3,
+   "observer": "opisska",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "photo_id": 352200873,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352200873/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/329018697",
+   "observed_on": "2025-11-16",
+   "place": "Bongará Province, Peru",
+   "km_from_citadel": 990.0,
+   "observer": "don54",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 596324396,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/596324396/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/70415615",
+   "observed_on": "2015-09-15",
+   "place": "Chanchamayo Province, Peru",
+   "km_from_citadel": 376.3,
+   "observer": "opisska",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "photo_id": 114467780,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114467780/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/139684758",
+   "observed_on": "2022-09-30",
+   "place": "Lower Manu Road1050m, Peru",
+   "km_from_citadel": 114.4,
+   "observer": "desertnaturalist",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "photo_id": 238960494,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/238960494/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/142544641",
+   "observed_on": "2022-11-20",
+   "place": "Madre de Dios, PE",
+   "km_from_citadel": 130.4,
+   "observer": "seanvanderluit",
+   "license": "cc-by",
+   "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+   "photo_id": 244400969,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244400969/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146458286",
+   "observed_on": "2022-11-10",
+   "place": "La Palma, Colasay, Jaén, Peru",
+   "km_from_citadel": 1063.0,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 251802767,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251802767/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146458286",
+   "observed_on": "2022-11-10",
+   "place": "La Palma, Colasay, Jaén, Peru",
+   "km_from_citadel": 1063.0,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 251802792,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251802792/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/141673129",
+   "observed_on": "2022-11-02",
+   "place": "Manu, Perú",
+   "km_from_citadel": 132.0,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 242761154,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242761154/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146799701",
+   "observed_on": "2023-01-09",
+   "place": "Manu, Madre de Dios, Peru",
+   "km_from_citadel": 144.6,
+   "observer": "agujaceratops",
+   "license": "cc-by",
+   "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
+   "photo_id": 252472086,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252472086/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/189019018",
+   "observed_on": "2023-09-10",
+   "place": "Manú Province, Peru",
+   "km_from_citadel": 133.4,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 330999077,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/330999077/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "fasciated-tiger-heron",
+  "common_name": "Fasciated Tiger-Heron",
+  "scientific_name": "Tigrisoma fasciatum",
+  "inat_taxon_id": 5050,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Garza Atigrada / Pumagarza",
+    "language": "Spanish",
+    "source": "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf"
+   },
+   {
+    "name": "Garza-Tigre Oscura",
+    "language": "Spanish",
+    "source": "https://www.peruaves.org/ardeidae/fasciated-tiger-heron-tigrisoma-fasciatum/"
+   }
+  ],
+  "status_at_machu_picchu": "A scarce but regular heron of the Urubamba at Machu Picchu Pueblo: tours report a pair chasing and displaying on the river in front of Aguas Calientes, a young bird 'hanging out upriver' from a riverside hotel, and a pair from the train; one guide notes the tour misses it about half the time. 113 research-grade iNaturalist records within 8 km (count supplied with the task).",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens"
+  ],
+  "habitat": "Rocky, fast-flowing streams and rivers, mainly in foothills and Andean valleys.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": "58-64",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Peru Aves gives about 63.5 cm. The smallest of the three tiger-herons. No sourced weight or wingspan."
+  },
+  "appearance": "Adult: black crown, slate-grey face, neck and upperparts dark with fine pale buff barring, a pale streak down the front of the neck, warm brown belly, grey flanks, yellow eye, bill black above and yellowish-green below. Juvenile: boldly barred buff and black.",
+  "behaviour": [
+   "Hunts by standing still on the bank or on a rock in mid-river with the neck partly extended, then stabbing fish with the bill; also takes large insects.",
+   "Typically solitary; several may space themselves a few hundred metres apart along good fishing water.",
+   "Pairs have been watched chasing and displaying along the Urubamba at Aguas Calientes.",
+   "Builds a platform nest of sticks and lianas."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, per Wikipedia and Peru Aves); it was listed Near Threatened in 1988",
+  "animation_notes": "INTERPRETATION: One bird standing motionless on a boulder in or beside the Urubamba, body hunched and neck angled forward over the water, for long holds (20-60 seconds), then a single fast downward stab and a swallow. Slow, deliberate steps to a new rock. If flushed, heavy slow wingbeats low along the river to the next bend. Never more than one adult in frame, or a pair at most.",
+  "facts": [
+   {
+    "text": "In Peru it is uncommon along Andean rivers and ranges higher than the similar Rufescent Tiger-Heron of the lowlands.",
+    "source": "https://www.peruaves.org/ardeidae/fasciated-tiger-heron-tigrisoma-fasciatum/"
+   },
+   {
+    "text": "Its voice is essentially unknown.",
+    "source": "https://en.wikipedia.org/wiki/Fasciated_tiger_heron"
+   },
+   {
+    "text": "On a 2022 tour at least one pair chased and displayed along the Urubamba in front of Aguas Calientes.",
+    "source": "https://fieldguides.com/triplists/abm22a.html"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Fasciated_tiger_heron",
+   "https://www.peruaves.org/ardeidae/fasciated-tiger-heron-tigrisoma-fasciatum/",
+   "https://fieldguides.com/triplists/abm22a.html",
+   "https://fieldguides.com/triplists/abm19b.html",
+   "https://fieldguides.com/triplists/abm21b.html",
+   "https://fieldguides.com/triplists/abm18a.html",
+   "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf",
+   "https://www.inaturalist.org/taxa/5050"
+  ],
+  "confidence_notes": "Elevation left null on purpose: Wikipedia gives sea level to about 730 m (2,400 ft), which cannot be right for birds repeatedly reported on the Urubamba at Aguas Calientes; Peru Aves gives no figure and the BirdLife factsheet would not load. Weight, wingspan, flight description and activity time not found (flight in the animation note is interpretation). Wikipedia is internally inconsistent on the year its status changed (2000 vs 2004). 'Pumagarza' is taken as written on the hotel checklist; its language is not stated there. iNaturalist taxon page not fetched."
+ },
+ "research_file": "references/research/birds.json"
+}

@@ -1,0 +1,627 @@
+{
+ "slug": "mountain-viscacha",
+ "common_name": "Mountain Viscacha",
+ "scientific_name": "Lagidium viscacia",
+ "inat_taxon_id": 852334,
+ "inat_url": "https://www.inaturalist.org/taxa/852334",
+ "folder": "wildlife/mammals/mountain-viscacha",
+ "photos": [
+  "mountain-viscacha-1.jpg",
+  "mountain-viscacha-2.jpg",
+  "mountain-viscacha-3.jpg",
+  "mountain-viscacha-4.jpg",
+  "mountain-viscacha-5.jpg",
+  "mountain-viscacha-6.jpg",
+  "mountain-viscacha-7.jpg",
+  "mountain-viscacha-8.jpg"
+ ],
+ "cutout": "mountain-viscacha-cutout.webp",
+ "openly_licensed_local_observations": 51,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153384",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087138,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087138/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153384",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.1,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087139,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087139/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/21892122",
+   "observed_on": "2019-03-27",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "w_mark_c",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 33919887,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33919887/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/126435152",
+   "observed_on": "2009-05-07",
+   "place": "Calle Wakanki Nº 609, 08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "pburka",
+   "license": "cc-by-sa",
+   "attribution": "(c) Peter Burka, some rights reserved (CC BY-SA)",
+   "photo_id": 214526900,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/214526900/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/145079162",
+   "observed_on": "2022-10-26",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.0,
+   "observer": "anarchia",
+   "license": "cc-by",
+   "attribution": "(c) Chia/Ma'ayan (they/them), some rights reserved (CC BY)",
+   "photo_id": 249148194,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249148194/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/251389454",
+   "observed_on": "2024-11-11",
+   "place": "Machupicchu, Departamento de Cusco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "ingvildriska",
+   "license": "cc-by",
+   "attribution": "(c) Ingvild Riska, some rights reserved (CC BY)",
+   "photo_id": 449802997,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/449802997/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/120507179",
+   "observed_on": "2009-05-05",
+   "place": "Calle Wakanki Nº 609, 08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "pburka",
+   "license": "cc-by-sa",
+   "attribution": "(c) Peter Burka, some rights reserved (CC BY-SA)",
+   "photo_id": 203828897,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/203828897/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/224325946",
+   "observed_on": "2024-06-19",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "manimiranda",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
+   "photo_id": 397574905,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/397574905/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/224325946",
+   "observed_on": "2024-06-19",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "manimiranda",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
+   "photo_id": 397574921,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/397574921/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/259586003",
+   "observed_on": "2024-07-16",
+   "place": "Urubamba, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "jpdandretta",
+   "license": "cc-by",
+   "attribution": "(c) João D'Andretta, some rights reserved (CC BY)",
+   "photo_id": 466008790,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466008790/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/259586003",
+   "observed_on": "2024-07-16",
+   "place": "Urubamba, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "jpdandretta",
+   "license": "cc-by",
+   "attribution": "(c) João D'Andretta, some rights reserved (CC BY)",
+   "photo_id": 466010421,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466010421/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/400657785",
+   "observed_on": "2019-08-02",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "ghwada",
+   "license": "cc-by",
+   "attribution": "(c) Gregory Wada, some rights reserved (CC BY)",
+   "photo_id": 735283667,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/735283667/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/32285909",
+   "observed_on": "2010-08-23",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "seigmond",
+   "license": "cc-by",
+   "attribution": "(c) Seig, some rights reserved (CC BY)",
+   "photo_id": 50623470,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/50623470/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/146630768",
+   "observed_on": "2023-01-03",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.0,
+   "observer": "formicacid",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 252136013,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252136013/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/146630768",
+   "observed_on": "2023-01-03",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.0,
+   "observer": "formicacid",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 252136019,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252136019/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/13815285",
+   "observed_on": "2010-05-19",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "patrickc",
+   "license": "cc-by",
+   "attribution": "(c) patrickc, some rights reserved (CC BY)",
+   "photo_id": 20382338,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20382338/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/13815285",
+   "observed_on": "2010-05-19",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.1,
+   "observer": "patrickc",
+   "license": "cc-by",
+   "attribution": "(c) patrickc, some rights reserved (CC BY)",
+   "photo_id": 20382483,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/20382483/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/40642435",
+   "observed_on": "2010-05-02",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "william_stephens",
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+   "photo_id": 64422181,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/64422181/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/248560909",
+   "observed_on": "2024-09-15",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.1,
+   "observer": "carancho",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "photo_id": 444149527,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/444149527/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/248560909",
+   "observed_on": "2024-09-15",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.1,
+   "observer": "carancho",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "photo_id": 444149537,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/444149537/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/135032655",
+   "observed_on": "2013-07-26",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "abumadsen",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 230258552,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/230258552/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/251681765",
+   "observed_on": "2008-05-03",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "philip_precey",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 450380018,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450380018/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/251681765",
+   "observed_on": "2008-05-03",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "philip_precey",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 450380034,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450380034/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883463",
+   "observed_on": "2025-02-24",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.1,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474139617,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474139617/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/186925681",
+   "observed_on": "2020-01-29",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 1.2,
+   "observer": "martin_vallejos",
+   "license": "cc-by",
+   "attribution": "(c) Martin Vallejos, some rights reserved (CC BY)",
+   "photo_id": 326775661,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/326775661/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/83981111",
+   "observed_on": "2006-08-09",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.0,
+   "observer": "patrick_d",
+   "license": "cc-by",
+   "attribution": "(c) Patrick Delhalt, some rights reserved (CC BY)",
+   "photo_id": 137979792,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/137979792/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/18951050",
+   "observed_on": "2011-09-15",
+   "place": "Machu Picchu, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "milliebasden",
+   "license": "cc-by",
+   "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+   "photo_id": 29053440,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29053440/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/27945141",
+   "observed_on": "2019-06-28",
+   "place": "Machu Picchu, , Cuzco, PE",
+   "km_from_citadel": 0.2,
+   "observer": "ssunflowered",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 43527371,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/43527371/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/27945141",
+   "observed_on": "2019-06-28",
+   "place": "Machu Picchu, , Cuzco, PE",
+   "km_from_citadel": 0.2,
+   "observer": "ssunflowered",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 43527366,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/43527366/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/101065223",
+   "observed_on": "2021-11-13",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "stekkelpak",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 168741729,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168741729/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/257848775",
+   "observed_on": "2025-01-08",
+   "place": "Machupicchu, Cuzco, PE",
+   "km_from_citadel": 0.1,
+   "observer": "mariaec",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 462571219,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462571219/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883466",
+   "observed_on": "2025-02-24",
+   "place": "Urubamba, Perú",
+   "km_from_citadel": 0.1,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474139750,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474139750/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/64844604",
+   "observed_on": "2019-08-22",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.0,
+   "observer": "pirataber",
+   "license": "cc-by",
+   "attribution": "(c) Pirataber, some rights reserved (CC BY)",
+   "photo_id": 104315149,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104315149/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/64844604",
+   "observed_on": "2019-08-22",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.0,
+   "observer": "pirataber",
+   "license": "cc-by",
+   "attribution": "(c) Pirataber, some rights reserved (CC BY)",
+   "photo_id": 104315154,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104315154/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/209885256",
+   "observed_on": "2024-03-21",
+   "place": "08680, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "cuihenggang",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 371335964,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/371335964/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/250322968",
+   "observed_on": "2007-12-13",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "spint",
+   "license": "cc-by",
+   "attribution": "(c) Jono, some rights reserved (CC BY)",
+   "photo_id": 447665183,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/447665183/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/263883460",
+   "observed_on": "2025-02-24",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 0.1,
+   "observer": "sebastian_hb",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "photo_id": 474139602,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/474139602/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/265702203",
+   "observed_on": "2025-03-15",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477300406,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477300406/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313392",
+   "observed_on": "2013-01-06",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29691084,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29691084/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313392",
+   "observed_on": "2013-01-06",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.0,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29691087,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29691087/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "mountain-viscacha",
+  "common_name": "Mountain Viscacha (Northern Viscacha)",
+  "scientific_name": "Lagidium viscacia",
+  "inat_taxon_id": 852334,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "vizcacha",
+    "language": "Spanish",
+    "source": "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx"
+   },
+   {
+    "name": "vizcacha peruana",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "vizcacha de montaña",
+    "language": "Spanish",
+    "source": "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A"
+   }
+  ],
+  "status_at_machu_picchu": "The mammal most often recorded at the citadel: 563 research-grade iNaturalist records within 8 km, of which 521 of the 560 with open coordinates plot within about 0.5 km of the centre of the ruins, in every month of the year. Peru's state news agency describes it appearing between the Inca walls and delighting tourists. Abundance evidence is iNaturalist counts plus that news report; no census was found.",
+  "where_seen": [
+   "temple-of-the-sun",
+   "temple-of-the-condor",
+   "agricultural-terraces"
+  ],
+  "habitat": "Rock crevices, boulder piles and cliffs with sparse vegetation (species in general); at Machu Picchu, the stone walls, windows and boulders of the ruins.",
+  "elevation_range_m": "about 700-4800 (species in general, Handbook of the Mammals of the World); citadel is at 2430",
+  "size": {
+   "length_cm": "head-body 29.5-46.4; tail 21.5-37.6",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "about 0.75-2.1 kg (HMW); 0.9-1.6 kg (Animal Diversity Web, as L. peruanum)",
+   "notes": "Rabbit-sized. HMW decimals were OCR-garbled in the copy fetched and were interpreted. Wikipedia and ADW give about 3 kg as an upper figure for the southern form. Shoulder height not found."
+  },
+  "appearance": "Looks like a rabbit with a long, bushy, squirrel-like tail. Long fur-covered ears, dense soft grey to brownish fur, paler cream or grey underside, coarse tail hair ending in a black or reddish-brown tip; a dark stripe down the back. The tail can be curled into a coil. Sexes look alike in the sources read.",
+  "behaviour": [
+   "Diurnal. Often spends the early morning on a 'sentinel boulder', grooming and soaking up sun (species in general).",
+   "Much of the day is spent basking and preening on exposed rocks; feeding starts in the afternoon and runs until after sunset, then it returns to its rock shelter (ADW, as L. peruanum).",
+   "Moves by fast bounding with strides up to 2 m; when alarmed it hops or leaps more than 2 m between rocks and rarely goes more than about 70 m from shelter.",
+   "Lives in colonies (4-75 animals in HMW; up to 80 in ADW) made of family groups of 2-5; not territorial.",
+   "Gives very high-pitched whistles; an alarm whistle alerts the whole group.",
+   "Eats grasses, mosses, lichens, leaves, flowers and stems; forages daily rather than storing food.",
+   "At Machu Picchu observers report it sitting in a window of the Temple of the Sun, at the Temple of the Condor, in the quarry area, and alone on a low wall of loose stones; pairs of adults are noted together in daylight.",
+   "At Machu Picchu 87% of 422 local-time-stamped records fall between 07:00 and 17:59, with records in every month."
+  ],
+  "seasonality": "Present all year (iNaturalist records in every month, 25-64 per month). Mating October-December with usually one precocial young (species in general); breeding starts in late October in southern Peru.",
+  "conservation_status": "Least Concern (IUCN; 2016 assessment cited for L. viscacia). The ASM Mammal Diversity Database lists L. peruanum separately as Not Evaluated.",
+  "animation_notes": "INTERPRETATION: Place single animals or pairs (occasionally a small family of 3-5) on top of stone walls, in trapezoidal windows and niches, and on sun-warmed boulders, never far from a crevice. Default pose is a hunched, motionless 'loaf' facing the sun with eyes half closed and the tail curled beside the body; add slow grooming with the forepaws. Movement is short rabbit-like hops along wall tops, then sudden long bounds of a body-length or more to cover when a visitor comes close. Most active on the grass edges in late afternoon. Scale: body about 30-45 cm plus a tail nearly as long.",
+  "facts": [
+   {
+    "text": "iNaturalist treats the Machu Picchu animal as Lagidium viscacia, with 563 research-grade records within 8 km of the citadel.",
+    "source": "https://www.inaturalist.org/taxa/852334"
+   },
+   {
+    "text": "The Handbook of the Mammals of the World (2016) does not accept L. peruanum, keeps Peruvian animals in L. viscacia, and calls a taxonomic revision urgently needed.",
+    "source": "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A"
+   },
+   {
+    "text": "The ASM Mammal Diversity Database lists L. peruanum (Northern Mountain Viscacha, central and southern Peru and northern Chile) as a valid species, saying molecular and morphological data tentatively support it for now.",
+    "source": "https://www.mammaldiversity.org/taxon/1006903"
+   },
+   {
+    "text": "Peru's Andina news agency names the Machu Picchu animal Lagidium peruanum and reports it appearing between the Inca walls.",
+    "source": "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx"
+   },
+   {
+    "text": "The Ministry of Culture's annotated mammal list for the sanctuary lists both L. peruanum and L. viscacia, each from an older literature source.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "Head-body 295-464 mm, tail 215-376 mm; colonies of 4-75 with family groups of usually 2-5.",
+    "source": "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A"
+   },
+   {
+    "text": "Body about 300-450 mm, tail 200-400 mm, mass 0.9-1.6 kg; leaps over 2 m between rocks when alarmed; rarely more than 70 m from shelter.",
+    "source": "https://animaldiversity.org/accounts/Lagidium_peruanum/"
+   },
+   {
+    "text": "Mainly active soon after dawn and in the evening, spending part of the day perched on rocks sunbathing and grooming.",
+    "source": "https://en.wikipedia.org/wiki/Southern_viscacha"
+   },
+   {
+    "text": "Tail is nearly as long as the body and can be curled in a coil; fur is darker grey at low altitude and browner higher up.",
+    "source": "https://en.wikipedia.org/wiki/Northern_viscacha"
+   },
+   {
+    "text": "An observer photographed one sitting in the window of the Sun Temple at Machu Picchu (2019).",
+    "source": "https://www.inaturalist.org/observations/28262203"
+   },
+   {
+    "text": "An observer recorded one at the Temple of the Condor (2007).",
+    "source": "https://www.inaturalist.org/observations/147672444"
+   },
+   {
+    "text": "The citadel stands at 2,430 m.",
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/852334",
+   "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A",
+   "https://www.mammaldiversity.org/taxon/1006903",
+   "https://www.mammaldiversity.org/taxon/1001233",
+   "https://therya.mastozoologiamexicana.com/index.php/THERYA/article/download/479/html_279?inline=1",
+   "https://animaldiversity.org/accounts/Lagidium_peruanum/",
+   "https://animaldiversity.org/accounts/Lagidium_viscacia/",
+   "https://en.wikipedia.org/wiki/Southern_viscacha",
+   "https://en.wikipedia.org/wiki/Northern_viscacha",
+   "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "https://en.wikipedia.org/wiki/Machu_Picchu",
+   "https://www.inaturalist.org/observations/28262203",
+   "https://www.inaturalist.org/observations/147672444",
+   "https://www.inaturalist.org/observations/102717216",
+   "https://www.inaturalist.org/observations/97912081",
+   "https://www.inaturalist.org/observations/8655709"
+  ],
+  "confidence_notes": "NAMING: sources disagree and none settles it. iNaturalist and HMW (2016) lump Peruvian animals into L. viscacia; the ASM Mammal Diversity Database, Wikipedia, Animal Diversity Web, Andina and the sanctuary's master-plan diagnosis use L. peruanum (northern viscacha) for central and southern Peru. Teta & Lucero (2017) treat L. peruanum as separate from L. viscacia but examined no Peruvian specimens and call the northern part of the range unresolved. Safest caption: 'mountain viscacha (Lagidium viscacia; often called northern viscacha, L. peruanum)'. Size figures from ADW/Wikipedia 'northern viscacha' pages and HMW agree closely; the 3 kg figure belongs to pages about the southern form. No Quechua name was found in a fetched source. where_seen: Temple of the Sun and Temple of the Condor come from individual observer notes; 'agricultural-terraces' is my inference from records clustering across the ruins, not a named-sector source. Colony size at the citadel itself is not documented. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

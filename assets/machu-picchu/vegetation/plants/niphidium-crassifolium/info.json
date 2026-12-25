@@ -1,0 +1,178 @@
+{
+ "slug": "niphidium-crassifolium",
+ "common_name": "Graceful fern",
+ "scientific_name": "Niphidium crassifolium",
+ "inat_taxon_id": 132176,
+ "inat_url": "https://www.inaturalist.org/taxa/132176",
+ "folder": "vegetation/plants/niphidium-crassifolium",
+ "photos": [
+  "niphidium-crassifolium-1.jpg",
+  "niphidium-crassifolium-2.jpg",
+  "niphidium-crassifolium-3.jpg",
+  "niphidium-crassifolium-4.jpg",
+  "niphidium-crassifolium-5.jpg",
+  "niphidium-crassifolium-6.jpg",
+  "niphidium-crassifolium-7.jpg",
+  "niphidium-crassifolium-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153405",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu Hiking Trail above Rio Vilcanota",
+   "km_from_citadel": 0.3,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087178,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087178/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/323038220",
+   "observed_on": "2025-10-25",
+   "place": "Salkantay Trek, Cuzco, PE",
+   "km_from_citadel": 20.9,
+   "observer": "sydney_shepherd",
+   "license": "cc-by",
+   "attribution": "(c) Sydney Shepherd, some rights reserved (CC BY)",
+   "photo_id": 584479562,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584479562/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/159362929",
+   "observed_on": "2023-04-30",
+   "place": "San Silvestre de Cochan, 06485, Perú",
+   "km_from_citadel": 940.1,
+   "observer": "luis_fer1",
+   "license": "cc-by",
+   "attribution": "(c) Luis Fer JP, some rights reserved (CC BY)",
+   "photo_id": 275336818,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275336818/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/159362929",
+   "observed_on": "2023-04-30",
+   "place": "San Silvestre de Cochan, 06485, Perú",
+   "km_from_citadel": 940.1,
+   "observer": "luis_fer1",
+   "license": "cc-by",
+   "attribution": "(c) Luis Fer JP, some rights reserved (CC BY)",
+   "photo_id": 275336843,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275336843/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/302702895",
+   "observed_on": "2025-07-29",
+   "place": "Andahuaylas, Perú",
+   "km_from_citadel": 98.6,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 545532621,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/545532621/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/159363564",
+   "observed_on": "2023-04-30",
+   "place": "06415, Perú",
+   "km_from_citadel": 940.2,
+   "observer": "luis_fer1",
+   "license": "cc-by",
+   "attribution": "(c) Luis Fer JP, some rights reserved (CC BY)",
+   "photo_id": 275337415,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275337415/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/302186527",
+   "observed_on": "2025-07-29",
+   "place": "Talavera, Perú",
+   "km_from_citadel": 112.9,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 544590057,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/544590057/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/302186527",
+   "observed_on": "2025-07-29",
+   "place": "Talavera, Perú",
+   "km_from_citadel": 112.9,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 544590097,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/544590097/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "graceful-fern-niphidium",
+  "common_name": "Graceful fern (strap fern)",
+  "scientific_name": "Niphidium crassifolium",
+  "inat_taxon_id": 132176,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "20 research-grade iNaturalist records within 8 km, thinly spread from the railway downstream to the Sun Gate and Machu Picchu Mountain trails and the citadel area. Evidence is record counts only.",
+  "where_seen": [
+   "mandor-gardens",
+   "machu-picchu-mountain",
+   "inti-punku-sun-gate",
+   "agricultural-terraces",
+   "sanctuary-wide"
+  ],
+  "habitat": "Mostly an epiphyte on tree trunks and in canopies; occasionally on rocks or on the ground, particularly at higher altitude.",
+  "elevation_range_m": "Wikipedia says up to 1100, which conflicts with its presence at Machu Picchu (about 2,000 m and above); treat as unknown",
+  "size": {
+   "length_cm": 85,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Fronds 13-85 cm long and 3-5 cm wide (width measured dry)."
+  },
+  "appearance": "A tuft of undivided (simple) fronds rising from a rhizome wrapped in a basket of fine rootlets covered with dark reddish-brown scales. The underside of the outer half of each frond carries large round spore dots in single rows between the veins. Dry fronds have a waxy film.",
+  "behaviour": [
+   "The mass of scaly rootlets forms a 'root basket' on the host tree that traps leaf litter and dust and holds water.",
+   "Tolerates a wide range of humidity and switches partly to water-saving night-time carbon uptake (CAM) under drought.",
+   "Fronds are simple (undivided), 13-85 cm long."
+  ],
+  "seasonality": "Evergreen; no seasonal change sourced.",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: plant clumps of 5-15 simple strap-shaped fronds, 30-80 cm long, on mossy trunks, in branch forks and on boulders and rock ledges, usually with a wad of dark litter at the base. Fronds bounce slightly as rigid blades and shed a single drip from the tip in mist; they do not flutter. Because some records are near the citadel, a clump on a shaded rock or at a wall foot is defensible, but growth on Inca walls is not sourced.",
+  "facts": [
+   {
+    "text": "Wikipedia describes a mainly epiphytic fern, occasionally on rocks or the ground at higher altitude, with simple fronds 13-85 cm long and 3-5 cm wide and a litter-trapping root basket.",
+    "source": "https://en.wikipedia.org/wiki/Niphidium_crassifolium"
+   },
+   {
+    "text": "Under drought stress its share of CAM carbon fixation rises from 2.7% to 10%.",
+    "source": "https://en.wikipedia.org/wiki/Niphidium_crassifolium"
+   },
+   {
+    "text": "Kew lists it as an epiphyte native to tropical and subtropical America.",
+    "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170054-2"
+   },
+   {
+    "text": "20 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/132176"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Niphidium_crassifolium",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170054-2",
+   "https://www.inaturalist.org/taxa/132176",
+   "https://api.inaturalist.org/v1/observations?taxon_id=132176&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Wikipedia's 'up to 1,100 m' cannot be right for the whole range given the Machu Picchu records, or the Andean plants may belong to a look-alike such as Niphidium albopunctatissimum, which Wikipedia says is narrower-leaved and grows mostly on rock or ground. Identification at the site therefore carries some doubt. 'Strap fern' is my descriptive addition; Wikipedia does not use the term. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

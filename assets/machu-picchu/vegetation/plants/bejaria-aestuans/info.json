@@ -1,0 +1,473 @@
+{
+ "slug": "bejaria-aestuans",
+ "common_name": "Bejaria aestuans",
+ "scientific_name": "Bejaria aestuans",
+ "inat_taxon_id": 284971,
+ "inat_url": "https://www.inaturalist.org/taxa/284971",
+ "folder": "vegetation/plants/bejaria-aestuans",
+ "photos": [
+  "bejaria-aestuans-1.jpg",
+  "bejaria-aestuans-2.jpg",
+  "bejaria-aestuans-3.jpg",
+  "bejaria-aestuans-4.jpg",
+  "bejaria-aestuans-5.jpg",
+  "bejaria-aestuans-6.jpg",
+  "bejaria-aestuans-7.jpg",
+  "bejaria-aestuans-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 5,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313388",
+   "observed_on": "2013-01-06",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.8,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29690989,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29690989/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/99288180",
+   "observed_on": "2021-10-22",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 2.5,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 165484430,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165484430/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313391",
+   "observed_on": "2013-01-06",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.7,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29691003,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29691003/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313391",
+   "observed_on": "2013-01-06",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.7,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29691009,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29691009/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/19313391",
+   "observed_on": "2013-01-06",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 0.7,
+   "observer": "aiwendil",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 29691001,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29691001/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/117396758",
+   "observed_on": "2022-04-30",
+   "place": "Amazilia Bioreserva, Amazonas, Peru",
+   "km_from_citadel": 942.7,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 198255276,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/198255276/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/253377851",
+   "observed_on": "2024-06-16",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.9,
+   "observer": "climbing_fern",
+   "license": "cc-by",
+   "attribution": "(c) fern Wildtruth, some rights reserved (CC BY)",
+   "photo_id": 453671588,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/453671588/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/96433769",
+   "observed_on": "2021-08-23",
+   "place": "Fundo La Colorada, Oxapampa, Perú",
+   "km_from_citadel": 446.2,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 160205265,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160205265/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/101185488",
+   "observed_on": "2017-08-23",
+   "place": "Manu Rd, above Wayqecha, Paucartambo, Manu, Cusco, Peru",
+   "km_from_citadel": 102.8,
+   "observer": "swhitebread",
+   "license": "cc-by",
+   "attribution": "(c) Steven Whitebread, some rights reserved (CC BY)",
+   "photo_id": 168950578,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/168950578/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/259837426",
+   "observed_on": "2024-06-16",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 103.5,
+   "observer": "isaac_krone",
+   "license": "cc-by",
+   "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+   "photo_id": 466515134,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466515134/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/259837426",
+   "observed_on": "2024-06-16",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 103.5,
+   "observer": "isaac_krone",
+   "license": "cc-by",
+   "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+   "photo_id": 466515212,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466515212/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/368745937",
+   "observed_on": "2026-06-05",
+   "place": "Salsipuedes, Junin",
+   "km_from_citadel": 377.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 673519653,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/673519653/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/368745937",
+   "observed_on": "2026-06-05",
+   "place": "Salsipuedes, Junin",
+   "km_from_citadel": 377.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 673519764,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/673519764/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/368745937",
+   "observed_on": "2026-06-05",
+   "place": "Salsipuedes, Junin",
+   "km_from_citadel": 377.5,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 673519851,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/673519851/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/96433761",
+   "observed_on": "2021-08-23",
+   "place": "Fundo La Colorada, Oxapampa, Perú",
+   "km_from_citadel": 446.2,
+   "observer": "ruthgo",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 160205166,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160205166/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/175270034",
+   "observed_on": "2023-07-27",
+   "place": "08145, Perú",
+   "km_from_citadel": 104.0,
+   "observer": "kettymp",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 304582095,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/304582095/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/175270034",
+   "observed_on": "2023-07-27",
+   "place": "08145, Perú",
+   "km_from_citadel": 104.0,
+   "observer": "kettymp",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 304600343,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/304600343/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/175270034",
+   "observed_on": "2023-07-27",
+   "place": "08145, Perú",
+   "km_from_citadel": 104.0,
+   "observer": "kettymp",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 304611128,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/304611128/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/343139343",
+   "observed_on": "2026-03-15",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 104.0,
+   "observer": "allan7",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 624995869,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/624995869/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/108556345",
+   "observed_on": "2022-03-13",
+   "place": "Departamento de Pasco, PE",
+   "km_from_citadel": 419.3,
+   "observer": "bernicereus3000",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 182794406,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182794406/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/108556345",
+   "observed_on": "2022-03-13",
+   "place": "Departamento de Pasco, PE",
+   "km_from_citadel": 419.3,
+   "observer": "bernicereus3000",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 182794537,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182794537/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/108556345",
+   "observed_on": "2022-03-13",
+   "place": "Departamento de Pasco, PE",
+   "km_from_citadel": 419.3,
+   "observer": "bernicereus3000",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 182794647,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/182794647/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/250614332",
+   "observed_on": "2024-11-04",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 104.0,
+   "observer": "divyacm",
+   "license": "cc-by-sa",
+   "attribution": "(c) Divya Mudappa, some rights reserved (CC BY-SA)",
+   "photo_id": 448251623,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/448251623/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/250456908",
+   "observed_on": "2024-11-04",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 104.0,
+   "observer": "payalm",
+   "license": "cc-by",
+   "attribution": "(c) payalm, some rights reserved (CC BY)",
+   "photo_id": 447937325,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/447937325/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/250456908",
+   "observed_on": "2024-11-04",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 104.0,
+   "observer": "payalm",
+   "license": "cc-by",
+   "attribution": "(c) payalm, some rights reserved (CC BY)",
+   "photo_id": 447937378,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/447937378/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/174038772",
+   "observed_on": "2023-07-20",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 104.0,
+   "observer": "kettymp",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 302307846,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/302307846/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/174038772",
+   "observed_on": "2023-07-20",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 104.0,
+   "observer": "kettymp",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 302512247,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/302512247/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/174038772",
+   "observed_on": "2023-07-20",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 104.0,
+   "observer": "kettymp",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 302512410,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/302512410/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/200298752",
+   "observed_on": "2024-02-24",
+   "place": "Puente Kashiroveni kimbiri Alto, 08800, Perú",
+   "km_from_citadel": 144.4,
+   "observer": "alfredium",
+   "license": "cc-by",
+   "attribution": "(c) Alfredo Gutierrez Dipaz, some rights reserved (CC BY)",
+   "photo_id": 353469318,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/353469318/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/200298752",
+   "observed_on": "2024-02-24",
+   "place": "Puente Kashiroveni kimbiri Alto, 08800, Perú",
+   "km_from_citadel": 144.4,
+   "observer": "alfredium",
+   "license": "cc-by",
+   "attribution": "(c) Alfredo Gutierrez Dipaz, some rights reserved (CC BY)",
+   "photo_id": 353469454,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/353469454/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/200298752",
+   "observed_on": "2024-02-24",
+   "place": "Puente Kashiroveni kimbiri Alto, 08800, Perú",
+   "km_from_citadel": 144.4,
+   "observer": "alfredium",
+   "license": "cc-by",
+   "attribution": "(c) Alfredo Gutierrez Dipaz, some rights reserved (CC BY)",
+   "photo_id": 353363386,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/353363386/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "andean-azalea-bejaria",
+  "common_name": "Andean azalea (Bejaria)",
+  "scientific_name": "Bejaria aestuans",
+  "inat_taxon_id": 284971,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "pegajosa",
+    "language": "Spanish",
+    "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+   },
+   {
+    "name": "pegamoscos",
+    "language": "Spanish",
+    "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+   },
+   {
+    "name": "flor de mayo",
+    "language": "Spanish",
+    "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+   }
+  ],
+  "status_at_machu_picchu": "38 research-grade iNaturalist records within 8 km, concentrated on the upper slopes: about 13 around the Sun Gate trail, 5 on Huayna Picchu and 4 on the Machu Picchu Mountain side. The 2021 tree catalogue lists a sanctuary voucher at 2,500-2,840 m.",
+  "where_seen": [
+   "inti-punku-sun-gate",
+   "huayna-picchu",
+   "machu-picchu-mountain",
+   "agricultural-terraces"
+  ],
+  "habitat": "Montane scrub and forest edge on exposed slopes (from where records fall); the monograph page gives no general habitat statement.",
+  "elevation_range_m": "2500-2840 for the sanctuary voucher; full range not captured",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shrub or tree 1-15 m tall across its range. Leaves 1.5-8 cm long and 0.7-2.5 cm wide; petals mostly 12-27.5 mm long; flower clusters of 5-14 flowers."
+  },
+  "appearance": "A shrub (sometimes a small tree) with grey or dark brown bark and leathery, elliptic leaves. Clusters of 5-14 open bell-shaped to spreading flowers, usually with seven petals, pink to white or sometimes red, stand at the branch ends; several parts of the plant carry bristly gland-tipped hairs.",
+  "behaviour": [
+   "Flowers are borne in racemes at the branch tips or in upper leaf axils, with stamens about as long as the petals.",
+   "Bees are the recorded visitors: the monograph author saw honey bees and another bee at the flowers in Ecuador and Venezuela.",
+   "The plant bears gland-tipped hairs; in Venezuela the flowers are reportedly used to catch flies, and two of its Spanish names translate roughly as 'sticky' and 'fly-catcher'."
+  ],
+  "seasonality": "Not stated in the monograph. iNaturalist records near the citadel cluster in November-February (Nov 8, Dec 5, Jan 4, Feb 7) with none in June or August (observation dates reflect when visitors photograph the plant, not a phenology study).",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: place as a 1-3 m twiggy shrub on open, rocky upper slopes and ridge-top scrub (Sun Gate trail, Huayna Picchu, upper Machu Picchu Mountain trail). Flowers face outward and upward in loose bunches and quiver in wind. Animate bees, not hummingbirds, working the open flowers. A small insect stuck to the gummy flower stalks would be a true-to-life close-up detail. Best shown in flower in the wet-season scenes (Nov-Feb), though that timing rests only on iNaturalist dates.",
+  "facts": [
+   {
+    "text": "Flora Neotropica (Luteyn et al. 1995) describes a shrub or tree 1-15 m tall with leathery elliptic leaves, 5-14-flowered racemes and pink to white, sometimes red, corollas with petals mostly 12-27.5 mm long.",
+    "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+   },
+   {
+    "text": "The same treatment reports bees as flower visitors and a range from Mexico to Bolivia including Peru.",
+    "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+   },
+   {
+    "text": "It records the wood being used as fuel in Peru and the species being reported as toxic to cattle there.",
+    "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+   },
+   {
+    "text": "Monteagudo et al. (2021) catalogue it for the sanctuary with a voucher at 2,500-2,840 m.",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "38 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/284971"
+   }
+  ],
+  "sources": [
+   "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://www.inaturalist.org/taxa/284971",
+   "https://api.inaturalist.org/v1/observations?taxon_id=284971&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "The local names are from a range-wide list in the monograph and are not confirmed as the names used around Machu Picchu. No overall elevation range or flowering season was captured. The task brief groups this with hummingbird flowers, but the only sourced visitors are bees. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

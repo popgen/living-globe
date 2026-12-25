@@ -1,0 +1,1281 @@
+[
+  {
+    "slug": "mountain-viscacha",
+    "common_name": "Mountain Viscacha (Northern Viscacha)",
+    "scientific_name": "Lagidium viscacia",
+    "inat_taxon_id": 852334,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "vizcacha",
+        "language": "Spanish",
+        "source": "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx"
+      },
+      {
+        "name": "vizcacha peruana",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "vizcacha de montaña",
+        "language": "Spanish",
+        "source": "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A"
+      }
+    ],
+    "status_at_machu_picchu": "The mammal most often recorded at the citadel: 563 research-grade iNaturalist records within 8 km, of which 521 of the 560 with open coordinates plot within about 0.5 km of the centre of the ruins, in every month of the year. Peru's state news agency describes it appearing between the Inca walls and delighting tourists. Abundance evidence is iNaturalist counts plus that news report; no census was found.",
+    "where_seen": [
+      "temple-of-the-sun",
+      "temple-of-the-condor",
+      "agricultural-terraces"
+    ],
+    "habitat": "Rock crevices, boulder piles and cliffs with sparse vegetation (species in general); at Machu Picchu, the stone walls, windows and boulders of the ruins.",
+    "elevation_range_m": "about 700-4800 (species in general, Handbook of the Mammals of the World); citadel is at 2430",
+    "size": {
+      "length_cm": "head-body 29.5-46.4; tail 21.5-37.6",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 0.75-2.1 kg (HMW); 0.9-1.6 kg (Animal Diversity Web, as L. peruanum)",
+      "notes": "Rabbit-sized. HMW decimals were OCR-garbled in the copy fetched and were interpreted. Wikipedia and ADW give about 3 kg as an upper figure for the southern form. Shoulder height not found."
+    },
+    "appearance": "Looks like a rabbit with a long, bushy, squirrel-like tail. Long fur-covered ears, dense soft grey to brownish fur, paler cream or grey underside, coarse tail hair ending in a black or reddish-brown tip; a dark stripe down the back. The tail can be curled into a coil. Sexes look alike in the sources read.",
+    "behaviour": [
+      "Diurnal. Often spends the early morning on a 'sentinel boulder', grooming and soaking up sun (species in general).",
+      "Much of the day is spent basking and preening on exposed rocks; feeding starts in the afternoon and runs until after sunset, then it returns to its rock shelter (ADW, as L. peruanum).",
+      "Moves by fast bounding with strides up to 2 m; when alarmed it hops or leaps more than 2 m between rocks and rarely goes more than about 70 m from shelter.",
+      "Lives in colonies (4-75 animals in HMW; up to 80 in ADW) made of family groups of 2-5; not territorial.",
+      "Gives very high-pitched whistles; an alarm whistle alerts the whole group.",
+      "Eats grasses, mosses, lichens, leaves, flowers and stems; forages daily rather than storing food.",
+      "At Machu Picchu observers report it sitting in a window of the Temple of the Sun, at the Temple of the Condor, in the quarry area, and alone on a low wall of loose stones; pairs of adults are noted together in daylight.",
+      "At Machu Picchu 87% of 422 local-time-stamped records fall between 07:00 and 17:59, with records in every month."
+    ],
+    "seasonality": "Present all year (iNaturalist records in every month, 25-64 per month). Mating October-December with usually one precocial young (species in general); breeding starts in late October in southern Peru.",
+    "conservation_status": "Least Concern (IUCN; 2016 assessment cited for L. viscacia). The ASM Mammal Diversity Database lists L. peruanum separately as Not Evaluated.",
+    "animation_notes": "INTERPRETATION: Place single animals or pairs (occasionally a small family of 3-5) on top of stone walls, in trapezoidal windows and niches, and on sun-warmed boulders, never far from a crevice. Default pose is a hunched, motionless 'loaf' facing the sun with eyes half closed and the tail curled beside the body; add slow grooming with the forepaws. Movement is short rabbit-like hops along wall tops, then sudden long bounds of a body-length or more to cover when a visitor comes close. Most active on the grass edges in late afternoon. Scale: body about 30-45 cm plus a tail nearly as long.",
+    "facts": [
+      {
+        "text": "iNaturalist treats the Machu Picchu animal as Lagidium viscacia, with 563 research-grade records within 8 km of the citadel.",
+        "source": "https://www.inaturalist.org/taxa/852334"
+      },
+      {
+        "text": "The Handbook of the Mammals of the World (2016) does not accept L. peruanum, keeps Peruvian animals in L. viscacia, and calls a taxonomic revision urgently needed.",
+        "source": "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A"
+      },
+      {
+        "text": "The ASM Mammal Diversity Database lists L. peruanum (Northern Mountain Viscacha, central and southern Peru and northern Chile) as a valid species, saying molecular and morphological data tentatively support it for now.",
+        "source": "https://www.mammaldiversity.org/taxon/1006903"
+      },
+      {
+        "text": "Peru's Andina news agency names the Machu Picchu animal Lagidium peruanum and reports it appearing between the Inca walls.",
+        "source": "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx"
+      },
+      {
+        "text": "The Ministry of Culture's annotated mammal list for the sanctuary lists both L. peruanum and L. viscacia, each from an older literature source.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "Head-body 295-464 mm, tail 215-376 mm; colonies of 4-75 with family groups of usually 2-5.",
+        "source": "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A"
+      },
+      {
+        "text": "Body about 300-450 mm, tail 200-400 mm, mass 0.9-1.6 kg; leaps over 2 m between rocks when alarmed; rarely more than 70 m from shelter.",
+        "source": "https://animaldiversity.org/accounts/Lagidium_peruanum/"
+      },
+      {
+        "text": "Mainly active soon after dawn and in the evening, spending part of the day perched on rocks sunbathing and grooming.",
+        "source": "https://en.wikipedia.org/wiki/Southern_viscacha"
+      },
+      {
+        "text": "Tail is nearly as long as the body and can be curled in a coil; fur is darker grey at low altitude and browner higher up.",
+        "source": "https://en.wikipedia.org/wiki/Northern_viscacha"
+      },
+      {
+        "text": "An observer photographed one sitting in the window of the Sun Temple at Machu Picchu (2019).",
+        "source": "https://www.inaturalist.org/observations/28262203"
+      },
+      {
+        "text": "An observer recorded one at the Temple of the Condor (2007).",
+        "source": "https://www.inaturalist.org/observations/147672444"
+      },
+      {
+        "text": "The citadel stands at 2,430 m.",
+        "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/852334",
+      "https://tb.plazi.org/GgServer/xml/EA516C5CFFABE71FFF7CF53FA2979B7A",
+      "https://www.mammaldiversity.org/taxon/1006903",
+      "https://www.mammaldiversity.org/taxon/1001233",
+      "https://therya.mastozoologiamexicana.com/index.php/THERYA/article/download/479/html_279?inline=1",
+      "https://animaldiversity.org/accounts/Lagidium_peruanum/",
+      "https://animaldiversity.org/accounts/Lagidium_viscacia/",
+      "https://en.wikipedia.org/wiki/Southern_viscacha",
+      "https://en.wikipedia.org/wiki/Northern_viscacha",
+      "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "https://www.inaturalist.org/observations/28262203",
+      "https://www.inaturalist.org/observations/147672444",
+      "https://www.inaturalist.org/observations/102717216",
+      "https://www.inaturalist.org/observations/97912081",
+      "https://www.inaturalist.org/observations/8655709"
+    ],
+    "confidence_notes": "NAMING: sources disagree and none settles it. iNaturalist and HMW (2016) lump Peruvian animals into L. viscacia; the ASM Mammal Diversity Database, Wikipedia, Animal Diversity Web, Andina and the sanctuary's master-plan diagnosis use L. peruanum (northern viscacha) for central and southern Peru. Teta & Lucero (2017) treat L. peruanum as separate from L. viscacia but examined no Peruvian specimens and call the northern part of the range unresolved. Safest caption: 'mountain viscacha (Lagidium viscacia; often called northern viscacha, L. peruanum)'. Size figures from ADW/Wikipedia 'northern viscacha' pages and HMW agree closely; the 3 kg figure belongs to pages about the southern form. No Quechua name was found in a fetched source. where_seen: Temple of the Sun and Temple of the Condor come from individual observer notes; 'agricultural-terraces' is my inference from records clustering across the ruins, not a named-sector source. Colony size at the citadel itself is not documented. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "llama",
+    "common_name": "Llama",
+    "scientific_name": "Lama glama",
+    "inat_taxon_id": 121026,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "llama",
+        "language": "Quechua",
+        "source": "https://en.wikipedia.org/wiki/Llama"
+      },
+      {
+        "name": "llama",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "Domestic animals kept on the citadel, not wildlife. The Ministry of Culture's mammal chapter says llamas and alpacas are domesticated, appear as attractions in the Machupicchu llaqta, and are left out of wild-mammal lists. All 9 research-grade iNaturalist records plot within about 0.5 km of the centre of the ruins, between 08:00 and 17:30. No official herd count, origin date or managing office was found in any fetched source.",
+    "where_seen": [
+      "agricultural-terraces",
+      "main-plaza"
+    ],
+    "habitat": "Grazed lawns and terraces inside the ruins; as a species, a domestic camelid of the high Andes.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": "92-160 (about 120 typical), head to tail",
+      "height_cm": "about 121 at the shoulder; 170-180 to the top of the head",
+      "wingspan_cm": null,
+      "weight": "130-155 kg (ADW); 130-272 kg (Wikipedia)",
+      "notes": "Newborn cria about 9-14 kg. Wikipedia's page also quotes lower mature averages (about 95-102 kg), so its weight figures are internally inconsistent."
+    },
+    "appearance": "Tall, long-necked camelid with no hump, long inward-curving 'banana' ears, short tail, cleft upper lip and two-toed padded feet. Shaggy coat in white, brown, grey, black or piebald; reddish brown with white or yellowish patches is common.",
+    "behaviour": [
+      "Active by day; a grazer and browser of grasses, low shrubs and lichens (species in general).",
+      "Social herd animal: groups of up to about 20, typically around six females with their young led by one dominant male.",
+      "Uses shared dung piles: the herd defecates in one or a few fixed spots.",
+      "Vocal: hums to herd-mates and young, and gives a distinct alarm call when a predator is noticed.",
+      "Spitting is aimed mainly at other llamas to settle rank; spitting at people is uncommon in well-reared animals.",
+      "A tour-operator page says the Machu Picchu animals graze the terraces, wander among visitors, and are stopped by the steep Inca stairways (low-confidence source)."
+    ],
+    "seasonality": "Present all year (kept animals). Breeding season November-May, one cria after about 11.5 months' gestation; births mostly in the morning (species in general).",
+    "conservation_status": "Domestic species; not assessed by IUCN.",
+    "animation_notes": "INTERPRETATION: A loose group of roughly 3-8 animals (the real herd size is unsourced) on the grass of the terraces and plaza lawn. Mostly head-down grazing with slow steps, tail hanging; some lying 'kushed' with legs folded under, chewing cud; ears swivel and the head lifts when people approach. Crias stay within a few metres of the mother and trot in short bursts. Keep them on grass and broad terrace steps, not on wall tops or narrow stairways. Scale: shoulder at about 1.2 m, head at about 1.7-1.8 m, so the head is at an adult visitor's eye level.",
+    "facts": [
+      {
+        "text": "Llamas and alpacas are domesticated animals that appear as attractions in the Machupicchu llaqta and are excluded from the sanctuary's wild-mammal records.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "Most animal bones excavated at Machu Picchu were llama and alpaca, animals of the roughly 4,000 m puna thought to have been brought to the 2,400 m site for meat and pelts.",
+        "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      {
+        "text": "Full-grown height 1.7-1.8 m at the top of the head; weight 130-272 kg; cria birth weight 9-14 kg; gestation about 350 days.",
+        "source": "https://en.wikipedia.org/wiki/Llama"
+      },
+      {
+        "text": "Shoulder height about 1.21 m; mass 130-155 kg; groups of up to 20 led by a dominant male; uses communal dung piles.",
+        "source": "https://animaldiversity.org/accounts/Lama_glama/"
+      },
+      {
+        "text": "All nine research-grade iNaturalist llama records near Machu Picchu fall within the ruins, timed between 08:00 and 17:30.",
+        "source": "https://www.inaturalist.org/taxa/121026"
+      },
+      {
+        "text": "A tour operator states the llamas are government-owned, tended by caretakers with veterinary checks, were reintroduced for visitors and are not descended from Inca-era animals, and that no alpacas are present; it gives no sources.",
+        "source": "https://trexperienceperu.com/blog/machu-picchu-llamas"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/121026",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "https://en.wikipedia.org/wiki/Llama",
+      "https://animaldiversity.org/accounts/Lama_glama/",
+      "https://trexperienceperu.com/blog/machu-picchu-llamas",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+    ],
+    "confidence_notes": "GAP: no authoritative source for the herd's size, history or keeper was found (searched Ministry of Culture and Andina material; the master-plan diagnosis copy fetched was truncated before its livestock table). The only detailed claims come from a tour-operator blog that contradicts the Ministry chapter on alpacas, so treat herd details as unverified. One iNaturalist observer calls them feral descendants of Inca animals; nothing fetched supports that. where_seen slugs are inferred from records plotting inside the ruins and from the tour-operator page. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "spectacled-bear",
+    "common_name": "Spectacled Bear (Andean Bear)",
+    "scientific_name": "Tremarctos ornatus",
+    "inat_taxon_id": 41657,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "oso de anteojos",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "oso andino",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "ukuku",
+        "language": "Quechua",
+        "source": "https://en.wikipedia.org/wiki/Spectacled_bear"
+      }
+    ],
+    "status_at_machu_picchu": "Resident in the sanctuary's forests but rarely seen at the citadel; a daytime visitor should not expect one. Sernanp and Spectacled Bear Conservation estimate about 70 bears using more than 87% of the protected area. Documented citadel appearances: an adult coming down the terraces (November 2015), a cub in the archaeological complex (September 2017), a cub on the slope below the citadel filmed by rangers (April 2020), and a mother and cub climbing the terraces and walking along Inca walls before entering the forest (reported January 2021). Only 4 research-grade iNaturalist records within 8 km, with coordinates obscured.",
+    "where_seen": [
+      "agricultural-terraces",
+      "hiram-bingham-road-forest",
+      "sanctuary-wide"
+    ],
+    "habitat": "Humid montane and cloud forest, also paramo and high grassland (species in general); at Machu Picchu the montane forest around the citadel and on both banks of the Vilcanota.",
+    "elevation_range_m": "about 200-4750 overall (Andina); best habitat 1000-2700 (Wikipedia); species in general",
+    "size": {
+      "length_cm": "head-body 120-200; tail about 7-10",
+      "height_cm": "70-90 at the shoulder",
+      "wingspan_cm": null,
+      "weight": "males 100-200 kg; females 35-82 kg",
+      "notes": "Males are markedly larger than females."
+    },
+    "appearance": "Stocky black to dark brown bear with a short stout muzzle and small round ears. Cream or ginger markings ring the eyes and run down the throat and chest like a bib; the pattern differs on every animal and some lack it. Cubs are small copies of the adults.",
+    "behaviour": [
+      "Active by day and night in cloud forest; sources disagree on whether it is mainly diurnal and crepuscular.",
+      "A habitual tree climber that builds platforms of bent branches in feeding trees, used for eating and resting.",
+      "Mostly plant-eating: bromeliads (Puya, Tillandsia, Guzmania), fruit, bamboo hearts, palm, orchid bulbs and moss; meat is only about 5-7% of the diet.",
+      "Solitary apart from a mother with one to three cubs (usually two), which stay with her for about a year.",
+      "Wary of people: sanctuary staff said bears approached the ruins when few visitors were present during the 2020 closure.",
+      "At Machu Picchu bears cross the railway and move between both banks of the Vilcanota River."
+    ],
+    "seasonality": "Wild births mainly December-February; mating can occur year-round, peaking April-June (species in general). The four dated citadel sightings fall in November, September, April and January.",
+    "conservation_status": "Vulnerable (IUCN, 2017 assessment); CITES Appendix I.",
+    "animation_notes": "INTERPRETATION: Do not place a bear in an ordinary daytime citadel scene. Use it as a rare event at the forest edge: one adult, or a mother with a single cub, walking steadily along a terrace wall line or down the terrace steps at dawn, dusk or in mist, then disappearing into the trees. In cloud-forest scenes, show one bear up a tree on a rough platform of broken branches, pulling apart a bromeliad and chewing the pale leaf bases, or climbing a trunk hand-over-hand. Gait is a slow, rolling plantigrade walk. Scale: shoulder 70-90 cm, about waist-high to a person.",
+    "facts": [
+      {
+        "text": "About 70 bears live in the sanctuary and bears use more than 87% of it, according to Sernanp monitoring with Spectacled Bear Conservation (reported May 2026).",
+        "source": "https://elbuho.pe/2026/05/una-osa-andina-y-su-cria-son-registradas-en-los-bosques-de-machupicchu-uno-de-los-principales-refugios-de-la-especie-en-el-peru/"
+      },
+      {
+        "text": "Tourists saw an adult bear coming down the terraces in November 2015 and filmed a cub in the archaeological complex in September 2017; rangers filmed a cub on the slope below the citadel in April 2020.",
+        "source": "https://andina.pe/ingles/noticia-machu-picchu-guardaparques-comparten-un-nuevo-registro-oso-anteojos-video-794391.aspx"
+      },
+      {
+        "text": "The Ministry of Culture released video of a mother and cub climbing the terraces and moving along Inca walls before entering the forest (reported 17 January 2021).",
+        "source": "https://www.ultimahora.com/avistan-osos-anteojos-ciudadela-inca-machu-picchu-n2923371"
+      },
+      {
+        "text": "A sow with two cubs was recorded near the railway at Parahuachayoq; monitoring shows bears cross between both banks of the Vilcanota.",
+        "source": "https://elbuho.pe/2026/05/una-osa-andina-y-su-cria-son-registradas-en-los-bosques-de-machupicchu-uno-de-los-principales-refugios-de-la-especie-en-el-peru/"
+      },
+      {
+        "text": "Head-body 1.2-2 m, shoulder height 70-90 cm, males 100-200 kg, females 35-82 kg.",
+        "source": "https://en.wikipedia.org/wiki/Spectacled_bear"
+      },
+      {
+        "text": "Builds tree platforms for feeding and sleeping; prefers bromeliads and fruit.",
+        "source": "https://animaldiversity.org/accounts/Tremarctos_ornatus/"
+      },
+      {
+        "text": "Listed for the sanctuary as oso de anteojos, oso andino or ukuku; Vulnerable and CITES Appendix I.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "Four research-grade iNaturalist records within 8 km of the citadel, all with obscured coordinates.",
+        "source": "https://www.inaturalist.org/taxa/41657"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/41657",
+      "https://elbuho.pe/2026/05/una-osa-andina-y-su-cria-son-registradas-en-los-bosques-de-machupicchu-uno-de-los-principales-refugios-de-la-especie-en-el-peru/",
+      "https://andina.pe/ingles/noticia-machu-picchu-guardaparques-comparten-un-nuevo-registro-oso-anteojos-video-794391.aspx",
+      "https://www.ultimahora.com/avistan-osos-anteojos-ciudadela-inca-machu-picchu-n2923371",
+      "https://en.wikipedia.org/wiki/Spectacled_bear",
+      "https://animaldiversity.org/accounts/Tremarctos_ornatus/",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+    ],
+    "confidence_notes": "Citadel sightings come from news reports (Andina state agency; Ultima Hora reporting a Ministry of Culture video); exact sectors within the ruins are not named beyond 'terraces' and 'Inca walls'. The 70-bear and 87% figures are from a regional news site quoting Sernanp, not from a published study I fetched. The older master-plan diagnosis describes bear numbers as minimal, which predates or conflicts with the 2026 estimate. Diet at Machu Picchu specifically was not found; diet points are for the species in general. iNaturalist positions are obscured so no sub-site can be read from them."
+  },
+  {
+    "slug": "white-tailed-deer",
+    "common_name": "White-tailed Deer",
+    "scientific_name": "Odocoileus virginianus",
+    "inat_taxon_id": 42223,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "venado de cola blanca",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "venado gris",
+        "language": "Spanish",
+        "source": "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx"
+      },
+      {
+        "name": "luychu",
+        "language": "Quechua",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "Present in the sanctuary but not a citadel animal on the evidence found. Six research-grade iNaturalist records within 8 km, all identified as the Andean subspecies O. v. peruvianus and all along the Inca Trail south of the ruins (one near Wiñay Wayna, others farther south), none within 1.2 km of the citadel centre. Sernanp camera traps also record it. A daytime visitor to the ruins is unlikely to see one.",
+    "where_seen": [
+      "winay-wayna"
+    ],
+    "habitat": "High-elevation mountain grassland and mixed forest in the Andes (Andean populations); forest edges generally.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": "95-220 including a 10-37 cm tail (species-wide)",
+      "height_cm": "53-120 at the shoulder (species-wide)",
+      "wingspan_cm": null,
+      "weight": "species-wide: tropical forms 35-50 kg, North American bucks 68-136 kg; no Andean-specific figure found",
+      "notes": "Wikipedia says Andean deer are larger than other tropical white-tails; no measurements for the Peruvian form were found, so treat scale as mid-range."
+    },
+    "appearance": "Slender deer with a white underside to the tail that is raised like a flag in alarm. Andean animals keep a grey, thick, slightly woolly coat year-round. White around the eyes, muzzle, throat and inner legs. Only males carry antlers; fawns are spotted.",
+    "behaviour": [
+      "Crepuscular: feeds from before dawn for a few hours and again from late afternoon to dusk, resting in between (species in general).",
+      "A browser of leaves, shoots and grasses, mostly at forest edges.",
+      "When startled it runs with the tail down or bounds in a zig-zag with the white tail raised; snorts and whistles when disturbed.",
+      "Usually alone or a doe with her fawns; males may form groups of 2-4 outside the rut.",
+      "Local iNaturalist records are timed between 08:00 and 15:00."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, 2016 assessment). The sanctuary's master-plan diagnosis lists Odocoileus peruvianus among large mammals in critical local condition.",
+    "animation_notes": "INTERPRETATION: Use only in Inca Trail or high grassland-edge scenes, not on the citadel. One doe, or a doe with a fawn, standing half-hidden at the forest edge in early morning or late afternoon mist, head up and ears turning, then walking with deliberate high steps while browsing shrubs. Alarm: freezes, snorts, then bounds away with the white tail flagged. Grey coat, not the reddish coat of lowland deer.",
+    "facts": [
+      {
+        "text": "Six research-grade iNaturalist records within 8 km of the citadel, identified to the subspecies O. v. peruvianus, all south of the ruins along the Inca Trail.",
+        "source": "https://www.inaturalist.org/taxa/42223"
+      },
+      {
+        "text": "Sernanp's camera-trap study in the sanctuary lists 'venado gris (Odocoileus peruvianus)' among the mammals recorded.",
+        "source": "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx"
+      },
+      {
+        "text": "Listed for the sanctuary as venado de cola blanca or luychu.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "The master-plan diagnosis says the sanctuary holds up to four of Peru's eight deer species and lists Odocoileus peruvianus as critical.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "O. v. peruvianus is the Andean form found in Peru; Andean deer keep grey, thick, slightly woolly coats and live in mountain grassland and mixed forest.",
+        "source": "https://en.wikipedia.org/wiki/White-tailed_deer"
+      },
+      {
+        "text": "Shoulder height 53-120 cm; crepuscular; raises the white tail underside as an alarm signal.",
+        "source": "https://en.wikipedia.org/wiki/White-tailed_deer"
+      },
+      {
+        "text": "Generally solitary; the basic unit is a doe and her fawns; bucks form transient groups of 2-4.",
+        "source": "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/42223",
+      "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://en.wikipedia.org/wiki/White-tailed_deer",
+      "https://animaldiversity.org/accounts/Odocoileus_virginianus/"
+    ],
+    "confidence_notes": "TAXONOMY: iNaturalist and Wikipedia treat the Andean deer as a subspecies (O. v. peruvianus); Sernanp and the master-plan diagnosis write it as a full species, Odocoileus peruvianus. No size, elevation range or behaviour data specific to the Peruvian form were found; behaviour is species-wide and mostly North American. The language of 'luychu' is not labelled in the source (I have entered Quechua). Other sanctuary deer (dwarf brocket, pudu) could be confused with it in the field. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "bolivian-squirrel",
+    "common_name": "Bolivian Squirrel",
+    "scientific_name": "Sciurus ignitus",
+    "inat_taxon_id": 46002,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "ardilla",
+        "language": "Spanish",
+        "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+      }
+    ],
+    "status_at_machu_picchu": "A squirrel of the lower forest and town edge, not of the ruins. Eleven research-grade iNaturalist records within 8 km: eight within about 1 km of the centre of Aguas Calientes, two labelled Mandor, none on the citadel; most were logged in 2024-2026. Sernanp announced its first squirrel record for the sanctuary only in December 2023 and named it to genus (Hadrosciurus), so the species name here rests on iNaturalist community identifications.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens"
+    ],
+    "habitat": "Understory and subcanopy of lowland and montane rain forest, disturbed or mature; relatively common along riversides in dense liana tangles.",
+    "elevation_range_m": "200-2700",
+    "size": {
+      "length_cm": "head-body 14-22; tail 15-23 (total 31.5-45)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "183-242 g",
+      "notes": "A small tree squirrel; tail about as long as the body."
+    },
+    "appearance": "Small squirrel with short, soft, dark olive fur flecked black and yellow, pale grey to whitish or yellowish underparts, a faint buff eye-ring and distinct buff patches behind the ears, which stand above the crown.",
+    "behaviour": [
+      "Diurnal and usually solitary.",
+      "Works the understory and subcanopy rather than the high canopy.",
+      "Eats nuts, fruits, fungi and insects; also takes cocoa and maize in Peru.",
+      "Builds a round nest of green leaves and twigs 6-10 m up, hidden in palms or vine tangles.",
+      "Local records are spread through the day, mostly 07:00-17:00."
+    ],
+    "seasonality": "Local records in most months. Elsewhere, juveniles caught in June-July and pregnant females in August suggest dry-season breeding.",
+    "conservation_status": "Least Concern (IUCN, 2019 assessment cited by Wikipedia); the 2014 Mammalian Species account gave Data Deficient.",
+    "animation_notes": "INTERPRETATION: One animal at a time in riverside trees, vine tangles and hotel-garden trees near Aguas Calientes or Mandor, 2-10 m up. Quick stop-start runs along branches and lianas, tail flicking; pauses upright to gnaw a fruit held in the forepaws; spirals to the far side of a trunk when watched. Do not place on the citadel walls. Scale: body about the length of a hand, 14-22 cm, plus an equally long tail.",
+    "facts": [
+      {
+        "text": "Eleven research-grade iNaturalist records within 8 km of the citadel, eight of them around Aguas Calientes and two at Mandor.",
+        "source": "https://www.inaturalist.org/taxa/46002"
+      },
+      {
+        "text": "Sernanp reported in December 2023 that rangers had recorded a squirrel, the first member of family Sciuridae for the sanctuary.",
+        "source": "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+      },
+      {
+        "text": "The same announcement, as reported by Andina, named the squirrel only to genus Hadrosciurus.",
+        "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+      },
+      {
+        "text": "Head-body 140-220 mm, tail 150-230 mm, mass 183-242 g; diurnal; usually solitary; nests 6-10 m above ground.",
+        "source": "https://cales.arizona.edu/research/redsquirrel/res_pdf/MammSpeciesSciurus_ignitus14.pdf"
+      },
+      {
+        "text": "Occurs from about 200 to 2,700 m along the eastern Andean slope in Peru, Bolivia, Brazil and northern Argentina.",
+        "source": "https://en.wikipedia.org/wiki/Bolivian_squirrel"
+      },
+      {
+        "text": "The ASM database keeps it as Sciurus ignitus (subgenus Hadrosciurus) and notes it may in future be merged into S. pucheranii.",
+        "source": "https://www.mammaldiversity.org/taxon/1001687"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/46002",
+      "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/",
+      "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx",
+      "https://cales.arizona.edu/research/redsquirrel/res_pdf/MammSpeciesSciurus_ignitus14.pdf",
+      "https://en.wikipedia.org/wiki/Bolivian_squirrel",
+      "https://www.mammaldiversity.org/taxon/1001687",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+    ],
+    "confidence_notes": "TAXONOMY DOUBT: the official sanctuary record is genus-level only; S. ignitus may be a species complex and may be folded into S. pucheranii or moved to Hadrosciurus. The 2020 Ministry mammal list has no squirrel. Shoulder height not applicable or not found. No behaviour data specific to Machu Picchu beyond record times and places. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "mountain-coati",
+    "common_name": "Mountain Coati",
+    "scientific_name": "Nasua olivacea",
+    "inat_taxon_id": 1431872,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_machu_picchu": "Evidence is only three research-grade iNaturalist records within 8 km (June 2023, October 2023, June 2025), with coordinates obscured, all in daytime. It is not in the Ministry of Culture's 2020 mammal list or in the Sernanp lists I read. A visitor is very unlikely to see one.",
+    "where_seen": [],
+    "habitat": "High-elevation cloud forest and paramo.",
+    "elevation_range_m": "1300-4250 (Wikipedia); above about 2000 (Animal Diversity Web)",
+    "size": {
+      "length_cm": "head-body 36-39; tail 20-24",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "About half the size of the South American coati. No weight found in the sources fetched."
+    },
+    "appearance": "Small, slender coati with thick olive-brown to rust fur, a long flexible snout and a short yellowish-grey tail ringed with black, often carried upright when walking. Peruvian specimens are described with long greenish-brown fur, a darker stripe down the back, grey forearms and brow, short white-edged ears, cream underparts and blackish feet.",
+    "behaviour": [
+      "Diurnal.",
+      "Forages nose-down, sniffing out and digging for insects and other invertebrates; one group left more than 5,000 small dig holes in an area of about 35 square metres.",
+      "Females and young travel in bands of 5-12; adult males are usually alone.",
+      "Climbs well and can descend trees head first; the tail is used for balance.",
+      "Diet is mostly beetles, grubs, termites and other invertebrates, with occasional frogs, lizards, mice, eggs and fruit."
+    ],
+    "seasonality": null,
+    "conservation_status": "Near Threatened (IUCN, 2016 assessment, as Nasuella olivacea).",
+    "animation_notes": "INTERPRETATION: Optional and rare. If used, place in mossy cloud forest at or above citadel height (Machu Picchu Mountain or Inca Trail forest), not by the river: a single animal or a small band of 4-6 moving in a loose line across the forest floor, tails upright, noses pushed into leaf litter, stopping to dig rapidly with the forepaws. Scale: body under 40 cm, noticeably smaller and shorter-tailed than a South American coati.",
+    "facts": [
+      {
+        "text": "Three research-grade iNaturalist records within 8 km of the citadel, all with obscured coordinates.",
+        "source": "https://www.inaturalist.org/taxa/1431872"
+      },
+      {
+        "text": "Two Peruvian museum specimens are reported from Huanipaca (Apurímac) and from Pacaypata, Vilcabamba, La Convención (Cusco) at 2,200 m.",
+        "source": "https://www.redalyc.org/pdf/1950/195014940002.pdf"
+      },
+      {
+        "text": "The southern Peru population lies more than 1,000 km south of the species' previous limit and may be an undescribed taxon.",
+        "source": "https://en.wikipedia.org/wiki/Western_mountain_coati"
+      },
+      {
+        "text": "Head-body 360-390 mm, tail 200-240 mm; bands of 5-12; diurnal; diet mainly insects.",
+        "source": "https://animaldiversity.org/accounts/Nasuella_olivacea/"
+      },
+      {
+        "text": "The ASM database places it in Nasua (formerly Nasuella) and lists Peru with a question mark.",
+        "source": "https://mammaldiversity.org/taxon/1005889"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/1431872",
+      "https://www.redalyc.org/pdf/1950/195014940002.pdf",
+      "https://en.wikipedia.org/wiki/Western_mountain_coati",
+      "https://animaldiversity.org/accounts/Nasuella_olivacea/",
+      "https://mammaldiversity.org/taxon/1005889",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+    ],
+    "confidence_notes": "TAXONOMY DOUBT: the identity of southern Peruvian mountain coatis is unsettled (possibly undescribed); the genus is given as Nasua by iNaturalist and the ASM database and as Nasuella by Wikipedia and ADW. Behaviour and size data come from Colombia and Ecuador, not Peru. WHICH COATI WHERE: on elevation alone the mountain coati is the more plausible one in cloud forest at and above the citadel (2,430 m), while the South American coati is recorded only up to about 2,500 m and becomes less likely with height, so it fits the river, Mandor and the lower road forest. where_seen is empty because iNaturalist hides the positions and no other source places it. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "south-american-coati",
+    "common_name": "South American Coati",
+    "scientific_name": "Nasua nasua",
+    "inat_taxon_id": 41670,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "coatí de cola anillada",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "achuni",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "capiso",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "Named by Sernanp among the sanctuary's representative fauna and included in the Ministry of Culture's mammal list, but lightly documented: three research-grade iNaturalist records within 8 km (one plotted at the citadel at 06:40, one near the zigzag road, one near Mandor at 16:09). Not an animal a visitor should count on seeing.",
+    "where_seen": [
+      "mandor-gardens",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "Forest of many kinds including cloud forest; prefers secondary forest and edges.",
+    "elevation_range_m": "up to about 2500",
+    "size": {
+      "length_cm": "head-body 41-67; tail 32-69",
+      "height_cm": "about 30 at the shoulder",
+      "wingspan_cm": null,
+      "weight": "3-6 kg (ADW); 2-7.2 kg (Wikipedia)",
+      "notes": "Tail roughly as long as the body."
+    },
+    "appearance": "Dark brown, grey or rusty coat with paler underparts; narrow head with a long, flexible, slightly upturned snout; small white-rimmed ears; pale spots around the eye on a brown muzzle; long tail ringed dark and yellowish, the rings sometimes faint.",
+    "behaviour": [
+      "Diurnal; spends most of the day foraging on the ground and in trees.",
+      "Females and young travel in bands (up to about 30); adult males are mostly solitary.",
+      "Pokes its snout under leaf litter and into crevices, turns stones and rips open rotten logs with its claws.",
+      "Sleeps in trees, climbs well, and can come down trunks head first; when alarmed in a tree it drops to the ground and scatters.",
+      "Eats fruit and invertebrates above all, plus small animals and eggs."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, 2016 assessment).",
+    "animation_notes": "INTERPRETATION: Use in lower forest scenes (Mandor, river, lower zigzag road), early morning or late afternoon. Either a lone male or a band of 5-10 females and young (far smaller than the 15-30 quoted for lowland bands is my assumption for steep montane forest) working across the forest floor in a loose front, tails held up, snouts rooting in litter, with one or two climbing a trunk. Constant busy movement with short pauses to dig. Scale: about 30 cm at the shoulder, cat-sized but longer.",
+    "facts": [
+      {
+        "text": "Three research-grade iNaturalist records within 8 km of the citadel.",
+        "source": "https://www.inaturalist.org/taxa/41670"
+      },
+      {
+        "text": "Listed for the sanctuary as coatí de cola anillada, achuni or capiso, from a 2003 record.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "Sernanp names the coati (Nasua nasua) among the sanctuary's representative fauna.",
+        "source": "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+      },
+      {
+        "text": "Head-body 41-67 cm, tail 32-69 cm, shoulder height about 30 cm, mass 3-6 kg; found up to 2,500 m.",
+        "source": "https://animaldiversity.org/accounts/Nasua_nasua/"
+      },
+      {
+        "text": "Occupancy falls with elevation and rises with forest cover; bands of 15-30 females, males usually solitary.",
+        "source": "https://en.wikipedia.org/wiki/South_American_coati"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/41670",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/",
+      "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx",
+      "https://animaldiversity.org/accounts/Nasua_nasua/",
+      "https://en.wikipedia.org/wiki/South_American_coati"
+    ],
+    "confidence_notes": "See the mountain coati entry for which coati is more plausible where: this species is recorded only up to about 2,500 m, so river level, Mandor and the lower road forest fit better than forest above the citadel. The single record plotted at the citadel centre sits on a generic map point and may not be precisely placed. Band size at this elevation is not documented. The source gives 'achuni' and 'capiso' as local names without labelling their language (entered as Spanish). Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "kalinowskis-agouti",
+    "common_name": "Kalinowski's Agouti",
+    "scientific_name": "Dasyprocta kalinowskii",
+    "inat_taxon_id": 43716,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "añuje",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "sihuayro",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "agutí de Kalinowski",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "A Peruvian endemic that Sernanp lists among the sanctuary's representative fauna. Five research-grade iNaturalist records within 8 km: three within about 1 km of the centre of Aguas Calientes, one beside the upper zigzag road near the ruins, one in forest to the south-east. A hotel biologist reported a family seen daily for a month behind a garden building in Aguas Calientes. Seen by day in forest gardens near town; unlikely on the open ruins.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "Montane tropical forest (Yungas) on steep eastern Andean slopes.",
+    "elevation_range_m": "1000-2000 (HMW); recorded up to 3080 (Wikipedia)",
+    "size": {
+      "length_cm": "head-body 63 (holotype); tail 2.4",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Measurements are of the single type specimen. HMW states no weight data exist."
+    },
+    "appearance": "Large, long-legged, almost tailless rodent. Upperparts banded black and yellowish-rufous; long rump hairs with white bases and black tips; yellowish underparts grizzled with brown; blackish feet.",
+    "behaviour": [
+      "HMW states there is no published information on this species' feeding, activity or social life.",
+      "A hotel biologist's report from Aguas Calientes (low confidence) describes it as active by day, sheltering in burrows at night, becoming nocturnal where people threaten it, eating fruit, seeds, palm nuts, tubers and shoots, and burying seeds for later.",
+      "Local iNaturalist records are timed at 07:03, 07:46, 12:15, 14:36 and 16:53."
+    ],
+    "seasonality": null,
+    "conservation_status": "Data Deficient (IUCN, 2016 assessment); endemic to south-east Peru.",
+    "animation_notes": "INTERPRETATION: One animal or a pair (occasionally with a youngster) on the shaded forest floor or garden edge near Aguas Calientes, early morning or late afternoon. Walks on tiptoe with an arched back, stops to sit upright on its haunches and turn a seed or fruit in the forepaws, then freezes and bolts in a fast straight dash with the long rump hairs raised when disturbed. Never climbing. Scale: about 60 cm long, the size of a large rabbit on longer legs.",
+    "facts": [
+      {
+        "text": "Five research-grade iNaturalist records within 8 km of the citadel, three of them around Aguas Calientes.",
+        "source": "https://www.inaturalist.org/taxa/43716"
+      },
+      {
+        "text": "Listed for the sanctuary as añuje, agutí de Kalinowski or sihuayro; endemic to Peru and Data Deficient.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "Holotype head-body 630 mm and tail 24 mm; lives in montane Yungas forest on steep slopes at 1,000-2,000 m in the Urubamba and Marcapata drainages; nothing published on its ecology.",
+        "source": "https://tb.plazi.org/GgServer/xml/515387FCFFC20D25FF65F92CFD9BF4AF"
+      },
+      {
+        "text": "Occurs up to 3,080 m and is threatened by habitat loss.",
+        "source": "https://en.wikipedia.org/wiki/Kalinowski%27s_agouti"
+      },
+      {
+        "text": "A family was seen repeatedly through July behind the garden house of a hotel in Aguas Calientes.",
+        "source": "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/43716",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://tb.plazi.org/GgServer/xml/515387FCFFC20D25FF65F92CFD9BF4AF",
+      "https://en.wikipedia.org/wiki/Kalinowski%27s_agouti",
+      "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf",
+      "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+    ],
+    "confidence_notes": "Very poorly known species: size is from one specimen, weight is unknown, and behaviour comes only from a hotel newsletter that probably generalises from other agoutis. Elevation ceilings conflict (2,000 m in HMW, 3,080 m in Wikipedia). The source lists 'añuje' and 'sihuayro' without labelling their language (entered as Spanish). Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "andean-white-eared-opossum",
+    "common_name": "Andean White-eared Opossum",
+    "scientific_name": "Didelphis pernigra",
+    "inat_taxon_id": 42648,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "zarigüeya andina de orejas blancas",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "Recorded by Sernanp camera traps in the sanctuary's montane forest and by four research-grade iNaturalist records within 8 km (two on the Hiram Bingham road slope, one in Machu Picchu Pueblo, one to the north-west). Presumed nocturnal, so a daytime visitor would almost never see a live one.",
+    "where_seen": [
+      "hiram-bingham-road-forest",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Lower montane wet and dry forest; a generalist that also uses secondary forest, farmland, open ground and town edges.",
+    "elevation_range_m": "1500-3700",
+    "size": {
+      "length_cm": "head-body 34-44; tail 32-41.2",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Cat-sized. The weight printed in the HMW copy fetched was garbled, so it is left null."
+    },
+    "appearance": "Robust opossum with shiny black body fur over woolly underfur, a white face crossed by a black eye mask and a black line down the forehead, large naked pinkish-white ears, pointed muzzle, black feet, and a scaly prehensile tail that is black on the basal half and white beyond.",
+    "behaviour": [
+      "No activity or diet data have been published for this species itself.",
+      "Animal Diversity Web infers from close relatives that it is nocturnal, solitary, mainly ground-living but a capable climber, and omnivorous.",
+      "In western Venezuela 86% of captures were on the ground and 14% in trees.",
+      "Local records are timed at 23:48 and 06:40, plus two in the afternoon."
+    ],
+    "seasonality": "Breeding females recorded February-March and June-July in Venezuela; litters of about four to five.",
+    "conservation_status": "Least Concern (IUCN, 2016 assessment).",
+    "animation_notes": "INTERPRETATION: Night or deep-dusk scenes only, along the road-side forest or at the edge of town. A single animal ambling along the ground or a low wall with a slow, flat-footed, slightly waddling walk, nose down, tail trailing; pauses, sniffs, and may climb a low branch gripping with the tail. Eyes shine in torchlight. Not for daytime citadel scenes.",
+    "facts": [
+      {
+        "text": "Four research-grade iNaturalist records within 8 km of the citadel, two labelled Carretera Hiram Bingham.",
+        "source": "https://www.inaturalist.org/taxa/42648"
+      },
+      {
+        "text": "Sernanp's camera-trap study in the sanctuary recorded Didelphis pernigra.",
+        "source": "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx"
+      },
+      {
+        "text": "Head-body 34-44 cm, tail 32-41.2 cm; shiny black fur, white head with black eye mask, tail black at the base and white beyond; 86% of Venezuelan captures on the ground.",
+        "source": "https://tb.plazi.org/GgServer/xml/F723B76CFFDAFFF1FF1B170AFB1C84AE"
+      },
+      {
+        "text": "Occurs from 1,500 to 3,700 m; nocturnal, solitary and climbing habits are inferred from related opossums.",
+        "source": "https://animaldiversity.org/accounts/Didelphis_pernigra"
+      },
+      {
+        "text": "Split from the white-eared opossum D. albiventris in 2002.",
+        "source": "https://en.wikipedia.org/wiki/Andean_white-eared_opossum"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/42648",
+      "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://tb.plazi.org/GgServer/xml/F723B76CFFDAFFF1FF1B170AFB1C84AE",
+      "https://animaldiversity.org/accounts/Didelphis_pernigra",
+      "https://en.wikipedia.org/wiki/Andean_white-eared_opossum"
+    ],
+    "confidence_notes": "Nocturnal habit is inferred from relatives, not measured for this species. Weight not obtained. No Quechua name found in a fetched source. Two of the four local records are daytime, which may be dead or disturbed animals; I did not view the photos. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "pacarana",
+    "common_name": "Pacarana",
+    "scientific_name": "Dinomys branickii",
+    "inat_taxon_id": 43837,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "picuro mama",
+        "language": "Spanish",
+        "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+      },
+      {
+        "name": "machetero",
+        "language": "Spanish",
+        "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+      }
+    ],
+    "status_at_machu_picchu": "Rare and nocturnal. Sernanp announced it as a new mammal for the sanctuary in December 2023, from camera traps. Three research-grade iNaturalist records within 8 km (one labelled Mandor at 01:11, one near Aguas Calientes, one to the north-west). A daytime visitor would almost never see one.",
+    "where_seen": [
+      "mandor-gardens",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Slopes and valleys of Andean rainforest.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": "head-body 73-79; tail about 19",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "10-15 kg",
+      "notes": "One of the largest living rodents; elevation range not found in the sources fetched."
+    },
+    "appearance": "Heavy, chunky rodent with a large head, short curved ears, a deeply cleft upper lip and many long grey whiskers. Dark brown to blackish above with two broken white stripes along the back and rows of white spots down each side; thick furry tail; flat-footed with four long strong claws on each foot.",
+    "behaviour": [
+      "Mainly nocturnal.",
+      "Slow-moving and mostly ground-living, though it climbs.",
+      "Sits on its haunches to eat, holding food in the forepaws.",
+      "Eats fruits, leaves and stems.",
+      "Solitary or in pairs (ADW); family groups of four or five (Wikipedia).",
+      "Stamps its forefeet, chatters its teeth, whines and hisses."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, 2017 assessment, per Wikipedia and iNaturalist); Animal Diversity Web still shows the older Vulnerable listing.",
+    "animation_notes": "INTERPRETATION: Night scenes in the Mandor or lower riverside forest only. One animal or a pair, moving with a slow, deliberate, flat-footed waddle over rocks and roots; stops, sits back on its haunches like a giant guinea pig and feeds from its forepaws. The white stripes and spots on the dark coat are the identifying feature in torchlight. Scale: body 73-79 cm, as heavy as a medium dog.",
+    "facts": [
+      {
+        "text": "Three research-grade iNaturalist records within 8 km of the citadel, one labelled Mandor and timed 01:11.",
+        "source": "https://www.inaturalist.org/taxa/43837"
+      },
+      {
+        "text": "Sernanp reported Dinomys branickii ('picuro mama' or 'machetero') as a new record for the sanctuary in December 2023, from about 200 camera traps.",
+        "source": "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx"
+      },
+      {
+        "text": "Head-body 730-790 mm, tail about 190 mm, mass 10-15 kg; mainly nocturnal; sits on hind legs to eat; two broken white back stripes and rows of white spots.",
+        "source": "https://animaldiversity.org/accounts/Dinomys_branickii/"
+      },
+      {
+        "text": "Described as slow-moving and climbing; family groups of four or five; Least Concern (2017 assessment).",
+        "source": "https://en.wikipedia.org/wiki/Pacarana"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/43837",
+      "https://andina.pe/agencia/noticia-hallazgo-cientifico-registran-tres-nuevas-especies-el-santuario-historico-machu-picchu-966556.aspx",
+      "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/",
+      "https://animaldiversity.org/accounts/Dinomys_branickii/",
+      "https://en.wikipedia.org/wiki/Pacarana"
+    ],
+    "confidence_notes": "Group size conflicts between sources (solitary or pairs versus families of four or five). Conservation category conflicts between ADW (older, Vulnerable) and the current listing. Not in the 2020 Ministry mammal list, consistent with the 2023 first record. No elevation range or shoulder height found. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "neotropical-river-otter",
+    "common_name": "Neotropical River Otter",
+    "scientific_name": "Lontra longicaudis",
+    "inat_taxon_id": 41778,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "nutria de río",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "name": "lobito de río",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "name": "mayupuma",
+        "language": "Quechua",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "Scarce on the Urubamba (Vilcanota). The Ministry of Culture's chapters describe it as declining locally and the master-plan diagnosis lists it among mammals at critically low numbers. One research-grade iNaturalist record within 8 km (May 2021, 09:11, position obscured). A riverside hotel logged one otter on river rocks at about 07:00 (2012) and a mother with two cubs at 07:20 at km 108 (2014 newsletter). Seeing one takes luck, early in the morning.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Clear, fast-flowing rivers and streams with bankside vegetation; shelters in cavities among stones and tree roots.",
+    "elevation_range_m": "mostly 300-1500; recorded up to 3000",
+    "size": {
+      "length_cm": "head-body 36-66; tail 37-84 (total about 90-150)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "5-15 kg",
+      "notes": "Males about 20-25% larger than females. Wikipedia's lead gives total length 90-150 cm with the tail about a third, which does not match its own head-body and tail ranges exactly."
+    },
+    "appearance": "Sleek, short-legged otter with dense glossy grey-brown fur, paler throat and belly, whitish to yellowish lips and muzzle tip, fully webbed feet and a long thick tapering tail.",
+    "behaviour": [
+      "Forages by day, most often in mid to late afternoon; can turn fully nocturnal where people disturb it.",
+      "Swims and dives well; foraging dives last about 20-30 seconds. On land it moves in a humped gallop with head and tail low.",
+      "Mostly solitary; a female with cubs is the usual group.",
+      "Eats mainly fish, then crustaceans.",
+      "Leaves droppings as scent marks on prominent rocks, logs and under bridges, favouring high dry spots near deep water.",
+      "On the Urubamba at Aguas Calientes one was watched resting on rocks, swimming and holding itself in turbulent water before going into the forest."
+    ],
+    "seasonality": null,
+    "conservation_status": "Near Threatened (IUCN, 2021 assessment, amended 2022); CITES Appendix I.",
+    "animation_notes": "INTERPRETATION: A rare early-morning river event. One otter (or a mother with two cubs) surfacing in the eddies behind boulders in the fast brown-white water, head low and flat, diving for 20-30 seconds and reappearing downstream; hauls out onto a mid-river rock to shake, groom and eat a fish held in the forepaws, then slips into bankside vegetation. Keep it small against the big boulders: body and tail together about 1-1.5 m.",
+    "facts": [
+      {
+        "text": "One research-grade iNaturalist record within 8 km of the citadel, position obscured.",
+        "source": "https://www.inaturalist.org/taxa/41778"
+      },
+      {
+        "text": "Listed for the sanctuary as nutria de río, lobo pequeño de río or mayupuma; locally threatened by fishing, hunting and habitat loss.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+      },
+      {
+        "text": "A hotel guide reported one otter at about 7:00 a.m. on rocks in the Urubamba in front of the hotel in Aguas Calientes, resting, swimming and then entering the forest (post dated August 2012).",
+        "source": "https://www.inkaterra.com/es/nature_conservations/avistamientos/inkaterra-machu-picchu-pueblo-hotel/2012-2/river-otter-sighting-in-front-of-the-hotel/"
+      },
+      {
+        "text": "A hotel biologist's report logs a mother and two cubs at 7:20 a.m. on 19 July in the Vilcanota near km 108.",
+        "source": "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf"
+      },
+      {
+        "text": "Head-body 36-66 cm, tail 37-84 cm, weight 5-15 kg; mostly at 300-1,500 m with a maximum record of 3,000 m; fish 67% and crustaceans 28% of diet.",
+        "source": "https://en.wikipedia.org/wiki/Neotropical_otter"
+      },
+      {
+        "text": "Forages through the day, peaking mid to late afternoon; dives of 20-30 seconds; solitary; scent-marks rocks, logs and bridge planks.",
+        "source": "https://animaldiversity.org/accounts/Lontra_longicaudis/"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/41778",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://www.inkaterra.com/es/nature_conservations/avistamientos/inkaterra-machu-picchu-pueblo-hotel/2012-2/river-otter-sighting-in-front-of-the-hotel/",
+      "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf",
+      "https://en.wikipedia.org/wiki/Neotropical_otter",
+      "https://animaldiversity.org/accounts/Lontra_longicaudis/",
+      "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+    ],
+    "confidence_notes": "Local sightings come from a hotel's own website and newsletter (low confidence, though specific). The river here (roughly 450 m below the 2,430 m citadel, going by Wikipedia's figures) lies above the species' usual 300-1,500 m band, which fits its scarcity. ADW shows an outdated Data Deficient status. Shoulder height not found."
+  },
+  {
+    "slug": "spiny-whorltail-iguana",
+    "common_name": "Spiny Whorltail Iguana",
+    "scientific_name": "Stenocercus crassicaudatus",
+    "inat_taxon_id": 39040,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_machu_picchu": "The reptile most often recorded at the site: 262 research-grade iNaturalist records within 8 km, in every month. iNaturalist hides the coordinates of all of them, so position within the site comes only from observer notes, which mention lizards sunning on the stone blocks of the sanctuary, on a rock wall, in the temple area, and also in hotel grounds in Aguas Calientes. Evidence of abundance is iNaturalist counts only.",
+    "where_seen": [
+      "agricultural-terraces",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Large rock piles and rocky cliffs in the upper Urubamba valley; at Machu Picchu, stone walls and boulders.",
+    "elevation_range_m": "1060-2404 (Torres-Carvajal 2007); the citadel is at 2430",
+    "size": {
+      "length_cm": "snout-vent up to 9.5 (males) or 8.5 (females); total about 22-25 with tail",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Total length is my arithmetic from the published tail share (57-62% of total length) applied to the largest male; one observer independently estimated 20-25 cm. No weight found."
+    },
+    "appearance": "Stout grey or brown lizard densely marked with black spots, with a thick tail ringed by whorls of spiny scales (the name means 'thick-tailed'). The tail is longer than the body and not flattened sideways. Sex differences in colour are not described in the source read.",
+    "behaviour": [
+      "Basks in sunny spots on stones and wall blocks at Machu Picchu.",
+      "Local records are strongly daytime: 83% of 213 local-time-stamped records fall between 07:00 and 14:59, peaking 09:00-11:59.",
+      "Lives on rock: the species is associated with large rock piles and cliffs.",
+      "One observer photographed two wrestling in the morning (08:07).",
+      "Lays eggs."
+    ],
+    "seasonality": "Recorded in every month; fewest records in January (6) against 21-32 per month from May to December, which may reflect weather or visitor numbers rather than the lizard.",
+    "conservation_status": "Least Concern (IUCN, 2016 assessment); known only from Cusco region, Peru.",
+    "animation_notes": "INTERPRETATION: The default small animal of the walls. Place single lizards (occasionally two near each other) flat against sun-facing granite blocks, wall tops and boulder faces, 0.3-2 m up, from mid-morning once the stone is in sun; none in rain or dense mist. Pose: body pressed to the rock, head raised, motionless for long spells, with an occasional head-bob or short push-up. Movement: a sudden straight dart of a metre or so into a joint between stones when a shadow passes, then a head reappearing. Rarely, two males face off and grapple. Scale: about a hand's length including tail (22-25 cm).",
+    "facts": [
+      {
+        "text": "262 research-grade iNaturalist records within 8 km of the citadel, all with obscured coordinates.",
+        "source": "https://www.inaturalist.org/taxa/39040"
+      },
+      {
+        "text": "Maximum snout-vent length 95 mm in males and 85 mm in females; tail 57-62% of total length with spinose scales in whorls; grey or brown with numerous black spots; found on large rock piles and rocky cliffs at 1,060-2,404 m; occurs together with S. ochoai.",
+        "source": "https://tb.plazi.org/GgServer/xml/467D8791FFA1FF8BFD61FD7514BCFB1E"
+      },
+      {
+        "text": "Known from south-east Peru (Cusco); type locality given as Urubamba; egg-laying; the name refers to its thick tail.",
+        "source": "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=crassicaudatus"
+      },
+      {
+        "text": "Described by Tschudi in 1845; Least Concern on the 2016 assessment.",
+        "source": "https://en.wikipedia.org/wiki/Stenocercus_crassicaudatus"
+      },
+      {
+        "text": "An observer noted them sunning on the stone blocks of the sanctuary.",
+        "source": "https://www.inaturalist.org/observations/2362097"
+      },
+      {
+        "text": "An observer noted one on a rock wall at Machu Picchu, the only live reptile seen in eight days in Peru.",
+        "source": "https://www.inaturalist.org/observations/104012278"
+      },
+      {
+        "text": "An observer recorded the same lizards at a hotel in Machu Picchu Pueblo as well as at the ruins.",
+        "source": "https://www.inaturalist.org/observations/48310047"
+      },
+      {
+        "text": "A nature blogger describes them basking in sunny spots on the stones of Machu Picchu.",
+        "source": "https://earthstar.blog/2016/10/26/lizards-of-machu-picchu/"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/39040",
+      "https://tb.plazi.org/GgServer/xml/467D8791FFA1FF8BFD61FD7514BCFB1E",
+      "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=crassicaudatus",
+      "https://en.wikipedia.org/wiki/Stenocercus_crassicaudatus",
+      "https://earthstar.blog/2016/10/26/lizards-of-machu-picchu/",
+      "https://www.inaturalist.org/observations/2362097",
+      "https://www.inaturalist.org/observations/104012278",
+      "https://www.inaturalist.org/observations/48310047",
+      "https://www.inaturalist.org/observations/227594888",
+      "https://www.inaturalist.org/observations/406009402"
+    ],
+    "confidence_notes": "The 2007 revision's upper elevation (2,404 m) is just below the citadel (2,430 m), and it does not list Machu Picchu as a locality; the identification at the ruins rests on iNaturalist community IDs. S. ochoai also occurs here and the two can be confused: this species has spiny tail whorls and no green, while male S. ochoai show lime-green sides. Diet, clutch size and male or female colours were not found (the Reptile Database has withdrawn its descriptions). 'agricultural-terraces' is my inferred placement for 'stone walls of the ruins'; no source names a sector. No local name found. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "ochoa-whorltail-iguana",
+    "common_name": "Ochoa Whorltail Iguana",
+    "scientific_name": "Stenocercus ochoai",
+    "inat_taxon_id": 39015,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_machu_picchu": "Regular but far less recorded than the spiny whorltail: 38 research-grade iNaturalist records within 8 km. They are spread along the trails more than in the ruins: a cluster on the Machu Picchu Mountain trail south of the citadel, others labelled Carretera Hiram Bingham, Wiñay Wayna and Intipata, a few near Aguas Calientes, and nine within about 0.5 km of the citadel centre. Evidence is iNaturalist counts only.",
+    "where_seen": [
+      "machu-picchu-mountain",
+      "hiram-bingham-road-forest",
+      "winay-wayna",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Ground and rock surfaces in the upper Urubamba and Apurímac valleys.",
+    "elevation_range_m": "2000-3000",
+    "size": {
+      "length_cm": "snout-vent up to 9.2 (males) or 7.4 (females); total about 25-28 with tail",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Total length is my arithmetic from the published tail share (63-67% of total length) applied to the largest male. No weight found."
+    },
+    "appearance": "Males: brown back with small black blotches, a lime-green wash on the flanks, limbs and tail, greenish-yellow lower sides, yellow throat clouded with black and a dull black belly edged yellow. Females: brown with beige or pale grey scales, greyish-brown lower sides tinged bronze or reddish-orange, beige-white belly. Tail long (about two-thirds of total length), its scales not spiny.",
+    "behaviour": [
+      "Active on the ground and on rocks.",
+      "Local records are all daytime, 08:00-15:59 apart from one, peaking 10:00-13:59.",
+      "Lays eggs.",
+      "Shares its range in Cusco with the spiny whorltail iguana."
+    ],
+    "seasonality": "24 of the 38 local records are from June to August (dry season); whether that reflects the lizard or hiker numbers is unknown.",
+    "conservation_status": "Least Concern (IUCN; assessment year not found). Restricted to Cusco and Apurímac, Peru.",
+    "animation_notes": "INTERPRETATION: The trail-side lizard. Place single animals on sunlit trail steps, path-edge rocks, low retaining walls and bare earth banks on the Machu Picchu Mountain path, the zigzag footpath and the Inca Trail near Wiñay Wayna, late morning to early afternoon in sun. Males show green flanks; females are plain brown. Behaviour: basking with the long tail trailing, then a fast run across the ground into grass or a rock gap; more ground-running than the wall-hugging spiny whorltail. Scale: 25-28 cm overall, two-thirds of it tail.",
+    "facts": [
+      {
+        "text": "38 research-grade iNaturalist records within 8 km of the citadel, with observer place labels including Machu Picchu Mountain, Carretera Hiram Bingham, Wiñay Wayna and the ruins of Intipata.",
+        "source": "https://www.inaturalist.org/taxa/39015"
+      },
+      {
+        "text": "Maximum snout-vent length 92 mm in males and 74 mm in females; tail 63-67% of total length, not spinose; males with lime-green suffusion and black belly, females brown with bronze or reddish-orange lower sides; 2,000-3,000 m; active on ground and rock.",
+        "source": "https://tb.plazi.org/GgServer/xml/467D8791FFFBFFD6FEBEFCEC17EFFDE0"
+      },
+      {
+        "text": "Type locality is about 10 km north-west of Ollantaytambo at 2,700 m; named for the Peruvian ornithologist Oscar Ochoa; egg-laying.",
+        "source": "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=ochoai"
+      },
+      {
+        "text": "A 1996 study of this lizard's summer diet is cited in the sanctuary biodiversity chapter.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/39015",
+      "https://tb.plazi.org/GgServer/xml/467D8791FFFBFFD6FEBEFCEC17EFFDE0",
+      "https://reptile-database.reptarium.cz/species?genus=Stenocercus&species=ochoai",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+    ],
+    "confidence_notes": "Diet and clutch size not found (the cited 1996 diet study was not accessible). The 2007 revision does not name Machu Picchu as a locality; presence here rests on iNaturalist community IDs. IUCN assessment year not confirmed. Sub-site assignment uses observer place labels plus my reading of coordinates; the nine records near the citadel centre carry no sector label, so no citadel slug is listed. No local name found. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "erdis-false-coral-snake",
+    "common_name": "Erdis's False Coral Snake",
+    "scientific_name": "Oxyrhopus erdisii",
+    "inat_taxon_id": 29167,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_machu_picchu": "Machu Picchu is this snake's type locality, and it is known only from Cusco region. Eighteen research-grade iNaturalist records within 8 km, ten of them within about 0.5 km of the citadel centre and others labelled Carretera Hiram Bingham and Wiñay Wayna; one observer reports it from the top of Huayna Picchu. Observers call it a coral-snake mimic. Still an uncommon sight for any one visitor.",
+    "where_seen": [
+      "hiram-bingham-road-forest",
+      "winay-wayna",
+      "huayna-picchu"
+    ],
+    "habitat": "Not described in the sources read; local records are on and around the ruins, the road slope and the Inca Trail.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurement was found in any fetched source. For scale only: other Oxyrhopus species mostly reach about 86-96 cm snout-vent at most."
+    },
+    "appearance": "No published colour description was obtainable. Observers on iNaturalist describe it as a banded coral-snake look-alike; rely on the photo set for the exact pattern.",
+    "behaviour": [
+      "A 2013 review states there is no published information on this species' ecology.",
+      "Its relatives (pseudoboine snakes) are predominantly ground-living and nocturnal, though several Oxyrhopus species are also active by day.",
+      "Related species eat mostly lizards and small mammals.",
+      "Lays eggs.",
+      "Fourteen of the 17 time-stamped local records fall between 10:00 and 16:59, and three after 18:00."
+    ],
+    "seasonality": "Local records in most months, with five of 18 in December.",
+    "conservation_status": "Least Concern (IUCN, 2016 assessment); endemic to Peru.",
+    "animation_notes": "INTERPRETATION: Optional, occasional. One snake crossing a path or stone step, or moving along the foot of a wall, in a smooth unhurried glide close to the ground; it does not rear or strike, and slips into a gap between stones or into leaf litter. Suitable at the road-side forest, Inca Trail and the edges of the ruins, in overcast daytime or at dusk. Do not show it climbing. Take colours and length from the photo references, since no measurement was sourced.",
+    "facts": [
+      {
+        "text": "Eighteen research-grade iNaturalist records within 8 km of the citadel.",
+        "source": "https://www.inaturalist.org/taxa/29167"
+      },
+      {
+        "text": "Type locality is Machu Picchu; known from Cusco region, Peru; egg-laying; named for Ellwood C. Erdis of the 1912 Yale and National Geographic Peruvian expedition that collected the type specimen.",
+        "source": "https://reptile-database.reptarium.cz/species?genus=Oxyrhopus&species=erdisii"
+      },
+      {
+        "text": "It was treated as a synonym of O. doliatus until revalidated in 2000.",
+        "source": "https://reptile-database.reptarium.cz/species?genus=Oxyrhopus&species=erdisii"
+      },
+      {
+        "text": "A 2013 natural-history review says nothing is known of its ecology and that it was then known only from its type locality.",
+        "source": "https://tb.plazi.org/GgServer/xml/03FC8789FFBD202EFF5267E2FD1DFC60"
+      },
+      {
+        "text": "Pseudoboine snakes as a group are predominantly terrestrial and nocturnal; lizards are their most common prey, followed by small mammals.",
+        "source": "https://www.scielo.br/j/paz/a/bQbCFxVMb9gNTFcNyr8ghLK/?lang=en"
+      },
+      {
+        "text": "Described by Barbour in 1913; Least Concern on the 2016 assessment.",
+        "source": "https://en.wikipedia.org/wiki/Oxyrhopus_erdisii"
+      },
+      {
+        "text": "An observer photographed a suspected individual at the top of Huayna Picchu in 2006.",
+        "source": "https://www.inaturalist.org/observations/417301543"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/29167",
+      "https://reptile-database.reptarium.cz/species?genus=Oxyrhopus&species=erdisii",
+      "https://tb.plazi.org/GgServer/xml/03FC8789FFBD202EFF5267E2FD1DFC60",
+      "https://www.scielo.br/j/paz/a/bQbCFxVMb9gNTFcNyr8ghLK/?lang=en",
+      "https://en.wikipedia.org/wiki/Oxyrhopus_erdisii",
+      "https://www.inaturalist.org/observations/417301543",
+      "https://www.inaturalist.org/observations/326400581",
+      "https://www.inaturalist.org/observations/11429433"
+    ],
+    "confidence_notes": "GAPS: no length, colour description, diet or activity data for this species in any fetched source (the Reptile Database has withdrawn its descriptions and the species is almost unstudied). Nothing fetched addresses its venom; it is a colubrid (Dipsadinae), not a pit viper, but it should not be described as harmless on this evidence, and visitors could confuse it with a true coral snake. The common name used here is descriptive, not an established one. The Huayna Picchu record is flagged 'suspected' by its observer. Ten records sit inside the ruins without sector labels, so no citadel slug is listed. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "andean-lancehead",
+    "common_name": "Andean Lancehead",
+    "scientific_name": "Bothrocophias andianus",
+    "inat_taxon_id": 539409,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "jergón",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "name": "víbora terciopelo",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "name": "jergón andina",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "VENOMOUS pit viper; Machu Picchu is its type locality. The sanctuary's biodiversity chapter and master-plan diagnosis name it as one of only two venomous snake species in the sanctuary. Fifteen research-grade iNaturalist records within 8 km, including records carrying the map labels 'Depósitos Qotqas' (storehouses) and 'Circuit 4' inside the monument, one on the path up Machu Picchu Mountain, and several around Aguas Calientes. Encounters are infrequent but real.",
+    "where_seen": [
+      "agricultural-terraces",
+      "machu-picchu-mountain",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Terrestrial; habitat is not described in the sources read beyond its Andean range at 1,800-3,300 m.",
+    "elevation_range_m": "1800-3300",
+    "size": {
+      "length_cm": "adults usually 60-70; largest recorded 125.8",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Total length. No weight found."
+    },
+    "appearance": "Thick-bodied viper, dull green, olive-grey or brown, with 18-25 dark triangular or headphone-shaped blotches along each side edged black with a pale border, and rows of black blotches toward the tail. A distinct dark stripe runs back from the eye. Belly cream to yellow, heavily mottled dark.",
+    "behaviour": [
+      "Venomous.",
+      "Terrestrial.",
+      "Gives birth to live young.",
+      "Local records are spread from 08:40 to 23:48, about half by day and several in the evening.",
+      "One observer met one on the track up Machu Picchu Mountain in the morning; another record is of a snake killed by a resident on his land."
+    ],
+    "seasonality": "Local records scattered through the year, with five of 15 in May.",
+    "conservation_status": "Least Concern (IUCN; assessment year not found). The sanctuary documents list it as Vulnerable under Peruvian classification.",
+    "animation_notes": "INTERPRETATION: Use sparingly and at a distance from the camera path, with a caption that it is venomous. One snake lying motionless in a loose coil or S-shape at the base of a terrace wall, beside a trail step or in leaf litter at the forest edge, relying on camouflage; at most a slow tongue-flick or a slow straight crawl into cover. No rearing or chasing. Scale: 60-70 cm long and thick for its length.",
+    "facts": [
+      {
+        "text": "Fifteen research-grade iNaturalist records within 8 km of the citadel.",
+        "source": "https://www.inaturalist.org/taxa/539409"
+      },
+      {
+        "text": "Type locality is Machu Picchu at 8,000-10,000 ft; found in Peru (Cusco, Puno) and Bolivia; venomous; bears live young.",
+        "source": "https://reptile-database.reptarium.cz/species?genus=Bothrocophias&species=andianus"
+      },
+      {
+        "text": "Adults usually 60-70 cm, maximum 125.8 cm; occurs at 1,800-3,300 m; terrestrial; olive-grey to brown with 18-25 dark dorsolateral blotches and a dark stripe behind the eye.",
+        "source": "https://en.wikipedia.org/wiki/Bothrocophias_andianus"
+      },
+      {
+        "text": "Listed (as Bothrops andianus, 'jergón' or 'víbora terciopelo') as an endemic, Vulnerable, and one of two venomous species in the sanctuary.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "The master-plan diagnosis counts 26 reptile species in the sanctuary and names this viper as the only threatened one.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "An observer photographed one on the track up Machu Picchu Mountain in November 2026.",
+        "source": "https://www.inaturalist.org/observations/420634956"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/539409",
+      "https://reptile-database.reptarium.cz/species?genus=Bothrocophias&species=andianus",
+      "https://en.wikipedia.org/wiki/Bothrocophias_andianus",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://www.inaturalist.org/observations/420634956",
+      "https://www.inaturalist.org/observations/162286820",
+      "https://www.inaturalist.org/observations/241164138",
+      "https://www.inaturalist.org/observations/250006507"
+    ],
+    "confidence_notes": "No source fetched describes its venom potency, diet or daily activity; do not state how dangerous a bite is beyond 'venomous pit viper'. Range conflict: the Reptile Database includes Bolivia, while Wikipedia and the sanctuary chapter treat it as Peruvian. Reptile counts for the sanctuary differ between the two Ministry documents (23 versus 26). 'agricultural-terraces' is my reading of two observers' map labels naming the storehouses (qolqas), which I take to stand beside the terraces, and one naming a visitor circuit; no source states the sector outright. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  },
+  {
+    "slug": "inca-toad",
+    "common_name": "Inca Toad",
+    "scientific_name": "Rhinella inca",
+    "inat_taxon_id": 67118,
+    "group": "amphibian",
+    "local_names": [
+      {
+        "name": "sapo inca",
+        "language": "Spanish",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "The sanctuary's biodiversity chapter calls it endemic and abundant, but only two research-grade iNaturalist records exist within 8 km, both at Mandor on the valley floor (October and November 2021, one at 19:56). Its published elevation range tops out below the citadel, so it belongs to the river-level forest, not the ruins. A daytime visitor to the citadel would not see one.",
+    "where_seen": [
+      "mandor-gardens"
+    ],
+    "habitat": "Moist montane forest, rivers, and canals and ditches.",
+    "elevation_range_m": "900-1900",
+    "size": {
+      "length_cm": "3.9 snout-vent (type specimen)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Only one measured specimen was found (the 1913 type, sex not stated); adults may be larger."
+    },
+    "appearance": "Small toad whose upper surfaces, including the top of the head, are evenly covered with small spiny warts; underside densely covered with small raised tubercles. No colour description was found in the sources read.",
+    "behaviour": [
+      "No behaviour, call or breeding information was found in any fetched source.",
+      "One of the two local records was made at 19:56, after dark."
+    ],
+    "seasonality": "Both local records are from October-November.",
+    "conservation_status": "Least Concern (IUCN, 2018 assessment); endemic to Peru.",
+    "animation_notes": "INTERPRETATION: Night or wet-dusk scenes at Mandor or along the riverside path only. One small toad sitting still on damp leaf litter, a wet stone or a ditch edge, moving in a few short hops or a slow walk rather than long leaps. About 4 cm long, so it needs a close-up to be visible. Colour should come from the photo references.",
+    "facts": [
+      {
+        "text": "Two research-grade iNaturalist records within 8 km of the citadel, both at Mandor.",
+        "source": "https://www.inaturalist.org/taxa/67118"
+      },
+      {
+        "text": "Described as Bufo inca by Stejneger in 1913 from one specimen 39 mm snout to vent, collected at Huadquiña at about 5,000 ft in August 1911, with small spiny warts over the upper surfaces.",
+        "source": "https://dn790001.ca.archive.org/0/items/biostor-14738/biostor-14738.pdf"
+      },
+      {
+        "text": "Occurs at 900-1,900 m in the departments of Ayacucho and Cusco; long confused with R. veraguensis and restored as a species in 1992.",
+        "source": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Rhinella/Rhinella-inca"
+      },
+      {
+        "text": "Listed for the sanctuary as 'sapo inca', endemic and abundant.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "Habitats are moist montane forest, rivers, and canals and ditches; Least Concern on the 2018 assessment.",
+        "source": "https://en.wikipedia.org/wiki/Rhinella_inca"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/67118",
+      "https://dn790001.ca.archive.org/0/items/biostor-14738/biostor-14738.pdf",
+      "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Rhinella/Rhinella-inca",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://en.wikipedia.org/wiki/Rhinella_inca"
+    ],
+    "confidence_notes": "Thinly documented: size is one specimen, and no colour, call, diet or breeding data were found (AmphibiaWeb blocked automated access). The 'abundant' statement in the sanctuary chapter contrasts with just two local iNaturalist records. Other Rhinella toads occur in the region and have been confused with it. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+  }
+]

@@ -1,0 +1,202 @@
+{
+ "slug": "lycaste-macrophylla",
+ "common_name": "Lycaste macrophylla",
+ "scientific_name": "Lycaste macrophylla",
+ "inat_taxon_id": 292149,
+ "inat_url": "https://www.inaturalist.org/taxa/292149",
+ "folder": "vegetation/orchids/lycaste-macrophylla",
+ "photos": [
+  "lycaste-macrophylla-1.jpg",
+  "lycaste-macrophylla-2.jpg",
+  "lycaste-macrophylla-3.jpg",
+  "lycaste-macrophylla-4.jpg",
+  "lycaste-macrophylla-5.jpg",
+  "lycaste-macrophylla-6.jpg",
+  "lycaste-macrophylla-7.jpg",
+  "lycaste-macrophylla-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 6,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/328057075",
+   "observed_on": "2023-11-30",
+   "place": "Urb. Las Orquideas, Aguas Calientes 08681, Perú",
+   "km_from_citadel": 2.6,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 594387575,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/594387575/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/414889180",
+   "observed_on": "2026-11-14",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 1.7,
+   "observer": "danielkennedy",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Kennedy, some rights reserved (CC BY)",
+   "photo_id": 763863009,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/763863009/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/414889180",
+   "observed_on": "2026-11-14",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 1.7,
+   "observer": "danielkennedy",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Kennedy, some rights reserved (CC BY)",
+   "photo_id": 763863097,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/763863097/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/198394616",
+   "observed_on": "2023-05-27",
+   "place": "Cocachimba, Amazonas",
+   "km_from_citadel": 976.2,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 349668987,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349668987/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/198394616",
+   "observed_on": "2023-05-27",
+   "place": "Cocachimba, Amazonas",
+   "km_from_citadel": 976.2,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 349668988,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349668988/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/263721053",
+   "observed_on": "2025-02-28",
+   "place": " Colapón, Colasay, Jaén, Peru",
+   "km_from_citadel": 1062.7,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 473817862,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/473817862/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/263721053",
+   "observed_on": "2025-02-28",
+   "place": " Colapón, Colasay, Jaén, Peru",
+   "km_from_citadel": 1062.7,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 473817888,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/473817888/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/263721053",
+   "observed_on": "2025-02-28",
+   "place": " Colapón, Colasay, Jaén, Peru",
+   "km_from_citadel": 1062.7,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 473817941,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/473817941/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/236956780",
+   "observed_on": "2024-08-20",
+   "place": "Sandia, Puno",
+   "km_from_citadel": 359.4,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 421637306,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/421637306/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/91054502",
+   "observed_on": "2020-12-18",
+   "place": "Pozuzo, Peru",
+   "km_from_citadel": 474.6,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 150554587,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/150554587/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "large-leaf-lycaste",
+  "common_name": "Large-leaf lycaste",
+  "scientific_name": "Lycaste macrophylla",
+  "inat_taxon_id": 292149,
+  "group": "orchid",
+  "local_names": [],
+  "status_at_machu_picchu": "17 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), mostly around Machu Picchu Pueblo and in the Mandor direction (three carry the observers' label 'Sector Mandor'). It is one of the 16 species in Inkaterra's field guide for its Machu Picchu Pueblo grounds and is described in Soto Vargas's article on orchids of the sanctuary.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens"
+  ],
+  "habitat": "Wet montane forest; terrestrial (species in general). At Machu Picchu described as terrestrial or lithophytic in cloud forest and premontane forest.",
+  "elevation_range_m": "400-2400",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Medium to large plant, highly variable in size. Flower up to about 11 cm (orchidspecies.com); 10 x 7 cm (Inkaterra guide). Flower stalk up to about 17 cm, so flowers sit below the leaves. Leaf and pseudobulb lengths not found."
+  },
+  "appearance": "Flattened, furrowed, egg-shaped pseudobulbs each with 2-3 large, pleated, elliptic leaves; waxy flowers on short upright stalks from the base, one flower per stalk, held below the foliage. Sepals range from green to purplish red; petals and lip are white streaked with purplish red.",
+  "behaviour": [
+   "Several flower stalks arise together from the base of a newly maturing pseudobulb, each with one flower, and flowers open in succession over several months (orchidspecies.com, Soto Vargas).",
+   "Flowers are fragrant, with a mild daytime scent (orchidspecies.com, Soto Vargas)."
+  ],
+  "seasonality": "Machu Picchu: September-December (Inkaterra guide); January-March and August-November (Soto Vargas). iNaturalist research-grade records within 8 km by month, Jan-Dec: 0, 0, 0, 0, 1, 0, 2, 1, 3, 3, 6, 1 (peak November). orchidspecies.com: summer, fall and winter.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "Interpretation: place on shaded, damp earth banks and boulders in the riverside and Mandor forest. The big pleated leaves (the dominant visual) wave slowly; the 10 cm green-and-white flowers sit low, half hidden under the leaves, a few per plant from about August to December.",
+  "facts": [
+   {
+    "text": "Medium to large terrestrial orchid of wet montane forest at 400-2400 m from Costa Rica to Bolivia; waxy fragrant flowers up to about 11 cm, held below the leaves on basal stalks to about 17 cm; highly variable in flower colour and plant size.",
+    "source": "https://orchidspecies.com/lycmacrophylla.htm"
+   },
+   {
+    "text": "At Machu Picchu Pueblo: medium to large terrestrial / lithophytic plant with pseudobulb and basal inflorescence; flower 10 x 7 cm; blooms September-December.",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "text": "One flower per inflorescence; sepals green to purplish red, petals and lip white with purplish-red streaks; mild daytime fragrance; flowers January-March and August-November in the sanctuary.",
+    "source": "https://www.inkaterra.com/newsletters/2021/enero/publicacion_orquidea.pdf"
+   },
+   {
+    "text": "Type species of the genus Lycaste.",
+    "source": "https://en.wikipedia.org/wiki/Lycaste_macrophylla"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/292149",
+   "https://orchidspecies.com/lycmacrophylla.htm",
+   "https://en.wikipedia.org/wiki/Lycaste_macrophylla",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://www.inkaterra.com/newsletters/2021/enero/publicacion_orquidea.pdf",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=292149&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=292149&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "The 2024 route survey lists Lycaste fimbriata (38 plants, mostly Intipunku) and iNaturalist records several Ida (Sudamerlycaste) species nearby; some L. macrophylla identifications may belong to that group, or vice versa. Flowering months differ between the two Inkaterra-linked sources. No leaf or pseudobulb measurements and no pollinator found. orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}

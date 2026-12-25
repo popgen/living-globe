@@ -1,0 +1,102 @@
+{
+ "slug": "tree-ferns-cyathea",
+ "common_name": "Tree ferns",
+ "scientific_name": "Cyathea",
+ "inat_taxon_id": 132631,
+ "inat_url": "https://www.inaturalist.org/taxa/132631",
+ "folder": "vegetation/plants/tree-ferns-cyathea",
+ "photos": [
+  "tree-ferns-cyathea-1.jpg",
+  "tree-ferns-cyathea-2.jpg",
+  "tree-ferns-cyathea-3.jpg",
+  "tree-ferns-cyathea-4.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "tree-ferns",
+  "common_name": "Tree ferns of Machu Picchu",
+  "scientific_name": "Dicksonia sellowiana, Lophosoria quadripinnata, Cyathea spp. and Alsophila erinacea (order Cyatheales)",
+  "inat_taxon_id": 332906,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "CONFIRMED in the sanctuary by a dedicated study. A 500 x 5 m transect at Wiñaywayna-Intipunku (2,653 m) found 65 tree ferns of 11-12 species in Cyathea, Dicksonia and Lophosoria, dominated by Dicksonia sellowiana (33 plants) and Lophosoria quadripinnata (15). The 2021 tree catalogue lists six Cyathea species, Alsophila erinacea and Dicksonia sellowiana at 2,581-3,500 m. iNaturalist has 93 tree-fern observations (order Cyatheales) within 8 km but only 2 are research grade (Cyathea conjugata), because tree ferns are rarely identified to species from photographs; by my approximate geofencing 22 are around Machu Picchu Pueblo, 10 on Huayna Picchu, 9 on the Machu Picchu Mountain side, 9 along the railway downstream, 8 around the Sun Gate trail, 6 on the Hiram Bingham slope and only 2 near the citadel centre.",
+  "where_seen": [
+   "winay-wayna",
+   "inti-punku-sun-gate",
+   "aguas-calientes-urubamba-river",
+   "huayna-picchu",
+   "machu-picchu-mountain",
+   "mandor-gardens",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Cloud forest on steep slopes, in ravines and along the Inca Trail; a 2009-2010 study describes tree ferns, mosses and orchids as the dense natural cover at Kantupata (3,380-3,478 m) before the ruin was cleared.",
+  "elevation_range_m": "2581-3500 for catalogued sanctuary vouchers; Dicksonia sellowiana 1700-3200 and Lophosoria quadripinnata 400-3600 in general",
+  "size": {
+   "length_cm": 200,
+   "height_cm": 900,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Dicksonia sellowiana at Wiñaywayna-Intipunku reached 9 m tall (the study also reports '120 cm DAP', which probably includes the root mantle); its fronds are about 2 m long. Lophosoria quadripinnata has no trunk and stands about 1.2-1.5 m tall with large, 2-3 times divided fronds."
+  },
+  "appearance": "Two shapes matter. Dicksonia and Cyathea are true tree ferns: a single upright fibrous trunk topped by a crown of large, finely divided fronds, often with a mass of roots thickening the base. Lophosoria is a trunkless giant fern: a shuttlecock of big, repeatedly divided fronds arising from a massive hairy rhizome at ground level.",
+  "behaviour": [
+   "Dicksonia sellowiana has an erect, cylindrical trunk that can exceed 10 m, crowned by bipinnate fronds about 2 m long.",
+   "Cyathea species usually have a single tall stem and many build a fibrous mass of roots around the trunk base.",
+   "Lophosoria quadripinnata does not form a trunk; its fronds rise directly from a massive rhizome clothed in hairs.",
+   "At Wiñaywayna-Intipunku tree ferns occurred at roughly 65 individuals in a 2,500 square metre strip, i.e. scattered through the forest rather than in pure stands."
+  ],
+  "seasonality": "Evergreen; no seasonal change sourced.",
+  "conservation_status": "Dicksonia sellowiana is described on Wikipedia as at risk of extinction from illegal extraction; no IUCN category was captured. Others not found.",
+  "animation_notes": "INTERPRETATION: tree ferns are what make the last stretch of the Inca Trail look like cloud forest. Around Wiñay Wayna and on the way to the Sun Gate, place a tree fern every 10-20 m among the trees: mostly 2-6 m trunks with a few up to 9 m, plus knee-to-chest-high trunkless Lophosoria clumps on banks. Fronds move as big slow fans, the whole crown rocking in gusts with the tips trailing; in still mist they hang motionless and drip continuously from the pinna tips. New fronds unroll as upright fiddleheads in the crown centre. They also belong in the river forest at Machu Picchu Pueblo and on Huayna Picchu, where unverified iNaturalist observations cluster. Keep them off the open citadel terraces.",
+  "facts": [
+   {
+    "text": "Holgado-Rojas et al. (2019) recorded 65 tree ferns of 12 species (11 in their conclusions) in a 500 x 5 m transect at Wiñaywayna-Intipunku, 2,653 m.",
+    "source": "https://core.ac.uk/download/490633731.pdf"
+   },
+   {
+    "text": "Dicksonia sellowiana made up 33 individuals (about 51%) and Lophosoria quadripinnata 15 (about 23%); D. sellowiana reached 9 m in height.",
+    "source": "https://core.ac.uk/download/490633731.pdf"
+   },
+   {
+    "text": "The same paper cites 15 tree-fern species for the sanctuary (Galiano & Núñez 2011).",
+    "source": "https://core.ac.uk/download/490633731.pdf"
+   },
+   {
+    "text": "Monteagudo et al. (2021) catalogue Alsophila erinacea (2,800-2,900 m), Cyathea carolihenrici, C. catacampta, C. ruiziana (2,700 m), C. delgadoi (2,800 m), C. squamipes (2,581-2,800 m), C. conjugata (3,000-3,500 m) and Dicksonia sellowiana (2,700 m).",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "Dicksonia sellowiana has a trunk that sometimes exceeds 10 m and bipinnate fronds about 2 m long.",
+    "source": "https://en.wikipedia.org/wiki/Dicksonia_sellowiana"
+   },
+   {
+    "text": "Lophosoria quadripinnata grows about 1.2-1.5 m tall without a trunk, at 1,000-3,000 m, from Mexico and Cuba to Chile.",
+    "source": "https://en.wikipedia.org/wiki/Lophosoria_quadripinnata"
+   },
+   {
+    "text": "Before the Kantupata ruin (3,380-3,478 m) was cleared it was covered by dense vegetation of tree ferns, mosses and orchids; Cyathea sp. is in the study's species tables.",
+    "source": "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+   },
+   {
+    "text": "The site museum's botanical garden names tree ferns and palms as its most striking forest plants.",
+    "source": "https://www.culturacusco.gob.pe/dmdocuments/publicaciones/museo_sitio_mapi/jardin-botanico.pdf"
+   }
+  ],
+  "sources": [
+   "https://core.ac.uk/download/490633731.pdf",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://en.wikipedia.org/wiki/Dicksonia_sellowiana",
+   "https://en.wikipedia.org/wiki/Lophosoria_quadripinnata",
+   "https://en.wikipedia.org/wiki/Cyathea",
+   "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+   "https://www.culturacusco.gob.pe/dmdocuments/publicaciones/museo_sitio_mapi/jardin-botanico.pdf",
+   "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+   "https://www.inaturalist.org/taxa/332906",
+   "https://api.inaturalist.org/v1/observations?taxon_id=332906&lat=-13.1631&lng=-72.5450&radius=8"
+  ],
+  "confidence_notes": "The transect paper is internally inconsistent on species number (12 in the abstract, 11 in the conclusions) and its '120 cm DAP' for a tree fern is implausible as a stem diameter. Frond lengths for the Cyathea species were not found. Published stands are at about 2,580 m and above; the lower-elevation placements (Machu Picchu Pueblo, Huayna Picchu, railway) rest only on unverified iNaturalist observations of the order, and almost none are recorded beside the citadel itself. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

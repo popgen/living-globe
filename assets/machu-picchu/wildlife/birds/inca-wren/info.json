@@ -1,0 +1,129 @@
+{
+ "slug": "inca-wren",
+ "common_name": "Inca Wren",
+ "scientific_name": "Pheugopedius eisenmanni",
+ "inat_taxon_id": 144859,
+ "inat_url": "https://www.inaturalist.org/taxa/144859",
+ "folder": "wildlife/birds/inca-wren",
+ "photos": [
+  "inca-wren-1.jpg",
+  "inca-wren-2.jpg",
+  "inca-wren-3.jpg",
+  "inca-wren-4.jpg",
+  "inca-wren-5.jpg",
+  "inca-wren-6.jpg",
+  "inca-wren-7.jpg",
+  "inca-wren-8.jpg"
+ ],
+ "cutout": "inca-wren-cutout.webp",
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/193318565",
+   "observed_on": "2023-09-19",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.2,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 339581141,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339581141/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/193318565",
+   "observed_on": "2023-09-19",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.2,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 339581162,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339581162/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/306172931",
+   "observed_on": "2025-07-18",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 19.8,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 552116473,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/552116473/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "inca-wren",
+  "common_name": "Inca Wren",
+  "scientific_name": "Pheugopedius eisenmanni",
+  "inat_taxon_id": 144859,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Cucarachero Inca",
+    "language": "Spanish",
+    "source": "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "The signature bird of the ruins themselves. Wikipedia says it is regularly encountered at Machu Picchu; birding tours report it 'seen well at the Machu Picchu ruins' and photographed beside a path through the stonework, and one called it bird of the trip. A Cusco researcher classes it as quasi-endemic to the sanctuary and a specialist of Chusquea bamboo regrowth. More often heard than seen. 34 research-grade iNaturalist records within 8 km (count supplied with the task).",
+  "where_seen": [
+   "inti-punku-sun-gate",
+   "inca-bridge",
+   "machu-picchu-mountain",
+   "agricultural-terraces"
+  ],
+  "habitat": "Understory and mid-levels of humid montane forest and its edges, especially dense stands of Chusquea bamboo.",
+  "elevation_range_m": "1700-3350",
+  "size": {
+   "length_cm": "14.5-15.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "male 22-27 g, female 19-23 g",
+   "notes": ""
+  },
+  "appearance": "Male: dull black crown and nape, broad white eyebrow, black-and-white streaked face, bright russet back and rump, russet tail with dusky bars, white throat and white underparts boldly streaked black, yellowish-brown flanks. Female: charcoal-grey crown, streaking only on the breast, tail less barred.",
+  "behaviour": [
+   "Usually in pairs; groups of up to six have been seen.",
+   "Forages near the ground in bamboo and dense foliage for insects and seldom joins mixed-species flocks.",
+   "Male and female sing duets: a rich, varied, warbled series of whistled phrases.",
+   "A real skulker: a tour operator notes you are more likely to hear its song than see it.",
+   "Call is a rich 'tchp' or 'tchp-er', sometimes in a chattered series."
+  ],
+  "seasonality": "Breeding timing almost unknown; fledglings observed in May.",
+  "conservation_status": "Least Concern (IUCN, per Wikipedia); population believed to be increasing",
+  "animation_notes": "INTERPRETATION: Place a pair low (0-2 m) in bamboo and scrubby edges beside the trails that leave the citadel and along vegetated terrace walls, not out on open lawn. Movement: quick hops between stems, tail cocked, pausing to sing; mostly hidden with brief pop-outs onto a stone wall or bamboo stem. Sound matters more than visibility: a loud, rich two-bird duet coming from the bamboo before the birds show.",
+  "facts": [
+   {
+    "text": "Endemic to Peru, known only from a small part of the Cusco region on the east side of the Andes.",
+    "source": "https://en.wikipedia.org/wiki/Inca_wren"
+   },
+   {
+    "text": "It was formally described only in 1985 (Parker and O'Neill); ornithologists did not detect it until the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Inca_wren"
+   },
+   {
+    "text": "A sanctuary biodiversity review calls it quasi-endemic to the sanctuary and tied to secondary growth of kur-kur bamboo (Chusquea).",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Hist%C3%B3rico-de-Machupicchu-especies-end%C3%A9micas-y-amenazadas.pdf"
+   },
+   {
+    "text": "A 2021 birding tour saw it at the Machu Picchu ruins and voted it bird of the trip.",
+    "source": "https://fieldguides.com/triplists/abm21b.html"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Inca_wren",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Hist%C3%B3rico-de-Machupicchu-especies-end%C3%A9micas-y-amenazadas.pdf",
+   "https://fieldguides.com/triplists/abm22a.html",
+   "https://fieldguides.com/triplists/abm19b.html",
+   "https://fieldguides.com/triplists/abm21b.html",
+   "https://naturetrek.co.uk/destinations/south-america/peru/machu-picchu",
+   "https://www.inkaterra.com/wp-content/uploads/2017/08/CHECKLIST_MP.pdf",
+   "https://www.inaturalist.org/taxa/144859"
+  ],
+  "confidence_notes": "Sources say only 'at the ruins' or 'around the ruins in bamboo'; the four where_seen slugs are my inference of where bamboo and scrub edges meet the site, not sourced spot by spot. Naturetrek gives the bamboo elevation band as 1,830-3,350 m, slightly different from Wikipedia's 1,700-3,350 m. No wingspan found. iNaturalist taxon page not fetched."
+ },
+ "research_file": "references/research/birds.json"
+}

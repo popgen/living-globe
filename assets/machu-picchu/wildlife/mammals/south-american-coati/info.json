@@ -1,0 +1,151 @@
+{
+ "slug": "south-american-coati",
+ "common_name": "South American Coati",
+ "scientific_name": "Nasua nasua",
+ "inat_taxon_id": 41670,
+ "inat_url": "https://www.inaturalist.org/taxa/41670",
+ "folder": "wildlife/mammals/south-american-coati",
+ "photos": [
+  "south-american-coati-1.jpg",
+  "south-american-coati-2.jpg",
+  "south-american-coati-3.jpg",
+  "south-american-coati-4.jpg",
+  "south-american-coati-5.jpg",
+  "south-american-coati-6.jpg",
+  "south-american-coati-7.jpg",
+  "south-american-coati-8.jpg"
+ ],
+ "cutout": "south-american-coati-cutout.webp",
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/144934230",
+   "observed_on": "2022-11-26",
+   "place": "2QWC+8CC, Perené 12855, Peru",
+   "km_from_citadel": 379.9,
+   "observer": "monics",
+   "license": "cc-by",
+   "attribution": "(c) Monics Paredes, some rights reserved (CC BY)",
+   "photo_id": 248864255,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248864255/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/148412121",
+   "observed_on": "2023-02-02",
+   "place": "Cerros de Amotape, Tumbes, Peru",
+   "km_from_citadel": 1325.4,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 255570804,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255570804/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/139153790",
+   "observed_on": "2022-09-24",
+   "place": "Puerto Inca Province, Peru",
+   "km_from_citadel": 468.9,
+   "observer": "dieterschulten",
+   "license": "cc-by",
+   "attribution": "(c) Dieter Schulten, some rights reserved (CC BY)",
+   "photo_id": 237953011,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/237953011/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/134517709",
+   "observed_on": "2022-09-03",
+   "place": "BPSMSC, Pasco",
+   "km_from_citadel": 402.0,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 229284573,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229284573/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "south-american-coati",
+  "common_name": "South American Coati",
+  "scientific_name": "Nasua nasua",
+  "inat_taxon_id": 41670,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "coatí de cola anillada",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "achuni",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "capiso",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Named by Sernanp among the sanctuary's representative fauna and included in the Ministry of Culture's mammal list, but lightly documented: three research-grade iNaturalist records within 8 km (one plotted at the citadel at 06:40, one near the zigzag road, one near Mandor at 16:09). Not an animal a visitor should count on seeing.",
+  "where_seen": [
+   "mandor-gardens",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Forest of many kinds including cloud forest; prefers secondary forest and edges.",
+  "elevation_range_m": "up to about 2500",
+  "size": {
+   "length_cm": "head-body 41-67; tail 32-69",
+   "height_cm": "about 30 at the shoulder",
+   "wingspan_cm": null,
+   "weight": "3-6 kg (ADW); 2-7.2 kg (Wikipedia)",
+   "notes": "Tail roughly as long as the body."
+  },
+  "appearance": "Dark brown, grey or rusty coat with paler underparts; narrow head with a long, flexible, slightly upturned snout; small white-rimmed ears; pale spots around the eye on a brown muzzle; long tail ringed dark and yellowish, the rings sometimes faint.",
+  "behaviour": [
+   "Diurnal; spends most of the day foraging on the ground and in trees.",
+   "Females and young travel in bands (up to about 30); adult males are mostly solitary.",
+   "Pokes its snout under leaf litter and into crevices, turns stones and rips open rotten logs with its claws.",
+   "Sleeps in trees, climbs well, and can come down trunks head first; when alarmed in a tree it drops to the ground and scatters.",
+   "Eats fruit and invertebrates above all, plus small animals and eggs."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, 2016 assessment).",
+  "animation_notes": "INTERPRETATION: Use in lower forest scenes (Mandor, river, lower zigzag road), early morning or late afternoon. Either a lone male or a band of 5-10 females and young (far smaller than the 15-30 quoted for lowland bands is my assumption for steep montane forest) working across the forest floor in a loose front, tails held up, snouts rooting in litter, with one or two climbing a trunk. Constant busy movement with short pauses to dig. Scale: about 30 cm at the shoulder, cat-sized but longer.",
+  "facts": [
+   {
+    "text": "Three research-grade iNaturalist records within 8 km of the citadel.",
+    "source": "https://www.inaturalist.org/taxa/41670"
+   },
+   {
+    "text": "Listed for the sanctuary as coatí de cola anillada, achuni or capiso, from a 2003 record.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "Sernanp names the coati (Nasua nasua) among the sanctuary's representative fauna.",
+    "source": "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+   },
+   {
+    "text": "Head-body 41-67 cm, tail 32-69 cm, shoulder height about 30 cm, mass 3-6 kg; found up to 2,500 m.",
+    "source": "https://animaldiversity.org/accounts/Nasua_nasua/"
+   },
+   {
+    "text": "Occupancy falls with elevation and rises with forest cover; bands of 15-30 females, males usually solitary.",
+    "source": "https://en.wikipedia.org/wiki/South_American_coati"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/41670",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/",
+   "https://andina.pe/agencia/noticia-machu-picchu-un-pequeno-animal-peludo-se-asoma-entre-muros-incas-y-cautiva-a-turistas-939364.aspx",
+   "https://animaldiversity.org/accounts/Nasua_nasua/",
+   "https://en.wikipedia.org/wiki/South_American_coati"
+  ],
+  "confidence_notes": "See the mountain coati entry for which coati is more plausible where: this species is recorded only up to about 2,500 m, so river level, Mandor and the lower road forest fit better than forest above the citadel. The single record plotted at the citadel centre sits on a generic map point and may not be precisely placed. Band size at this elevation is not documented. The source gives 'achuni' and 'capiso' as local names without labelling their language (entered as Spanish). Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

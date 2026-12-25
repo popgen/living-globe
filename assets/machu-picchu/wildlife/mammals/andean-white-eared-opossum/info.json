@@ -1,0 +1,128 @@
+{
+ "slug": "andean-white-eared-opossum",
+ "common_name": "Andean White-eared Opossum",
+ "scientific_name": "Didelphis pernigra",
+ "inat_taxon_id": 42648,
+ "inat_url": "https://www.inaturalist.org/taxa/42648",
+ "folder": "wildlife/mammals/andean-white-eared-opossum",
+ "photos": [
+  "andean-white-eared-opossum-1.jpg",
+  "andean-white-eared-opossum-2.jpg",
+  "andean-white-eared-opossum-3.jpg",
+  "andean-white-eared-opossum-4.jpg",
+  "andean-white-eared-opossum-5.jpg",
+  "andean-white-eared-opossum-6.jpg",
+  "andean-white-eared-opossum-7.jpg",
+  "andean-white-eared-opossum-8.jpg"
+ ],
+ "cutout": "andean-white-eared-opossum-cutout.webp",
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/195901065",
+   "observed_on": "2023-11-23",
+   "place": "06200, Perú",
+   "km_from_citadel": 921.6,
+   "observer": "manuelroncal",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 344763454,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344763454/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/158979335",
+   "observed_on": "2023-05-01",
+   "place": "Celendín, Perú",
+   "km_from_citadel": 935.2,
+   "observer": "manuelroncal",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 274676121,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/274676121/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/277386408",
+   "observed_on": "2025-04-26",
+   "place": "Q9HH+7CX, Churca 05271, Perú",
+   "km_from_citadel": 116.8,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 498074431,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/498074431/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "andean-white-eared-opossum",
+  "common_name": "Andean White-eared Opossum",
+  "scientific_name": "Didelphis pernigra",
+  "inat_taxon_id": 42648,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "zarigüeya andina de orejas blancas",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Recorded by Sernanp camera traps in the sanctuary's montane forest and by four research-grade iNaturalist records within 8 km (two on the Hiram Bingham road slope, one in Machu Picchu Pueblo, one to the north-west). Presumed nocturnal, so a daytime visitor would almost never see a live one.",
+  "where_seen": [
+   "hiram-bingham-road-forest",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Lower montane wet and dry forest; a generalist that also uses secondary forest, farmland, open ground and town edges.",
+  "elevation_range_m": "1500-3700",
+  "size": {
+   "length_cm": "head-body 34-44; tail 32-41.2",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Cat-sized. The weight printed in the HMW copy fetched was garbled, so it is left null."
+  },
+  "appearance": "Robust opossum with shiny black body fur over woolly underfur, a white face crossed by a black eye mask and a black line down the forehead, large naked pinkish-white ears, pointed muzzle, black feet, and a scaly prehensile tail that is black on the basal half and white beyond.",
+  "behaviour": [
+   "No activity or diet data have been published for this species itself.",
+   "Animal Diversity Web infers from close relatives that it is nocturnal, solitary, mainly ground-living but a capable climber, and omnivorous.",
+   "In western Venezuela 86% of captures were on the ground and 14% in trees.",
+   "Local records are timed at 23:48 and 06:40, plus two in the afternoon."
+  ],
+  "seasonality": "Breeding females recorded February-March and June-July in Venezuela; litters of about four to five.",
+  "conservation_status": "Least Concern (IUCN, 2016 assessment).",
+  "animation_notes": "INTERPRETATION: Night or deep-dusk scenes only, along the road-side forest or at the edge of town. A single animal ambling along the ground or a low wall with a slow, flat-footed, slightly waddling walk, nose down, tail trailing; pauses, sniffs, and may climb a low branch gripping with the tail. Eyes shine in torchlight. Not for daytime citadel scenes.",
+  "facts": [
+   {
+    "text": "Four research-grade iNaturalist records within 8 km of the citadel, two labelled Carretera Hiram Bingham.",
+    "source": "https://www.inaturalist.org/taxa/42648"
+   },
+   {
+    "text": "Sernanp's camera-trap study in the sanctuary recorded Didelphis pernigra.",
+    "source": "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx"
+   },
+   {
+    "text": "Head-body 34-44 cm, tail 32-41.2 cm; shiny black fur, white head with black eye mask, tail black at the base and white beyond; 86% of Venezuelan captures on the ground.",
+    "source": "https://tb.plazi.org/GgServer/xml/F723B76CFFDAFFF1FF1B170AFB1C84AE"
+   },
+   {
+    "text": "Occurs from 1,500 to 3,700 m; nocturnal, solitary and climbing habits are inferred from related opossums.",
+    "source": "https://animaldiversity.org/accounts/Didelphis_pernigra"
+   },
+   {
+    "text": "Split from the white-eared opossum D. albiventris in 2002.",
+    "source": "https://en.wikipedia.org/wiki/Andean_white-eared_opossum"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/42648",
+   "https://andina.pe/ingles/noticia-machu-picchu-avistan-oso-andino-puma-tigrillo-y-otras-especies-santuario-historico-899028.aspx",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://tb.plazi.org/GgServer/xml/F723B76CFFDAFFF1FF1B170AFB1C84AE",
+   "https://animaldiversity.org/accounts/Didelphis_pernigra",
+   "https://en.wikipedia.org/wiki/Andean_white-eared_opossum"
+  ],
+  "confidence_notes": "Nocturnal habit is inferred from relatives, not measured for this species. Weight not obtained. No Quechua name found in a fetched source. Two of the four local records are daytime, which may be dead or disturbed animals; I did not view the photos. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}
