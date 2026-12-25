@@ -43,8 +43,10 @@ function createGroundMove(opts) {
 
   function support(x, z) {
     let y = hAt(x, z), block = null;
-    for (const o of obstacles) {
-      if (Math.hypot(x - o.x, z - o.z) > o.r) continue;
+    const extra = typeof opts.extraObstacles === 'function' ? opts.extraObstacles() : [];
+    for (const o of obstacles.concat(extra || [])) {
+      if (o.half) { if (Math.abs(x - o.x) > o.half || Math.abs(z - o.z) > o.half) continue; }
+      else if (Math.hypot(x - o.x, z - o.z) > o.r) continue;
       if (o.top > y) y = o.top;
       if (o.top - hAt(x, z) > 0.55) block = o;
     }
@@ -59,13 +61,14 @@ function createGroundMove(opts) {
     const feet = support(opts.P.x, opts.P.z).y + body.hop;
     const next = support(nx, nz);
     if (next.block && feet < next.block.top - 0.08) return false;
-    if (Math.abs(nx) >= lim || Math.abs(nz) >= lim || wet(nx, nz)) return false;
+    if (Math.abs(nx) >= lim || Math.abs(nz) >= lim) return false;
+    if (wet(nx, nz) && support(nx, nz).y <= hAt(nx, nz) + 0.05) return false;
     opts.P.x = nx; opts.P.z = nz;
     return true;
   }
 
   function update(dt) {
-    if (body.wantJump && body.grounded) { body.vy = 4.6; body.grounded = false; }
+    if (body.wantJump && body.grounded) { body.vy = 5.8; body.grounded = false; }
     body.wantJump = false;
     body.vy -= 14 * dt;
     body.hop += body.vy * dt;
