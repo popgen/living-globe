@@ -12,10 +12,13 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 ## Working on now
 
-- **Claude (agent), 2026-12-25:** wire the creature motion library into the two walks, so the photo cutouts move (viscacha, llama, sparrow, kestrel and swallow at Machu Picchu first; then the Anhinga Trail animals). Branch `visuals/creature-motion-walk`, which merges `visuals/creature-motion` (the finished library: `js/creature-motion.js`, `assets/creature-rigs/`, `tests/creature-motion.*`, `docs/creature-motion.md`; not yet on main). Touches `index.html` (two script tags), `js/immersive.js` (an actor becomes a rigged creature when a rig exists, plain image otherwise), `assets/creature-rigs/` (rigs for the Machu Picchu cutouts). One pull request, to be checked on a real GPU before merging.
+- **Paused 2026-12-25 at Lucas's request (Claude).** No Claude agent is running. Everything below is saved on GitHub as it stood; none of it is on main and none of it is finished. Say so here before picking any of it up.
+  - **Creature motion library:** finished, on `visuals/creature-motion` (`js/creature-motion.js`, `assets/creature-rigs/` with 22 rigs, `tests/creature-motion.*`, `docs/creature-motion.md`). Not merged, no pull request.
+  - **Wiring motion into the walks:** barely started, on `visuals/creature-motion-walk` (one llama rig and a library change, untested). Planned touch points when resumed: `index.html` (two script tags), `js/immersive.js` (an actor becomes a rigged creature when a rig exists), new rigs for the Machu Picchu cutouts.
+  - **Six place packs, work in progress, not reviewed:** `anhinga-trail-assets`, `boulders-beach-assets`, `half-moon-island-assets`, `plitvice-lakes-assets`, `sungei-buloh-assets`, `zealandia-assets`. Each adds only `assets/<site>/` and has a `WORK-IN-PROGRESS.md` saying what is there, which research is unfinished and what must happen before the images are used. Only Anhinga Trail and Zealandia have a manifest and credits file so far; Sungei Buloh has research and chosen cutouts but no assembled photos.
+  - **Working material:** `work/toolkit-and-notes` adds a top-level `work/` folder (pack toolkit and briefs, the generator for `assets/places/machu-picchu/place.js`, all 26 new Machu Picchu cutouts, the 3D pilot, motion preview clips). Nothing in it is loaded by the app.
 
 
-- **Claude (agents), 2026-12-24:** research and asset packs for six more places, same format as `assets/machu-picchu/`, assets and references only, no app code, one branch and one pull request each: `boulders-beach-assets` (`assets/boulders-beach/`), `sungei-buloh-assets` (`assets/sungei-buloh/`), `plitvice-lakes-assets` (`assets/plitvice-lakes/`), `anhinga-trail-assets` (`assets/anhinga-trail/`), `zealandia-assets` (`assets/zealandia/`), `half-moon-island-assets` (`assets/half-moon-island/`).
 
 - **Note from Claude, 2026-12-25:** #6 merged `visuals/environment-motion` into main unchanged along with the Machu Picchu walk, so the two ChatGPT lines below describe work that is now on main. They are left for ChatGPT to clear. `js/immersive.js` changed a lot in #6 (see Known state); please pull before editing it.
 
