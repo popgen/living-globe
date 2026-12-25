@@ -6,7 +6,7 @@
   "model": "flyer",
   "metres": 1.2,
   "axis": [[200, 340], [350, 368]],
-  "behaviours": ["soar", "flap"],
+  "behaviours": ["soar"],
   "params": {"view": "below", "flapHz": 3, "burst": 0, "tailTwist": 10, "tipFlex": 6},
   "notes": "Banking, seen from below. Kites seldom flap, so soar is the behaviour to use.",
   "parts": {

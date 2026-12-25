@@ -24,8 +24,8 @@ The check fails if `rigs.js` does not match the JSON files.
 | `white-peacock-2` (side view) | butterfly | rest, flutter, glide |
 | `eastern-pondhawk` | dragonfly | perch, hover, dart |
 | `black-vulture` | flyer, seen from below | soar, flap |
-| `swallow-tailed-kite` | flyer, seen from below | soar, flap |
-| `white-ibis-2` | flyer, side view | flap, soar |
+| `swallow-tailed-kite` | flyer, seen from below | soar |
+| `white-ibis-2` | flyer, side view | flap |
 | `great-blue-heron` | wader | stand, walk |
 | `great-egret` | wader | stand, walk (a wade: the photo has no feet) |
 | `white-ibis` | wader | forage, walk, stand |
@@ -38,7 +38,11 @@ The check fails if `rigs.js` does not match the JSON files.
 | `white-tailed-deer` | quadruped | stand, walk |
 | `bolivian-squirrel` | quadruped | stand, bound |
 | `oxyrhopus-erdisii` | snake | rest, slither |
+| `mountain-viscacha` | quadruped | sit, hop |
+| `llama` | quadruped | graze, walk, stand |
+| `rufous-collared-sparrow` | percher | perch, hop, peck |
+| `american-kestrel` | flyer, seen from below | hover, glide |
 
-The last three use cutouts from the Machu Picchu pack (`assets/machu-picchu/...`, branch `machu-picchu-assets`). Those pictures are not on this branch, so the demo shows an empty card for them until that branch lands.
+The last seven use cutouts from the Machu Picchu pack (`assets/machu-picchu/...`, branch `machu-picchu-assets`). Those pictures are not on this branch, so the demo shows an empty card for them until that branch lands.
 
 Each rig has a `notes` line saying what its photo can and cannot support.

@@ -6,7 +6,7 @@
   "model": "flyer",
   "metres": 0.55,
   "axis": [[370, 160], [215, 212]],
-  "behaviours": ["hover", "glide", "soar", "flap"],
+  "behaviours": ["hover", "glide"],
   "default": "hover",
   "params": {"view": "below", "flapHz": 5.7, "burst": 0, "tailTwist": 9, "tipFlex": 5},
   "notes": "Machu Picchu pack cutout (not on this branch). Seen from below with wings and tail spread: suits hovering and gliding.",

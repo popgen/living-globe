@@ -6,10 +6,10 @@
   "model": "flyer",
   "metres": 0.65,
   "axis": [[400, 160], [150, 150]],
-  "behaviours": ["flap", "soar"],
+  "behaviours": ["flap"],
   "default": "flap",
   "params": {"view": "side", "flapHz": 4.65, "amp": 42, "mid": 8, "wingAngle": 62, "burst": 0, "fold": 28, "spread": 30},
-  "notes": "Juvenile white ibis in level flight, wings caught high in the upstroke.",
+  "notes": "Juvenile white ibis in level flight, wings caught high in the upstroke. Flapping only: with the wings set for a glide this side view shows them edge-on. The bird's back, hidden by the wing in the photo, is a patch of cloned feathers.",
   "parts": {
     "body": {"pivot": [220, 150]},
     "back": {"clone": [0, 36],
