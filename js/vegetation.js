@@ -68,9 +68,9 @@ async function floraFor(lat, lng) {
     const id = s.it.taxon.id, candidates = [];
     for (const u of (local[id] || []).concat(urls[id] || [])) if (u && !candidates.includes(u)) candidates.push(u);
     let best = null, bestScore = -1;
-    for (const u of candidates.slice(0, 3)) {
+    for (const u of candidates.slice(0, 5)) {
       try {
-        const im = await gimg(u), score = foliageScore(im);
+        const im = await gimg(u), score = foliageScore(im, s.form);
         if (score > bestScore) { best = im; bestScore = score; }
       } catch (e) {}
     }
@@ -101,13 +101,13 @@ function treeForms() {
     g.rotateX(tilt); g.rotateY(ang); g.translate(0, .88, 0); g.computeVertexNormals(); return g;
   };
   const fr = [];
-  for (let i = 0; i < 10; i++) fr.push(frond(i * 0.628, .62 + (i % 3) * .1, .48));
-  for (let i = 0; i < 7; i++) fr.push(frond(i * 0.897 + .3, .22, .36));
+  for (let i = 0; i < 11; i++) fr.push(frond(i * 0.571, .58 + (i % 3) * .12, .62));
+  for (let i = 0; i < 8; i++) fr.push(frond(i * 0.785 + .28, .18, .46));
   return {
     tropical:{trunk:cyl(.014,.028,.68), crown:gmerge([blob(0,.8,0,.24,.11,.24,1), blob(.14,.74,.03,.13,.08,.13,2), blob(-.13,.75,.08,.13,.08,.13,3), blob(.02,.73,-.14,.13,.07,.13,4)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.42,.30,.42,110,.16,7), photoCards:leafCards(0,.78,0,.44,.30,.44,42,.22,7)},
     round:{trunk:cyl(.024,.042,.48), crown:gmerge([blob(0,.7,0,.20,.20,.20,1), blob(.12,.60,.02,.12,.12,.12,2), blob(-.11,.61,.07,.12,.12,.12,3)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.36,.36,.36,110,.16,11), photoCards:leafCards(0,.66,0,.38,.36,.38,40,.20,11)},
     conifer:{trunk:cyl(.018,.032,.32), crown:gmerge([cone(.22,.40,.40), cone(.17,.34,.62), cone(.11,.28,.82)]), h:[12,30], bark:0x4d3b2e, needles:true, photoCards:leafCards(0,.62,0,.26,.34,.26,28,.18,3)},
-    palm:{trunk:cyl(.012,.022,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true, photoCards:leafCards(0,.94,0,.40,.16,.40,16,.26,5)},
+    palm:{trunk:cyl(.012,.022,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true},
     shrub:{trunk:cyl(.018,.028,.28), crown:gmerge([blob(0,.52,0,.34,.28,.34,1), blob(.2,.4,.06,.22,.18,.22,2), blob(-.18,.42,-.06,.22,.18,.22,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.48,0,.5,.4,.5,36,.2,13), photoCards:leafCards(0,.48,0,.50,.40,.50,18,.20,13)}
   };
 }
@@ -202,11 +202,17 @@ function plantCutout(im) {
   }
   return {canvas: c, ratio, cover, patches, box: [minX, minY, Math.max(1, maxX - minX + 1), Math.max(1, maxY - minY + 1)]};
 }
-function foliageScore(im) {
+function wholePlant(cut) {
+  const fill = cut.ratio / Math.max(0.01, cut.cover);
+  return cut.cover > 0.2 && cut.ratio > 0.1 && fill < 0.78 && cut.box[3] > cut.canvas.height * 0.35;
+}
+function foliageScore(im, form) {
   try {
     const cut = plantCutout(im);
-    if (cut.ratio < 0.08 || cut.patches.length < 8) return cut.ratio * 0.2;
-    return Math.min(1, cut.patches.length / 180) * 0.7 + cut.ratio * 0.3;
+    if (cut.ratio < 0.08 || cut.patches.length < 6) return cut.ratio * 0.2;
+    let score = Math.min(1, cut.patches.length / 180) * 0.45 + cut.ratio * 0.25 + Math.min(1, cut.cover) * 0.15;
+    if (wholePlant(cut)) score += form === 'palm' ? 0.35 : 0.18;
+    return score;
   } catch (e) { return 0; }
 }
 function stampFoliage(x, cut, count, size) {
@@ -231,7 +237,7 @@ function photoCrownTexture(im, base, form) {
   if (cut.ratio < 0.08 || cut.patches.length < 8) return leafCluster(im, base);
   const S = 512, c = document.createElement('canvas'); c.width = c.height = S;
   const x = c.getContext('2d');
-  stampFoliage(x, cut, form === 'palm' ? 240 : 300, form === 'conifer' ? 28 : 34);
+  stampFoliage(x, cut, form === 'palm' ? 180 : 160, form === 'conifer' ? 36 : 72);
   x.globalCompositeOperation = 'source-atop';
   const lit = x.createLinearGradient(80, 30, 430, 490);
   lit.addColorStop(0, 'rgba(255,248,210,0.14)');
@@ -247,6 +253,28 @@ function photoCrownTexture(im, base, form) {
   x.globalCompositeOperation = 'source-over';
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
   t.userData = {real: true, photo: true, mode: 'stamp'};
+  return t;
+}
+function photoLeafCard(im) {
+  if (!im) return null;
+  let cut;
+  try { cut = plantCutout(im); } catch (e) { return null; }
+  if (cut.ratio < 0.06) return null;
+  const S = 512, c = document.createElement('canvas'); c.width = c.height = S;
+  const x = c.getContext('2d');
+  if (cut.patches.length >= 6) stampFoliage(x, cut, 22, 118);
+  else {
+    const [bx, by, bw, bh] = cut.box, scale = Math.min(460 / bw, 460 / bh);
+    x.drawImage(cut.canvas, bx, by, bw, bh, (S - bw * scale) / 2, (S - bh * scale) / 2, bw * scale, bh * scale);
+  }
+  x.globalCompositeOperation = 'destination-in';
+  const fade = x.createRadialGradient(256, 256, 150, 256, 256, 248);
+  fade.addColorStop(0, 'rgba(255,255,255,1)');
+  fade.addColorStop(0.78, 'rgba(255,255,255,0.9)');
+  fade.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = fade; x.fillRect(0, 0, S, S);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  t.userData = {real: true, photo: true, mode: 'leaf'};
   return t;
 }
 function palmFrondFromPhoto(im) {
