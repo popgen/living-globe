@@ -10,8 +10,15 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 | Ground view visuals, vegetation, wildlife, rendering | `js/ground.js`, `js/vegetation.js` | Claude |
 | Page shell and styles | `index.html`, `css/styles.css` | Shared: say so on the board before a large change |
 
+## Working on now
+
+Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
+
+- **Claude, started 2026-12-24:** "Immersive place" mode for one well-documented location, the Anhinga Trail in Everglades National Park (90+ linked Street View panoramas, about 32,000 wildlife photo records within 1 km). One continuous walkable area with animated wildlife cut out from real photos. Touches: `js/streetview.js` (rewrite), new `js/immersive.js`, new `assets/wildlife/`, and the Street View parts of `index.html` and `css/styles.css`. Please leave these alone until this line moves to Done.
+
 ## Rules
 
+- Claim your work under "Working on now" before you start, and clear the claim when it lands (Lucas's rule, 2026-12-24).
 - `main` stays working. Work on a branch (`data/...` or `visuals/...`) and merge by pull request.
 - Change the other owner's files only through a pull request they review.
 - The scripts are plain classic scripts that share globals (`$`, `map`, `G`, `gimg`), loaded in the order in `index.html`. Say so here before renaming or removing a shared global.
@@ -39,6 +46,8 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 - [ ] Sharper ground close up
 
 ## Done
+
+- Ground entry is photo-first: Street View panoramas with wildlife sightings pinned in, the drawn 3D scene only as a fallback. Committed straight to main by Claude at Lucas's request, in `js/streetview.js`, `js/ground.js`, `index.html`, `css/styles.css`.
 
 - Google Maps key now comes from the Netlify environment variable `GOOGLE_MAPS_KEY` through `/api/config` (`netlify/functions/config.mjs`, small change in `js/streetview.js`). Committed straight to main by Claude at Lucas's request; the paste box remains as the fallback when the page is opened from disk.
 
