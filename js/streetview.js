@@ -15,8 +15,8 @@ const svDist = m => m < 950 ? Math.round(m / 10) * 10 + ' m' : (m / 1000).toFixe
 
 // Opens the nearest real panorama. Resolves true if one was shown. maxMeters limits how far away it may be.
 async function realPhotos(lat, lng, maxMeters) {
-  const key = await mapsKey(), run = ++SV.run;
-  $('sv').hidden = false; $('svmsg').hidden = true; $('svkey').hidden = !!key; $('svbar').hidden = true; $('svalts').replaceChildren(); G.sv = [lat, lng];
+  svClose(); const key = await mapsKey(), run = SV.run;
+  $('sv').hidden = false; $('svmsg').hidden = true; $('svkey').hidden = !!key; $('svbar').hidden = true; G.sv = [lat, lng];
   if (!key) return false;
   $('svmsg').textContent = 'Looking for real 360° photos near this spot…'; $('svmsg').hidden = false;
   try { await loadGoogle(key);
@@ -25,7 +25,7 @@ async function realPhotos(lat, lng, maxMeters) {
     if (run !== SV.run) return false;
     SV.pano = new google.maps.StreetViewPanorama($('svpano'), {pano: data.location.pano, pov: {heading: 0, pitch: 0}, addressControl: false, fullscreenControl: false, motionTracking: false});
     SV.pano.addListener('pano_changed', () => { clearTimeout(SV.t); SV.t = setTimeout(svWildlife, 700); });
-    $('svmsg').hidden = true; svCaption(data); svAlternatives(svc, lat, lng, run); $('svcount').textContent = ''; SV.t = setTimeout(svWildlife, 1500);
+    $('svmsg').hidden = true; svCaption(data); $('svcount').textContent = ''; SV.t = setTimeout(svWildlife, 1500);
     return true;
   } catch (e) {
     if (run === SV.run) $('svmsg').textContent = 'No real 360° photos were found within ' + svDist(maxMeters || 5000) + ' of this spot.';
@@ -37,20 +37,9 @@ function svCaption(data) {
   $('svwhere').textContent = 'Real photo' + (data.imageDate ? ', taken ' + data.imageDate : '') + ' · ' + (d < 30 ? 'at the spot you chose' : svDist(d) + ' from the spot you chose') + (data.location.description ? ' · ' + data.location.description : '');
   $('svbar').hidden = false;
 }
-// Other real panoramas around the chosen spot, so you can hop between viewpoints
-async function svAlternatives(svc, lat, lng, run) {
-  const seen = new Map(), jobs = [];
-  for (const r of [700, 2200]) for (let k = 0; k < 8; k++) { const b = k * Math.PI / 4, loc = {lat: lat + r * Math.cos(b) / 110570, lng: lng + r * Math.sin(b) / (111320 * Math.cos(lat * Math.PI / 180))};
-    jobs.push(svc.getPanorama({location: loc, radius: 600, preference: 'nearest', sources: ['outdoor']}).then(({data}) => { if (!seen.has(data.location.pano)) seen.set(data.location.pano, data); }).catch(() => {})); }
-  await Promise.all(jobs); if (run !== SV.run || !SV.pano) return;
-  const cur = SV.pano.getPano(), list = [...seen.values()].filter(d => d.location.pano !== cur)
-    .map(d => ({d, m: svMeters([lat, lng], [d.location.latLng.lat(), d.location.latLng.lng()])[0]})).sort((a, b) => a.m - b.m).slice(0, 6);
-  for (const {d, m} of list) { const b = document.createElement('button'); b.className = 'pill'; b.textContent = svDist(m) + ' away' + (d.location.description ? ' · ' + String(d.location.description).slice(0, 28) : '');
-    b.onclick = () => { SV.pano.setPano(d.location.pano); svCaption(d); }; $('svalts').append(b); }
-}
 // Pin wildlife photographed around the panorama into the view, in the direction it was really seen
 async function svWildlife() {
-  if (!SV.pano || $('sv').hidden) return;
+  if (!SV.pano || $('sv').hidden || (window.IM && IM.on)) return;
   const pos = SV.pano.getPosition(); if (!pos) return;
   const here = [pos.lat(), pos.lng()], id = SV.pano.getPano(), wr = SV.wrun = (SV.wrun || 0) + 1;
   let res = [];
@@ -79,7 +68,7 @@ async function svWildlife() {
     SV.pins.push(mk); }
   $('svcount').textContent = n ? n + ' real wildlife sightings pinned around you. Tap one.' : 'No wildlife sightings recorded within 1.5 km of this viewpoint.';
 }
-function svClose() { SV.run++; for (const m of SV.pins) m.setMap(null); SV.pins = []; SV.pano = null; $('sv').hidden = true; $('svpano').replaceChildren(); }
+function svClose() { SV.run++; if (window.closePlace) closePlace(); for (const m of SV.pins) m.setMap(null); SV.pins = []; SV.pano = null; $('sv').hidden = true; $('svpano').replaceChildren(); }
 // Ground entry: real photos first, the drawn 3D model only where no real panorama is close by
 async function standAt(lat, lng) {
   if (await mapsKey()) { if (await realPhotos(lat, lng, 1500)) return; svClose(); }

@@ -22,7 +22,9 @@
     <button class="pill" id="b-stand">Stand here</button>
     <button class="pill" id="b-360">Real 360° photos</button>
   </div>
-  <div class="sub">Walk around on the ground</div>
+  <div class="sub">Step inside a real place</div>
+  <div class="row"><button class="pill feature" id="b-place">Walk the Anhinga Trail, Everglades</button></div>
+  <div class="sub">Other spots on the ground</div>
   <div class="row" id="gplaces"></div>
 </div>
 
@@ -53,12 +55,14 @@
 </div>
 <div id="sv" hidden>
   <div id="svpano"></div>
+  <div id="svfx"></div>
+  <div id="svmini" hidden></div>
+  <div id="svcard" hidden></div>
   <button class="pill" id="svexit">← Back</button>
   <div id="svbar" hidden>
     <div id="svwhere"></div>
     <div id="svcount"></div>
     <div class="row"><button class="pill" id="sv3d">Drawn 3D model of this spot</button></div>
-    <div class="row" id="svalts"></div>
   </div>
   <div id="svmsg" hidden></div>
   <form id="svkey" hidden>
@@ -72,5 +76,6 @@
 <script src="js/vegetation.js"></script>
 <script src="js/ground.js"></script>
 <script src="js/streetview.js"></script>
+<script src="js/immersive.js"></script>
 </body>
 </html>
