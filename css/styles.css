@@ -71,6 +71,9 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--leaf);outline-offse
 #svkey span{color:var(--muted);font-size:13px}
 #svkey input{width:100%;font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
 
+#svbar{position:absolute;left:12px;bottom:28px;z-index:2;max-width:min(560px,calc(100vw - 24px));background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;font-size:12.5px}
+#svcount{color:var(--muted)}
+
 #fatal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:50;background:#2a1512;border:1px solid #a4553f;color:#ffe9e2;border-radius:12px;padding:16px 18px;width:min(460px,calc(100vw - 32px));font-size:14px;line-height:1.5}
 
 @media (max-width:720px){

@@ -286,5 +286,5 @@ function exitGround() { if (G.stop) G.stop(); G.stop = null; G.run = false; G.to
 $('gexit').onclick = exitGround;
 $('b-stand').onclick = () => { if (map.getZoom() < 10) { $('where').textContent = 'Zoom in closer first, then press Stand here'; return; } const c = map.getCenter(); enterGround(c.lat, c.lng); };
 for (const [name, lat, lng] of [['Laguna Azul, Peru', -6.700, -76.222], ['Lake Naivasha, Kenya', -0.752, 36.418], ['Yellowstone Lake, USA', 44.537, -110.403]]) {
-  const b = document.createElement('button'); b.className = 'pill'; b.textContent = name; b.onclick = () => enterGround(lat, lng); $('gplaces').append(b);
+  const b = document.createElement('button'); b.className = 'pill'; b.textContent = name; b.onclick = () => (window.standAt || enterGround)(lat, lng); $('gplaces').append(b);
 }
