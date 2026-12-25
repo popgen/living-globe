@@ -1,0 +1,20 @@
+{
+  "id": "llama-1",
+  "image": "assets/places/machu-picchu/cutouts/llama-1.webp",
+  "size": [757, 534],
+  "faces": "right",
+  "model": "quadruped",
+  "metres": 1.9,
+  "ground": 530,
+  "pad": [0.1, 0.12, 0.04],
+  "behaviours": ["stand"],
+  "default": "stand",
+  "params": {"lookHz": 0.22, "headTurn": 6, "breathHz": 0.3, "breath": 0.008},
+  "notes": "Standing side-on. The legs stay with the body, so it does not walk: the neck sways, the head turns and it breathes. The ears are too small in this photo to cut out.",
+  "parts": {
+    "body": {"pivot": [300, 530]},
+    "neck": {"chain": [[585, 225], [618, 170], [648, 120], [672, 82]], "width": [60, 45, 34, 30], "segments": 8},
+    "head": {"parent": "neck", "pivot": [672, 85], "overlap": 24,
+      "poly": [[655, 72], [652, 50], [660, 25], [682, 12], [708, 15], [722, 35], [745, 50], [760, 62], [760, 102], [735, 112], [705, 102], [690, 107], [672, 102]]}
+  }
+}

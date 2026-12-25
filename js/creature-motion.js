@@ -734,7 +734,7 @@ var CreatureMotion = (function () {
     behaviours: ['stand', 'walk', 'bound', 'graze', 'sit', 'hop'],
     pad: [.45, .25, .12],
     defaults: {gait: 'walk', strideHz: 1.1, duty: .64, step: .3, lift: .14, bendFore: -1, bendHind: 1, boundHz: 2.6, hop: .22, nod: .012, tailSway: 8, tailWave: 0, spine: 0, breathHz: .5, breath: .012, lookHz: .3, headTurn: 5, pitch: 1, swing: 14,
-      grazeAngle: 95, grazeReach: .06, chewHz: 1.6, hopEvery: 1.3, hopDur: .34, hopHeight: .12, hopLen: .5, earEvery: 3.1, whiskerHz: 7},
+      grazeAngle: 95, grazeReach: .06, grazeRest: 0, chewHz: 1.6, chew: 1, neckSway: .01, hopEvery: 1.3, hopDur: .34, hopHeight: .12, hopLen: .5, earEvery: 3.1, whiskerHz: 7, tailFlick: 1},
     pose(P) {
       const p = P.p, A = P.A, dir = P.dir, t = P.t, sd = P.seed, size = Math.max(A.W, A.H);
       const ww = P.w('walk') + P.w('trot'), wb = P.w('bound'), mv = ww + wb, wgz = P.w('graze'), whop = P.w('hop');
@@ -744,7 +744,9 @@ var CreatureMotion = (function () {
       const air = bounding ? Math.max(0, Math.sin(Math.PI * clamp((fract(cyc) - .3) / .5, 0, 1))) : 0;
       const hopY = -p.hop * size * air * wb, flex = bounding ? Math.sin(ph + .6) * wb : 0;
       // a short hop without visible legs (a sitting viscacha, a rabbit): crouch, spring up and forward in an arc, land and settle
-      const hc = fract(P.clock('hop', (whop > .02 ? 1 : 0) / p.hopEvery)), hd = p.hopDur / p.hopEvery, inAir = hc < hd ? hc / hd : -1;
+      // While it is not hopping the hop clock is parked just before the crouch, so a host that asks for a hop now and then gets a whole one.
+      const hk = P.clock('hop', (whop > .02 ? 1 : 0) / p.hopEvery); if (!(whop > .02)) P.c._clock.hop = Math.floor(hk) + .84;
+      const hc = fract(hk), hd = p.hopDur / p.hopEvery, inAir = hc < hd ? hc / hd : -1;
       const arc = inAir < 0 ? 0 : Math.sin(Math.PI * inAir), crouch = (smooth((hc - (1 - .16)) / .16) + (inAir < 0 ? 1 - smooth((hc - hd) / .1) : 0)) * whop;
       if (whop > .02) { const st = (.07 * arc - .06 * crouch) * whop; P.lin('body', 1 - st * .6, 0, 0, 1 + st); if (inAir >= 0) P.out = p.hopLen * size / p.hopDur * whop; }
       P.move('body', 0, g.drop * (1 - wb) + hopY - p.hopHeight * size * arc * whop);
@@ -753,18 +755,19 @@ var CreatureMotion = (function () {
       // head: counter-moves to the trunk so the eyes stay level, nods once per fore step in a walk, looks about when standing
       const look = sacc(t, p.lookHz, sd + 5, .3) * (1 - .6 * mv) * (1 - .8 * wgz), nod = Math.sin(2 * ph + 1) * ww;
       // grazing: the neck swings the head down to the ground, the muzzle works at the grass, and now and then the head comes up to look and chew
-      const up = bump(event(t, 9, sd + 21, 2.6)), down = wgz * (1 - .75 * smooth(up * 1.6)), chew = Math.sin(TAU * p.chewHz * t + sd) * wgz;
-      const neckMove = (s, oo) => { const k = smooth(s); oo[0] = dir * (look * .01 + p.grazeReach * .5 * down) * size * k; oo[1] = (nod * p.nod * size - g.drop * .5 * (1 - wb) - hopY * .15 + p.grazeReach * size * down) * k; };
-      if (A.by.neck && A.by.neck.chain) { P.shift('neck', neckMove); P.bend('neck', s => dir * (-8 * flex * s + (p.grazeAngle * down + 2.5 * chew * down) * smooth(s * 1.15)) * DEG); }
-      else if (P.has('neck')) P.rot('neck', dir * (2 * nod + look * 2 - 8 * flex + p.grazeAngle * down) * DEG);
+      // A photo taken with the head already at the grass (grazeRest 1) is lifted from there instead of lowered: gz runs from 0, as photographed, to -0.75.
+      const up = bump(event(t, 9, sd + 21, 2.6)), down = wgz * (1 - .75 * smooth(up * 1.6)), chew = Math.sin(TAU * p.chewHz * t + sd) * wgz * p.chew, gz = down - p.grazeRest * wgz;
+      const neckMove = (s, oo) => { const k = smooth(s); oo[0] = dir * (look * p.neckSway + p.grazeReach * .5 * gz) * size * k; oo[1] = (nod * p.nod * size - g.drop * .5 * (1 - wb) - hopY * .15 + p.grazeReach * size * gz) * k; };
+      if (A.by.neck && A.by.neck.chain) { P.shift('neck', neckMove); P.bend('neck', s => dir * (-8 * flex * s + (p.grazeAngle * gz + 2.5 * chew * down) * smooth(s * 1.15)) * DEG); }
+      else if (P.has('neck')) P.rot('neck', dir * (2 * nod + look * 2 - 8 * flex + p.grazeAngle * gz) * DEG);
       P.rot('head', dir * (look * p.headTurn + 2.5 * nod - 6 * flex + 3 * chew * (1 - down * .5)) * DEG);
       // ears flick one at a time; whiskers and nose quiver in short runs
       for (const n of ['earN', 'earF']) if (P.has(n)) P.rot(n, dir * (14 * bump(event(t, p.earEvery, sd + (n === 'earN' ? 31 : 47), .22)) + 2 * noise(t * .7, sd + n.length)) * DEG);
       if (P.has('whiskers')) P.rot('whiskers', dir * 4 * DEG * Math.sin(TAU * p.whiskerHz * t) * (.25 + .75 * bump(event(t, 2.2, sd + 33, .9))));
       // tail: hangs and sways with the stride; streams behind in a bound; a lazy flick now and then
       const flick = bump(event(t, 4.3, sd + 9, .5));
-      if (A.by.tail && A.by.tail.chain) P.bend('tail', s => dir * ((p.tailSway * Math.sin(ph - 2.2 * s) * mv + 3 * noise(t * .5, sd + 4) + 12 * flick * Math.sin(TAU * 3 * t)) * s - 14 * flex * s + p.tailWave * Math.sin(ph - TAU * s) * mv * s) * DEG);
-      else if (P.has('tail')) P.rot('tail', dir * (p.tailSway * Math.sin(ph) * mv + 3 * noise(t * .5, sd + 4) + 10 * flick * Math.sin(TAU * 3 * t) - 14 * flex) * DEG);
+      if (A.by.tail && A.by.tail.chain) P.bend('tail', s => dir * ((p.tailSway * Math.sin(ph - 2.2 * s) * mv + 3 * noise(t * .5, sd + 4) + 12 * p.tailFlick * flick * Math.sin(TAU * 3 * t)) * s - 14 * flex * s + p.tailWave * Math.sin(ph - TAU * s) * mv * s) * DEG);
+      else if (P.has('tail')) P.rot('tail', dir * (p.tailSway * Math.sin(ph) * mv + 3 * noise(t * .5, sd + 4) + 10 * p.tailFlick * flick * Math.sin(TAU * 3 * t) - 14 * flex) * DEG);
       if (bounding) P.out = p.hopLen != null ? p.hopLen * size * p.boundHz * P.speed * wb : P.out;
     }
   };
