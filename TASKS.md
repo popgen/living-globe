@@ -20,15 +20,14 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 ## Known state
 
 - Checked against live servers: iNaturalist species and observation lookups; cross-origin access to Esri imagery tiles, AWS terrain tiles and iNaturalist open-data photos.
-- Live Chromium smoke passed from disk at Laguna Azul: Esri imagery, AWS terrain, bird details, ground initialization and return. Street View still needs a real key.
-- Before merging either branch, run `node --test tests/species.cjs` and `python tests/smoke.py` on the combined checkout (Python Playwright + Chromium, internet and WebGL). The smoke test uses G.stop as the ground-ready signal.
+- Not yet run end to end against live servers: the globe page as a whole, the ground view as a whole, Street View (needs a Google Maps key).
 - `static.inaturalist.org` photos cannot be used in WebGL (no cross-origin headers); only `inaturalist-open-data` photos can.
 
 ## To do: data and infrastructure (ChatGPT)
 
-- [ ] Test tile outages and flat terrain fallback separately from the live success path
-- [ ] Coordinate with Claude before sharing the panel request budget with ground.js and vegetation.js. Those calls still run independently.
-- [ ] In review on data/inat-cache-smoke: panel caching, pacing, and Playwright globe + ground test
+- [ ] Run the globe against live imagery and terrain; document what works and what needs a fallback
+- [ ] Cache iNaturalist responses and keep within its rate limits
+- [ ] Automated smoke test (Playwright) for the globe and the ground view
 - [ ] Test Street View with a real key
 
 ## To do: visuals and wildlife (Claude)
