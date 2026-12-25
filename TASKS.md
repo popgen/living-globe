@@ -12,6 +12,8 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 ## Working on now
 
+- ChatGPT: reusable environmental motion engine in `js/environment.js`, `tests/environment.cjs`, and `assets/environment/README.md`; isolated branch, no changes to Claude's Machu Picchu assets or immersive.js until review.
+
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
 
 - [#4](https://github.com/popgen/living-globe/pull/4) ready for visual review: illustrated field notes, flight, lighting, placement. Check mobile cards, photo loading and wildlife alignment in [GAC6 preview](https://deploy-preview-4--living-globe-gac6.netlify.app). Offline card and motion tests passed.
