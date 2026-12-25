@@ -36,6 +36,22 @@ function foliageColor(im, fallback) {
   } catch (e) { return fallback; }
 }
 const FORM_COLOR = {tropical:0x2f6b2a, round:0x4a7a35, conifer:0x2a5238, palm:0x4f8a3a, shrub:0x5a8440};
+async function localPlantPhotoUrls(lat, lng) {
+  const byTaxon = {};
+  try {
+    const r = await fetch(`https://api.inaturalist.org/v1/observations?iconic_taxa=Plantae&lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&radius=30&photos=true&quality_grade=research&per_page=200&order_by=votes&locale=en`);
+    if (!r.ok) return byTaxon;
+    for (const o of (await r.json()).results || []) {
+      const id = o.taxon && o.taxon.id; if (!id) continue;
+      for (const p of o.photos || []) {
+        const u = p.url || '';
+        if (!/inaturalist-open-data/.test(u)) continue;
+        (byTaxon[id] = byTaxon[id] || []).push(u.replace('/square.', '/medium.'));
+      }
+    }
+  } catch (e) {}
+  return byTaxon;
+}
 async function floraFor(lat, lng) {
   const tropical = Math.abs(lat) < 23.5; let trees = [], shrubs = [];
   for (const km of [25, 90]) {
@@ -47,7 +63,19 @@ async function floraFor(lat, lng) {
   }
   trees = trees.slice(0, 25); shrubs = shrubs.slice(0, 8);
   const all = trees.concat(shrubs), urls = await openPhotos(all.map(s => s.it.taxon));
-  await Promise.race([Promise.allSettled(all.map(async s => { const u = urls[s.it.taxon.id]; if (u) { s.img = await gimg(u); s.color = foliageColor(s.img, s.color); } })), new Promise(r => setTimeout(r, 6000))]);
+  const local = await localPlantPhotoUrls(lat, lng);
+  await Promise.race([Promise.allSettled(all.map(async s => {
+    const id = s.it.taxon.id, candidates = [];
+    for (const u of (local[id] || []).concat(urls[id] || [])) if (u && !candidates.includes(u)) candidates.push(u);
+    let best = null, bestScore = -1;
+    for (const u of candidates.slice(0, 5)) {
+      try {
+        const im = await gimg(u), score = foliageScore(im, s.form);
+        if (score > bestScore) { best = im; bestScore = score; }
+      } catch (e) {}
+    }
+    if (best) { s.img = best; s.color = foliageColor(best, s.color); s.photo = true; }
+  })), new Promise(r => setTimeout(r, 14000))]);
   return {trees, shrubs};
 }
 function gmerge(list) {
@@ -73,14 +101,14 @@ function treeForms() {
     g.rotateX(tilt); g.rotateY(ang); g.translate(0, .88, 0); g.computeVertexNormals(); return g;
   };
   const fr = [];
-  for (let i = 0; i < 10; i++) fr.push(frond(i * 0.628, .62 + (i % 3) * .1, .48));
-  for (let i = 0; i < 7; i++) fr.push(frond(i * 0.897 + .3, .22, .36));
+  for (let i = 0; i < 11; i++) fr.push(frond(i * 0.571, .58 + (i % 3) * .12, .62));
+  for (let i = 0; i < 8; i++) fr.push(frond(i * 0.785 + .28, .18, .46));
   return {
-    tropical:{trunk:cyl(.014,.028,.68), crown:gmerge([blob(0,.8,0,.24,.11,.24,1), blob(.14,.74,.03,.13,.08,.13,2), blob(-.13,.75,.08,.13,.08,.13,3), blob(.02,.73,-.14,.13,.07,.13,4)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.42,.30,.42,110,.16,7)},
-    round:{trunk:cyl(.024,.042,.48), crown:gmerge([blob(0,.7,0,.20,.20,.20,1), blob(.12,.60,.02,.12,.12,.12,2), blob(-.11,.61,.07,.12,.12,.12,3)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.36,.36,.36,110,.16,11)},
-    conifer:{trunk:cyl(.018,.032,.32), crown:gmerge([cone(.22,.40,.40), cone(.17,.34,.62), cone(.11,.28,.82)]), h:[12,30], bark:0x4d3b2e, needles:true},
+    tropical:{trunk:cyl(.014,.028,.68), crown:gmerge([blob(0,.8,0,.24,.11,.24,1), blob(.14,.74,.03,.13,.08,.13,2), blob(-.13,.75,.08,.13,.08,.13,3), blob(.02,.73,-.14,.13,.07,.13,4)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.42,.30,.42,110,.16,7), photoCards:leafCards(0,.78,0,.44,.30,.44,42,.22,7)},
+    round:{trunk:cyl(.024,.042,.48), crown:gmerge([blob(0,.7,0,.20,.20,.20,1), blob(.12,.60,.02,.12,.12,.12,2), blob(-.11,.61,.07,.12,.12,.12,3)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.36,.36,.36,110,.16,11), photoCards:leafCards(0,.66,0,.38,.36,.38,40,.20,11)},
+    conifer:{trunk:cyl(.018,.032,.32), crown:gmerge([cone(.22,.40,.40), cone(.17,.34,.62), cone(.11,.28,.82)]), h:[12,30], bark:0x4d3b2e, needles:true, photoCards:leafCards(0,.62,0,.26,.34,.26,28,.18,3)},
     palm:{trunk:cyl(.012,.022,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true},
-    shrub:{trunk:cyl(.018,.028,.28), crown:gmerge([blob(0,.52,0,.34,.28,.34,1), blob(.2,.4,.06,.22,.18,.22,2), blob(-.18,.42,-.06,.22,.18,.22,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.48,0,.5,.4,.5,36,.2,13)}
+    shrub:{trunk:cyl(.018,.028,.28), crown:gmerge([blob(0,.52,0,.34,.28,.34,1), blob(.2,.4,.06,.22,.18,.22,2), blob(-.18,.42,-.06,.22,.18,.22,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.48,0,.5,.4,.5,36,.2,13), photoCards:leafCards(0,.48,0,.50,.40,.50,18,.20,13)}
   };
 }
 function leafTexture() {
@@ -137,6 +165,137 @@ function groundDetail() {
 }
 
 // ---------- Photo-textured foliage, grass, sky, water ----------
+function plantPixel(r, g, b) {
+  const max = Math.max(r, g, b), min = Math.min(r, g, b);
+  if (b > r + 18 && b > g + 8 && b > 90) return false;
+  if (max > 185 && max - min < 40) return false;
+  if (max - min < 16 && max > 120) return false;
+  if (g > r * 0.92 && g > b * 1.02 && g > 35) return true;
+  if (r > 50 && r > b * 1.15 && g > b * 0.9 && r < 190 && g < 170 && Math.abs(r - g) < 55) return true;
+  return false;
+}
+function plantCutout(im) {
+  const W = 384, H = Math.max(64, Math.round(384 * im.height / Math.max(1, im.width)));
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d', {willReadFrequently: true});
+  x.drawImage(im, 0, 0, W, H);
+  const img = x.getImageData(0, 0, W, H), d = img.data;
+  let plant = 0, minX = W, minY = H, maxX = 0, maxY = 0;
+  for (let y = 0; y < H; y++) for (let px = 0; px < W; px++) {
+    const i = (y * W + px) * 4, keep = plantPixel(d[i], d[i + 1], d[i + 2]);
+    if (keep) { plant++; if (px < minX) minX = px; if (y < minY) minY = y; if (px > maxX) maxX = px; if (y > maxY) maxY = y; }
+    else d[i + 3] = 0;
+  }
+  x.putImageData(img, 0, 0);
+  const ratio = plant / (W * H);
+  const cover = plant ? ((maxX - minX + 1) * (maxY - minY + 1)) / (W * H) : 0;
+  const patches = [];
+  const pw = 48, ph = 48;
+  for (let y = 0; y <= H - ph; y += 16) for (let px = 0; px <= W - pw; px += 16) {
+    let n = 0, green = 0;
+    for (let yy = 0; yy < ph; yy += 2) for (let xx = 0; xx < pw; xx += 2) {
+      const i = ((y + yy) * W + (px + xx)) * 4;
+      if (d[i + 3] > 0) { n++; if (d[i + 1] > d[i] * 0.95 && d[i + 1] > d[i + 2]) green++; }
+    }
+    const dens = n / ((pw / 2) * (ph / 2));
+    if (dens > 0.42 && green > n * 0.55) patches.push({x: px, y, dens});
+  }
+  return {canvas: c, ratio, cover, patches, box: [minX, minY, Math.max(1, maxX - minX + 1), Math.max(1, maxY - minY + 1)]};
+}
+function wholePlant(cut) {
+  const fill = cut.ratio / Math.max(0.01, cut.cover);
+  return cut.cover > 0.2 && cut.ratio > 0.1 && fill < 0.78 && cut.box[3] > cut.canvas.height * 0.35;
+}
+function foliageScore(im, form) {
+  try {
+    const cut = plantCutout(im);
+    if (cut.ratio < 0.08 || cut.patches.length < 6) return cut.ratio * 0.2;
+    let score = Math.min(1, cut.patches.length / 180) * 0.45 + cut.ratio * 0.25 + Math.min(1, cut.cover) * 0.15;
+    if (wholePlant(cut)) score += form === 'palm' ? 0.35 : 0.18;
+    return score;
+  } catch (e) { return 0; }
+}
+function stampFoliage(x, cut, count, size) {
+  const src = cut.patches;
+  if (!src.length) return false;
+  for (let i = 0; i < count; i++) {
+    const p = src[(Math.random() * src.length) | 0];
+    const sw = size * (0.75 + Math.random() * 0.4), sh = size * (0.75 + Math.random() * 0.4);
+    const sx = Math.min(cut.canvas.width - sw, p.x + Math.random() * 10);
+    const sy = Math.min(cut.canvas.height - sh, p.y + Math.random() * 10);
+    const a = Math.random() * 6.283, rad = Math.pow(Math.random(), 0.62) * 205;
+    x.save(); x.translate(256 + Math.cos(a) * rad, 256 + Math.sin(a) * rad); x.rotate(Math.random() * 6.283);
+    x.drawImage(cut.canvas, sx, sy, sw, sh, -sw * 0.6, -sh * 0.6, sw * 1.2, sh * 1.2);
+    x.restore();
+  }
+  return true;
+}
+function photoCrownTexture(im, base, form) {
+  if (!im) return leafCluster(null, base);
+  let cut;
+  try { cut = plantCutout(im); } catch (e) { return leafCluster(im, base); }
+  if (cut.ratio < 0.08 || cut.patches.length < 8) return leafCluster(im, base);
+  const S = 512, c = document.createElement('canvas'); c.width = c.height = S;
+  const x = c.getContext('2d');
+  stampFoliage(x, cut, form === 'palm' ? 180 : 160, form === 'conifer' ? 36 : 72);
+  x.globalCompositeOperation = 'source-atop';
+  const lit = x.createLinearGradient(80, 30, 430, 490);
+  lit.addColorStop(0, 'rgba(255,248,210,0.14)');
+  lit.addColorStop(0.45, 'rgba(255,255,255,0)');
+  lit.addColorStop(1, 'rgba(8,22,10,0.26)');
+  x.fillStyle = lit; x.fillRect(0, 0, S, S);
+  x.globalCompositeOperation = 'destination-in';
+  const fade = x.createRadialGradient(256, 256, 118, 256, 256, 236);
+  fade.addColorStop(0, 'rgba(255,255,255,1)');
+  fade.addColorStop(0.72, 'rgba(255,255,255,0.92)');
+  fade.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = fade; x.fillRect(0, 0, S, S);
+  x.globalCompositeOperation = 'source-over';
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  t.userData = {real: true, photo: true, mode: 'stamp'};
+  return t;
+}
+function photoLeafCard(im) {
+  if (!im) return null;
+  let cut;
+  try { cut = plantCutout(im); } catch (e) { return null; }
+  if (cut.ratio < 0.06) return null;
+  const S = 512, c = document.createElement('canvas'); c.width = c.height = S;
+  const x = c.getContext('2d');
+  if (cut.patches.length >= 6) stampFoliage(x, cut, 22, 118);
+  else {
+    const [bx, by, bw, bh] = cut.box, scale = Math.min(460 / bw, 460 / bh);
+    x.drawImage(cut.canvas, bx, by, bw, bh, (S - bw * scale) / 2, (S - bh * scale) / 2, bw * scale, bh * scale);
+  }
+  x.globalCompositeOperation = 'destination-in';
+  const fade = x.createRadialGradient(256, 256, 150, 256, 256, 248);
+  fade.addColorStop(0, 'rgba(255,255,255,1)');
+  fade.addColorStop(0.78, 'rgba(255,255,255,0.9)');
+  fade.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = fade; x.fillRect(0, 0, S, S);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  t.userData = {real: true, photo: true, mode: 'leaf'};
+  return t;
+}
+function palmFrondFromPhoto(im) {
+  if (!im) return palmFrondTexture();
+  let cut;
+  try { cut = plantCutout(im); } catch (e) { return palmFrondTexture(); }
+  if (cut.ratio < 0.08 || cut.patches.length < 8) return palmFrondTexture();
+  const W = 256, H = 512, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d');
+  for (let i = 0; i < 90; i++) {
+    const p = cut.patches[(Math.random() * cut.patches.length) | 0];
+    const sw = 54 + Math.random() * 36, sh = 54 + Math.random() * 36;
+    const sx = Math.min(cut.canvas.width - sw, p.x);
+    const sy = Math.min(cut.canvas.height - sh, p.y);
+    x.drawImage(cut.canvas, sx, sy, sw, sh, Math.random() * W - 20, Math.random() * H - 20, sw * 1.3, sh * 1.3);
+  }
+  x.globalCompositeOperation = 'destination-in';
+  x.drawImage(palmFrondTexture().image, 0, 0, W, H);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.userData = {real: true, photo: true};
+  return t;
+}
 function leafCluster(im, base) {
   const S = 512, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d', {willReadFrequently: true});
   const hs = {}; base.getHSL(hs);
