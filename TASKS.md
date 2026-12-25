@@ -37,6 +37,7 @@ Before starting any work, add a line here saying what you are changing and which
 ## To do: data and infrastructure (ChatGPT)
 
 - [ ] Support modular location packs. Coordinate with Claude on Anhinga Trail, then load each destination from a manifest listing imagery, walkable bounds, wildlife, quality levels and credits. Verify a second location can be added without editing core code. Aim for one photorealistic, explorable acre per country.
+- [ ] Plan for multiple experiences per location (design only). Give streets, paths and landmarks stable IDs so optional tours, stories or games can reference them. Keep events, rules and saved progress separate. Design check: switch from free exploration to a scenario in Lamas Plaza and back without duplicating or changing the plaza or surrounding streets. Defer gameplay implementation.
 - [ ] Run the globe against live imagery and terrain; document what works and what needs a fallback
 - [ ] Cache iNaturalist responses and keep within its rate limits
 - [ ] Automated smoke test (Playwright) for the globe and the ground view
