@@ -1,0 +1,1906 @@
+[
+ {
+  "slug": "little-egret",
+  "common_name": "Little Egret",
+  "scientific_name": "Egretta garzetta",
+  "inat_taxon_id": 4943,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Bangau Kecil",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/little-egret/"
+   },
+   {
+    "name": "白鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/little-egret/"
+   }
+  ],
+  "status_at_site": "Seasonal, native. NParks lists egrets among the reserve's seasonal migrants, September to March [https://www.nparks.gov.sg/sbwr], and the Singapore Birds Project rates it a common migrant and rare visitor in Singapore [https://singaporebirds.com/species/little-egret/]. A naturalist website instead calls Little Egrets resident at the reserve [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]. It has the most iNaturalist records near the site of any bird on this list: 1,230 research-grade records [https://www.inaturalist.org/taxa/4943].",
+  "where_seen": [
+   "Shallow sandbars of Sungei Buloh Besar seen from the Main Bridge, where herons and egrets (Little and Great Egret named) wade [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Trees around the Aerie Hide tower, where egrets are often seen perched [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Photographed at 'SBWR' in the Singapore Birds Project species account [https://singaporebirds.com/species/little-egret/]"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "mudflat-or-beach",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: various freshwater and coastal wetlands [https://singaporebirds.com/species/little-egret/]. At this site: shallow sandbars and pond edges [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "55-65",
+   "height_cm": null,
+   "wingspan_cm": "88-106",
+   "weight": "350-550 g",
+   "notes": "Length 55-65 cm in both sources [https://singaporebirds.com/species/little-egret/] [https://en.wikipedia.org/wiki/Little_egret]; wingspan and weight from Wikipedia [https://en.wikipedia.org/wiki/Little_egret]. Species in general, not measured at the site."
+  },
+  "appearance": "Slim, all-white egret with black legs, bright yellow feet and a mostly blackish bill. Breeding adults grow two long white plumes behind the head; juveniles look like non-breeding adults but have greenish legs [https://singaporebirds.com/species/little-egret/]. The nape plumes reach about 150 mm and the elongated back (scapular) plumes about 200 mm in breeding dress [https://en.wikipedia.org/wiki/Little_egret]. Told from Medium and Great Egrets by the yellow feet on black legs [https://singaporebirds.com/species/little-egret/].",
+  "behaviour": [
+   "Forages by wading slowly in shallow water (species in Singapore) [https://singaporebirds.com/species/little-egret/]",
+   "Also shuffles its feet to flush small fish, runs with raised wings after prey, or stands still and ambushes (species in general) [https://en.wikipedia.org/wiki/Little_egret]",
+   "Sociable and often in small flocks, but a feeding bird may not tolerate others close to its patch (species in general) [https://en.wikipedia.org/wiki/Little_egret]",
+   "At this site: egrets wade on shallow sandbars near the Main Bridge, and egrets can gather in one tree in such numbers that the tree looks white [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Mostly silent away from breeding colonies; gives a harsh alarm call when disturbed (species in general) [https://en.wikipedia.org/wiki/Little_egret]",
+   "Diet is mainly fish, plus amphibians, crustaceans, molluscs, insects and worms (species in general) [https://en.wikipedia.org/wiki/Little_egret]"
+  ],
+  "seasonality": "At this site: NParks lists egrets as seasonal migrants present September to March [https://www.nparks.gov.sg/sbwr]. Species-specific first and last dates were not found in the sources fetched.",
+  "conservation_status": "Least Concern (IUCN; Wikipedia cites the BirdLife International assessment of 2025) [https://en.wikipedia.org/wiki/Little_egret]. The Singapore Birds Project page displays 'Not evaluated' [https://singaporebirds.com/species/little-egret/].",
+  "animation_notes": "INTERPRETATION: Place 3 to 10 birds spread along pond margins and on shallow sandbars near the Main Bridge, each a few metres apart, plus a loose group perched in a waterside tree. Loop: slow, deliberate steps in ankle-deep water with neck half-extended, a pause, a quick downward stab, swallow; occasionally a foot-shuffle or a short dash with wings half-raised. Yellow feet should flash when a foot lifts. Flight is low and slow over the ponds. Show mainly from September to March; keep only a few birds outside those months. About two thirds the height of a Great Egret standing beside it.",
+  "facts": [
+   {
+    "text": "Little Egrets are 55 to 65 cm long with black legs and yellow feet.",
+    "source": "https://singaporebirds.com/species/little-egret/"
+   },
+   {
+    "text": "Wingspan is 88 to 106 cm and weight 350 to 550 g.",
+    "source": "https://en.wikipedia.org/wiki/Little_egret"
+   },
+   {
+    "text": "Egrets are among the reserve's seasonal migrants, present September to March.",
+    "source": "https://www.nparks.gov.sg/sbwr"
+   },
+   {
+    "text": "From the Main Bridge, herons and egrets can be watched wading on shallow sandbars.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "It hunts by slow wading, foot-stirring, short runs with raised wings, or standing still.",
+    "source": "https://en.wikipedia.org/wiki/Little_egret"
+   },
+   {
+    "text": "1,230 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4943"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/little-egret/",
+   "https://www.nparks.gov.sg/sbwr",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://www.inaturalist.org/taxa/4943",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://en.wikipedia.org/wiki/Little_egret"
+  ],
+  "confidence_notes": "Resident-versus-migrant status at the site conflicts between sources (NParks and Singapore Birds Project: migrant; ecologyasia.com, a naturalist's website: resident). No site-specific counts or first/last dates found. 'SBWR' in photo captions is taken to mean Sungei Buloh Wetland Reserve, the abbreviation NParks itself uses. Measurements are for the species in general. IUCN category taken from Wikipedia's citation, not from the Red List site directly."
+ },
+ {
+  "slug": "common-redshank",
+  "common_name": "Common Redshank",
+  "scientific_name": "Tringa totanus",
+  "inat_taxon_id": 3879,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kedidi Kaki Merah Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/common-redshank/"
+   },
+   {
+    "name": "红脚鹬",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/common-redshank/"
+   }
+  ],
+  "status_at_site": "Seasonal migrant, native; one of the main wintering shorebirds of the reserve. NParks says it is seen at the reserve from August to April, with birds reaching Singapore from as early as July [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve], and names it as a species that winters there [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. Common migrant in Singapore [https://singaporebirds.com/species/common-redshank/]. 1,029 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/3879].",
+  "where_seen": [
+   "Migratory Bird Trail, which circles the Buloh Tidal Ponds: NParks calls it the best place in the reserve for migratory birds [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Main Hide (1A), a two-storey hide facing the two main ponds: recommended for migratory shorebirds at high tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Screen 1.2 (closer views of shorebirds) and Hide 1C (a long, quieter hide where shorebirds are less disturbed) on Route 1 [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Mandai mudflat, a separate site linked to the reserve, where shorebirds that roost in the reserve feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]"
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: mudflats, sandflats and brackish lagoons [https://singaporebirds.com/species/common-redshank/]. At this site: exposed mud kept in the tidal ponds [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf] and the Mandai mudflat, where birds feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "27-29",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Length from the Singapore Birds Project [https://singaporebirds.com/species/common-redshank/]. No wingspan or weight was given in the sources fetched."
+  },
+  "appearance": "Medium-sized brown-grey wader with long orange-red legs and a straight bill that is dull red at the base. Non-breeding birds (most of the season here) are plain grey-brown above with a finely streaked breast; breeding adults are densely spotted and streaked on breast, flanks and upperparts, and traces of this can still show on birds seen in August [https://singaporebirds.com/species/common-redshank/]. In flight it shows a broad white trailing edge on the inner wing [https://singaporebirds.com/species/common-redshank/] and white up the back [https://en.wikipedia.org/wiki/Common_redshank].",
+  "behaviour": [
+   "Normally gregarious; a very active feeder that runs to grab food and occasionally probes; feeds by day and by night (species in Singapore) [https://singaporebirds.com/species/common-redshank/]",
+   "At this site: NParks describes it washing worms, molluscs and small crabs before swallowing them [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "At this site (all shorebirds): radio-tracking and surveys of flagged birds found that most roost in the reserve at high tide and fly to the Mandai mudflat to feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]",
+   "At this site (all shorebirds): pond water levels are adjusted so that at least one pond keeps exposed mud, which is why birds gather in front of the Main Hide at high tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]; a naturalist website says this is done with sluice gates on the old prawn ponds [https://www.ecologyasia.com/html-loc/sungei-buloh.htm], and a local naturalist's blog likewise says one pond near the Main Hide is kept low so birds gather there at high tide [https://wildshores.blogspot.com/2018/01/singapore-is-shorebird-central.html]",
+   "Wary and loud, with a piping call that alerts other birds (species in general) [https://en.wikipedia.org/wiki/Common_redshank]",
+   "Ten adults tracked from Singapore in 2015-2019 all bred on the Qinghai-Tibet Plateau; three crossed the Himalayas and seven went up the plateau's eastern edge [https://www.eaaflyway.net/?p=56753]"
+  ],
+  "seasonality": "At this site: August to April, with first arrivals from as early as July [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]. At this site: NParks says migratory shorebirds are best seen from August to April [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; its trail guide says birds arrive around August/September, some moving on to Indonesia, Australia and New Zealand, and those that winter stay until March/April [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. The NParks reserve page gives the core season as September to March [https://www.nparks.gov.sg/sbwr].",
+  "conservation_status": "Least Concern (IUCN; Wikipedia cites the BirdLife International assessment of 2025) [https://en.wikipedia.org/wiki/Common_redshank]; also shown as Least Concern by the Singapore Birds Project [https://singaporebirds.com/species/common-redshank/].",
+  "animation_notes": "INTERPRETATION: The default mid-sized wader of the tidal ponds. At high tide show a tight roosting flock of 30 to 100 standing on the exposed mud bar in front of the Main Hide, most facing into the wind, some on one leg with bill tucked, a few preening. On a falling tide birds peel off in small groups and fly off low and fast toward the Mandai mudflat, showing the white wing edge and back. Feeding loop: brisk walk, quick pecks left and right, a short run, an occasional probe, then a dip of the prey in water before swallowing. Red legs must read clearly. Present August to April; leave the ponds without them from May to early July.",
+  "facts": [
+   {
+    "text": "Common Redshanks are seen at the reserve from August to April and can arrive in Singapore from as early as July.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "Redshank populations visiting Singapore come from Mongolia, the Russian Far East and China.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "It is 27 to 29 cm long with orange-red legs.",
+    "source": "https://singaporebirds.com/species/common-redshank/"
+   },
+   {
+    "text": "It feeds by day and by night, running to seize prey and occasionally probing.",
+    "source": "https://singaporebirds.com/species/common-redshank/"
+   },
+   {
+    "text": "Ten Common Redshanks tracked from Singapore in 2015-2019 all bred on the Qinghai-Tibet Plateau, and three of them crossed the Himalayas.",
+    "source": "https://www.eaaflyway.net/?p=56753"
+   },
+   {
+    "text": "1,029 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3879"
+   },
+   {
+    "text": "About 2,000 migratory shorebirds of more than 40 species use Sungei Buloh Wetland Reserve and Chek Jawa each migratory season.",
+    "source": "https://www.eaaflyway.net/?p=56753"
+   },
+   {
+    "text": "Most shorebirds roost in the reserve at high tide and fly to the Mandai mudflat to feed at low tide, according to radio-tracking and flagged-bird surveys.",
+    "source": "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm"
+   },
+   {
+    "text": "The Main Hide (1A) faces the two main ponds and is best for shorebirds at high tide; water levels are managed so at least one pond keeps exposed mudflat.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "The reserve is recognised as a site of international importance for migratory birds and belongs to the East Asian Australasian Shorebird Site Network.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/common-redshank/",
+   "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://www.inaturalist.org/taxa/3879",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm",
+   "https://en.wikipedia.org/wiki/Common_redshank",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://wildshores.blogspot.com/2018/01/singapore-is-shorebird-central.html",
+   "https://www.eaaflyway.net/?p=56753",
+   "https://www.nparks.gov.sg/sbwr"
+  ],
+  "confidence_notes": "Wingspan and weight not found in fetched sources (Wikipedia's article gives none). No site counts for this species were found. Which subspecies winter here is not stated in the sources fetched. The low-tide feeding area (Mandai mudflat) lies outside the reserve boundary. IUCN category taken from Wikipedia's citation."
+ },
+ {
+  "slug": "white-bellied-sea-eagle",
+  "common_name": "White-bellied Sea-Eagle",
+  "scientific_name": "Icthyophaga leucogaster",
+  "inat_taxon_id": 1505653,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Helang-Laut Putih",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/white-bellied-sea-eagle/"
+   },
+   {
+    "name": "白腹海雕",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/white-bellied-sea-eagle/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it among the reserve's year-round birds, often seen soaring or hunting, and calls it the largest raptor in Singapore [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Very common resident in Singapore [https://singaporebirds.com/species/white-bellied-sea-eagle/]. 759 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/1505653].",
+  "where_seen": [
+   "Platform 2 on Route 1, which faces the offshore island Pulau Buloh: the NParks trail guide says the eagles fish here [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Photographed at 'SBWR' in the Singapore Birds Project species account [https://singaporebirds.com/species/white-bellied-sea-eagle/]"
+  ],
+  "habitat_zones": [
+   "air-high",
+   "air-low",
+   "canopy",
+   "open-water"
+  ],
+  "habitat": "Species in Singapore: coastal areas, estuaries and inland waterbodies including reservoirs [https://singaporebirds.com/species/white-bellied-sea-eagle/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "70-85",
+   "height_cm": null,
+   "wingspan_cm": "178-220",
+   "weight": "males 1.8-3 kg; females 2.5-4.5 kg",
+   "notes": "Length 70-85 cm [https://singaporebirds.com/species/white-bellied-sea-eagle/]; Wikipedia gives males 66-80 cm and females 80-90 cm, wingspan 1.78-2.2 m and the weights shown [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]. NParks rounds this to a 2 m wingspan and 70 cm body [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Females are the larger sex."
+  },
+  "appearance": "Adult: white head, underparts and tail with grey back and upperwings and black flight feathers, so from below it is white in front and black behind [https://singaporebirds.com/species/white-bellied-sea-eagle/] [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]. Juvenile: mottled brown with a pale head and mostly white tail; subadults have buffish wing coverts and usually a brown breast band [https://singaporebirds.com/species/white-bellied-sea-eagle/]. Adult plumage is reached in about the fourth to sixth year [https://en.wikipedia.org/wiki/White-bellied_sea_eagle].",
+  "behaviour": [
+   "Soars with wings lifted in a shallow V [https://singaporebirds.com/species/white-bellied-sea-eagle/]",
+   "Eats mainly fish, hunted by quartering over water or from a perch [https://singaporebirds.com/species/white-bellied-sea-eagle/]; flies low over the water and snatches fish with its talons, usually one foot, or dives at about 45 degrees from a perch [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]",
+   "Active flight alternates deep wingbeats with short glides (species in general) [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]",
+   "Often perched high in a tree or soaring over waterways; usually alone or in pairs, and diurnal (species in general) [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]",
+   "Call is a loud goose-like honk; pairs honk in duet, often for long periods while perched, the male higher-pitched and faster (species in general) [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]",
+   "Display: two birds lock feet and spiral downward before letting go [https://singaporebirds.com/species/white-bellied-sea-eagle/]",
+   "Nest is a large stick bowl in a tall tree or on a pylon overlooking water, added to each year (species in general) [https://en.wikipedia.org/wiki/White-bellied_sea_eagle]"
+  ],
+  "seasonality": "At this site: resident, seen year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Breeding months at the site were not found in the sources fetched.",
+  "conservation_status": "Least Concern (IUCN; Wikipedia cites the 2020 Red List entry) [https://en.wikipedia.org/wiki/White-bellied_sea_eagle].",
+  "animation_notes": "INTERPRETATION: One or two birds only (a pair). Default state: an adult soaring high over the estuary and the Johor Strait on flat, slightly raised wings, circling slowly, white body and black trailing wings visible from below. Occasional event: a long shallow glide down to the open water off Platform 2, legs swing forward, one foot rakes the surface, bird climbs away with a fish on heavy deep wingbeats. Alternative idle: perched upright on the top of a tall tree, with paired honking calls. A brown mottled juvenile can replace one adult. With a wingspan near 2 m it should dwarf every other bird in the scene.",
+  "facts": [
+   {
+    "text": "NParks describes it as the largest raptor in Singapore, with a 2 m wingspan and 70 cm body, often seen soaring or hunting at the reserve.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "Platform 2 on Route 1 faces Pulau Buloh, and the eagles fish there.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "Males are 66-80 cm long and 1.8-3 kg; females 80-90 cm and 2.5-4.5 kg; wingspan 1.78-2.2 m.",
+    "source": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle"
+   },
+   {
+    "text": "It soars with its wings held in a shallow V and takes mainly fish.",
+    "source": "https://singaporebirds.com/species/white-bellied-sea-eagle/"
+   },
+   {
+    "text": "Pairs give loud goose-like honking duets.",
+    "source": "https://en.wikipedia.org/wiki/White-bellied_sea_eagle"
+   },
+   {
+    "text": "759 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/1505653"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/white-bellied-sea-eagle/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.inaturalist.org/taxa/1505653",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://en.wikipedia.org/wiki/White-bellied_sea_eagle"
+  ],
+  "confidence_notes": "No source fetched gives nest locations, pair numbers or breeding months at the reserve. The NParks trail guide calls it 'White-bellied Fish Eagle'. Genus is Icthyophaga in current lists (formerly Haliaeetus). Wikipedia gives two different ages for adult plumage (fourth or fifth year; five or six years). IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "collared-kingfisher",
+  "common_name": "Collared Kingfisher",
+  "scientific_name": "Todiramphus chloris",
+  "inat_taxon_id": 472078,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pekaka Bakau Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/collared-kingfisher/"
+   },
+   {
+    "name": "白领翡翠",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/collared-kingfisher/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it among the reserve's year-round birds [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; very common resident in Singapore [https://singaporebirds.com/species/collared-kingfisher/]. 727 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/472078].",
+  "where_seen": [
+   "Mangroves of the reserve [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]",
+   "Mangrove Boardwalk, where kingfishers are commonly seen [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Bankside trees by the Main Bridge, where kingfishers gather at moderate tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Photographed at Sungei Buloh Wetland Reserve in the Singapore Birds Project species account [https://singaporebirds.com/species/collared-kingfisher/]"
+  ],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "mudflat-or-beach",
+   "boardwalk-and-trail-edge",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: mangroves and other open and coastal areas, also parks, gardens and open woodland [https://singaporebirds.com/species/collared-kingfisher/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "24-26",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "males 51-90 g; females 54-100 g",
+   "notes": "Length 24-26 cm [https://singaporebirds.com/species/collared-kingfisher/]; Wikipedia gives 23-25 cm and the weights shown, and no wingspan [https://en.wikipedia.org/wiki/Collared_kingfisher]."
+  },
+  "appearance": "Greenish-blue above with a clean white collar and white underparts; heavy black bill with a pale pinkish-white base to the lower half. Females are slightly greener and less blue than males. Juveniles are duller and greener with dark scaly marks on breast, neck and flanks [https://singaporebirds.com/species/collared-kingfisher/].",
+  "behaviour": [
+   "Hunts from a perch and beats prey against the perch before swallowing [https://singaporebirds.com/species/collared-kingfisher/]",
+   "Sits almost motionless for long periods, then glides down to seize prey; often perches conspicuously on bare branches, wires or rocks (species in general) [https://en.wikipedia.org/wiki/Collared_kingfisher]",
+   "On coasts it favours small crabs and shrimps [https://en.wikipedia.org/wiki/Collared_kingfisher]; also fish, lizards, insects and amphibians [https://singaporebirds.com/species/collared-kingfisher/]",
+   "Call is a loud, harsh, metallic 'kee-kee-kee' repeated several times [https://en.wikipedia.org/wiki/Collared_kingfisher]; NParks likens it to shrill laughter [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "At this site: at moderate tide kingfishers crowd the bankside trees near the Main Bridge [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Nests in holes: tree cavities, rotten wood, arboreal termite nests or earth banks (species in general) [https://en.wikipedia.org/wiki/Collared_kingfisher]"
+  ],
+  "seasonality": "At this site: resident, seen year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Breeding months at the site not found.",
+  "conservation_status": "Least Concern (IUCN; Wikipedia cites the 2016 assessment, amended 2019) [https://en.wikipedia.org/wiki/Collared_kingfisher]. The Singapore Birds Project page displays 'Not Evaluated' [https://singaporebirds.com/species/collared-kingfisher/].",
+  "animation_notes": "INTERPRETATION: One bird, sometimes two, per stretch of mangrove edge. Place it on an exposed bare branch, post or handrail 2 to 5 m above the mud at the mangrove fringe or beside the Main Bridge. Loop: sits upright and still, head turning; drops in a short shallow glide to the mud, grabs a small crab, flies straight back to the same perch, whacks the crab against the branch several times, swallows. Add the loud laughing 'kee-kee-kee' call every minute or so, often given in flight as a turquoise flash between trees. Present all year, most active when mud is exposed at the mangrove edge.",
+  "facts": [
+   {
+    "text": "It is 24 to 26 cm long, greenish-blue above with a white collar and underparts.",
+    "source": "https://singaporebirds.com/species/collared-kingfisher/"
+   },
+   {
+    "text": "Males weigh 51-90 g and females 54-100 g.",
+    "source": "https://en.wikipedia.org/wiki/Collared_kingfisher"
+   },
+   {
+    "text": "It perches almost motionless, glides down to take prey, and beats larger prey against the branch.",
+    "source": "https://en.wikipedia.org/wiki/Collared_kingfisher"
+   },
+   {
+    "text": "NParks says its call sounds like shrill laughter.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "At moderate tide kingfishers crowd the bankside trees near the Main Bridge.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "727 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/472078"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/collared-kingfisher/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.inaturalist.org/taxa/472078",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://en.wikipedia.org/wiki/Collared_kingfisher"
+  ],
+  "confidence_notes": "The trail guide's Main Bridge and Mangrove Boardwalk statements are about kingfishers in general (it features the Stork-billed Kingfisher by name), not this species alone. No wingspan found. No site-specific breeding data. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "ashy-tailorbird",
+  "common_name": "Ashy Tailorbird",
+  "scientific_name": "Orthotomus ruficeps",
+  "inat_taxon_id": 15346,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Perenjak-Pisang Kelabu Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/ashy-tailorbird/"
+   },
+   {
+    "name": "灰缝叶莺",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/ashy-tailorbird/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks describes it as very common in the mangroves of the reserve [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; common resident in Singapore [https://singaporebirds.com/species/ashy-tailorbird/]. 725 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/15346].",
+  "where_seen": [
+   "Mangroves, low in the understorey [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]"
+  ],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in Singapore: coastal forests and mangroves, also secondary forest and gardens [https://singaporebirds.com/species/ashy-tailorbird/].",
+  "elevation_or_depth_range": "Species in general: mostly coastal lowlands, up to about 900 m on Sumatra and Borneo [https://en.wikipedia.org/wiki/Ashy_tailorbird]. Not relevant at this sea-level site.",
+  "size": {
+   "length_cm": "11-11.5",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "12 g",
+   "notes": "Length from the Singapore Birds Project [https://singaporebirds.com/species/ashy-tailorbird/]. Wikipedia gives 7 cm and 12 g [https://en.wikipedia.org/wiki/Ashy_tailorbird]; the 7 cm figure conflicts with the Singapore source and is not used."
+  },
+  "appearance": "Tiny grey songbird with a rufous forehead, crown and face [https://singaporebirds.com/species/ashy-tailorbird/]. Male: rufous-chestnut face, chin and forecrown, ashy grey above and on the throat, paling to almost white on the belly. Female: similar but with white chin and throat and paler upperparts. Juvenile: no rufous on the head and olive-green upperparts [https://en.wikipedia.org/wiki/Ashy_tailorbird].",
+  "behaviour": [
+   "At this site: constantly on the move and calling while it forages low in the mangrove understorey [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Skulking but very vocal [https://singaporebirds.com/species/ashy-tailorbird/]",
+   "Forages in pairs and small family groups (species in general) [https://en.wikipedia.org/wiki/Ashy_tailorbird]",
+   "Eats insects: ants, caterpillars, flies and beetles recorded (species in general) [https://en.wikipedia.org/wiki/Ashy_tailorbird]",
+   "Nest is made by stitching the edges of a large leaf together with plant fibre or spider web, usually no more than 1 m above the ground (species in general) [https://en.wikipedia.org/wiki/Ashy_tailorbird]"
+  ],
+  "seasonality": "At this site: resident, seen year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Breeding months not found.",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Ashy_tailorbird].",
+  "animation_notes": "INTERPRETATION: A voice more than a sight. Place one pair every 30 to 50 m of mangrove edge and boardwalk, 0.5 to 3 m up in tangled stems and aerial roots. Loop: restless hops and short flits between twigs every second or two, pausing to pick an insect from a leaf, half-hidden by foliage most of the time, popping into view briefly. Loud repeated calls should run almost continuously from the undergrowth. At 11 cm it is the smallest bird on this list, about the size of a mangrove leaf.",
+  "facts": [
+   {
+    "text": "NParks says the Ashy Tailorbird is very common in the reserve's mangroves, constantly moving and calling as it forages low in the understorey.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "It is 11 to 11.5 cm long, grey with a rufous face and crown.",
+    "source": "https://singaporebirds.com/species/ashy-tailorbird/"
+   },
+   {
+    "text": "Females have a white chin and throat; juveniles lack the rufous head and are olive-green above.",
+    "source": "https://en.wikipedia.org/wiki/Ashy_tailorbird"
+   },
+   {
+    "text": "Tailorbirds sew the edges of a large leaf together to hold the nest, usually within 1 m of the ground.",
+    "source": "https://en.wikipedia.org/wiki/Ashy_tailorbird"
+   },
+   {
+    "text": "725 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/15346"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/ashy-tailorbird/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.inaturalist.org/taxa/15346",
+   "https://en.wikipedia.org/wiki/Ashy_tailorbird"
+  ],
+  "confidence_notes": "Length conflict: 11-11.5 cm (Singapore Birds Project) versus 7 cm (Wikipedia). No description of the call was found in fetched sources. No breeding season data for Singapore. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "grey-heron",
+  "common_name": "Grey Heron",
+  "scientific_name": "Ardea cinerea",
+  "inat_taxon_id": 4954,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pucung Seriap Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/grey-heron/"
+   },
+   {
+    "name": "苍鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/grey-heron/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it among the reserve's year-round birds and among the largest birds in Singapore [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; very common resident in Singapore [https://singaporebirds.com/species/grey-heron/]. A naturalist website reports a mixed Grey and Purple Heron breeding colony at the reserve, active April to August [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]. 684 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/4954].",
+  "where_seen": [
+   "Shallow sandbars of Sungei Buloh Besar seen from the Main Bridge, where herons and egrets wade [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "The heronry beside Route 2, a mixed nesting colony with Purple Herons [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]",
+   "Photographed at Sungei Buloh Wetland Reserve in the Singapore Birds Project species account [https://singaporebirds.com/species/grey-heron/]"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "mudflat-or-beach",
+   "canopy",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: inland and coastal wetlands of many kinds [https://singaporebirds.com/species/grey-heron/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "90-98",
+   "height_cm": "up to 100",
+   "wingspan_cm": "155-195",
+   "weight": "1.02-2.08 kg",
+   "notes": "Length 90-98 cm [https://singaporebirds.com/species/grey-heron/]; Wikipedia gives 84-102 cm, standing height up to 100 cm, and the wingspan and weight shown [https://en.wikipedia.org/wiki/Grey_heron]."
+  },
+  "appearance": "Tall grey heron with a mostly white head and neck, a broad black stripe behind the eye running into black nape plumes, black streaks down the front of the neck, a black shoulder patch and a dull yellowish bill. In breeding condition the bill turns bright orange-yellow and the legs dark pink. Juveniles are duller and greyer with a weaker head pattern and shorter plumes [https://singaporebirds.com/species/grey-heron/].",
+  "behaviour": [
+   "Usually feeds alone, standing or walking slowly at the water's edge [https://singaporebirds.com/species/grey-heron/]",
+   "NParks describes its 'stalk and stab' hunting of fish and crustaceans [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Stands motionless in shallows or on a sandbank and strikes fast, or stalks slowly with neck curved (species in general) [https://en.wikipedia.org/wiki/Grey_heron]",
+   "Flies with slow wingbeats and the neck drawn back in an S (species in general) [https://en.wikipedia.org/wiki/Grey_heron]",
+   "Hunting peaks around dawn and dusk; roosts in trees at night, often in groups (species in general) [https://en.wikipedia.org/wiki/Grey_heron]",
+   "Main call is a loud croaking 'fraaank' (species in general) [https://en.wikipedia.org/wiki/Grey_heron]",
+   "Nests colonially in tall trees, sometimes in mixed-species colonies [https://singaporebirds.com/species/grey-heron/]"
+  ],
+  "seasonality": "At this site: resident year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; the mixed heron breeding colony is reported active from April to August [https://www.ecologyasia.com/html-loc/sungei-buloh.htm].",
+  "conservation_status": "Least Concern (IUCN 2019, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Grey_heron].",
+  "animation_notes": "INTERPRETATION: Two to six birds visible at once, well spaced (20 m or more apart) along pond margins and sandbars; they do not flock while feeding. Loop: statue-still for 20 to 60 seconds with neck upright or coiled, one slow step, lean forward, lightning stab, lift a fish, swallow head-first, shake. Flight: heavy, slow, deep wingbeats low over the ponds with neck folded and legs trailing, giving a harsh 'fraaank'. In April to August add birds standing on bulky stick nests in the tops of tall waterside trees. Stands about 1 m tall, a little taller than a Great Egret and shorter than a Great-billed Heron.",
+  "facts": [
+   {
+    "text": "NParks lists the Grey Heron among the largest birds in Singapore; it hunts fish and crustaceans by 'stalk and stab'.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "It is 84-102 cm long with a 155-195 cm wingspan and weighs 1.02-2.08 kg.",
+    "source": "https://en.wikipedia.org/wiki/Grey_heron"
+   },
+   {
+    "text": "It usually feeds alone, standing or walking slowly at the water's edge.",
+    "source": "https://singaporebirds.com/species/grey-heron/"
+   },
+   {
+    "text": "A mixed Grey and Purple Heron breeding colony at the reserve is reported active from April to August.",
+    "source": "https://www.ecologyasia.com/html-loc/sungei-buloh.htm"
+   },
+   {
+    "text": "It flies with slow wingbeats and its neck retracted in an S-shape.",
+    "source": "https://en.wikipedia.org/wiki/Grey_heron"
+   },
+   {
+    "text": "684 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4954"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/grey-heron/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://www.inaturalist.org/taxa/4954",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://en.wikipedia.org/wiki/Grey_heron"
+  ],
+  "confidence_notes": "The heronry details (location on Route 2, April to August season) come from ecologyasia.com, a naturalist's website of uncertain date, not from NParks; the route numbering may be out of date. The trail guide's Main Bridge sentence lists herons and egrets together. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "great-egret",
+  "common_name": "Great Egret",
+  "scientific_name": "Ardea alba",
+  "inat_taxon_id": 144455,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Bangau Besar",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/great-egret/"
+   },
+   {
+    "name": "大白鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/great-egret/"
+   }
+  ],
+  "status_at_site": "Seasonal, native. NParks lists egrets among the reserve's seasonal migrants, September to March [https://www.nparks.gov.sg/sbwr]; common migrant in Singapore [https://singaporebirds.com/species/great-egret/]. A naturalist website instead calls Great Egrets resident at the reserve [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]. 641 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/144455].",
+  "where_seen": [
+   "Shallow sandbars of Sungei Buloh Besar seen from the Main Bridge, where herons and egrets (Little and Great Egret named) wade [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Trees around the Aerie Hide tower, where egrets are often seen perched [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Photographed at 'SBWR' in the Singapore Birds Project species account [https://singaporebirds.com/species/great-egret/]"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "mudflat-or-beach",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: inland and coastal wetlands, mangroves and mudflats [https://singaporebirds.com/species/great-egret/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "85-102",
+   "height_cm": "up to 100",
+   "wingspan_cm": "131-170",
+   "weight": "700-1500 g",
+   "notes": "Length 85-102 cm [https://singaporebirds.com/species/great-egret/]; Wikipedia gives 80-104 cm, standing height up to 1 m, and the wingspan and weight shown, and notes that the Asian subspecies A. a. modesta is the smallest [https://en.wikipedia.org/wiki/Great_egret], so birds here are likely toward the lower end."
+  },
+  "appearance": "The largest white egret: all white with a heavy yellow bill, black legs and feet, and a long neck held in a strongly kinked S. The gape line extends behind the eye, which separates it from the Medium Egret. Breeding adults have long back plumes, a black bill and reddish legs; juveniles look like non-breeding adults [https://singaporebirds.com/species/great-egret/]. Sexes alike [https://en.wikipedia.org/wiki/Great_egret].",
+  "behaviour": [
+   "Hunts by wading in shallow water, mainly for fish, also frogs, aquatic invertebrates and snakes [https://singaporebirds.com/species/great-egret/]",
+   "Walks with the neck extended and wings held close; flies slowly with the neck retracted (species in general) [https://en.wikipedia.org/wiki/Great_egret]",
+   "Normally quiet; gives a low hoarse croak when disturbed (species in general) [https://en.wikipedia.org/wiki/Great_egret]",
+   "At this site: egrets wade on shallow sandbars near the Main Bridge and perch in trees near the Aerie Hide; a tree can look white with roosting egrets [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]"
+  ],
+  "seasonality": "At this site: NParks lists egrets as seasonal migrants present September to March [https://www.nparks.gov.sg/sbwr]. Species-specific first and last dates were not found in the sources fetched.",
+  "conservation_status": "Least Concern (IUCN; Wikipedia cites the BirdLife International assessment of 2025) [https://en.wikipedia.org/wiki/Great_egret].",
+  "animation_notes": "INTERPRETATION: Two to five birds, each alone in knee-deep water at pond edges and on sandbars, often near smaller Little Egrets so the size difference shows (Great is roughly half as long again). Loop: long motionless wait with the neck in a kinked S, slow stride, neck slowly uncoils forward and tilts, sudden strike, fish swallowed. Much slower and more statuesque than the busy Little Egret. Flight is slow and buoyant with neck folded and black legs trailing. Use yellow bill and black legs (non-breeding dress) for September to March.",
+  "facts": [
+   {
+    "text": "The Great Egret is 85-102 cm long, all white with a heavy yellow bill and black legs when not breeding.",
+    "source": "https://singaporebirds.com/species/great-egret/"
+   },
+   {
+    "text": "Wingspan is 131-170 cm and weight 700-1,500 g; the Asian subspecies modesta is the smallest.",
+    "source": "https://en.wikipedia.org/wiki/Great_egret"
+   },
+   {
+    "text": "Its gape line extends behind the eye and its neck is strongly kinked, unlike the Medium Egret.",
+    "source": "https://singaporebirds.com/species/great-egret/"
+   },
+   {
+    "text": "Egrets are among the reserve's seasonal migrants, present September to March.",
+    "source": "https://www.nparks.gov.sg/sbwr"
+   },
+   {
+    "text": "641 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/144455"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/great-egret/",
+   "https://www.nparks.gov.sg/sbwr",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://www.inaturalist.org/taxa/144455",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://en.wikipedia.org/wiki/Great_egret"
+  ],
+  "confidence_notes": "Resident-versus-migrant status at the site conflicts between sources (NParks and Singapore Birds Project: migrant; ecologyasia.com: resident). No site counts or dates for this species. Measurements cover all subspecies worldwide. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "asian-openbill",
+  "common_name": "Asian Openbill",
+  "scientific_name": "Anastomus oscitans",
+  "inat_taxon_id": 4775,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Upih-Siput Asia",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/asian-openbill/"
+   },
+   {
+    "name": "钳嘴鹳",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/asian-openbill/"
+   }
+  ],
+  "status_at_site": "Irregular visitor, native to mainland Asia. The Singapore Birds Project rates it a rare migrant in Singapore that arrives through occasional southward dispersal from breeding areas in the Indian subcontinent, Thailand and Indochina [https://singaporebirds.com/species/asian-openbill/]. None of the NParks reserve pages fetched mention it, so the evidence for the site is the iNaturalist record count: 592 research-grade records nearby [https://www.inaturalist.org/taxa/4775].",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-high",
+   "water-edge",
+   "grass-and-low-plants",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Species in general: freshwater marshes and flooded fields [https://singaporebirds.com/species/asian-openbill/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "68-81",
+   "height_cm": 68,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Size 68-81 cm [https://singaporebirds.com/species/asian-openbill/]; Wikipedia gives about 81 cm long and 68 cm high and no wingspan or weight [https://en.wikipedia.org/wiki/Asian_openbill]."
+  },
+  "appearance": "A smallish stork, greyish-white with black flight feathers and tail and long pinkish-grey legs. Adults have a visible gap between the closed mandibles; juveniles are browner grey and lack the gap, which develops with age [https://singaporebirds.com/species/asian-openbill/] [https://en.wikipedia.org/wiki/Asian_openbill]. Breeding birds are whiter with glossy black wings and tail; non-breeding birds are smoky grey [https://en.wikipedia.org/wiki/Asian_openbill].",
+  "behaviour": [
+   "A broad-winged soaring bird that depends on thermals for sustained flight and flies with the neck stretched out (species in general) [https://en.wikipedia.org/wiki/Asian_openbill]",
+   "Usually in flocks, though single birds are not unusual; groups may forage close together (species in general) [https://en.wikipedia.org/wiki/Asian_openbill]",
+   "Feeds mainly on large snails, especially apple snails, pulling the body out with the bill tip while the bill is under water; also makes rapid vertical jabs in shallow water (species in general) [https://en.wikipedia.org/wiki/Asian_openbill]",
+   "Feeds loosely alongside herons and egrets [https://singaporebirds.com/species/asian-openbill/]",
+   "Largely silent away from the nest (species in general) [https://en.wikipedia.org/wiki/Asian_openbill]",
+   "Makes long-distance movements in response to weather and food supply; a bird ringed in Thailand was recovered 1,500 km west in Bangladesh (species in general) [https://en.wikipedia.org/wiki/Asian_openbill]"
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN; Wikipedia cites the BirdLife International assessment of 2025) [https://en.wikipedia.org/wiki/Asian_openbill].",
+  "animation_notes": "INTERPRETATION: Treat as an occasional spectacle rather than a fixture. Best shown as a flock of 10 to 50 circling high on a late-morning thermal over the reserve, broad black-and-grey wings held flat, necks and legs stretched out, drifting slowly. Optional ground group: 5 to 15 birds standing upright and close together at a freshwater pond margin or wet grass, walking slowly with the bill tip in the water and making quick vertical jabs. Silent. Stands about 68 cm tall, clearly smaller than the Milky and Painted Storks.",
+  "facts": [
+   {
+    "text": "The Asian Openbill is a rare migrant to Singapore, arriving by occasional dispersal south from its breeding range.",
+    "source": "https://singaporebirds.com/species/asian-openbill/"
+   },
+   {
+    "text": "It is about 81 cm long and 68 cm tall.",
+    "source": "https://en.wikipedia.org/wiki/Asian_openbill"
+   },
+   {
+    "text": "Adults have a gap between the mandibles; young birds lack it.",
+    "source": "https://en.wikipedia.org/wiki/Asian_openbill"
+   },
+   {
+    "text": "It feeds mainly on large snails such as apple snails.",
+    "source": "https://en.wikipedia.org/wiki/Asian_openbill"
+   },
+   {
+    "text": "It soars on thermals with its neck outstretched and is usually seen in flocks.",
+    "source": "https://en.wikipedia.org/wiki/Asian_openbill"
+   },
+   {
+    "text": "592 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4775"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/asian-openbill/",
+   "https://www.inaturalist.org/taxa/4775",
+   "https://en.wikipedia.org/wiki/Asian_openbill"
+  ],
+  "confidence_notes": "Weakest site evidence on this list: no fetched source describes where, when or in what numbers openbills occur at Sungei Buloh; presence rests on the iNaturalist count. Months, flock sizes and feeding spots at the site are unsourced, so seasonality is null. No wingspan or weight found. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "pink-necked-green-pigeon",
+  "common_name": "Pink-necked Green-Pigeon",
+  "scientific_name": "Treron vernans",
+  "inat_taxon_id": 3393,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Punai Kocok",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/pink-necked-green-pigeon/"
+   },
+   {
+    "name": "红颈绿鸠",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/pink-necked-green-pigeon/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it among the reserve's year-round birds [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; very common resident in Singapore [https://singaporebirds.com/species/pink-necked-green-pigeon/]. 546 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/3393].",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: forests, mangroves, wooded areas, gardens and parks [https://singaporebirds.com/species/pink-necked-green-pigeon/].",
+  "elevation_or_depth_range": "Species in general: mainly lowland and coastal, reaching 300 m in the Philippines, 750 m in Borneo and 1,200 m in Sulawesi [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon].",
+  "size": {
+   "length_cm": "26.5-32",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "105-160 g",
+   "notes": "Length 26.5-32 cm [https://singaporebirds.com/species/pink-necked-green-pigeon/]; Wikipedia gives 25-30 cm and the weight shown [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon]. No wingspan found."
+  },
+  "appearance": "Male: grey head, pale pink neck and upper breast, an orange patch on the lower breast, light green wings and underparts, chestnut under the tail. Female: uniform light green. Juveniles resemble females, young males soon showing patches of adult colour [https://singaporebirds.com/species/pink-necked-green-pigeon/]. The male has black primaries, yellow-edged tertials and a grey tail with a black band [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon].",
+  "behaviour": [
+   "Arboreal; seldom comes to the ground except to drink [https://singaporebirds.com/species/pink-necked-green-pigeon/]",
+   "Forms foraging flocks of 20 to 30, especially at fruiting trees [https://singaporebirds.com/species/pink-necked-green-pigeon/]; flocks of up to about 70 where food is abundant, and communal roosts of hundreds (species in general) [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon]",
+   "Eats mainly fruit, especially figs, taken in the mid-canopy (species in general) [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon]",
+   "Not very vocal: the male gives a three-part whistle ending in a coo, and there is a rasping 'krrak krrak'; calls mostly at roosts and at food (species in general) [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon]",
+   "Nest is a flimsy twig platform 1 to 10 m up in a tree or shrub; the male sits by day and the female by night (species in general) [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon]"
+  ],
+  "seasonality": "At this site: resident, seen year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Species in general: no defined breeding season [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon].",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Pink-necked_green_pigeon].",
+  "animation_notes": "INTERPRETATION: A flock of 8 to 25 in the crown of one fruiting tree (a fig is ideal) on the landward side of the trails, plus the odd pair on a bare treetop twig in early morning sun. Loop: birds clamber slowly along thin branches, stretch or hang to pluck a fruit and swallow it whole, then sit still; green plumage makes them hard to pick out until they move. Every few minutes the group bursts out together in fast, direct flight to another tree. Mix males and females about equally so the pink and orange breast shows on some birds. Never on the ground or mud.",
+  "facts": [
+   {
+    "text": "Males have a grey head, pink neck and orange breast patch; females are uniform light green.",
+    "source": "https://singaporebirds.com/species/pink-necked-green-pigeon/"
+   },
+   {
+    "text": "It forms foraging flocks of 20 to 30, especially at fruiting trees, and seldom comes to the ground except to drink.",
+    "source": "https://singaporebirds.com/species/pink-necked-green-pigeon/"
+   },
+   {
+    "text": "It weighs about 105-160 g and feeds mainly on fruit, especially figs.",
+    "source": "https://en.wikipedia.org/wiki/Pink-necked_green_pigeon"
+   },
+   {
+    "text": "Communal roosts can hold hundreds of birds.",
+    "source": "https://en.wikipedia.org/wiki/Pink-necked_green_pigeon"
+   },
+   {
+    "text": "NParks lists it among the birds seen year-round at the reserve.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "546 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3393"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/pink-necked-green-pigeon/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.inaturalist.org/taxa/3393",
+   "https://en.wikipedia.org/wiki/Pink-necked_green_pigeon"
+  ],
+  "confidence_notes": "No named spots, flock sizes or food trees at the reserve were found; where_seen is empty. NParks describes the male's neck as purple, the Singapore Birds Project as pale pink. No wingspan found. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "eurasian-whimbrel",
+  "common_name": "Eurasian Whimbrel",
+  "scientific_name": "Numenius phaeopus",
+  "inat_taxon_id": 3901,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kendi Gajah Erasia",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/eurasian-whimbrel/"
+   },
+   {
+    "name": "中杓鹬",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/eurasian-whimbrel/"
+   }
+  ],
+  "status_at_site": "Seasonal migrant, native. NParks calls it a frequent winter visitor and passage migrant, with a peak count of more than 440 in November 2003 and about 200 to 300 recorded in recent migratory months [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]. Common migrant in Singapore [https://singaporebirds.com/species/eurasian-whimbrel/]. 541 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/3901].",
+  "where_seen": [
+   "Migratory Bird Trail, which circles the Buloh Tidal Ponds: NParks calls it the best place in the reserve for migratory birds [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Main Hide (1A), a two-storey hide facing the two main ponds: recommended for migratory shorebirds at high tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Screen 1.2 (closer views of shorebirds) and Hide 1C (a long, quieter hide where shorebirds are less disturbed) on Route 1 [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Mandai mudflat, a separate site linked to the reserve, where shorebirds that roost in the reserve feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]",
+   "Photographed at Sungei Buloh Wetland Reserve in the Singapore Birds Project species account [https://singaporebirds.com/species/eurasian-whimbrel/]"
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: tidal mudflats, rocky and sandy beaches, salt marshes and mangrove swamps [https://singaporebirds.com/species/eurasian-whimbrel/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "40-46",
+   "height_cm": null,
+   "wingspan_cm": "75-90",
+   "weight": "270-493 g",
+   "notes": "Length 40-46 cm [https://singaporebirds.com/species/eurasian-whimbrel/]; Wikipedia gives 37-47 cm and the wingspan and weight shown [https://en.wikipedia.org/wiki/Eurasian_whimbrel]."
+  },
+  "appearance": "Large greyish-brown wader with a long down-curved bill, a dark crown split by a pale central stripe, a dark eye-stripe and broad whitish eyebrow, a streaked buff-white neck and breast, and grey legs [https://singaporebirds.com/species/eurasian-whimbrel/]. NParks describes the bill as about twice the length of the head and the legs as bluish-grey [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]. The bill has a kink rather than a smooth curve [https://en.wikipedia.org/wiki/Eurasian_whimbrel]. No seasonal or sex differences in plumage were described in the sources fetched.",
+  "behaviour": [
+   "Gregarious; feeds by probing, mainly for crabs, worms and molluscs [https://singaporebirds.com/species/eurasian-whimbrel/]",
+   "At this site: NParks describes it picking worms from deep in the mud with its long bill [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Also picks small crabs off the surface (species in general) [https://en.wikipedia.org/wiki/Eurasian_whimbrel]",
+   "At this site: named as one of the shorebirds that feed at Mandai Mangrove and mudflat [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]",
+   "At this site (all shorebirds): radio-tracking and surveys of flagged birds found that most roost in the reserve at high tide and fly to the Mandai mudflat to feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]",
+   "At this site (all shorebirds): pond water levels are adjusted so that at least one pond keeps exposed mud, which is why birds gather in front of the Main Hide at high tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]; a naturalist website says this is done with sluice gates on the old prawn ponds [https://www.ecologyasia.com/html-loc/sungei-buloh.htm], and a local naturalist's blog likewise says one pond near the Main Hide is kept low so birds gather there at high tide [https://wildshores.blogspot.com/2018/01/singapore-is-shorebird-central.html]",
+   "Usual call is a rippling whistle (species in general) [https://en.wikipedia.org/wiki/Eurasian_whimbrel]",
+   "Of five adults satellite-tracked from Singapore (three caught at Sungei Buloh), four followed the East Asian-Australasian Flyway via the Yellow Sea to breed east of the Taimyr Peninsula and one crossed the Himalayas [https://www.eaaflyway.net/?p=56753]"
+  ],
+  "seasonality": "At this site: frequent winter visitor and passage migrant, with the highest count on record in November [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]. At this site: NParks says migratory shorebirds are best seen from August to April [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; its trail guide says birds arrive around August/September, some moving on to Indonesia, Australia and New Zealand, and those that winter stay until March/April [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. The NParks reserve page gives the core season as September to March [https://www.nparks.gov.sg/sbwr].",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Eurasian_whimbrel]. The Singapore Birds Project page displays 'Not evaluated', probably reflecting the 2019 split from the Hudsonian Whimbrel [https://singaporebirds.com/species/eurasian-whimbrel/] [https://en.wikipedia.org/wiki/Eurasian_whimbrel].",
+  "animation_notes": "INTERPRETATION: The big, long-billed wader that anchors the roost. At high tide show a flock of 50 to 250 standing shoulder to shoulder on the exposed mud bar and in ankle-deep water in front of the Main Hide, taller than the redshanks and plovers around them; most rest with the bill tucked into the back feathers, a few walk about. Feeding loop on soft mud: steady walk, pause, bill pushed deep at an angle, a twist, and a worm or small crab pulled out and swallowed. Flocks arrive and leave in loose lines low over the mangrove with quick wingbeats and a rippling whistled call. Present August to April, most numerous around October to December.",
+  "facts": [
+   {
+    "text": "The peak Whimbrel count at the reserve was more than 440 in November 2003; about 200 to 300 are recorded in recent migratory months.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "Its down-curved bill is about twice the length of its head and its legs are bluish-grey.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "It is 37-47 cm long with a 75-90 cm wingspan and weighs 270-493 g.",
+    "source": "https://en.wikipedia.org/wiki/Eurasian_whimbrel"
+   },
+   {
+    "text": "It feeds by probing, mainly on crabs, worms and molluscs.",
+    "source": "https://singaporebirds.com/species/eurasian-whimbrel/"
+   },
+   {
+    "text": "Four of five Whimbrels tracked from Singapore migrated along the East Asian-Australasian Flyway to breed east of the Taimyr Peninsula; one crossed the Himalayas on the Central Asian Flyway.",
+    "source": "https://www.eaaflyway.net/?p=56753"
+   },
+   {
+    "text": "541 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3901"
+   },
+   {
+    "text": "About 2,000 migratory shorebirds of more than 40 species use Sungei Buloh Wetland Reserve and Chek Jawa each migratory season.",
+    "source": "https://www.eaaflyway.net/?p=56753"
+   },
+   {
+    "text": "Most shorebirds roost in the reserve at high tide and fly to the Mandai mudflat to feed at low tide, according to radio-tracking and flagged-bird surveys.",
+    "source": "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm"
+   },
+   {
+    "text": "The Main Hide (1A) faces the two main ponds and is best for shorebirds at high tide; water levels are managed so at least one pond keeps exposed mudflat.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "The reserve is recognised as a site of international importance for migratory birds and belongs to the East Asian Australasian Shorebird Site Network.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/eurasian-whimbrel/",
+   "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve",
+   "https://www.inaturalist.org/taxa/3901",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm",
+   "https://en.wikipedia.org/wiki/Eurasian_whimbrel",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://wildshores.blogspot.com/2018/01/singapore-is-shorebird-central.html",
+   "https://www.eaaflyway.net/?p=56753",
+   "https://www.nparks.gov.sg/sbwr"
+  ],
+  "confidence_notes": "Exact first-arrival and last-departure dates for Whimbrel at the site were not found; the August to April window is NParks' general statement for shorebirds. The 'October to December' emphasis in the animation notes is an inference from the single November peak count. Subspecies at the site is not stated in the sources fetched. Call description is generic. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "common-sandpiper",
+  "common_name": "Common Sandpiper",
+  "scientific_name": "Actitis hypoleucos",
+  "inat_taxon_id": 3978,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kedidi-Kelicap Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/common-sandpiper/"
+   },
+   {
+    "name": "矶鹬",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/common-sandpiper/"
+   }
+  ],
+  "status_at_site": "Seasonal migrant, native. NParks includes it among the migratory shorebirds of the reserve [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching] [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]; very common migrant in Singapore [https://singaporebirds.com/species/common-sandpiper/]. 535 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/3978].",
+  "where_seen": [
+   "Near the water's edge [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Photographed at Sungei Buloh Wetland Reserve in the Singapore Birds Project species account [https://singaporebirds.com/species/common-sandpiper/]"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "mudflat-or-beach",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: edges of waterbodies of all kinds, including canals, drains, mudflats, reservoirs and ponds, plus rocky or sandy shores, estuaries and mangrove tidal creeks [https://singaporebirds.com/species/common-sandpiper/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "19-21",
+   "height_cm": null,
+   "wingspan_cm": "32-35",
+   "weight": null,
+   "notes": "Length 19-21 cm [https://singaporebirds.com/species/common-sandpiper/]; Wikipedia gives 18-20 cm and the wingspan shown, and no weight [https://en.wikipedia.org/wiki/Common_sandpiper]."
+  },
+  "appearance": "Small, short-legged sandpiper, brown above and clean white below, with a brownish patch on each side of the breast and a white wedge showing between that patch and the folded wing. In flight it shows a white wingbar and dark rump [https://singaporebirds.com/species/common-sandpiper/]. Legs are short and dull yellowish, the bill pale-based with a dark tip; juveniles are more heavily barred above with buff feather edges [https://en.wikipedia.org/wiki/Common_sandpiper].",
+  "behaviour": [
+   "At this site: seen near the water's edge, bobbing its tail as it moves slowly along [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "NParks describes a constant 'teetering', bobbing head and tail [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]",
+   "Mostly forages singly [https://singaporebirds.com/species/common-sandpiper/]; usually alone or in small groups and seldom joins mixed flocks (species in general) [https://en.wikipedia.org/wiki/Common_sandpiper]",
+   "Flies low over the water on sharp, stiff wingbeats [https://singaporebirds.com/species/common-sandpiper/] [https://en.wikipedia.org/wiki/Common_sandpiper]",
+   "Gives a high-pitched three-note call, often written 'twee-wee-wee', as it flies off [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]; usually vocal in flight [https://singaporebirds.com/species/common-sandpiper/]",
+   "Hunts by sight on the ground or in shallow water for insects, crustaceans and other invertebrates, and sometimes catches insects in flight (species in general) [https://en.wikipedia.org/wiki/Common_sandpiper]"
+  ],
+  "seasonality": "At this site: NParks says migratory shorebirds are best seen from August to April [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; its trail guide says birds arrive around August/September, some moving on to Indonesia, Australia and New Zealand, and those that winter stay until March/April [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. The NParks reserve page gives the core season as September to March [https://www.nparks.gov.sg/sbwr]. Species-specific dates at the site were not found.",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Common_sandpiper].",
+  "animation_notes": "INTERPRETATION: A loner of the margins, not part of the big roosting flock. Place single birds, 30 m or more apart, on the wet edge of pond banks, creek mud under mangrove roots, sluice walls and fallen logs at the waterline. Loop: walks with a crouched, horizontal carriage, rear end pumping up and down continuously, quick pecks at the surface. When approached it flicks away low over the water with shallow, flickering, stiff-winged beats and short glides on bowed wings, calling 'twee-wee-wee', and lands a little further along the bank, bobbing immediately. Smaller than a redshank (about two thirds its length). August to April.",
+  "facts": [
+   {
+    "text": "NParks identifies the Common Sandpiper by its 'teetering', bobbing head and tail, and its three-note 'twee-wee-wee' call as it flies off.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "It breeds in Central Asia and central and eastern Siberia and winters in East Asia, Southeast Asia and Australia.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "It is 19-21 cm long and mostly forages singly.",
+    "source": "https://singaporebirds.com/species/common-sandpiper/"
+   },
+   {
+    "text": "Wingspan is 32-35 cm; it flies stiff-winged low over the water.",
+    "source": "https://en.wikipedia.org/wiki/Common_sandpiper"
+   },
+   {
+    "text": "At the reserve it is seen near the water's edge, bobbing its tail while moving slowly.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "535 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3978"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/common-sandpiper/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve",
+   "https://www.inaturalist.org/taxa/3978",
+   "https://en.wikipedia.org/wiki/Common_sandpiper",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://www.nparks.gov.sg/sbwr"
+  ],
+  "confidence_notes": "No weight found. No species-specific arrival or departure months at the site; the general shorebird window is used. Placement on sluice walls and logs in the animation notes is interpretation. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "copper-throated-sunbird",
+  "common_name": "Copper-throated Sunbird",
+  "scientific_name": "Leptocoma calcostetha",
+  "inat_taxon_id": 145151,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kelicap Bakau",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/copper-throated-sunbird/"
+   },
+   {
+    "name": "铜喉花蜜鸟",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/copper-throated-sunbird/"
+   }
+  ],
+  "status_at_site": "Resident, native; a mangrove specialist. Uncommon resident in Singapore, in mangroves and coastal scrub, with several of the Singapore Birds Project's reference photos taken at Sungei Buloh [https://singaporebirds.com/species/copper-throated-sunbird/]. NParks lists sunbirds among the reserve's year-round birds [https://www.nparks.gov.sg/sbwr]. 509 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/145151].",
+  "where_seen": [
+   "Photographed at Sungei Buloh Wetland Reserve in several images of the Singapore Birds Project species account; no named spot given [https://singaporebirds.com/species/copper-throated-sunbird/]"
+  ],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: mangroves, plus coastal secondary forest and scrub near the shore [https://singaporebirds.com/species/copper-throated-sunbird/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 14,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Length 14 cm [https://singaporebirds.com/species/copper-throated-sunbird/]; Wikipedia gives 12.2-13 cm [https://en.wikipedia.org/wiki/Copper-throated_sunbird]. No wingspan or weight found."
+  },
+  "appearance": "Male: mostly black [https://en.wikipedia.org/wiki/Copper-throated_sunbird], with a relatively long tail, an iridescent green crown, shoulder patch and uppertail coverts, a copper-red throat, purple flanks and a black lower breast and belly. Female: brown above and yellow below with a grey head and white throat, which separates her from other female sunbirds in Singapore [https://singaporebirds.com/species/copper-throated-sunbird/]. The female has an incomplete white eye-ring; juveniles look like females but with a yellow throat [https://en.wikipedia.org/wiki/Copper-throated_sunbird].",
+  "behaviour": [
+   "Keeps mainly to the upper and middle storeys of vegetation, feeds on nectar from mangrove flowers and is very active [https://singaporebirds.com/species/copper-throated-sunbird/]",
+   "Darts between trees, hovers briefly to take nectar, and gleans small arthropods from twigs and leaves; the documented nectar source is Bruguiera mangrove flowers (species in general) [https://en.wikipedia.org/wiki/Copper-throated_sunbird]",
+   "Song is a melodious trill with squeaky notes; call a 'squee' falling slightly in pitch (species in general) [https://en.wikipedia.org/wiki/Copper-throated_sunbird]",
+   "Nest is pear-shaped, loosely woven of grass, fibres and hair with a side entrance, built by both sexes; eggs laid January to July (species in general) [https://en.wikipedia.org/wiki/Copper-throated_sunbird]"
+  ],
+  "seasonality": "Resident [https://singaporebirds.com/species/copper-throated-sunbird/]. Species in general: eggs laid January to July [https://en.wikipedia.org/wiki/Copper-throated_sunbird]. Site-specific months not found.",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Copper-throated_sunbird].",
+  "animation_notes": "INTERPRETATION: One male and one female working a flowering mangrove tree (a Bruguiera with hanging red or pale flowers) beside the boardwalk, 3 to 8 m up. Loop: perch beside a flower, lean in and probe with the curved bill for a second, hop or flit to the next flower, occasionally hover for half a second under a hanging flower, then dash off to the next tree with a thin squeaky call. The male should read as a small black bird until it turns in sunlight and the throat flashes copper and the crown green. Fast and restless; never still for more than two or three seconds.",
+  "facts": [
+   {
+    "text": "The Copper-throated Sunbird is an uncommon resident of mangroves and nearby coastal scrub in Singapore.",
+    "source": "https://singaporebirds.com/species/copper-throated-sunbird/"
+   },
+   {
+    "text": "The male has an iridescent green crown and a copper-red throat; the female is brown above and yellow below with a grey head and white throat.",
+    "source": "https://singaporebirds.com/species/copper-throated-sunbird/"
+   },
+   {
+    "text": "Its only documented nectar source is the mangrove genus Bruguiera; it also gleans arthropods.",
+    "source": "https://en.wikipedia.org/wiki/Copper-throated_sunbird"
+   },
+   {
+    "text": "It keeps mainly to the upper and middle storeys and is very active.",
+    "source": "https://singaporebirds.com/species/copper-throated-sunbird/"
+   },
+   {
+    "text": "509 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/145151"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/copper-throated-sunbird/",
+   "https://www.nparks.gov.sg/sbwr",
+   "https://www.inaturalist.org/taxa/145151",
+   "https://en.wikipedia.org/wiki/Copper-throated_sunbird"
+  ],
+  "confidence_notes": "No source fetched names specific spots at the reserve or which mangrove species it visits there; the Bruguiera link is from Wikipedia for the species in general. Length differs between sources (14 cm versus 12.2-13 cm). No weight found. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "buffy-fish-owl",
+  "common_name": "Buffy Fish-Owl",
+  "scientific_name": "Ketupa ketupu",
+  "inat_taxon_id": 20339,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Tumbuk-Ketampi Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/buffy-fish-owl/"
+   },
+   {
+    "name": "马来渔鸮",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/buffy-fish-owl/"
+   }
+  ],
+  "status_at_site": "Resident, native. Uncommon resident in Singapore, with Sungei Buloh among the sites where the Singapore Birds Project's photos were taken [https://singaporebirds.com/species/buffy-fish-owl/]. 484 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/20339].",
+  "where_seen": [
+   "Photographed at Sungei Buloh Wetland Reserve in the Singapore Birds Project species account; no named spot given [https://singaporebirds.com/species/buffy-fish-owl/]"
+  ],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "canopy",
+   "water-edge"
+  ],
+  "habitat": "Species in Singapore: forest, parks and gardens close to water, including rivers, reservoirs and coasts [https://singaporebirds.com/species/buffy-fish-owl/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "45.5-47",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "1028-2100 g",
+   "notes": "Length 45.5-47 cm [https://singaporebirds.com/species/buffy-fish-owl/]; Wikipedia gives 40-48 cm and the weight shown, and calls it the smallest fish owl; no wingspan given [https://en.wikipedia.org/wiki/Buffy_fish_owl]."
+  },
+  "appearance": "Buff-brown owl with yellow eyes, ear tufts, white eyebrows and a buff facial disc; upperparts buff streaked dark brown, underparts warm buff with fine dark streaks; legs unfeathered [https://singaporebirds.com/species/buffy-fish-owl/]. No sex or age differences were described in the sources fetched.",
+  "behaviour": [
+   "Normally solitary and most active at dawn and dusk; hunts from a perch or while standing in shallow water [https://singaporebirds.com/species/buffy-fish-owl/]",
+   "By day it shelters, often alone, in densely foliaged trees (species in general) [https://en.wikipedia.org/wiki/Buffy_fish_owl]",
+   "Hunts mostly from the bank, swooping down like a fish eagle without wetting its feathers, and also wades into shallow streams (species in general) [https://en.wikipedia.org/wiki/Buffy_fish_owl]",
+   "Eats mainly fish, frogs and small mammals [https://singaporebirds.com/species/buffy-fish-owl/], also crabs and small reptiles (species in general) [https://en.wikipedia.org/wiki/Buffy_fish_owl]",
+   "Calls include hissing, a rapid rattling 'kutook' repeated about seven times, and a loud 'pof-pof-pof'; pairs duet for minutes at a time before breeding (species in general) [https://en.wikipedia.org/wiki/Buffy_fish_owl]",
+   "Often nests on top of a large bird's-nest fern (Asplenium nidus); usually one egg (species in general) [https://en.wikipedia.org/wiki/Buffy_fish_owl]"
+  ],
+  "seasonality": "Resident [https://singaporebirds.com/species/buffy-fish-owl/]. Breeding months at the site not found.",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Buffy_fish_owl].",
+  "animation_notes": "INTERPRETATION: Daytime scene: a single owl (occasionally a pair a metre apart) sitting upright and motionless on a shaded horizontal branch 4 to 10 m up in a densely leaved tree near water, eyes half closed. Loop: slow blink, head swivels to follow a passer-by, a stretch of one wing, a shake of the feathers; nothing more. Dusk or dawn scene: the owl sits on a low branch, post or bank overhanging a pond or creek, stares down, then drops feet-first to snatch a fish from the surface and returns to the perch. About 46 cm tall when perched, similar in bulk to a large crow but much stockier.",
+  "facts": [
+   {
+    "text": "The Buffy Fish-Owl is an uncommon resident in Singapore, normally solitary and most active at dawn and dusk.",
+    "source": "https://singaporebirds.com/species/buffy-fish-owl/"
+   },
+   {
+    "text": "It is 45.5-47 cm long with yellow eyes, ear tufts and unfeathered legs.",
+    "source": "https://singaporebirds.com/species/buffy-fish-owl/"
+   },
+   {
+    "text": "It weighs 1,028-2,100 g and is the smallest of the fish owls.",
+    "source": "https://en.wikipedia.org/wiki/Buffy_fish_owl"
+   },
+   {
+    "text": "It hunts from a perch or the bank, swooping on fish without wetting its feathers, and also wades in shallow water.",
+    "source": "https://en.wikipedia.org/wiki/Buffy_fish_owl"
+   },
+   {
+    "text": "By day it shelters in densely foliaged trees, often alone.",
+    "source": "https://en.wikipedia.org/wiki/Buffy_fish_owl"
+   },
+   {
+    "text": "484 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/20339"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/buffy-fish-owl/",
+   "https://www.inaturalist.org/taxa/20339",
+   "https://en.wikipedia.org/wiki/Buffy_fish_owl"
+  ],
+  "confidence_notes": "No fetched source says where in the reserve the owls roost or breed, or how many pairs there are; the record count is high for an owl, which probably reflects birds found repeatedly at day roosts, but that is my inference. No wingspan found. Juvenile plumage not described in sources. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "milky-painted-stork",
+  "common_name": "Milky × Painted Stork",
+  "scientific_name": "Mycteria cinerea × leucocephala",
+  "inat_taxon_id": 1145969,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Upih Bakau (Milky Stork parent)",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/milky-stork/"
+   },
+   {
+    "name": "Upih Sawah (Painted Stork parent)",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/painted-stork/"
+   },
+   {
+    "name": "白鹮鹳 (Milky Stork parent)",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/milky-stork/"
+   },
+   {
+    "name": "彩鹳 (Painted Stork parent)",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/painted-stork/"
+   }
+  ],
+  "status_at_site": "Free-flying birds of captive origin, not natural migrants. Milky and Painted Storks have been kept together in captivity in Singapore and Malaysia since the late 1980s and hybridised whenever they shared an enclosure; a few hybrids escaped [https://www.science.nus.edu.sg/?p=2207]. Likely hybrids were already being reported at Sungei Buloh in 2007, when both parent species were being seen in Singapore mainly at this reserve [https://besgroup.org/2007/09/13/milky-x-painted-stork-hybrid/]. The Singapore Birds Project lists both parents as common introduced residents that flock together with their hybrids [https://singaporebirds.com/species/milky-stork/] [https://singaporebirds.com/species/painted-stork/]. 477 research-grade iNaturalist records of the hybrid near the site [https://www.inaturalist.org/taxa/1145969].",
+  "where_seen": [
+   "Sungei Buloh Wetland Reserve: the Singapore Birds Project's Milky Stork photo was taken here [https://singaporebirds.com/species/milky-stork/]",
+   "Reported in 2007 as occurring in Singapore mainly at Sungei Buloh Wetland Reserve; no named spot given [https://besgroup.org/2007/09/13/milky-x-painted-stork-hybrid/]"
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "air-high"
+  ],
+  "habitat": "Parent species in Singapore: mangroves, mudflats and coasts [https://singaporebirds.com/species/milky-stork/] [https://singaporebirds.com/species/painted-stork/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "93-102 (parent species; no measurements of hybrids found)",
+   "height_cm": "91-97 (Milky Stork); 93-102 (Painted Stork)",
+   "wingspan_cm": "150-160 (Painted Stork)",
+   "weight": "2-3.5 kg (Painted Stork)",
+   "notes": "No measurements of hybrids were found; figures are for the parents. Milky Stork 95-100 cm [https://singaporebirds.com/species/milky-stork/], standing 91-97 cm [https://en.wikipedia.org/wiki/Milky_stork]; Painted Stork 93-102 cm [https://singaporebirds.com/species/painted-stork/], wingspan 150-160 cm, weight 2-3.5 kg [https://en.wikipedia.org/wiki/Painted_stork]. Wikipedia's Milky Stork lead gives a 'wingspan' of 43.5-50 cm, which its own text shows is the folded wing length (435-500 mm), so it is not used [https://en.wikipedia.org/wiki/Milky_stork]."
+  },
+  "appearance": "Tall white stork with black flight feathers [https://en.wikipedia.org/wiki/Milky_stork], bare red facial skin and a yellow to pinkish-yellow bill [https://singaporebirds.com/species/milky-stork/]. A pure Milky Stork has a clean white breast, no pink flush on the inner wing and plain white upperwing coverts; a pure Painted Stork has a black breast-band barred with white, a bright pink flush on the tertials and wing coverts, and black-and-white spotted upperwing coverts [https://singaporebirds.com/species/milky-stork/] [https://singaporebirds.com/species/painted-stork/]. Hybrids show intermediate versions of these three features, for example a weak or broken breast-band or a faint pink wash [https://singaporebirds.com/species/painted-stork/] [https://www.science.nus.edu.sg/?p=2207]. Immatures of both parents are duller and browner [https://singaporebirds.com/species/milky-stork/] [https://singaporebirds.com/species/painted-stork/].",
+  "behaviour": [
+   "Gregarious; Milky, Painted and hybrid birds flock together [https://singaporebirds.com/species/milky-stork/] [https://singaporebirds.com/species/painted-stork/]",
+   "Feeds by touch: gropes with the bill partly open, probes mud holes for 5 to 32 seconds at a time, and stirs the bottom with one foot (Milky Stork in general) [https://en.wikipedia.org/wiki/Milky_stork]",
+   "Sweeps the half-open bill from side to side under water and stirs with the feet to flush fish, foraging in groups in shallow water (Painted Stork in general) [https://en.wikipedia.org/wiki/Painted_stork]",
+   "Soars on thermals, often in flocks of up to a dozen, mainly between 10:00 and 14:00 (Milky Stork in general) [https://en.wikipedia.org/wiki/Milky_stork]; flies with the neck outstretched (Painted Stork in general) [https://en.wikipedia.org/wiki/Painted_stork]",
+   "Take-off is contagious: when one bird leaves a feeding ground others follow (Milky Stork in general) [https://en.wikipedia.org/wiki/Milky_stork]",
+   "Usually silent away from the nest; bill-clattering at the nest (both parents in general) [https://en.wikipedia.org/wiki/Milky_stork] [https://en.wikipedia.org/wiki/Painted_stork]"
+  ],
+  "seasonality": "Free-flying resident population; the parents are listed as introduced residents rather than migrants [https://singaporebirds.com/species/milky-stork/]. Months of peak presence at the site were not found.",
+  "conservation_status": "The hybrid has no IUCN category. Parents: Milky Stork is Endangered (uplisted from Vulnerable in 2013; Wikipedia cites the 2023 assessment, with 1,200-1,850 mature individuals) [https://en.wikipedia.org/wiki/Milky_stork]; Painted Stork is Least Concern (2023, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Painted_stork]. A 2018 genetic study of 46 Milky Storks from Singapore found significant Painted Stork contamination, with almost half the birds unaffected, so hybrids are treated as a threat to the Milky Stork [https://www.science.nus.edu.sg/?p=2207].",
+  "animation_notes": "INTERPRETATION: A loose party of 5 to 15 tall white storks on open mud and in shin-deep water of the tidal ponds or the river flats, standing well above the egrets around them. Mix the look within the group: a few clean white birds (Milky-like), a few with a pink wash on the rear wing and a smudgy or broken dark breast-band (hybrids). Feeding loop: slow walk forward with the bill held open in the water, swung side to side, one foot raking the mud ahead, then a sudden snap shut and a head toss. Resting loop: hunched and still on the mud, neck drawn in. Late morning: the group takes off one after another and spirals up on a thermal with necks and legs outstretched, black trailing edges showing. Silent.",
+  "facts": [
+   {
+    "text": "Milky and Painted Storks have been kept together in captivity in Singapore and Malaysia since the late 1980s and hybridised; a few hybrids escaped.",
+    "source": "https://www.science.nus.edu.sg/?p=2207"
+   },
+   {
+    "text": "A study of 46 Milky Storks from Singapore found significant genomic contamination from Painted Storks; almost half showed none.",
+    "source": "https://www.science.nus.edu.sg/?p=2207"
+   },
+   {
+    "text": "In 2007 possible Milky x Painted hybrids were reported at Sungei Buloh and confirmed as hybrids by a Wetlands International waterbird officer.",
+    "source": "https://besgroup.org/2007/09/13/milky-x-painted-stork-hybrid/"
+   },
+   {
+    "text": "A pure Milky Stork needs all of: clean white breast, no pink flush on the inner wing, and clean white upperwing coverts.",
+    "source": "https://singaporebirds.com/species/milky-stork/"
+   },
+   {
+    "text": "Hybrids may show a weak breast-band.",
+    "source": "https://singaporebirds.com/species/painted-stork/"
+   },
+   {
+    "text": "Milky Storks feed mainly by touch and soar on thermals mainly between 10:00 and 14:00.",
+    "source": "https://en.wikipedia.org/wiki/Milky_stork"
+   },
+   {
+    "text": "The Milky Stork is Endangered, with an estimated 1,200-1,850 mature individuals in 2023.",
+    "source": "https://en.wikipedia.org/wiki/Milky_stork"
+   },
+   {
+    "text": "477 research-grade iNaturalist records of the hybrid near the site.",
+    "source": "https://www.inaturalist.org/taxa/1145969"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/milky-stork/",
+   "https://singaporebirds.com/species/painted-stork/",
+   "https://www.science.nus.edu.sg/?p=2207",
+   "https://besgroup.org/2007/09/13/milky-x-painted-stork-hybrid/",
+   "https://www.inaturalist.org/taxa/1145969",
+   "https://en.wikipedia.org/wiki/Milky_stork",
+   "https://en.wikipedia.org/wiki/Painted_stork"
+  ],
+  "confidence_notes": "This is a hybrid taxon: no source gives measurements, behaviour or counts for hybrids specifically, so size and behaviour are taken from the two parent species. The exact origin of the free-flying flock (which zoo or park, and when) is not stated in the sources fetched; the 2007 besgroup.org post is a naturalists' blog. Global Milky Stork population figures differ between sources (about 1,500 individuals per NUS in 2019; 1,200-1,850 mature individuals per Wikipedia citing 2023; 5,500 in the 2007 blog). Observers may log the same flock as Milky Stork, Painted Stork or hybrid, so the hybrid record count understates the flock. No site-specific feeding spots or tide preferences were found."
+ },
+ {
+  "slug": "house-crow",
+  "common_name": "House Crow",
+  "scientific_name": "Corvus splendens",
+  "inat_taxon_id": 8031,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Gagak Rumah",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/house-crow/"
+   },
+   {
+    "name": "家鸦",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/house-crow/"
+   }
+  ],
+  "status_at_site": "Introduced resident. Very common introduced resident in Singapore, in habitats that include mangroves [https://singaporebirds.com/species/house-crow/]; its native range is South Asia [https://en.wikipedia.org/wiki/House_crow]. None of the NParks reserve pages fetched mention it, so the evidence for the site is the iNaturalist record count: 426 research-grade records nearby [https://www.inaturalist.org/taxa/8031].",
+  "where_seen": [],
+  "habitat_zones": [
+   "tree-trunks-and-branches",
+   "ground-and-leaf-litter",
+   "mudflat-or-beach",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: widespread, including urban areas, gardens, scrubland and mangroves [https://singaporebirds.com/species/house-crow/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "40-43",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Length 40-43 cm [https://singaporebirds.com/species/house-crow/]; Wikipedia gives 40 cm and no wingspan or weight [https://en.wikipedia.org/wiki/House_crow]."
+  },
+  "appearance": "Slim black crow with a contrasting greyish collar covering the nape, mantle, neck and breast [https://singaporebirds.com/species/house-crow/]. Forehead, crown, throat and upper breast are glossy black, and wings, tail and legs black [https://en.wikipedia.org/wiki/House_crow]. No sex or age differences were described in the sources fetched.",
+  "behaviour": [
+   "Noisy, and roosts communally in large numbers [https://singaporebirds.com/species/house-crow/]",
+   "An opportunistic omnivorous scavenger: refuse, small reptiles and mammals, insects, eggs and nestlings, grain and fruit (species in general) [https://en.wikipedia.org/wiki/House_crow]",
+   "Voice is a harsh 'kaaw-kaaw' (species in general) [https://en.wikipedia.org/wiki/House_crow]",
+   "Builds a stick nest in a tree; peak breeding in India and Peninsular Malaysia is April to July (species in general) [https://en.wikipedia.org/wiki/House_crow]",
+   "A density of 190 birds per square kilometre was recorded in Singapore in 2001 [https://en.wikipedia.org/wiki/House_crow]"
+  ],
+  "seasonality": "Resident [https://singaporebirds.com/species/house-crow/]. Species in general: peak breeding April to July in Peninsular Malaysia and India [https://en.wikipedia.org/wiki/House_crow].",
+  "conservation_status": "Least Concern (IUCN 2018, as cited by Wikipedia) [https://en.wikipedia.org/wiki/House_crow]. Introduced, not native, in Singapore [https://singaporebirds.com/species/house-crow/].",
+  "animation_notes": "INTERPRETATION: Background scavenger in small numbers: 2 to 6 birds. Place them on exposed mud near the mangrove edge at low tide, on handrails and treetops, and flying over in ones and twos. Loop: confident walk with an occasional sideways hop, head cocking, picking at stranded items on the mud, then flying up to a branch to call 'kaaw-kaaw' with the body bowing forward on each note. Direct, steady flapping flight. Towards dusk show loose streams of crows crossing the sky toward a roost. The grey neck and breast should contrast with the black cap, wings and tail.",
+  "facts": [
+   {
+    "text": "The House Crow is a very common introduced resident in Singapore, found in urban areas, gardens, scrub and mangroves.",
+    "source": "https://singaporebirds.com/species/house-crow/"
+   },
+   {
+    "text": "It is 40-43 cm long, blackish with a greyish collar over the nape, mantle, neck and breast.",
+    "source": "https://singaporebirds.com/species/house-crow/"
+   },
+   {
+    "text": "It is native to South Asia and was spread to other regions by shipping.",
+    "source": "https://en.wikipedia.org/wiki/House_crow"
+   },
+   {
+    "text": "A density of 190 House Crows per square kilometre was recorded in Singapore in 2001.",
+    "source": "https://en.wikipedia.org/wiki/House_crow"
+   },
+   {
+    "text": "426 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/8031"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/house-crow/",
+   "https://en.wikipedia.org/wiki/House_crow",
+   "https://www.inaturalist.org/taxa/8031"
+  ],
+  "confidence_notes": "No fetched source describes House Crows at Sungei Buloh; presence, numbers and placement there rest on the iNaturalist count and on general habits. Feeding on mud at the mangrove edge is interpretation. No wingspan or weight found. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "medium-egret",
+  "common_name": "Medium Egret",
+  "scientific_name": "Ardea intermedia",
+  "inat_taxon_id": 558445,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Bangau Sederhana",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/medium-egret/"
+   },
+   {
+    "name": "中白鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/medium-egret/"
+   }
+  ],
+  "status_at_site": "Seasonal, native. Common migrant in Singapore, mainly in inland freshwater habitats and marshy grassland and only occasionally in mangroves and on mudflats [https://singaporebirds.com/species/medium-egret/]; NParks lists egrets among the reserve's seasonal migrants, September to March [https://www.nparks.gov.sg/sbwr]. 356 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/558445].",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "grass-and-low-plants",
+   "mudflat-or-beach"
+  ],
+  "habitat": "Species in Singapore: inland freshwater habitats and marshy grasslands; occasionally mangroves and mudflats [https://singaporebirds.com/species/medium-egret/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "65-72",
+   "height_cm": null,
+   "wingspan_cm": "105-115",
+   "weight": "about 400 g",
+   "notes": "Length 65-72 cm [https://singaporebirds.com/species/medium-egret/]; Wikipedia gives 56-72 cm and the wingspan and weight shown [https://en.wikipedia.org/wiki/Medium_egret]."
+  },
+  "appearance": "All-white egret between Little and Great in size, with black legs and feet and a yellow bill when not breeding. Compared with the Great Egret it is smaller, with a slimmer bill, a less kinked neck and a gape line that stops below the eye. Breeding adults grow plumes and the bill gains black on the tip and ridge; juveniles look like non-breeding adults [https://singaporebirds.com/species/medium-egret/]. Breeding plumes are loose and filamentous on breast and back [https://en.wikipedia.org/wiki/Medium_egret].",
+  "behaviour": [
+   "Often hunts and roosts with other egrets and herons [https://singaporebirds.com/species/medium-egret/]",
+   "Forages by standing and walking slowly, then lunging at prey: fish, frogs, insects and crustaceans [https://singaporebirds.com/species/medium-egret/]",
+   "Stalks methodically, upright, with the neck extended forward (species in general) [https://en.wikipedia.org/wiki/Medium_egret]"
+  ],
+  "seasonality": "At this site: NParks lists egrets as seasonal migrants present September to March [https://www.nparks.gov.sg/sbwr]. Species-specific dates were not found.",
+  "conservation_status": "Least Concern (IUCN 2020, as cited by Wikipedia; that assessment predates the 2023 split of the Intermediate Egret into three species) [https://en.wikipedia.org/wiki/Medium_egret].",
+  "animation_notes": "INTERPRETATION: Scarcer than the other two white egrets here; show one to three birds at most, preferably at the grassy margin of a freshwater pond or wet grass rather than open tidal mud, sometimes alongside Great Egrets. Loop: upright, unhurried walk through shallow water or wet grass with the neck held forward in a gentle curve (not sharply kinked), pause, quick lunge. Size it clearly between the Little and Great Egret, with a shorter, neater yellow bill and no yellow feet.",
+  "facts": [
+   {
+    "text": "The Medium Egret is 65-72 cm long, all white with black legs and a yellow bill when not breeding.",
+    "source": "https://singaporebirds.com/species/medium-egret/"
+   },
+   {
+    "text": "Its gape line does not extend past the eye and its neck is less kinked than a Great Egret's.",
+    "source": "https://singaporebirds.com/species/medium-egret/"
+   },
+   {
+    "text": "Wingspan is 105-115 cm and weight about 400 g.",
+    "source": "https://en.wikipedia.org/wiki/Medium_egret"
+   },
+   {
+    "text": "The IOC split the Intermediate Egret into Medium, Yellow-billed and Plumed Egrets on 26 September 2023.",
+    "source": "https://en.wikipedia.org/wiki/Medium_egret"
+   },
+   {
+    "text": "356 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/558445"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/medium-egret/",
+   "https://www.nparks.gov.sg/sbwr",
+   "https://www.inaturalist.org/taxa/558445",
+   "https://en.wikipedia.org/wiki/Medium_egret"
+  ],
+  "confidence_notes": "No fetched source describes Medium Egrets at Sungei Buloh specifically; site presence rests on the iNaturalist count plus NParks' general statement about egrets. Formerly called Intermediate Egret; older site literature will use that name. Flight and calls were not described in the sources fetched. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "white-breasted-waterhen",
+  "common_name": "White-breasted Waterhen",
+  "scientific_name": "Amaurornis phoenicurus",
+  "inat_taxon_id": 199,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Ruak-ruak Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/white-breasted-waterhen/"
+   },
+   {
+    "name": "白胸苦恶鸟",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/white-breasted-waterhen/"
+   }
+  ],
+  "status_at_site": "Resident, native. Very common resident in Singapore, in parks, gardens, freshwater wetlands and mangroves [https://singaporebirds.com/species/white-breasted-waterhen/]; the NParks trail guide lists it among the birds to look for at the start of Route 1 [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. 335 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/199].",
+  "where_seen": [
+   "Around the Main Bridge at the start of Route 1, where the NParks trail guide lists it, noting that it is mainly a bird of freshwater marsh [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]"
+  ],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "water-edge",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in Singapore: parks, gardens, freshwater wetlands and mangroves [https://singaporebirds.com/species/white-breasted-waterhen/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "28.5-36",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Length 28.5-36 cm [https://singaporebirds.com/species/white-breasted-waterhen/]; Wikipedia gives 32 cm and no weight; females slightly smaller [https://en.wikipedia.org/wiki/White-breasted_waterhen]."
+  },
+  "appearance": "Adult: dark slaty-grey above with a clean white face, throat and underparts, a yellowish-green bill with a red base, and yellow legs. Juvenile: browner above with dark spots on the ear coverts, less white over the eye and a duller bill [https://singaporebirds.com/species/white-breasted-waterhen/]. Lower belly and undertail are cinnamon or white; chicks are black and downy; sexes look alike [https://en.wikipedia.org/wiki/White-breasted_waterhen].",
+  "behaviour": [
+   "Not shy; sometimes swims [https://singaporebirds.com/species/white-breasted-waterhen/]",
+   "Walks with the tail held upright and jerked at each step (species in general) [https://en.wikipedia.org/wiki/White-breasted_waterhen]",
+   "Forages by walking slowly along water edges, mostly on the ground but sometimes climbing low vegetation, probing mud or shallow water and picking food by sight (species in general) [https://en.wikipedia.org/wiki/White-breasted_waterhen]",
+   "Usually seen singly or in pairs (species in general) [https://en.wikipedia.org/wiki/White-breasted_waterhen]",
+   "Mainly active around dawn and dusk, when it is noisy; gives loud, repetitive croaking calls in the breeding season after the first rains (species in general) [https://en.wikipedia.org/wiki/White-breasted_waterhen]",
+   "Eats worms, insects and grass seeds [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]"
+  ],
+  "seasonality": "Resident [https://singaporebirds.com/species/white-breasted-waterhen/]. Species in general: eggs mainly June to October [https://en.wikipedia.org/wiki/White-breasted_waterhen]; Singapore breeding months not found.",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/White-breasted_waterhen].",
+  "animation_notes": "INTERPRETATION: One bird or a pair on the ground at the trail edge, on short grass beside the freshwater ponds, or on mud under bushes near the Main Bridge. Loop: high-stepping chicken-like walk with head nodding and the short tail cocked and flicking, showing cinnamon underneath; pecks at the ground; freezes when a visitor nears, then runs with long strides into cover. Early morning and dusk: add loud croaking and chuckling from inside vegetation. Optionally a pair with 2 to 4 tiny black chicks following closely.",
+  "facts": [
+   {
+    "text": "The White-breasted Waterhen is a very common resident in Singapore, 28.5-36 cm long, with a white face and underparts and dark slaty upperparts.",
+    "source": "https://singaporebirds.com/species/white-breasted-waterhen/"
+   },
+   {
+    "text": "The NParks trail guide describes it as mainly a bird of freshwater marsh that eats worms, insects and grass seeds.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "It walks with its tail held upright and jerking, and is usually seen singly or in pairs.",
+    "source": "https://en.wikipedia.org/wiki/White-breasted_waterhen"
+   },
+   {
+    "text": "It is mainly crepuscular and gives loud, repetitive croaking calls.",
+    "source": "https://en.wikipedia.org/wiki/White-breasted_waterhen"
+   },
+   {
+    "text": "335 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/199"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/white-breasted-waterhen/",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://www.inaturalist.org/taxa/199",
+   "https://en.wikipedia.org/wiki/White-breasted_waterhen"
+  ],
+  "confidence_notes": "Only one site-specific mention (NParks trail guide, Main Bridge station). No weight or wingspan found. Breeding months are from Wikipedia for the species in general and probably reflect South Asia. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "purple-heron",
+  "common_name": "Purple Heron",
+  "scientific_name": "Ardea purpurea",
+  "inat_taxon_id": 4951,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pucung Serandau",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/purple-heron/"
+   },
+   {
+    "name": "草鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/purple-heron/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it among the reserve's year-round birds and among the largest birds in Singapore [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; common resident in Singapore [https://singaporebirds.com/species/purple-heron/]. A naturalist website reports that Purple Herons nest in the reserve's heronry, with hundreds of nests in a mixed colony with Grey Herons, breeding April to August [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]. 335 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/4951].",
+  "where_seen": [
+   "The heronry beside Route 2, where Purple Herons nest [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]",
+   "Shallow sandbars of Sungei Buloh Besar seen from the Main Bridge, where herons and egrets wade [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Freshwater Hide (2A), overlooking a reed pond used by herons, bitterns and other waterbirds [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "grass-and-low-plants",
+   "canopy",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: well-vegetated freshwater wetlands, marshes and lakes; occasionally coastal wetlands and mangroves [https://singaporebirds.com/species/purple-heron/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "78-90",
+   "height_cm": "70-94",
+   "wingspan_cm": "120-152",
+   "weight": "0.5-1.35 kg",
+   "notes": "Length 78-90 cm [https://singaporebirds.com/species/purple-heron/]; Wikipedia gives 78-97 cm, standing height 70-94 cm, and the wingspan and weight shown [https://en.wikipedia.org/wiki/Purple_heron]."
+  },
+  "appearance": "Slender, snake-necked heron. Adult: black crown and nape plumes, rufous-chestnut neck with bold black lines down the sides of head and neck, dark chestnut-maroon underparts, greyish upperparts, and yellowish-orange bill and legs. Juvenile: brownish-orange overall without the black head and neck lines [https://singaporebirds.com/species/purple-heron/].",
+  "behaviour": [
+   "Often stays hidden in reeds or dense vegetation for long periods [https://singaporebirds.com/species/purple-heron/]",
+   "NParks describes its 'stalk and stab' hunting of fish and crustaceans [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Waits motionless or stalks slowly in shallow water, and can walk on floating vegetation (species in general) [https://en.wikipedia.org/wiki/Purple_heron]",
+   "Most active at dawn and dusk, roosting at midday and at night (species in general) [https://en.wikipedia.org/wiki/Purple_heron]",
+   "Flies slowly with the neck retracted and legs trailing (species in general) [https://en.wikipedia.org/wiki/Purple_heron]",
+   "Call is a harsh 'frarnk', quieter and higher-pitched than the Grey Heron's (species in general) [https://en.wikipedia.org/wiki/Purple_heron]",
+   "Usually nests in colonies, building a bulky nest of dead reeds or sticks (species in general) [https://en.wikipedia.org/wiki/Purple_heron]"
+  ],
+  "seasonality": "At this site: resident year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; breeding in the heronry is reported from April to August [https://www.ecologyasia.com/html-loc/sungei-buloh.htm].",
+  "conservation_status": "Least Concern (IUCN 2019, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Purple_heron].",
+  "animation_notes": "INTERPRETATION: Shyer than the Grey Heron: show one or two birds half-hidden at the reedy or grassy edge of a freshwater pond or at the shaded foot of mangroves, only the thin striped neck and dagger bill poking above the vegetation. Loop: long motionless wait with the neck stretched up and slightly swaying, slow step, neck draws back into a tight S, fast stab. Flight: slow flaps low over the water with the neck coiled into a deep bulge and big feet trailing. April to August: add birds on stick nests in waterside treetops with adults flying in carrying sticks. Slimmer and slightly smaller than the Grey Heron.",
+  "facts": [
+   {
+    "text": "NParks lists the Purple Heron among the largest birds in Singapore; it hunts fish and crustaceans by 'stalk and stab'.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "Purple Herons are reported to nest in the reserve's heronry, with breeding from April to August.",
+    "source": "https://www.ecologyasia.com/html-loc/sungei-buloh.htm"
+   },
+   {
+    "text": "Adults have a rufous-chestnut neck with bold black lines; juveniles are brownish-orange without them.",
+    "source": "https://singaporebirds.com/species/purple-heron/"
+   },
+   {
+    "text": "It is 78-97 cm long, stands 70-94 cm, spans 120-152 cm and weighs 0.5-1.35 kg.",
+    "source": "https://en.wikipedia.org/wiki/Purple_heron"
+   },
+   {
+    "text": "It is most active at dawn and dusk and often stays hidden in dense vegetation.",
+    "source": "https://en.wikipedia.org/wiki/Purple_heron"
+   },
+   {
+    "text": "335 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4951"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/purple-heron/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://www.inaturalist.org/taxa/4951",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://en.wikipedia.org/wiki/Purple_heron"
+  ],
+  "confidence_notes": "Heronry details (hundreds of nests, April to August, Route 2) come from ecologyasia.com, a naturalist's website of uncertain date; current colony size and location were not confirmed from NParks. Treetop nesting in the animation notes follows that site's description of a heronry and is partly interpretation. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "great-billed-heron",
+  "common_name": "Great-billed Heron",
+  "scientific_name": "Ardea sumatrana",
+  "inat_taxon_id": 4953,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pucung Seriap Lembu",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/great-billed-heron/"
+   },
+   {
+    "name": "大嘴鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/great-billed-heron/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it among the birds seen year-round at the reserve [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; uncommon resident in Singapore, strictly coastal [https://singaporebirds.com/species/great-billed-heron/]. 330 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/4953].",
+  "where_seen": [],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: coastal only, in mangroves, mudflats and estuaries [https://singaporebirds.com/species/great-billed-heron/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "114-115",
+   "height_cm": 115,
+   "wingspan_cm": null,
+   "weight": "up to 2.6 kg",
+   "notes": "Size 114-115 cm [https://singaporebirds.com/species/great-billed-heron/]; NParks says it stands 1.15 m tall [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; Wikipedia gives a height of 115 cm and weight up to 2.6 kg, with no wingspan [https://en.wikipedia.org/wiki/Great-billed_heron]."
+  },
+  "appearance": "Very large, long-necked, dusky grey heron with a long, stout black bill. Breeding adults have white-tipped greyish plumes on the back, lower neck and breast. Juveniles are paler and warmer-toned with brown streaks on the throat and upperparts [https://singaporebirds.com/species/great-billed-heron/]. In flight the upperwing is uniformly dark grey [https://en.wikipedia.org/wiki/Great-billed_heron].",
+  "behaviour": [
+   "Usually solitary; stalks prey at the edges of mudflats or estuaries [https://singaporebirds.com/species/great-billed-heron/]",
+   "Feeds in shallow water, spearing fish with its bill after waiting motionless or stalking slowly (species in general) [https://en.wikipedia.org/wiki/Great-billed_heron]",
+   "Flies slowly with the neck retracted (species in general) [https://en.wikipedia.org/wiki/Great-billed_heron]",
+   "NParks says its rumbling call earned it the nickname 'Alligator bird', and that males perform courtship dances in the breeding season [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]"
+  ],
+  "seasonality": "At this site: resident, seen year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Breeding months not found.",
+  "conservation_status": "Least Concern (IUCN 2016, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Great-billed_heron].",
+  "animation_notes": "INTERPRETATION: A single bird, never a group, far out on the open mudflat or at the mouth of a creek at low tide, or standing in knee-deep water off the Coastal Trail. Loop: stands tall and still for a minute or more, takes two or three very slow strides, lowers the massive bill and holds, then drives it into the water and lifts a large fish, which it juggles and swallows. Make it the tallest bird in the scene: 1.15 m, visibly taller and darker than a Grey Heron placed nearby. Flight is ponderous, with slow deep beats low over the water. Rare enough that one appearance per visit is right.",
+  "facts": [
+   {
+    "text": "NParks says the Great-billed Heron stands 1.15 m tall and is nicknamed 'Alligator bird' for its rumbling call.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "It is an uncommon resident in Singapore found only on coasts: mangroves, mudflats and estuaries.",
+    "source": "https://singaporebirds.com/species/great-billed-heron/"
+   },
+   {
+    "text": "It is usually solitary and stalks prey at the edges of mudflats or estuaries.",
+    "source": "https://singaporebirds.com/species/great-billed-heron/"
+   },
+   {
+    "text": "It weighs up to 2.6 kg.",
+    "source": "https://en.wikipedia.org/wiki/Great-billed_heron"
+   },
+   {
+    "text": "330 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4953"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/great-billed-heron/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://www.inaturalist.org/taxa/4953",
+   "https://en.wikipedia.org/wiki/Great-billed_heron"
+  ],
+  "confidence_notes": "No fetched source names where in the reserve it feeds or whether it nests there; placement on the outer mudflat and off the Coastal Trail is interpretation from its coastal, solitary habits. No wingspan and no site count found; showing a single bird follows from its 'uncommon' status and solitary habits. IUCN category via Wikipedia's citation."
+ },
+ {
+  "slug": "pacific-golden-plover",
+  "common_name": "Pacific Golden-Plover",
+  "scientific_name": "Pluvialis fulva",
+  "inat_taxon_id": 4896,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kerinyut Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/pacific-golden-plover/"
+   },
+   {
+    "name": "金斑鸻",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/pacific-golden-plover/"
+   }
+  ],
+  "status_at_site": "Seasonal migrant, native. NParks calls it one of the most visible species at the reserve, seen from August to April [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve], and names it as a species that winters there [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. Common migrant in Singapore [https://singaporebirds.com/species/pacific-golden-plover/]. 329 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/4896].",
+  "where_seen": [
+   "Migratory Bird Trail, which circles the Buloh Tidal Ponds: NParks calls it the best place in the reserve for migratory birds [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Main Hide (1A), a two-storey hide facing the two main ponds: recommended for migratory shorebirds at high tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Screen 1.2 (closer views of shorebirds) and Hide 1C (a long, quieter hide where shorebirds are less disturbed) on Route 1 [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Mandai mudflat, a separate site linked to the reserve, where shorebirds that roost in the reserve feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]"
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "grass-and-low-plants",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: open fields, freshwater marshes and coastal habitats including beaches and mudflats [https://singaporebirds.com/species/pacific-golden-plover/]; also inland on short grass such as playing fields and golf courses [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "23-26",
+   "height_cm": null,
+   "wingspan_cm": 61,
+   "weight": "about 135 g lean; about 200 g before spring migration",
+   "notes": "Length 23-26 cm [https://singaporebirds.com/species/pacific-golden-plover/]; Wikipedia gives about 25 cm, an average wingspan of 61 cm and the weights shown [https://en.wikipedia.org/wiki/Pacific_golden_plover]."
+  },
+  "appearance": "Non-breeding (most of the season here): brown above spangled with golden-buff spots, buff to whitish below. Breeding: face and underparts black, bordered by a broad white band running from the forehead over the eye and down the sides of the neck and flanks [https://singaporebirds.com/species/pacific-golden-plover/]. Breeding females have a more mottled, less solid black breast than males; the sexes are identical when not breeding. Moult into breeding plumage starts in March and April, before departure [https://en.wikipedia.org/wiki/Pacific_golden_plover]. Black bill and grey to black legs [https://en.wikipedia.org/wiki/Pacific_golden_plover].",
+  "behaviour": [
+   "Gregarious, usually in large flocks [https://singaporebirds.com/species/pacific-golden-plover/]",
+   "At this site: NParks describes it picking small molluscs and crabs from the surface of the mudflat [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]",
+   "Forages with a repeated run, stop, peck rhythm (species in general) [https://en.wikipedia.org/wiki/Pacific_golden_plover]",
+   "On wintering grounds most birds feed alone in a defended territory while others feed in loose groups; flocks gather for some days before migrating north (species in general, studied in Hawaii) [https://en.wikipedia.org/wiki/Pacific_golden_plover]",
+   "At this site (all shorebirds): radio-tracking and surveys of flagged birds found that most roost in the reserve at high tide and fly to the Mandai mudflat to feed at low tide [https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm]",
+   "At this site (all shorebirds): pond water levels are adjusted so that at least one pond keeps exposed mud, which is why birds gather in front of the Main Hide at high tide [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]; a naturalist website says this is done with sluice gates on the old prawn ponds [https://www.ecologyasia.com/html-loc/sungei-buloh.htm], and a local naturalist's blog likewise says one pond near the Main Hide is kept low so birds gather there at high tide [https://wildshores.blogspot.com/2018/01/singapore-is-shorebird-central.html]"
+  ],
+  "seasonality": "At this site: August to April [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]; birds come from Siberia and Alaska [https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve]. At this site: NParks says migratory shorebirds are best seen from August to April [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; its trail guide says birds arrive around August/September, some moving on to Indonesia, Australia and New Zealand, and those that winter stay until March/April [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]. The NParks reserve page gives the core season as September to March [https://www.nparks.gov.sg/sbwr]. Species in general: moult into black-bellied breeding plumage begins in March and April [https://en.wikipedia.org/wiki/Pacific_golden_plover].",
+  "conservation_status": "Least Concern (IUCN, as cited by Wikipedia, which notes a decreasing population trend) [https://en.wikipedia.org/wiki/Pacific_golden_plover].",
+  "animation_notes": "INTERPRETATION: At high tide show a flock of 20 to 80 standing on the drier, higher part of the exposed mud bar in the tidal ponds, slightly apart from the redshanks and whimbrels, all upright and alert and facing the same way. Feeding loop on open mud: stand tall and still, run five or six quick steps, stop dead, tilt forward and peck once, stand again. They never probe. Flight is fast and tight, the flock wheeling together; unlike the Grey Plover it shows no black 'armpit' patch under the wing. Use the golden-spangled brown non-breeding dress from August to February; from March to April give some birds patchy black bellies and a white side stripe.",
+  "facts": [
+   {
+    "text": "NParks calls the Pacific Golden Plover one of the most visible species at the reserve, seen from August to April, arriving from Siberia and Alaska.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "In breeding plumage its underside turns black, compared with the usual pale brown.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "It is 23-26 cm long and gregarious, usually forming large flocks.",
+    "source": "https://singaporebirds.com/species/pacific-golden-plover/"
+   },
+   {
+    "text": "Its wingspan averages 61 cm; it weighs about 135 g lean and about 200 g before spring migration.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_golden_plover"
+   },
+   {
+    "text": "It forages with a run-stop-peck action and begins moulting into breeding plumage in March and April.",
+    "source": "https://en.wikipedia.org/wiki/Pacific_golden_plover"
+   },
+   {
+    "text": "At the reserve it picks small molluscs and crabs from the mudflat surface.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "329 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4896"
+   },
+   {
+    "text": "About 2,000 migratory shorebirds of more than 40 species use Sungei Buloh Wetland Reserve and Chek Jawa each migratory season.",
+    "source": "https://www.eaaflyway.net/?p=56753"
+   },
+   {
+    "text": "Most shorebirds roost in the reserve at high tide and fly to the Mandai mudflat to feed at low tide, according to radio-tracking and flagged-bird surveys.",
+    "source": "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm"
+   },
+   {
+    "text": "The Main Hide (1A) faces the two main ponds and is best for shorebirds at high tide; water levels are managed so at least one pond keeps exposed mudflat.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "The reserve is recognised as a site of international importance for migratory birds and belongs to the East Asian Australasian Shorebird Site Network.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/pacific-golden-plover/",
+   "https://www.nparks.gov.sg/nparksbuzz/issue-30-vol-3-2016/conservation/spot-these-seven-migratory-birds-at-sungei-buloh-wetland-reserve",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://www.inaturalist.org/taxa/4896",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm",
+   "https://en.wikipedia.org/wiki/Pacific_golden_plover",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://wildshores.blogspot.com/2018/01/singapore-is-shorebird-central.html",
+   "https://www.nparks.gov.sg/sbwr",
+   "https://www.eaaflyway.net/?p=56753"
+  ],
+  "confidence_notes": "No site counts found. Flock sizes in the animation notes are interpretation. Territorial winter feeding is documented from Hawaii and may not apply at this site, where sources describe flocks. Wikipedia's IUCN details are inconsistent (text gives an assessment date in 2016, its reference is dated 2025), so no year is given. Calls were not described in the sources fetched."
+ },
+ {
+  "slug": "little-heron",
+  "common_name": "Little Heron",
+  "scientific_name": "Butorides atricapilla",
+  "inat_taxon_id": 1636180,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pucung-Bakau Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/little-heron/"
+   },
+   {
+    "name": "绿鹭",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/little-heron/"
+   },
+   {
+    "name": "Striated Heron (former English name, still used by NParks)",
+    "language": "English",
+    "source": "https://singaporebirds.com/species/little-heron/"
+   }
+  ],
+  "status_at_site": "Resident, native. NParks lists it (as Striated Heron) among the birds seen year-round at the reserve [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; common resident in Singapore [https://singaporebirds.com/species/little-heron/]. A lookout deck beside the Visitor Centre is named Little Heron Deck [https://nparks.gov.sg/-/media/nparks-real-content/news/2014/11/factsheet_sbwr_extension_updated.pdf]. 325 research-grade iNaturalist records near the site [https://www.inaturalist.org/taxa/1636180].",
+  "where_seen": [
+   "Mangrove roots around the island in the pond on the left just after the Main Bridge, where Little Herons wait motionless [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "Pond and mangrove margins, where it preys on small fish [https://www.ecologyasia.com/html-loc/sungei-buloh.htm]"
+  ],
+  "habitat_zones": [
+   "water-edge",
+   "mudflat-or-beach",
+   "tree-trunks-and-branches",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Species in Singapore: mangroves, canals, stream edges, ponds, estuaries, marshes and coastal areas [https://singaporebirds.com/species/little-heron/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "40-48",
+   "height_cm": "about 44",
+   "wingspan_cm": "52-60",
+   "weight": "130-250 g",
+   "notes": "Length 40-48 cm [https://singaporebirds.com/species/little-heron/]; Wikipedia gives 35-48 cm ('about 44 cm tall'), and the wingspan and weight shown [https://en.wikipedia.org/wiki/Little_heron]."
+  },
+  "appearance": "Small, short-legged heron. Adult: mostly slaty grey with a blackish crown and long black nape plumes, a blackish bill with yellow at the base of the lower half, and yellowish-orange legs. Juvenile: darker, with white spots on the wing coverts and a streaked throat and crown [https://singaporebirds.com/species/little-heron/]. Sexes alike; juveniles are browner above and streaked below [https://en.wikipedia.org/wiki/Little_heron].",
+  "behaviour": [
+   "Stands still at the water's edge and waits to ambush prey (species in general) [https://en.wikipedia.org/wiki/Little_heron]",
+   "At this site: waits motionless on mangrove roots by the pond near the Main Bridge [https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf]",
+   "NParks notes that it uses small items such as leaves as bait to attract fish [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]; the behaviour is described as dropping a feather or leaf on the water surface to lure fish (pre-split Striated Heron in general) [https://en.wikipedia.org/wiki/Striated_heron]",
+   "Eats mainly small fish, frogs and aquatic insects (species in general) [https://en.wikipedia.org/wiki/Little_heron]",
+   "Nest is a stick platform hidden among shrubs or branches; clutch of 2 to 5 eggs (species in general) [https://en.wikipedia.org/wiki/Little_heron]"
+  ],
+  "seasonality": "At this site: resident, seen year-round [https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching]. Breeding months not found.",
+  "conservation_status": "Not evaluated as a separate species (IUCN) [https://en.wikipedia.org/wiki/Little_heron] [https://singaporebirds.com/species/little-heron/]; the Striated Heron in the old broad sense was Least Concern (2022 assessment, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Striated_heron].",
+  "animation_notes": "INTERPRETATION: One bird per 20 to 40 m of mangrove-fringed pond or creek edge. Place it crouched on a low arching mangrove root, sluice ledge or mud lip just above the waterline, body horizontal, neck fully drawn in, bill pointing down at the water. Loop: frozen for 30 seconds or more, a slow creep forward of one or two steps, then the neck shoots out to twice its apparent length and snaps back with a small fish. Occasional special: it picks up a leaf fragment, drops it on the water and watches it. When flushed it flies low along the bank on quick beats with a sharp call and lands on another root. About 44 cm; much smaller and darker than any egret.",
+  "facts": [
+   {
+    "text": "Little Herons wait motionless on the mangrove roots around the island in the pond just after the Main Bridge.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "NParks notes that it uses small items such as leaves as bait to catch fish.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "It is 40-48 cm long, mostly slaty grey with a blackish crown and yellowish-orange legs.",
+    "source": "https://singaporebirds.com/species/little-heron/"
+   },
+   {
+    "text": "Wingspan is 52-60 cm and weight 130-250 g.",
+    "source": "https://en.wikipedia.org/wiki/Little_heron"
+   },
+   {
+    "text": "The Little Heron (Butorides atricapilla) was split from the Striated Heron following a 2023 genetic study; Wikipedia cites IOC World Bird List version 14.2 (August 2024) for the split.",
+    "source": "https://en.wikipedia.org/wiki/Little_heron"
+   },
+   {
+    "text": "325 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/1636180"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/little-heron/",
+   "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching",
+   "https://nparks.gov.sg/-/media/nparks-real-content/news/2014/11/factsheet_sbwr_extension_updated.pdf",
+   "https://www.inaturalist.org/taxa/1636180",
+   "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+   "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+   "https://en.wikipedia.org/wiki/Little_heron",
+   "https://en.wikipedia.org/wiki/Striated_heron"
+  ],
+  "confidence_notes": "Taxonomy: newly split from Striated Heron (Butorides striata); NParks and older sources use Striated Heron or Little Heron for the same bird, and the local subspecies should be javanica by range but that is not stated for Singapore in the sources fetched. Calls were not described in the sources; the 'sharp call' in the animation notes is unsourced interpretation. The bait-fishing detail on Wikipedia sits on the pre-split Striated Heron page. No IUCN assessment exists yet for the split species."
+ },
+ {
+  "slug": "oriental-pied-hornbill",
+  "common_name": "Oriental Pied Hornbill",
+  "scientific_name": "Anthracoceros albirostris",
+  "inat_taxon_id": 5551,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Kelingking Biasa",
+    "language": "Malay",
+    "source": "https://singaporebirds.com/species/oriental-pied-hornbill/"
+   },
+   {
+    "name": "冠斑犀鸟",
+    "language": "Chinese",
+    "source": "https://singaporebirds.com/species/oriental-pied-hornbill/"
+   }
+  ],
+  "status_at_site": "Resident, native (re-established). Listed for Singapore as a common resident and common introduced resident, found in most open wooded country on the island [https://singaporebirds.com/species/oriental-pied-hornbill/]; the local population died out in the 1960s and recovered from the 1990s [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]. None of the NParks reserve pages fetched mention it, so the evidence for the site is the iNaturalist record count: 309 research-grade records nearby [https://www.inaturalist.org/taxa/5551].",
+  "where_seen": [],
+  "habitat_zones": [
+   "canopy",
+   "tree-trunks-and-branches",
+   "air-low"
+  ],
+  "habitat": "Species in Singapore: forest edges, wooded areas, gardens and parks [https://singaporebirds.com/species/oriental-pied-hornbill/].",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "68-70",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "600-1050 g",
+   "notes": "Length 68-70 cm [https://singaporebirds.com/species/oriental-pied-hornbill/]; Wikipedia gives a head-to-tail length of 55-60 cm, weight 600-1,050 g (males average 900 g, females 875 g) and bill length 19 cm in males and 16 cm in females [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]. Wikipedia's stated 'wingspan' of 23-36 cm is too small to be a true wingspan (probably folded wing length), so wingspan is left null."
+  },
+  "appearance": "Large black-and-white hornbill: black head, neck, back and wings, white belly, a white patch below the eye and a white trailing edge to the wings; pale yellow bill topped by a casque with a black tip. Male: large casque tapering to a projecting blade. Female: smaller casque and more black on the bill tip. Juvenile: less glossy, with a small undeveloped casque and an all-yellow bill [https://singaporebirds.com/species/oriental-pied-hornbill/]. Tail black with white tips to the outer feathers; males have red eyes and females greyish-brown eyes [https://en.wikipedia.org/wiki/Oriental_pied_hornbill].",
+  "behaviour": [
+   "Large, conspicuous and often noisy [https://singaporebirds.com/species/oriental-pied-hornbill/]",
+   "Canopy-dwelling fruit-eater: figs and other fruits, plus large insects, small reptiles, and the eggs and nestlings of other birds (species in general) [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]",
+   "Forms flocks outside the breeding season (species in general) [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]",
+   "Calls are described as crow-like, braying, or harsh crackles and screeches (species in general) [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]",
+   "Nests in an existing tree cavity whose entrance the female seals to a narrow slit; the male brings food. Breeding runs January to June, usually starting in February (species in general) [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]"
+  ],
+  "seasonality": "Resident [https://singaporebirds.com/species/oriental-pied-hornbill/]. Species in general: breeding January to June, usually from February [https://en.wikipedia.org/wiki/Oriental_pied_hornbill]. Site-specific months not found.",
+  "conservation_status": "Least Concern (IUCN 2020, as cited by Wikipedia) [https://en.wikipedia.org/wiki/Oriental_pied_hornbill].",
+  "animation_notes": "INTERPRETATION: A pair or a family of three or four crossing the scene, not a fixture of the mudflats. Place them in the crowns of tall trees in the back mangrove and coastal forest, on bare emergent branches, and flying across open water between tree lines. Flight loop: several heavy flaps, then a glide on broad black wings with a white trailing edge, one bird following another in single file, with loud yelping cackles. Perched loop: hops sideways along a branch, cocks its head, reaches out with the long bill to pluck a fruit, tosses it back into the throat. Males show the bigger casque. At 70 cm long it is the largest tree-perching bird in the scene after the sea eagle.",
+  "facts": [
+   {
+    "text": "The Oriental Pied Hornbill is 68-70 cm long, black with a white belly and a white trailing edge to the wings, and a pale yellow bill with a casque.",
+    "source": "https://singaporebirds.com/species/oriental-pied-hornbill/"
+   },
+   {
+    "text": "Males have a larger casque tapering to a projecting blade; juveniles have an all-yellow bill and a small casque.",
+    "source": "https://singaporebirds.com/species/oriental-pied-hornbill/"
+   },
+   {
+    "text": "Singapore's population died out in the 1960s and recovered from the 1990s; hornbills are now widespread on the island.",
+    "source": "https://en.wikipedia.org/wiki/Oriental_pied_hornbill"
+   },
+   {
+    "text": "It weighs 600-1,050 g and eats mainly fruit such as figs, plus small animals.",
+    "source": "https://en.wikipedia.org/wiki/Oriental_pied_hornbill"
+   },
+   {
+    "text": "The female seals herself into a tree cavity to nest; breeding runs January to June.",
+    "source": "https://en.wikipedia.org/wiki/Oriental_pied_hornbill"
+   },
+   {
+    "text": "309 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/5551"
+   }
+  ],
+  "sources": [
+   "https://singaporebirds.com/species/oriental-pied-hornbill/",
+   "https://en.wikipedia.org/wiki/Oriental_pied_hornbill",
+   "https://www.inaturalist.org/taxa/5551"
+  ],
+  "confidence_notes": "No fetched source describes hornbills at Sungei Buloh; presence rests on the iNaturalist count and placement is interpretation. Length differs between sources (68-70 cm versus 55-60 cm head-to-tail). No reliable wingspan found. Flight style and the 'yelping cackle' wording in the animation notes are interpretation; sources fetched give only a general description of the calls. 'Common introduced resident' in the Singapore Birds Project status refers to birds of released or escaped origin mixing with natural recolonists; details were not found. IUCN category via Wikipedia's citation."
+ }
+]

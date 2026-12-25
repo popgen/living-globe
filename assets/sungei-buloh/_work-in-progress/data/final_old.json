@@ -1,0 +1,142 @@
+{
+ "little-egret": [
+  {
+   "pose": "standing",
+   "faces": "right",
+   "note": null,
+   "photo_id": 235699047,
+   "idx": 4,
+   "file": "/home/claude/packs/sungei-buloh/work/final/little-egret/little-egret-cutout-standing.webp",
+   "w": 274,
+   "h": 330,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 9400
+  },
+  {
+   "pose": "wings-raised",
+   "faces": "right",
+   "note": "Reflection of the legs may remain at the bottom edge.",
+   "photo_id": 325402302,
+   "idx": 2,
+   "file": "/home/claude/packs/sungei-buloh/work/final/little-egret/little-egret-cutout-wings-raised.webp",
+   "w": 279,
+   "h": 429,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 15768
+  },
+  {
+   "pose": "wading",
+   "faces": "left",
+   "note": "Legs cut at the waterline.",
+   "photo_id": 585252236,
+   "idx": 7,
+   "file": "/home/claude/packs/sungei-buloh/work/final/little-egret/little-egret-cutout-wading.webp",
+   "w": 258,
+   "h": 181,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 6224
+  }
+ ],
+ "common-redshank": [
+  {
+   "pose": "walking",
+   "faces": "left",
+   "note": null,
+   "photo_id": 740974871,
+   "idx": 4,
+   "file": "/home/claude/packs/sungei-buloh/work/final/common-redshank/common-redshank-cutout-walking.webp",
+   "w": 464,
+   "h": 387,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 19718
+  },
+  {
+   "pose": "standing",
+   "faces": "right",
+   "note": null,
+   "photo_id": 740973095,
+   "idx": 7,
+   "file": "/home/claude/packs/sungei-buloh/work/final/common-redshank/common-redshank-cutout-standing.webp",
+   "w": 551,
+   "h": 545,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 28472
+  },
+  {
+   "pose": "foraging",
+   "faces": "right",
+   "note": "Bird carries a leg flag and ring.",
+   "photo_id": 600577792,
+   "idx": 11,
+   "file": "/home/claude/packs/sungei-buloh/work/final/common-redshank/common-redshank-cutout-foraging.webp",
+   "w": 561,
+   "h": 342,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 31880
+  }
+ ],
+ "white-bellied-sea-eagle": [
+  {
+   "pose": "soaring",
+   "faces": "left",
+   "note": null,
+   "photo_id": 468736449,
+   "idx": 1,
+   "file": "/home/claude/packs/sungei-buloh/work/final/white-bellied-sea-eagle/white-bellied-sea-eagle-cutout-soaring.webp",
+   "w": 404,
+   "h": 160,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 8512
+  },
+  {
+   "pose": "banking",
+   "faces": "right",
+   "note": null,
+   "photo_id": 310719709,
+   "idx": 2,
+   "file": "/home/claude/packs/sungei-buloh/work/final/white-bellied-sea-eagle/white-bellied-sea-eagle-cutout-banking.webp",
+   "w": 342,
+   "h": 640,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 25582
+  },
+  {
+   "pose": "flying-juvenile",
+   "faces": "left",
+   "note": "Juvenile (brown) plumage, talons lowered.",
+   "photo_id": 585252327,
+   "idx": 11,
+   "file": "/home/claude/packs/sungei-buloh/work/final/white-bellied-sea-eagle/white-bellied-sea-eagle-cutout-flying-juvenile.webp",
+   "w": 244,
+   "h": 296,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 14900
+  }
+ ],
+ "collared-kingfisher": [
+  {
+   "pose": "perched",
+   "faces": "left",
+   "note": null,
+   "photo_id": 145773708,
+   "idx": 4,
+   "file": "/home/claude/packs/sungei-buloh/work/final/collared-kingfisher/collared-kingfisher-cutout-perched.webp",
+   "w": 437,
+   "h": 298,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 14194
+  },
+  {
+   "pose": "perched-rear",
+   "faces": "right",
+   "note": "Seen from behind.",
+   "photo_id": 389690180,
+   "idx": 10,
+   "file": "/home/claude/packs/sungei-buloh/work/final/collared-kingfisher/collared-kingfisher-cutout-perched-rear.webp",
+   "w": 385,
+   "h": 369,
+   "method": "candidate cut from the 1024 px photo (premultiplied edges)",
+   "bytes": 19932
+  }
+ ]
+}

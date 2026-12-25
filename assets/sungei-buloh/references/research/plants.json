@@ -1,0 +1,2599 @@
+[
+  {
+    "slug": "finlaysons-cymbidium",
+    "common_name": "Finlayson's Cymbidium",
+    "scientific_name": "Cymbidium finlaysonianum",
+    "inat_taxon_id": 362034,
+    "group": "plant",
+    "local_names": [],
+    "status_at_site": "Native to Singapore and nationally Endangered (NParks). The most-recorded plant on this list near the site: 118 research-grade iNaturalist records within 3 km. NParks has propagated this orchid and reintroduced it onto trees in roadsides, parks and nature areas since 1999, so the Sungei Buloh plants may be reintroduced; but the article fetched does not name Sungei Buloh, so presence at the site rests on the iNaturalist record count only.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy"
+    ],
+    "habitat": "Epiphytic orchid. Species in general: grows on large trees or on rocks in well-lit, open places, in inland forest and in coastal forest and cliffs.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 80,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the maximum leaf length (leaves up to 80 cm long and 4 cm wide). Hanging flower spray 50-100 cm long; each flower about 5 cm across. Species in general (NParks). Overall clump width is not given."
+    },
+    "appearance": "A clump of long, strap-shaped, leathery leaves sitting on a tree trunk or branch; leaves come out upright and then arch over as they lengthen, and the leaf tip is unequally two-lobed. Flowers hang in a long, loose spray with well-spaced blooms about 5 cm across: yellow sepals and petals, with or without red streaks down the middle, a white lip marked red whose middle lobe curls back, and a dark red curved column.",
+    "behaviour": [
+      "Sympodial epiphyte: it sits on large trees (or rocks) in bright, open spots rather than rooting in the ground (NParks, species in general).",
+      "The flower spray is pendulous, 50-100 cm long, so blooms dangle well below the clump (NParks).",
+      "Leaves emerge erect and arch as they grow longer (NParks).",
+      "A reintroduced plant on a roadside tree set fruit naturally, which NParks takes as a sign that its pollinators are present in Singapore (NParks Buzz).",
+      "Pollinators and seed dispersers are not given on the pages fetched."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Endangered (EN), per NParks Flora & Fauna Web.",
+    "animation_notes": "INTERPRETATION: Place single clumps on the trunks and main branch forks of big, well-lit trees beside the trail, a few metres up, not on the ground. Each clump is a fountain of stiff strap leaves up to about 0.8 m long that arch outward; in a breeze only the leaf tips nod slowly. When in flower, one or two thin sprays 0.5-1 m long hang straight down below the clump with spaced yellow-and-red flowers; let the whole spray swing gently as a pendulum. Do not show it flowering all the time, since no flowering months are sourced.",
+    "facts": [
+      {
+        "text": "Leaves are strap-shaped and leathery, up to 80 cm long and 4 cm wide, emerging erect and later arching.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/9/4956"
+      },
+      {
+        "text": "The inflorescence is a hanging raceme 50-100 cm long with well-spaced flowers about 5 cm across.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/9/4956"
+      },
+      {
+        "text": "Flowers have yellow sepals and petals, sometimes streaked red, a white lip with red markings and a dark red column.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/9/4956"
+      },
+      {
+        "text": "It grows on large trees or rocks in well-lit, open areas of inland and coastal forest.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/9/4956"
+      },
+      {
+        "text": "Native to Singapore, where it is assessed as Endangered; its range runs from Thailand, Vietnam and Cambodia through Peninsular Malaysia, Sumatra, Borneo, Java and Sulawesi to Maluku and the Philippines.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/9/4956"
+      },
+      {
+        "text": "It is one of five native orchids NParks had propagated and reintroduced onto trees by 2009 (propagation began in 1995, first seedlings planted out in 1999); one planted along East Coast Parkway formed fruit naturally.",
+        "source": "https://nparks.gov.sg/nparksbuzz/issue-19-vol-4-2013/conservation/conserving-singapore-s-native-orchids"
+      },
+      {
+        "text": "118 research-grade iNaturalist records near the site (within 3 km of the reserve centre).",
+        "source": "https://www.inaturalist.org/taxa/362034"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/4/9/4956",
+      "https://nparks.gov.sg/nparksbuzz/issue-19-vol-4-2013/conservation/conserving-singapore-s-native-orchids",
+      "https://www.inaturalist.org/taxa/362034"
+    ],
+    "confidence_notes": "Only one descriptive source (NParks Flora & Fauna Web). No sourced flowering months, pollinators, fruit description or whole-plant size. No source found stating where in the reserve it grows; the NParks reintroduction article does not mention Sungei Buloh, so wild versus reintroduced origin there is unconfirmed. The NParks page lists the habitat as both epiphytic on trees/rocks and 'terrestrial' forest types, which reads as a database quirk. IUCN status not checked."
+  },
+  {
+    "slug": "sea-hibiscus",
+    "common_name": "Sea Hibiscus",
+    "scientific_name": "Hibiscus tiliaceus",
+    "inat_taxon_id": 62868,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Baru Baru",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "name": "Bebaru",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "name": "黄槿",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). The reserve's own newsletter lists sea hibiscus among the trees of the landward mangrove fringe at Sungei Buloh, the ASEAN Heritage Parks page names it among the reserve's flora, and Wild Singapore (which calls it very common on Singapore's wild shores) shows photographs taken at the reserve between 2002 and 2009. 110 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Landward fringe of the mangrove at Sungei Buloh, at the limit of salt-water reach (Wetlands newsletter, 2001)",
+      "Sungei Buloh Wetland Reserve (photo location on the Wild Singapore fact sheet, 2002-2009)"
+    ],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "canopy",
+      "water-edge",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Seashores next to sandy and rocky beaches, brackish riverbanks and the back of mangroves; it extends up rivers and into mangrove and nipah palm stands. Tolerates saline soil, salt spray and waterlogged soil.",
+    "elevation_or_depth_range": "Landward mangrove fringe on firm ground reached only by exceptional high spring tides (as described for Sungei Buloh); the species in general is recorded up to 800 m altitude.",
+    "size": {
+      "length_cm": null,
+      "height_cm": 1500,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "height_cm is the maximum (15 m in rich soil; Wild Singapore gives 10-15 m); usually a small shrubby tree with a rounded, spreading crown. Leaves 10-15 cm long. Fruit capsule 2-3 cm. Flower diameter is not given by either source."
+    },
+    "appearance": "A small, much-branched, shrubby tree with a rounded spreading crown and often suckers at the base. Bark greyish brown with many reddish-brown lenticels. Leaves are heart-shaped with a pointed tip, 10-15 cm long, shiny dark green above and white and finely furry beneath. Large hibiscus flowers open bright yellow with a maroon-purple centre and fade to dull orange or pink before falling. Fruit is a small rounded brown dry capsule 2-3 cm long held in the calyx.",
+    "behaviour": [
+      "Each flower lasts one day: it opens around 9 am bright yellow with a purple eye, turns dull orange and dull pink in the afternoon and closes around 4 pm; petals usually drop that evening or the next morning (NParks; Wild Singapore).",
+      "Free-flowering, so some flowers are usually present (NParks); usually every flower sets fruit (Wild Singapore). No months are given.",
+      "Tiny slits on the veins under the leaf ooze a sweet secretion that ants of all sizes drink; weaver ants (Oecophylla smaragdina) on the tree may deter insect pests (Wild Singapore).",
+      "Red cotton stainer bugs (Dysdercus decussatus) feed on the seeds, and adults often gather in large numbers under the leaves (Wild Singapore).",
+      "The ripe capsule splits into 5 parts; the seeds float and survive long immersion in sea water (NParks; Wild Singapore).",
+      "Bee-attracting; leaves are caterpillar food for the butterflies Odontoptilum angulatum, Rapala pheretima and Rapala suffusa (NParks).",
+      "Dense canopy (NParks gives a leaf area index of 4.0)."
+    ],
+    "seasonality": "Free-flowering; no months given. Daily cycle: flowers open about 9 am and fall about 4 pm (NParks).",
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: Use as a low, rounded, dense-crowned tree a few metres tall along the landward edge of the mangrove, pond bunds and trail sides, often leaning over water. Broad heart-shaped leaves flip in gusts to show their white furry undersides, so a breeze should make the crown flicker light and dark. Scatter a handful of open flowers through the crown: yellow in the morning, orange-pink by late afternoon. A good loop is a spent pink-orange flower detaching and falling to the path or water near dusk, with a few already lying on the ground. Close-up detail: clusters of red-and-black cotton stainer bugs under leaves and on seed capsules, and weaver ants patrolling the leaf stalks.",
+    "facts": [
+      {
+        "text": "A small shrubby tree with a rounded, spreading crown that can reach 15 m in rich soil.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "text": "Flowers open bright yellow with a purple eye at about 9 am, fade to dull orange and pink in the afternoon and drop at about 4 pm, lasting a single day.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "text": "Leaves are heart-shaped, dark green above and finely white-hairy below.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "text": "The dry brown capsule splits explosively into five parts to release its seeds.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "text": "It is a caterpillar host plant for three butterfly species and attracts bees.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954"
+      },
+      {
+        "text": "Sea hibiscus is listed among the flora of Sungei Buloh Wetland Reserve on the ASEAN Heritage Parks page.",
+        "source": "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Leaves are 10-15 cm long, and slits on the veins of the underside secrete a sweet substance that ants drink.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/hibiscus/tiliaceus.htm"
+      },
+      {
+        "text": "Cotton stainer bugs (Dysdercus decussatus) feed on its seeds and often cluster in large numbers under the leaves.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/hibiscus/tiliaceus.htm"
+      },
+      {
+        "text": "The capsule is 2-3 cm long; its seeds float and survive extended immersion in sea water.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/hibiscus/tiliaceus.htm"
+      },
+      {
+        "text": "Its bark fibre was among the most important cordage fibres of Malaya, used for ropes, fishing lines, nets and caulking boats.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/hibiscus/tiliaceus.htm"
+      },
+      {
+        "text": "The Sungei Buloh newsletter lists sea hibiscus among the trees of the landward mangrove fringe, on firm clay flooded only by exceptional high spring tides.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "Flora of Singapore names it (as Talipariti tiliaceum) as a typical back-mangrove associate, with Acanthus ilicifolius and the fern Acrostichum aureum.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "110 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/62868"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/9/2954",
+      "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve",
+      "https://www.wildsingapore.com/wildfacts/plants/coastal/hibiscus/tiliaceus.htm",
+      "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/62868"
+    ],
+    "confidence_notes": "Flower diameter and flowering months were not found in any source fetched. NParks lists Talipariti tiliaceum as a synonym and Flora of Singapore uses that name; iNaturalist uses Hibiscus tiliaceus. The eye colour is 'purple' in NParks and 'maroon' in Wild Singapore. Wild Singapore is a naturalist-run reference site. IUCN status not checked."
+  },
+  {
+    "slug": "simpoh-air",
+    "common_name": "Simpoh Air",
+    "scientific_name": "Dillenia suffruticosa",
+    "inat_taxon_id": 346360,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Simpoh Air",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "name": "Simpuh Air",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "name": "Simpoh Ayer",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). 101 research-grade iNaturalist records near the site; abundance within the reserve is otherwise unsourced. In Singapore generally it is a key shrub of secondary forest on degraded soil (adinandra belukar).",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: forest edges, stream sides, marshes, secondary forest and swampy ground; a pioneer that tolerates moist and waterlogged soil and can establish on white sand.",
+    "elevation_or_depth_range": "Lowlands up to 500 m altitude (species in general).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 700,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Large shrub up to about 7 m tall (NParks also lists a 2-10 m range). Leaf blades 12.5-38 cm long by 6.5-25.5 cm wide. Flowers 8-13 cm across with five petals each 4-5 cm by 2.5-3 cm."
+    },
+    "appearance": "A big, irregular, evergreen shrub that forms thickets. Very large leathery leaves with toothed edges and bold parallel side veins. Bright yellow five-petalled flowers 8-13 cm wide. The ripe fruit splits open like a star to show up to four seeds, each wrapped in a fleshy red aril; NParks lists fruit colours as white, red and pink.",
+    "behaviour": [
+      "Each flower lasts a single day (NParks).",
+      "Flowers are pollinated by carpenter bees (Xylocopa sp.) (NParks).",
+      "Fruits attract birds; the shrub gives food and shelter to birds such as the Yellow-vented Bulbul (NParks).",
+      "Ripe fruits split open in a star shape to display red-arilled seeds (NParks).",
+      "Often forms dense thickets and shades out less hardy plants (NParks).",
+      "Has very deep taproots that reach underground water (NParks)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: Build head-high to 5 m thickets along sunny trail edges and the landward, freshwater side of the reserve, never in the tidal mud. The huge stiff leaves move as whole paddles: slow rocking in a light breeze, with a papery clatter look in gusts. Dot each bush with a few wide yellow flowers facing outward or slightly down, plus pinkish-red opened star fruits. Loop ideas: a large black carpenter bee hovering then landing on a flower; a Yellow-vented Bulbul hopping in to pick red seeds from an open fruit.",
+    "facts": [
+      {
+        "text": "A large evergreen shrub up to about 7 m tall that often forms thickets.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "text": "Leaf blades measure 12.5-38 cm by 6.5-25.5 cm, with toothed margins and prominent parallel secondary veins.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "text": "Flowers are bright yellow, 8-13 cm wide, and last one day.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "text": "Ripe fruits split into a star shape exposing up to four seeds covered by a fleshy red aril.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "text": "Carpenter bees pollinate the flowers and birds are drawn to the fruits.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "text": "The large leaves are used to wrap foods such as tempeh or folded into cones to hold rojak.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847"
+      },
+      {
+        "text": "In Singapore it is a characteristic shrub of low-lying freshwater marsh scrub, for example at nearby Kranji Marsh, and an associate of adinandra belukar secondary forest.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "101 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/346360"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2847",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/346360"
+    ],
+    "confidence_notes": "Single descriptive source. Flowering and fruiting months and fruit size are not stated. No source found for where in the reserve it grows. IUCN status not checked."
+  },
+  {
+    "slug": "orange-mangrove",
+    "common_name": "Orange Mangrove (Tumu)",
+    "scientific_name": "Bruguiera gymnorhiza",
+    "inat_taxon_id": 1361284,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Tumu Merah",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "name": "Tumu",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "name": "Bakau Besar",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "name": "木榄",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). Wild Singapore shows a photograph taken at Sungei Buloh Wetland Reserve, and the ASEAN Centre for Biodiversity's online exhibit names it as one of the reserve's true mangroves. 86 research-grade iNaturalist records near the site. It is not among the five plants featured on NParks' Sungei Buloh mangrove-plants page, and no source gives its abundance there.",
+    "where_seen": [
+      "Sungei Buloh Wetland Reserve (photo location on the Wild Singapore fact sheet, March 2011)"
+    ],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "mudflat-or-beach",
+      "water-edge"
+    ],
+    "habitat": "Mangrove forest, backshore and mudflat. Characteristic of the middle mangrove community; grows best on drier, well-aerated soil toward the landward side, though in Singapore it is also found in mud. Can also grow in fresh water.",
+    "elevation_or_depth_range": "Intertidal: middle mangrove, favouring the better-aerated landward side (no tide heights given).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 2000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "height_cm is the NParks maximum (20 m); Wild Singapore says up to about 15 m in Singapore and 30 m or more elsewhere. Leaves 9-24 cm by 4-9 cm. Flower about 2 cm; calyx 1.5-2.5 cm with 10-16 pointed lobes (12-14 per Wild Singapore). Propagule 15-25 cm long by 1-1.7 cm thick. Knee-root height not given."
+    },
+    "appearance": "A medium-sized tree with a columnar or conical crown, a buttressed base and knee roots that loop up out of the mud. Bark is dark grey to brown and rough, cracked into a regular chequered pattern dotted with pimple-like lenticels. Leaves are opposite, long-stalked, stiff, leathery and glossy, oval to lance-shaped, dark green above and paler (sometimes reddish) below, with reddish stipules. The single hanging flowers have a showy calyx split into 10-16 pointed lobes that is bright red in sun and pale or yellowish in shade, with thin pale orange, tassel-tipped petals inside. The propagule is a fat, slightly angular, cigar-shaped rod with a blunt tip that goes from green to dark purple.",
+    "behaviour": [
+      "Flowers hang singly on short stalks in the leaf axils; clusters of reddish calyces show through the foliage when the tree is in flower (NParks).",
+      "Bird-pollinated, by sunbirds according to NParks. The petals form pouches holding loose pollen under tension; when a bird probes the flower base the pouch springs open and dusts the bird with pollen (Wild Singapore).",
+      "The seed germinates while still on the tree; the cigar-shaped propagule hangs from the calyx, matures from green to dark purple, then drops and is dispersed by water (NParks).",
+      "Caterpillars of the moth Olene mendosa prefer it as a food plant (NParks).",
+      "Slow-growing evergreen (NParks)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Least Concern (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: A solid, dark, upright mangrove tree for the middle and landward parts of the mangrove. Ring the base with knobbly knee roots poking 10-30 cm out of the mud (root height is not sourced) and small buttresses. Foliage is stiff and glossy: leaves barely flutter, the whole twig sways. Hang red star-shaped calyces and 20-25 cm green-to-purple propagules straight down under the twigs; they should swing slightly and occasionally one drops vertically, spearing into mud at low tide or bobbing away upright or flat at high tide. A sunbird probing the hanging red flowers makes a good loop.",
+    "facts": [
+      {
+        "text": "A medium-sized tree up to 20 m tall with a buttressed base and knee roots protruding above the mud.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "text": "Leaves are leathery, oval to lance-shaped, 9-24 cm by 4-9 cm, dark green above and light green below.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "text": "The hanging solitary flowers have a pinkish to dark red calyx with 10-16 pointed lobes and white to creamy-orange petals.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "text": "The cigar-shaped propagule is 19-25 cm long and 1-1.7 cm thick, ridged, and turns from green to dark purple.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "text": "Sunbirds pollinate the flowers.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "text": "The name gymnorhiza means 'naked root', referring to the exposed knee roots.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Bruguiera gymnorhiza as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "In Singapore it reaches about 15 m; it is characteristic of the middle mangrove and grows best on drier, well-aerated soil toward the landward side.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/gymnorrhiza.htm"
+      },
+      {
+        "text": "The calyx is bright red in sun but pale or yellowish in shade, and the flower's petals fling pollen onto a visiting bird when it probes for nectar.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/gymnorrhiza.htm"
+      },
+      {
+        "text": "The bark is rough and fissured in a regular chequered pattern with pimple-like lenticels.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/gymnorrhiza.htm"
+      },
+      {
+        "text": "An online exhibit by the ASEAN Centre for Biodiversity names Rhizophora apiculata and Bruguiera gymnorhiza as true mangroves of Sungei Buloh.",
+        "source": "https://artsandculture.google.com/story/HQVxtPcmsmNfyA"
+      },
+      {
+        "text": "86 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/1361284"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/gymnorrhiza.htm",
+      "https://artsandculture.google.com/story/HQVxtPcmsmNfyA",
+      "https://www.inaturalist.org/taxa/1361284"
+    ],
+    "confidence_notes": "Height differs between sources (20 m NParks; about 15 m in Singapore per Wild Singapore). Calyx lobe count 10-16 (NParks) versus 12-14 (Wild Singapore); propagule 19-25 cm (NParks) versus 15-25 cm (Wild Singapore). Flowering/fruiting months and knee-root height are not stated. Spelling varies between sources (gymnorhiza / gymnorrhiza). IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "fish-poison-tree",
+    "common_name": "Fish Poison Tree",
+    "scientific_name": "Barringtonia asiatica",
+    "inat_taxon_id": 189657,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Putat Laut",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "name": "Putat Gajah",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "name": "棋盘脚树",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      }
+    ],
+    "status_at_site": "Native to Singapore but nationally Critically Endangered as a wild plant (NParks; Singapore Red List). Wild Singapore says it is widely planted in Singapore's coastal parks and only sometimes seen wild in back mangroves, and shows a photograph from Sungei Buloh Wetland Reserve (January 2002). 83 research-grade iNaturalist records near the site. No source says whether the Sungei Buloh trees are planted or wild.",
+    "where_seen": [
+      "Sungei Buloh Wetland Reserve (photo location on the Wild Singapore fact sheet, January 2002)"
+    ],
+    "habitat_zones": [
+      "canopy",
+      "boardwalk-and-trail-edge",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Coastal forest on sandy and rocky coasts and seashores, occasionally mangroves; in Singapore widely planted in coastal parks and sometimes wild in back mangroves. Tolerates saline soil and salt spray.",
+    "elevation_or_depth_range": "Sea-level coasts above the tide line (species in general).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 3000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 30 m tall with a round crown (NParks 15-30 m; Wild Singapore 7-30 m). Leaves 15-52 cm by 7-21 cm (Wild Singapore: 20-30 cm). Flowers 10-15 cm across on stalks 2-20 cm long bearing 3-20 flowers. Fruits 7-10 cm wide; seeds 4-5 cm long."
+    },
+    "appearance": "A round-crowned tree with a smooth, pinkish-grey, unbuttressed trunk. Leaves are very large, stalkless, shiny dark green and drop-shaped, clustered in spirals; new leaves flush pinkish-olive with pink veins and old ones turn yellow to pale orange. Flowers are big white pom-poms of long stamens tipped pink, held more or less upright at the branch ends. Fruits are box-like with a broad square base, green turning brown, and hang from the branches.",
+    "behaviour": [
+      "Buds begin swelling around noon; petals and stamens unfold near sunset with a heavy perfume; by the next sunrise the whole ring of stamens and petals has dropped from the tree (Wild Singapore; NParks).",
+      "Flowers open one or two at a time and last a single night (NParks).",
+      "Pollinated by night-flying animals: fruit bats and moths, which hover at the flowers and get dusted with pollen (NParks; Wild Singapore).",
+      "Flower stalks stand more or less upright at the branch tips, unlike the hanging stalks of other Barringtonia species (NParks).",
+      "The corky, fibrous fruit floats; its outer layers rot away at sea, leaving a fibrous basket around the seed that can strand on distant shores (Wild Singapore; NParks).",
+      "Leaves feed caterpillars of Dasychira moths and Thyas honesta (NParks).",
+      "Heavy fruits can injure when they fall (NParks)."
+    ],
+    "seasonality": "No months given. Daily cycle: buds swell at noon, flowers open near sunset and the stamen rings have fallen by the next sunrise.",
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Critically Endangered (NParks).",
+    "animation_notes": "INTERPRETATION: Treat as a landscape or coastal tree on dry ground beside trails and the visitor areas, not in the mud. The big leathery leaves hardly move; sway whole branch ends. By day show closed buds and, on the ground beneath, fallen spent flowers: carpets of white-and-pink stamen tufts. At dusk, open one or two fluffy white 15 cm flowers per branch tip and add moths or a small fruit bat visiting. Square green-brown fruits 7-10 cm wide hang still and occasionally drop.",
+    "facts": [
+      {
+        "text": "A round-crowned tree up to 30 m tall with a smooth pinkish-grey trunk and no buttresses.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "text": "Leaves are stalkless, shiny, drop-shaped and very large, 15-52 cm by 7-21 cm.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "text": "Flowers are about 15 cm across, white with pink-tipped stamens, strongly scented, opening around sunset and lasting one night.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "text": "Fruit bats and night-flying moths pollinate the flowers.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "text": "Fruits are 7-10 cm wide with a square base and a corky-fibrous husk that lets them drift on water.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "text": "Crushed fruits and seeds contain saponins and are used to stun fish, which gives the tree its English name.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744"
+      },
+      {
+        "text": "By sunrise the whole ring of stamens and petals has fallen from the tree, so the morning sign of flowering is a scatter of white-and-pink stamen tufts below it.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/barringtonia/asiatica.htm"
+      },
+      {
+        "text": "It is widely planted in Singapore's coastal parks and only sometimes seen wild in the back mangroves; it is Critically Endangered on the Singapore Red List.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/barringtonia/asiatica.htm"
+      },
+      {
+        "text": "83 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/189657"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2744",
+      "https://www.wildsingapore.com/wildfacts/plants/coastal/barringtonia/asiatica.htm",
+      "https://www.inaturalist.org/taxa/189657"
+    ],
+    "confidence_notes": "Wild versus planted status at Sungei Buloh is not sourced; given that the species is Critically Endangered as a wild plant but widely planted in coastal parks, the 83 records near the site most likely include planted trees, but that is my inference. Leaf and flower sizes differ slightly between NParks and Wild Singapore. No flowering months. IUCN status not checked."
+  },
+  {
+    "slug": "avicennia-alba",
+    "common_name": "Api-api Putih",
+    "scientific_name": "Avicennia alba",
+    "inat_taxon_id": 189583,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Api-api Putih",
+        "language": "Malay",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "name": "Api Api",
+        "language": "Malay",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263"
+      }
+    ],
+    "status_at_site": "Native, nationally Least Concern (NParks), and one of five mangrove plants NParks features for Sungei Buloh. Wild Singapore describes it as common in many Singapore mangroves and shows photographs taken at Sungei Buloh Wetland Reserve. 66 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Seaward edge of the mangrove at Sungei Buloh (Wetlands newsletter, 2001, for the genus Avicennia)",
+      "Sungei Buloh Wetland Reserve (photographed there for the Wild Singapore fact sheet)",
+      "Kranji Nature Trail and Kranji Canal (photo locations on the Wild Singapore fact sheet)"
+    ],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "mudflat-or-beach",
+      "water-edge"
+    ],
+    "habitat": "Pioneer mangrove of sheltered shores: usually on newly formed mud banks on the seaward side of the mangrove, and along or near rivers.",
+    "elevation_or_depth_range": "Intertidal, seaward fringe of the mangrove on new mud banks (no tide heights given).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 2000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub or tree up to 20 m (Wild Singapore: 10-20 m). Pencil roots about 15-20 cm tall. Leaves about 15 cm by 5 cm (NParks) or 8-12 cm long (Wild Singapore). Flowers 3-5 mm across in clusters of 10-30. Fruit up to 4 cm long."
+    },
+    "appearance": "A mangrove tree with smooth brownish-black bark standing in a field of thin, pencil-like breathing roots that stick straight up out of the mud. Leaves are long and pointed, glossy dark green above and very pale to white beneath, so the crown flashes white and is recognisable from a distance. Tiny yellow to orange flowers sit in small clusters. The fruit is pale green, teardrop-shaped with a beak-like point and a velvety surface.",
+    "behaviour": [
+      "Sends out long horizontal roots just under the mud from which pencil-like pneumatophores about 15-20 cm tall rise vertically to take in air (NParks; Wild Singapore).",
+      "Stilt roots may also emerge from the base of the trunk (Wild Singapore).",
+      "Leaves carry salt glands and excrete salt (NParks).",
+      "The seed starts to germinate inside the fruit; seedlings form as soon as the fruit drops, have hooked hairs and often end up in tangled clumps (NParks; Wild Singapore).",
+      "Fruits are dispersed by water (NParks).",
+      "Moth-attracting; the Avicennia seed moth is a listed pest (NParks).",
+      "NParks' Sungei Buloh page explains the Malay name Api-api ('fire' or 'firefly') by saying some species attract fireflies."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Least Concern (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: This is the front-line tree. Place it at the seaward edge of the mangrove and along creek banks, on bare soft mud, with a carpet of 15-20 cm pencil roots spreading several metres around each trunk (thousands of thin upright spikes, densest near the tree). At high tide the pencil roots are submerged and only trunks and crowns stand in water; at low tide the spikes are exposed with mudskippers and crabs among them. In wind, make the narrow leaves twist to flash white undersides in waves across the crown. Occasionally drop a pale green beaked fruit that floats off on the tide.",
+    "facts": [
+      {
+        "text": "Pencil-like breathing roots rise vertically from a shallow horizontal root system and grow to about 15-20 cm tall.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263"
+      },
+      {
+        "text": "Leaves are glossy green above and very pale beneath, about 15 cm by 5 cm; both 'alba' and the Malay 'putih' mean white, for the leaf underside.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263"
+      },
+      {
+        "text": "Flowers are yellow to orange, 3-4 mm across, in clusters of 10-30.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263"
+      },
+      {
+        "text": "The fruit is pale green and egg-shaped with a pronounced beak, up to 4 cm long, and the embryo germinates inside it.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263"
+      },
+      {
+        "text": "It is a pioneer species, usually found on newly formed mud banks on the seaward side of mangroves or along rivers.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/avicennia/alba.htm"
+      },
+      {
+        "text": "The white leaf undersides can make the tree recognisable from afar.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/avicennia/alba.htm"
+      },
+      {
+        "text": "NParks lists Api-api Putih among the mangrove plants to look for at Sungei Buloh Wetland Reserve.",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Avicennia alba as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "At Sungei Buloh the seaward edge of the mangrove is formed by the pioneer genera Avicennia and Sonneratia.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "Across Singapore the mangrove foreshore is usually Avicennia and Sonneratia, especially Avicennia alba and Sonneratia alba.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "66 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/189583"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/avicennia/alba.htm",
+      "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/189583"
+    ],
+    "confidence_notes": "Leaf length differs between sources (NParks about 15 cm; Wild Singapore 8-12 cm). Flower size 3-4 mm (NParks) versus about 5 mm (Wild Singapore). No flowering or fruiting months sourced. The firefly link is stated by NParks for 'some species' of api-api, not specifically for A. alba. Wild Singapore is a naturalist-run reference site, not an agency. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "burmese-fishtail-palm",
+    "common_name": "Burmese Fishtail Palm",
+    "scientific_name": "Caryota mitis",
+    "inat_taxon_id": 160169,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Rabok",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      },
+      {
+        "name": "Tukas",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      },
+      {
+        "name": "短穗鱼尾葵",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). 63 research-grade iNaturalist records near the site; no other source fetched describes its abundance or location in the reserve.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge",
+      "canopy"
+    ],
+    "habitat": "A clumping palm of forest and forest edge that grows in full sun to shade on moist, well-drained soil; in Singapore it is one of the native plants that turns up in exotic-dominated secondary 'waste-woodland'. NParks notes it does not tolerate salt, so it belongs on the landward, non-tidal ground.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 300,
+      "height_cm": 1000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 10 m tall. length_cm is the maximum frond length (fronds 1.3-3 m, 5-12 per stem). Stems 5-15 cm in diameter. Leaflets about 10-18 cm long. Flower clusters 30-60 cm long. Fruits up to 1.2 cm across."
+    },
+    "appearance": "A clump of slender green ringed stems carrying a crowded mass of twice-divided fronds whose leaflets are flat, triangular and ragged-tipped like fish tails. Mop-like hanging clusters of cream flowers 30-60 cm long are followed by strings of small round fruits that ripen from green to red.",
+    "behaviour": [
+      "Clumping habit: several stems of different ages grow together, and suckers replace stems that die (NParks).",
+      "Each stem flowers only once, from the top downward, and then dies (NParks).",
+      "Fronds ascend and then spread outward (NParks).",
+      "Listed as a bird-attracting plant (NParks).",
+      "Fruit pulp contains calcium oxalate crystals that irritate skin (NParks)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: Put clumps of 3-8 stems, 3-8 m tall, in the secondary forest and along shaded trail edges on dry ground, never in the tidal zone. The fishtail leaflets are thin and hang slightly, so they flutter and shiver individually in a light breeze while the long frond stalks bow slowly. Show one stem per clump with hanging tassels of cream flowers or red-and-green fruit strings, and one dead brown stem among the live ones. Fruit-eating birds can be shown visiting the fruit strings.",
+    "facts": [
+      {
+        "text": "A clumping palm up to 10 m tall with slender green stems 5-15 cm in diameter marked by widely spaced rings.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      },
+      {
+        "text": "Fronds are twice-divided, 1.3-3 m long, with triangular, jagged-tipped leaflets about 10-18 cm long.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      },
+      {
+        "text": "Each stem flowers once, from the top down, then dies and is replaced by suckers.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      },
+      {
+        "text": "Fruits are globular, up to 1.2 cm across, and ripen from green to red; the pulp is irritant.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607"
+      },
+      {
+        "text": "Flora of Singapore lists Caryota mitis among the native species that grow in 'waste-woodland', the secondary vegetation of formerly cleared land dominated by exotic trees.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "63 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/160169"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2607",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/160169"
+    ],
+    "confidence_notes": "Single descriptive source. No habitat description on the NParks page beyond growing conditions; flowering months, named bird visitors and locations in the reserve are not sourced. IUCN status not checked."
+  },
+  {
+    "slug": "mangrove-palm",
+    "common_name": "Nipah Palm (Mangrove Palm)",
+    "scientific_name": "Nypa fruticans",
+    "inat_taxon_id": 83106,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Nipah",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "name": "Attap",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "name": "水椰",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      }
+    ],
+    "status_at_site": "Native to Singapore and nationally Vulnerable. Wild Singapore states that the populations at Sungei Buloh, Pulau Ubin and Pulau Tekong are the ones in protected areas. 57 research-grade iNaturalist records near the site. NParks says it occurs in most Singapore mangrove forests and in fresh water at nearby Kranji Reservoir.",
+    "where_seen": [
+      "Groves along the rivers and estuary at Sungei Buloh (Wetlands newsletter, 2001)"
+    ],
+    "habitat_zones": [
+      "water-edge",
+      "shrubs-and-understorey",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Upper limits of tidal waterways in mangrove forest, often in pure stands on soft, fine mud; prefers calm estuaries and shallow lagoons with a strong, permanent freshwater inflow and is absent from wave-exposed or very salty shores.",
+    "elevation_or_depth_range": "Intertidal, upstream and landward end of tidal creeks where fresh water mixes in; rarely far beyond the intertidal zone.",
+    "size": {
+      "length_cm": 1000,
+      "height_cm": 1000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "A trunkless palm: fronds 4-10 m long (NParks; Wild Singapore says 5-9 m) rise straight from the mud, so the clump stands 4-10 m tall. Leaf stalks 1-1.4 m, bulbous at the base; up to 100 leaflets per side, each 60-130 cm by 5-8 cm. Underground stem up to 70 cm thick. Flower stalk 0.9-1.7 m; female flower head 6-8 cm across. Each fruit 8-11 cm by 6-8 cm, packed into a ball 20-25 cm across."
+    },
+    "appearance": "Looks like the top of a coconut palm pushed into the mud: huge feather-shaped fronds rise in a vase-shaped tuft directly from the ground with no visible trunk. Leaflets are pointed, shiny green above and slightly powdery beneath. An upright stalk about 1 m tall carries a ball-shaped female flower head with yellow-orange catkin-like male spikes below it. The fruit head is a chestnut-brown football-sized ball of angular, fibrous, one-seeded fruits.",
+    "behaviour": [
+      "The stem lies horizontally under the mud and branches, so the palm spreads into pure stands (NParks; Wild Singapore).",
+      "The base of each frond is air-filled, so fronds stay upright even when the tide covers them (Wild Singapore).",
+      "The dense underground stems and roots resist fast-running water better than most mangrove plants (Wild Singapore).",
+      "Flower stalks stand erect; male spikes turn golden yellow with sticky pollen. Pollination is mainly by small Drosophila flies, and small Trigona bees visit the male flowers (Wild Singapore). NParks lists bees as pollinators.",
+      "Seeds begin germinating on the parent; fruits are fibrous with air spaces, so they float and are dispersed by water (Wild Singapore; NParks).",
+      "Caterpillars of the Palm King (Amathusia phidippus) and Coconut Skipper (Hidari irava) feed on the leaves (NParks).",
+      "The Common Palm Civet drinks the sugary sap, which is why it is nicknamed the toddy cat (Wild Singapore)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Vulnerable (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: Mass it as a continuous wall of fronds 4-8 m tall along the banks of the inner, quieter creek reaches and beside the brackish and freshwater ends of the reserve, standing in soft mud or shallow water. The fronds are stiff and heavy: in wind the leaflets shimmer and rattle while the main ribs sway slowly from the base; at high tide water rises around the leaf bases without the fronds collapsing. Tuck a brown ball of fruits or an upright flower stalk low among the leaf bases, about knee to chest height. Floating single fruits drifting on the tide make a good incidental detail.",
+    "facts": [
+      {
+        "text": "A stemless clumping palm whose fronds are 4-10 m long, with up to 100 leaflets on each side.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "text": "It grows at the upper limits of tidal waterways in mangroves, often in pure stands on soft fine mud, and also in fresh water at Kranji Reservoir.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "text": "The flower stalk is 0.9-1.7 m long and bears a spherical female head 6-8 cm across with catkin-like male spikes below.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "text": "Fruits are brown, fibrous, one-seeded and 8-11 cm by 6-8 cm; the young seed is the dessert ingredient attap chee.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "text": "The frond bases are air-filled, keeping the fronds upright even when submerged.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/nypa/nypa.htm"
+      },
+      {
+        "text": "Fruits form a globular cluster 20-25 cm across and float thanks to air cavities in the husk.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/nypa/nypa.htm"
+      },
+      {
+        "text": "The populations at Sungei Buloh, Pulau Ubin and Pulau Tekong are the protected ones in Singapore; elsewhere the palm is at risk from development.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/nypa/nypa.htm"
+      },
+      {
+        "text": "Nipah is recognisable in fossils about 70 million years old.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Nypa fruticans as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "The Sungei Buloh newsletter describes groves of nipah palms along the rivers and estuaries, alongside the main mangrove zones.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "57 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/83106"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/nypa/nypa.htm",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm",
+      "https://www.inaturalist.org/taxa/83106"
+    ],
+    "confidence_notes": "Frond length differs slightly between sources (4-10 m NParks; 5-9 m Wild Singapore). Pollinators: NParks says bees, Wild Singapore says mainly Drosophila flies with Trigona bees on male flowers. No flowering or fruiting months sourced. No named location inside the reserve sourced. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "apple-mangrove",
+    "common_name": "Mangrove Apple (Berembang)",
+    "scientific_name": "Sonneratia caseolaris",
+    "inat_taxon_id": 196662,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Berembang",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343"
+      }
+    ],
+    "status_at_site": "Nationally Critically Endangered native tree. Wild Singapore says it is now rare in the wild in Singapore and has been replanted at Sungei Buloh; NParks features it as 'Mangrove Apple' among the reserve's mangrove plants. So trees at the site are planted or restored stock. 52 research-grade iNaturalist records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "water-edge",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Deep muddy soil in brackish mangrove backwaters and the upper reaches of tidal rivers with slow-moving water; an early coloniser of riverbanks and mudflats and the most inland of the Sonneratia species.",
+    "elevation_or_depth_range": "Intertidal banks of brackish, slow tidal creeks and rivers (upstream, low-salinity end).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 2000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Usually up to 15 m, occasionally 20 m (NParks; Wild Singapore gives 5-15 m). Cone roots up to 1 m (NParks Sungei Buloh page), 1.5 m (NParks Flora & Fauna Web) or 1.5-2 m at maturity (Wild Singapore). Leaves 4.5-13 cm by 1.5-7 cm. Open flower about 10 cm across; petals about 1.5 cm wide. Fruit up to 7.5 cm across; seeds 7-10 mm."
+    },
+    "appearance": "An open-crowned tree with drooping branchlets that give it the look of a weeping willow. Around the trunk stand thick, cone-shaped breathing roots like upturned carrots, greenish grey with flaky bark. Leaves are opposite, leathery, oval to drop-shaped and deep green. The flower is a powder puff of long white stamens that are pink at the base, with narrow dark red petals and a stiff green cup of sepals. The fruit is a flattened green leathery ball sitting on a star of spreading sepals.",
+    "behaviour": [
+      "Flowers open at dusk, last one night, are rich in nectar and smell of butter or sour milk (NParks; Wild Singapore).",
+      "Flowers are pollinated by fruit bats, including the dawn bat (Eonycteris spelaea), and by moths; bees and nectar-feeding birds may visit at dawn (NParks; Wild Singapore).",
+      "Fireflies (Pteroptyx tener) gather in the tree and flash in unison at night (NParks; also stated on NParks' Sungei Buloh page).",
+      "The crown is open, weeping and pendulous (NParks).",
+      "Fruits hold many small buoyant seeds that are dispersed by water (NParks; Wild Singapore).",
+      "Atlas moths have been seen feeding and pupating on it, sunbirds nesting in it, and a long-tailed macaque eating its flowers (Wild Singapore).",
+      "Caterpillars of several moths, including Trabala vishnou, feed on the leaves (NParks)."
+    ],
+    "seasonality": "Free-flowering with no months given (NParks). Daily cycle: flowers open late in the evening and last one night.",
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Critically Endangered (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: A graceful creek-bank tree for the quieter, brackish inner channels and pond edges. Give it long hanging branchlets that swing like willow fronds in a breeze, much looser than the stiff Bruguiera and Rhizophora nearby. Ring the trunk with stout cone roots 0.3-1.5 m tall rising from the mud, taller and thicker than Avicennia pencil roots. By day show closed buds, green apple-like fruits and a litter of fallen white stamens on the mud. For a night scene, open the white-and-pink powder-puff flowers at dusk with a nectar bat hovering briefly at them, and add slow synchronised firefly flashes across the crown.",
+    "facts": [
+      {
+        "text": "Usually up to 15 m tall, occasionally 20 m, with an open, drooping crown that resembles a weeping willow.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343"
+      },
+      {
+        "text": "Upright cone-shaped breathing roots at the base can reach 1.5 m tall.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343"
+      },
+      {
+        "text": "Flowers have dark red petals and many pinkish-white stamens, open at dusk for one night and are pollinated by fruit bats.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343"
+      },
+      {
+        "text": "The fruit is a round green leathery berry up to 7.5 cm wide seated in a cup of persistent sepals.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343"
+      },
+      {
+        "text": "Fireflies of the species Pteroptyx tener gather in the tree and flash synchronously at night.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343"
+      },
+      {
+        "text": "The open flower is about 10 cm across and smells of butter or sour milk.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/sonneratia/caseolaris.htm"
+      },
+      {
+        "text": "It is rare in the wild in Singapore, with a few trees at Woodlands Town Garden and upper Sungei Seletar, and has been replanted at Sungei Buloh.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/sonneratia/caseolaris.htm"
+      },
+      {
+        "text": "NParks' Sungei Buloh page describes the Mangrove Apple as a critically endangered native tree up to 20 m tall with conical roots up to 1 m, which attracts fireflies.",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Sonneratia caseolaris as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "52 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/196662"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/sonneratia/caseolaris.htm",
+      "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://www.inaturalist.org/taxa/196662"
+    ],
+    "confidence_notes": "Cone-root height differs between three sources (1 m, 1.5 m, 1.5-2 m). NParks' Sungei Buloh page does not print the scientific name beside 'Mangrove Apple'; I matched it to S. caseolaris because NParks Flora & Fauna Web uses that common name for this species and the description (Critically Endangered, fireflies) agrees. Whether fireflies actually display on the Sungei Buloh trees is not confirmed by a site-specific source. No flowering months. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "common-derris",
+    "common_name": "Common Derris",
+    "scientific_name": "Derris trifoliata",
+    "inat_taxon_id": 354252,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Ketui",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "name": "Setui",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "name": "鱼藤",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "name": "Akar ketuil",
+        "language": "Malay (listed among names; language not tagged by source)",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/derris/trifoliata.htm"
+      },
+      {
+        "name": "Tuba laut",
+        "language": "Malay (listed among names; language not tagged by source)",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/derris/trifoliata.htm"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). Wild Singapore calls it commonly seen twining around trees in the back mangroves and shows photographs taken at Sungei Buloh (March and September 2009). 43 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Sungei Buloh (photo location on the Wild Singapore fact sheet, 2009)"
+    ],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches",
+      "canopy",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Back mangroves, twining over trees and shrubs; prefers back mangrove with plenty of fresh water that is not often covered by the tide. Also coasts and tidal riverbanks.",
+    "elevation_or_depth_range": "Back mangrove (landward, rarely inundated part of the intertidal).",
+    "size": {
+      "length_cm": 1500,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is stem length: a scrambling climber 15 m long or more. Leaves have 3-7 leaflets (NParks; 3-5 per Wild Singapore), each 3-18 cm by 1.5-9 cm (typically 10-12 cm). Flowers 0.9-1.5 cm on sprays about 20 cm long. Pods 3-5.5 cm by 2-3.7 cm with 1-3 flat seeds."
+    },
+    "appearance": "A leafy woody vine draped over other plants, with smooth dark brown corky stems dotted with orange lenticels. Leaves are divided into 3-7 leathery, glossy dark green, egg- to eye-shaped leaflets with drawn-out tips, the end leaflet a little larger. Delicate pea-shaped flowers, pale pink to cream-white or lavender, hang in loose slender sprays about 20 cm long. Pods are flat, round, coin-like discs, green at first and turning brown and woody.",
+    "behaviour": [
+      "Twines around mangrove trees and scrambles over shrubs; also spreads by root suckers (Wild Singapore; NParks).",
+      "Its stems form an interlocking framework among the trees and shelter small mangrove animals (Wild Singapore).",
+      "It can leave deep 'choke' grooves on trunks as they thicken, but it does not strangle trees, which usually break the vines eventually (Wild Singapore).",
+      "When in bloom it turns patches of mangrove pale pink (Wild Singapore); flowers are pollinated by butterflies, moths, bees and other insects (NParks).",
+      "Preferred food plant for caterpillars of the Dark Caerulean butterfly (Jamides bochus nabonassar), whose females lay eggs among the flower buds; five other butterflies also use it (NParks; Wild Singapore).",
+      "Pods contain air spaces and float; wind may also move them (Wild Singapore).",
+      "Roots yield 'tuba', used as a fish and arrow poison and insecticide, though this is the weakest Derris source (Wild Singapore)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: Use as the green curtain of the back mangrove: twine dark stems up trunks and drape tangled leafy swags over shrubs, low branches and boardwalk-side trees at the landward edge, hanging down in loose loops up to several metres long. Hanging stems and leaf sprays should swing and bob freely in wind, more than the stiff host tree. Add slender 20 cm sprays of small pale pink pea flowers with a small blue butterfly fluttering close around the buds, and clusters of flat coin-like pods, green and brown, a few floating on the water below.",
+    "facts": [
+      {
+        "text": "A woody climber reaching 15 m or more in length, one of the few climbers in Singapore's mangroves.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "text": "Leaves have 3-7 leathery leaflets, each 3-18 cm by 1.5-9 cm.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "text": "Flowers are pea-shaped, 9-12 mm long, cream-white to lavender or pinkish, in racemes.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "text": "Pods are flat and disc- to egg-shaped, 3-5.5 cm by 2-3.7 cm, with 1-3 kidney-shaped seeds.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "text": "It is the preferred local food plant of Dark Caerulean butterfly caterpillars.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882"
+      },
+      {
+        "text": "It is commonly seen twining around trees in the back mangroves, preferring places with plenty of fresh water that the tide seldom covers.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/derris/trifoliata.htm"
+      },
+      {
+        "text": "Flowers are pale pink, about 1.5 cm, on slender sprays about 20 cm long; pods are coin-like, 3-4 cm, turning from green to brown and woody, and they float.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/derris/trifoliata.htm"
+      },
+      {
+        "text": "Its stems interlock among the trees and can groove trunks, but the vine does not strangle its hosts.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/derris/trifoliata.htm"
+      },
+      {
+        "text": "43 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/354252"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/5/8/5882",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/derris/trifoliata.htm",
+      "https://www.inaturalist.org/taxa/354252"
+    ],
+    "confidence_notes": "Leaflet number and size differ (3-7 leaflets of 3-18 cm in NParks; 3-5 leaflets of 10-12 cm in Wild Singapore), as does flower size (9-12 mm versus 1.5 cm). Flowering months are not stated. Sungei Buloh appears only in Wild Singapore photo captions; NParks' locality list does not include it. IUCN status not checked."
+  },
+  {
+    "slug": "water-snowflake",
+    "common_name": "Water Snowflake",
+    "scientific_name": "Nymphoides indica",
+    "inat_taxon_id": 165759,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "金银莲花",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272"
+      }
+    ],
+    "status_at_site": "NParks gives its Singapore status as 'Cryptogenic', meaning it is not settled whether it is native or introduced. 41 research-grade iNaturalist records near the site; no other source fetched places it in a named pond, so presence rests on the iNaturalist count.",
+    "where_seen": [],
+    "habitat_zones": [
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "Fresh water only: shallow stagnant water, pools, flooded rice fields and lake margins. At this site that means the freshwater ponds, not the tidal mangrove.",
+    "elevation_or_depth_range": "Shallow standing fresh water; recorded up to 1900 m altitude (species in general).",
+    "size": {
+      "length_cm": 40,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the maximum leaf blade length: floating leaves 6-40 cm by 3-24 cm. Runners up to 2 m long. Fruit capsule 6.8-8 mm by 3-5 mm; seeds 1.3 mm. Flower diameter is not given by the source."
+    },
+    "appearance": "Looks like a small water lily. Thick, fleshy, almost circular green leaves with a heart-shaped base float flat on the water. Small white flowers with a yellow centre stand just above the surface in groups of up to three; the petal lobes are covered in long white hairs, giving a fringed, snowflake look.",
+    "behaviour": [
+      "Leaf blades float on the water surface, anchored by long runners up to 2 m that arise from a rhizome in the mud (NParks).",
+      "Flowers are held above the water in clusters of up to three and are faintly fragrant (NParks).",
+      "Each flower lasts only a day and is quickly replaced; the plant flowers freely all year (NParks).",
+      "Insect-pollinated (NParks).",
+      "Spreads by seed and by plantlets that form near the flower stalks (NParks)."
+    ],
+    "seasonality": "Free-flowering throughout the year; individual flowers last one day (NParks).",
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Cryptogenic (NParks).",
+    "animation_notes": "INTERPRETATION: Cover patches of the still freshwater pond surface with overlapping round floating pads, 10-25 cm across, in loose rafts near the pond margin. Pads ride the surface: they tilt and slide slightly on ripples and bunch up when wind pushes them, and wading birds or a water monitor moving through should part them. Sprinkle small white fringed flowers a few centimetres above the water among the pads, more in the morning. Dragonflies perching on pad edges and small insects visiting the flowers suit a loop.",
+    "facts": [
+      {
+        "text": "Floating leaves are thick, nearly circular with a heart-shaped base, 6-40 cm by 3-24 cm.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272"
+      },
+      {
+        "text": "Flowers are white with a yellow centre, fringed with long white hairs, held above the water in clusters of up to three.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272"
+      },
+      {
+        "text": "Each flower lasts a single day but new ones open continually through the year.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272"
+      },
+      {
+        "text": "It grows in shallow still fresh water such as pools and lake margins, spreading by runners up to 2 m long.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272"
+      },
+      {
+        "text": "NParks lists its status in Singapore as cryptogenic.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272"
+      },
+      {
+        "text": "41 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/165759"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2272",
+      "https://www.inaturalist.org/taxa/165759"
+    ],
+    "confidence_notes": "Single descriptive source. Flower diameter not given. The leaf size range on the NParks page (up to 40 cm) seems large for typical pond plants, so I kept the animation suggestion smaller as interpretation. Which pond at the reserve holds it is not sourced. IUCN status not checked."
+  },
+  {
+    "slug": "holly-mangrove",
+    "common_name": "Holly Mangrove (Jeruju Putih)",
+    "scientific_name": "Acanthus ilicifolius",
+    "inat_taxon_id": 188925,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Jeruju Putih",
+        "language": "Malay",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm"
+      },
+      {
+        "name": "老鼠勒",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487"
+      }
+    ],
+    "status_at_site": "Native and nationally Endangered (NParks). NParks Flora & Fauna Web names Sungei Buloh Wetland Reserve among its local sites. 39 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Sungei Buloh Wetland Reserve (listed as a local site by NParks Flora & Fauna Web; no spot within the reserve is named)"
+    ],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "water-edge",
+      "mudflat-or-beach",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Mangrove forest undergrowth, also growing in pure fresh water, waterlogged ground and on dry land. Acanthus thickets are typical of the back mangrove, especially on mud lobster mounds.",
+    "elevation_or_depth_range": "Back mangrove (landward, higher intertidal) undergrowth; no tide heights given.",
+    "size": {
+      "length_cm": null,
+      "height_cm": 300,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Sprawling shrub up to 3 m (NParks); Wild Singapore describes Acanthus generally as 50-80 cm shrubs forming thickets up to 2 m. Leaves 5-22 cm by 2-7 cm. Flower spike up to 20 cm; flowers 2-4 cm long (Wild Singapore: 3.5-4 cm when open). Capsule 2-3 cm; seeds about 1 cm."
+    },
+    "appearance": "A sprawling, semi-woody shrub with shiny green stems bearing a pair of spines at each leaf joint. Leaves look like holly: stiff, waxy, with lobed, spine-tipped edges, pale yellowish green above; leaves in deep shade can be spineless. An upright spike at the stem tip carries pale lilac to light blue-violet flowers in four neat rows. Fruits are shiny green, slightly flattened, egg-shaped capsules.",
+    "behaviour": [
+      "Forms low thickets by sprawling and vegetative spread; sometimes vine-like to 2 m (Wild Singapore).",
+      "Prop roots sometimes develop from the lower stems (NParks).",
+      "Excretes salt onto its leaves, which can be crusted with salt crystals in dry weather (Wild Singapore, for the genus).",
+      "Flowers are pollinated by carpenter bees and occasionally sunbirds (NParks).",
+      "The ripe capsule explodes, flinging its flat whitish seeds up to 2 m (Wild Singapore; NParks).",
+      "Flower spikes stand upright at the stem tips (NParks; Wild Singapore)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Endangered (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: Fill the understorey of the landward mangrove and the sides of the boardwalk with knee- to head-high prickly thickets, thickest on the raised grey mounds of mud lobsters. The stiff holly leaves barely move; a breeze just rocks whole stems. Stand upright 10-20 cm spikes of pale lilac-blue flowers above the foliage, a few open at a time from the bottom up. A large carpenter bee working up a spike, or a sunbird clinging to it, is a suitable loop. For close-ups in dry weather, add a dusting of white salt crystals on leaf surfaces.",
+    "facts": [
+      {
+        "text": "A semi-woody sprawling shrub up to 3 m tall with a pair of spines at each leaf angle.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487"
+      },
+      {
+        "text": "Leaves are spiny-edged, 5-22 cm by 2-7 cm.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487"
+      },
+      {
+        "text": "The flowering spike is up to 20 cm long with up to 20 pairs of pale lilac flowers, 2-4 cm long, in four vertical rows.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487"
+      },
+      {
+        "text": "Carpenter bees, and occasionally sunbirds, pollinate the flowers.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487"
+      },
+      {
+        "text": "It is told from the white-flowered Jeruju Hitam (A. ebracteatus) by its larger light blue or violet flowers, 3.5-4 cm across when open, and its larger fruit.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm"
+      },
+      {
+        "text": "Acanthus capsules explode when ripe and can throw the seeds up to 2 m.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm"
+      },
+      {
+        "text": "NParks lists Sungei Buloh Wetland Reserve among the Singapore sites where it occurs.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Acanthus ilicifolius as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "Flora of Singapore names Acanthus ilicifolius as a typical associate of the back mangrove, where the ground grades into dry land.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "39 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/188925"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/4/3487",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/188925"
+    ],
+    "confidence_notes": "English names overlap: NParks calls both Acanthus species 'Sea Holly'; the species file uses 'holly mangrove' for this one. Height differs between sources (up to 3 m NParks; thickets to 2 m Wild Singapore). Salt excretion and exploding capsules are stated by Wild Singapore for the genus, not this species alone. No flowering months. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "asian-taro",
+    "common_name": "Asian Taro",
+    "scientific_name": "Alocasia odora",
+    "inat_taxon_id": 362126,
+    "group": "plant",
+    "local_names": [],
+    "status_at_site": "Introduced: NParks classes it as non-native and naturalised in Singapore, and potentially invasive. 39 research-grade iNaturalist records near the site; presence there rests on that count.",
+    "where_seen": [],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "In Singapore it is usually found in disturbed places: roadsides, drain canals, forest edges and urban planting. In its native range it grows in rainforest, bamboo thickets, riverbanks and swamps.",
+    "elevation_or_depth_range": "Lowland at this site; up to 1700 m in its native range (species in general).",
+    "size": {
+      "length_cm": 130,
+      "height_cm": 250,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Herb up to 2.5 m tall. length_cm is the maximum leaf blade length: blades up to 1.3 m long and 1 m wide on stalks up to 1.5 m."
+    },
+    "appearance": "A giant-leaved herb: a rosette of upright, glossy, leathery, heart- to arrowhead-shaped leaves on long stout stalks, often with several smaller offshoots at the base. The flower is an arum: an off-white spadix inside a hooded creamy spathe with a swollen greenish-blue base. Fruits are a cluster of glossy round berries that turn red.",
+    "behaviour": [
+      "Leaves are held upright in a rosette at the tip of a thick stem that grows erect or lies along the ground (NParks).",
+      "Flowers are fragrant, especially at night, and open from dusk to dawn (NParks).",
+      "Pollinated by small flies of the genus Colocasiomyia (NParks).",
+      "Berries are probably dispersed by birds such as bulbuls and koels (NParks, stated as probable).",
+      "Spreads by short stolons ending in small brown tubercles that break off easily when soil is disturbed (NParks).",
+      "Sap contains irritant calcium oxalate crystals; the plant is toxic if eaten (NParks)."
+    ],
+    "seasonality": "Free-flowering; no months given (NParks).",
+    "conservation_status": "IUCN global category not retrieved. Not assessed for conservation in Singapore, where it is a naturalised non-native (NParks).",
+    "animation_notes": "INTERPRETATION: Place groups of 2-6 plants, waist to head high, in damp shady ditches and along the landward trail edges and secondary forest margin. Each huge leaf blade acts like a sail on a long springy stalk: it nods and rocks slowly, and after rain it tips to shed water in a sudden stream and springs back. Red berry clusters low among the leaf stalks can attract a bulbul. Keep it out of the tidal mangrove.",
+    "facts": [
+      {
+        "text": "An evergreen herb up to 2.5 m tall with leaf blades up to 1.3 m long and 1 m wide on stalks up to 1.5 m.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3361"
+      },
+      {
+        "text": "It is non-native in Singapore, naturalised in disturbed places such as roadsides, drains and forest edges.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3361"
+      },
+      {
+        "text": "Its flowers are scented at night and are pollinated by Colocasiomyia flies.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3361"
+      },
+      {
+        "text": "Ripe berries are glossy red and probably spread by bulbuls and koels.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3361"
+      },
+      {
+        "text": "It differs from the Giant Taro (Alocasia macrorrhizos) in having a closed leaf sinus, a shorter spadix appendix and several basal offshoots.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3361"
+      },
+      {
+        "text": "The similar Giant Taro grows to 4 m with an open leaf sinus and is also a naturalised non-native in Singapore.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1636"
+      },
+      {
+        "text": "39 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/362126"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3361",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1636",
+      "https://www.inaturalist.org/taxa/362126"
+    ],
+    "confidence_notes": "Single descriptive source for this species. NParks stresses that A. odora and A. macrorrhizos are often confused, so some of the 39 local iNaturalist records could be either species. No local-language name found on the pages fetched. Native range per NParks: India through southwest China and mainland Southeast Asia to the Ryukyu Islands. IUCN status not checked."
+  },
+  {
+    "slug": "sea-holly",
+    "common_name": "Sea Holly (Jeruju Hitam)",
+    "scientific_name": "Acanthus ebracteatus",
+    "inat_taxon_id": 188924,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Jeruju Hitam",
+        "language": "Malay",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm"
+      },
+      {
+        "name": "Jeruju",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594"
+      },
+      {
+        "name": "小花老鼠勒",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594"
+      }
+    ],
+    "status_at_site": "Native and nationally Vulnerable (NParks). NParks' Sungei Buloh page features 'Sea Holly' as a shrub often seen on mud lobster mounds that makes up much of the mangrove undergrowth, without saying which Acanthus species. 38 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "On mud lobster mounds in the mangrove undergrowth at Sungei Buloh (NParks, for 'Sea Holly' without a species name)"
+    ],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "water-edge",
+      "mudflat-or-beach",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Back mangrove, where it is an important part of the undergrowth, and coastal riverbanks that are regularly flooded by sea water; can also grow submerged in fresh water.",
+    "elevation_or_depth_range": "Back mangrove (landward, higher intertidal) and tidal riverbanks; no tide heights given.",
+    "size": {
+      "length_cm": null,
+      "height_cm": 200,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub 1.5-2 m tall (NParks). Leaves 7.5-20 cm by 2.5-6.5 cm. Flower spike about 8-15 cm; open flowers 2-2.5 cm (Wild Singapore). Capsule 2-3 cm by 1 cm (NParks) or under 2 cm (Wild Singapore), with four flat seeds."
+    },
+    "appearance": "An erect or sprawling spiny shrub with thick hollow stems that lie down and then rise. Leaves are holly-like: oblong, deeply lobed and toothed with spine tips, shiny dark green, usually widest below the middle. The spike at the stem tip bears white flowers that turn brown as they age, smaller than the lilac flowers of Jeruju Putih. Capsules are oblong, slightly flattened and green to dark green.",
+    "behaviour": [
+      "Forms much of the undergrowth in the back mangrove and is often seen on mud lobster mounds (NParks).",
+      "Gives shelter to small vertebrates (NParks).",
+      "Flowers are probably pollinated by birds and insects (NParks, stated as probable).",
+      "White petals turn brown with age (NParks).",
+      "The capsule bursts open to scatter its four flat seeds (NParks); Wild Singapore says Acanthus seeds can be flung up to 2 m.",
+      "Excretes salt onto its leaves, which can show salt crystals in dry weather (Wild Singapore, for the genus)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Vulnerable (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: Mix with Jeruju Putih in the same prickly understorey thickets, 1-2 m high, on mud lobster mounds and along the boardwalk in the landward mangrove. Movement is minimal: stiff leaves, slight rocking of whole stems. Distinguish it by shorter spikes of small white flowers, with a few browned older flowers lower on the spike. Small skinks, mudskippers or crabs sheltering under the spiny cover fit the sourced role as shelter.",
+    "facts": [
+      {
+        "text": "A shrub 1.5-2 m tall with hollow stems and spine-tipped, deeply lobed leaves 7.5-20 cm by 2.5-6.5 cm.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594"
+      },
+      {
+        "text": "White flowers are borne on a terminal spike about 8-15 cm long and turn brown with age.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594"
+      },
+      {
+        "text": "It grows in the back mangrove, where it is an important part of the undergrowth, and on riverbanks regularly flooded by sea water.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594"
+      },
+      {
+        "text": "Its open flowers are 2-2.5 cm with white petals, and the ripe fruit is under 2 cm, both smaller than in Acanthus ilicifolius.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm"
+      },
+      {
+        "text": "At Sungei Buloh, Sea Holly is often seen on mud lobster mounds and makes up much of the mangrove undergrowth.",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Acanthus ebracteatus as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "38 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/188924"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm",
+      "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://www.inaturalist.org/taxa/188924"
+    ],
+    "confidence_notes": "NParks' Sungei Buloh page says 'Sea Holly' without a scientific name, so its statement may refer to either or both Acanthus species. NParks Flora & Fauna Web prints the Malay name as 'Jejuru Hitam' (apparently a typo for Jeruju Hitam, the spelling Wild Singapore uses). Capsule length differs between sources (2-3 cm versus under 2 cm). No flowering months. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "hoya-verticillata",
+    "common_name": "Hoya verticillata (Ridley's Hoya)",
+    "scientific_name": "Hoya verticillata",
+    "inat_taxon_id": 345998,
+    "group": "plant",
+    "local_names": [],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). Named among the reserve's flora on the ASEAN Heritage Parks page. 38 research-grade iNaturalist records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy",
+      "shrubs-and-understorey"
+    ],
+    "habitat": "A climbing epiphyte of mangrove forest, coastal forest and rainforest; Wild Singapore notes this species is often near the sea and that hoyas can drape thickly over mangrove trees.",
+    "elevation_or_depth_range": "On trunks and branches above the tide, in mangrove and coastal forest.",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Twining stems 'many metres long' (no exact figure). Hoya leaves on Singapore shores are 6-10 cm long, thick and succulent; fruits are 10-15 cm long (Wild Singapore, for the mangrove hoyas as a group). Flower and cluster dimensions are not given by the sources fetched."
+    },
+    "appearance": "A twining vine with thick, succulent, green leaves hanging on and around mangrove trunks and branches. Flowers are waxy five-pointed stars with a smaller star at the centre, white to cream with red, packed into a ball-like hanging cluster. Fruits are long, thin, bean-like pods, sometimes in pairs. Cut stems ooze milky sap.",
+    "behaviour": [
+      "Climbs by twining and can drape over mangrove trees (Wild Singapore).",
+      "Flowers are carried in ball-like clusters and each lasts several days (Wild Singapore; NParks).",
+      "Flowers are fragrant (NParks lists it as a fragrant-flowered plant).",
+      "The pod splits when ripe and releases fluffy seeds that are carried by the wind (Wild Singapore).",
+      "Milky sap is toxic if eaten and may irritate skin (NParks)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: Wrap thin vines with pairs of thick leaves around trunks and along horizontal branches of mangrove and coastal trees near the boardwalk, with loose ends hanging 0.5-2 m. The fleshy leaves are heavy and stiff, so only the hanging vine ends swing. Hang one or two round clusters of small waxy cream-and-red stars beneath the vine, facing down. Occasional loop: a ripe pod splitting and a few silky-tufted seeds drifting away on the breeze.",
+    "facts": [
+      {
+        "text": "A native climber and epiphyte recorded from rainforest, coastal forest and mangrove forest in Singapore.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1418"
+      },
+      {
+        "text": "Flowers are waxy, white to cream with red, borne in clusters and lasting several days each.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1418"
+      },
+      {
+        "text": "Mangrove hoyas are twining vines many metres long with thick succulent leaves 6-10 cm long and star-shaped flowers in ball-like clusters.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/hoya/hoya.htm"
+      },
+      {
+        "text": "The fruit is a bean-like pod 10-15 cm long that splits to release fluffy wind-borne seeds.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/hoya/hoya.htm"
+      },
+      {
+        "text": "Hoya verticillata was formerly known as Hoya parasitica or Hoya ridleyi and is often found near the sea.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/hoya/hoya.htm"
+      },
+      {
+        "text": "Hoya verticillata is listed among the flora of Sungei Buloh Wetland Reserve on the ASEAN Heritage Parks page.",
+        "source": "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "38 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/345998"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/1/4/1418",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/hoya/hoya.htm",
+      "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/345998"
+    ],
+    "confidence_notes": "Leaf and fruit sizes come from Wild Singapore's sheet covering three mangrove hoyas together, not this species alone. No sourced flower size, flowers per cluster, flowering months or pollinators. No Malay name found. Location within the reserve not sourced. IUCN status not checked."
+  },
+  {
+    "slug": "macarthur-palm",
+    "common_name": "Macarthur Palm",
+    "scientific_name": "Ptychosperma propinquum",
+    "inat_taxon_id": 365961,
+    "group": "plant",
+    "local_names": [],
+    "status_at_site": "Introduced ornamental: NParks gives its native range as Australia and New Guinea and describes it as a landscaping palm (it does not state a Singapore status). 35 research-grade iNaturalist records near the site; whether these are planted clumps or self-sown plants is not sourced.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "A cultivated clustering palm of gardens and roadsides, growing best in full or partial sun on moist, well-drained soil. Not a mangrove plant.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 150,
+      "height_cm": 600,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Maximum height 6 m. length_cm is frond length (about 1.5 m); leaflets up to 30 cm. Flower clusters about 0.6 m long. Fruits about 1.3 cm long."
+    },
+    "appearance": "A dense clump of slender grey trunks ringed with old leaf scars, each topped by a short light-green crownshaft and an arching crown of feather-shaped fronds. Leaflets are narrow with ragged tips that look bitten off. Cream, much-branched flower sprays emerge below the crownshaft and are followed by bunches of small round fruits that ripen from green to bright red.",
+    "behaviour": [
+      "Clustering habit: many stems of different heights grow from one base (NParks).",
+      "The crown is dense and arching (NParks).",
+      "Fruits ripen from green to bright red (NParks).",
+      "Fauna associations are not stated on the NParks page."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. No Singapore conservation status given by NParks (cultivated, non-native).",
+    "animation_notes": "INTERPRETATION: Use sparingly as planted clumps of 5-15 thin grey stems, 3-6 m tall, near buildings, car parks and the start of trails, and here and there in secondary forest edge. Fronds are light: leaflets flutter and the arching fronds bounce on their stalks in a breeze. Bright red fruit bunches hanging just below the green crownshaft are the main colour accent; fruit-eating birds picking at them would be plausible but is not sourced.",
+    "facts": [
+      {
+        "text": "A densely clustering palm up to 6 m tall with slender grey trunks ringed by leaf scars.",
+        "source": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2673"
+      },
+      {
+        "text": "Fronds are feather-shaped, about 1.5 m long, with linear leaflets up to 30 cm that end in jagged, torn-looking tips.",
+        "source": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2673"
+      },
+      {
+        "text": "Cream, multi-branched flower clusters about 0.6 m long appear below the crownshaft.",
+        "source": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2673"
+      },
+      {
+        "text": "Fruits are round, about 1.3 cm long, ripening from green to bright red.",
+        "source": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2673"
+      },
+      {
+        "text": "It is native to Australia and New Guinea.",
+        "source": "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2673"
+      },
+      {
+        "text": "35 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/365961"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/FloraFaunaWeb/Flora/2/6/2673",
+      "https://www.inaturalist.org/taxa/365961"
+    ],
+    "confidence_notes": "Taxonomy: the species file (iNaturalist) uses Ptychosperma propinquum for Macarthur Palm, while the NParks page is headed Ptychosperma macarthurii. I did not fetch a taxonomic source confirming that the two names are treated as the same species, so the description is tied to the palm NParks calls MacArthur Palm. No sourced fauna, months or location within the reserve. IUCN status not checked."
+  },
+  {
+    "slug": "cannonball-mangrove",
+    "common_name": "Cannonball Mangrove (Nyireh Bunga)",
+    "scientific_name": "Xylocarpus granatum",
+    "inat_taxon_id": 196657,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Nyireh Bunga",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836"
+      },
+      {
+        "name": "Nyireh Udang",
+        "language": "Malay (listed among names; language not tagged by source)",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/xylocarpus/granatum.htm"
+      },
+      {
+        "name": "木果楝",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks); Wild Singapore calls it commonly seen in Singapore mangroves. The Sungei Buloh newsletter lists the genus Xylocarpus among the trees of the reserve's mixed mangrove forest. 34 research-grade iNaturalist records near the site. Neither species fact sheet names Sungei Buloh itself (NParks lists the end of nearby Lim Chu Kang Road, and Wild Singapore lists Kranji).",
+    "where_seen": [
+      "Mixed mangrove forest behind the seaward fringe at Sungei Buloh (Wetlands newsletter, 2001, for the genus Xylocarpus)"
+    ],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "water-edge",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Estuarine mangrove forest and shorelines; tolerates brackish water.",
+    "elevation_or_depth_range": "Intertidal: mixed mangrove forest behind the seaward fringe and riverbank Rhizophora (as described for Sungei Buloh at genus level).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 2000,
+      "wingspan_cm": null,
+      "weight": "Ripe fruit 2-3 kg (Wild Singapore)",
+      "notes": "Tree 3-20 m tall. Leaflets 3.5-12 cm by 2-6 cm, in up to 3 pairs (NParks) or 2-4 pairs (Wild Singapore). Flowers 0.5-0.8 cm. Fruit 10-25 cm in diameter (Wild Singapore); NParks describes it as grapefruit- to small-pomelo-sized. Seeds up to 6 cm long."
+    },
+    "appearance": "A mangrove tree whose older trunks have long, thin, ribbon-like buttress roots that snake across the mud. The bark is smooth and blotchy: orange to light brown, flaking in patches to show green or yellowish new bark. Leaves are compound with 2-4 pairs of leathery, spoon-shaped leaflets with rounded tips; they turn orange-red as they wither. Tiny white to pinkish flowers hang in small sprays. The fruit is a huge brown woody ball like a cannonball hanging from the branches.",
+    "behaviour": [
+      "Mature trees develop long, snaking, plank-like buttresses; young trees usually lack them (NParks; Wild Singapore).",
+      "Bark flakes off in patches, leaving a blotchy trunk (Wild Singapore).",
+      "Flowers are strongly but pleasantly scented and visited by bees (Wild Singapore); NParks says they are insect-pollinated.",
+      "Flowering is seasonal, and trees on different Singapore shores bloom at the same time (Wild Singapore); the months are not given.",
+      "Usually one fruit develops per flower spray; the 2-3 kg fruit splits into four from the tip and/or drops, releasing angular corky seeds that float and may germinate while afloat (Wild Singapore; NParks).",
+      "Withering leaves turn orange-red (Wild Singapore)."
+    ],
+    "seasonality": "Flowering is seasonal and synchronised across Singapore shores, but the months are not stated (Wild Singapore).",
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Least Concern (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: A character tree for the mid to landward mangrove along the boardwalk: emphasise the wavy plank buttresses radiating over the mud and the patchy orange-green-grey bark. The leathery leaflets are stiff, so move whole compound leaves and twig ends rather than individual leaflets; include a few orange-red dying leaves. Hang one or two brown cannonball fruits 10-20 cm across on short stalks; they are heavy and should hardly swing. Occasional event: a fruit thuds onto the mud or splashes into the water and breaks into chunky angular seeds that float off like puzzle pieces on the tide.",
+    "facts": [
+      {
+        "text": "A tree up to 20 m tall; mature trees have long spreading buttress roots that snake laterally.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836"
+      },
+      {
+        "text": "Leaves are even-pinnate with leathery leaflets 3.5-12 cm by 2-6 cm with rounded tips.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836"
+      },
+      {
+        "text": "Fruits are brown woody capsules the size of a grapefruit or small pomelo that split into four parts from the apex.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836"
+      },
+      {
+        "text": "The fruit is 10-25 cm across, weighs 2-3 kg when ripe and usually holds 8-10 corky seeds, though 20 have been recorded.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/xylocarpus/granatum.htm"
+      },
+      {
+        "text": "The bark is smooth and reddish or orange, flaking in patches to reveal greenish new bark.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/xylocarpus/granatum.htm"
+      },
+      {
+        "text": "The angular seeds fit together inside the round fruit like a puzzle, giving the nicknames 'puzzle nut' and 'monkey puzzle'.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/xylocarpus/granatum.htm"
+      },
+      {
+        "text": "Bark tannin was used to dye cloth and to toughen and preserve fishing nets.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Xylocarpus granatum as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "At Sungei Buloh, Xylocarpus is one of the genera of the mixed mangrove forest that lies behind the seaward Avicennia-Sonneratia fringe and the riverbank Rhizophora.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "34 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/196657"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/xylocarpus/granatum.htm",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm",
+      "https://www.inaturalist.org/taxa/196657"
+    ],
+    "confidence_notes": "Flower size differs (about 0.8 cm NParks; 0.5 cm Wild Singapore). Seeds per fruit: NParks' text says up to 20 while its table says 1-5; Wild Singapore says usually 8-10. NParks' table lists leaves as opposite but its description says alternate. Flowering months and tidal position not sourced. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "malabar-melastome",
+    "common_name": "Malabar Melastome (Singapore Rhododendron)",
+    "scientific_name": "Melastoma malabathricum",
+    "inat_taxon_id": 165230,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Sendudok",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "name": "Senduduk",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "name": "野牡丹",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). 30 research-grade iNaturalist records near the site; no other source fetched describes it at the reserve.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "grass-and-low-plants",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "A pioneer shrub of open, sunny sites: wasteland, secondary forest, grassland, scrub and disturbed ground; tolerates poor soil and prefers it moist.",
+    "elevation_or_depth_range": "Lowlands to mountains up to 3,000 m (species in general).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 500,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub 1-5 m tall. Leaves 4-14 cm by 1.5-5 cm. Flowers up to 8 cm wide, in clusters of 3-7. Fruits 6-10 mm wide."
+    },
+    "appearance": "A bushy shrub with four-sided stems and opposite, lance-shaped, rough-hairy leaves marked by three bold lengthwise veins. Flowers are showy, five-petalled and light to dark magenta-pink with ten long anthers, in clusters of 3-7 at the branch tips. The small round fruit splits irregularly when ripe to show dark blue pulp with many orange seeds.",
+    "behaviour": [
+      "Each flower lasts one day, but the shrub flowers freely (NParks).",
+      "Pollinated mainly by bees; butterflies also take nectar (NParks).",
+      "Ripe fruits are eaten by birds, squirrels and monkeys (NParks).",
+      "Leaves are a butterfly host plant (NParks).",
+      "Can form dense thickets (NParks)."
+    ],
+    "seasonality": "Free-flowering; no months given (NParks).",
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: Scatter 1-3 m bushes in sunny gaps, grassy trail verges and secondary scrub on the landward side. Twigs are slender, so the whole bush nods and the thin petals tremble in light wind; petals fall easily, leaving a few magenta petals on the ground under each bush. Show 5-15 open pink flowers per bush with bees (including carpenter bees) buzzing between them, and small birds such as bulbuls picking the dark blue-black fruits.",
+    "facts": [
+      {
+        "text": "A shrub 1-5 m tall with four-sided stems and lance-shaped leaves 4-14 cm by 1.5-5 cm that have three prominent veins.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "text": "Flowers are light to dark magenta-pink, up to 8 cm wide, five-petalled with ten long anthers, and last a day.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "text": "Fruits are 6-10 mm wide and open to show dark blue pulp with orange seeds; eating them stains the tongue blue-black.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "text": "Bees are the main pollinators, and birds, squirrels and monkeys eat the fruit.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "text": "The genus name Melastoma means 'black mouth', after the staining pulp.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221"
+      },
+      {
+        "text": "Flora of Singapore lists it among the dominant plants of the early scrub stage of secondary 'waste-woodland' on cleared land.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "30 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/165230"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/2/2221",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/165230"
+    ],
+    "confidence_notes": "Single descriptive source. No flowering months and no location within the reserve sourced. IUCN status not checked."
+  },
+  {
+    "slug": "sea-almond",
+    "common_name": "Sea Almond",
+    "scientific_name": "Terminalia catappa",
+    "inat_taxon_id": 62821,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Ketapang",
+        "language": "Malay",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "name": "榄仁树",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      }
+    ],
+    "status_at_site": "Native to Singapore, nationally Least Concern (NParks). Wild Singapore says it is commonly planted and also common wild on undisturbed shores, and shows a photograph from Sungei Buloh Wetland Reserve (January 2009). 29 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Sungei Buloh Wetland Reserve (photo location on the Wild Singapore fact sheet, January 2009)"
+    ],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Sandy and rocky beaches, coastal forest and back mangroves; also widely planted in parks and along roads and found in secondary woodland. Tolerates salt spray, drought and high wind.",
+    "elevation_or_depth_range": "Sea-level coast and back mangrove, above the regular tide line.",
+    "size": {
+      "length_cm": null,
+      "height_cm": 3500,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Maximum height 35 m (Wild Singapore: 20-35 m) and crown width 20 m. Leaves 8-38 cm by 5-19 cm (typically 15-30 cm by 9-18 cm). Flowers about 0.5 cm across on spikes 8-16 cm long. Fruits 3.5-8 cm long by 2-5.5 cm wide."
+    },
+    "appearance": "A large tree with a distinctive pagoda shape: a single central stem sends out horizontal branches in flat tiers. The trunk is often buttressed, with grey, fissured, slightly flaky bark. Big spatula-shaped leaves cluster in rosettes at the twig ends, dark green above and yellowish green beneath; young leaves are reddish and old leaves turn vivid red (occasionally yellow) before they fall. Tiny whitish, petal-less flowers stand on slender spikes. Fruits are flattened, almond-shaped with a narrow wing along each side, in clusters, green ripening yellow or red.",
+    "behaviour": [
+      "Sheds its leaves up to twice a year, around January-February and July-August; the leaves turn vivid red first and new leaves appear once the crown is bare (Wild Singapore, citing Corner; NParks).",
+      "Flowering follows the flush of new leaves, even on saplings 3-4 years old (Wild Singapore).",
+      "Branches are arranged in horizontal tiers, giving a pagoda outline (NParks; Wild Singapore).",
+      "Fruit bats eat the fruit husk and carry fruits away; monkeys and water also disperse them (Wild Singapore; NParks).",
+      "The corky fruit floats and survives many days in sea water (Wild Singapore).",
+      "Tolerates hot sun, dryness and high wind (NParks)."
+    ],
+    "seasonality": "Leaf fall up to twice a year, around January-February and July-August, with red leaves beforehand and a bare crown briefly; new leaves and then flowers follow (Wild Singapore, citing Corner). Fruiting months not given.",
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Least Concern (NParks).",
+    "animation_notes": "INTERPRETATION: A big landmark tree for the coastal trail and the landward edge, with clearly layered horizontal branch tiers. The broad leaves flap heavily in wind. Outside the shedding periods show a mostly green crown with a scatter of bright red leaves; around January-February and July-August show many red leaves spiralling down one at a time, a nearly bare crown, then fresh reddish young leaves. Keep a litter of large red-brown leaves and corky almond-shaped fruits on the ground. At dusk, a fruit bat flying in to take a fruit matches the sourced dispersal.",
+    "facts": [
+      {
+        "text": "A large pagoda-shaped tree up to 35 m tall with a crown up to 20 m wide and an often buttressed trunk.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "text": "Leaves are 8-38 cm by 5-19 cm, clustered at twig ends, and turn red before falling; the tree sheds twice a year.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "text": "Flowers are about 0.5 cm across, white to whitish green and fragrant, on shoots 8-16 cm long.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "text": "The fruit is flattened and egg-shaped with two narrow side wings, green ripening yellow or red; the kernel tastes like almond.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "text": "Bats are attracted to the fruit and help disperse the seeds.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "text": "The species name catappa comes from the Malay name ketapang.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181"
+      },
+      {
+        "text": "Leaves turn vivid red before falling, an 'autumn' display that is rare in the tropics; the tree sheds up to twice a year, around January-February and July-August.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/terminalia/catappa.htm"
+      },
+      {
+        "text": "It grows on sandy or rocky beaches and in back mangroves, and reaches 20-35 m with a pagoda-shaped crown.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/terminalia/catappa.htm"
+      },
+      {
+        "text": "Fruits are 4-8 cm long with a corky, air-filled outer layer; they float for many days, and fruit bats eat the husk.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/coastal/terminalia/catappa.htm"
+      },
+      {
+        "text": "Flora of Singapore lists Terminalia catappa among the native trees present in exotic-dominated secondary 'waste-woodland'.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "29 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/62821"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181",
+      "https://www.wildsingapore.com/wildfacts/plants/coastal/terminalia/catappa.htm",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.inaturalist.org/taxa/62821"
+    ],
+    "confidence_notes": "The fruit size line on the NParks page is garbled ('3.5-7 wide long by 2-5.5 cm wide'); I read it as 3.5-7 cm long, and Wild Singapore gives 4-8 cm. Flower scent: NParks says fragrant, Wild Singapore says they are said to smell bad. Leaf-fall months come from Corner's Malayan observations quoted by Wild Singapore, not from Sungei Buloh records. Fruiting months not given. IUCN status not checked."
+  },
+  {
+    "slug": "bakau-putih",
+    "common_name": "Bakau Putih",
+    "scientific_name": "Bruguiera cylindrica",
+    "inat_taxon_id": 189944,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Bakau Putih",
+        "language": "Malay",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "name": "Berus",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "name": "柱果木榄",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      }
+    ],
+    "status_at_site": "Native, nationally Least Concern, and one of the five mangrove plants NParks features for Sungei Buloh; NParks Flora & Fauna Web also lists the reserve as a local site. Wild Singapore calls it probably the most commonly seen tree in Singapore's mangroves and shows photographs from Sungei Buloh Besar. 29 research-grade iNaturalist records near the site.",
+    "where_seen": [
+      "Sungei Buloh Wetland Reserve (listed as a local site by NParks Flora & Fauna Web)",
+      "Sungei Buloh Besar (photo location on the Wild Singapore fact sheet)"
+    ],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "mudflat-or-beach",
+      "water-edge",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Firm clay or mud on both the landward and seaward sides of mangrove forest; especially common in the back mangrove, tolerant of long submersion, and able to form pure stands on newly established ground.",
+    "elevation_or_depth_range": "Intertidal; found from the seaward side to the back mangrove (no tide heights given).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 2000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to about 20 m, but trees along nature trails are often only 1-3 m tall (Wild Singapore). Leaves 6-17 cm by 2-8 cm. Flowers about 1 cm; calyx 4-6 mm with 8 lobes; petals 3-4 mm. Propagule 8-15 cm long by about 0.8 cm thick."
+    },
+    "appearance": "A conical to columnar mangrove tree with greyish bark, short buttresses and knee roots that loop up out of the mud like bent knees. Leaves are opposite, long-stalked, eye-shaped, stiff and glossy green, lighter beneath. Small flowers in groups of about three (2-5) have a pale green to whitish calyx with 8 pointed lobes and thin white petals that brown quickly. The propagule is a thin, often slightly curved, pencil-like green rod that ripens purple, with the calyx lobes bent back toward the stalk.",
+    "behaviour": [
+      "Knee-shaped loops of breathing roots rise from the soil; gas exchange happens through lenticels that are also visible on the trunk (NParks Sungei Buloh page).",
+      "Flowers are pollinated by day-flying insects such as butterflies; pollen is held under tension in the petals and scatters when an insect probes the flower base (Wild Singapore).",
+      "Propagules are produced abundantly, so trees are often covered with thin hanging rods (Wild Singapore; NParks).",
+      "The seedling grows on the parent tree, then drops and is dispersed by water (NParks).",
+      "Leaves are the main food of Brown Tussock Moth caterpillars at Sungei Buloh; NParks Flora & Fauna Web names the moth as Olene mendosa.",
+      "The tree itself grows slowly (Wild Singapore; NParks)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Red List: Least Concern (LC), as listed in the 2010 global mangrove Red List assessment (Polidoro et al. 2010, PLoS ONE, Table 1). Singapore national status: Least Concern (NParks Flora & Fauna Web).",
+    "animation_notes": "INTERPRETATION: The default tree of the reserve's inner mangrove. Fill the back mangrove and boardwalk edges with it at mixed sizes: many slender 1-3 m saplings and small trees under scattered taller ones. Surround trunks with looping knee roots a hand-span or two high in firm grey mud. Leaves are stiff and glossy, so the crown moves little; sparkle of light off the leaves is more telling than flutter. Load the twigs with dozens of thin 8-15 cm green rods hanging straight down, a few purple; they quiver in wind and now and then one drops and sticks upright in the mud or floats off. Add hairy tussock moth caterpillars on some leaves and small butterflies at the pale flowers.",
+    "facts": [
+      {
+        "text": "A tree up to 20 m tall with short buttresses and kneed roots rising above the mud.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "text": "Leaves are oval, thin-leathery, 6-17 cm by 2-8 cm, shiny green above and light green below.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "text": "Flowers hang in clusters of about three, with a light green calyx ending in 8 pointed lobes and white petals 3-4 mm long.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "text": "Propagules are cylindrical, 8-15 cm long and about 0.8 cm thick, turning from green to purple, with calyx lobes that bend back.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "text": "It grows in firm clay or mud on both the landward and seaward sides of mangroves; Sungei Buloh Wetland Reserve is one of its listed local sites.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "text": "It is probably the most commonly seen tree in Singapore's mangroves, especially in the back mangrove, and trees along trails are often only 1-3 m tall.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/cylindrica.htm"
+      },
+      {
+        "text": "Fishermen avoid its wood for fish traps because its peculiar smell is said to scare fish away.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/cylindrica.htm"
+      },
+      {
+        "text": "At Sungei Buloh its leaves are the main food for caterpillars of the Brown Tussock Moth, and its knee roots breathe through lenticels.",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "text": "The 2010 global Red List assessment of 70 mangrove species lists Bruguiera cylindrica as Least Concern; 11 of the 70 species were assessed as threatened.",
+        "source": "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf"
+      },
+      {
+        "text": "At Sungei Buloh, Bruguiera is one of the genera of the mixed mangrove forest behind the seaward fringe.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "29 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/189944"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/cylindrica.htm",
+      "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm",
+      "https://www.inaturalist.org/taxa/189944"
+    ],
+    "confidence_notes": "Pollinators: NParks lists butterflies and moths; Wild Singapore (citing Tomlinson) says day-flying insects such as butterflies. Knee-root height, flowering months and tide levels are not given. NParks' Sungei Buloh page names the caterpillar only as 'Brown Tussock Moth'; I link it to Olene mendosa because NParks Flora & Fauna Web gives that moth as the species' preferred caterpillar. The NParks page also lists 'Black Mangrove' as an English name. IUCN category is taken from the 2010 mangrove Red List paper (Polidoro et al.), not from the live IUCN page, so any later reassessment is not reflected."
+  },
+  {
+    "slug": "cr-pe-ginger",
+    "common_name": "Crepe Ginger",
+    "scientific_name": "Hellenia speciosa",
+    "inat_taxon_id": 764909,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "Setawar Tawar",
+        "language": "Malay (listed among common names; language not tagged by source)",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      },
+      {
+        "name": "闭鞘姜",
+        "language": "Chinese",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      }
+    ],
+    "status_at_site": "Native to Singapore but nationally Critically Endangered as a wild plant (NParks); it is also widely planted. 29 research-grade iNaturalist records near the site; whether those plants are wild or planted is not sourced.",
+    "where_seen": [],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Damp open places and lowland forest margins; primary and secondary rainforest and disturbed open ground, in sun or semi-shade on moist soil.",
+    "elevation_or_depth_range": "Lowland (no figures given).",
+    "size": {
+      "length_cm": null,
+      "height_cm": 300,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Stems up to 3 m tall. Leaves up to 15-20 cm long. Flower spike 12-15 cm tall; flowers up to 6-8 cm wide. Fruit capsule up to 1.5 cm across."
+    },
+    "appearance": "A tall clumping herb with slender cane-like stems, reddish at the base, around which the leaves are arranged in a spiral staircase. Leaves are lance-shaped to oblong with a velvety surface. Each stem ends in a cone of dark red bracts from which large white, crinkled, crepe-paper flowers with a yellow throat emerge. Fruits are small red capsules holding glossy black seeds.",
+    "behaviour": [
+      "Leaves spiral around the stem (NParks).",
+      "Flowers emerge between dark red bracts on a spike at the stem tip (NParks).",
+      "In Singapore the flowers are visited by carpenter bees, butterflies and sunbirds (NParks).",
+      "Grows fast from a creeping underground rhizome, forming clumps (NParks).",
+      "The red capsule splits when mature to release black seeds (NParks)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN global category not retrieved. Singapore national status: Critically Endangered (NParks).",
+    "animation_notes": "INTERPRETATION: Plant clumps of 5-20 canes, 1.5-3 m tall, in damp semi-shaded trail edges and near freshwater ponds on the landward side. The canes arch and often spiral, so the clump leans outward; in wind the canes sway as springy rods and the leaf spiral rotates slightly. Top some canes with a dark red cone carrying one or two open white frilly flowers at a time. Loop: a carpenter bee crawling into a flower, or a sunbird perching on the cone to probe it.",
+    "facts": [
+      {
+        "text": "A rhizomatous herb with stems up to 3 m tall, reddish and slightly woody at the base, and leaves spirally arranged.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      },
+      {
+        "text": "The flower spike is 12-15 cm tall with dark red bracts; flowers are funnel-shaped, up to 6-8 cm wide, white with a yellow throat and a frilly crepe-like lip.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      },
+      {
+        "text": "Carpenter bees, butterflies and sunbirds visit the flowers in Singapore.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      },
+      {
+        "text": "The fruit is a red capsule up to 1.5 cm across with many glossy black seeds.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      },
+      {
+        "text": "It is native to Singapore, where it is assessed as Critically Endangered, and ranges from tropical and subtropical Asia to northeastern Queensland.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869"
+      },
+      {
+        "text": "29 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/764909"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/florafaunaweb/flora/1/8/1869",
+      "https://www.inaturalist.org/taxa/764909"
+    ],
+    "confidence_notes": "Taxonomy: NParks files this plant as Cheilocostus speciosus and lists Hellenia speciosa and Costus speciosus as synonyms; iNaturalist uses Hellenia speciosa. Single descriptive source; no flowering months, leaf width or location in the reserve. 'Widely planted' is supported by NParks' landscaping notes, not by a count. IUCN status not checked."
+  },
+  {
+    "slug": "fan-shaped-jelly-fungus",
+    "common_name": "Fan-shaped Jelly Fungus",
+    "scientific_name": "Dacrymyces spathularia",
+    "inat_taxon_id": 1426765,
+    "group": "fungus",
+    "local_names": [
+      {
+        "name": "桂花耳 (guihua'er, 'sweet osmanthus ear')",
+        "language": "Chinese",
+        "source": "https://en.wikipedia.org/wiki/Dacryopinax_spathularia"
+      }
+    ],
+    "status_at_site": "12 research-grade iNaturalist records near the site, the most-recorded fungus on this list. No other source fetched describes it at Sungei Buloh, so presence and frequency rest on that count. It is a widespread wood-rotting fungus of the tropics and subtropics including Asia; no source fetched states its status in Singapore.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Rotting wood of both conifers and broadleaved trees (species in general).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": 2.5,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Fruit bodies usually 0.5-2.5 cm tall and 0.3-1.2 cm wide; height_cm is the upper figure."
+    },
+    "appearance": "Tiny bright yellow to orange, rubbery, jelly-like tongues. Each has a short stalk and a flattened, fan- or spoon-shaped head (occasionally hand-shaped), and they usually stand in crowded clusters on dead wood.",
+    "behaviour": [
+      "Grows gregariously, often in tight clusters (Wikipedia).",
+      "Texture is tough-gelatinous to cartilaginous, so the fruit bodies are firm and rubbery rather than runny (Wikipedia).",
+      "Lives on rotting wood, breaking it down (Wikipedia).",
+      "No animals are recorded as using it in the sources fetched; people eat it in Chinese vegetarian cooking (Wikipedia)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN category not retrieved.",
+    "animation_notes": "INTERPRETATION: A static close-up detail for dead wood. Dot fallen logs, dead branches and old stumps beside the trail with clusters and short rows of 10-50 orange-yellow tongues, each 1-2 cm tall, all leaning the same way. They do not move in wind; the only motion is a slight rubbery wobble when a raindrop or insect lands. Show them glossy and plump after rain. How they look when dry is not sourced, so avoid a shrivelled state.",
+    "facts": [
+      {
+        "text": "Fruit bodies are usually 0.5-2.5 cm tall and 0.3-1.2 cm wide, yellow to orange, with a stalk and a flattened spoon- or fan-shaped head.",
+        "source": "https://en.wikipedia.org/wiki/Dacryopinax_spathularia"
+      },
+      {
+        "text": "It grows in clusters on rotting conifer and broadleaf wood and has even been reported on polyester rugs.",
+        "source": "https://en.wikipedia.org/wiki/Dacryopinax_spathularia"
+      },
+      {
+        "text": "It occurs mainly in the tropics and subtropics of Asia, Africa, Australia, the Pacific and the Americas, and is not known from Europe.",
+        "source": "https://en.wikipedia.org/wiki/Dacryopinax_spathularia"
+      },
+      {
+        "text": "It is edible; in Chinese it is called 'sweet osmanthus ear' and is sometimes served in the vegetarian dish Buddha's delight.",
+        "source": "https://en.wikipedia.org/wiki/Dacryopinax_spathularia"
+      },
+      {
+        "text": "It is cultivated commercially to make glycolipids used as a natural preservative in soft drinks.",
+        "source": "https://en.wikipedia.org/wiki/Dacryopinax_spathularia"
+      },
+      {
+        "text": "12 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/1426765"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dacryopinax_spathularia",
+      "https://www.inaturalist.org/taxa/1426765"
+    ],
+    "confidence_notes": "Single descriptive source (Wikipedia). Naming: iNaturalist uses Dacrymyces spathularia; Wikipedia's article says the species was long placed in Dacryopinax and is now placed in a broadly defined Dacrymyces. No Singapore-specific source, no season, and the substrate at the site is unknown. UNVERIFIED: my recollection that it often fruits in lines from cracks in sawn timber such as railings and boardwalk planks could not be confirmed from a fetched page. IUCN status not checked."
+  },
+  {
+    "slug": "cinnabar-bracket",
+    "common_name": "Cinnabar Bracket",
+    "scientific_name": "Trametes sanguinea",
+    "inat_taxon_id": 974664,
+    "group": "fungus",
+    "local_names": [],
+    "status_at_site": "5 research-grade iNaturalist records near the site; presence there rests on that count. The Biodiversity of Singapore database (Lee Kong Chian Natural History Museum) lists it as native to Singapore under the name Trametes sanguinea, 'Cinnabar Bracket'.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Dead hardwood: logs, stumps and dead branches. Frequent on dry wood and persists through drought (species in general).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is how far the bracket projects from the wood: radius 3-5 cm, sometimes fused sideways into a long shelf. Flesh 1-8 mm thick. Pores 3-4 per mm (New Caledonia fungi database) or 5-6 per mm (Wikipedia), 1-3 mm deep."
+    },
+    "appearance": "A thin, dry, fan-shaped bracket fixed to dead wood by its side, vivid orange to scarlet above and below when fresh, smooth to faintly zoned in concentric bands with a thin edge. Old brackets fade to salmon, buff or off-white on top and may turn green with algae, while the pore surface underneath keeps its red-orange colour.",
+    "behaviour": [
+      "Attached sideways to the wood like a small shelf, sometimes on a very short stalk; neighbouring brackets can fuse into a long shelf (Wikipedia; Endemia).",
+      "Tough, leathery to corky, and long-lasting: it persists through dry spells (Endemia).",
+      "The upper surface fades with age from orange-red to salmon, buff or off-white, but the pores keep their colour (Wikipedia; Endemia).",
+      "A white-rot decomposer of dead hardwood (Wikipedia).",
+      "No animal associations are given in the sources fetched."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN category not retrieved. Listed as native in the Biodiversity of Singapore database.",
+    "animation_notes": "INTERPRETATION: The brightest fungus in the set, so use it as a colour accent. Fix groups of 3-15 thin scarlet-orange fans, each projecting 3-5 cm from the wood, in overlapping tiers along the upper side and ends of fallen logs, cut stumps and dead standing branches. Completely rigid: no motion in wind. Mix fresh vivid brackets with a few faded, pale salmon or whitish ones, some greened with algae, to show age. It tolerates dry wood, so open, sunlit logs at trail edges suit it better than deep wet shade (sun preference itself is my inference from 'dry wood').",
+    "facts": [
+      {
+        "text": "It forms a thin, dry bracket attached by its side, orange-red to orange with concentric zones, fading toward salmon or buff with age.",
+        "source": "https://en.wikipedia.org/wiki/Pycnoporus_sanguineus"
+      },
+      {
+        "text": "It grows on dead hardwoods throughout the tropics and subtropics and causes a white rot.",
+        "source": "https://en.wikipedia.org/wiki/Pycnoporus_sanguineus"
+      },
+      {
+        "text": "Its red pigment, cinnabarin, has been studied for use in textile dye treatment.",
+        "source": "https://en.wikipedia.org/wiki/Pycnoporus_sanguineus"
+      },
+      {
+        "text": "The bracket is fan-shaped with a radius of 30-50 mm, sometimes fused into a long shelf, with leathery to corky flesh 1-8 mm thick.",
+        "source": "https://endemia.nc/en/fonge/fiche774"
+      },
+      {
+        "text": "Fresh brackets are orange to scarlet and fade to off-white, sometimes with green algae, while the pores keep their colour.",
+        "source": "https://endemia.nc/en/fonge/fiche774"
+      },
+      {
+        "text": "It is frequent on dry wood and persists through drought.",
+        "source": "https://endemia.nc/en/fonge/fiche774"
+      },
+      {
+        "text": "Biodiversity of Singapore lists Trametes sanguinea (Cinnabar Bracket) as native, with two herbarium specimen records.",
+        "source": "https://singapore.biodiversity.online/taxo4254/mainSpace/Pycnoporus%20sanguineus.html"
+      },
+      {
+        "text": "5 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/974664"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pycnoporus_sanguineus",
+      "https://endemia.nc/en/fonge/fiche774",
+      "https://singapore.biodiversity.online/taxo4254/mainSpace/Pycnoporus%20sanguineus.html",
+      "https://www.inaturalist.org/taxa/974664"
+    ],
+    "confidence_notes": "Taxonomy: iNaturalist and Biodiversity of Singapore use Trametes sanguinea; Wikipedia treats Pycnoporus sanguineus as the accepted name with Trametes sanguinea as a synonym. The New Caledonia page notes the species is not clearly delimited and is often recorded as P. coccineus. Pore density differs between sources (3-4 versus 5-6 per mm). Bracket size comes from a New Caledonian database (publisher not stated on the page), not from Singapore material. No sourced season or animal associations. IUCN status not checked."
+  },
+  {
+    "slug": "splitgill-mushroom",
+    "common_name": "Splitgill Mushroom",
+    "scientific_name": "Schizophyllum commune",
+    "inat_taxon_id": 54573,
+    "group": "fungus",
+    "local_names": [],
+    "status_at_site": "4 research-grade iNaturalist records near the site; presence there rests on that count. The species is found on every continent, so it is expected on dead wood throughout Singapore, but no Singapore-specific source was fetched.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge",
+      "buildings-and-structures"
+    ],
+    "habitat": "Decaying hardwood sticks and logs, and also sawn planks and boards; occasionally parasitic on living wood (species in general).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 4,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the maximum cap width: caps 1-4 cm across, with no stem."
+    },
+    "appearance": "Small, tough, stalkless fans or shells attached directly to wood like tiny brackets. The upper side is whitish to greyish or brownish and densely hairy to velvety, sometimes in faint concentric zones. Underneath are widely spaced, whitish to greyish to creamy gill-like folds radiating from the attachment point, each split lengthwise down the middle.",
+    "behaviour": [
+      "Usually grows gregariously in shelf-like clusters, less often alone (MushroomExpert; Wikipedia).",
+      "Present year-round; it survives dry spells by shrivelling and waiting for moisture, and dried fruit bodies can be revived with water even after decades (MushroomExpert; Wikipedia).",
+      "The gills split along their length as the mushroom dries (Wikipedia).",
+      "Fruit bodies fan out when growing from the side of a log and are irregular to shell-shaped when growing on top or underneath (MushroomExpert).",
+      "A wood decomposer that also colonises planks and boards (MushroomExpert).",
+      "No animal associations are given in the sources fetched."
+    ],
+    "seasonality": "Year-round; it shrivels in dry weather and revives when wet (MushroomExpert, species in general).",
+    "conservation_status": "IUCN category not retrieved.",
+    "animation_notes": "INTERPRETATION: Place rows and overlapping tiers of 10-60 small pale grey-white furry fans, 1-4 cm wide, along dead branches, cut log ends and weathered timber such as railings, posts and bench edges. Rigid, no wind motion. Two states work well: in dry weather shrunken, curled, paler and harder; after rain fuller, flatter and slightly darker with the frilly lobed margin opened out. A slow dry-to-wet transition after a shower would be a faithful loop.",
+    "facts": [
+      {
+        "text": "Caps are 1-4 cm across, fan- to shell-shaped, hairy to velvety, whitish to greyish or brownish, with no stem.",
+        "source": "https://www.mushroomexpert.com/schizophyllum_commune"
+      },
+      {
+        "text": "The gill-like folds on the underside look split or doubled down the middle; the spore print is white.",
+        "source": "https://www.mushroomexpert.com/schizophyllum_commune"
+      },
+      {
+        "text": "It grows on decaying hardwood sticks, logs, planks and boards all year, surviving dry periods by shrivelling until moisture returns.",
+        "source": "https://www.mushroomexpert.com/schizophyllum_commune"
+      },
+      {
+        "text": "It is found on every continent and is among the most widespread fungi in the world.",
+        "source": "https://www.mushroomexpert.com/schizophyllum_commune"
+      },
+      {
+        "text": "Dried fruit bodies can remain dormant for decades and revive when moistened.",
+        "source": "https://en.wikipedia.org/wiki/Schizophyllum_commune"
+      },
+      {
+        "text": "It is eaten in parts of China, India, Mexico and Guatemala, where tough, rubbery mushrooms keep better in humid conditions, though many field guides call it inedible.",
+        "source": "https://en.wikipedia.org/wiki/Schizophyllum_commune"
+      },
+      {
+        "text": "It is also an opportunistic human pathogen that has been isolated from patients' lungs and linked to sinusitis.",
+        "source": "https://en.wikipedia.org/wiki/Schizophyllum_commune"
+      },
+      {
+        "text": "4 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/54573"
+      }
+    ],
+    "sources": [
+      "https://www.mushroomexpert.com/schizophyllum_commune",
+      "https://en.wikipedia.org/wiki/Schizophyllum_commune",
+      "https://www.inaturalist.org/taxa/54573"
+    ],
+    "confidence_notes": "Both descriptive sources describe the species worldwide (collections from North America), not Singapore. No sourced local name: Wikipedia gives names from China and India only. The 'buildings-and-structures' zone follows from the sourced habit of growing on planks and boards; no source confirms it on structures at the reserve. IUCN status not checked."
+  },
+  {
+    "slug": "earliella-scabrosa",
+    "common_name": "Earliella scabrosa",
+    "scientific_name": "Earliella scabrosa",
+    "inat_taxon_id": 179185,
+    "group": "fungus",
+    "local_names": [],
+    "status_at_site": "4 research-grade iNaturalist records near the site; presence there rests on that count. It is a pantropical wood-decay polypore recorded in neighbouring Peninsular Malaysia; no Singapore-specific source was fetched.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Dead wood in humid forest (species in general).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No fruit-body dimensions were found in the sources fetched. Pores about 5-7 per mm; flesh thin."
+    },
+    "appearance": "A thin polypore that ranges from a flat crust lying on the wood to a semicircular bracket standing out from it. The upper surface is rough, scaly or felted, and light-coloured (white to beige). The underside is a pale pore surface of small, regular pores that darkens with age. Flesh is thin and white to cream.",
+    "behaviour": [
+      "Grows either flat against the wood (resupinate) or as semicircular brackets (INPA).",
+      "A wood decomposer that breaks down both cellulose and lignin (INPA).",
+      "Pore surface darkens with age (INPA).",
+      "No animal associations are given in the sources fetched."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN category not retrieved.",
+    "animation_notes": "INTERPRETATION: A background texture for dead wood rather than a feature. Spread pale cream-white crusts along the underside and flanks of fallen logs and dead branches, with the upper edges curling out into rows of narrow, overlapping, semicircular shelves. Rigid, no motion. Size is unsourced, so scale it from the iNaturalist photographs before modelling; do not rely on a figure from this entry.",
+    "facts": [
+      {
+        "text": "The fruit body ranges from resupinate (flat on the wood) to semicircular, with a rough, scaly or felted, white to beige upper surface.",
+        "source": "https://ppbio.inpa.gov.br/en/node/1943"
+      },
+      {
+        "text": "The pores are small and regular, about 5-7 per mm, and the pore surface darkens with age; the flesh is thin and white to cream.",
+        "source": "https://ppbio.inpa.gov.br/en/node/1943"
+      },
+      {
+        "text": "It lives on dead wood in humid forest and is pantropical, occurring in tropical Asia, Africa and America.",
+        "source": "https://ppbio.inpa.gov.br/en/node/1943"
+      },
+      {
+        "text": "Earliella is a genus with this single species; it is named after Franklin Sumner Earle, who collected the type in Cuba with W. A. Murrill.",
+        "source": "https://en.wikipedia.org/wiki/Earliella"
+      },
+      {
+        "text": "In Malaysia it has been recorded from Negeri Sembilan, Pahang, Perak, Perlis and Selangor.",
+        "source": "https://www.mybis.gov.my/sp/11795"
+      },
+      {
+        "text": "4 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/179185"
+      }
+    ],
+    "sources": [
+      "https://ppbio.inpa.gov.br/en/node/1943",
+      "https://en.wikipedia.org/wiki/Earliella",
+      "https://www.mybis.gov.my/sp/11795",
+      "https://www.inaturalist.org/taxa/179185"
+    ],
+    "confidence_notes": "Thin entry: the only morphological description fetched is a short Brazilian (INPA) species page, and no source gave fruit-body size, so size is null. UNVERIFIED: I recall that older brackets of this species develop a dark reddish crust spreading from the attachment point, with a white growing margin and elongated, maze-like pores, but no fetched page confirms this (the INPA page describes the cap only as white to beige), so check against the iNaturalist photos. A Wikipedia genus page, a Plazi treatment and two herbarium pages returned no description. No English common name found. IUCN status not checked."
+  },
+  {
+    "slug": "magenta-rustgill",
+    "common_name": "Magenta Rustgill",
+    "scientific_name": "Gymnopilus dilepis",
+    "inat_taxon_id": 382511,
+    "group": "fungus",
+    "local_names": [],
+    "status_at_site": "4 research-grade iNaturalist records near the site; presence there rests on that count. First Nature describes the species as native to Southeast Asia, and Wikipedia gives its range as India, Malaysia and North America; no Singapore-specific source was fetched.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "A wood decomposer on stumps, buried fallen branches and chipped wood (species in general; the detailed account is from Britain, where it grows on conifer wood).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 8,
+      "height_cm": 8,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is maximum cap width (cap 4-8 cm across); height_cm is maximum stem length (stem 4-8 cm long and 1-2 cm thick)."
+    },
+    "appearance": "A medium-sized gilled mushroom with a striking purple to magenta, felted cap that breaks up into small scales (or sometimes cracks) and turns more orange-brown with age; the cap flattens but keeps a broad central bump. Gills are crowded and yellow, becoming rusty yellowish brown as the spores ripen. The stem is yellowish flushed with the cap colour, finely fibrous, with a fragile ring that is soon stained by spores or lost.",
+    "behaviour": [
+      "Fruits from dead wood: stumps, buried branches and wood chips (First Nature).",
+      "Young caps are purple and felted; the surface breaks into scales and the colour shifts to orange-brown with age (First Nature).",
+      "Drops a yellowish-brown spore print that stains the ring on the stem (First Nature).",
+      "Contains psilocybin and related hallucinogenic compounds (Wikipedia); regarded as inedible and possibly poisonous (First Nature).",
+      "Whether it grows singly or in clusters is not stated in the sources fetched."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN category not retrieved.",
+    "animation_notes": "INTERPRETATION: Place small groups of 2-8 mushrooms at the base of rotting stumps, on buried dead wood and on wood-chip mulch in shaded, landward parts of the trail network, not in tidal mud. Caps 4-8 cm wide on stout 4-8 cm stems. Mix ages for colour: young domed caps deep purple-magenta with fine scales, older flat caps orange-brown with rusty gills. Static; the only plausible motion is a faint drift of rusty spores under a cap in still air. Group size is my assumption because the sources do not give the growth habit.",
+    "facts": [
+      {
+        "text": "The cap is 4-8 cm across, purple and felted when young, breaking into scales and becoming more orange-brown with age.",
+        "source": "https://www.first-nature.com/fungi/gymnopilus-dilepis.php"
+      },
+      {
+        "text": "Gills are crowded and yellow, turning yellowish brown; the stem is 4-8 cm long and 1-2 cm thick with a fragile ring; the spore print is yellowish brown.",
+        "source": "https://www.first-nature.com/fungi/gymnopilus-dilepis.php"
+      },
+      {
+        "text": "It is a decomposer of stumps, buried branches and chipped wood, described as native to Southeast Asia and also recorded from Europe, North America, India and Australia.",
+        "source": "https://www.first-nature.com/fungi/gymnopilus-dilepis.php"
+      },
+      {
+        "text": "It is considered inedible and possibly poisonous.",
+        "source": "https://www.first-nature.com/fungi/gymnopilus-dilepis.php"
+      },
+      {
+        "text": "It was first described in 1871 by Berkeley and Broome and contains psilocybin and related hallucinogenic substances.",
+        "source": "https://en.wikipedia.org/wiki/Gymnopilus_dilepis"
+      },
+      {
+        "text": "4 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/382511"
+      }
+    ],
+    "sources": [
+      "https://www.first-nature.com/fungi/gymnopilus-dilepis.php",
+      "https://en.wikipedia.org/wiki/Gymnopilus_dilepis",
+      "https://www.inaturalist.org/taxa/382511"
+    ],
+    "confidence_notes": "The detailed description comes from a British field-guide site (First Nature), where the species is a rare introduction on conifer wood and fruits in autumn; substrate and season in Singapore are not sourced, so seasonality is null. UNVERIFIED: in the tropics I would expect it on hardwood and palm debris and wood-chip mulch, but no fetched page says so. Growth habit (single or clustered) not sourced. IUCN status not checked."
+  },
+  {
+    "slug": "trooping-crumble-cap",
+    "common_name": "Trooping Crumble Cap",
+    "scientific_name": "Coprinellus disseminatus",
+    "inat_taxon_id": 56314,
+    "group": "fungus",
+    "local_names": [],
+    "status_at_site": "3 research-grade iNaturalist records near the site; presence there rests on that count. No Singapore-specific source was fetched; the descriptive sources cover Europe and North America.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Decaying wood, especially around the bases of rotting stumps (species in general).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 2,
+      "height_cm": 4,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the maximum cap width (caps from minute to 2 cm). Stems 1.5-4 cm long and 1-2 mm thick; the whole mushroom grows to about 4 cm tall."
+    },
+    "appearance": "Swarms of tiny, delicate, bell-shaped mushrooms. Caps are oval then bell-shaped to broadly convex, almost white with a brownish centre when young and turning grey to grey-brown, pleated with fine grooves from the edge nearly to the centre. Stems are thin, white, hollow and often curved. Gills go from white to grey to blackish.",
+    "behaviour": [
+      "Grows in dense troops, often hundreds together, and rarely alone (MushroomExpert; Wikipedia).",
+      "Fruits on and around decaying wood, especially at the bases of stumps (MushroomExpert).",
+      "Unlike most inkcaps, its gills do not dissolve into black ink at maturity (Wikipedia; MushroomExpert).",
+      "The caps are very fragile and crumble when handled, which gives the name 'crumble cap' (MushroomExpert).",
+      "Caps start pale and turn grey with age (Wikipedia; MushroomExpert).",
+      "No animal associations are given in the sources fetched."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN category not retrieved.",
+    "animation_notes": "INTERPRETATION: Carpet the base and sides of a rotting stump or a soft, mossy fallen log with 100-300 tiny pale bells, each 0.5-2 cm wide on a hair-thin 2-4 cm stem, packed shoulder to shoulder and spilling onto the surrounding litter. Mix whitish young caps with grey older ones. These are light enough to tremble: let the caps quiver slightly in air movement and when raindrops strike. How long the fruit bodies last is not sourced, so do not animate a decay sequence from this entry.",
+    "facts": [
+      {
+        "text": "Caps are minute to 2 cm wide, oval then bell-shaped, almost white with a brownish centre and later greyish, grooved from the margin nearly to the centre.",
+        "source": "https://www.mushroomexpert.com/coprinellus_disseminatus.html"
+      },
+      {
+        "text": "Stems are 1.5-4 cm long and only 1-2 mm thick, white, hollow and often curved.",
+        "source": "https://www.mushroomexpert.com/coprinellus_disseminatus.html"
+      },
+      {
+        "text": "It grows in clusters on decaying wood, especially near stump bases, often by the hundreds.",
+        "source": "https://www.mushroomexpert.com/coprinellus_disseminatus.html"
+      },
+      {
+        "text": "Its gills do not turn to black ink at maturity, unlike most other inkcaps; the spore print is blackish brown.",
+        "source": "https://en.wikipedia.org/wiki/Coprinellus_disseminatus"
+      },
+      {
+        "text": "It grows to about 4 cm tall and is also called fairy inkcap or fairy bonnet.",
+        "source": "https://en.wikipedia.org/wiki/Coprinellus_disseminatus"
+      },
+      {
+        "text": "The species is reported to have about 143 mating types.",
+        "source": "https://en.wikipedia.org/wiki/Coprinellus_disseminatus"
+      },
+      {
+        "text": "3 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/56314"
+      }
+    ],
+    "sources": [
+      "https://www.mushroomexpert.com/coprinellus_disseminatus.html",
+      "https://en.wikipedia.org/wiki/Coprinellus_disseminatus",
+      "https://www.inaturalist.org/taxa/56314"
+    ],
+    "confidence_notes": "Both descriptive sources are North American and European; the seasons they give (spring to autumn) do not transfer to equatorial Singapore, so seasonality is null. No Singapore-specific source. Wikipedia notes it is hard to tell from look-alikes in the genus Tulosesus, so some local records could be related species. Fruit-body lifespan not sourced. IUCN status not checked."
+  },
+  {
+    "slug": "vegetation-overview",
+    "common_name": "Vegetation overview: Sungei Buloh Wetland Reserve",
+    "scientific_name": null,
+    "inat_taxon_id": null,
+    "group": "plant",
+    "local_names": [],
+    "status_at_site": "Species counts reported: no published total for plant species or for mangrove species inside the reserve could be retrieved. The figures found are: more than 75 percent of Singapore's mangrove flora occurs in the reserve (NParks CityGreen article); Singapore as a whole has 20 major mangrove species in the strict sense (Flora of Singapore, 2019), 'more than 30 species of mangrove vegetation' (NParks, 2021) or 36 mangrove species (Wild Singapore, 2013), depending on how broadly 'mangrove' is defined; and the reserve holds over 500 species of flora and fauna combined (ASEAN Centre for Biodiversity). A dedicated botanical survey of the park exists (Tan et al., Gardens' Bulletin Singapore) but its totals could not be fetched.",
+    "where_seen": [
+      "Mangrove Boardwalk: walk through the mangrove forest above the mud (NParks)",
+      "Coastal Trail with its five pods, including Kingfisher Pod, looking over the mangrove edge and the sea (NParks)",
+      "Migratory Bird Trail around the former prawn ponds with their mudflats (NParks; Ecology Asia)",
+      "Junior Wetland: the rehabilitated freshwater pond (NParks)",
+      "Aerie Tower, 18 m high, for a view over the canopy (NParks)",
+      "Main bridge over the Sungei Buloh inlet (Ecology Asia)",
+      "Mangrove arboretum, opened 2015 (BiblioAsia)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "water-edge",
+      "mudflat-or-beach",
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches",
+      "canopy",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "A coastal wetland on the Johor Strait at the mouth of Sungei Buloh Besar. Mangrove forest is the main habitat, with intertidal mudflats, a network of brackish ponds (former prawn ponds), freshwater ponds, grassy areas and patches of secondary forest behind. Zones from the sea inland, as described for Sungei Buloh itself: (1) seaward edge of pioneer Avicennia and Sonneratia on soft new mud, with fields of pencil and cone roots; (2) banks of the river estuary lined with Rhizophora on arching prop roots; (3) behind these, a mixed mangrove forest of Rhizophora, Sonneratia, Bruguiera, Ceriops, Kandelia, Xylocarpus, Lumnitzera and Excoecaria; (4) groves of nipah palm along the rivers and estuary; (5) the back mangrove or landward fringe on firm clay, flooded only by exceptional high spring tides, with sea holly thickets on mud lobster mounds and trees such as sea hibiscus, tui (Dolichandrone spathacea), jati laut (Podocarpus polystachyus), putat ayam (Barringtonia racemosa), dungun (Heritiera littoralis), portia tree (Thespesia populnea), pong pong (Cerbera odollam), Cynometra ramiflora, ipil (Intsia bijuga) and Cassine viburnifolia; (6) inland, secondary forest and grassy ground on former farmland, and freshwater ponds with floating and emergent plants.",
+    "elevation_or_depth_range": "Mangrove occupies the intertidal zone between mid-tide and the highest tide level on mud; the landward fringe is reached only by exceptional high spring tides; ponds, grassland and secondary forest are on low ground above the tide.",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measured canopy height for the reserve's mangrove was found. Sourced guides to scale: the main mangrove trees (Avicennia alba, Bruguiera cylindrica, Bruguiera gymnorhiza, Xylocarpus granatum, Sonneratia caseolaris) reach at most 15-20 m in Singapore; Bruguiera cylindrica along nature trails is often only 1-3 m; nipah fronds stand 4-10 m; sea holly undergrowth is 1.5-3 m; Avicennia pencil roots are about 15-20 cm, Sonneratia cone roots up to 1-2 m and Rhizophora prop roots up to 3 m. The reserve's Aerie Tower is 18 m high. Area: 202 ha today (NParks), 130 ha when gazetted in 2002, 87 ha as the original nature park."
+    },
+    "appearance": "From the water: a low, dense, dark green wall of mangrove with a paler, silvery front rank of api-api (Avicennia) whose leaves flash white underneath, standing in grey mud bristling with pencil roots at low tide. Along creek banks: tangles of arching Rhizophora prop roots with more roots dangling from the branches. Inside, from the boardwalk: a shaded, glossy-leaved forest of slim Bruguiera trunks with knobbly knee roots, blotchy orange Xylocarpus trunks with snaking plank buttresses, grey mud lobster mounds topped with prickly sea holly, and climbers draped over the lower branches. Along the inner channels: tall feathery walls of trunkless nipah palm. The old prawn ponds are open sheets of brackish water and bare mud ringed by mangrove-covered bunds. Further inland the look changes to ordinary tropical secondary woodland, grassy clearings and freshwater ponds with floating leaves and reed-like plants.",
+    "behaviour": [
+      "The whole mangrove is tide-driven: it stands between mid-tide and the highest tide level, so roots and mud are exposed at low tide and flooded at high tide (Flora of Singapore).",
+      "Root forms tell the trees apart: Rhizophora has prop and stilt roots plus aerial roots dangling from branches; Avicennia has shallow cable roots with pencil-like breathing roots; Sonneratia has cone-shaped breathing roots; Bruguiera has knee roots; Xylocarpus has plank buttresses (Wild Singapore).",
+      "A single 3 m Avicennia can have about 10,000 pencil roots (Wild Singapore).",
+      "Rhizophora dominates the zone of aerial roots visible at low tide (Ecology Asia photo caption for the reserve).",
+      "Sea holly forms much of the undergrowth and is often on mud lobster mounds (NParks Sungei Buloh page).",
+      "In the former prawn ponds the sluice gates are still used to keep some mud exposed at high tide (Ecology Asia).",
+      "The mudflats are soft, silty mud rich in burrowing animals and are feeding grounds for shorebirds (Wild Singapore); migratory shorebirds are present from about August to April (NParks).",
+      "Mangrove roots shelter young fish, shellfish and crustaceans (NParks Sungei Buloh page); branches give herons shelter and nest sites (NParks Buzz).",
+      "Zonation in Singapore's mangroves is 'not obvious' because of long disturbance, so zones intergrade rather than forming clean belts (Flora of Singapore).",
+      "The seaward mangrove fringe has been eroding: it retreated by up to 50 m between 1980 and 2001 (Bird et al. 2004)."
+    ],
+    "seasonality": "Evergreen throughout; no site-specific flowering calendar was found. Sourced rhythms: sea almond sheds red leaves around January-February and July-August (Wild Singapore, citing Corner); many mangrove and coastal flowers follow a daily rather than seasonal cycle (sea hibiscus opens about 9 am and falls by evening; Sonneratia and Barringtonia open at dusk for one night). Migratory shorebirds use the mudflats from about August or September to March or April (NParks).",
+    "conservation_status": "Gazetted as a nature reserve on 1 January 2002 (130 ha) and listed as an ASEAN Heritage Park in 2003; now 202 ha and the core of the Sungei Buloh Nature Park Network (announced 2020, up to 400 ha). Mangrove cover on the Sungei Buloh-Kranji coast was 117.3 ha in 1946, fell by about half by 1980 through clearing for aquaculture, and had regenerated to 86.8 ha after the reserve was established. Nationally threatened plants at the site include Sonneratia caseolaris and Barringtonia asiatica (Critically Endangered), Acanthus ilicifolius and Cymbidium finlaysonianum (Endangered), and Nypa fruticans and Acanthus ebracteatus (Vulnerable), per NParks.",
+    "animation_notes": "INTERPRETATION: Build the scene in bands. Band 1, water's edge and creek mouths: Avicennia with a carpet of 15-20 cm pencil roots, a few Sonneratia with thicker cone roots, on bare glistening mud that the tide covers and uncovers. Band 2, creek banks: Rhizophora on arching prop roots 1-3 m high, with thin aerial roots hanging from branches. Band 3, interior seen from the boardwalk: mostly slim Bruguiera of mixed heights with knee roots, occasional Xylocarpus with plank buttresses and cannonball fruits, canopy roughly 8-15 m (my estimate from species maxima, not a measured value), dappled shade, glossy stiff foliage that moves little. Understorey: sea holly thickets on raised mud lobster mounds, Derris vines and Hoya on branches, orchid clumps on larger trunks. Band 4, quiet upper channels: continuous walls of nipah fronds 4-8 m tall. Band 5, landward fringe and trails: sea hibiscus, sea almond, simpoh air, fishtail palm, Melastoma, taro and crepe ginger on dry ground. Ponds: open brackish water with mud margins in the old prawn ponds; freshwater pond with floating Nymphoides pads. Drive everything with a tide cycle: water rises silently through the roots, pencil roots vanish, propagules and fallen leaves drift; at low tide mud, roots, crabs and mudskippers are exposed. Wind should be light and fitful inside the forest and stronger on the seaward front, where Avicennia crowns flash white.",
+    "facts": [
+      {
+        "text": "NParks gives the reserve's size as 202 hectares of mangroves, mudflats, ponds and forests.",
+        "source": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "The reserve was 130 hectares when gazetted as a nature reserve in 2002 and has since expanded to 202 hectares; a 2014 extension added the Visitor Centre and new trails.",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features"
+      },
+      {
+        "text": "The original nature park, opened in 1993, covered 87 hectares.",
+        "source": "https://www.ecologyasia.com/html-loc/sungei-buloh.htm"
+      },
+      {
+        "text": "Mangrove forest is the main wetland type; the other habitats are intertidal mudflats, brackish water ponds, freshwater ponds, grassland and patches of secondary forest.",
+        "source": "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "The shorebird ponds were formerly prawn ponds, and inland the mangrove forest gives way to secondary forest.",
+        "source": "https://artsandculture.google.com/story/HQVxtPcmsmNfyA"
+      },
+      {
+        "text": "Exposed mudflats lie in long-abandoned prawn ponds whose sluice gates are still used to keep some mud exposed at high tide; the mangroves are regenerating under protection.",
+        "source": "https://www.ecologyasia.com/html-loc/sungei-buloh.htm"
+      },
+      {
+        "text": "The Junior Wetland is a rehabilitated freshwater pond; the Mangrove Boardwalk, Coastal Trail (five pods), Migratory Bird Trail, Eagle Point and the 18 m Aerie Tower are the main vantage points.",
+        "source": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "At Sungei Buloh the seaward edge is pioneer Avicennia and Sonneratia, Rhizophora takes over on the banks of the river estuary, and behind lies mixed mangrove forest of Rhizophora, Sonneratia, Bruguiera, Ceriops, Kandelia, Xylocarpus, Lumnitzera and Excoecaria, with nipah groves along rivers and estuaries.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "The landward mangrove fringe at Sungei Buloh, on firm clay flooded only by exceptional high spring tides, has trees such as Podocarpus polystachyus, Barringtonia racemosa, Heritiera littoralis, Dolichandrone spathacea, Thespesia populnea, Cerbera odollam, Cynometra ramiflora, Intsia bijuga, Cassine viburnifolia and Hibiscus tiliaceus.",
+        "source": "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm"
+      },
+      {
+        "text": "Mangroves grow in the intertidal zone between the mid-tide and highest-tide levels on mud; in Singapore the foreshore is usually Avicennia alba and Sonneratia alba, and the back mangrove has Acanthus ilicifolius, the fern Acrostichum aureum and sea hibiscus.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "Singapore has 20 major mangrove species in the strict sense, and the relatively intact mangroves of the north-west coast run from Sungei Buloh Wetland Reserve to Mandai.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "More than 75 percent of Singapore's mangrove flora is found at Sungei Buloh.",
+        "source": "https://www.nparks.gov.sg/-/media/cuge/ebook/citygreen/cg3/cg3_17.pdf"
+      },
+      {
+        "text": "Singapore has more than 30 species of mangrove vegetation, several of which are at Sungei Buloh.",
+        "source": "https://nparks.gov.sg/nparksbuzz/nov-issue-2021/main-feature/trees-of-the-mangroves"
+      },
+      {
+        "text": "Wild Singapore counts 36 mangrove species in Singapore (as of 2013).",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/mangroves.htm"
+      },
+      {
+        "text": "The reserve is home to over 500 species of tropical flora and fauna; plants named for it include sea hibiscus, tui (Dolichandrone spathacea), Podocarpus polystachyus, cattail (Typha angustifolia), water lettuce (Pistia stratiotes), water banana (Ludwigia adscendens), Cymbidium bicolor, Hoya verticillata, bird's nest fern (Asplenium nidus) and buah cheri (Muntingia calabura).",
+        "source": "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Root types distinguish the mangrove genera: prop and stilt roots in Rhizophora, pencil roots in Avicennia, cone roots in Sonneratia, knee roots in Bruguiera and plank buttresses in Xylocarpus; one 3 m Avicennia can carry 10,000 pencil roots.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/mangroves.htm"
+      },
+      {
+        "text": "NParks features five mangrove plants for the reserve: Api-api Putih (pencil roots), Mangrove Apple (cone roots up to 1 m), Bakau Minyak (prop roots and hanging aerial roots that shelter young fish and crustaceans), Bakau Putih (knee roots) and Sea Holly (undergrowth on mud lobster mounds).",
+        "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants"
+      },
+      {
+        "text": "Rhizophora prop roots can reach 3 m and help dissipate wave energy (stated for Rhizophora stylosa).",
+        "source": "https://nparks.gov.sg/nparksbuzz/nov-issue-2021/main-feature/trees-of-the-mangroves"
+      },
+      {
+        "text": "Mangrove cover on the Sungei Buloh-Kranji coast was 117.3 ha in 1946, about halved by 1980 through aquaculture clearing, and regenerated to 86.8 ha after the reserve was set up; the fringe eroded back by up to 50 m by 2001, and two old-growth patches lie inside the reserve.",
+        "source": "https://researchportalplus.anu.edu.au/en/publications/evolution-of-the-sungei-buloh-kranji-mangrove-coast-singapore/"
+      },
+      {
+        "text": "A mangrove arboretum opened at the reserve in 2015, and the reserve holds the largest tracts of mangrove on mainland Singapore.",
+        "source": "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/mangroves/"
+      },
+      {
+        "text": "The Sungei Buloh Nature Park Network, announced in 2020, conserves up to 400 hectares with the reserve as a core wetland.",
+        "source": "https://nparks.gov.sg/docs/default-source/resources/2023/handbook-habitat-restoration-chapter10.pdf"
+      },
+      {
+        "text": "General Singapore pattern, not confirmed for this site: secondary 'waste-woodland' on former cleared land has a canopy of the exotic trees Acacia auriculiformis and Falcataria moluccana, an early scrub stage with Melastoma malabathricum and tall grasses, and native trees such as Caryota mitis and Terminalia catappa mixed in.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "General Singapore pattern, not confirmed for this site: ponds and shallows typically carry floating water hyacinth (Eichhornia crassipes), hydrilla (Hydrilla verticillata), Neptunia oleracea and lotus (Nelumbo nucifera), planted or spontaneous; low-lying freshwater marsh such as nearby Kranji Marsh is non-woody scrub of Dillenia suffruticosa, Stenochlaena palustris, Cyperus and Fimbristylis sedges, Cenchrus purpureus grass and Ipomoea aquatica.",
+        "source": "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf"
+      },
+      {
+        "text": "Bruguiera cylindrica, the commonest tree of the inner mangrove, can reach 20 m.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264"
+      },
+      {
+        "text": "Bruguiera cylindrica trees along nature trails are often only about 1 m (shrubs) to 2-3 m tall, and it is probably the most commonly seen tree in Singapore's mangroves, especially the back mangrove.",
+        "source": "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/cylindrica.htm"
+      },
+      {
+        "text": "Avicennia alba pencil roots are about 15-20 cm tall and the tree reaches 20 m.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263"
+      },
+      {
+        "text": "Nipah palm fronds are 4-10 m long, rising straight from the mud in pure stands at the upper limits of tidal waterways.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658"
+      },
+      {
+        "text": "Sea holly (Acanthus ebracteatus) is 1.5-2 m tall and is an important part of the back-mangrove undergrowth.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594"
+      },
+      {
+        "text": "For comparison, the nearby Mandai Mangrove and Mudflat, about 3 km east, has 29 mangrove plant species, 16 of them threatened.",
+        "source": "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm"
+      },
+      {
+        "text": "A botanical survey of Sungei Buloh Nature Park by Tan and colleagues was published in The Gardens' Bulletin, Singapore; it is the likely source for a full plant list.",
+        "source": "https://www.biodiversitylibrary.org/part/124730"
+      }
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
+      "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features",
+      "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/special-features/mangrove-plants",
+      "https://www.aseanbiodiversity.org/asean-heritage-parks/sungei-buloh-wetland-reserve",
+      "https://asean.chm-cbd.net/ms/node/634",
+      "https://artsandculture.google.com/story/HQVxtPcmsmNfyA",
+      "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve",
+      "https://www.ecologyasia.com/html-loc/sungei-buloh.htm",
+      "https://www.nparks.gov.sg/-/media/cuge/ebook/citygreen/cg3/cg3_17.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/parks-and-nature-reserve/sungei-buloh/vol-8-no-2.htm",
+      "https://www.nparks.gov.sg/-/media/sbg/flora-of-singapore/volume-1-introduction/1,-d-,5_vegetation_lr.pdf",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/mangroves.htm",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/cylindrica.htm",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/acanthus/acanthus.htm",
+      "https://researchportalplus.anu.edu.au/en/publications/evolution-of-the-sungei-buloh-kranji-mangrove-coast-singapore/",
+      "https://nparks.gov.sg/nparksbuzz/nov-issue-2021/main-feature/trees-of-the-mangroves",
+      "https://biblioasia.nlb.gov.sg/vol-13/issue-1/apr-jun-2017/mangroves/",
+      "https://nparks.gov.sg/docs/default-source/resources/2023/handbook-habitat-restoration-chapter10.pdf",
+      "https://mnd.gov.sg/mndlink/2019/jan-feb/article5.htm",
+      "https://www.biodiversitylibrary.org/part/124730",
+      "https://sites.wp.odu.edu/GMSA/wp-content/uploads/sites/756/2016/03/Polidoro-et-al.-2010a.pdf",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3263",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3264",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/2/6/2658",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/1/5/1594",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/2/3260",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/4/8/4836",
+      "https://www.nparks.gov.sg/florafaunaweb/flora/3/3/3343",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/bruguiera/gymnorrhiza.htm",
+      "https://www.wildsingapore.com/wildfacts/plants/mangrove/sonneratia/caseolaris.htm",
+      "https://www.wildsingapore.com/wildfacts/plants/coastal/terminalia/catappa.htm"
+    ],
+    "confidence_notes": "Main gaps: (1) no total plant-species count and no mangrove-species count specific to the reserve could be retrieved; the botanical survey by Tan et al. (Gardens' Bulletin Singapore) was located but its BioStor, archive.org and ResearchGate copies could not be fetched, so the counts given are proportions and Singapore-wide totals. (2) No measured canopy height for the reserve was found; the 8-15 m figure in animation_notes is my estimate from species maxima. (3) The site-specific zonation comes from a 2001 article in the reserve's own newsletter and is at genus level; the species composition of the secondary forest, grassland and freshwater ponds at the reserve is not sourced, so the two 'general Singapore pattern' facts are from Flora of Singapore and may not match the site. Conflicts: area is given as 202 ha (NParks, current), 130 ha (ASEAN, Wikipedia, CityGreen, gazetted extent) and 87 ha (original park); Singapore mangrove species totals differ (20 'major' species, 'more than 30', 36) because sources define mangrove differently. NParks' Sungei Buloh page names Bakau Minyak without a scientific name; an ASEAN Centre for Biodiversity exhibit names Rhizophora apiculata for the reserve, which is consistent, but the match is not stated by NParks. Ecology Asia is a private naturalist site and the mudflat description is from Wild Singapore, a naturalist-run site. One article on the reserve's zonation at mangrove.nus.edu.sg could not be fetched (redirect loop); the same text was read from the NParks-hosted copy of the newsletter."
+  }
+]

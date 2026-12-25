@@ -1,0 +1,871 @@
+{
+ "little-egret": {
+  "cutouts": [
+   {
+    "idx": 12,
+    "pose": "standing",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 2,
+    "pose": "wings-raised",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 7,
+    "pose": "wading",
+    "faces": "left",
+    "note": "Legs cut at the waterline.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   12,
+   2,
+   7,
+   10
+  ]
+ },
+ "common-redshank": {
+  "cutouts": [
+   {
+    "idx": 4,
+    "pose": "walking",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 7,
+    "pose": "standing",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 11,
+    "pose": "foraging",
+    "faces": "right",
+    "note": "Bird carries a leg flag and ring.",
+    "erase": "0,0,0.09,0.25"
+   }
+  ],
+  "refs": [
+   4,
+   7,
+   11,
+   9
+  ]
+ },
+ "white-bellied-sea-eagle": {
+  "cutouts": [
+   {
+    "idx": 1,
+    "pose": "soaring",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 2,
+    "pose": "banking",
+    "faces": "left",
+    "note": "Seen from below.",
+    "erase": null
+   },
+   {
+    "idx": 11,
+    "pose": "flying-juvenile",
+    "faces": "left",
+    "note": "Juvenile (brown) plumage, talons lowered.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   1,
+   2,
+   11,
+   6
+  ]
+ },
+ "collared-kingfisher": {
+  "cutouts": [
+   {
+    "idx": 4,
+    "pose": "perched",
+    "faces": "left",
+    "note": null
+   },
+   {
+    "idx": 10,
+    "pose": "perched-rear",
+    "faces": "right",
+    "note": "Seen from behind."
+   }
+  ],
+  "refs": [
+   4,
+   6,
+   10,
+   1
+  ]
+ },
+ "finlaysons-cymbidium": {
+  "cutouts": [],
+  "refs": [
+   2,
+   1,
+   6,
+   7
+  ]
+ },
+ "sea-hibiscus": {
+  "cutouts": [],
+  "refs": [
+   4,
+   1,
+   5,
+   8
+  ]
+ },
+ "simpoh-air": {
+  "cutouts": [],
+  "refs": [
+   8,
+   5,
+   2,
+   3
+  ]
+ },
+ "orange-mangrove": {
+  "cutouts": [],
+  "refs": [
+   4,
+   3,
+   8,
+   2
+  ]
+ },
+ "fish-poison-tree": {
+  "cutouts": [],
+  "refs": [
+   2,
+   6,
+   8,
+   7
+  ]
+ },
+ "avicennia-alba": {
+  "cutouts": [],
+  "refs": [
+   2,
+   4,
+   1,
+   7
+  ]
+ },
+ "burmese-fishtail-palm": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   4,
+   8
+  ]
+ },
+ "mangrove-palm": {
+  "cutouts": [],
+  "refs": [
+   4,
+   2,
+   6,
+   3
+  ]
+ },
+ "apple-mangrove": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   6,
+   7
+  ]
+ },
+ "common-derris": {
+  "cutouts": [],
+  "refs": [
+   1,
+   3,
+   5,
+   8
+  ]
+ },
+ "water-snowflake": {
+  "cutouts": [],
+  "refs": [
+   1,
+   3,
+   4,
+   7
+  ]
+ },
+ "holly-mangrove": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   5,
+   3
+  ]
+ },
+ "asian-taro": {
+  "cutouts": [],
+  "refs": [
+   2,
+   3,
+   4,
+   1
+  ]
+ },
+ "sea-holly": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   5,
+   3
+  ]
+ },
+ "hoya-verticillata": {
+  "cutouts": [],
+  "refs": [
+   1,
+   3,
+   6,
+   5
+  ]
+ },
+ "macarthur-palm": {
+  "cutouts": [],
+  "refs": [
+   3,
+   1,
+   4,
+   7
+  ]
+ },
+ "cannonball-mangrove": {
+  "cutouts": [],
+  "refs": [
+   1,
+   4,
+   3,
+   8
+  ]
+ },
+ "malabar-melastome": {
+  "cutouts": [],
+  "refs": [
+   1,
+   4,
+   6,
+   7
+  ]
+ },
+ "sea-almond": {
+  "cutouts": [],
+  "refs": [
+   1,
+   5,
+   4,
+   8
+  ]
+ },
+ "bakau-putih": {
+  "cutouts": [],
+  "refs": [
+   1,
+   3,
+   4,
+   6
+  ]
+ },
+ "cr-pe-ginger": {
+  "cutouts": [],
+  "refs": [
+   2,
+   3,
+   1,
+   8
+  ]
+ },
+ "fan-shaped-jelly-fungus": {
+  "cutouts": [],
+  "refs": [
+   2,
+   1,
+   3,
+   6
+  ]
+ },
+ "cinnabar-bracket": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "splitgill-mushroom": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   4,
+   7
+  ]
+ },
+ "earliella-scabrosa": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "magenta-rustgill": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ "trooping-crumble-cap": {
+  "cutouts": [],
+  "refs": [
+   1,
+   2,
+   4,
+   8
+  ]
+ },
+ "ashy-tailorbird": {
+  "cutouts": [
+   {
+    "idx": 4,
+    "pose": "perched",
+    "faces": "left",
+    "note": null
+   },
+   {
+    "idx": 12,
+    "pose": "tail-cocked",
+    "faces": "right",
+    "note": "A fragment of the perch may remain near the feet."
+   }
+  ],
+  "refs": [
+   4,
+   12,
+   3,
+   11
+  ]
+ },
+ "grey-heron": {
+  "cutouts": [
+   {
+    "idx": 2,
+    "pose": "standing",
+    "faces": "right",
+    "note": null
+   },
+   {
+    "idx": 11,
+    "pose": "flying",
+    "faces": "right",
+    "note": null
+   },
+   {
+    "idx": 10,
+    "pose": "wading",
+    "faces": "left",
+    "note": "Legs cut at the waterline."
+   }
+  ],
+  "refs": [
+   2,
+   11,
+   10,
+   7
+  ]
+ },
+ "great-egret": {
+  "cutouts": [
+   {
+    "idx": 7,
+    "pose": "standing",
+    "faces": "right",
+    "note": null
+   },
+   {
+    "idx": 6,
+    "pose": "flying",
+    "faces": "left",
+    "note": null
+   },
+   {
+    "idx": 10,
+    "pose": "neck-stretched",
+    "faces": "right",
+    "note": "Lower legs hidden by vegetation."
+   }
+  ],
+  "refs": [
+   7,
+   6,
+   10,
+   2
+  ]
+ },
+ "asian-openbill": {
+  "cutouts": [
+   {
+    "idx": 8,
+    "pose": "standing",
+    "faces": "left",
+    "note": null
+   },
+   {
+    "idx": 10,
+    "pose": "wading",
+    "faces": "right",
+    "note": "Legs cut at the waterline."
+   },
+   {
+    "idx": 6,
+    "pose": "flying",
+    "faces": "right",
+    "note": "Seen from below."
+   }
+  ],
+  "refs": [
+   8,
+   10,
+   6,
+   9
+  ]
+ },
+ "pink-necked-green-pigeon": {
+  "cutouts": [
+   {
+    "idx": 22,
+    "pose": "perched-male",
+    "faces": "left",
+    "note": "Male.",
+    "erase": null
+   },
+   {
+    "idx": 21,
+    "pose": "perched-female",
+    "faces": "right",
+    "note": "Female.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   22,
+   21,
+   1,
+   20
+  ]
+ },
+ "eurasian-whimbrel": {
+  "cutouts": [
+   {
+    "idx": 1,
+    "pose": "standing",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 16,
+    "pose": "walking",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 19,
+    "pose": "landing",
+    "faces": "left",
+    "note": "Wings raised. Not photographed at the reserve.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   1,
+   16,
+   19,
+   7
+  ]
+ },
+ "common-sandpiper": {
+  "cutouts": [
+   {
+    "idx": 12,
+    "pose": "standing",
+    "faces": "left",
+    "note": null
+   },
+   {
+    "idx": 4,
+    "pose": "walking",
+    "faces": "left",
+    "note": null
+   },
+   {
+    "idx": 9,
+    "pose": "standing-rear",
+    "faces": "right",
+    "note": "Seen from behind."
+   }
+  ],
+  "refs": [
+   12,
+   4,
+   9,
+   1
+  ]
+ },
+ "copper-throated-sunbird": {
+  "cutouts": [
+   {
+    "idx": 3,
+    "pose": "perched-male",
+    "faces": "right",
+    "note": "Male."
+   },
+   {
+    "idx": 12,
+    "pose": "perched-female",
+    "faces": "left",
+    "note": "Female."
+   },
+   {
+    "idx": 7,
+    "pose": "perched-front",
+    "faces": "front",
+    "note": "Female, seen from the front."
+   }
+  ],
+  "refs": [
+   3,
+   12,
+   7,
+   6
+  ]
+ },
+ "buffy-fish-owl": {
+  "cutouts": [
+   {
+    "idx": 9,
+    "pose": "perched",
+    "faces": "front",
+    "note": null
+   },
+   {
+    "idx": 1,
+    "pose": "perched-side",
+    "faces": "right",
+    "note": null
+   }
+  ],
+  "refs": [
+   9,
+   1,
+   2,
+   7
+  ]
+ },
+ "milky-painted-stork": {
+  "cutouts": [
+   {
+    "idx": 5,
+    "pose": "standing",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 10,
+    "pose": "foraging",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 3,
+    "pose": "flying",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   }
+  ],
+  "refs": [
+   5,
+   10,
+   3,
+   2
+  ]
+ },
+ "house-crow": {
+  "cutouts": [
+   {
+    "idx": 10,
+    "pose": "perched",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 1,
+    "pose": "flying",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 11,
+    "pose": "calling",
+    "faces": "right",
+    "note": "Photographed in shade, so the plumage looks bluish.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   10,
+   1,
+   11,
+   3
+  ]
+ },
+ "medium-egret": {
+  "cutouts": [
+   {
+    "idx": 3,
+    "pose": "foraging",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 2,
+    "pose": "perched",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 10,
+    "pose": "stalking",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   }
+  ],
+  "refs": [
+   3,
+   2,
+   10,
+   1
+  ]
+ },
+ "white-breasted-waterhen": {
+  "cutouts": [
+   {
+    "idx": 1,
+    "pose": "walking",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 7,
+    "pose": "foraging",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 3,
+    "pose": "swimming",
+    "faces": "left",
+    "note": "Body partly below the waterline.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   1,
+   7,
+   3,
+   11
+  ]
+ },
+ "purple-heron": {
+  "cutouts": [
+   {
+    "idx": 3,
+    "pose": "standing",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 12,
+    "pose": "flying",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 4,
+    "pose": "perched",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   }
+  ],
+  "refs": [
+   3,
+   12,
+   4,
+   2
+  ]
+ },
+ "great-billed-heron": {
+  "cutouts": [
+   {
+    "idx": 7,
+    "pose": "standing",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 6,
+    "pose": "stalking",
+    "faces": "left",
+    "note": "Legs cut at the waterline.",
+    "erase": null
+   },
+   {
+    "idx": 8,
+    "pose": "flying",
+    "faces": "right",
+    "note": "Not photographed at the reserve.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   7,
+   6,
+   8,
+   1
+  ]
+ },
+ "pacific-golden-plover": {
+  "cutouts": [
+   {
+    "idx": 3,
+    "pose": "standing",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 6,
+    "pose": "running",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   }
+  ],
+  "refs": [
+   3,
+   6,
+   9,
+   1
+  ]
+ },
+ "little-heron": {
+  "cutouts": [
+   {
+    "idx": 9,
+    "pose": "crouched",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 11,
+    "pose": "stalking",
+    "faces": "right",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 7,
+    "pose": "walking-juvenile",
+    "faces": "right",
+    "note": "Juvenile, streaked plumage.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   9,
+   11,
+   7,
+   1
+  ]
+ },
+ "oriental-pied-hornbill": {
+  "cutouts": [
+   {
+    "idx": 1,
+    "pose": "perched",
+    "faces": "left",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 10,
+    "pose": "perched-front",
+    "faces": "front",
+    "note": null,
+    "erase": null
+   },
+   {
+    "idx": 9,
+    "pose": "perched-rear",
+    "faces": "right",
+    "note": "Seen from behind.",
+    "erase": null
+   }
+  ],
+  "refs": [
+   1,
+   10,
+   9,
+   3
+  ]
+ }
+}

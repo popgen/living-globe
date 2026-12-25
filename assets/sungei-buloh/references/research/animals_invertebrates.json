@@ -1,0 +1,989 @@
+[
+  {
+    "slug": "oriental-blue-dasher",
+    "common_name": "Oriental Blue Dasher",
+    "scientific_name": "Brachydiplax chalybea",
+    "inat_taxon_id": 95964,
+    "group": "insect",
+    "local_names": [
+      {"name": "Blue Dasher", "language": "English (Singapore, NParks name)", "source": "https://nparks.gov.sg/florafaunaweb/fauna/8/9/89"}
+    ],
+    "status_at_site": "Native resident dragonfly. NParks lists Sungei Buloh Wetland Reserve among the nature reserves where it occurs (https://nparks.gov.sg/florafaunaweb/fauna/8/9/89) and calls it abundant across Singapore (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/). 472 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/95964), the highest count of the invertebrates in this list.",
+    "where_seen": [
+      "Freshwater ponds of the reserve; NParks says dragonflies in general are seen near the freshwater ponds, including the Junior Wetland Trail and the Dragonfly Pod (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve). This species is not named individually in that article."
+    ],
+    "habitat_zones": ["water-edge", "grass-and-low-plants", "air-low"],
+    "habitat": "Species in general: many kinds of wet habitat, including brackish and disturbed water (https://en.wikipedia.org/wiki/Brachydiplax_chalybea). In Singapore: well-vegetated ponds, especially ponds full of water lotus (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 3.4,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Male body length 33 to 35 mm, male hindwing 24 to 27 mm (https://en.wikipedia.org/wiki/Brachydiplax_chalybea). NParks Dragonfly Watch guide also gives 33 to 35 mm (https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf). Full wingspan is not stated in any fetched source; two hindwings plus the thorax suggest roughly 5 to 6 cm, but that is an estimate, not a sourced value."
+    },
+    "appearance": "Male: powdery chalk-blue body with light brown sides and a dark tip to the abdomen; clear wings with a brownish-amber tint at the base. Female: brownish yellow to brown-orange with dark markings along the top of the abdomen and no yellow wing tint (https://en.wikipedia.org/wiki/Brachydiplax_chalybea ; https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/).",
+    "behaviour": [
+      "Males are most active and territorial in the morning (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/).",
+      "Males perch motionless on emergent plants over calm water, using the perch as a lookout to chase off smaller males and to spot passing insect prey (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/).",
+      "Males are seen far more often than females because they hold territories at the water (https://en.wikipedia.org/wiki/Brachydiplax_chalybea).",
+      "Females lay eggs by flicking egg masses out of the water onto nearby rocks and vegetation (https://en.wikipedia.org/wiki/Brachydiplax_chalybea)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (assessment dated 2010, as cited by https://en.wikipedia.org/wiki/Brachydiplax_chalybea).",
+    "animation_notes": "INTERPRETATION: Place single blue males on the tips of reeds, lotus stems or twigs standing 20 to 80 cm above still pond water at the freshwater ponds, not out on the tidal mud. Loop: sits still with wings held out flat, makes a fast straight dash of a metre or two to snatch prey or chase another male, then returns to the same perch. Space males a few metres apart; show at most one brown-yellow female for every several males, low at the water edge. Morning light suits the busiest territorial behaviour. Perch heights and dash distances are my estimates.",
+    "facts": [
+      {"text": "Males measure 33 to 35 mm in body length with a hindwing of 24 to 27 mm.", "source": "https://en.wikipedia.org/wiki/Brachydiplax_chalybea"},
+      {"text": "It tolerates brackish and disturbed water, which fits a coastal wetland such as Sungei Buloh.", "source": "https://en.wikipedia.org/wiki/Brachydiplax_chalybea"},
+      {"text": "NParks describes it as a very common blue dragonfly found in almost all park ponds in Singapore and lists Sungei Buloh Wetland Reserve as one of its nature reserve localities.", "source": "https://nparks.gov.sg/florafaunaweb/fauna/8/9/89"},
+      {"text": "Males defend territories in the morning from perches on emergent vegetation.", "source": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/"},
+      {"text": "472 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/95964"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brachydiplax_chalybea",
+      "https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/blue-dasher/",
+      "https://nparks.gov.sg/florafaunaweb/fauna/8/9/89",
+      "https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/95964"
+    ],
+    "confidence_notes": "Wingspan, flight season and perch height are not given in any fetched source. Wikipedia is the only source for the measurements (noted as Wikipedia); the NParks guide repeats 33 to 35 mm without saying what was measured. The NParks ID guide's colour text for this species was jumbled in extraction and was not used. No site page names an exact pond for this species; the freshwater pond locations are stated for dragonflies in general."
+  },
+  {
+    "slug": "batik-golden-web-spider",
+    "common_name": "Batik Golden Web Spider",
+    "scientific_name": "Trichonephila antipodiana",
+    "inat_taxon_id": 904333,
+    "group": "arachnid",
+    "local_names": [],
+    "status_at_site": "Native resident. No NParks page fetched names it for the reserve, so its status here rests on the iNaturalist count, the second highest of the invertebrates in this list: 465 research-grade records near the site (https://www.inaturalist.org/taxa/904333). The species is described as most common in gardens and at the edges of mangrove swamps (https://en.wikipedia.org/wiki/Trichonephila_antipodiana), which matches the reserve.",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "tree-trunks-and-branches", "boardwalk-and-trail-edge", "buildings-and-structures"],
+    "habitat": "Species in general: most common in gardens and at the edges of mangrove swamps, and less likely in dense forest (https://en.wikipedia.org/wiki/Trichonephila_antipodiana, Wikipedia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 3.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Female total body length 30 mm or more (abdomen about 26 mm long and 11.5 mm wide, cephalothorax about 12 mm long); male 8 to 9 mm (https://en.wikipedia.org/wiki/Trichonephila_antipodiana, Wikipedia). A Singapore wildlife blog gives about 3 cm and notes it is smaller than the Giant Golden Orbweaver (https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html). Leg span and web diameter were not found."
+    },
+    "appearance": "Female: a large long-legged orb-web spider, smaller than the Giant Golden Orbweaver, with a tawny-yellow abdomen patterned with rows of pale or yellow spots (the 'batik' pattern; colour varies a lot). Legs look banded: paler yellowish or reddish-brown near the body and almost black toward the tips. Male: much smaller and darker; Singapore naturalists describe it as red. The web silk is golden (https://en.wikipedia.org/wiki/Trichonephila_antipodiana ; https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html).",
+    "behaviour": [
+      "Builds large, semi-permanent orb webs of golden-coloured silk (https://en.wikipedia.org/wiki/Trichonephila_antipodiana).",
+      "The silk carries a chemical (a pyrrolidine alkaloid) that repels ants (https://en.wikipedia.org/wiki/Trichonephila_antipodiana).",
+      "Prefers open, edge habitats such as gardens and mangrove margins over closed forest (https://en.wikipedia.org/wiki/Trichonephila_antipodiana).",
+      "Related species, not this one: in the Giant Golden Orbweaver one or several tiny males may share the female's web (https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands); the same is assumed here."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: A second, slightly smaller golden-web spider for sunnier edges: back-mangrove shrubs, trail margins, railings and the eaves of shelters and hides, rather than deep shade. Hang a vertical golden orb web between branches or between a structure and a shrub; I suggest a web 0.5 to 1 m across with the hub 1 to 3 m up, but neither figure is sourced for this species. The female rests motionless at the hub with banded legs spread; show the spotted yellow abdomen clearly so it reads differently from the black-and-yellow-striped Giant Golden Orbweaver. Loop: gentle sway of the web, an occasional leg twitch, a short run to wrapped prey and back. One tiny reddish male may sit a few centimetres from her.",
+    "facts": [
+      {"text": "The female's body is 30 mm or more long, while the male is only 8 to 9 mm.", "source": "https://en.wikipedia.org/wiki/Trichonephila_antipodiana"},
+      {"text": "Its golden silk contains a compound that repels ants.", "source": "https://en.wikipedia.org/wiki/Trichonephila_antipodiana"},
+      {"text": "It is named for the batik-like pattern of rows of yellow spots on its abdomen.", "source": "https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html"},
+      {"text": "It was moved from the genus Nephila to Trichonephila in 2019.", "source": "https://en.wikipedia.org/wiki/Trichonephila_antipodiana"},
+      {"text": "465 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/904333"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trichonephila_antipodiana",
+      "https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html",
+      "https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands",
+      "https://www.inaturalist.org/taxa/904333"
+    ],
+    "confidence_notes": "Thinly sourced: one Wikipedia page and one Singapore wildlife blog. No agency page for this species at the reserve was found, and no source gives leg span, web size, web height, time of day or prey. Older Singapore sources use the name Nephila antipodiana. Male colour differs between sources (Wikipedia: brownish-black; blog: red). The 'males share the web' point is borrowed from the related Nephila pilipes and is an assumption for this species."
+  },
+  {
+    "slug": "rufous-legged-grasshopper",
+    "common_name": "Rufous-legged Grasshopper",
+    "scientific_name": "Xenocatantops humilis",
+    "inat_taxon_id": 348016,
+    "group": "insect",
+    "local_names": [
+      {"name": "大斑外斑腿蝗", "language": "Chinese", "source": "https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123"}
+    ],
+    "status_at_site": "Native to Singapore (https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123). It is listed in the checklist of a 2013 survey of grasshoppers and crickets in Singapore's mangrove forests, a study that gives coordinates for Sungei Buloh Wetland Reserve among its sites, although the extracted checklist does not show clearly which site columns it was ticked for (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2013nis289-300.pdf). 434 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/348016).",
+    "where_seen": [],
+    "habitat_zones": ["grass-and-low-plants", "shrubs-and-understorey", "boardwalk-and-trail-edge", "ground-and-leaf-litter"],
+    "habitat": "No habitat description for Singapore was found. In India it lives in grassy meadows and cultivated fields, especially near streams (https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf). In Singapore it is recorded feeding on common weedy and garden plants such as Beggar's Tick (Bidens pilosa), Lantana camara and Cairo Morning Glory (Ipomoea cairica) (https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123); my inference from those food plants is that it uses open, weedy and scrubby vegetation.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 2.6,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Body length: males 18.0 to 25.0 mm, females 27.5 to 34.0 mm; forewings 14.5 to 21.0 mm (male) and 23.0 to 31.0 mm (female); hind femur 9.6 to 13.0 mm (male) and about 12.0 to 17.8 mm (female). Measurements are of Indian specimens from a 1972 revision (https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf); the scan is partly garbled, so the upper female figures are a best reading. length_cm is the middle of the combined range; females are clearly larger than males."
+    },
+    "appearance": "A dull brown to dark brown grasshopper. A dirty-yellow stripe runs along each side of the top of the thorax and slants down toward the base of the hind leg. The outer face of the hind thigh is yellow to yellowish-brown with two dark brown or black bands; the inner face is red or reddish-yellow, and the hind shins are red with black-tipped spines, which gives the common name. Forewings brown, sometimes flecked with darker patches; hindwings clear with a smoky base (https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf ; https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123).",
+    "behaviour": [
+      "A plant feeder: in Singapore it is recorded eating Bidens pilosa, Lantana camara, Ipomoea cairica and Gardenia jasminoides (https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123).",
+      "In north-east India it was found mostly in groups hiding under leaves, and occasionally in small numbers near streams; the paper's wording does not make clear whether this refers to nymphs only (https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf).",
+      "Passes through about five nymph stages before becoming a winged adult (https://en.wikipedia.org/wiki/Xenocatantops_humilis).",
+      "In Singapore it has been recorded as prey of the pitcher plant Nepenthes rafflesiana (https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123)."
+    ],
+    "seasonality": "No Singapore seasonality found. In north-east India adults were collected in February to June and September to January (https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf).",
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: A small brown grasshopper of sunny trail edges, grass verges and low weedy plants on the landward side of the reserve, not out on the mud. Place singles and pairs on leaves and stems from ground level to about a metre up, sitting lengthwise along a stem or flat on a leaf, with the banded hind thighs folded. Loop: long stillness with slow chewing at a leaf edge, a slow walk of a few steps, then a sudden jump of a metre or so, sometimes extended by a short low flight, when the viewer comes near; a flash of red from the hind shins as it jumps is the cue that gives it its name. Females are roughly 40 percent longer than males. Perch height, jump distance and the escape flight are my assumptions; no fetched source describes how it moves.",
+    "facts": [
+      {"text": "Males are 18 to 25 mm long and females 27.5 to 34 mm (Indian specimens).", "source": "https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf"},
+      {"text": "Its hind shins are red and the outer hind thigh carries two dark bands.", "source": "https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf"},
+      {"text": "It is native to Singapore and has been recorded eating Lantana and Cairo Morning Glory there.", "source": "https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123"},
+      {"text": "It appears in the species checklist of a 2013 survey of Orthoptera in Singapore's mangrove forests.", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2013nis289-300.pdf"},
+      {"text": "It is the type species of the genus Xenocatantops, first described from Java.", "source": "https://en.wikipedia.org/wiki/Xenocatantops_humilis"},
+      {"text": "434 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/348016"}
+    ],
+    "sources": [
+      "https://singapore.biodiversity.online/species/A-Arth-Hexa-Orthoptera-000123",
+      "https://zsi.gov.in/PDFVolumes/records/067/01-04/0059-0064.pdf",
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2013nis289-300.pdf",
+      "https://en.wikipedia.org/wiki/Xenocatantops_humilis",
+      "https://www.inaturalist.org/taxa/348016"
+    ],
+    "confidence_notes": "Sizes and most colour detail come from a 1972 Indian revision (Tandon, Records of the Zoological Survey of India 67: 59-64), not from Singapore specimens, and the scanned text is partly garbled. No fetched source describes habitat, time of day, jumping or flight in Singapore; the animation notes are therefore assumptions. Whether the 2013 mangrove survey found it at Sungei Buloh specifically could not be confirmed from the extracted checklist; the iNaturalist count is the main evidence that it is common near the site."
+  },
+  {
+    "slug": "common-parasol",
+    "common_name": "Common Parasol",
+    "scientific_name": "Neurothemis fluctuans",
+    "inat_taxon_id": 107002,
+    "group": "insect",
+    "local_names": [
+      {"name": "Red Grasshawk", "language": "English (alternative name)", "source": "https://en.wikipedia.org/wiki/Neurothemis_fluctuans"}
+    ],
+    "status_at_site": "Native resident. Named by NParks as one of the dragonflies of Sungei Buloh Wetland Reserve (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve) and listed for the reserve on NParks Flora and Fauna Web, which calls it the most common dragonfly in Singapore (https://www.nparks.gov.sg/florafaunaweb/fauna/9/0/90). 424 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/107002).",
+    "where_seen": [
+      "Near the freshwater ponds, including the Junior Wetland Trail and the Dragonfly Pod, where NParks says dragonflies are seen (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)."
+    ],
+    "habitat_zones": ["grass-and-low-plants", "shrubs-and-understorey", "water-edge", "boardwalk-and-trail-edge", "air-low"],
+    "habitat": "In Singapore it is found across the island near ponds, drains, marshes and most vegetated areas (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/). The species is widespread in tropical Asia (https://www.nparks.gov.sg/florafaunaweb/fauna/9/0/90).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 3.2,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "NParks Dragonfly Watch guide gives 'size 30 to 34 mm' without saying whether this is body length or hindwing (https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf); treated here as body length. NParks calls it a small dragonfly (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/). Wingspan not found."
+    },
+    "appearance": "Male: brownish-red (maroon) body and wings that are almost entirely brownish-red, with clear tips and a thin clear band along the rear edge of the hindwing. Female: light brown body with dark abdominal markings and clear wings. Young males look like females except for their wing markings (https://www.nparks.gov.sg/florafaunaweb/fauna/9/0/90 ; https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/).",
+    "behaviour": [
+      "Usually seen perched around ponds and is easy to spot (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/).",
+      "Unusually tame for a dragonfly: it can be approached to within about 30 cm without flying off (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/).",
+      "At Sungei Buloh NParks notes it is often easy to approach closely (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve).",
+      "Dragonfly nymphs in general live in water and eat small fish and mosquito larvae (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (https://en.wikipedia.org/wiki/Neurothemis_fluctuans; assessment year not given there). Singapore status: Common (https://www.nparks.gov.sg/florafaunaweb/fauna/9/0/90).",
+    "animation_notes": "INTERPRETATION: The default trailside dragonfly. Place red-winged males and plain brown females singly on grass stems, twig tips and low shrub leaves from knee to chest height along pond edges and vegetated trail edges, a few metres apart. Loop: perched with wings spread flat or drooped slightly forward, a short low sortie of a metre or so, then back to the same or a nearby perch. It should stay put when the viewer comes close. Flight is low, among the plants rather than high over open water. Perch heights and sortie distances are my estimates.",
+    "facts": [
+      {"text": "NParks calls it the most common dragonfly species in Singapore.", "source": "https://www.nparks.gov.sg/florafaunaweb/fauna/9/0/90"},
+      {"text": "Males have maroon wings and females have clear wings, so the two sexes look like different species.", "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"},
+      {"text": "It can be approached to within 30 cm without being startled.", "source": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/"},
+      {"text": "The NParks dragonfly guide gives its size as 30 to 34 mm.", "source": "https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf"},
+      {"text": "424 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/107002"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neurothemis_fluctuans",
+      "https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/common-parasol/",
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/9/0/90",
+      "https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/107002"
+    ],
+    "confidence_notes": "The only measurement found (30 to 34 mm) does not say what was measured. Wingspan, perch height and time-of-day activity are not in the fetched sources. The Wikipedia page is a stub and was used only for the alternative name and IUCN category."
+  },
+  {
+    "slug": "giant-golden-orbweaver",
+    "common_name": "Giant Golden Orbweaver",
+    "scientific_name": "Nephila pilipes",
+    "inat_taxon_id": 68390,
+    "group": "arachnid",
+    "local_names": [
+      {"name": "Golden Orb Web Spider", "language": "English (Singapore, NParks name)", "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"}
+    ],
+    "status_at_site": "Native resident. NParks says it is frequently seen around Sungei Buloh Wetland Reserve (https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands) and features it in the Mangrove Boardwalk section of the reserve's trail guide (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf). 423 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/68390).",
+    "where_seen": [
+      "Mangrove Boardwalk (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf)",
+      "Around the reserve generally; the large female is visible from afar (https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands)"
+    ],
+    "habitat_zones": ["shrubs-and-understorey", "tree-trunks-and-branches", "boardwalk-and-trail-edge", "buildings-and-structures"],
+    "habitat": "Species in general: forests and coastal areas, near water, with webs slung in bushes and trees and sometimes against buildings and other structures; it prefers moist places out of direct sun (https://en.wikipedia.org/wiki/Nephila_pilipes, Wikipedia). In Singapore it is common in forested areas, parks and gardens (https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html, blog).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 4.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Female body 30 to 50 mm long (cephalothorax about 15 mm, abdomen about 30 mm); male body 5 to 6.5 mm (https://en.wikipedia.org/wiki/Nephila_pilipes, Wikipedia). NParks says females grow up to 20 cm and males are about 5 to 6 mm (https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands); the 20 cm figure must include the outstretched legs, though the page does not say so. Web typically 0.5 to 1.0 m across (https://en.wikipedia.org/wiki/Nephila_pilipes). length_cm is the mid-range female body length."
+    },
+    "appearance": "Female: a very large, long-legged spider with a long dark yellow-brown to black abdomen marked with yellow stripes, and black-and-yellow legs, sitting in a big web of yellow silk that glints gold in sunlight. Male: tiny, a few millimetres long, with light brown legs; Singapore naturalists describe the male as red (https://en.wikipedia.org/wiki/Nephila_pilipes ; https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html ; https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands).",
+    "behaviour": [
+      "The female sits in a large vertical orb web with a fine, irregular mesh and the hub usually near the top; the web is anchored to trees or shrubs by stiff support lines (https://en.wikipedia.org/wiki/Nephila_pilipes).",
+      "The web looks golden when it reflects sunlight, and one or several small males may share the web near the female (https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands).",
+      "Small prey is seized directly; larger prey is bitten and left to die before being handled, and surplus prey is wrapped in silk and stored at the hub (https://en.wikipedia.org/wiki/Nephila_pilipes).",
+      "Partial web damage is repaired in 10 to 60 minutes; a badly damaged web is eaten and rebuilt nearby (https://en.wikipedia.org/wiki/Nephila_pilipes).",
+      "In heat (from about 32 °C) the spider points its abdomen, then its whole body, toward the sun; above about 40 °C it leaves the web (https://en.wikipedia.org/wiki/Nephila_pilipes).",
+      "Small Argyrodes spiders live in the web alongside the owner and can be told from the male by their triangular abdomens (https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html).",
+      "Adult females are active all year (https://en.wikipedia.org/wiki/Nephila_pilipes)."
+    ],
+    "seasonality": "Adult females are active year-round (species in general, https://en.wikipedia.org/wiki/Nephila_pilipes). No site-specific seasonality found.",
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: The showpiece spider of the boardwalk. Hang a vertical golden web about 1 m across between trees or tall shrubs beside or over the path, with long guy lines running several metres to branches; I suggest the hub at 1.5 to 4 m above the ground, but no source gives a height. The hand-sized female hangs motionless at the hub, which sits toward the top of the web rather than dead centre; add one to three tiny males near her and a few even smaller Argyrodes spiders as specks elsewhere in the web. Loop: web sways gently in the breeze and flashes gold when sunlit; the female flexes a leg or plucks a line; when an insect strikes she runs a few body lengths to it, bites and returns to the hub. Place webs in dappled shade rather than full sun. One web every 10 to 30 m of trail is plausible; spacing is my estimate.",
+    "facts": [
+      {"text": "NParks says females grow up to 20 cm while males are only about 5 to 6 mm.", "source": "https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands"},
+      {"text": "The female's body alone is 30 to 50 mm long, four to ten times the size of the male.", "source": "https://en.wikipedia.org/wiki/Nephila_pilipes"},
+      {"text": "It is named for the gold-coloured silk of its web.", "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"},
+      {"text": "Adult webs are typically 0.5 to 1.0 m in diameter.", "source": "https://en.wikipedia.org/wiki/Nephila_pilipes"},
+      {"text": "It is frequently seen around Sungei Buloh Wetland Reserve.", "source": "https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands"},
+      {"text": "423 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/68390"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nephila_pilipes",
+      "https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://sgwildanimals.blogspot.com/2012/10/golden-web-spiders.html",
+      "https://www.inaturalist.org/taxa/68390"
+    ],
+    "confidence_notes": "The NParks '20 cm' figure is not labelled as leg span; it conflicts with the 30 to 50 mm body length on Wikipedia unless legs are included. No fetched source gives a measured leg span, web height above ground or time-of-day activity. Male colour differs between sources (Wikipedia: light brown legs, yellow carapace; a Singapore blog: red). Most behaviour is species-general from Wikipedia, not observed at this site. The older name Nephila maculata appears in some Singapore sources."
+  },
+  {
+    "slug": "common-picture-wing",
+    "common_name": "Common Picture Wing",
+    "scientific_name": "Rhyothemis variegata",
+    "inat_taxon_id": 82001,
+    "group": "insect",
+    "local_names": [
+      {"name": "Yellow-barred Flutterer", "language": "English (Singapore, NParks name)", "source": "https://nparks.gov.sg/florafaunaweb/fauna/5/8/58"}
+    ],
+    "status_at_site": "Native resident, known in Singapore as the Yellow-barred Flutterer (Rhyothemis phyllis). NParks names it among the dragonflies of Sungei Buloh Wetland Reserve (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve) and lists the reserve as a locality (https://nparks.gov.sg/florafaunaweb/fauna/5/8/58). 309 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/82001).",
+    "where_seen": [
+      "Near open freshwater ponds in the reserve (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve); the same article names the Junior Wetland Trail and the Dragonfly Pod as places to see dragonflies."
+    ],
+    "habitat_zones": ["air-low", "water-edge", "grass-and-low-plants"],
+    "habitat": "Open ponds, marshes and secondary forest edges in Singapore (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/); NParks adds that it is more a grassland and secondary forest species and is known to breed in brackish water (https://nparks.gov.sg/florafaunaweb/fauna/5/8/58). The species in general breeds in marshes, ponds and paddy fields (https://en.wikipedia.org/wiki/Rhyothemis_variegata).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 4.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "NParks Dragonfly Watch guide gives 'size 39 to 41 mm' without saying what was measured (https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf); treated here as body length. Wings are noticeably broad and proportionally larger than in typical dragonflies (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/). Wingspan not found."
+    },
+    "appearance": "Dark, slightly metallic, almost black body. Broad wings; the base of each hindwing carries thick bars of bright yellow, dark brown and deep metallic blue, which flash in sunlight. Eyes reddish brown above and light brown below. Male and female look almost the same (https://nparks.gov.sg/florafaunaweb/fauna/5/8/58 ; https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/).",
+    "behaviour": [
+      "Flight is slow and fluttering rather than darting, so it is easily mistaken for a butterfly (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/ ; https://en.wikipedia.org/wiki/Rhyothemis_variegata).",
+      "Flies in swarms to catch tiny insects; a swarm looks like a group of coloured butterflies (https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/).",
+      "At Sungei Buloh it is found near open freshwater ponds and sometimes swarms when prey is abundant (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve).",
+      "Sun-loving; perches on emergent sticks (https://nparks.gov.sg/florafaunaweb/fauna/5/8/58)."
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (assessment dated 2020, as cited by https://en.wikipedia.org/wiki/Rhyothemis_variegata). Singapore status: Common (https://nparks.gov.sg/florafaunaweb/fauna/5/8/58).",
+    "animation_notes": "INTERPRETATION: The one dragonfly that should move like a butterfly. Show loose groups of roughly 5 to 20 drifting and fluttering in sunshine over open grass, pond margins and the air above shrubs, with slow wingbeats, short glides and frequent changes of direction; the yellow and blue hindwing bars should catch the light each time a wing tilts. A few singles can sit on the tips of bare upright sticks in full sun. No sourced flight height was found: I suggest 1 to 5 m, with some swarms higher. Do not show it in shade or in dull weather. Group size is my estimate.",
+    "facts": [
+      {"text": "Rhyothemis phyllis, the name long used in Singapore, is now treated as a synonym of Rhyothemis variegata following a 2025 study.", "source": "https://en.wikipedia.org/wiki/Rhyothemis_variegata"},
+      {"text": "Its fluttering flight and swarming make a group look like a flock of coloured butterflies.", "source": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/"},
+      {"text": "At Sungei Buloh it sometimes swarms near open freshwater ponds when prey is abundant.", "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"},
+      {"text": "It is known to breed in brackish water.", "source": "https://nparks.gov.sg/florafaunaweb/fauna/5/8/58"},
+      {"text": "309 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/82001"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyothemis_variegata",
+      "https://en.wikipedia.org/wiki/Rhyothemis_phyllis",
+      "https://biodiversitysg.nparks.gov.sg/our-biodiversity/dragonflies-and-damselflies/yellow-barred-flutterer/",
+      "https://nparks.gov.sg/florafaunaweb/fauna/5/8/58",
+      "https://isomer-user-content.by.gov.sg/283/3bd56f18-a0ac-4a3a-bd25-b47eb0223d65/Dragonfly%20Watch%20ID%20Guide.pdf",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/82001"
+    ],
+    "confidence_notes": "Taxonomy: iNaturalist and Wikipedia use Rhyothemis variegata; NParks pages still use Rhyothemis phyllis or R. variegata phyllis. The Singapore form has the yellow-barred hindwing base described by NParks; the Wikipedia description (pale yellow tinted wings with black spots) refers to other forms of the wider species and was not used for appearance. The only measurement found (39 to 41 mm) does not say what was measured. Flight height and swarm size are not in the fetched sources."
+  },
+  {
+    "slug": "mangrove-jewel-bug",
+    "common_name": "Mangrove jewel bug",
+    "scientific_name": "Calliphara nobilis",
+    "inat_taxon_id": 495852,
+    "group": "insect",
+    "local_names": [
+      {"name": "Mangrove shield bug", "language": "English (alternative name)", "source": "https://en.wikipedia.org/wiki/Calliphara_nobilis"}
+    ],
+    "status_at_site": "Native resident of the mangrove. The evidence for abundance at the site is mainly the iNaturalist count: 303 research-grade records near the site (https://www.inaturalist.org/taxa/495852). The NParks trail guide says shield bugs abound along the Mangrove Boardwalk but does not name the species (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+    "where_seen": [
+      "Mangrove Boardwalk, where the NParks trail guide says shield bugs abound (species not named) (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf)."
+    ],
+    "habitat_zones": ["shrubs-and-understorey", "canopy", "boardwalk-and-trail-edge"],
+    "habitat": "Tropical mangrove forest in saline or brackish water (species in general, https://en.wikipedia.org/wiki/Calliphara_nobilis). In and near Singapore its main mangrove host is probably the Blind-your-eye tree Excoecaria agallocha, and adults also cluster on Bruguiera and Rhizophora trees; it is not restricted to mangroves and also occurs in inland forest (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 1.3,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Adults are 10 to 15 mm long (https://en.wikipedia.org/wiki/Calliphara_nobilis, Wikipedia). Value given is the mid-range."
+    },
+    "appearance": "A domed, shield-shaped bug with a brilliant metallic sheen. The back is mostly metallic orange with a green iridescence and rows of black spots (seven on the pronotum and seven on the large shield that covers the wings and abdomen). Colour varies a great deal within one group, from orange through to blue-green. Head and lower legs iridescent green, thighs mostly orange (https://en.wikipedia.org/wiki/Calliphara_nobilis).",
+    "behaviour": [
+      "Gregarious: adults gather in large numbers on the leaves of host plants (https://en.wikipedia.org/wiki/Calliphara_nobilis).",
+      "In Singapore mangroves adults cluster in large numbers beneath the leaves of Bruguiera and Rhizophora trees and on Excoecaria foliage (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+      "Highly mobile; when a cluster is disturbed the bugs scatter with a loud buzz (https://en.wikipedia.org/wiki/Calliphara_nobilis).",
+      "Feeds by sucking sap; the young can feed on shoots but prefer mature seed capsules of Excoecaria when available (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+      "Eggs are laid only on Excoecaria agallocha leaves and nymphs feed only on its seeds (https://en.wikipedia.org/wiki/Calliphara_nobilis).",
+      "Bright colour is a warning: scent glands release an irritating fluid when the bug is threatened or handled (https://en.wikipedia.org/wiki/Calliphara_nobilis)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Show as tight clusters of roughly 10 to 50 glittering orange-green beads on the undersides and upper surfaces of leaves of mangrove trees beside the boardwalk, from head height up into the canopy, with a few singles walking slowly along leaves and twigs. Mostly still; individuals shuffle and wave antennae. If the viewer gets very close, the cluster can burst into flight with a buzz and resettle nearby. Mix colours within a cluster (orange, golden green, blue-green). Cluster size and height are my estimates.",
+    "facts": [
+      {"text": "Adults are 10 to 15 mm long.", "source": "https://en.wikipedia.org/wiki/Calliphara_nobilis"},
+      {"text": "Colour varies within a single population from metallic orange to blue-green.", "source": "https://en.wikipedia.org/wiki/Calliphara_nobilis"},
+      {"text": "Adults cluster gregariously under mangrove leaves in and near Singapore; larvae are rarely seen, and the one large outbreak recorded was on a single fruiting female Excoecaria tree.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf"},
+      {"text": "It stores toxic compounds from its host plants in its scent glands.", "source": "https://en.wikipedia.org/wiki/Calliphara_nobilis"},
+      {"text": "303 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/495852"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calliphara_nobilis",
+      "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://www.inaturalist.org/taxa/495852"
+    ],
+    "confidence_notes": "Size and colour detail come from Wikipedia only. No source gives time of day, season or height above ground. The NParks trail guide mentions 'shield bugs' without a species name, so the Mangrove Boardwalk location is an inference supported by the iNaturalist count. Cluster sizes are not quantified in any source."
+  },
+  {
+    "slug": "nisitrus-malaya",
+    "common_name": "Nisitrus malaya",
+    "scientific_name": "Nisitrus malaya",
+    "inat_taxon_id": 1270321,
+    "group": "insect",
+    "local_names": [],
+    "status_at_site": "Native day-active cricket, named as a new species only in 2021 from a specimen collected at Dairy Farm Nature Park, Singapore; its range is the Malay Peninsula including Singapore (https://orthoptera.speciesfile.org/otus/831716). No fetched source mentions it at Sungei Buloh, so its presence here rests on the iNaturalist count: 270 research-grade records near the site (https://www.inaturalist.org/taxa/1270321). A 2013 survey of Orthoptera in Singapore's mangrove forests listed a Nisitrus under the older name Nisitrus vittatus (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2013nis289-300.pdf).",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "grass-and-low-plants", "boardwalk-and-trail-edge"],
+    "habitat": "No habitat statement specific to Nisitrus malaya was fetched. For Singapore and Malayan animals then identified as Nisitrus vittatus, a 2013 paper describes many lowland secondary habitats, on low plants and bushes at forest edges, along tracks and in clearings (https://zenodo.org/records/5352760/files/source.pdf).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurement found in any page that could be fetched. The original description (Tan et al. 2021, European Journal of Taxonomy 761: 1-75) holds the measurements but the journal and the Plazi copy could not be read."
+    },
+    "appearance": "No species-level description could be fetched. Genus-level: Nisitrus crickets have a slender, wasp-like and colourful body, and the species are often vividly coloured and popular with macro photographers (https://zenodo.org/records/5352760/files/source.pdf ; https://doaj.org/article/8079708457c542f1aaa83005a5e673be). Use the iNaturalist photographs for colour and pattern.",
+    "behaviour": [
+      "Genus-level: Nisitrus are diurnal crickets, active by day (https://doaj.org/article/8079708457c542f1aaa83005a5e673be).",
+      "Closely related form, as understood in 2013 for Singapore and Malayan 'Nisitrus vittatus': it lives on low plants and bushes, and males sing from the leaves of plants from early morning to dusk (https://zenodo.org/records/5352760/files/source.pdf).",
+      "Same 2013 source, same caveat: the song is a trill made of rapid triplets of syllables with a dominant pitch of about 7.3 kHz (https://zenodo.org/records/5352760/files/source.pdf).",
+      "The 2021 revision described the calling song of Nisitrus malaya separately from that of Nisitrus vittatus (https://doaj.org/article/8079708457c542f1aaa83005a5e673be); the details were not available."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: A daytime cricket that sits in the open on leaves, so it can be shown in full light where most crickets would be hidden. Place singles, and occasionally a pair, on the upper surfaces of broad leaves of low plants and bushes along trail edges and clearings on the landward side, from about knee to head height. Loop: stands still on a leaf with long antennae waving slowly, walks to the leaf edge, pauses, then hops or flutters to a neighbouring leaf if approached. A calling male raises his forewings slightly and holds still while a thin, high trill plays, at any time from early morning to dusk. Take colour, pattern and body proportions from the iNaturalist photographs, since no description or size could be sourced; perch height, the escape hop and the raised-wing calling pose are my assumptions.",
+    "facts": [
+      {"text": "It was described as a new species in 2021; the name-bearing specimen came from Dairy Farm Nature Park in Singapore.", "source": "https://orthoptera.speciesfile.org/otus/831716"},
+      {"text": "It is named for the Malay Peninsula, where it occurs in Singapore and Peninsular Malaysia.", "source": "https://orthoptera.speciesfile.org/otus/831716"},
+      {"text": "It was one of five new Nisitrus species named in a 2021 revision that recognised ten species in this genus of day-active crickets.", "source": "https://doaj.org/article/8079708457c542f1aaa83005a5e673be"},
+      {"text": "Crickets of this genus in Singapore sing from leaves from early morning to dusk (reported in 2013 under the name Nisitrus vittatus).", "source": "https://zenodo.org/records/5352760/files/source.pdf"},
+      {"text": "270 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/1270321"}
+    ],
+    "sources": [
+      "https://orthoptera.speciesfile.org/otus/831716",
+      "https://doaj.org/article/8079708457c542f1aaa83005a5e673be",
+      "https://zenodo.org/records/5352760/files/source.pdf",
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2013nis289-300.pdf",
+      "https://www.inaturalist.org/taxa/1270321"
+    ],
+    "confidence_notes": "Weakest entry in this file. The 2021 description could not be fetched (europeanjournaloftaxonomy.eu returned an error and the Plazi treatment pages returned only a redirect notice), so size, colour and the species' own song and habitat are missing and marked null. Behaviour and habitat are taken from a 2013 paper about 'Nisitrus vittatus' in Singapore and the Malay Peninsula; it is my inference, not stated in a fetched source, that those Singapore animals are what is now called Nisitrus malaya, so the song figures in particular are unverified for this species. No English common name was found."
+  },
+  {
+    "slug": "dull-oak-blue",
+    "common_name": "Dull Oak-blue",
+    "scientific_name": "Arhopala centaurus",
+    "inat_taxon_id": 146903,
+    "group": "insect",
+    "local_names": [
+      {"name": "Centaur Oakblue", "language": "English (Singapore name; subspecies nakula)", "source": "https://www.butterflycircle.com/checklist/showbutterfly/140"}
+    ],
+    "status_at_site": "Native resident butterfly, rated moderately common in Singapore (https://www.butterflycircle.com/checklist/showbutterfly/140) and Least Concern in the Singapore Red Data Book, 3rd edition, 2024 (https://www.nparks.gov.sg/florafaunaweb/fauna/1/0/1043). No fetched page names it at the reserve; its presence rests on the iNaturalist count of 265 research-grade records near the site (https://www.inaturalist.org/taxa/146903). In Singapore mangroves its caterpillars are recorded on Sonneratia trees, attended by weaver ants (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "canopy", "air-low", "boardwalk-and-trail-edge"],
+    "habitat": "Seen in nature reserves and other places where its host plants and weaver ants are common (https://www.butterflycircle.com/checklist/showbutterfly/140). Recorded caterpillar food plants in Singapore are Sea Almond (Terminalia catappa) and Macrosolen cochinchinensis (same source), and Sonneratia in mangroves (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": 4.8,
+      "weight": null,
+      "notes": "Wingspan 48 mm (https://www.butterflycircle.com/checklist/showbutterfly/140, ButterflyCircle checklist for Singapore). Caterpillar and pupa sizes were not found."
+    },
+    "appearance": "Wings closed: brown underside with a violet tint and darker brown markings edged in pale white; silvery-green lines edge the markings in the cell of the forewing, the feature used to tell it from other oakblues. Wings open: the male is deep purple-blue with a very narrow black border; the female is paler and more purple with broad dark borders. The hindwing carries a black tail (described for the male). The caterpillar is green with a brown saddle mark (https://www.butterflycircle.com/checklist/showbutterfly/140 ; https://en.wikipedia.org/wiki/Arhopala_centaurus ; https://www.nparks.gov.sg/florafaunaweb/fauna/1/0/1043).",
+    "behaviour": [
+      "The caterpillar is attended by weaver ants (Kerengga, Oecophylla smaragdina): it gives the ants a sugary secretion and they guard it, so predators rarely attack it (https://www.butterflycircle.com/checklist/showbutterfly/140).",
+      "In Singapore mangroves the caterpillars feed along the edges of Sonneratia leaves while attended by weaver ants (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+      "The adult is found where the host plants and weaver ants are common (https://www.butterflycircle.com/checklist/showbutterfly/140).",
+      "No fetched source describes the adult's flight, perching or time of day."
+    ],
+    "seasonality": null,
+    "conservation_status": "Singapore Red Data Book (3rd edition, 2024): Least Concern (https://www.nparks.gov.sg/florafaunaweb/fauna/1/0/1043). No IUCN global assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Link this butterfly to trees that carry weaver ant nests, such as Sea Almond and mangrove Sonneratia near the boardwalk. Show one or two adults perched on leaves 1.5 to 5 m up with wings closed, so the viewer sees a brown triangle about 2.5 cm tall with a small tail, close to a file of orange ants that ignores it. Loop: sits still, shuffles a quarter turn, then takes off in a quick, erratic flight that flashes purple-blue for a second before it lands on another leaf and snaps its wings shut. Optionally show a green caterpillar with a brown saddle on a leaf edge with three to six ants standing on and around it. The perch height, closed-wing resting pose and flight style are my assumptions; no fetched source describes adult behaviour.",
+    "facts": [
+      {"text": "Its wingspan is 48 mm.", "source": "https://www.butterflycircle.com/checklist/showbutterfly/140"},
+      {"text": "Its caterpillars are guarded by weaver ants in return for a sugary secretion.", "source": "https://www.butterflycircle.com/checklist/showbutterfly/140"},
+      {"text": "The male is purple-blue above with a very narrow black border, while the female is paler with broad dark borders.", "source": "https://www.nparks.gov.sg/florafaunaweb/fauna/1/0/1043"},
+      {"text": "In Singapore's mangroves its caterpillars feed on the leaf edges of Sonneratia trees.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf"},
+      {"text": "The form in Singapore is the subspecies nakula, which ranges from Thailand and Vietnam through the Malay Peninsula to Borneo and Sumatra.", "source": "https://en.wikipedia.org/wiki/Arhopala_centaurus"},
+      {"text": "265 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/146903"}
+    ],
+    "sources": [
+      "https://www.butterflycircle.com/checklist/showbutterfly/140",
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/1/0/1043",
+      "https://en.wikipedia.org/wiki/Arhopala_centaurus",
+      "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf",
+      "https://www.inaturalist.org/taxa/146903"
+    ],
+    "confidence_notes": "Name: iNaturalist uses Dull Oak-blue, Arhopala centaurus; Singapore sources call it the Centaur Oakblue, and NParks and Murphy (1990) list it as Arhopala pseudocentaurus (nakula). The ButterflyCircle life-history article, the best source for behaviour and early stages, could not be fetched (the request to butterflycircle.blogspot.com was blocked), so adult behaviour, flight and time of day are unsourced and left to interpretation. The tail and underside colours are from Wikipedia's general species description. The resting height of about 2.5 cm in the animation notes is my estimate from the 48 mm wingspan."
+  },
+  {
+    "slug": "dysdercus-decussatus",
+    "common_name": "Dysdercus decussatus",
+    "scientific_name": "Dysdercus decussatus",
+    "inat_taxon_id": 324752,
+    "group": "insect",
+    "local_names": [
+      {"name": "Fork-banded cotton bug", "language": "English", "source": "https://en.wikipedia.org/wiki/Dysdercus_decussatus"}
+    ],
+    "status_at_site": "Native resident. NParks describes it as the common local cotton stainer that feeds on Sea Hibiscus (Hibiscus tiliaceus), in a page about a rarer relative found between Sungei Buloh and Kranji (https://www.nparks.gov.sg/florafaunaweb/fauna/4/2/427). Abundance at the site rests on the iNaturalist count: 252 research-grade records near the site (https://www.inaturalist.org/taxa/324752).",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "boardwalk-and-trail-edge", "ground-and-leaf-litter"],
+    "habitat": "On and under Sea Hibiscus (Hibiscus tiliaceus), a back-mangrove and coastal tree; in Singapore mangroves it is described as strictly tied to this host (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf). The species in general lives on mallow-family plants in tropical and subtropical coastal and farmed areas (https://en.wikipedia.org/wiki/Dysdercus_decussatus).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 1.4,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Body length 11 to 16 mm (https://en.wikipedia.org/wiki/Dysdercus_decussatus, Wikipedia). Value given is the mid-range."
+    },
+    "appearance": "A slim red bug with black legs and a bold white band across the forewings that forms an X or fork shape when the wings are closed. The head is red in the common Singapore form on Sea Hibiscus. Nymphs are crimson and conspicuous (https://en.wikipedia.org/wiki/Dysdercus_decussatus ; https://www.nparks.gov.sg/florafaunaweb/fauna/4/2/427 ; https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+    "behaviour": [
+      "Adults are often gregarious in large numbers under the foliage of Sea Hibiscus (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+      "Feeds on seeds in the fruit, especially once the capsules split and expose the seeds (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+      "Commonly found in groups under leaves or among the flowers and fruits of the host plant (https://en.wikipedia.org/wiki/Dysdercus_decussatus).",
+      "Lays eggs on the host plant when fruit and seed are plentiful (https://en.wikipedia.org/wiki/Dysdercus_decussatus)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Tie it to Sea Hibiscus trees along the back of the mangrove and trail edges; do not scatter it on other plants. Show loose groups of 5 to 30 red adults with white crosses, mixed with smaller crimson nymphs, on the undersides of leaves, on seed capsules and on fallen fruit and leaf litter under the tree. Movement is slow walking with pauses to probe split capsules. Group size and placement on fallen fruit are my estimates.",
+    "facts": [
+      {"text": "Body length is 11 to 16 mm, red with black legs and a white X-shaped band on the forewings.", "source": "https://en.wikipedia.org/wiki/Dysdercus_decussatus"},
+      {"text": "In Singapore mangroves it is a seed feeder on Sea Hibiscus and adults gather in large numbers under the leaves; the young are crimson.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf"},
+      {"text": "A close relative, the Thespesia fire-bug Dysdercus simon, has a black head instead of a red one and in Singapore is known only from the mangroves between Sungei Buloh and Kranji.", "source": "https://www.nparks.gov.sg/florafaunaweb/fauna/4/2/427"},
+      {"text": "The species name means crossed, after the X-shaped wing band.", "source": "https://en.wikipedia.org/wiki/Dysdercus_decussatus"},
+      {"text": "252 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/324752"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dysdercus_decussatus",
+      "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf",
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/4/2/427",
+      "https://www.inaturalist.org/taxa/324752"
+    ],
+    "confidence_notes": "No English common name in the species file, so the scientific name is used as the common name; 'fork-banded cotton bug' is the name Wikipedia gives, and it is a cotton stainer bug of Sea Hibiscus. Size is from Wikipedia only. The seasonal breeding and winter aggregation described on Wikipedia refer to cooler parts of its range and were not applied to equatorial Singapore; no Singapore seasonality was found. No source names an exact spot in the reserve. Head colour: Wikipedia says red or black across the range; NParks says the common Singapore form on Sea Hibiscus is red-headed and the black-headed bug on Thespesia is a different species (D. simon), so black-headed animals at the site may be D. simon."
+  },
+  {
+    "slug": "asian-weaver-ant",
+    "common_name": "Asian Weaver Ant",
+    "scientific_name": "Oecophylla smaragdina",
+    "inat_taxon_id": 117293,
+    "group": "insect",
+    "local_names": [
+      {"name": "Kerengga", "language": "Malay (the page uses the name without stating the language)", "source": "https://www.butterflycircle.com/checklist/showbutterfly/140"}
+    ],
+    "status_at_site": "Native resident. The NParks trail guide for the reserve features weaver ants on Sea Hibiscus in its Mangrove Boardwalk section (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf). 241 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/117293).",
+    "where_seen": [
+      "Mangrove Boardwalk, on Sea Hibiscus trees, with leaf nests in the treetops (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf)"
+    ],
+    "habitat_zones": ["canopy", "tree-trunks-and-branches", "shrubs-and-understorey", "boardwalk-and-trail-edge"],
+    "habitat": "Lives entirely in trees and shrubs (genus-level, https://singaporeants.myspecies.info/taxonomy/term/52/descriptions). In Singapore colonies are often found in Sea Hibiscus and Great Morinda trees (https://en.wikipedia.org/wiki/Oecophylla_smaragdina, Wikipedia). In Singapore mangroves it also occupies Sonneratia and Lumnitzera trees, where it attends blue-butterfly caterpillars (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 0.8,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Workers 5 to 7 mm; major workers 8 to 10 mm with long strong legs and large jaws; queens 20 to 25 mm (https://en.wikipedia.org/wiki/Oecophylla_smaragdina, Wikipedia). Leaf nests range from a single folded leaf to structures more than half a metre long (genus-level, https://singaporeants.myspecies.info/taxonomy/term/52/descriptions). length_cm is a typical large worker."
+    },
+    "appearance": "Long-legged ants, mostly orange (reddish to yellowish brown), with large jaws on the bigger workers. Queens are much larger and greenish-brown. The nests are the most visible sign: clusters of living leaves pulled together and bound with silk into a usually elliptical ball (https://en.wikipedia.org/wiki/Oecophylla_smaragdina ; https://singaporeants.myspecies.info/taxonomy/term/52/descriptions).",
+    "behaviour": [
+      "Workers pull the edges of living leaves together, forming chains and bridges with their bodies, then use the larvae like glue guns to bind the leaves with silk; nest building happens at night (https://en.wikipedia.org/wiki/Oecophylla_smaragdina).",
+      "One colony has a single queen but many nests, in one tree or spread over neighbouring trees; a colony can reach half a million ants, and one was recorded with 151 nests across twelve trees (https://en.wikipedia.org/wiki/Oecophylla_smaragdina).",
+      "Highly territorial and aggressive: they do not sting but bite painfully and spray an irritant (formic acid) into the wound (https://singaporeants.myspecies.info/taxonomy/term/52/descriptions). The reserve's trail guide warns of their fiery bite (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+      "At the reserve they feed on nectar from Sea Hibiscus and in turn protect the tree from leaf-eating insects (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+      "They hunt insects and other small invertebrates and tend sap-sucking insects for honeydew; successful foragers lay scent trails that recruit nestmates (https://en.wikipedia.org/wiki/Oecophylla_smaragdina ; https://singaporeants.myspecies.info/taxonomy/term/52/descriptions).",
+      "They attend and guard the caterpillars of the Centaur Oakblue butterfly, which reward them with honeydew (https://www.butterflycircle.com/checklist/showbutterfly/140)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Build the colony around Sea Hibiscus and other broad-leaved trees beside the Mangrove Boardwalk. Put two to six leaf-ball nests, each roughly 15 to 40 cm across, in the outer canopy at 2 to 8 m, with silk webbing showing between the leaves. Run steady two-way files of orange ants along branches, down the trunk and along any rail or rope touching the tree; ants walk briskly with abdomens slightly raised and stop to touch antennae when they meet. A cluster of ants gathers round flowers and round any captured insect, which several workers carry spread-eagled back toward a nest. If the viewer comes within arm's length of a nest, nearby ants turn to face outward with jaws open and abdomens cocked. Nest size, height and counts are my estimates.",
+    "facts": [
+      {"text": "Workers are 5 to 7 mm long, major workers 8 to 10 mm and queens 20 to 25 mm.", "source": "https://en.wikipedia.org/wiki/Oecophylla_smaragdina"},
+      {"text": "Nests are made of living leaves stitched together with silk produced by the colony's own larvae.", "source": "https://en.wikipedia.org/wiki/Oecophylla_smaragdina"},
+      {"text": "A colony can have more than a hundred nests and around half a million workers.", "source": "https://singaporeants.myspecies.info/taxonomy/term/52/descriptions"},
+      {"text": "At Sungei Buloh the ants drink nectar from Sea Hibiscus and defend the tree against leaf-eating insects.", "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"},
+      {"text": "Chinese citrus growers were using weaver ant colonies for pest control by 304 AD, the oldest written record of this use.", "source": "https://en.wikipedia.org/wiki/Oecophylla_smaragdina"},
+      {"text": "241 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/117293"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oecophylla_smaragdina",
+      "https://singaporeants.myspecies.info/taxonomy/term/52/descriptions",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/Murphy1990-mangroveinsectherbivory.pdf",
+      "https://www.butterflycircle.com/checklist/showbutterfly/140",
+      "https://www.inaturalist.org/taxa/117293"
+    ],
+    "confidence_notes": "Sizes are from Wikipedia; the Singapore ants page describes the genus (both the Asian and African species) and gives the formic acid and nest-length details at genus level. No source gives nest height above ground, typical nest diameter or daytime activity pattern; Wikipedia states only that nests are built at night. The Malay name Kerengga comes from a Singapore butterfly checklist page that does not state the language."
+  },
+  {
+    "slug": "mangrove-saint-andrews-cross-spider",
+    "common_name": "Mangrove Saint Andrew's Cross Spider",
+    "scientific_name": "Argiope mangal",
+    "inat_taxon_id": 349092,
+    "group": "arachnid",
+    "local_names": [
+      {"name": "St Andrew's Cross Spider", "language": "English (Singapore, NParks name)", "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"}
+    ],
+    "status_at_site": "Native resident and a mangrove specialist first described from Singapore in 1991 (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf). The NParks trail guide names it in the Mangrove Boardwalk section (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf). 226 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/349092).",
+    "where_seen": [
+      "Mangrove Boardwalk (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf)"
+    ],
+    "habitat_zones": ["shrubs-and-understorey", "tree-trunks-and-branches", "water-edge", "boardwalk-and-trail-edge"],
+    "habitat": "Appears to be confined to mangrove swamps, often in the intertidal zone among the foliage and branches, with webs hung over water or mud; occasionally in Acanthus ilicifolius and Sea Hibiscus (Hibiscus tiliaceus) bushes in dry, sunny spots fringing the swamp (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf).",
+    "elevation_or_depth_range": "Webs are hung 70 cm to 2.7 m above the water or ground (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf).",
+    "size": {
+      "length_cm": 1.2,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Female: carapace 4.3 to 5.4 mm long and abdomen 5.1 to 9.7 mm long (8 specimens); male: carapace 1.9 to 2.3 mm and abdomen 1.9 to 2.5 mm (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf). The paper gives no total body length; adding the two parts gives roughly 9 to 15 mm for females and 4 to 5 mm for males (my arithmetic), and length_cm is the middle of the female range. Leg span not given. Mature female webs are 38 to 50 cm across (same source)."
+    },
+    "appearance": "Female: yellow abdomen crossed by black transverse lines, with a net-like pattern toward the rear; beige carapace with dark brown patches near the edge and white velvety hair; banded legs. Male: far smaller, light brown carapace and a white abdomen with a greyish-brown leaf-shaped mark. The web usually carries two zig-zag silk bands, one above and one below the centre, rather than a full four-armed cross (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf). NParks explains the common name by the way the four pairs of legs are held to form an X (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+    "behaviour": [
+      "The female sits at the hub of an orb web 38 to 50 cm across, hung 70 cm to 2.7 m above the water or ground among mangrove branches and foliage (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf).",
+      "The web decoration is usually two zig-zag bands, one above and one below the hub; some webs have one band, none (mostly young spiders) or, in one case, four arms (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf).",
+      "The male lives at a corner of the female's web (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf).",
+      "When threatened it may run up the web and lie still, shake the web with its front two pairs of legs, slip through a gap near the hub to the other side, drop off and play dead, or, very rarely, bite; it also raises its abdomen (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf).",
+      "A mature female has one to three egg sacs, each 9.5 to 15 mm on its longest side, placed 6 to 23 cm from the web (https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: A small bright spider for the mangrove itself. Hang vertical orb webs about 40 to 50 cm across between mangrove branches, prop roots and boardwalk-side foliage, 0.7 to 2.7 m above the mud or water, several along a stretch of boardwalk. The yellow-and-black-banded female sits at the centre with her legs held in four pairs to make an X; draw a zig-zag silk ribbon running a short way above and below her, not a complete cross (its colour is not stated in the source). Loop: motionless for long periods; when the viewer comes close she pumps the web so that it blurs back and forth, or flips through to the far side of the web; then stillness again. Add a tiny pale male at one corner of some webs and one or two small egg sacs on a twig within a hand's width of the web. Number of webs per stretch is my estimate; the sourced web measurements are from the 1991 description.",
+    "facts": [
+      {"text": "It was described as a new species in 1991 from the mangrove at the northern end of Lim Chu Kang Road, Singapore.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf"},
+      {"text": "Its name comes from mangal, the technical term for the mangrove ecosystem.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf"},
+      {"text": "Mature females build webs 38 to 50 cm across, 70 cm to 2.7 m above the water or ground.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf"},
+      {"text": "Its web decoration is usually two zig-zag bands rather than a full cross.", "source": "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf"},
+      {"text": "The World Spider Catalog lists it only from India and Singapore.", "source": "https://wsc.nmbe.ch/spec-data/9976"},
+      {"text": "It is one of the spiders pointed out on the reserve's Mangrove Boardwalk.", "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"},
+      {"text": "226 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/349092"}
+    ],
+    "sources": [
+      "https://lkcnhm.nus.edu.sg/app/uploads/2017/06/39rbz169-182.pdf",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://wsc.nmbe.ch/spec-data/9976",
+      "https://nickybay.com/?p=4927",
+      "https://www.inaturalist.org/taxa/349092"
+    ],
+    "confidence_notes": "Almost all detail comes from the original 1991 description (Koh, Raffles Bulletin of Zoology 39: 169-182), read through an automated summary of the PDF; the paper's text gives one male abdomen value of '21.0 mm' that conflicts with its own ranges and looks like a typo for 2.0 mm. Total body length and leg span are not stated; the body length here is my sum of carapace and abdomen. Common-name conflict: NParks says the X refers to the legs, while the paper says the web band does not form a St Andrew's cross. A Singapore macro-photography site (nickybay.com) notes that species in this group look almost identical in photographs and are reliably separated only by genitalia, so some iNaturalist records could be the related Argiope versicolor. No source gives time of day or season."
+  },
+  {
+    "slug": "violet-vinegar-crab",
+    "common_name": "Violet Vinegar Crab",
+    "scientific_name": "Episesarma versicolor",
+    "inat_taxon_id": 143091,
+    "group": "marine invertebrate",
+    "local_names": [
+      {"name": "Violet Tree-climbing Crab", "language": "English (Singapore)", "source": "https://singapore.biodiversity.online/taxo4254/mainSpace/Episesarma%20versicolor.html"}
+    ],
+    "status_at_site": "Native resident. A 2015 taxonomic review calls it probably the most common Episesarma species in Singapore mangroves and lists museum specimens from Sungei Buloh (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf). NParks trail material for the reserve refers to tree-climbing crabs only as Episesarma sp. (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf). 349 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/143091).",
+    "where_seen": [
+      "Mangrove Boardwalk: tree-climbing crabs (Episesarma sp., genus-level) cling to trunks at high tide and forage on the mud at low tide (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf ; https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)"
+    ],
+    "habitat_zones": ["tree-trunks-and-branches", "mudflat-or-beach", "water-edge", "boardwalk-and-trail-edge"],
+    "habitat": "Mangrove forest, usually the seaward part (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html, naturalist blog). Genus-level, at this site: burrows are dug at the base of mangrove trees and in mud lobster mounds (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+    "elevation_or_depth_range": "Intertidal mangrove floor and tree trunks; at high tide just above the waterline (genus-level, https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf). No climbing height in metres found.",
+    "size": {
+      "length_cm": 5.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Carapace width to a maximum of about 5 cm (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html, naturalist blog). length_cm here is carapace width; leg span is larger and not given."
+    },
+    "appearance": "A dull, dark, squarish crab with a rough granular shell slightly wider than long and eyes at the front corners. The claws identify it: the palm is violet and the fingers are white (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf ; https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+    "behaviour": [
+      "Genus-level, at this site: at high tide during the day the crabs cling to mangrove trunks just above the water line (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+      "Climbs trunks and branches at high tide, probably to avoid predatory fish (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+      "Genus-level, at this site: once out of the water it stays still to avoid kingfishers and monitor lizards; at low tide it hides in burrows at tree bases or forages on the mud (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve).",
+      "Eats mostly leaves and sometimes scavenges; it also eats young leaves, shoots and seedlings (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html). The leaves of Avicennia alba are a recorded food (https://singapore.biodiversity.online/taxo4254/mainSpace/Episesarma%20versicolor.html).",
+      "Family-level: the leg tips are pointed and hooked for gripping bark and mud mounds, and the crabs stay active in air by recirculating water from the gill chamber over the face (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: The crab on the tree trunks beside the Mangrove Boardwalk. High tide by day: one to four per trunk, flattened against the bark or prop roots within about half a metre above the waterline, head up or sideways, motionless for long periods; when the viewer moves suddenly a crab sidles round to the far side of the trunk. Low tide: crabs on the mud at the foot of the same trees and around burrow holes, walking sideways in short bursts, picking up fallen leaves with white-tipped violet claws and dragging them toward the hole. Put this species toward the seaward (wetter) side of the mangrove. Numbers per trunk and the dodge-round-the-trunk reaction are my estimates.",
+    "facts": [
+      {"text": "It is probably the most common tree-climbing crab (Episesarma) in Singapore mangroves, and there are museum specimens from Sungei Buloh.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "Live animals have a violet claw palm with white fingers.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "Its carapace grows to about 5 cm wide.", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"},
+      {"text": "It is called a vinegar crab because Teochew people pickle it in vinegar and dark soy sauce to eat with porridge.", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"},
+      {"text": "The Crab-eating Water Snake and the Yellow-lipped Water Snake are recorded predators.", "source": "https://singapore.biodiversity.online/taxo4254/mainSpace/Episesarma%20versicolor.html"},
+      {"text": "At the reserve, tree-climbing crabs dig holes at the base of mangrove trees and in mud lobster mounds, and cling to trunks just above the water at high tide.", "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"},
+      {"text": "349 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/143091"}
+    ],
+    "sources": [
+      "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf",
+      "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html",
+      "https://singapore.biodiversity.online/taxo4254/mainSpace/Episesarma%20versicolor.html",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/143091"
+    ],
+    "confidence_notes": "NParks site pages describe behaviour for 'Episesarma sp.' only, so tide behaviour and burrow placement are genus-level and labelled as such. Size and zonation come from a naturalist blog (Ron Yeo, tidechaser). No source gives climbing height in metres, night-time activity or burrow size. Body colour beyond 'dull' is not described in the fetched sources; identification in the field rests on claw colour."
+  },
+  {
+    "slug": "singapore-vinegar-crab",
+    "common_name": "Singapore Vinegar Crab",
+    "scientific_name": "Episesarma singaporense",
+    "inat_taxon_id": 362684,
+    "group": "marine invertebrate",
+    "local_names": [
+      {"name": "Singapore tree-climbing crab", "language": "English (Singapore)", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"}
+    ],
+    "status_at_site": "Native resident. A 2015 taxonomic review calls it one of the more common Episesarma species in Singapore and lists museum specimens from Sungei Buloh (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf). 279 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/362684).",
+    "where_seen": [
+      "Mangrove Boardwalk: tree-climbing crabs (Episesarma sp., genus-level) are seen on trunks at high tide and on the mud or in burrows at low tide (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)"
+    ],
+    "habitat_zones": ["tree-trunks-and-branches", "mudflat-or-beach", "ground-and-leaf-litter", "boardwalk-and-trail-edge"],
+    "habitat": "The landward side of the mangrove, especially around mud lobster mounds, where it builds its burrow (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html, naturalist blog). At the reserve, mud lobster mounds are volcano-shaped heaps of mud up to 3 m high (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+    "elevation_or_depth_range": "Upper intertidal (landward mangrove); no figures found.",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No species-level size found. Genus-level: the related Episesarma versicolor and E. chentongense reach a carapace width of about 5 cm (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html). The carapace is wider than long (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf)."
+    },
+    "appearance": "A squarish, rough-shelled mangrove crab whose carapace is wider than long. The claws are red on both palm and fingers, and the outer face of the palm is sprinkled with fine white granules, which separates it from the plain red-clawed Episesarma chentongense (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf ; https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+    "behaviour": [
+      "Builds its burrow on the landward side of the mangrove, especially in and around mud lobster mounds (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+      "Genus-level, at this site: tree-climbing crabs are leaf-eating burrowers that dig holes at the base of mangrove trees and in mud lobster mounds; at high tide during the day they cling to trunks just above the water line (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+      "Genus-level, at this site: out of the water the crab stays still to avoid kingfishers and monitor lizards; at low tide it hides in its burrow or forages on the mud (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve).",
+      "Family-level: leg tips are pointed and hooked, which helps these crabs climb trees and mud mounds (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Use this red-clawed crab on the higher, drier landward mud, on and around the tall mud lobster mounds. Loop: a crab sits half out of a hole in the side of a mound or at a tree base with red claws folded in front, creeps out to pick at leaf litter, then backs into the hole when disturbed. At high tide a few can cling low on nearby trunks. One to three visible per mound; hold poses for long periods, since these crabs rely on stillness. Numbers and the half-out-of-burrow pose are my estimates.",
+    "facts": [
+      {"text": "Live animals have a red claw palm and fingers with fine white granules on the palm.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "It is one of the three relatively common Episesarma species in Singapore, with E. versicolor and E. chentongense, and there are museum specimens from Sungei Buloh.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "It lives on the landward side of the mangrove and burrows around mud lobster mounds.", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"},
+      {"text": "279 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/362684"}
+    ],
+    "sources": [
+      "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf",
+      "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/362684"
+    ],
+    "confidence_notes": "Species-level information is thin: claw colour and commonness from the 2015 Raffles Bulletin review, zonation from a naturalist blog. No species-level size, diet, tide or time-of-day data were found; behaviour is given at genus level from NParks pages about 'Episesarma sp.' at the reserve. It closely resembles the red-clawed E. chentongense, so photo records may mix the two."
+  },
+  {
+    "slug": "face-banded-mangrove-crab",
+    "common_name": "Face Banded Mangrove Crab",
+    "scientific_name": "Parasesarma eumolpe",
+    "inat_taxon_id": 1134879,
+    "group": "marine invertebrate",
+    "local_names": [
+      {"name": "Face-banded Crab", "language": "English (Singapore)", "source": "https://singapore.biodiversity.online/taxo4254/mainSpace/Perisesarma%20eumolpe.html"}
+    ],
+    "status_at_site": "Native resident mangrove crab. Evidence at this site is the iNaturalist count: 246 research-grade records near the site (https://www.inaturalist.org/taxa/1134879). NUS researchers describe it as a common resident of Singapore's Mandai mangroves (https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/).",
+    "where_seen": [],
+    "habitat_zones": ["mudflat-or-beach", "ground-and-leaf-litter", "water-edge", "boardwalk-and-trail-edge"],
+    "habitat": "Mangrove mud, where it shelters in burrows in dim light under the trees (https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/). It is recorded eating the leaves of the mangrove trees Avicennia officinalis, Avicennia rumphiana and Rhizophora apiculata (https://singapore.biodiversity.online/taxo4254/mainSpace/Perisesarma%20eumolpe.html).",
+    "elevation_or_depth_range": "Intertidal mangrove floor.",
+    "size": {
+      "length_cm": 4.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Carapace width up to about 4 cm (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html, naturalist blog). length_cm here is carapace width, not leg span."
+    },
+    "appearance": "A small dark, squarish mud-coloured crab with eyes set wide apart at the front corners and a rough, granular shell. Its signature is a bright band across the face: blue in males and green in females, glowing against the dark mud like a tiny headlight. Mouthparts are black (https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/ ; https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+    "behaviour": [
+      "Often hides in a burrow to avoid being eaten (https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/).",
+      "The facial band is a signal to other crabs, used to attract mates, challenge rivals or warn off predators; the band is curved like a headlamp reflector so that it looks brighter to nearby crabs (https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/).",
+      "In choice tests both sexes preferred crabs with brighter bands (https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/).",
+      "The bands of large males contrast strongly with the mud, which may matter in fights over territory or females (https://dx.doi.org/10.1007/s10750-007-9169-z).",
+      "Feeds on mangrove leaves; crabs of this family cut leaves with the sharp inner edges of their pincers (https://singapore.biodiversity.online/taxo4254/mainSpace/Perisesarma%20eumolpe.html ; https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+      "Family-level: sesarmid crabs are often active in air, keeping their gills wet with water held in the gill chamber (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: A low-tide crab of the shaded mud floor under the mangrove trees, close to the boardwalk. Scatter individuals 0.5 to 2 m apart, each within a quick dash of a burrow mouth. Loop: stands facing outward at the burrow entrance with the blue (male) or green (female) face band catching the light, walks a short way sideways to pick at a fallen leaf, pauses face-on to a neighbour, then darts back into the hole when anything large moves. Two males can square up face to face. Make the band the brightest thing on the animal. As the tide floods the mud they should disappear into burrows; this tide response and the spacing are my assumptions.",
+    "facts": [
+      {"text": "Males have a blue band across the face and females a green one.", "source": "https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/"},
+      {"text": "A 2025 NUS-led study found the band is shaped like a headlamp reflector, focusing light so the signal looks brighter to other crabs in the dim mangrove.", "source": "https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/"},
+      {"text": "In females, the amount of blue in the band increases with body size, which may signal maturity.", "source": "https://dx.doi.org/10.1007/s10750-007-9169-z"},
+      {"text": "Its carapace reaches about 4 cm wide.", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"},
+      {"text": "The Yellow-lipped Water Snake (Gerarda prevostiana) is recorded as a predator.", "source": "https://singapore.biodiversity.online/taxo4254/mainSpace/Perisesarma%20eumolpe.html"},
+      {"text": "246 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/1134879"}
+    ],
+    "sources": [
+      "https://www.dbs.nus.edu.sg/research-crabs-with-headlamps-how-mangrove-crabs-use-built-in-mirrors-to-send-bright-signals/",
+      "https://dx.doi.org/10.1007/s10750-007-9169-z",
+      "https://singapore.biodiversity.online/taxo4254/mainSpace/Perisesarma%20eumolpe.html",
+      "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html",
+      "https://www.inaturalist.org/taxa/1134879"
+    ],
+    "confidence_notes": "Taxonomy: older Singapore sources call it Perisesarma eumolpe; it is now placed in Parasesarma. Size is from a naturalist blog (Ron Yeo, tidechaser) and is a maximum. No fetched source gives burrow dimensions, tide or time-of-day activity, or a named location in the reserve. A similar species with an all-blue face and body (Parasesarma peninsulare, formerly called Perisesarma indiarum) also occurs in Singapore mangroves and could be confused with it. The body-colour wording ('dark, mud-coloured') is a general impression from the sources' emphasis on contrast with mud, not a measured description."
+  },
+  {
+    "slug": "pink-and-white-fingered-vinegar-crab",
+    "common_name": "Pink-and-white fingered vinegar crab",
+    "scientific_name": "Episesarma palawanense",
+    "inat_taxon_id": 884728,
+    "group": "marine invertebrate",
+    "local_names": [
+      {"name": "Palawan Tree-climbing Crab", "language": "English (Singapore)", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"}
+    ],
+    "status_at_site": "Native resident. Museum specimens from Sungei Buloh are listed in a 2015 taxonomic review, which does not count it among the three relatively common Episesarma species in Singapore (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf). Its frequency at this site rests on the iNaturalist count: 185 research-grade records near the site (https://www.inaturalist.org/taxa/884728).",
+    "where_seen": [
+      "Mangrove Boardwalk: tree-climbing crabs (Episesarma sp., genus-level) are seen on trunks at high tide and on the mud or in burrows at low tide (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)"
+    ],
+    "habitat_zones": ["tree-trunks-and-branches", "mudflat-or-beach", "water-edge", "boardwalk-and-trail-edge"],
+    "habitat": "Mangrove forest, more commonly on the seaward side (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html, naturalist blog).",
+    "elevation_or_depth_range": "Intertidal mangrove floor and tree trunks; no figures found.",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No species-level size found. Genus-level: the related Episesarma versicolor and E. chentongense reach a carapace width of about 5 cm (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html). The carapace is almost square (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf)."
+    },
+    "appearance": "An almost square, rough-shelled mangrove crab. The claws carry the identifying colours: a reddish to purple palm with white finger tips; one Singapore guide describes white upper fingers and red lower fingers, which gives the pink-and-white look of the common name (https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf ; https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+    "behaviour": [
+      "More commonly found on the seaward side of the mangrove (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html).",
+      "Genus-level, at this site: tree-climbing crabs are leaf-eating burrowers that dig holes at the base of mangrove trees and in mud lobster mounds; at high tide during the day they cling to trunks just above the water line (https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf).",
+      "Genus-level, at this site: they climb to escape predators in the water, then stay still to avoid kingfishers and monitor lizards; at low tide they hide in burrows at tree bases or forage on the mud (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve).",
+      "Family-level: the sharp inner edges of the pincers are used to cut leaves (https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Treat as a claw-colour variant of the trunk-clinging crab, placed with the Violet Vinegar Crab on the seaward side of the mangrove. High tide: flattened and still on trunks and prop roots just above the water. Low tide: on the mud at the tree base near a burrow, walking sideways in short bursts and handling fallen leaves. Give it reddish-purple claws with white-tipped, pinkish fingers so it reads differently from the violet-and-white and all-red species. Use fewer of these than of the Violet Vinegar Crab. Relative numbers are my estimate.",
+    "facts": [
+      {"text": "Live animals have a reddish claw palm with white finger tips.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "Its carapace is almost square, unlike the wider-than-long carapace of the Singapore Vinegar Crab.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "It is more commonly found on the seaward side of mangroves.", "source": "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html"},
+      {"text": "Five Episesarma species are known from Singapore, and Sungei Buloh has specimen records of at least three of them.", "source": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf"},
+      {"text": "185 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/884728"}
+    ],
+    "sources": [
+      "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/05/S31rbz199-215.pdf",
+      "https://tidechaser.blogspot.com/2013/07/climber-crabs-sesarmidae-singapore.html",
+      "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.inaturalist.org/taxa/884728"
+    ],
+    "confidence_notes": "Claw colour is described differently in the two sources: the 2015 Raffles Bulletin review says reddish palm with white finger tips; the tidechaser blog says purple palm, white upper fingers and red lower fingers. No species-level size, diet, tide or time-of-day data were found; behaviour is genus-level from NParks pages about 'Episesarma sp.' at the reserve. The review treats it as less common in Singapore than three other Episesarma species, yet it has 185 local iNaturalist records, so either it is locally common at Sungei Buloh or some records are misidentified; this was not resolved."
+  },
+  {
+    "slug": "african-giant-snail",
+    "common_name": "African Giant Snail",
+    "scientific_name": "Lissachatina fulica",
+    "inat_taxon_id": 502885,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Introduced, not native: it comes from East Africa and was identified in Singapore in 1922, possibly present from 1917 (https://en.wikipedia.org/wiki/Lissachatina_fulica, Wikipedia). No page about it at the reserve was found; presence near the site rests on the iNaturalist count of 137 research-grade records (https://www.inaturalist.org/taxa/502885).",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "grass-and-low-plants", "boardwalk-and-trail-edge", "tree-trunks-and-branches", "buildings-and-structures"],
+    "habitat": "A land snail, not a mangrove or mudflat animal. In its introduced range it lives in farmed and urban areas, sheltering by day from light and drying out in leaf litter or under debris, and climbing tree trunks and walls when conditions allow (https://en.wikipedia.org/wiki/Lissachatina_fulica). In Singapore it has been recorded in damp leaf litter on the landward side of a small mangrove patch (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2023/04/NIS-2023-0042.pdf) and on planted vegetation in housing estates (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Wikipedia gives the adult shell as about 7 cm in diameter and 20 cm or more in length, which describes the largest animals (https://en.wikipedia.org/wiki/Lissachatina_fulica). Singapore shells that have been measured are much smaller: one of about 65 mm (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2023/04/NIS-2023-0042.pdf), and dwarf adults with shells about 4 to 5 cm high, the smallest 27 mm (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf). No typical adult size for Singapore was found, so length_cm is left null; hatchlings are about 5 to 5.5 mm (Wikipedia)."
+    },
+    "appearance": "A large land snail whose shell is much longer than it is wide, with 7 to 9 whorls, usually brown with cream at the tip; young shells are banded brown and cream, and the newest whorls of adults are smooth and glossy brown. The soft body is brownish grey (https://en.wikipedia.org/wiki/Lissachatina_fulica ; https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf).",
+    "behaviour": [
+      "Hides from daylight and drying out in leaf litter or under debris, and climbs tree trunks and walls when conditions allow (https://en.wikipedia.org/wiki/Lissachatina_fulica).",
+      "Mates at night (https://en.wikipedia.org/wiki/Lissachatina_fulica).",
+      "Singapore observation: on an afternoon after rain (about 4 pm) one was grazing on a banana stem about 1.5 m above the ground, with another on the grass below (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf).",
+      "Eats living plants, weeds and decaying matter, and will also eat dead animals and droppings; young snails eat soil for its calcium (https://en.wikipedia.org/wiki/Lissachatina_fulica).",
+      "In dry conditions it seals itself inside its shell with a chalky plug and can stay dormant for long periods (https://en.wikipedia.org/wiki/Lissachatina_fulica).",
+      "Each snail is both male and female; clutches average about 200 eggs, with five or six clutches a year, hatching in 8 to 21 days (https://en.wikipedia.org/wiki/Lissachatina_fulica)."
+    ],
+    "seasonality": "No Singapore seasonality found. Shell growth tracks rainfall (https://en.wikipedia.org/wiki/Lissachatina_fulica), and the Singapore daytime sighting was after rain (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf).",
+    "conservation_status": "No IUCN category given in the fetched sources; NatureServe status is Secure, and it is regarded internationally as the most frequently occurring invasive snail (https://en.wikipedia.org/wiki/Lissachatina_fulica).",
+    "animation_notes": "INTERPRETATION: An introduced land snail for the damp, shaded landward parts of the site: trail edges, lawns, planting beds, the bases of walls and shelters, and leaf litter under trees, never the tidal mud. Show it only at dusk, at night, in the early morning or on wet, overcast days after rain: one to five snails gliding very slowly across the path or up a trunk, railing or wall to a metre or two, eye stalks extended, leaving a glistening trail. In dry daytime scenes show at most a sealed, motionless shell tucked in leaf litter. For scale, model shells well below the 20 cm maximum, nearer the 6.5 cm of the one normal-form shell measured in the Singapore records fetched. Group size, climbing height, the extended eye stalks and the slime trail are my assumptions.",
+    "facts": [
+      {"text": "It is native to East Africa and was identified in Singapore in 1922, possibly present from 1917.", "source": "https://en.wikipedia.org/wiki/Lissachatina_fulica"},
+      {"text": "The largest adults have shells about 7 cm across and 20 cm or more long, among the largest of all land snails.", "source": "https://en.wikipedia.org/wiki/Lissachatina_fulica"},
+      {"text": "In 2025 dwarf adults with shells as small as 27 mm were reported from a Singapore housing estate.", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf"},
+      {"text": "It can carry the rat lungworm, a parasite that causes a form of meningitis in people; infection comes from eating raw or undercooked snails or even from handling live wild ones.", "source": "https://en.wikipedia.org/wiki/Lissachatina_fulica"},
+      {"text": "It is one of three introduced giant African land snails (family Achatinidae) now recorded in Singapore.", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf"},
+      {"text": "137 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/502885"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lissachatina_fulica",
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/07/NIS-2025-0075.pdf",
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2023/04/NIS-2023-0042.pdf",
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf",
+      "https://www.inaturalist.org/taxa/502885"
+    ],
+    "confidence_notes": "Group: this is a land snail (terrestrial mollusc); the schema has no matching group, so 'marine invertebrate' is used only because the species file places it under marine-and-other, and the coordinator may wish to relabel it. No typical adult shell size for Singapore was found, so length_cm is null. General biology is from Wikipedia. No fetched source places it at a named spot in the reserve. Wikipedia does not state plainly that it is nocturnal, only that it shelters from daytime light and mates at night; night and wet-weather activity in the animation notes is my reading of that. The Wikipedia figure of surviving sealed for up to three years was not repeated as it could not be cross-checked."
+  },
+  {
+    "slug": "lined-nerite",
+    "common_name": "Lined Nerite",
+    "scientific_name": "Nerita balteata",
+    "inat_taxon_id": 538768,
+    "group": "marine invertebrate",
+    "local_names": [
+      {"name": "Articulate Nerite", "language": "English (older name, from the synonym Nerita articulata)", "source": "https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html"}
+    ],
+    "status_at_site": "Native resident mangrove snail. A Singapore shore-life blog describes it (as Nerita articulata) as very abundant in mangroves and on adjacent rocky shores (https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html, blog). Evidence specific to this site is the iNaturalist count: 122 research-grade records near the site (https://www.inaturalist.org/taxa/538768).",
+    "where_seen": [],
+    "habitat_zones": ["tree-trunks-and-branches", "water-edge", "rocks-and-cliffs"],
+    "habitat": "On mangrove trees, among the roots or higher up on the trunk and branches (https://collections.qm.qld.gov.au/topics/353/lined-nerite). In Singapore, mangroves and neighbouring rocky shores, often in clusters on tree trunks (https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html).",
+    "elevation_or_depth_range": "Intertidal; no height figures found in the fetched sources.",
+    "size": {
+      "length_cm": 3.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shell 11.5 to 33.8 mm long (https://en.wikipedia.org/wiki/Nerita_balteata, Wikipedia); about 3 cm across in Singapore (https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html); up to 40 mm (https://collections.qm.qld.gov.au/topics/353/lined-nerite)."
+    },
+    "appearance": "A thick, rounded, almost hemispherical shell with a very short spire. Fine black spiral ridges separated by pale grooves make the shell look evenly lined. The underside usually shows yellow stains on the inner lip and a few teeth; the foot has black stripes. A hard trapdoor (operculum) seals the opening when the snail pulls in (https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html ; https://collections.qm.qld.gov.au/topics/353/lined-nerite).",
+    "behaviour": [
+      "Often clusters on mangrove tree trunks (https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html).",
+      "Lives among the roots or higher on the trunk and branches of mangrove trees (https://collections.qm.qld.gov.au/topics/353/lined-nerite).",
+      "A grazer that feeds on algae, especially the film on mangrove roots and trunk bases (https://collections.qm.qld.gov.au/topics/353/lined-nerite).",
+      "When disturbed it pulls in and shuts the opening with its hard operculum; the thick rounded shell is hard for predators to grip or crack (https://collections.qm.qld.gov.au/topics/353/lined-nerite ; https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html)."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources.",
+    "animation_notes": "INTERPRETATION: Dot the lower trunks, prop roots and pneumatophores of mangrove trees, and any rocks or seawall at the water edge, with small dark lined domes, singly and in clusters of 5 to 30. They are nearly motionless at viewing speed: at most one or two creeping a few centimetres a minute over a wet, algae-coated surface, leaving a faint cleaned trail. At high tide place them on trunks just above the waterline; at low tide some can be lower on roots and on the mud at the trunk base. The tide-following placement and cluster size are my assumptions, not sourced.",
+    "facts": [
+      {"text": "Nerita articulata and Nerita lineata, the names used in most older Singapore guides, are synonyms of Nerita balteata.", "source": "https://en.wikipedia.org/wiki/Nerita_balteata"},
+      {"text": "The shell is 11.5 to 33.8 mm long.", "source": "https://en.wikipedia.org/wiki/Nerita_balteata"},
+      {"text": "It lives on mangrove trees and eats algae growing on the roots and trunk bases.", "source": "https://collections.qm.qld.gov.au/topics/353/lined-nerite"},
+      {"text": "In Singapore it is very abundant in mangroves and often clusters on tree trunks.", "source": "https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html"},
+      {"text": "It accumulates heavy metals in its shell and tissues and has been used as a pollution indicator.", "source": "https://en.wikipedia.org/wiki/Nerita_balteata"},
+      {"text": "122 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/538768"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nerita_balteata",
+      "https://collections.qm.qld.gov.au/topics/353/lined-nerite",
+      "https://tidechaser.blogspot.com/2012/10/nerites-neritidae-singapore.html",
+      "https://www.inaturalist.org/taxa/538768"
+    ],
+    "confidence_notes": "Taxonomy: Singapore sources use Nerita articulata or N. lineata; these are treated as synonyms of N. balteata on Wikipedia. The Singapore abundance statement comes from a naturalist's blog (Ron Yeo, tidechaser), not an agency page. No fetched source describes movement with the tide, time-of-day activity or egg-laying, and none names a spot in the reserve; the NParks Flora and Fauna Web page found by search was for a different nerite (Nerita planospira) and was not used. Maximum size differs between sources (33.8 mm on Wikipedia, 40 mm from Queensland Museum)."
+  },
+  {
+    "slug": "mangrove-horseshoe-crab",
+    "common_name": "Mangrove Horseshoe Crab",
+    "scientific_name": "Carcinoscorpius rotundicauda",
+    "inat_taxon_id": 362577,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native resident of the mangrove and mudflat. NParks says it can be seen at Eagle Point and the Mud Experience at low tide (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve). Still relatively common in intact mangroves in Singapore but listed as Vulnerable in the Singapore Red Data Book (https://nparks.gov.sg/florafaunaweb/fauna/4/3/438). 92 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/362577).",
+    "where_seen": [
+      "Eagle Point, at low tide (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)",
+      "Mud Experience, at low tide (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)",
+      "Kranji mudflat nearby is given by NParks as an example of its habitat (https://www.nparks.gov.sg/nparksbuzz/issue-21-vol-2-2014/conservation/living-fossils-horseshoe-crabs)"
+    ],
+    "habitat_zones": ["mudflat-or-beach", "water-edge", "underwater"],
+    "habitat": "Mangroves and mudflats (https://nparks.gov.sg/florafaunaweb/fauna/4/3/438). Species in general: shallow tropical brackish water over soft sand or extensive mud flats, living at or near the bottom (https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab).",
+    "elevation_or_depth_range": "Intertidal mud and shallow water; no depth figures found in the fetched sources.",
+    "size": {
+      "length_cm": 30,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shell (carapace) about 15 cm across in Singapore (https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands ; https://nparks.gov.sg/florafaunaweb/fauna/4/3/438). Total length including the tail, Peninsular Malaysia averages: females about 30.5 to 31.5 cm with a 16.5 to 19 cm tail and carapace 16 to 17.5 cm wide; males about 28 to 30.5 cm with a 15 to 17.5 cm tail and carapace 14.5 to 15 cm wide; largest females reach 40 cm (https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab, Wikipedia). Juveniles start at about 2 cm and grow about a third larger at each moult (same source). length_cm is total length with tail."
+    },
+    "appearance": "A brown shell with a long tail spine that is round in cross-section; the smaller of Singapore's two horseshoe crabs. Females are larger than males, and the tail makes up about half of the total length (https://nparks.gov.sg/florafaunaweb/fauna/4/3/438 ; https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab).",
+    "behaviour": [
+      "Often found buried in the mud of the mudflat when the tide goes out (https://www.nparks.gov.sg/nparksbuzz/issue-21-vol-2-2014/conservation/living-fossils-horseshoe-crabs).",
+      "Walks and pushes along the bottom on five pairs of legs; the flap-like book gills under the body are used for swimming as well as breathing (https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab).",
+      "The tail is not a weapon: it helps with movement and is used as a lever to flip the animal upright if it is turned over (https://nparks.gov.sg/nparksbuzz/issue-40-vol-1-2019/facts/mangrove-horseshoe-crab).",
+      "Mainly a scavenger, eating worms, bivalves and other animal matter (https://nparks.gov.sg/nparksbuzz/issue-40-vol-1-2019/facts/mangrove-horseshoe-crab); it has no jaws and grinds food with bristles on its legs (https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab).",
+      "Pairs: the male clings to the top of the female while she buries herself in the mud (https://www.nparks.gov.sg/nparksbuzz/issue-21-vol-2-2014/conservation/living-fossils-horseshoe-crabs).",
+      "Eggs are often laid in the upper reaches of the mangrove, and large numbers of juveniles appear seasonally (https://nparks.gov.sg/florafaunaweb/fauna/4/3/438).",
+      "Neither bites nor stings (https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve)."
+    ],
+    "seasonality": "Present all year. In Singapore breeding is reported from August to April, with nesting after the high tides of full and new moon (https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab, Wikipedia). Juveniles are seen seasonally in numbers in mangroves (https://nparks.gov.sg/florafaunaweb/fauna/4/3/438); months not stated.",
+    "conservation_status": "IUCN Data Deficient (assessment dated 1996, as cited by https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab). Singapore Red Data Book: Vulnerable, 2008 (https://nparks.gov.sg/florafaunaweb/fauna/4/3/438).",
+    "animation_notes": "INTERPRETATION: A low-tide animal for the mud at Eagle Point and the Mud Experience. Show one to three per view: mostly half-buried brown domes with only the top of the shell and the tail showing, plus an occasional animal ploughing slowly across wet mud or through a shallow pool, leaving a broad furrow with a thin tail line down the middle. Movement is a slow, steady glide with no visible legs from above; the tail swings slightly. A mated pair is a smaller male riding directly behind and on top of a larger female. If one is shown overturned, it arches and levers itself over with the tail. At high tide it should be out of sight under water. Palm-sized juveniles can be added on the mud in the same poses. Numbers per view and the track pattern are my estimates.",
+    "facts": [
+      {"text": "It is seen at Eagle Point and the Mud Experience in the reserve at low tide.", "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"},
+      {"text": "Its shell is about 15 cm across, against about 25 cm for the Coastal Horseshoe Crab, the other species in Singapore.", "source": "https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands"},
+      {"text": "Its tail is round in cross-section, unlike the roughly triangular tails of the other horseshoe crab species.", "source": "https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab"},
+      {"text": "Horseshoe crabs are more closely related to spiders and scorpions than to true crabs.", "source": "https://www.nparks.gov.sg/nparksbuzz/issue-21-vol-2-2014/conservation/living-fossils-horseshoe-crabs"},
+      {"text": "Its flesh can contain tetrodotoxin, and poisonings, some fatal, have followed people eating it.", "source": "https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab"},
+      {"text": "Newly laid eggs are about 1 mm across and are eaten by migratory shorebirds.", "source": "https://www.nparks.gov.sg/nparksbuzz/issue-21-vol-2-2014/conservation/living-fossils-horseshoe-crabs"},
+      {"text": "92 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/362577"}
+    ],
+    "sources": [
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://nparks.gov.sg/florafaunaweb/fauna/4/3/438",
+      "https://nparks.gov.sg/nparksbuzz/issue-39-vol-4-2018/conservation/creatures-of-the-wetlands",
+      "https://nparks.gov.sg/nparksbuzz/issue-40-vol-1-2019/facts/mangrove-horseshoe-crab",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-21-vol-2-2014/conservation/living-fossils-horseshoe-crabs",
+      "https://en.wikipedia.org/wiki/Mangrove_horseshoe_crab",
+      "https://www.inaturalist.org/taxa/362577"
+    ],
+    "confidence_notes": "Group: horseshoe crabs are chelicerates, not crustaceans; 'marine invertebrate' is the closest schema group. Sizes with tail are Peninsular Malaysia averages from Wikipedia, not Singapore measurements; NParks gives only the roughly 15 cm shell width. Diet differs slightly between sources (NParks: mainly a scavenger; Wikipedia: selective bottom feeder favouring insect larvae). No fetched source gives time-of-day activity, speed, weight or depth. The IUCN category is an old (1996) assessment. No sourced Malay name was found."
+  },
+  {
+    "slug": "giant-blonde-snail",
+    "common_name": "Giant Blonde Snail",
+    "scientific_name": "Lissachatina immaculata",
+    "inat_taxon_id": 1066648,
+    "group": "marine invertebrate",
+    "local_names": [
+      {"name": "Pink-lipped agate snail", "language": "English (name used in a Singapore record)", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf"}
+    ],
+    "status_at_site": "Introduced, not native: an African land snail that is the third member of the giant African snail family to be introduced to Singapore, first recorded there as an empty shell on a beach in January 2019, with at least one established population by 2025 (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf). That paper does not mention Sungei Buloh; presence near the site rests only on the iNaturalist count of 79 research-grade records (https://www.inaturalist.org/taxa/1066648), which suggests a local population but is unverified.",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "grass-and-low-plants", "boardwalk-and-trail-edge"],
+    "habitat": "A land snail, not a mangrove or mudflat animal. The one Singapore field record fetched found it on the ground at the edge of a freshly planted bed in urban parkland, alongside the African Giant Snail (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf). Its native range is south-eastern Africa (https://en.wikipedia.org/wiki/Lissachatina_immaculata).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 9.4,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Five live snails measured in Singapore had shell heights of 94, 71, 46, 37 and 29 mm (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf); length_cm is the largest of these. Wikipedia says the shell usually grows to 12 to 15 cm (https://en.wikipedia.org/wiki/Lissachatina_immaculata, a short stub)."
+    },
+    "appearance": "A very large land snail much like the African Giant Snail. The feature that separates it is a pinkish to purplish patch (the parietal callus) on the inner side of the shell opening, purple or dark pink on the largest Singapore shell; the shell surface is also said to be more coarsely sculptured (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf). Overall shell and body colour were not described in the fetched sources.",
+    "behaviour": [
+      "Singapore observation: five snails were out separately on the ground at about 8:13 pm on a December evening, at the edge of a freshly planted bed (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf).",
+      "It occurs alongside the African Giant Snail at the same site (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf).",
+      "Related species, not this one: the African Giant Snail shelters from daylight and drying out in leaf litter or under debris, climbs trunks and walls when conditions allow, and eats living plants and decaying matter (https://en.wikipedia.org/wiki/Lissachatina_fulica); similar habits are assumed here."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the fetched sources. Introduced in Singapore (https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf).",
+    "animation_notes": "INTERPRETATION: Treat as a second, less common giant land snail in the same places and conditions as the African Giant Snail: damp trail edges, planting beds and leaf litter on the landward side, at dusk, at night or in wet weather, never on tidal mud. Show single animals gliding slowly over the ground, with shells from about 3 cm (young) to about 9 cm. To make it recognisable, show the pink to purple patch inside the shell opening when the snail is seen from the side or below; otherwise it should look like its commoner relative. Use fewer of these than of the African Giant Snail. Body colour, activity in wet weather and relative numbers are my assumptions.",
+    "facts": [
+      {"text": "It was first recorded in Singapore in January 2019 from an empty shell on a beach, and is the third giant African snail species introduced there.", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf"},
+      {"text": "A pinkish or purplish patch on the inner side of the shell opening separates it from the African Giant Snail.", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf"},
+      {"text": "Live snails measured in Singapore in December 2025 had shells 29 to 94 mm high.", "source": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf"},
+      {"text": "It is native to south-eastern Africa and its shell usually grows to 12 to 15 cm.", "source": "https://en.wikipedia.org/wiki/Lissachatina_immaculata"},
+      {"text": "79 research-grade iNaturalist records near the site.", "source": "https://www.inaturalist.org/taxa/1066648"}
+    ],
+    "sources": [
+      "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2026/01/NIS-2026-0007.pdf",
+      "https://en.wikipedia.org/wiki/Lissachatina_immaculata",
+      "https://en.wikipedia.org/wiki/Lissachatina_fulica",
+      "https://www.inaturalist.org/taxa/1066648"
+    ],
+    "confidence_notes": "Thinly sourced: one 2026 Nature in Singapore record (Lau, NIS-2026-0007, about Toa Payoh, not Sungei Buloh) and a Wikipedia stub. The record's figure captions give shell sizes in cm while its text gives mm; the mm values are used. Shell and body colour, diet and daily rhythm are not described for this species; habits are borrowed from the related African Giant Snail and labelled as such. The 79 iNaturalist records near the reserve sit oddly with the paper's 'at least one established population', so either there is a population near the reserve that the paper did not cover or some records are misidentified African Giant Snails; this is unverified. Group: a land snail; 'marine invertebrate' is used only because the species file places it under marine-and-other. The common name 'Giant Blonde Snail' is from the species file; no fetched source explains it."
+  }
+]

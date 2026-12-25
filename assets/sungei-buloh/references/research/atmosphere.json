@@ -1,0 +1,494 @@
+{
+ "climate": {
+  "summary": "Equatorial, hot and humid all year with no cool or dry season in the temperate sense. Daily highs sit near 31 to 32 C and lows near 24 to 26 C in every month; mean relative humidity is about 82%, above 90% before sunrise and around 60% on dry afternoons. Rain falls in every month (about 2,113 mm a year over about 171 rain days at the reference station), wettest in November to January and driest in February. The year is divided by wind regime: Northeast Monsoon (December to early March), inter-monsoon (late March to May), Southwest Monsoon (June to September) and inter-monsoon (October to November). No snow or ice.",
+  "monthly_table": {
+   "station": "Changi Climate Station, Singapore (about 30 km east-south-east of the reserve; no on-site station data was found)",
+   "period": "1991-2020 climatological normals",
+   "source": "http://www.weather.gov.sg/climate-climate-of-singapore/",
+   "months": [
+    {
+     "month": "Jan",
+     "rain_mm": 221.6,
+     "rain_days": 13,
+     "mean_daily_max_c": 30.6,
+     "mean_daily_min_c": 24.3,
+     "mean_temp_c": 26.8,
+     "mean_relative_humidity_pct": 83.5,
+     "mean_daily_min_relative_humidity_pct": 66.0,
+     "mean_wind_speed_m_s": 2.6,
+     "thunderstorm_days": 6
+    },
+    {
+     "month": "Feb",
+     "rain_mm": 105.1,
+     "rain_days": 9,
+     "mean_daily_max_c": 31.5,
+     "mean_daily_min_c": 24.6,
+     "mean_temp_c": 27.3,
+     "mean_relative_humidity_pct": 81.2,
+     "mean_daily_min_relative_humidity_pct": 62.1,
+     "mean_wind_speed_m_s": 2.8,
+     "thunderstorm_days": 5
+    },
+    {
+     "month": "Mar",
+     "rain_mm": 151.7,
+     "rain_days": 12,
+     "mean_daily_max_c": 32.2,
+     "mean_daily_min_c": 24.9,
+     "mean_temp_c": 27.8,
+     "mean_relative_humidity_pct": 81.7,
+     "mean_daily_min_relative_humidity_pct": 61.4,
+     "mean_wind_speed_m_s": 2.2,
+     "thunderstorm_days": 12
+    },
+    {
+     "month": "Apr",
+     "rain_mm": 164.3,
+     "rain_days": 15,
+     "mean_daily_max_c": 32.4,
+     "mean_daily_min_c": 25.3,
+     "mean_temp_c": 28.2,
+     "mean_relative_humidity_pct": 82.6,
+     "mean_daily_min_relative_humidity_pct": 62.3,
+     "mean_wind_speed_m_s": 1.6,
+     "thunderstorm_days": 20
+    },
+    {
+     "month": "May",
+     "rain_mm": 164.3,
+     "rain_days": 15,
+     "mean_daily_max_c": 32.3,
+     "mean_daily_min_c": 25.7,
+     "mean_temp_c": 28.6,
+     "mean_relative_humidity_pct": 82.3,
+     "mean_daily_min_relative_humidity_pct": 63.7,
+     "mean_wind_speed_m_s": 1.7,
+     "thunderstorm_days": 19
+    },
+    {
+     "month": "Jun",
+     "rain_mm": 135.3,
+     "rain_days": 13,
+     "mean_daily_max_c": 31.9,
+     "mean_daily_min_c": 25.7,
+     "mean_temp_c": 28.5,
+     "mean_relative_humidity_pct": 80.9,
+     "mean_daily_min_relative_humidity_pct": 63.4,
+     "mean_wind_speed_m_s": 2.0,
+     "thunderstorm_days": 15
+    },
+    {
+     "month": "Jul",
+     "rain_mm": 146.6,
+     "rain_days": 14,
+     "mean_daily_max_c": 31.4,
+     "mean_daily_min_c": 25.4,
+     "mean_temp_c": 28.2,
+     "mean_relative_humidity_pct": 80.9,
+     "mean_daily_min_relative_humidity_pct": 64.1,
+     "mean_wind_speed_m_s": 2.4,
+     "thunderstorm_days": 13
+    },
+    {
+     "month": "Aug",
+     "rain_mm": 146.9,
+     "rain_days": 14,
+     "mean_daily_max_c": 31.4,
+     "mean_daily_min_c": 25.3,
+     "mean_temp_c": 28.1,
+     "mean_relative_humidity_pct": 80.7,
+     "mean_daily_min_relative_humidity_pct": 63.6,
+     "mean_wind_speed_m_s": 2.5,
+     "thunderstorm_days": 13
+    },
+    {
+     "month": "Sep",
+     "rain_mm": 124.9,
+     "rain_days": 13,
+     "mean_daily_max_c": 31.6,
+     "mean_daily_min_c": 25.2,
+     "mean_temp_c": 28.0,
+     "mean_relative_humidity_pct": 80.7,
+     "mean_daily_min_relative_humidity_pct": 62.2,
+     "mean_wind_speed_m_s": 2.1,
+     "thunderstorm_days": 14
+    },
+    {
+     "month": "Oct",
+     "rain_mm": 168.3,
+     "rain_days": 15,
+     "mean_daily_max_c": 31.8,
+     "mean_daily_min_c": 25.0,
+     "mean_temp_c": 27.9,
+     "mean_relative_humidity_pct": 81.5,
+     "mean_daily_min_relative_humidity_pct": 61.4,
+     "mean_wind_speed_m_s": 1.6,
+     "thunderstorm_days": 17
+    },
+    {
+     "month": "Nov",
+     "rain_mm": 252.3,
+     "rain_days": 19,
+     "mean_daily_max_c": 31.2,
+     "mean_daily_min_c": 24.6,
+     "mean_temp_c": 27.2,
+     "mean_relative_humidity_pct": 84.9,
+     "mean_daily_min_relative_humidity_pct": 65.5,
+     "mean_wind_speed_m_s": 1.4,
+     "thunderstorm_days": 19
+    },
+    {
+     "month": "Dec",
+     "rain_mm": 331.9,
+     "rain_days": 19,
+     "mean_daily_max_c": 30.5,
+     "mean_daily_min_c": 24.3,
+     "mean_temp_c": 26.8,
+     "mean_relative_humidity_pct": 85.5,
+     "mean_daily_min_relative_humidity_pct": 68.0,
+     "mean_wind_speed_m_s": 1.9,
+     "thunderstorm_days": 14
+    }
+   ]
+  },
+  "facts": [
+   {
+    "text": "At Changi Climate Station (1991-2020) annual rainfall averages 2,113.3 mm over about 171 rain days; December is the wettest month (331.9 mm) and February the driest (105.1 mm).",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Mean daily maximum temperature ranges only from 30.5 C (December) to 32.4 C (April), and mean daily minimum from 24.3 C (December, January) to 25.7 C (May, June).",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Night minimum is usually not below 23 to 25 C and day maximum usually not above 31 to 33 C.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Mean annual relative humidity is about 82%; it is typically above 90% just before sunrise and falls to about 60% in the afternoon on dry days.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Northeast Monsoon runs December to early March with northerly to north-easterly winds: a wet phase in December and early January with monsoon surges of widespread moderate to heavy rain, then a windy, relatively dry phase from late January to early March.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "The inter-monsoon periods (late March to May, and October to November) have light, variable winds and afternoon and early-evening thunderstorms, sometimes severe; maximum temperatures often exceed 32 C in the first one.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "The Southwest Monsoon runs June to September with south-easterly to southerly winds, short afternoon showers and occasional Sumatra squalls.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Treat every day as warm, wet-aired and green; there is no leaf fall, frost or dry-brown season to show. Seasonal difference should come from sky and rain, not temperature: heavy grey monsoon skies and long rain spells in December and January, bright, breezier and drier weather in February, and towering afternoon storm clouds in April to May and October to November. Surfaces should read as damp: dark wet timber decks, glistening mud, heavy foliage. Midday scenes should feel glaring and still; early morning scenes can carry a thin mist that burns off within a couple of hours of sunrise. The table is for Changi on the opposite side of the island, so use it for the pattern, not for exact local values."
+ },
+ "water": {
+  "summary": "The reserve is tidal. Sea level along its shore follows the tide in the Straits of Johor, and the mangrove, river banks and outer mudflats flood and drain with each tide. High tides recorded during staff surveys at the reserve ranged from 2.7 m to 3.6 m. The former prawn ponds behind the bunds are brackish and are controlled by sluice gates, so managers can keep mud exposed in at least one pond while the tide outside is high. Some paths flood at the highest tides or in heavy rain.",
+  "facts": [
+   {
+    "text": "Water levels along the reserve's coast follow the tides recorded in the Straits of Johor, and the ponds are mostly brackish.",
+    "source": "https://en.wikipedia.org/wiki/Pulau_Buloh"
+   },
+   {
+    "text": "High tides logged during six monitor lizard surveys at the reserve in 2010-11 were 2.7 m (16 Dec 2010, 7am), 3.4 m (24 Jan 2011, 10am), 3.6 m (21 Mar 2011, 1pm), 3.3 m (21 Apr 2011, 2pm), 3.1 m (3 Aug 2011, 2pm) and 2.9 m (9 Nov 2011, 10am).",
+    "source": "https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf"
+   },
+   {
+    "text": "Sluice gates control the pond water levels; worn gates had sunk and were sometimes overtopped at high tides until they were raised and their panels replaced.",
+    "source": "https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf"
+   },
+   {
+    "text": "Pond water is held low at high tide so that shorebirds have exposed mud; levels are adjusted so that at least one of the two main ponds has exposed mudflats.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "Some areas of the reserve flood at high tides or in bad weather and may be closed.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "In January 2023 heavy rain and overflowing water dislodged floor panels of a bridge in the reserve, leaving a hole that two visitors fell through; it was patched once the water receded.",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/01/27/bridge-at-singapore-wetland-reserve-reopens-after-man-daughter-fell-through-hole-into-raging-waters"
+   },
+   {
+    "text": "At low tide giant mudskippers are seen by their burrows on the mud, and at high tide they cling to mangrove roots.",
+    "source": "https://www.nparks.gov.sg/publications-resources/articles/awake-to-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "Estuarine crocodiles bask on the riverbanks at low tide, and mangrove horseshoe crabs and giant mudskippers appear on the mudflats at low tide.",
+    "source": "https://artsandculture.google.com/story/HQVxtPcmsmNfyA"
+   },
+   {
+    "text": "As the tide comes in, mangrove stingrays and fish move in under the Mangrove Boardwalk; at high tide tree-climbing crabs sit above the waterline.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "Kingfishers hunt along the banks of Sungei Buloh Besar at moderate tide.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "Migratory birds gather on and around Pulau Buloh when high tide floods their feeding areas.",
+    "source": "https://en.wikipedia.org/wiki/Pulau_Buloh"
+   },
+   {
+    "text": "Mangrove plants here grow in the intertidal zone, tolerate partial submersion at high tide and root in oxygen-poor mud.",
+    "source": "https://www.nparks.gov.sg/publications-resources/articles/awake-to-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "The Mud Experience platform lets visitors step down near the bottom of the mudflat only at low tide.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/news/2014/11/factsheet_sbwr_extension_updated.pdf"
+   },
+   {
+    "text": "Crocodiles can climb low barriers at high tide to reach inland ponds.",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king"
+   },
+   {
+    "text": "Pond, river and sea water quality is regularly sampled and analysed by the reserve.",
+    "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_566_2005-02-01.html?s=Nature"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Build at least two water states for every shoreline and river view. LOW TIDE: wide grey-brown glistening mud, exposed stilt and pencil roots, narrow channels, crabs and mudskippers everywhere, crocodiles hauled out on the river banks, waders spread thinly and far away on the outer flats. HIGH TIDE: opaque brown-green water right up under the boardwalks and into the mangrove, roots and mud gone, crabs up the trunks, mudskippers clinging to roots, and waders concentrated on the managed ponds in front of the hides, where one pond should still show bare mud because its sluice is shut. The water should never be clear or blue; it is silty estuarine water. The 2.7 to 3.6 m values are tide heights (presumably above chart datum), not a tidal range; the range and the tide type are not sourced here."
+ },
+ "sky_and_weather": {
+  "summary": "Humid tropical sky with cloud build-up through the day. Rain is most frequent in the afternoon. Thunderstorms are mainly afternoon and early-evening events, most frequent in April, May, October and November. In the Southwest Monsoon, Sumatra squalls can sweep through between the pre-dawn hours and midday. Winds are light (about 2 m/s on average), strongest in January and February. Early-morning mist is common in calm conditions and clears after sunrise. Haze can reduce visibility in the Southwest Monsoon and inter-monsoon periods.",
+  "facts": [
+   {
+    "text": "Rainfall is more frequent in the afternoon, when solar heating is strongest, and thunderstorms occur mainly in the afternoon and early evening.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Thunderstorm days per month at Changi (1991-2020) range from 5 in February to 20 in April.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Sumatra squalls are organised lines of thunderstorms moving east across Singapore, typically between the pre-dawn hours and midday in the Southwest Monsoon, with gusts of 40 to 80 km/h; overcast skies and low stratus often follow.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Mean surface wind is about 2 m/s; prevailing directions are north-east and south following the monsoons, and the strongest winds come in January and February.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Daytime winds are generally stronger than night-time winds.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Poor visibility from mist is common between 5am and 9am in calm conditions and usually clears within a few hours after sunrise.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Slight to moderate haze is common in the Southwest Monsoon and in light-wind inter-monsoon periods and can cut visibility below 10 km; severe transboundary smoke haze has reduced it below 1 km.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "Visibility is generally good in the Northeast Monsoon except during rain.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   },
+   {
+    "text": "NParks tells visitors not to enter the reserve in bad weather and to go to the nearest shelter; guided walks are cancelled if it rains.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/nature-walks-tours"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: A typical day: calm, slightly misty dawn with still water; clear, quickly heating morning; cumulus stacking up by late morning; a dark anvil and a sudden, loud downpour some afternoons, then dripping calm and a washed sunset. In June to September, add occasional early-morning squall lines arriving from the west (the Johor Strait side) with a gust front, and on hazy days flatten the far shore: Johor Bahru's towers should fade to pale grey silhouettes or disappear, and the sun should go orange and dull. December to January scenes can be overcast with steady rain for hours."
+ },
+ "sun_and_light": {
+  "summary": "At 1.4 degrees north the day is almost exactly 12 hours long all year and the sun climbs very high. In February 2026 the sun table for Singapore gave sunrise at about 7:14 to 7:16am and sunset at about 7:19 to 7:20pm, with civil twilight lasting a little over 20 minutes at each end. The reserve is open 7am to 7pm, so visitors see sunrise and the late-afternoon light but not full dusk.",
+  "facts": [
+   {
+    "text": "On 1 February 2026 in Singapore sunrise was 7:16am (azimuth 107 degrees) and sunset 7:20pm (253 degrees), day length 12h 03m 53s, solar noon 1:18pm at 71.6 degrees altitude, civil twilight 6:54am to 7:41pm.",
+    "source": "https://www.timeanddate.com/sun/singapore/singapore"
+   },
+   {
+    "text": "On 28 February 2026 sunrise was 7:14am (98 degrees) and sunset 7:19pm (262 degrees), day length 12h 05m 11s, solar noon 1:17pm at 80.8 degrees altitude.",
+    "source": "https://www.timeanddate.com/sun/singapore/singapore"
+   },
+   {
+    "text": "An NParks writer visiting at dawn gives sunrise at 7am and describes the morning light as soft and golden.",
+    "source": "https://www.nparks.gov.sg/publications-resources/articles/awake-to-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "A travel blog names Eagle Point as the best place in the reserve for sunrise, with the pod and the Johor skyline in view.",
+    "source": "https://thetravelintern.com/sungei-buloh-wetland-reserve-singapore-hiking-guide/"
+   },
+   {
+    "text": "The reserve opens at 7am and closes at 7pm, with last entry at 6.30pm.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   }
+  ],
+  "computed_not_sourced": "Not from a sun table: at this latitude sunrise azimuth swings between roughly 66 degrees (June solstice) and 114 degrees (December solstice), and sunset between roughly 294 and 246 degrees, so first light always comes from the east over the Kranji and Johor Strait side of the Coastal Trail and last light from the west behind the tidal ponds as seen from the Main Hide side. Noon sun is within about 25 degrees of the zenith all year, passing to the north of overhead from late March to mid September and to the south for the rest of the year.",
+  "scene_notes": "INTERPRETATION: Keep day length fixed at about 12 hours in every season. Golden hour is short (the sun rises and sets steeply), roughly 7:00 to 7:45am and 6:30 to 7:15pm. Midday light is nearly vertical: short shadows directly under mangrove crowns, bright glare off mud and water, deep shade inside hides and pods. For the Coastal Trail, Eagle Point and Fantail Pod, light the scene from the water side at dawn. For the hides, late-afternoon sun rakes across the ponds."
+ },
+ "seasonal_calendar": {
+  "summary": "The signature event is the arrival of migratory shorebirds from the north. NParks gives the season as August to April (older NParks guides say September to March). Resident herons, egrets, kingfishers, crocodiles, monitors, otters, mudskippers and crabs are present all year. Weather seasons overlap the bird season: migrants arrive during the late Southwest Monsoon and are present through the wet Northeast Monsoon.",
+  "facts": [
+   {
+    "text": "NParks gives the migratory season as August to April, when shorebirds such as Whimbrel, Common Greenshank, Common Redshank, Pacific Golden Plover, Lesser Sand Plover and Common Sandpiper use the mudflats as a refuelling stop on the East Asian-Australasian Flyway.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/birdwatching"
+   },
+   {
+    "text": "Earlier NParks material puts the migratory season at September to March, with some birds coming from as far as Siberia.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/news/2014/11/factsheet_sbwr_extension_updated.pdf"
+   },
+   {
+    "text": "An older site account says Purple Herons and Grey Herons breed from April to August in a mixed colony (the Heronry) with hundreds of nests.",
+    "source": "https://www.ecologyasia.com/html-loc/sungei-buloh.htm"
+   },
+   {
+    "text": "The same account lists Collared Kingfisher, Stork-billed Kingfisher, Dollarbird and Yellow-vented Bulbul as present all year, and rarer migrants such as Asian Dowitcher and Chinese Egret during migration.",
+    "source": "https://www.ecologyasia.com/html-loc/sungei-buloh.htm"
+   },
+   {
+    "text": "Black-crowned Night Herons are seen in flocks at the water's edge at dawn and dusk.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities"
+   },
+   {
+    "text": "Mudskippers, tree-climbing crabs, spiders, monitor lizards, otters, wild boars and crocodiles are present year-round.",
+    "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_566_2005-02-01.html?s=Nature"
+   },
+   {
+    "text": "December and January are the wettest months and February the driest at the Changi reference station.",
+    "source": "http://www.weather.gov.sg/climate-climate-of-singapore/"
+   }
+  ],
+  "months": [
+   {
+    "month": "Jan",
+    "notes": "Migratory shorebirds present (NParks season Aug-Apr). Northeast Monsoon wet phase ending: frequent rain early in the month, then windier and drier."
+   },
+   {
+    "month": "Feb",
+    "notes": "Migratory shorebirds present. Driest month, breezy Northeast Monsoon dry phase."
+   },
+   {
+    "month": "Mar",
+    "notes": "Migratory shorebirds present; last month of the season in older NParks guides. Inter-monsoon thunderstorms begin late in the month."
+   },
+   {
+    "month": "Apr",
+    "notes": "Last month of the migratory season on the current NParks page. Peak thunderstorm month. Grey and Purple Heron breeding season starts (older source)."
+   },
+   {
+    "month": "May",
+    "notes": "Residents only. Hot inter-monsoon afternoons with thunderstorms. Heron breeding (older source)."
+   },
+   {
+    "month": "Jun",
+    "notes": "Residents only. Southwest Monsoon begins; Sumatra squalls possible before midday; haze possible. Heron breeding (older source)."
+   },
+   {
+    "month": "Jul",
+    "notes": "Residents only. Southwest Monsoon; haze possible. Heron breeding (older source)."
+   },
+   {
+    "month": "Aug",
+    "notes": "First month of the migratory season on the current NParks page. Southwest Monsoon; haze possible. Heron breeding ends (older source)."
+   },
+   {
+    "month": "Sep",
+    "notes": "Migratory shorebirds present; first month of the season in older NParks guides. Southwest Monsoon ending; haze possible."
+   },
+   {
+    "month": "Oct",
+    "notes": "Migratory shorebirds present. Inter-monsoon: afternoon thunderstorms, light winds."
+   },
+   {
+    "month": "Nov",
+    "notes": "Migratory shorebirds present. Very wet inter-monsoon month with the most lightning days."
+   },
+   {
+    "month": "Dec",
+    "notes": "Migratory shorebirds present. Wettest month; Northeast Monsoon surges bring long spells of rain."
+   }
+  ],
+  "scene_notes": "INTERPRETATION: For a 'signature' scene set the date between September and March and put flocks of small and medium waders on the pond mud in front of the Main Hide at high tide. For May to July scenes remove the wader flocks and rely on resident herons, egrets, storks, kingfishers, crocodiles and monitors. The heronry is from an old (pre-2002) source and should not be shown as a current feature without checking. Vegetation looks the same in every month."
+ },
+ "sound": {
+  "summary": "Sources on sound are thin and mostly incidental. What they mention: the tide lapping gently, a dawn chorus of birdsong, the laughing call of the Collared Kingfisher, the crying call of the Brahminy Kite, the deep rumbling call of the Great-billed Heron, songs of Ashy Tailorbird and Straw-headed Bulbul in the morning, and constant cicadas in the forest at the Mid-Canopy Walk. Loud human noise is banned.",
+  "facts": [
+   {
+    "text": "An NParks dawn visit describes the gently lapping tide and birdsong, which is most active at dawn.",
+    "source": "https://www.nparks.gov.sg/publications-resources/articles/awake-to-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "The Collared Kingfisher's call sounds like shrill laughter.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities"
+   },
+   {
+    "text": "The Brahminy Kite's call sounds like a baby crying.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities"
+   },
+   {
+    "text": "The Great-billed Heron has a rumbling call that earned it the nickname 'alligator bird'.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities"
+   },
+   {
+    "text": "Ashy Tailorbirds and Straw-headed Bulbuls sing in the mornings in the reserve's forest.",
+    "source": "https://artsandculture.google.com/story/HQVxtPcmsmNfyA"
+   },
+   {
+    "text": "Cicadas call constantly along the Mid-Canopy Walk, according to a travel blog, which adds that they go quiet before rain.",
+    "source": "https://thetravelintern.com/sungei-buloh-wetland-reserve-singapore-hiking-guide/"
+   },
+   {
+    "text": "Loud noises such as music through speakers are not allowed in the reserve.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "Shoals of fish leaping from the water can be seen (and so heard splashing) along the Straits of Johor shoreline.",
+    "source": "https://www.nparks.gov.sg/nparksbuzz/issue-25-vol-2-2015/conservation/what-s-new-at-sungei-buloh-wetland-reseve"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Layer a quiet bed, not a wall of sound. Coast: small waves lapping on mud and timber piles, occasional fish splashes, a kingfisher's harsh laughing rattle, a kite's thin wail overhead. Ponds: wader piping calls and wingbeats when a flock lifts, heron croaks. Mangrove boardwalk at low tide: soft clicks and pops from the mud, crabs scuttling, water trickling in channels. Forest and Mid-Canopy Walk: a steady cicada drone that stops before rain, tailorbird and bulbul song in the morning. Add distant thunder on afternoons in April to May and October to November, rain drumming on timber roofs, and very little human noise. The clicks and pops and the wader calls are my additions, not from a fetched source."
+ },
+ "visitor_conditions": {
+  "summary": "Free entry, open 7am to 7pm every day with last entry at 6.30pm. Two entrances with free car parks. A quiet, walking-only reserve: no pets, bikes, jogging, drones, fishing or loud music. Visitors must stay on trails and behind railings and keep away from crocodiles, otters, monitors, macaques, snakes and wild boar.",
+  "facts": [
+   {
+    "text": "Opening hours are 7am to 7pm, with last entry at 6.30pm (NParks page retrieved 23 December 2026).",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "Entry is free (NParks activities page, retrieved November 2026).",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities"
+   },
+   {
+    "text": "In 2012 admission was free on weekdays and S$1 per adult or S$0.50 per child, student or senior on weekends and holidays; by 2014 NParks listed entry as free.",
+    "source": "https://nparks.gov.sg/-/media/nparks-real-content/learning/learning-journeys/guided-walks/diy-guided-walks/sungei-buloh/diy-trail-guide.pdf"
+   },
+   {
+    "text": "Not allowed: pets, jogging, cycling, skating, scooters and personal mobility devices, drones, fishing or poaching, and loud noise such as music from speakers.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "A permit is needed for groups of more than 30 people, commercial photography or filming, and research.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "Visitors are asked to stay on designated trails, keep a safe distance from animals and not feed or provoke them; NParks publishes advisories for estuarine crocodiles, long-tailed macaques, monitor lizards, smooth-coated otters, snakes, wild boars, bats, bees and wasps.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/nature-walks-tours"
+   },
+   {
+    "text": "If a crocodile is seen, visitors should stay calm, back away slowly, stay behind railings and never approach, provoke or feed it; some visitors still lean through fences or hold phones over barriers.",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king"
+   },
+   {
+    "text": "Free guided walks in English run every Saturday from 9.30am to 11.30am (not on public holidays or their eves), limited to 15 people, and are cancelled if it rains.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve/activities/nature-walks-tours"
+   },
+   {
+    "text": "A section of the Eagle Point boardwalk is closed for maintenance from 8 December 2026 to 28 February 2027.",
+    "source": "https://www.nparks.gov.sg/visit/parks/sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "A photography listing rates the reserve as having almost no crowding.",
+    "source": "https://www.locationscout.net/singapore/45487-sungei-buloh-wetland-reserve"
+   },
+   {
+    "text": "The park drew 17,000 visitors in its first month (December 1993) and reached 100,000 visitors by 4 December 1994.",
+    "source": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_566_2005-02-01.html?s=Nature"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Show few people, in ones and twos: birdwatchers with long lenses sitting silently in the hides, families on the Coastal Trail on weekend mornings, a volunteer-led group of up to 15 on Saturday mornings. Nobody is on the mud, in the water, on a bicycle or with a dog. No visitors before 7am or after 7pm, so do not show people in night scenes. No sourced minimum viewing distance from wildlife exists; the rule is to stay on the path and behind the railing."
+ }
+}

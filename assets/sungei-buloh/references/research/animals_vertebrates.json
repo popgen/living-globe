@@ -1,0 +1,1434 @@
+[
+  {
+    "slug": "lesser-short-nosed-fruit-bat",
+    "common_name": "Lesser Short-nosed Fruit Bat",
+    "scientific_name": "Cynopterus brachyotis",
+    "inat_taxon_id": 40793,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "931 research-grade iNaturalist records within 3 km of the site centre, the most for any mammal on this list. No fetched management page names it at Sungei Buloh, so the evidence for this site is the record count only. NParks calls it a common fruit bat of Singapore; its natural range covers much of Southeast Asia including Singapore. It flies at dusk and after, and the reserve is open 7am to 7pm, so a daytime visitor sees it only as bats hanging at a day roost, not in flight.",
+    "where_seen": [],
+    "habitat_zones": [
+      "canopy",
+      "tree-trunks-and-branches",
+      "air-low"
+    ],
+    "habitat": "Species in general: lowland primary and secondary forest, mangroves, cultivated areas, parks and gardens (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 42 g",
+      "notes": "Forearm up to 7.0 cm and weight up to 42 g (Ecology Asia, species in general). No head-body length or wingspan was found in the pages fetched."
+    },
+    "appearance": "A small fruit bat with a short, dog-like snout, large eyes and rounded ears edged pale. Fur brown or greyish, lighter below. The wing bones show whitish. Sex differences not described in the pages fetched.",
+    "behaviour": [
+      "By day it hangs upside down from palm leaves or tree branches, in small groups. [https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/other-mammals/lesser-dog-faced-fruit-bat/]",
+      "Day roosts are under shaded trees, sometimes under epiphytic ferns, or near cave entrances. Males make a tent by chewing the veins of a palm leaf so that it collapses. [https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm]",
+      "A roost is one male with a harem of females: 8 females in one palm-leaf tent, and 20 in a Bird's Nest Fern in Singapore (photo captions). [https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm]",
+      "Seen flying at dusk or just after sunset, moving between fruiting trees. [https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/other-mammals/lesser-dog-faced-fruit-bat/]",
+      "Eats small fruits, figs and nectar; NParks lists bananas, figs and guavas. It spreads seeds as it moves between trees. [https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Daytime scene: a tight cluster of roughly 5 to 20 bats hanging head-down in deep shade under a drooping palm frond or a bird's nest fern, above head height. Wings wrapped round the body; motion is small: ear twitches, a head turning to watch the viewer, one bat stretching a wing or shuffling along the leaf rib. Do not show it flying in daylight. Only in a dusk scene (closing time) should single bats fly low and direct between trees and land at fruiting figs.",
+    "facts": [
+      {
+        "text": "Forearm reaches 7.0 cm and weight 42 g (species in general).",
+        "source": "https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm"
+      },
+      {
+        "text": "Roosts by day under shaded trees, epiphytic ferns or palm-leaf tents made by chewing the leaf veins; one photographed harem in a Bird's Nest Fern in Singapore held a male and 20 females.",
+        "source": "https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm"
+      },
+      {
+        "text": "NParks describes it as a common fruit bat of Singapore that flies at dusk or just after sunset and hangs from palm leaves or branches in small groups by day.",
+        "source": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/other-mammals/lesser-dog-faced-fruit-bat/"
+      },
+      {
+        "text": "Habitats include mangroves as well as forest, cultivated land, parks and gardens.",
+        "source": "https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm"
+      },
+      {
+        "text": "The reserve is open 7am to 7pm, last entry 6.30pm.",
+        "source": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "931 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/40793"
+      }
+    ],
+    "sources": [
+      "https://biodiversitysg.nparks.gov.sg/our-biodiversity/mammals/other-mammals/lesser-dog-faced-fruit-bat/",
+      "https://www.ecologyasia.com/verts/bats/lesser_dog-faced_fruit-bat.htm",
+      "https://www.inaturalist.org/taxa/40793",
+      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+    ],
+    "confidence_notes": "No Sungei Buloh-specific page was fetched for this bat; roost spots inside the reserve are unknown. The very high record count suggests easily photographed day roosts, but that is an inference. IUCN category not checked in a fetched page (null). Head-body length and wingspan not found. Ecology Asia's bat index lists Cynopterus brachyotis under the name Sunda Short-nosed Fruit Bat while its species page is titled Lesser Dog-faced Fruit Bat: the Cynopterus brachyotis complex has been split by some authors, so the Singapore animal may be named differently in other sources."
+  },
+  {
+    "slug": "plantain-squirrel",
+    "common_name": "Plantain Squirrel",
+    "scientific_name": "Callosciurus notatus",
+    "inat_taxon_id": 45945,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "710 research-grade iNaturalist records within 3 km. Ecology Asia calls it abundant in Singapore and lists mangrove and coastal forest among its habitats; no fetched page describes it specifically at Sungei Buloh, so site status rests on the record count. Native to the region, resident, active by day: a daytime visitor should expect to see it.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy"
+    ],
+    "habitat": "Species in general: very adaptable; secondary and coastal forest, mangrove, plantations, parkland and semi-urban areas (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 19.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "150-280 g",
+      "notes": "Head-body 17-22 cm, tail 16-21 cm, weight 150-280 g (Ecology Asia, species in general). length_cm is the midpoint of the head-body range and excludes the tail."
+    },
+    "appearance": "Brown above with an orange belly and two stripes, cream and black, along each side. No pale spot behind the ear. By the measurements the tail is about as long as the head and body.",
+    "behaviour": [
+      "Diurnal. [https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm]",
+      "Eats mainly fruit, including planted trees such as rambutan and jackfruit and wild Macaranga fruit; also insects such as ants. [https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm]",
+      "Nest is a ball of twigs and leaves lined with fur, with a round entrance, usually about 5 m up or higher in the canopy. [https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Place singly (occasionally two chasing) on trunks and along branches of back-mangrove and coastal trees. Loop: runs along a branch in short bursts, freezes, tail flicking, then sits upright holding a fruit in the forepaws and gnaws; descends a trunk head-first and climbs back. Daylight only.",
+    "facts": [
+      {
+        "text": "Head-body 17-22 cm, tail 16-21 cm, weight 150-280 g.",
+        "source": "https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm"
+      },
+      {
+        "text": "Diurnal and very adaptable, using mangrove and coastal forest as well as parkland; abundant in Singapore.",
+        "source": "https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm"
+      },
+      {
+        "text": "Builds a spherical leaf-and-twig nest usually 5 m or more above ground.",
+        "source": "https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm"
+      },
+      {
+        "text": "710 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/45945"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/mammals/plantain_squirrel.htm",
+      "https://www.inaturalist.org/taxa/45945"
+    ],
+    "confidence_notes": "One species source only (Ecology Asia). No site-specific behaviour, calls or group size were sourced. IUCN category not checked in a fetched page (null)."
+  },
+  {
+    "slug": "domestic-dog",
+    "common_name": "Domestic Dog",
+    "scientific_name": "Canis familiaris",
+    "inat_taxon_id": 47144,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "42 research-grade iNaturalist records within 3 km. Not native wildlife: free-ranging (stray) dogs. An Ecology Asia article on the reserve's otters notes stray dogs frequenting the mudbanks upstream of the Main Bridge, which lie outside the reserve boundary. Beyond that the evidence is the record count.",
+    "where_seen": [
+      "Mudbanks upstream of the Main Bridge, outside the reserve boundary (Ecology Asia article; undated, when the otter family numbered four)"
+    ],
+    "habitat_zones": [
+      "mudflat-or-beach",
+      "water-edge"
+    ],
+    "habitat": "At this site: tidal mudbanks of Sungei Buloh Besar at the edge of the reserve (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No sourced measurements for the free-ranging dogs here."
+    },
+    "appearance": "Not described in the pages fetched.",
+    "behaviour": [
+      "Stray dogs, along with shellfish gatherers, frequent the mudbanks upstream of the Main Bridge; the author treats them as a disturbance to the resident otters. [https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": "Domestic animal; not assessed.",
+    "animation_notes": "INTERPRETATION. Optional and low priority: this is a feral domestic animal, not part of the native fauna, and adding it would show a disturbance rather than the wetland's wildlife. If used, keep it distant: one to three medium-sized dogs trotting along an exposed mudbank at low tide outside the mangrove edge.",
+    "facts": [
+      {
+        "text": "Stray dogs frequent the mudbanks upstream of the Main Bridge, outside the reserve boundary.",
+        "source": "https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm"
+      },
+      {
+        "text": "42 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/47144"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm",
+      "https://www.inaturalist.org/taxa/47144"
+    ],
+    "confidence_notes": "Thinly sourced: one passing mention in an undated Ecology Asia article plus the record count. Size, coat and pack size were not sourced."
+  },
+  {
+    "slug": "long-tailed-macaque",
+    "common_name": "Long-tailed Macaque",
+    "scientific_name": "Macaca fascicularis",
+    "inat_taxon_id": 43459,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "32 research-grade iNaturalist records within 3 km: present but far less recorded here than squirrels or monitors. Ecology Asia calls it the commonest primate in Singapore and lists mangroves among its habitats. No fetched page describes a troop at Sungei Buloh. Native, resident.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: primary and secondary forest, mangroves, plantations and the edges of towns and villages (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 43.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males 5-7 kg; females 3-4 kg",
+      "notes": "Head-body 40-47 cm, tail 50-60 cm (Ecology Asia, species in general). length_cm is the midpoint of the head-body range; the tail is longer than the body."
+    },
+    "appearance": "Grey-brown or reddish-brown monkey with a tail longer than its head and body. Males are clearly heavier than females.",
+    "behaviour": [
+      "Travels in troupes of up to 30. [https://www.ecologyasia.com/verts/mammals/long-tailed_macaque.htm]",
+      "Noisy, with an aggressive temperament. [https://www.ecologyasia.com/verts/mammals/long-tailed_macaque.htm]",
+      "Diet: fruits, leaves, small mammals, birds, shellfish and crabs, and human leftovers. [https://www.ecologyasia.com/verts/mammals/long-tailed_macaque.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Use sparingly at this site (few records). A small party of 4 to 8 moving through trees beside a trail: walking on all fours along branches and handrails, long tail hanging, sitting to pick at food held in both hands, juveniles chasing. In mangrove at low tide one or two may walk on the mud picking up shellfish or crabs.",
+    "facts": [
+      {
+        "text": "Head-body 40-47 cm, tail 50-60 cm; males 5-7 kg, females 3-4 kg.",
+        "source": "https://www.ecologyasia.com/verts/mammals/long-tailed_macaque.htm"
+      },
+      {
+        "text": "Troupes of up to 30; eats shellfish and crabs as well as fruit and leaves; uses mangroves.",
+        "source": "https://www.ecologyasia.com/verts/mammals/long-tailed_macaque.htm"
+      },
+      {
+        "text": "32 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/43459"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/mammals/long-tailed_macaque.htm",
+      "https://www.inaturalist.org/taxa/43459"
+    ],
+    "confidence_notes": "One species source (Ecology Asia). Troop size and whereabouts at Sungei Buloh not sourced. Activity time not stated on the page fetched. IUCN category not checked in a fetched page (null)."
+  },
+  {
+    "slug": "southern-palm-civet",
+    "common_name": "Southern Palm Civet",
+    "scientific_name": "Paradoxurus musanga",
+    "inat_taxon_id": 854000,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Musang",
+        "language": "Malay",
+        "source": "https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm"
+      }
+    ],
+    "status_at_site": "31 research-grade iNaturalist records within 3 km; no fetched page describes it at Sungei Buloh. Native. Ecology Asia calls it fully nocturnal and the reserve is open only 7am to 7pm, so a daytime visitor would rarely if ever see it.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy"
+    ],
+    "habitat": "Species in general: secondary forest, fruit orchards and the surroundings of village houses; sometimes in tree tops close to people and in roof spaces of rural buildings (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 46,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Head-body 42-50 cm, tail 33-42 cm (Ecology Asia, species in general). length_cm is the midpoint of the head-body range. Weight not given on the page fetched."
+    },
+    "appearance": "Creamy or grey coat with three dark stripes along the back and a dark mask across the eyes and nose. Some animals are darker.",
+    "behaviour": [
+      "Fully nocturnal. [https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm]",
+      "Eats mainly fruit, especially mango, plus worms and insects; in Singapore it eats Fishtail Palm fruits. [https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm]",
+      "Nests in hollow trees, where the female raises two or three young. [https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Leave out of daytime scenes. For a night scene: a single animal walking slowly and smoothly along a thick branch or liana, low to the branch, long tail trailing, pausing to sniff and eat fruit; eyes shine if a torch beam is implied.",
+    "facts": [
+      {
+        "text": "Head-body 42-50 cm, tail 33-42 cm.",
+        "source": "https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm"
+      },
+      {
+        "text": "Fully nocturnal; nests in hollow trees and eats mainly fruit.",
+        "source": "https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm"
+      },
+      {
+        "text": "Rural Malays call it Musang.",
+        "source": "https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm"
+      },
+      {
+        "text": "31 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/854000"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/mammals/common_palm_civet.htm",
+      "https://www.inaturalist.org/taxa/854000"
+    ],
+    "confidence_notes": "One species source. Naming differs: the task list and iNaturalist use Paradoxurus musanga, Ecology Asia spells it Paradoxurus musangus, and older sources treat it within Paradoxurus hermaphroditus (Common Palm Civet). Weight and IUCN category not sourced (null)."
+  },
+  {
+    "slug": "common-treeshrew",
+    "common_name": "Common Treeshrew",
+    "scientific_name": "Tupaia glis",
+    "inat_taxon_id": 46283,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "30 research-grade iNaturalist records within 3 km; no fetched page describes it at Sungei Buloh, so status rests on the count. Native, resident, active by day but small and quick: an occasional sighting for a daytime visitor.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "shrubs-and-understorey"
+    ],
+    "habitat": "Species in general: primary forest and various grades of secondary forest, locally in parkland (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 17,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Head-body 14-20 cm, tail 12-19 cm (Ecology Asia, species in general). length_cm is the midpoint of the head-body range. Weight not given on the page fetched."
+    },
+    "appearance": "In Singapore the fur is brown to reddish-brown (sub-adults orange-brown), with a narrow pale stripe on each shoulder.",
+    "behaviour": [
+      "Active by day, on the forest floor or among low vegetation and fallen branches. [https://www.ecologyasia.com/verts/mammals/common_treeshrew.htm]",
+      "Eats insects and fallen fruit. [https://www.ecologyasia.com/verts/mammals/common_treeshrew.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Place one animal on the ground or on fallen branches under the back-mangrove and coastal forest trees, not in the tidal zone. Loop: nervous quick runs with sudden stops, snout probing leaf litter, tail jerking, then a dash along a low branch.",
+    "facts": [
+      {
+        "text": "Head-body 14-20 cm, tail 12-19 cm.",
+        "source": "https://www.ecologyasia.com/verts/mammals/common_treeshrew.htm"
+      },
+      {
+        "text": "Diurnal; forages on the forest floor and in low vegetation for insects and fallen fruit.",
+        "source": "https://www.ecologyasia.com/verts/mammals/common_treeshrew.htm"
+      },
+      {
+        "text": "30 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/46283"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/mammals/common_treeshrew.htm",
+      "https://www.inaturalist.org/taxa/46283"
+    ],
+    "confidence_notes": "One species source. Weight, calls and IUCN category not sourced (null)."
+  },
+  {
+    "slug": "smooth-coated-otter",
+    "common_name": "Smooth-coated Otter",
+    "scientific_name": "Lutra perspicillata",
+    "inat_taxon_id": 1638842,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Resident and breeding; a signature animal of the reserve. A single otter was seen at low tide in 1997, a pair at Sungei Buloh Besar in 1998, and the family numbered seven in July 2009 (NParks). A review of 370 Singapore records for 1998-2014 found Sungei Buloh had the most of any locality (81), with sightings in 17 consecutive years, active spraint and den sites, and juveniles in 11 years. NParks lists the reserve as one of the most regular places in Singapore to see otters, but sightings are not guaranteed: Wikipedia's page on the reserve says lucky visitors may spot the family. Only 17 research-grade iNaturalist records fall within 3 km under this taxon id. Native; Critically Endangered in the Singapore Red Data Book (2008).",
+    "where_seen": [
+      "Sungei Buloh Besar, the tidal river through the reserve: the family's favoured hunting ground when the tide is coming in (NParks 2009)",
+      "The freshwater pond and its grass bund, where adults caught fish in the shallows and left some on the bund for the pups (NParks 2009)",
+      "Visitor Centre Pond: a camera trap logged 40 otter visits in 66 trap-nights, by an adult male and female (Theng & Sivasothi 2016)",
+      "Around the Main Bridge and Visitor Centre, in the headwaters of Sungei Buloh Besar, near Pulau Buloh, and basking on the mudbanks opposite Pulau Buloh (Ecology Asia article)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "water-edge",
+      "mudflat-or-beach",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "In Singapore: coastal habitats, mainly mangroves and mudflats (NParks); also estuaries, reservoirs and concrete storm drains (Ecology Asia). At this site: the tidal river, mudbanks, brackish and freshwater ponds and their bunds.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 62,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "7-11 kg",
+      "notes": "Head-body 59-64 cm, tail 37-43 cm, weight 7-11 kg (Wikipedia); Ecology Asia gives head-body 52-75 cm, tail 35-45 cm, weight 7-11 kg. Both are for the species in general. length_cm is the middle of the Wikipedia head-body range, tail excluded, so nose to tail tip is roughly a metre."
+    },
+    "appearance": "A large, sleek otter with short, smooth fur: brown above, buff below, with a creamy throat and sides of the neck. Rounded head with a hairless nose, long body, a flattened tail, short strong legs and fully webbed feet with obvious claws.",
+    "behaviour": [
+      "Usually in pairs or small family groups; groups of two to more than ten are seen in Singapore. [https://www.nparks.gov.sg/florafaunaweb/fauna/1/3/13]",
+      "At Sungei Buloh the family usually swims in a pack of four to seven while chasing fish. [https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies]",
+      "Active both day and night. [https://www.nparks.gov.sg/florafaunaweb/fauna/1/3/13]",
+      "In Peninsular Malaysia it was mainly active by day with a short rest around midday (species in general). [https://en.wikipedia.org/wiki/Smooth-coated_otter]",
+      "Sungei Buloh Besar is the favoured hunting ground when the tide is coming in. [https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies]",
+      "At the lowest tide on an early morning in August, two adults went out onto the mudflats first with two cubs following, searching the mud; they then swam under the Main Bridge towards the Straits of Johor. [https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm]",
+      "They drove larger fish onto the mudbanks and caught them with paws and mouths. [https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm]",
+      "Group fishing elsewhere (Kuala Selangor): the otters swim in an undulating, slightly V-shaped line driving fish, seize them in the mouth, carry them ashore and swallow them head-first. [https://en.wikipedia.org/wiki/Smooth-coated_otter]",
+      "Adults caught a steady stream of fish in the shallows of the freshwater pond and left some on the grass bund for the pups. [https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies]",
+      "They play, romp and mark territory; when they sense people the adults give a call and the group slips into the undergrowth. [https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies]",
+      "Adults sniff the air for danger; one family came within about twenty feet of the observer without detecting him. [https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm]",
+      "Leaves pungent droppings (spraints) on land to mark territory. [https://www.nparks.gov.sg/florafaunaweb/fauna/1/3/13]",
+      "Calls include whistles, chirps and wails. [https://en.wikipedia.org/wiki/Smooth-coated_otter]",
+      "Seen basking together on mudbanks. [https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm]",
+      "Diet is mainly fish; at Sungei Buloh the slow, introduced Green Chromide was a favoured catch, with shellfish and crustaceans also taken. [https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm]"
+    ],
+    "seasonality": "Present all year. One account places a family with cubs of two different seasons in August; no breeding months were sourced.",
+    "conservation_status": "IUCN Vulnerable (Khoo et al. 2021 assessment, as cited by Wikipedia). Singapore Red Data Book: Critically Endangered (2008).",
+    "animation_notes": "INTERPRETATION. Treat as an occasional, exciting event rather than a constant presence. A family of 4 to 7 (two larger adults, the rest smaller) arrives together along the tidal river on a rising tide: heads and backs porpoising in a loose line, repeated dives, one surfacing with a fish and hauling out on the mudbank or a pond bund to eat it, holding it in the forepaws and chewing head-up. On land they bound with arched backs and tails trailing, pile together, roll and rub on grass or mud, groom, and one stands upright to sniff the air. At very low tide they nose across the mud in a line, pups behind. They move as one unit and leave as one unit; add chirps and whistles. Mornings and a rising or low tide are the best-supported times; avoid a midday scene.",
+    "facts": [
+      {
+        "text": "A single otter was seen at low tide in 1997; the next year a pair was seen swimming and catching fish at Sungei Buloh Besar, and by July 2009 the family numbered seven.",
+        "source": "https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies"
+      },
+      {
+        "text": "In 1998 a pair re-established at Sungei Buloh and raised pups; the reserve gave 81 of 370 verified Singapore records in 1998-2014, the most of any locality, with sightings in 17 consecutive years.",
+        "source": "https://iucnosgbull.org/Volume33/Theng_Sivasothil_2016.html"
+      },
+      {
+        "text": "A camera trap at the Visitor Centre Pond recorded 40 visits in 66 trap-nights by two otters, an adult male and female.",
+        "source": "https://iucnosgbull.org/Volume33/Theng_Sivasothil_2016.html"
+      },
+      {
+        "text": "The family usually swims in a pack of four to seven when chasing fish, and Sungei Buloh Besar is the favourite hunting ground on the incoming tide.",
+        "source": "https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies"
+      },
+      {
+        "text": "NParks: usually in pairs or small families, groups of two to more than ten, active day and night, diet mainly fish; Sungei Buloh is one of the most regular places to see them.",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/fauna/1/3/13"
+      },
+      {
+        "text": "Head-body 59-64 cm, tail 37-43 cm, weight 7-11 kg.",
+        "source": "https://en.wikipedia.org/wiki/Smooth-coated_otter"
+      },
+      {
+        "text": "Head-body 52-75 cm, tail 35-45 cm, weight 7-11 kg; family groups of about 4 to 6.",
+        "source": "https://www.ecologyasia.com/verts/mammals/smooth_otter.htm"
+      },
+      {
+        "text": "A family of two adults and two cubs foraged on the mudflats at the lowest tide early on an August morning, drove fish onto mudbanks, swam under the Main Bridge, and was later seen basking on mudbanks opposite Pulau Buloh.",
+        "source": "https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm"
+      },
+      {
+        "text": "A 2017 genetic study found Singapore's smooth-coated otters carry hybrid ancestry from the Asian small-clawed otter.",
+        "source": "https://www.ecologyasia.com/verts/mammals/smooth_otter.htm"
+      },
+      {
+        "text": "The reserve's own page says the otter is usually in pairs or small families, active day and night, and mainly eats fish.",
+        "source": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Wikipedia's page on the reserve says lucky visitors may spot the resident otter family.",
+        "source": "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve"
+      },
+      {
+        "text": "17 research-grade iNaturalist records near the site under this taxon id.",
+        "source": "https://www.inaturalist.org/taxa/1638842"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smooth-coated_otter",
+      "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve",
+      "https://iucnosgbull.org/Volume33/Theng_Sivasothil_2016.html",
+      "https://nparks.gov.sg/nparksbuzz/issue-03-vol-3-2009/conservation/playful-water-puppies",
+      "https://www.ecologyasia.com/html-loc/ring-of-bright-water.htm",
+      "https://www.ecologyasia.com/verts/mammals/smooth_otter.htm",
+      "https://www.inaturalist.org/taxa/1638842",
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/1/3/13",
+      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+    ],
+    "confidence_notes": "Name: the task list and current iNaturalist taxon use Lutra perspicillata; NParks and most literature use Lutrogale perspicillata (Wikipedia's infobox shows genus Lutra, subgenus Lutrogale). The low iNaturalist count (17) sits oddly with the reserve's reputation and may reflect the recent taxon change or obscured coordinates: not verified. Current family size at Sungei Buloh was not sourced (latest figure fetched is seven in 2009). The Ecology Asia article is undated. Size ranges differ between Wikipedia and Ecology Asia. Wikipedia is a secondary source for the IUCN category; the IUCN page itself was not fetched. No Malay name found in the pages fetched."
+  },
+  {
+    "slug": "wild-boar",
+    "common_name": "Wild Boar",
+    "scientific_name": "Sus scrofa",
+    "inat_taxon_id": 42134,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Only 6 research-grade iNaturalist records within 3 km and no fetched page mentions it at Sungei Buloh: on this evidence a daytime visitor would rarely see one. Native; Ecology Asia says its range in Singapore has expanded considerably since about 2005 and that it uses mangroves in Singapore.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Species in general: primary and secondary forest and nearby cleared or farmed land; in parts of Peninsular Malaysia and Singapore also mangroves (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 150,
+      "height_cm": 80,
+      "wingspan_cm": null,
+      "weight": "males up to 200 kg; females smaller",
+      "notes": "Maxima for males: head-body up to 1.5 m, shoulder height up to 0.8 m, weight up to 200 kg (Ecology Asia, species in general). Typical animals are smaller; no typical figures were sourced."
+    },
+    "appearance": "Larger than a domestic pig, with a long, pointed, hairless snout, coat grey to black to reddish brown, and a bristly mane along the back that stands up when alarmed. Young are brownish with thick horizontal orange stripes.",
+    "behaviour": [
+      "Usually in groups of up to 20; adult males are often solitary. [https://www.ecologyasia.com/verts/mammals/wild_pig.htm]",
+      "In mangroves it feeds on carrion, arthropods and molluscs; elsewhere on roots, tubers and young shoots. [https://www.ecologyasia.com/verts/mammals/wild_pig.htm]",
+      "Wallows in mud, photographed doing so on a hot afternoon. [https://www.ecologyasia.com/verts/mammals/wild_pig.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Rare here: omit, or use once as a distant background event. A sow with a few striped piglets, or a lone boar, walking head-down along the landward mangrove edge, rooting in soft mud with the snout, tail flicking; trots off into cover if the viewer approaches.",
+    "facts": [
+      {
+        "text": "Males reach 1.5 m head-body, 0.8 m at the shoulder and 200 kg; groups of up to 20; uses mangroves in Singapore, eating carrion, arthropods and molluscs there.",
+        "source": "https://www.ecologyasia.com/verts/mammals/wild_pig.htm"
+      },
+      {
+        "text": "Its range in Singapore has expanded considerably since around 2005.",
+        "source": "https://www.ecologyasia.com/verts/mammals/wild_pig.htm"
+      },
+      {
+        "text": "6 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/42134"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/mammals/wild_pig.htm",
+      "https://www.inaturalist.org/taxa/42134"
+    ],
+    "confidence_notes": "One species source. The Ecology Asia page prints a tail length of 300 cm, an obvious error, so tail length is left out. Activity time and IUCN category not sourced (null)."
+  },
+  {
+    "slug": "common-water-monitor",
+    "common_name": "Common Water Monitor",
+    "scientific_name": "Varanus salvator",
+    "inat_taxon_id": 114891,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Malayan Water Monitor",
+        "language": "English (name used by NParks in Singapore)",
+        "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+      }
+    ],
+    "status_at_site": "Abundant resident and a signature animal: 2,206 research-grade iNaturalist records within 3 km, the most of any vertebrate on this list. Six daytime transect counts by staff and volunteers between December 2010 and November 2011 found 25 to 54 monitors per survey along four fixed routes. The reserve's page names it first among its monitor lizards (Clouded and Dumeril's Monitors are the rarer ones). Native. On this evidence a daytime visitor should see several on any visit.",
+    "where_seen": [
+      "Visitor Centre ponds: the Wetlands newsletter calls it the undisputed king of the ponds at the Visitor Centre (NParks, Wetlands vol. 16 no. 1)",
+      "Along the three walking routes used for the 2010-2011 counts, in addition to the Visitor Centre route (NParks, Wetlands vol. 16 no. 1)",
+      "Mangrove habitat: a 2 m adult and a huge adult of nearly 3 m were photographed in the reserve's mangrove (Ecology Asia captions)"
+    ],
+    "habitat_zones": [
+      "water-edge",
+      "open-water",
+      "mudflat-or-beach",
+      "ground-and-leaf-litter",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge",
+      "buildings-and-structures"
+    ],
+    "habitat": "Species in general: almost every habitat including towns, always near water, and particularly common in mangroves (Ecology Asia). At this site: ponds, mangrove, mud and trail edges.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 150,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "variable; a sample of 55 animals weighed 2-32 kg (Wikipedia, species in general)",
+      "notes": "Total length including tail. Adults rarely exceed 1.5-2 m (Wikipedia; Sumatran averages 142 cm for males and 149.6 cm for females, snout-vent about 57-59 cm). Maximum about 3 m (NParks, Ecology Asia), with snout-vent up to 1 m. Animals photographed at Sungei Buloh were 2 m and nearly 3 m. In the 2010-2011 counts, 100 of 237 sightings were classed small, 94 medium and 43 large, so scale most individuals at 1 m or less to 1.5 m and only a few at 2 m or more. length_cm is a typical adult figure taken from the Wikipedia range."
+    },
+    "appearance": "A big, heavy-bodied lizard with a long neck, a long narrow snout with the nostrils near its tip, strong clawed legs and a long tail flattened from side to side. Adults are dark brown, blackish or plain grey; yellow spots on the underside fade with age, and there is a dark band edged with yellow behind each eye. Hatchlings are black with yellow spots.",
+    "behaviour": [
+      "Hunts by day. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm]",
+      "At Sungei Buloh it is seen swimming, sunbathing or sleeping in trees. [https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve]",
+      "Swims with the limbs held against the body, driving itself with side-to-side sweeps of the flattened tail; it also dives. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm]",
+      "Moves silently through pond water using its tail, hauls itself out onto platforms and sunbathes. [https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf]",
+      "A strong swimmer that can stay underwater for a considerable time, and an agile climber. [https://www.ecologyasia.com/verts/lizards/malayan_water_monitor.htm]",
+      "Shy of people: it prefers to flee, and bites only if cornered. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm]",
+      "Opportunistic: mostly a scavenger but capable of sudden bursts of speed when hunting; takes marine animals, birds and rodents. [https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf]",
+      "Eats crabs and other large invertebrates, frogs, fish, eggs and nestlings, and carrion; young monitors eat insects. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm]",
+      "Two monitors standing upright and 'hugging' are usually males wrestling; the one that topples the other wins. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm]",
+      "The 2010-2011 counts were all made between 0900 and 1600 at high tide (2.7 to 3.6 m), so the 25-54 per survey figure describes daytime at high water. [https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf]",
+      "Juveniles are mainly arboreal (species in general). [https://en.wikipedia.org/wiki/Asian_water_monitor]"
+    ],
+    "seasonality": null,
+    "conservation_status": "IUCN Least Concern (Quah et al. 2021 assessment, as cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. The reserve's default large animal: place several per scene, mostly singly and well spaced, in mixed sizes (many small and medium, few over 2 m). Loops: (1) walking slowly along a pond edge or trail margin with a swaggering side-to-side gait, belly just clear of the ground, forked tongue flicking in and out; (2) swimming across a pond or creek with only the head showing, body and tail making S-curves, legs folded back; (3) lying flat and motionless basking on a bank, a log or a wooden platform; (4) a smaller one draped along a tree branch asleep; (5) digging or nosing in mud at the mangrove edge. If the viewer comes close it slides into the water or walks off, it does not charge. The tongue flick is standard monitor behaviour but was not in the pages fetched.",
+    "facts": [
+      {
+        "text": "Six transect surveys from 16 December 2010 to 9 November 2011 counted 25, 54, 42, 36, 48 and 32 monitors, walking four fixed routes between 0900 and 1600 at high tide.",
+        "source": "https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf"
+      },
+      {
+        "text": "Of 237 survey sightings, 100 were judged small, 94 medium and 43 large.",
+        "source": "https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf"
+      },
+      {
+        "text": "The Wild Shores of Singapore blog (July 2012) summarised the same survey as about 25-50 monitors per trip.",
+        "source": "https://wildshores.blogspot.com/2012/07/how-many-monitor-lizards-at-sungei-buloh.html"
+      },
+      {
+        "text": "NParks: one of the largest lizards, second only to the Komodo dragon, growing up to 3 m; a carnivorous scavenger that stays near water, climbs and swims, and is seen swimming, sunbathing or sleeping in trees.",
+        "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "The reserve's page lists the Malayan Water Monitor plus the rarer Clouded Monitor and Dumeril's Monitor.",
+        "source": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Snout-vent up to 1 m and total length up to 3 m; particularly common in mangroves; told from other monitors by nostrils near the snout tip. Photographs from Sungei Buloh show a 2 m adult and a huge adult of nearly 3 m.",
+        "source": "https://www.ecologyasia.com/verts/lizards/malayan_water_monitor.htm"
+      },
+      {
+        "text": "Adults rarely exceed 1.5-2 m; Sumatran averages were 142 cm (males) and 149.6 cm (females); a sample of 55 weighed 2-32 kg.",
+        "source": "https://en.wikipedia.org/wiki/Asian_water_monitor"
+      },
+      {
+        "text": "Hatchlings are black with yellow spots that fade in adults, which are often plain grey; females lay 15-30 leathery eggs.",
+        "source": "http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm"
+      },
+      {
+        "text": "2,206 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/114891"
+      }
+    ],
+    "sources": [
+      "http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/salvator.htm",
+      "https://en.wikipedia.org/wiki/Asian_water_monitor",
+      "https://nparks.gov.sg/docs/default-source/sbwr-wetlands-newsletter/wetlands-newsletter--vol-16-no-1.pdf",
+      "https://wildshores.blogspot.com/2012/07/how-many-monitor-lizards-at-sungei-buloh.html",
+      "https://www.ecologyasia.com/verts/lizards/malayan_water_monitor.htm",
+      "https://www.inaturalist.org/taxa/114891",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+    ],
+    "confidence_notes": "Counts are transect sightings from 2010-2011, not a population estimate, and no newer survey was fetched. The Wetlands article gives a length of 2 m, NParks and Ecology Asia give up to 3 m, Wild Singapore 2.5-3 m: all maxima. Weights in Wikipedia vary widely between samples, so no single weight is given. Do not confuse with the rarer Clouded Monitor, which also occurs at the reserve; the water monitor is told by nostrils near the snout tip. No Malay name was found in the pages fetched. Wikipedia is a secondary source for the IUCN category."
+  },
+  {
+    "slug": "saltwater-crocodile",
+    "common_name": "Saltwater Crocodile",
+    "scientific_name": "Crocodylus porosus",
+    "inat_taxon_id": 26068,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Estuarine Crocodile",
+        "language": "English (name used by NParks in Singapore)",
+        "source": "https://www.nparks.gov.sg/gardens-parks-and-nature/dos-and-donts/animal-advisories/estuarine-crocodiles"
+      }
+    ],
+    "status_at_site": "Resident and the reserve's best-known animal. NParks figures put the population at about 20: the Senior Minister of State for National Development told Parliament on 7 November 2023 that Sungei Buloh was at full capacity with about 20 crocodiles, and a Straits Times report carried by The Star on 30 November 2026 gives about 20 at the reserve at any one time, typically one large male and several smaller females, and says the reserve holds most of Singapore's crocodiles. 1,835 research-grade iNaturalist records within 3 km. Native; Critically Endangered in the Singapore Red Data Book (2008).",
+    "where_seen": [
+      "Mangrove and prawn pond areas of the reserve (NParks Flora & Fauna Web)",
+      "In the water or on mudflats; warning signs are posted where they are most often seen, and railings and low fences run along the trails (NParks advisory; The Star 2026)",
+      "Inland ponds, which they reach at high tide by climbing low barriers (The Star 2026)",
+      "Partly hidden among mangrove rootlets, and hauled out in mangrove habitat (Ecology Asia captions for animals of about 2.5, 3 and 4 m at Sungei Buloh)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "water-edge",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Brackish and fresh water: coasts, estuaries, mangroves and wetlands (NParks). At this site: the tidal river and creeks, mudbanks, mangrove edge and the ponds.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 300,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "females 76-103 kg at 2.7-3.1 m; males 200-1,100 kg at 3.5-5 m (Wikipedia, species in general)",
+      "notes": "Total length. At Sungei Buloh: animals of about 2.5 m, 3 m and 4 m were photographed (Ecology Asia), and the male nicknamed The Boss is put at 3-4 m (The Star 2026). Species in general: adult males typically 3.5-5 m, adult females 2.7-3.1 m, hatchlings about 28 cm and 71 g (Wikipedia). NParks gives a maximum of 6 to 7 m. length_cm is a representative figure for a Sungei Buloh adult; scale the one dominant male at 3.5-4 m and the rest at 2-3 m."
+    },
+    "appearance": "A massive, low-slung reptile with a long, fairly broad snout and a muscular tail flattened from side to side. Adults are dark greenish-drab to olive or grey, sometimes with paler tan or grey patches, with black checker-spots above, a white or yellowish belly and dark bands on the grey tail. Juveniles are pale yellow with black stripes and spots, a pattern that lasts several years. In water usually only the eyes and the tip of the snout show. A basking animal may lie with its mouth wide open.",
+    "behaviour": [
+      "At Sungei Buloh it is seen basking on land when it is sunny, or floating with only the eyes and snout above the surface. [https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve]",
+      "Spends most of the day basking at the water's edge or hidden among vegetation, and hunts mainly at night. [https://www.nparks.gov.sg/florafaunaweb/fauna/2/5/259]",
+      "Usually found in the water or on mudflats. [https://www.nparks.gov.sg/gardens-parks-and-nature/dos-and-donts/animal-advisories/estuarine-crocodiles]",
+      "The long-resident animal nicknamed Tail-less was seen at low tide. [https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve]",
+      "Lying with the mouth wide open is a way of cooling down on hot days, not a threat. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/porosus.htm]",
+      "Swims with sweeps of the long muscular tail and can sink until only the eyes and snout tip show. [http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/porosus.htm]",
+      "An ambush predator that can move quickly over short distances; diet is mostly fish, with some mammals, birds and carrion. [https://www.nparks.gov.sg/gardens-parks-and-nature/dos-and-donts/animal-advisories/estuarine-crocodiles]",
+      "Moves between water and land; at high tide it can climb low barriers into inland ponds, and on land it can reach 17 to 18 km/h. [https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king]",
+      "Can hold its breath for up to an hour. [https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king]",
+      "Social structure at the reserve: typically one large male with several smaller females. The resident male tolerates females and may bite or kill an intruding male that will not leave. [https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king]",
+      "Much less terrestrial than most crocodiles, coming onto land mainly to bask (species in general). [https://en.wikipedia.org/wiki/Saltwater_crocodile]",
+      "Females build a mound nest of mud and vegetation, lay 40 to 60 eggs and stay nearby to guard it. [https://www.nparks.gov.sg/gardens-parks-and-nature/dos-and-donts/animal-advisories/estuarine-crocodiles]"
+    ],
+    "seasonality": "Present all year. No nesting months for Singapore were sourced.",
+    "conservation_status": "IUCN Least Concern (Wikipedia: listed as Least Concern since 1996). Singapore Red Data Book: Critically Endangered (2008).",
+    "animation_notes": "INTERPRETATION. Show one to three per scene at most, never a crowd: about 20 are spread over the whole reserve. Two states cover nearly all sightings. (1) Floating: a still or very slowly drifting log-like shape in the river or a pond with only eyes, nostrils and sometimes the ridge of the back and tail above water, moving with slow tail sweeps and leaving a faint V wake, then sinking without a splash. (2) Basking: lying flat and motionless on an exposed mudbank at low tide or on a sunny bank, belly on the mud, sometimes jaws agape for minutes on end; the only motion is breathing, an eye blink, or a slow slide back into the water. Occasionally one walks a few metres with the body raised, then flops down (this walk is general crocodile behaviour, not from the pages fetched). Keep them away from the boardwalk itself and behind the low fences; waterbirds nearby should keep a wary gap. Low tide with sun is the best-supported time for basking animals, high tide for floating ones in ponds.",
+    "facts": [
+      {
+        "text": "Parliament was told on 7 November 2023 that Sungei Buloh Wetland Reserve was at full capacity with about 20 crocodiles, which is why a 3 m crocodile found at Marina East could not be moved there.",
+        "source": "https://mothership.sg/2023/11/nparks-consider-relocate-croc-but-no-space//amp"
+      },
+      {
+        "text": "About 20 crocodiles are at the reserve at any one time, typically one large male and several smaller females; Sungei Buloh holds most of Singapore's crocodiles (Straits Times report, 30 November 2026).",
+        "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king"
+      },
+      {
+        "text": "A 3-4 m male nicknamed The Boss is believed to have taken over from Tail-less, the previous dominant animal with a stump for a tail, which disappeared about a year before November 2026; NParks says more study is needed to confirm which animal is dominant.",
+        "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king"
+      },
+      {
+        "text": "NParks has put railings, low fences and warning signs along the trails; the area had no barriers when it was mainly a bird-watching site.",
+        "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king"
+      },
+      {
+        "text": "NParks runs regular population surveys of the reserve's crocodiles.",
+        "source": "https://mothership.sg/2023/11/nparks-consider-relocate-croc-but-no-space//amp"
+      },
+      {
+        "text": "NParks: grows up to 6 to 7 m; lives in brackish and fresh water; usually in water or on mudflats; hunts mainly at night; clutch of 40 to 60 eggs.",
+        "source": "https://www.nparks.gov.sg/gardens-parks-and-nature/dos-and-donts/animal-advisories/estuarine-crocodiles"
+      },
+      {
+        "text": "Seen in the mangrove and prawn pond areas of Sungei Buloh Wetland Reserve; Singapore Red Data Book status Critically Endangered (2008), up from Endangered (1994).",
+        "source": "https://www.nparks.gov.sg/florafaunaweb/fauna/2/5/259"
+      },
+      {
+        "text": "NParks describes it at Sungei Buloh as basking on land in sunny weather or floating with only eyes and snout showing, and as an apex predator whose presence indicates a healthy ecosystem.",
+        "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Adult males typically 3.5-5 m and 200-1,100 kg, adult females 2.7-3.1 m and 76-103 kg, hatchlings about 28 cm and 71 g; juveniles pale yellow with black stripes and spots, adults darker greenish-drab.",
+        "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile"
+      },
+      {
+        "text": "Photographs at Sungei Buloh show animals of around 4 m (partly hidden among mangrove rootlets), 3 m and 2.5 m.",
+        "source": "https://www.ecologyasia.com/verts/lizards/estuarine_crocodile.htm"
+      },
+      {
+        "text": "Mouth-gaping is for cooling; juveniles eat insects, frogs, crabs and fish, adults larger prey, mainly at night.",
+        "source": "http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/porosus.htm"
+      },
+      {
+        "text": "The reserve's page says the Estuarine Crocodile is seen basking on land or floating on the water.",
+        "source": "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "1,835 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/26068"
+      }
+    ],
+    "sources": [
+      "http://www.wildsingapore.com/wildfacts/vertebrates/reptilia/porosus.htm",
+      "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+      "https://mothership.sg/2023/11/nparks-consider-relocate-croc-but-no-space//amp",
+      "https://www.ecologyasia.com/verts/lizards/estuarine_crocodile.htm",
+      "https://www.inaturalist.org/taxa/26068",
+      "https://www.nparks.gov.sg/florafaunaweb/fauna/2/5/259",
+      "https://www.nparks.gov.sg/gardens-parks-and-nature/dos-and-donts/animal-advisories/estuarine-crocodiles",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve",
+      "https://www.nparks.gov.sg/visit/parks/park-detail/sungei-buloh-wetland-reserve",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/visiting-sungei-buloh-look-out-for-the-boss-possibly-the-reserves-new-crocodile-king"
+    ],
+    "confidence_notes": "The figure of about 20 is an NParks estimate reported through Parliament (2023) and the press (2026); no published survey was fetched, and Wikipedia's page on the reserve says only that crocodiles are occasionally seen. Maximum length differs by source: 6 to 7 m (NParks), up to 8 m (Wild Singapore), up to 9 m (Ecology Asia), rarely over 6.3 m (Wikipedia); none of these applies to animals at this site, where 2-4 m is what is documented. Clutch size: 40-60 (NParks) versus about 80 (Wild Singapore). The 17-18 km/h land speed and one-hour breath-hold come from a newspaper report. Nesting at the reserve was not sourced. Named viewing spots such as the Main Bridge were not confirmed in a fetched page. Wikipedia is a secondary source for the IUCN category."
+  },
+  {
+    "slug": "oriental-whipsnake",
+    "common_name": "Oriental Whipsnake",
+    "scientific_name": "Ahaetulla prasina",
+    "inat_taxon_id": 30187,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "506 research-grade iNaturalist records within 3 km, and Wikipedia's page on the reserve lists oriental whip snakes among its snakes. Native, resident. Often rests in the open on low vegetation by day, so an attentive daytime visitor has a fair chance, but it is slender, green and easily overlooked.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: forest edge, parkland, wooded residential areas and rural farmland; most often seen sunning on secondary growth along the forest edge (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 200,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the MAXIMUM (2 m, Ecology Asia), not a typical length; one photographed grey animal was about 70 cm. Body extremely slender, though full-grown adults look more robust. No typical adult length or weight was sourced."
+    },
+    "appearance": "An extremely thin, long snake. Adults range from light brown to dull yellow-green and are often a vivid fluorescent green, with a thin yellow line along the lower flank and pale green belly scales. When it inflates the front of the body, black and white stripes show along the sides. Juveniles are brown with yellow and black flecks.",
+    "behaviour": [
+      "Often draped over low vegetation at the forest edge, and rests at about eye level on saplings. [https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm]",
+      "Most often seen sunning on secondary growth at the forest edge. [https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm]",
+      "Inflates the forebody when threatened, exposing black and white stripes. [https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm]",
+      "Eats mainly small vertebrates: nestling birds, lizards and frogs. Young are born alive. [https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. One snake per scene at most, lying along or loosely draped over a thin branch or shrub beside a trail at waist to eye height, the front third of the body held out stiffly into the air like a twig. Motion is slow: the raised forebody sways gently as if in a breeze, the head turns, then it glides forward through the foliage in a straight smooth line. It should be hard to spot until the viewer looks closely.",
+    "facts": [
+      {
+        "text": "Maximum length 2 m; often a striking fluorescent green; juveniles brown with yellow and black flecks.",
+        "source": "https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm"
+      },
+      {
+        "text": "Typically found draped over low vegetation or resting at eye level on saplings along forest edges.",
+        "source": "https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm"
+      },
+      {
+        "text": "Wikipedia's page on the reserve lists oriental whip snakes among the snakes found there.",
+        "source": "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve"
+      },
+      {
+        "text": "506 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/30187"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve",
+      "https://www.ecologyasia.com/verts/snakes/oriental_whip-snake.htm",
+      "https://www.inaturalist.org/taxa/30187"
+    ],
+    "confidence_notes": "One species source. Activity time, venom and typical adult length were not stated on the page fetched. IUCN category not checked (null)."
+  },
+  {
+    "slug": "paradise-flying-snake",
+    "common_name": "Paradise Flying Snake",
+    "scientific_name": "Chrysopelea paradisi",
+    "inat_taxon_id": 27214,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Paradise Tree Snake",
+        "language": "English (name used by Ecology Asia)",
+        "source": "https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm"
+      }
+    ],
+    "status_at_site": "368 research-grade iNaturalist records within 3 km. Ecology Asia says that in Singapore it is commonly met in mangrove, secondary forest, parks and gardens; no fetched page describes it at Sungei Buloh itself. Native, resident, active by day, so daytime sightings are realistic.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "canopy",
+      "shrubs-and-understorey",
+      "buildings-and-structures"
+    ],
+    "habitat": "In Singapore: mangrove, secondary forest, parks and gardens; the crowns of coconut palms are a favoured haunt (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 120,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the MAXIMUM (1.2 m, Ecology Asia); a photographed juvenile was 30 cm. Slender body with a long tail. Weight not sourced."
+    },
+    "appearance": "A slender snake with a long tail. The typical pattern is yellow scales each edged dark; some individuals also have red markings along the back.",
+    "behaviour": [
+      "Active by day and an adept climber. [https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm]",
+      "Glides: it launches from a high branch, flattens the body so the underside becomes concave, and travels between trees with sinuous movements. [https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm]",
+      "Preys mainly on tree-dwelling lizards such as geckos; it is back-fanged with weak venom sufficient for small prey. [https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. One snake, moving fast and jerkily up a tree trunk, along a branch or over a shelter roof beam, head raised, tongue flicking, checking crevices for geckos. Optional rare event: it hangs from a high branch in a J shape, flings itself off, flattens into a ribbon and glides down at a shallow angle to a lower tree, the body undulating in the air.",
+    "facts": [
+      {
+        "text": "Maximum 1.2 m; diurnal; in Singapore commonly encountered in mangrove, secondary forest, parks and gardens.",
+        "source": "https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm"
+      },
+      {
+        "text": "Glides between trees by flattening the body into a concave shape and making sinuous movements after launching from a high branch.",
+        "source": "https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm"
+      },
+      {
+        "text": "368 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/27214"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/snakes/paradise_tree-snake.htm",
+      "https://www.inaturalist.org/taxa/27214"
+    ],
+    "confidence_notes": "One species source; nothing site-specific beyond the record count. Placement on shelter beams is my inference from its gecko diet. IUCN category not checked (null)."
+  },
+  {
+    "slug": "indian-garden-lizard",
+    "common_name": "Indian Garden Lizard",
+    "scientific_name": "Calotes versicolor",
+    "inat_taxon_id": 31281,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Changeable Lizard",
+        "language": "English (name used in Singapore)",
+        "source": "https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm"
+      }
+    ],
+    "status_at_site": "353 research-grade iNaturalist records within 3 km. Introduced: Calotes lizards were not in Singapore before the early 1980s, were established by the mid-1980s and are described as invasive. Ecology Asia shows one in grassland at nearby Kranji; no fetched page describes it inside the reserve. Sits in the open by day, so daytime visitors see it readily.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "grass-and-low-plants",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge",
+      "buildings-and-structures"
+    ],
+    "habitat": "In Singapore: parks, gardens, grassland and forest edge; not in mature forest interior (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 9.8,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is SNOUT-TO-VENT length only: males reach 98 mm and females 93 mm (Law et al. 2025, cited by Ecology Asia). Total length including the tail was not given on the page fetched."
+    },
+    "appearance": "An agamid lizard. Breeding males have a reddish-orange head and front of the body with a black mark on the throat; the non-breeding colour was not described on the page fetched.",
+    "behaviour": [
+      "Easily found sunning itself on low vegetation and on fences. [https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm]",
+      "Preyed on by snakes such as Kopstein's Bronzeback (photo caption). [https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Place singly on a fence rail, a post, a low shrub or a tree trunk in sunny, open, landward parts of the site (lawns, trail edges), not in tidal mangrove. It perches upright and still, head high, then does a few quick head-bobs or push-ups and dashes a short way. Give a few males the orange-red head.",
+    "facts": [
+      {
+        "text": "Males reach 98 mm and females 93 mm snout-to-vent.",
+        "source": "https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm"
+      },
+      {
+        "text": "Calotes lizards were absent from Singapore before the early 1980s, established by the mid-1980s, probably from northern Peninsular Malaysia or Thailand, and are considered invasive.",
+        "source": "https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm"
+      },
+      {
+        "text": "Suns itself on low vegetation and fences in parks, gardens and forest edge; breeding males have a reddish-orange head and forebody with a black throat mark.",
+        "source": "https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm"
+      },
+      {
+        "text": "353 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/31281"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/lizards/changeable_lizard.htm",
+      "https://www.inaturalist.org/taxa/31281"
+    ],
+    "confidence_notes": "Identity is uncertain: Ecology Asia notes the Singapore population may be Calotes versicolor, C. thailandensis or both. Head-bobbing is typical agamid display behaviour but was not on the page fetched. Total length, diet and IUCN category not sourced."
+  },
+  {
+    "slug": "mangrove-viper",
+    "common_name": "Mangrove Viper",
+    "scientific_name": "Trimeresurus purpureomaculatus",
+    "inat_taxon_id": 98700,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Shore Pit Viper",
+        "language": "English (name used by Ecology Asia)",
+        "source": "https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm"
+      }
+    ],
+    "status_at_site": "317 research-grade iNaturalist records within 3 km, and Ecology Asia shows a dark brown individual in a mangrove inlet at Sungei Buloh. Native, resident mangrove specialist. By day it rests on low branches, so it can be found in daylight by those who look; it is venomous and should be shown out of reach.",
+    "where_seen": [
+      "A mangrove inlet at Sungei Buloh (Ecology Asia photo caption)"
+    ],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches"
+    ],
+    "habitat": "Mangroves and coastal forest (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 100,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the MAXIMUM (100 cm, Ecology Asia); typical animals are shorter. Weight not sourced."
+    },
+    "appearance": "A pit viper with strongly keeled scales. Colour varies: uniform dark grey or purplish-brown, or brown with weak pattern and a white stripe along each flank, or greenish-yellow with dark mottling. The Sungei Buloh animal photographed was dark brown.",
+    "behaviour": [
+      "By day it rests on low branches, one or two metres off the ground. [https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm]",
+      "Gives no warning and strikes readily at any threat; regarded as unpredictable. [https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm]",
+      "Venom is strongly haemotoxic and can cause serious illness or death. [https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. One snake coiled or looped on a low mangrove branch 1 to 2 m above the mud, a few metres from the boardwalk, completely still, dull and well camouflaged. Loop: almost nothing, a slow tongue flick, a slight shift of the head. Never place it on the boardwalk or within arm's reach.",
+    "facts": [
+      {
+        "text": "Maximum 100 cm; lives in mangroves and coastal forest; by day rests on low branches 1-2 m above ground.",
+        "source": "https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm"
+      },
+      {
+        "text": "Photographed as a dark brown individual in a mangrove inlet at Sungei Buloh.",
+        "source": "https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm"
+      },
+      {
+        "text": "317 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/98700"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/snakes/shore_pit_viper.htm",
+      "https://www.inaturalist.org/taxa/98700"
+    ],
+    "confidence_notes": "One species source. Diet and night-time behaviour were not on the page fetched. IUCN category not checked (null)."
+  },
+  {
+    "slug": "common-sun-skink",
+    "common_name": "Common Sun Skink",
+    "scientific_name": "Eutropis multifasciata",
+    "inat_taxon_id": 38008,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Many-lined Sun Skink",
+        "language": "English (name used by Ecology Asia)",
+        "source": "https://www.ecologyasia.com/verts/lizards/many-lined_sun_skink.htm"
+      }
+    ],
+    "status_at_site": "314 research-grade iNaturalist records within 3 km; no fetched page describes it at Sungei Buloh, so status rests on the count. Native, resident, diurnal and a habitual basker: commonly seen by daytime visitors on trail edges.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge",
+      "tree-trunks-and-branches"
+    ],
+    "habitat": "Species in general: primary and secondary forest, often on the forest floor where sun breaks through; also near villages, river banks and rocky outcrops (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 35,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Total length up to 35 cm, snout-to-vent up to 13 cm (Ecology Asia, species in general). length_cm is the maximum total length; a young adult measured about 6 cm snout-to-vent. Weight not sourced."
+    },
+    "appearance": "A smooth-scaled lizard with small legs. Brown above with dark lines running along the body; flanks vary from olive-brown to reddish-orange, throat from white to yellow.",
+    "behaviour": [
+      "Mainly terrestrial and diurnal. [https://www.ecologyasia.com/verts/lizards/many-lined_sun_skink.htm]",
+      "Basks in the sun along forest tracks or on tree trunks. [https://www.ecologyasia.com/verts/lizards/many-lined_sun_skink.htm]",
+      "Eats mainly insects; gives birth to live young. [https://www.ecologyasia.com/verts/lizards/many-lined_sun_skink.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. One or two on the ground at the sunny edge of a landward trail, on a log or at the base of a trunk: lying flat in a sun patch with the body slightly curved, then scuttling into leaf litter with a sudden rustle when the viewer nears, reappearing a moment later. Not in tidal mud.",
+    "facts": [
+      {
+        "text": "Snout-to-vent 13 cm, total length 35 cm; diurnal and mainly terrestrial; basks on forest tracks and tree trunks.",
+        "source": "https://www.ecologyasia.com/verts/lizards/many-lined_sun_skink.htm"
+      },
+      {
+        "text": "314 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/38008"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/lizards/many-lined_sun_skink.htm",
+      "https://www.inaturalist.org/taxa/38008"
+    ],
+    "confidence_notes": "One species source. The source describes 'five or seven dark lines' but places them on the ventral surface, which reads like an error for dorsal, so the line count is not repeated here. IUCN category not checked (null)."
+  },
+  {
+    "slug": "sunda-king-cobra",
+    "common_name": "Sunda King Cobra",
+    "scientific_name": "Ophiophagus bungarus",
+    "inat_taxon_id": 1629671,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "King Cobra",
+        "language": "English (name used by NParks)",
+        "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+      }
+    ],
+    "status_at_site": "Present: NParks features the king cobra among the animals of Sungei Buloh Wetland Reserve, Wikipedia's page on the reserve lists it, and there are 220 research-grade iNaturalist records within 3 km. Native. A shy snake: the record count is probably inflated by many people recording the same few animals, and a daytime visitor should not expect to see one.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "water-edge",
+      "open-water",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: forests and plantations from the lowlands to about 2,000 m; often patrols forest streams (Ecology Asia). At this site NParks lists it among the reserve's animals without naming a habitat.",
+    "elevation_or_depth_range": "Lowlands to around 2,000 m (species in general); the site is at sea level.",
+    "size": {
+      "length_cm": 310,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Maximum on record 5.85 m; animals seen in the field were 3.5 m (Taman Negara) and 3.1 m (a Singapore roadside), per Ecology Asia. length_cm uses the 3.1 m Singapore animal as a representative adult. Weight not sourced."
+    },
+    "appearance": "A very long snake, olive-brown, yellow-brown, mid to dark brown or occasionally black, with large black-edged head shields. Adults can spread a hood. Juveniles are dark with evenly spaced narrow pale yellow bands and a pale yellow underside.",
+    "behaviour": [
+      "Active by day or night, an excellent swimmer, and often patrols streams. [https://www.ecologyasia.com/verts/snakes/king_cobra.htm]",
+      "Feeds mainly on other snakes, especially rat snakes, and sometimes lizards. [https://www.ecologyasia.com/verts/snakes/king_cobra.htm]",
+      "Shy: it flees rather than attacks unless provoked or cornered. [https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve]",
+      "Southeast Asian animals are less defensive than Indian ones, but a female guarding her leaf-litter nest can be very defensive. [https://www.ecologyasia.com/verts/snakes/king_cobra.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": "King cobra (in the broad sense) is listed as Vulnerable on the IUCN Red List according to NParks (2019); the newly split Ophiophagus bungarus was not checked separately.",
+    "animation_notes": "INTERPRETATION. Rare event only, never a fixture. A single 3 m snake travelling steadily along the ground at the back of the mangrove or across a trail, head held a little off the ground, tongue flicking, or swimming across a creek with the head raised above the water. It keeps moving and avoids the viewer. A reared, hooded pose should be reserved for a snake that has been cornered.",
+    "facts": [
+      {
+        "text": "NParks lists the king cobra among the animals of Sungei Buloh Wetland Reserve, describing it as venomous but shy, a snake-eater, and Vulnerable on the IUCN Red List.",
+        "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Maximum length 5.85 m; a 3.1 m animal was seen at a road edge in Singapore's central forests; active by day or night and an excellent swimmer.",
+        "source": "https://www.ecologyasia.com/verts/snakes/king_cobra.htm"
+      },
+      {
+        "text": "Das et al. (2024) proposed splitting the king cobra complex into four species.",
+        "source": "https://www.ecologyasia.com/verts/snakes/king_cobra.htm"
+      },
+      {
+        "text": "Wikipedia's page on the reserve lists king cobras among its snakes.",
+        "source": "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve"
+      },
+      {
+        "text": "220 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/1629671"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sungei_Buloh_Wetland_Reserve",
+      "https://www.ecologyasia.com/verts/snakes/king_cobra.htm",
+      "https://www.inaturalist.org/taxa/1629671",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+    ],
+    "confidence_notes": "Taxonomy: the task list and iNaturalist use Ophiophagus bungarus (Sunda King Cobra) following the 2024 split; NParks and Ecology Asia still file Singapore animals under Ophiophagus hannah. No dated Sungei Buloh sighting was fetched. The remark that shared sightings inflate the count is my inference. Weight not sourced."
+  },
+  {
+    "slug": "giant-mudskipper",
+    "common_name": "Giant Mudskipper",
+    "scientific_name": "Periophthalmodon schlosseri",
+    "inat_taxon_id": 361342,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Common resident of the reserve's mangrove mud: 1,104 research-grade iNaturalist records within 3 km, and NParks features it among the animals of Sungei Buloh and tells visitors where to look for it at each state of the tide. Native; Wild Singapore lists it among Singapore's threatened animals because its habitat is disappearing. A fish that lives out of water in full view: one of the easiest animals for a daytime visitor to see from the mangrove boardwalks at low tide.",
+    "where_seen": [
+      "On mangrove roots at high tide, and beside its mud pools at low tide (NParks 2019)",
+      "Burrow pools and tunnels in the reserve's mangrove mud, photographed at Sungei Buloh (Wild Singapore; Ecology Asia shows two males in a territorial dispute there)"
+    ],
+    "habitat_zones": [
+      "mudflat-or-beach",
+      "water-edge",
+      "tree-trunks-and-branches"
+    ],
+    "habitat": "Mangroves and adjacent mudflats and back mangrove, mainly on Singapore's northern shores (Ecology Asia; Wild Singapore).",
+    "elevation_or_depth_range": "Intertidal: exposed mud at low tide, mangrove roots at high tide.",
+    "size": {
+      "length_cm": 21,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "15-27 cm long (Wild Singapore); maximum 25 cm (Ecology Asia). length_cm is the midpoint of the Wild Singapore range. The largest mudskipper in Singapore. Weight not sourced."
+    },
+    "appearance": "Pale to dark brown with a black stripe along each flank from the eye to the tail base (faint in some), sometimes dark bands across the back, and pale bluish-white speckles on the cheeks. The first dorsal fin is reddish-brown and the second dark with a pale base, both edged white or cream; they are raised in display.",
+    "behaviour": [
+      "At high tide it rests clinging to mangrove roots; at low tide it is on the mud beside small pools, which are the entrances to its burrow. [https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve]",
+      "At low tide it moves out onto the adjacent mudflat, keeping close to the water's edge as the tide falls. [https://www.ecologyasia.com/verts/fishes/giant-mudskipper.htm]",
+      "Builds an extensive burrow in soft mud; the opening is a depression up to a metre across that stays full of water at low tide and is fiercely defended against rivals. [https://www.ecologyasia.com/verts/fishes/giant-mudskipper.htm]",
+      "Large individuals at low tide are often in or beside this 'swimming pool'. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/gobiidae/schlosseri.htm]",
+      "Rival males face each other with fins raised, and fights can follow (photographed at Sungei Buloh). [https://www.ecologyasia.com/verts/fishes/giant-mudskipper.htm]",
+      "An aggressive hunter of crabs, prawns, worms, insects and smaller mudskippers. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/gobiidae/schlosseri.htm]",
+      "The male gulps air at the surface and releases it inside the burrow to keep the eggs supplied with oxygen. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/gobiidae/schlosseri.htm]",
+      "Survives out of water by holding water in its enlarged gill chambers. [https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve]",
+      "Hunted by dog-faced water snakes, herons and kingfishers. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/gobiidae/schlosseri.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Low-tide mangrove scene: one large fish per water-filled mud pool (pools about a metre across, several metres apart), sitting at the rim or half-submerged with only the eyes above water. Loop: motionless for long spells, eyes swivelling and blinking down into their sockets, then a short crawl on the front fins leaving a track, a roll onto its side to wet the skin, a sudden lunge at a small crab, or a dash back into the pool when a shadow passes. Occasionally two face off with dorsal fins erect and mouths open. High-tide scene: the same fish clinging head-up to a mangrove root or trunk just above the waterline. Smaller mudskipper species can be scattered around it at a third of the size. Its general look (bulging eyes on top of the head, body propped on the front fins) and the eye-blinking and rolling are well-known mudskipper traits but were not in the pages fetched.",
+    "facts": [
+      {
+        "text": "NParks: the largest mudskipper in Singapore; rests on mangrove roots at high tide and at low tide is found near pools that are the entrances to its underground home; blue-spotted and yellow-spotted mudskippers also live in the reserve.",
+        "source": "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+      },
+      {
+        "text": "Maximum length 25 cm; burrow openings are water-filled depressions up to a metre across, fiercely defended; two males in a territorial dispute were photographed at Sungei Buloh.",
+        "source": "https://www.ecologyasia.com/verts/fishes/giant-mudskipper.htm"
+      },
+      {
+        "text": "15-27 cm long; eats crabs, prawns, worms, insects and smaller mudskippers; the male releases gulped air into the burrow for the eggs.",
+        "source": "http://www.wildsingapore.com/wildfacts/vertebrates/fish/gobiidae/schlosseri.htm"
+      },
+      {
+        "text": "1,104 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/361342"
+      }
+    ],
+    "sources": [
+      "http://www.wildsingapore.com/wildfacts/vertebrates/fish/gobiidae/schlosseri.htm",
+      "https://www.ecologyasia.com/verts/fishes/giant-mudskipper.htm",
+      "https://www.inaturalist.org/taxa/361342",
+      "https://www.nparks.gov.sg/nparksbuzz/issue-42-vol-3-2019/conservation/humble-natives-of-sungei-buloh-wetland-reserve"
+    ],
+    "confidence_notes": "No fetched page states in so many words that it is visible from the boardwalk; that judgement rests on the high record count, NParks' viewing advice and its habit of sitting in the open on mud. NParks mentions two black lines along the body, which matches Ecology Asia's one stripe per flank. Weight and IUCN category not sourced (null). No Malay name found in the pages fetched."
+  },
+  {
+    "slug": "banded-archerfish",
+    "common_name": "Banded Archerfish",
+    "scientific_name": "Toxotes jaculatrix",
+    "inat_taxon_id": 188577,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Resident and easy to see: both Ecology Asia and Wild Singapore say large shoals gather under the main bridge at Sungei Buloh, so a visitor looking down from the bridge can see them (my inference from the location). 413 research-grade iNaturalist records within 3 km. Native.",
+    "where_seen": [
+      "Under the Main Bridge over Sungei Buloh Besar, in large shoals (Ecology Asia; Wild Singapore)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Brackish estuaries and mangroves, sometimes upstream into fresh water; in Singapore, mangroves and under jetties on the northern shores (Ecology Asia; Wild Singapore).",
+    "elevation_or_depth_range": "At and just below the water surface.",
+    "size": {
+      "length_cm": 20,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Generally up to 20 cm, maximum 30 cm (Ecology Asia); up to about 20 cm (Wild Singapore). length_cm is the usual upper size. Weight not sourced."
+    },
+    "appearance": "Silvery flanks with an olive-green or greyish back. Each flank carries three thick dark vertical bands, with a thinner fainter one on the gill cover and often a fifth at the tail base. Dorsal and tail fins are greenish or yellowish. Young fish show yellow patches.",
+    "behaviour": [
+      "Large shoals congregate under the main bridge at Sungei Buloh. [https://www.ecologyasia.com/verts/fishes/banded-archerfish.htm]",
+      "Knocks insects off overhanging vegetation with a jet of water shot from the mouth. [https://www.ecologyasia.com/verts/fishes/banded-archerfish.htm]",
+      "The jet reaches 2-3 m but is accurate only to about 1-1.5 m, and can be fired up to seven times in quick succession. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm]",
+      "Also leaps up to 30 cm out of the water to seize prey within reach. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm]",
+      "Hunts in 'shooting parties', several fish firing at the same target. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm]",
+      "Young fish school; adults are said to be more solitary. [http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Seen from the bridge, looking down: a loose shoal of a dozen to several dozen fish hanging just under the surface, all facing into the tidal current and holding station with small fin movements, the dark bars showing clearly from above. Individuals drift back, dart forward, and rise to dimple the surface. Near mangrove branches that overhang the water, one fish tilts up and spits a thin jet at a leaf, and several rush to where the insect falls. Needs water under the bridge, so a mid to high tide scene.",
+    "facts": [
+      {
+        "text": "Large shoals congregate under the main bridge at Sungei Buloh; generally up to 20 cm, maximum 30 cm; usually five dark bands counting the faint ones on gill cover and tail base.",
+        "source": "https://www.ecologyasia.com/verts/fishes/banded-archerfish.htm"
+      },
+      {
+        "text": "Large groups gather under the main bridge at Sungei Buloh Wetland Reserve; the water jet reaches 2-3 m, is accurate to about 1-1.5 m, and fish can also jump 30 cm.",
+        "source": "http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm"
+      },
+      {
+        "text": "Two archerfish species occur in Singapore, the banded (Toxotes jaculatrix) and the spotted (Toxotes chatareus).",
+        "source": "http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm"
+      },
+      {
+        "text": "413 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/188577"
+      }
+    ],
+    "sources": [
+      "http://www.wildsingapore.com/wildfacts/vertebrates/fish/toxotidae/toxotidae.htm",
+      "https://www.ecologyasia.com/verts/fishes/banded-archerfish.htm",
+      "https://www.inaturalist.org/taxa/188577"
+    ],
+    "confidence_notes": "The Wild Singapore page covers archerfishes as a family, so the spitting distances are for archerfish generally, not measured on this species at this site. The two sources differ on shoaling (large shoals at the bridge versus adults more solitary). State of tide for the bridge shoals was not sourced; a second, spotted species may be mixed in. Weight and IUCN category not sourced (null)."
+  },
+  {
+    "slug": "mayan-cichlid",
+    "common_name": "Mayan Cichlid",
+    "scientific_name": "Mayaheros urophthalmus",
+    "inat_taxon_id": 623746,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "300 research-grade iNaturalist records within 3 km. Not native: a Central American cichlid. No page about this species could be fetched before the fetch limit was reached, so the only evidence here is the record count.",
+    "where_seen": [],
+    "habitat_zones": [
+      "open-water",
+      "underwater"
+    ],
+    "habitat": null,
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No sourced measurements."
+    },
+    "appearance": "Not sourced.",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Not enough sourced information to animate; leave out until researched.",
+    "facts": [
+      {
+        "text": "300 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/623746"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/623746"
+    ],
+    "confidence_notes": "GAP: no species source fetched (hourly fetch limit reached). Size, appearance, behaviour and where it lives in the reserve all need research."
+  },
+  {
+    "slug": "northern-river-garfish",
+    "common_name": "Northern River Garfish",
+    "scientific_name": "Zenarchopterus buffonis",
+    "inat_taxon_id": 366317,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "Stripe-nosed Halfbeak",
+        "language": "English (name used by Ecology Asia)",
+        "source": "https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm"
+      },
+      {
+        "name": "Buffon's River-garfish",
+        "language": "English",
+        "source": "https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm"
+      }
+    ],
+    "status_at_site": "Resident and conspicuous: Ecology Asia's photographs show part of a large shoal at Sungei Buloh, and there are 294 research-grade iNaturalist records within 3 km. Native. It swims just under the surface, so shoals are visible from bridges and boardwalks over water.",
+    "where_seen": [
+      "Tidal water at Sungei Buloh, in a large surface shoal (Ecology Asia photo captions; exact spot not given)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Brackish water: river estuaries and mangroves, also reef habitats (Ecology Asia).",
+    "elevation_or_depth_range": "Just below the water surface.",
+    "size": {
+      "length_cm": 23,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the MAXIMUM (23 cm, Ecology Asia); most fish in a shoal are smaller. Weight not sourced."
+    },
+    "appearance": "An elongate fish of moderate girth, silvery on the flanks with an olive-brown back, a squared-off tail and a long spear-like lower jaw projecting well beyond the short upper jaw. A black line runs along the middle of the upper jaw and there is a pale spot at the tip of the lower jaw.",
+    "behaviour": [
+      "A shoaling fish: in healthy habitat many hundreds gather in a small area. [https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm]",
+      "Swims just below the surface, pointing into the prevailing current. [https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm]",
+      "The long lower jaw is thought to help it pick floating food such as fallen insects from the surface. [https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. From a bridge or boardwalk over tidal water: a dense shoal of dozens to hundreds of thin pale slivers right at the surface film, all aligned head-on to the current like compass needles, holding position with tiny tail beats. The shoal parts and re-forms when something passes; single fish dart forward to snap at specks on the surface. Scatter them outward in a flash if a needlefish or bird approaches.",
+    "facts": [
+      {
+        "text": "Maximum 23 cm; a shoaling species in which many hundreds may gather in a small area, swimming just below the surface and facing into the current.",
+        "source": "https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm"
+      },
+      {
+        "text": "Photographs show part of a large shoal at Sungei Buloh.",
+        "source": "https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm"
+      },
+      {
+        "text": "294 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/366317"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/fishes/stripe-nosed-halfbeak.htm",
+      "https://www.inaturalist.org/taxa/366317"
+    ],
+    "confidence_notes": "One species source. Sex differences, tide preference and the exact place in the reserve were not sourced. Weight and IUCN category not sourced (null)."
+  },
+  {
+    "slug": "spottail-needlefish",
+    "common_name": "Spottail Needlefish",
+    "scientific_name": "Strongylura strongylura",
+    "inat_taxon_id": 366514,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Resident: Ecology Asia's photographs were taken in mangrove habitat at Sungei Buloh, and there are 221 research-grade iNaturalist records within 3 km. Native. A surface-dwelling fish, so visible from above over calm tidal water.",
+    "where_seen": [
+      "Mangrove habitat at Sungei Buloh (Ecology Asia photo captions; exact spot not given)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Shallow coastal water, especially the calmer parts of mangrove systems; some populations go upstream into fresh water (Ecology Asia).",
+    "elevation_or_depth_range": "At the water surface.",
+    "size": {
+      "length_cm": 22,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Typically up to 22 cm, the biggest reaching 40 cm (Ecology Asia). length_cm is the typical upper size. Weight not sourced."
+    },
+    "appearance": "A long fish, round in cross-section, with small fins. Greenish or greenish-yellow above, jaws greenish-yellow, head greenish or pinkish. The gently rounded tail fin is pale yellow with a black spot near its base, the mark that names it.",
+    "behaviour": [
+      "Lives at the surface in shallow, calm water of mangrove systems. [https://www.ecologyasia.com/verts/fishes/spot-tail-needlefish.htm]",
+      "A fast swimmer. [https://www.ecologyasia.com/verts/fishes/spot-tail-needlefish.htm]",
+      "Feeds largely on small herring-like fishes (FishBase, cited by Ecology Asia). [https://www.ecologyasia.com/verts/fishes/spot-tail-needlefish.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. One to a few fish, each a pencil-thin, long-beaked shape (general needlefish form, not from the page fetched) lying motionless just under the surface near the mangrove edge or beside a halfbeak shoal, like a floating stick. Loop: long stillness, a slow glide, then a sudden straight-line burst of speed at small fish, which scatter. Keep it clearly longer and more solitary than the halfbeaks.",
+    "facts": [
+      {
+        "text": "Typically up to 22 cm, largest 40 cm; a surface-dwelling, fast-swimming fish of calm mangrove water; pale yellow tail with a black spot near the base.",
+        "source": "https://www.ecologyasia.com/verts/fishes/spot-tail-needlefish.htm"
+      },
+      {
+        "text": "Photographed in mangrove habitat at Sungei Buloh.",
+        "source": "https://www.ecologyasia.com/verts/fishes/spot-tail-needlefish.htm"
+      },
+      {
+        "text": "221 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/366514"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/fishes/spot-tail-needlefish.htm",
+      "https://www.inaturalist.org/taxa/366514"
+    ],
+    "confidence_notes": "One species source. Group size and tide preference were not sourced; the page does not mention shoaling. Weight and IUCN category not sourced (null)."
+  },
+  {
+    "slug": "striped-snakehead",
+    "common_name": "Striped Snakehead",
+    "scientific_name": "Channa striata",
+    "inat_taxon_id": 97280,
+    "group": "fish",
+    "local_names": [
+      {
+        "name": "Aruan",
+        "language": "Malay",
+        "source": "https://www.ecologyasia.com/verts/fishes/common-snakehead.htm"
+      },
+      {
+        "name": "Common Snakehead",
+        "language": "English (name used by Ecology Asia)",
+        "source": "https://www.ecologyasia.com/verts/fishes/common-snakehead.htm"
+      }
+    ],
+    "status_at_site": "209 research-grade iNaturalist records within 3 km; no fetched page describes it at Sungei Buloh. It is a freshwater fish of ponds, streams and drains, so at this site it belongs in the freshwater ponds, not the tidal mangrove. Probably visible to a daytime visitor only where pond water is clear and shallow (my inference).",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "open-water",
+      "water-edge"
+    ],
+    "habitat": "Species in general: a variety of fresh waters including ponds, lakes, streams and drains (Ecology Asia).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 61,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Common length 61 cm including the tail fin (FishBase 2026, cited by Ecology Asia); maximum 100 cm excluding the tail fin. A fish photographed in Singapore in reservoir shallows was 30 cm, so 30-60 cm suits most individuals. Weight not sourced."
+    },
+    "appearance": "Brown above with faint slightly slanting bands on the flanks and a white belly. Juveniles are more orange with distinct dark slanting stripes, and newly hatched fry move as a shoal.",
+    "behaviour": [
+      "Raises its young in a well-protected underwater nest; recent hatchlings stay together in a shoal. [https://www.ecologyasia.com/verts/fishes/common-snakehead.htm]",
+      "Photographed resting at night in a clear stream, among water plants, and in shallow water at the edge of a reservoir. [https://www.ecologyasia.com/verts/fishes/common-snakehead.htm]"
+    ],
+    "seasonality": null,
+    "conservation_status": null,
+    "animation_notes": "INTERPRETATION. Freshwater pond only. A single dark, log-like fish lying still among water plants in the shallows near the bank, fins rippling slowly, which now and then drifts up to the surface, takes a gulp and sinks back, or lunges at small prey. Optionally a tight ball of small orange fry at the surface with an adult underneath. Surface gulping (snakeheads breathe air) and guarding of fry by a parent are well known for snakeheads but were not on the page fetched.",
+    "facts": [
+      {
+        "text": "Common length 61 cm including the tail fin, maximum 100 cm excluding it; lives in ponds, lakes, streams and drains.",
+        "source": "https://www.ecologyasia.com/verts/fishes/common-snakehead.htm"
+      },
+      {
+        "text": "Brown above with faint oblique flank bands and a white belly; juveniles more orange with dark oblique stripes.",
+        "source": "https://www.ecologyasia.com/verts/fishes/common-snakehead.htm"
+      },
+      {
+        "text": "209 research-grade iNaturalist records near the site.",
+        "source": "https://www.inaturalist.org/taxa/97280"
+      }
+    ],
+    "sources": [
+      "https://www.ecologyasia.com/verts/fishes/common-snakehead.htm",
+      "https://www.inaturalist.org/taxa/97280"
+    ],
+    "confidence_notes": "One species source. Native status in Singapore, diet, air-breathing and where in the reserve it lives were not sourced; the statement that it belongs in the freshwater ponds is inferred from its general habitat. Weight and IUCN category not sourced (null)."
+  }
+]
