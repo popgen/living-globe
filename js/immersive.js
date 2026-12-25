@@ -33,7 +33,7 @@ async function openPlace(id) {
     if (run !== SV.run) return;
     const pano = new google.maps.StreetViewPanorama($('svpano'), {pano: data.location.pano, pov: {heading: st.heading ?? (data.links[0] || {heading: 0}).heading, pitch: st.pitch ?? 0}, zoom: 1,
       addressControl: false, fullscreenControl: false, showRoadLabels: false, zoomControl: false, panControl: false, motionTracking: false, clickToGo: true, linksControl: true});
-    IM.pano = SV.pano = pano; IM.on = true; IM.at = ''; IM.where = new Map(); IM.station = null;
+    IM.pano = SV.pano = pano; IM.on = true; IM.at = ''; IM.where = new Map(); IM.station = null; IM.lastStation = undefined;
     $('svmsg').hidden = true;
     $('svwhere').textContent = PLACE.name + ' · ' + PLACE.sub + '. Real 360° photos by Google' + (data.imageDate ? ', taken ' + data.imageDate : '') + '. Follow the arrows on the path to walk.';
     $('svcount').textContent = 'Bringing in the wildlife…'; $('svbar').hidden = false;
@@ -131,7 +131,7 @@ async function arrive(run) {
   let st = all.find(s => s.pano === id) || null;
   if (!st && here) { st = all.find(s => s.lat && svMeters(here, [s.lat, s.lng])[0] < 1.5) || null; if (st) { st.pano = id; for (const l of st._layers || []) l.pano = id; } }
   IM.station = st;
-  for (const b of document.querySelectorAll('#svstations button')) b.setAttribute('aria-pressed', String(!!st && b.dataset.id === st.id));
+  stationLabel();
   if (!here) return;
   const pool = IM.actors.filter(a => a.where === 'path'); for (const a of pool) a.live = false;
   // Where slopes and stairs make the ground ahead unknowable, path animals appear only at viewpoints marked as level ground
@@ -338,8 +338,18 @@ function miniMap(pano) {
 
 // Named viewpoints: buttons that take you straight to a spot where animals were placed by hand
 function stationBar() {
-  const row = $('svstations'), list = PLACE.stations || []; row.replaceChildren(); row.hidden = !list.length;
-  for (const s of list) { const b = document.createElement('button'); b.className = 'pill'; b.textContent = s.name; b.dataset.id = s.id; b.setAttribute('aria-pressed', 'false'); b.onclick = () => goStation(s); row.append(b); }
+  const row = $('svstations'), list = PLACE.stations || []; row.replaceChildren(); row.hidden = !list.length; if (!list.length) return;
+  const mk = (text, f, label) => { const b = document.createElement('button'); b.className = 'pill'; b.textContent = text; if (label) b.setAttribute('aria-label', label); b.onclick = f; return b; };
+  // Next and previous go round the viewpoints in order, carrying on from the last one visited
+  const step = d => { const i = IM.station ? list.indexOf(IM.station) : (IM.lastStation ?? (d > 0 ? -1 : 0)); goStation(list[(i + d + list.length) % list.length]); };
+  const name = document.createElement('span'); name.id = 'svstname';
+  row.append(mk('‹', () => step(-1), 'Previous viewpoint'), name, mk('Next viewpoint ›', () => step(1)));
+  stationLabel();
+}
+function stationLabel() {
+  const el = $('svstname'), list = (PLACE && PLACE.stations) || []; if (!el) return;
+  const i = list.indexOf(IM.station); if (i >= 0) IM.lastStation = i;
+  el.textContent = i < 0 ? list.length + ' viewpoints where animals were placed by hand' : (i + 1) + ' of ' + list.length + ' · ' + IM.station.name;
 }
 async function goStation(s) {
   const pano = IM.pano, run = SV.run; if (!pano || !IM.svc) return;

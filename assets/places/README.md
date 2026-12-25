@@ -29,7 +29,7 @@ Place files are loaded with a script tag, not `fetch`, so the page still works w
 
 ## Viewpoints
 
-A viewpoint ties hand-placed animals and environment layers to one panorama:
+A viewpoint ties hand-placed animals and environment layers to one panorama. While walking, "Next viewpoint" and the arrow beside it step through them in the order they are listed, so the list doubles as a short tour. Optional `about` holds a longer description than `name`.
 
 ```js
 {id: 'main-plaza', name: 'Main Plaza', pano: '...', lat: -13.16331, lng: -72.54555, pov: [20, -5],
