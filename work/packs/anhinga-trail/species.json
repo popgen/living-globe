@@ -1,0 +1,830 @@
+[
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "anhinga",
+  "common": "Anhinga",
+  "sci": "Anhinga anhinga",
+  "taxon_id": 5063,
+  "local_records": 1889
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "purple-gallinule",
+  "common": "Purple Gallinule",
+  "sci": "Porphyrio martinica",
+  "taxon_id": 519,
+  "local_records": 1362
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "double-crested-cormorant",
+  "common": "Double-crested Cormorant",
+  "sci": "Nannopterum auritum",
+  "taxon_id": 1454382,
+  "local_records": 1267
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "great-blue-heron",
+  "common": "Great Blue Heron",
+  "sci": "Ardea herodias",
+  "taxon_id": 4956,
+  "local_records": 1162
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "great-egret",
+  "common": "Great Egret",
+  "sci": "Ardea alba",
+  "taxon_id": 144455,
+  "local_records": 728
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "green-heron",
+  "common": "Green Heron",
+  "sci": "Butorides virescens",
+  "taxon_id": 5020,
+  "local_records": 538
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "black-vulture",
+  "common": "Black Vulture",
+  "sci": "Coragyps atratus",
+  "taxon_id": 4765,
+  "local_records": 380
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "wood-stork",
+  "common": "Wood Stork",
+  "sci": "Mycteria americana",
+  "taxon_id": 4742,
+  "local_records": 336
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "palm-warbler",
+  "common": "Palm Warbler",
+  "sci": "Setophaga palmarum",
+  "taxon_id": 145242,
+  "local_records": 325
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "white-ibis",
+  "common": "White Ibis",
+  "sci": "Eudocimus albus",
+  "taxon_id": 3751,
+  "local_records": 318
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "tricolored-heron",
+  "common": "Tricolored Heron",
+  "sci": "Egretta tricolor",
+  "taxon_id": 4938,
+  "local_records": 294
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "american-crow",
+  "common": "American Crow",
+  "sci": "Corvus brachyrhynchos",
+  "taxon_id": 8021,
+  "local_records": 273
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "red-shouldered-hawk",
+  "common": "Red-shouldered Hawk",
+  "sci": "Buteo lineatus",
+  "taxon_id": 5206,
+  "local_records": 262
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "swallow-tailed-kite",
+  "common": "Swallow-tailed Kite",
+  "sci": "Elanoides forficatus",
+  "taxon_id": 5301,
+  "local_records": 256
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "little-blue-heron",
+  "common": "Little Blue Heron",
+  "sci": "Egretta caerulea",
+  "taxon_id": 4937,
+  "local_records": 223
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "red-winged-blackbird",
+  "common": "Red-winged Blackbird",
+  "sci": "Agelaius phoeniceus",
+  "taxon_id": 9744,
+  "local_records": 208
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "eastern-phoebe",
+  "common": "Eastern Phoebe",
+  "sci": "Sayornis phoebe",
+  "taxon_id": 17008,
+  "local_records": 163
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "turkey-vulture",
+  "common": "Turkey Vulture",
+  "sci": "Cathartes aura",
+  "taxon_id": 4756,
+  "local_records": 149
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "gray-catbird",
+  "common": "Gray Catbird",
+  "sci": "Dumetella carolinensis",
+  "taxon_id": 14995,
+  "local_records": 149
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "northern-mockingbird",
+  "common": "Northern Mockingbird",
+  "sci": "Mimus polyglottos",
+  "taxon_id": 14886,
+  "local_records": 136
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "american-coot",
+  "common": "American Coot",
+  "sci": "Fulica americana",
+  "taxon_id": 473,
+  "local_records": 125
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "ring-necked-duck",
+  "common": "Ring-necked Duck",
+  "sci": "Aythya collaris",
+  "taxon_id": 7044,
+  "local_records": 117
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "white-tailed-deer",
+  "common": "White-tailed Deer",
+  "sci": "Odocoileus virginianus",
+  "taxon_id": 42223,
+  "local_records": 87
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "american-black-bear",
+  "common": "American Black Bear",
+  "sci": "Ursus americanus",
+  "taxon_id": 41638,
+  "local_records": 17
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "coyote",
+  "common": "Coyote",
+  "sci": "Canis latrans",
+  "taxon_id": 42051,
+  "local_records": 15
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "hispid-cotton-rat",
+  "common": "Hispid Cotton Rat",
+  "sci": "Sigmodon hispidus",
+  "taxon_id": 44902,
+  "local_records": 13
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "eastern-gray-squirrel",
+  "common": "Eastern Gray Squirrel",
+  "sci": "Sciurus carolinensis",
+  "taxon_id": 46017,
+  "local_records": 13
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "common-raccoon",
+  "common": "Common Raccoon",
+  "sci": "Procyon lotor",
+  "taxon_id": 41663,
+  "local_records": 12
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "mexican-free-tailed-bat",
+  "common": "Mexican Free-tailed Bat",
+  "sci": "Tadarida brasiliensis",
+  "taxon_id": 41301,
+  "local_records": 6
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "north-american-least-shrew",
+  "common": "North American Least Shrew",
+  "sci": "Cryptotis parvus",
+  "taxon_id": 46841,
+  "local_records": 3
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "american-alligator",
+  "common": "American Alligator",
+  "sci": "Alligator mississippiensis",
+  "taxon_id": 26159,
+  "local_records": 3153
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "florida-red-bellied-cooter",
+  "common": "Florida Red-bellied Cooter",
+  "sci": "Pseudemys nelsoni",
+  "taxon_id": 39824,
+  "local_records": 968
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "brown-anole",
+  "common": "Brown Anole",
+  "sci": "Anolis sagrei",
+  "taxon_id": 116461,
+  "local_records": 887
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "florida-softshell-turtle",
+  "common": "Florida Softshell Turtle",
+  "sci": "Apalone ferox",
+  "taxon_id": 39566,
+  "local_records": 524
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "southern-toad",
+  "common": "Southern Toad",
+  "sci": "Anaxyrus terrestris",
+  "taxon_id": 64988,
+  "local_records": 399
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "peterss-rock-agama",
+  "common": "Peters's Rock Agama",
+  "sci": "Agama picticauda",
+  "taxon_id": 797597,
+  "local_records": 390
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "florida-cottonmouth",
+  "common": "Florida Cottonmouth",
+  "sci": "Agkistrodon conanti",
+  "taxon_id": 904173,
+  "local_records": 266
+ },
+ {
+  "group": "reptiles-amphibians",
+  "folder": "wildlife/reptiles-amphibians",
+  "slug": "green-anole",
+  "common": "Green Anole",
+  "sci": "Anolis carolinensis",
+  "taxon_id": 36514,
+  "local_records": 211
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "florida-gar",
+  "common": "Florida Gar",
+  "sci": "Lepisosteus platyrhincus",
+  "taxon_id": 104251,
+  "local_records": 908
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "mayan-cichlid",
+  "common": "Mayan Cichlid",
+  "sci": "Mayaheros urophthalmus",
+  "taxon_id": 623746,
+  "local_records": 575
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "florida-bass",
+  "common": "Florida Bass",
+  "sci": "Micropterus salmoides",
+  "taxon_id": 49587,
+  "local_records": 227
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "blue-tilapia",
+  "common": "Blue Tilapia",
+  "sci": "Oreochromis aureus",
+  "taxon_id": 121302,
+  "local_records": 168
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "butterfly-peacock-bass",
+  "common": "Butterfly Peacock Bass",
+  "sci": "Cichla ocellaris",
+  "taxon_id": 126567,
+  "local_records": 149
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "spotted-tilapia",
+  "common": "Spotted Tilapia",
+  "sci": "Pelmatolapia mariae",
+  "taxon_id": 522998,
+  "local_records": 114
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "eastern-lubber-grasshopper",
+  "common": "Eastern Lubber Grasshopper",
+  "sci": "Romalea microptera",
+  "taxon_id": 466003,
+  "local_records": 1401
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "halloween-pennant",
+  "common": "Halloween Pennant",
+  "sci": "Celithemis eponina",
+  "taxon_id": 50147,
+  "local_records": 390
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "white-peacock",
+  "common": "White Peacock",
+  "sci": "Anartia jatrophae",
+  "taxon_id": 49761,
+  "local_records": 315
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "eastern-pondhawk",
+  "common": "Eastern Pondhawk",
+  "sci": "Erythemis simplicicollis",
+  "taxon_id": 61495,
+  "local_records": 304
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "blue-dasher",
+  "common": "Blue Dasher",
+  "sci": "Pachydiplax longipennis",
+  "taxon_id": 59774,
+  "local_records": 237
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "ramburs-forktail",
+  "common": "Rambur's Forktail",
+  "sci": "Ischnura ramburii",
+  "taxon_id": 70191,
+  "local_records": 170
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "four-spotted-pennant",
+  "common": "Four-spotted Pennant",
+  "sci": "Brachymesia gravida",
+  "taxon_id": 68230,
+  "local_records": 166
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "zebra-longwing",
+  "common": "Zebra Longwing",
+  "sci": "Heliconius charithonia",
+  "taxon_id": 49766,
+  "local_records": 130
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "atala",
+  "common": "Atala",
+  "sci": "Eumaeus atala",
+  "taxon_id": 50075,
+  "local_records": 127
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "viceroy",
+  "common": "Viceroy",
+  "sci": "Limenitis archippus",
+  "taxon_id": 58586,
+  "local_records": 121
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "eastern-amberwing",
+  "common": "Eastern Amberwing",
+  "sci": "Perithemis tenera",
+  "taxon_id": 59776,
+  "local_records": 120
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "julia-heliconian",
+  "common": "Julia Heliconian",
+  "sci": "Dryas iulia",
+  "taxon_id": 50073,
+  "local_records": 111
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "florida-tree-snail",
+  "common": "Florida Tree Snail",
+  "sci": "Liguus fasciatus",
+  "taxon_id": 172023,
+  "local_records": 419
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "banded-tree-snail",
+  "common": "Banded Tree Snail",
+  "sci": "Orthalicus floridensis",
+  "taxon_id": 226629,
+  "local_records": 254
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "bumblebee-millipede",
+  "common": "Bumblebee Millipede",
+  "sci": "Anadenobolus monilicornis",
+  "taxon_id": 51602,
+  "local_records": 55
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "florida-ivory-millipede",
+  "common": "Florida Ivory Millipede",
+  "sci": "Chicobolus spinigerus",
+  "taxon_id": 81543,
+  "local_records": 22
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "cuban-brown-snail",
+  "common": "Cuban Brown Snail",
+  "sci": "Zachrysia provisoria",
+  "taxon_id": 233921,
+  "local_records": 16
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "greenhouse-millipede",
+  "common": "Greenhouse Millipede",
+  "sci": "Oxidus gracilis",
+  "taxon_id": 143390,
+  "local_records": 9
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "miniature-awlsnail",
+  "common": "Miniature Awlsnail",
+  "sci": "Subulina octona",
+  "taxon_id": 209069,
+  "local_records": 5
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "rhinotus-purpureus",
+  "common": "Rhinotus purpureus",
+  "sci": "Rhinotus purpureus",
+  "taxon_id": 308348,
+  "local_records": 5
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "spatterdock",
+  "common": "spatterdock",
+  "sci": "Nuphar advena",
+  "taxon_id": 82504,
+  "local_records": 765
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "pond-apple",
+  "common": "Pond Apple",
+  "sci": "Annona glabra",
+  "taxon_id": 69972,
+  "local_records": 560
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "buttonbush",
+  "common": "buttonbush",
+  "sci": "Cephalanthus occidentalis",
+  "taxon_id": 52763,
+  "local_records": 419
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "shiny-leaved-wild-coffee",
+  "common": "Shiny-leaved Wild Coffee",
+  "sci": "Psychotria nervosa",
+  "taxon_id": 51599,
+  "local_records": 400
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "gumbo-limbo",
+  "common": "Gumbo Limbo",
+  "sci": "Bursera simaruba",
+  "taxon_id": 130734,
+  "local_records": 341
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "pickerelweed",
+  "common": "pickerelweed",
+  "sci": "Pontederia cordata",
+  "taxon_id": 52599,
+  "local_records": 332
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "cocoplum",
+  "common": "Cocoplum",
+  "sci": "Chrysobalanus icaco",
+  "taxon_id": 160544,
+  "local_records": 319
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "oceanblue-morning-glory",
+  "common": "oceanblue morning glory",
+  "sci": "Ipomoea indica",
+  "taxon_id": 77496,
+  "local_records": 307
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "southern-swamp-crinum",
+  "common": "Southern Swamp Crinum",
+  "sci": "Crinum americanum",
+  "taxon_id": 128713,
+  "local_records": 286
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "royal-palm",
+  "common": "Royal Palm",
+  "sci": "Roystonea regia",
+  "taxon_id": 201453,
+  "local_records": 257
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "lanceleaf-arrowhead",
+  "common": "lanceleaf arrowhead",
+  "sci": "Sagittaria lancifolia",
+  "taxon_id": 69813,
+  "local_records": 250
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "white-beggarticks",
+  "common": "White beggarticks",
+  "sci": "Bidens alba",
+  "taxon_id": 1095846,
+  "local_records": 246
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "eastern-coral-bean",
+  "common": "Eastern Coral Bean",
+  "sci": "Erythrina herbacea",
+  "taxon_id": 128717,
+  "local_records": 236
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "carolina-willow",
+  "common": "Carolina willow",
+  "sci": "Salix caroliniana",
+  "taxon_id": 125683,
+  "local_records": 234
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "marlberry",
+  "common": "Marlberry",
+  "sci": "Ardisia escallonioides",
+  "taxon_id": 131598,
+  "local_records": 201
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "pigeon-plum",
+  "common": "Pigeon Plum",
+  "sci": "Coccoloba diversifolia",
+  "taxon_id": 160767,
+  "local_records": 161
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "whitetop-sedge",
+  "common": "whitetop sedge",
+  "sci": "Rhynchospora colorata",
+  "taxon_id": 132685,
+  "local_records": 148
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "saltmarsh-morning-glory",
+  "common": "Saltmarsh Morning-glory",
+  "sci": "Ipomoea sagittata",
+  "taxon_id": 131555,
+  "local_records": 142
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "poisonwood",
+  "common": "Poisonwood",
+  "sci": "Metopium toxiferum",
+  "taxon_id": 69975,
+  "local_records": 139
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "climbing-aster",
+  "common": "Climbing Aster",
+  "sci": "Ampelaster carolinianus",
+  "taxon_id": 127046,
+  "local_records": 136
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "wild-tamarind",
+  "common": "Wild Tamarind",
+  "sci": "Lysiloma latisiliquum",
+  "taxon_id": 164990,
+  "local_records": 126
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "swamp-sawgrass",
+  "common": "Swamp Sawgrass",
+  "sci": "Cladium mariscus",
+  "taxon_id": 160659,
+  "local_records": 122
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "hairy-hexagonia",
+  "common": "Hairy Hexagonia",
+  "sci": "Hexagonia hydnoides",
+  "taxon_id": 202438,
+  "local_records": 36
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "splitgill-mushroom",
+  "common": "splitgill mushroom",
+  "sci": "Schizophyllum commune",
+  "taxon_id": 54573,
+  "local_records": 12
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "cinnabar-bracket",
+  "common": "Cinnabar Bracket",
+  "sci": "Trametes sanguinea",
+  "taxon_id": 974664,
+  "local_records": 7
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "wiffle-ball-stinkhorn",
+  "common": "Wiffle Ball Stinkhorn",
+  "sci": "Clathrus crispus",
+  "taxon_id": 120175,
+  "local_records": 6
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "snow-fungus",
+  "common": "snow fungus",
+  "sci": "Tremella fuciformis",
+  "taxon_id": 143384,
+  "local_records": 5
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "white-blanket",
+  "common": "White Blanket",
+  "sci": "Cryptothecia striata",
+  "taxon_id": 205079,
+  "local_records": 5
+ }
+]

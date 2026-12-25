@@ -1,0 +1,392 @@
+[
+ {
+  "id": "mountain-viscacha",
+  "slug": "mountain-viscacha",
+  "file": "mountain-viscacha-sitting.webp",
+  "faces": "right",
+  "pose": "sitting",
+  "replace": "mountain-viscacha",
+  "from_pack": "wildlife/mammals/mountain-viscacha/mountain-viscacha-2.jpg"
+ },
+ {
+  "id": "llama-1",
+  "slug": "llama",
+  "file": "llama-1.webp",
+  "faces": "right",
+  "pose": "standing",
+  "len": 1.9,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Marina, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/368122109",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/672324736/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.2,
+    "place": "Cuzco, PE"
+   }
+  },
+  "replace": "llama"
+ },
+ {
+  "id": "llama-2",
+  "slug": "llama",
+  "file": "llama-2.webp",
+  "faces": "left",
+  "pose": "standing",
+  "len": 1.9,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Pirataber, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/64844551",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104315009/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Machu Picchu"
+   }
+  }
+ },
+ {
+  "id": "llama-3",
+  "slug": "llama",
+  "file": "llama-3.webp",
+  "faces": "right",
+  "pose": "grazing",
+  "len": 1.9,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) MJDapifer, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/106675512",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179252339/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.5,
+    "place": "08680, Peru"
+   }
+  }
+ },
+ {
+  "id": "llama-4",
+  "slug": "llama",
+  "file": "llama-4.webp",
+  "faces": "left",
+  "pose": "grazing",
+  "len": 1.9,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Doug Miller, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/42648678",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67727270/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Machu Picchu, Urubamba Province, Peru"
+   }
+  }
+ },
+ {
+  "id": "llama-6",
+  "slug": "llama",
+  "file": "llama-6.webp",
+  "faces": "left",
+  "pose": "standing",
+  "len": 1.8,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Pirataber, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/64844551",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104315016/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Machu Picchu"
+   }
+  }
+ },
+ {
+  "id": "llama-7",
+  "slug": "llama",
+  "file": "llama-7.webp",
+  "faces": "right",
+  "pose": "standing",
+  "len": 1.9,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/40642428",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64422167/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "08680, Peru"
+   }
+  }
+ },
+ {
+  "id": "llama-9",
+  "slug": "llama",
+  "file": "llama-9.webp",
+  "faces": "front",
+  "pose": "lying",
+  "len": 1.2,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/195571471",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344094603/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.2,
+    "place": "Urubamba Province, Peru"
+   }
+  }
+ },
+ {
+  "id": "mountain-viscacha-2",
+  "slug": "mountain-viscacha",
+  "file": "mountain-viscacha-2.webp",
+  "faces": "front",
+  "pose": "sitting",
+  "len": 0.4,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/248560909",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444149537/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Urubamba, Per\u00fa"
+   }
+  }
+ },
+ {
+  "id": "mountain-viscacha-3",
+  "slug": "mountain-viscacha",
+  "file": "mountain-viscacha-3.webp",
+  "faces": "right",
+  "pose": "sitting",
+  "len": 0.55,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/248560910",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444149609/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Urubamba, Per\u00fa"
+   }
+  }
+ },
+ {
+  "id": "mountain-viscacha-4",
+  "slug": "mountain-viscacha",
+  "file": "mountain-viscacha-4.webp",
+  "faces": "right",
+  "pose": "lying",
+  "len": 0.42,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Jo\u00e3o D'Andretta, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/259586003",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466008790/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Urubamba, Peru"
+   }
+  }
+ },
+ {
+  "id": "rufous-collared-sparrow-2",
+  "slug": "rufous-collared-sparrow",
+  "file": "rufous-collared-sparrow-2.webp",
+  "faces": "left",
+  "pose": "standing",
+  "len": 0.15,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Dieter Schulten, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/149977432",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258524321/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Urubamba Province, Peru"
+   }
+  },
+  "replace": "rufous-collared-sparrow"
+ },
+ {
+  "id": "rufous-collared-sparrow-3",
+  "slug": "rufous-collared-sparrow",
+  "file": "rufous-collared-sparrow-3.webp",
+  "faces": "right",
+  "pose": "standing",
+  "len": 0.15,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/231829975",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411736591/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 72.4,
+    "place": "Centro Hist\u00f3rico, Cusco, Peru"
+   }
+  }
+ },
+ {
+  "id": "rufous-collared-sparrow-4",
+  "slug": "rufous-collared-sparrow",
+  "file": "rufous-collared-sparrow-4.webp",
+  "faces": "right",
+  "pose": "standing",
+  "len": 0.14,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) luluchouette, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/180245434",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313936841/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Urubamba, P\u00e9rou"
+   }
+  }
+ },
+ {
+  "id": "blue-and-white-swallow-1",
+  "slug": "blue-and-white-swallow",
+  "file": "blue-and-white-swallow-1.webp",
+  "faces": "left",
+  "pose": "flying",
+  "len": 0.2,
+  "meta": {
+   "license": "cc-by-sa",
+   "attribution": "(c) Daniel Hinckley, some rights reserved (CC BY-SA)",
+   "source_url": "https://www.inaturalist.org/observations/339941598",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618509395/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 2955.5,
+    "place": "Pousada Birdwatching Samambaia Azul"
+   }
+  },
+  "replace": "blue-and-white-swallow"
+ },
+ {
+  "id": "blue-and-white-swallow-2",
+  "slug": "blue-and-white-swallow",
+  "file": "blue-and-white-swallow-2.webp",
+  "faces": "right",
+  "pose": "flying",
+  "len": 0.23,
+  "meta": {
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/323580556",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585515755/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 3102.6,
+    "place": "Praia Dura, Ubatuba - SP, Brazil"
+   }
+  }
+ },
+ {
+  "id": "blue-and-white-swallow-4",
+  "slug": "blue-and-white-swallow",
+  "file": "blue-and-white-swallow-4.webp",
+  "faces": "right",
+  "pose": "flying",
+  "len": 0.2,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/194539031",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341967717/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 102.6,
+    "place": "Paucartambo Province, Peru"
+   }
+  }
+ },
+ {
+  "id": "blue-and-white-swallow-3",
+  "slug": "blue-and-white-swallow",
+  "file": "blue-and-white-swallow-3.webp",
+  "faces": "right",
+  "pose": "perched",
+  "len": 0.12,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Seig, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/37443093",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59358376/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 6.4,
+    "place": "Pueb Santa Teresa, Santa Teresa, Peru"
+   }
+  }
+ },
+ {
+  "id": "american-kestrel-1",
+  "slug": "american-kestrel",
+  "file": "american-kestrel-1.webp",
+  "faces": "left",
+  "pose": "perched",
+  "len": 0.27,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/194299382",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341496291/original.jpeg",
+   "taken_at": {
+    "km_from_citadel": 72.2,
+    "place": "Sacsayhuam\u00e1n, Peru"
+   }
+  }
+ },
+ {
+  "id": "american-kestrel-3",
+  "slug": "american-kestrel",
+  "file": "american-kestrel-3.webp",
+  "faces": "right",
+  "pose": "perched",
+  "len": 0.27,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Frank Dietze, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/193350068",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339643673/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.1,
+    "place": "Urubamba Province, Peru"
+   }
+  }
+ },
+ {
+  "id": "american-kestrel-2",
+  "slug": "american-kestrel",
+  "file": "american-kestrel-2.webp",
+  "faces": "right",
+  "pose": "flying",
+  "len": 0.55,
+  "meta": {
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "source_url": "https://www.inaturalist.org/observations/359753263",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656413048/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.0,
+    "place": "08680, Peru"
+   }
+  }
+ },
+ {
+  "id": "sunburst-satyr-1",
+  "slug": "sunburst-satyr",
+  "file": "sunburst-satyr-1.webp",
+  "faces": "left",
+  "pose": "perched",
+  "len": 0.045,
+  "meta": {
+   "license": "cc-by",
+   "attribution": "(c) Michal Honskus, some rights reserved (CC BY)",
+   "source_url": "https://www.inaturalist.org/observations/325160031",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588674206/original.jpg",
+   "taken_at": {
+    "km_from_citadel": 0.4,
+    "place": "RFM4+JWR Machu Picchu Hiking Trail, Aguas Calientes 08680, Peru"
+   }
+  }
+ }
+]

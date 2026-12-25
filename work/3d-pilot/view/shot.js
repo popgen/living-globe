@@ -1,0 +1,5 @@
+const {chromium} = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path');
+const srv = http.createServer((q, r) => { const f = path.join('/home/claude/models3d/view', decodeURIComponent(q.url.split('?')[0])); fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, {'content-type': f.endsWith('.html') ? 'text/html' : 'application/octet-stream'}); r.end(b); }); });
+(async () => { await new Promise(r => srv.listen(8777, r)); const b = await chromium.launch({args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader']}), p = await b.newPage({viewport: {width: 1500, height: 1000}});
+  p.on('pageerror', e => console.log('ERR', e.message)); await p.goto('http://localhost:8777/render.html?m=' + (process.argv[2] || 'viscacha.glb')); await p.waitForFunction('window.__done', null, {timeout: 60000}); await p.waitForTimeout(500);
+  await p.screenshot({path: process.argv[3] || 'views.jpg', type: 'jpeg', quality: 80}); console.log('ok'); await b.close(); srv.close(); })().catch(e => { console.log('FAIL', e.message); process.exit(1); });

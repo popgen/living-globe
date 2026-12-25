@@ -1,0 +1,20 @@
+{
+ "name": "Plitvice Lakes National Park",
+ "region": "Croatia",
+ "continent": "Europe",
+ "lat": 44.88,
+ "lng": 15.616,
+ "near_km": 8,
+ "region_km": 200,
+ "slug": "plitvice-lakes",
+ "species_totals_recorded": {
+  "birds": 75,
+  "mammals": 15,
+  "reptiles-amphibians": 24,
+  "fish": 10,
+  "invertebrates": 537,
+  "marine-and-other": 28,
+  "plants": 603,
+  "fungi-and-lichens": 175
+ }
+}
