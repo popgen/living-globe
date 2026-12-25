@@ -12,7 +12,7 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 ## Working on now
 
-- **Claude (agent), 2026-12-24:** creature motion library, so wildlife cutouts move like the animal (butterfly wing beats, bird flight and walking, mammal and reptile gaits). New files only, on branch `visuals/creature-motion`: `js/creature-motion.js`, `assets/creature-rigs/`, `tests/creature-motion.html`, `docs/creature-motion.md`. Not wired into `index.html`, `js/immersive.js` or `js/environment.js`; integration to be agreed in review.
+- **Claude (agent), 2026-12-25:** wire the creature motion library into the two walks, so the photo cutouts move (viscacha, llama, sparrow, kestrel and swallow at Machu Picchu first; then the Anhinga Trail animals). Branch `visuals/creature-motion-walk`, which merges `visuals/creature-motion` (the finished library: `js/creature-motion.js`, `assets/creature-rigs/`, `tests/creature-motion.*`, `docs/creature-motion.md`; not yet on main). Touches `index.html` (two script tags), `js/immersive.js` (an actor becomes a rigged creature when a rig exists, plain image otherwise), `assets/creature-rigs/` (rigs for the Machu Picchu cutouts). One pull request, to be checked on a real GPU before merging.
 
 
 - **Claude (agents), 2026-12-24:** research and asset packs for six more places, same format as `assets/machu-picchu/`, assets and references only, no app code, one branch and one pull request each: `boulders-beach-assets` (`assets/boulders-beach/`), `sungei-buloh-assets` (`assets/sungei-buloh/`), `plitvice-lakes-assets` (`assets/plitvice-lakes/`), `anhinga-trail-assets` (`assets/anhinga-trail/`), `zealandia-assets` (`assets/zealandia/`), `half-moon-island-assets` (`assets/half-moon-island/`).
