@@ -291,19 +291,75 @@ async function enterGround(lat, lng) {
       Insecta:[10,.45,[.8,2.2],'buzz'], Arachnida:[3,.4,[.4,1.2],'still'], Plantae:[14,1.6,[.85,.85],'still'], Fungi:[3,.5,[.3,.3],'still'],
       Mollusca:[2,.4,[.25,.25],'still'], Actinopterygii:[8,.9,[.15,.15],'swim']
     };
-    function badge(t, im) {
-      const c = document.createElement('canvas'); c.width = c.height = 192; const x = c.getContext('2d');
-      x.save(); x.beginPath(); x.arc(96, 96, 88, 0, 6.283); x.clip();
-      if (im) { const s = Math.min(im.width, im.height); x.drawImage(im, (im.width-s)/2, (im.height-s)/2, s, s, 0, 0, 192, 192); }
-      else { x.fillStyle = '#2f5d48'; x.fillRect(0, 0, 192, 192); x.fillStyle = '#eef3ee'; x.font = '600 26px sans-serif'; x.textAlign = 'center';
-        const words = (t.preferred_common_name || t.name || '?').split(' ').slice(0, 3); words.forEach((w, i) => x.fillText(w.slice(0, 12), 96, 104 + (i - (words.length-1)/2) * 30)); }
-      x.restore();
-      if (im && typeof blendCanvas === 'function') {
-        const shaded = blendCanvas(c, [90, 110, 70]);
-        x.clearRect(0, 0, 192, 192); x.drawImage(shaded, 0, 0);
+    function drawGrowingPlant(x, tint) {
+      const g = tint || [62, 110, 48];
+      x.clearRect(0, 0, 256, 256);
+      x.strokeStyle = `rgb(${g[0] * 0.55 | 0},${g[1] * 0.6 | 0},${g[2] * 0.45 | 0})`;
+      x.lineWidth = 10; x.lineCap = 'round';
+      x.beginPath(); x.moveTo(128, 252); x.quadraticCurveTo(116, 160, 132, 36); x.stroke();
+      for (let i = 0; i < 11; i++) {
+        const y = 228 - i * 17, side = i % 2 ? 1 : -1, len = 48 + (i % 3) * 12;
+        x.fillStyle = `rgb(${Math.min(255, g[0] + i * 4)},${Math.min(255, g[1] + 8)},${g[2]})`;
+        x.beginPath();
+        x.moveTo(128, y);
+        x.quadraticCurveTo(128 + side * len * 0.6, y - 16, 128 + side * len, y - 4);
+        x.quadraticCurveTo(128 + side * len * 0.45, y + 10, 128, y + 6);
+        x.fill();
       }
-      x.lineWidth = 8; x.strokeStyle = '#fff'; x.beginPath(); x.arc(96, 96, 88, 0, 6.283); x.stroke();
+    }
+    function photoTint(im, fallback) {
+      if (!im) return fallback;
+      try {
+        const c = document.createElement('canvas'); c.width = c.height = 24;
+        const x = c.getContext('2d', {willReadFrequently: true});
+        x.drawImage(im, 0, 0, 24, 24);
+        const d = x.getImageData(0, 0, 24, 24).data; let r = 0, g = 0, b = 0, n = 0;
+        for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
+        return [r / n, g / n, b / n];
+      } catch (e) { return fallback; }
+    }
+    function drawCreature(x, kind, tint) {
+      const src = tint || [70, 78, 62];
+      const g = [Math.min(120, src[0] * 0.55 + 28), Math.min(130, src[1] * 0.55 + 32), Math.min(100, src[2] * 0.5 + 22)];
+      const fill = `rgb(${g[0] | 0},${g[1] | 0},${g[2] | 0})`;
+      const dark = `rgb(${g[0] * 0.55 | 0},${g[1] * 0.55 | 0},${g[2] * 0.55 | 0})`;
+      x.clearRect(0, 0, 256, 256);
+      x.fillStyle = fill;
+      if (kind === 'Aves') {
+        x.beginPath(); x.ellipse(112, 148, 62, 30, -0.15, 0, 6.283); x.fill();
+        x.beginPath(); x.ellipse(168, 124, 22, 18, 0, 0, 6.283); x.fill();
+        x.fillStyle = dark; x.beginPath(); x.moveTo(58, 150); x.lineTo(12, 118); x.lineTo(70, 168); x.fill();
+        x.beginPath(); x.moveTo(96, 138); x.quadraticCurveTo(118, 62, 196, 96); x.quadraticCurveTo(140, 118, 100, 156); x.fill();
+      } else if (kind === 'Actinopterygii') {
+        x.beginPath(); x.ellipse(124, 150, 58, 22, 0, 0, 6.283); x.fill();
+        x.fillStyle = dark; x.beginPath(); x.moveTo(176, 150); x.lineTo(214, 128); x.lineTo(214, 172); x.fill();
+      } else if (kind === 'Insecta' || kind === 'Arachnida') {
+        x.beginPath(); x.ellipse(128, 150, 28, 16, 0, 0, 6.283); x.fill();
+        x.strokeStyle = dark; x.lineWidth = 3;
+        for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(128, 150); x.lineTo(128 + s * (28 + i * 8), 132 + i * 16); x.stroke(); }
+      } else {
+        x.beginPath(); x.ellipse(120, 168, 52, 26, 0, 0, 6.283); x.fill();
+        x.beginPath(); x.ellipse(168, 146, 20, 16, 0, 0, 6.283); x.fill();
+        x.fillStyle = dark;
+        x.fillRect(92, 186, 8, 28); x.fillRect(140, 186, 8, 28);
+      }
+    }
+    function cutoutTexture(t, im) {
+      const S = 256, c = document.createElement('canvas'); c.width = c.height = S;
+      const x = c.getContext('2d', {willReadFrequently: true});
+      const kind = t.iconic_taxon_name || '';
+      const plant = kind === 'Plantae' || kind === 'Fungi';
+      const tint = photoTint(im, plant ? [62, 110, 48] : [78, 74, 64]);
+      if (plant) drawGrowingPlant(x, [Math.min(150, tint[0] * 0.7 + 30), Math.min(180, tint[1] * 0.75 + 40), Math.min(100, tint[2] * 0.6 + 16)]);
+      else drawCreature(x, kind, tint);
       const tex = new T.CanvasTexture(c); tex.colorSpace = T.SRGBColorSpace; return tex;
+    }
+    function mountSprite(sp, mode) {
+      const grounded = mode !== 'fly' && mode !== 'buzz';
+      sp.center.set(0.5, grounded ? 0 : 0.5);
+      sp.material.transparent = true;
+      sp.material.alphaTest = 0.18;
+      sp.material.depthWrite = false;
     }
     function place(kind, needWet) {
       for (let k = 0; k < 60; k++) { const a = P.yaw + Math.PI + (Math.random() - .5) * 2.6, r = 8 + Math.random() * (needWet ? 140 : 90), x = P.x - Math.sin(a) * -r, z = P.z - Math.cos(a) * -r;
@@ -322,12 +378,18 @@ async function enterGround(lat, lng) {
         cand.push({o, t, K, x, z, u: ph.url.replace('/square.', '/medium.'), d: Math.hypot(x - P.x, z - P.z)}); }
       cand.sort((a, b) => a.d - b.d); const per = {}; let made = 0;
       for (const c of cand) { if (made >= 140) break; per[c.t.id] = (per[c.t.id] || 0) + 1; if (per[c.t.id] > 3) continue;
-        const w = wet(c.x, c.z); let mode = c.K[3]; if (mode === 'swim' && !w) mode = 'still'; if (w && mode !== 'swim' && mode !== 'fly' && mode !== 'buzz') mode = 'still';
-        const sp = new T.Sprite(new T.SpriteMaterial({map: badge(c.t, null), fog: true}));
-        const cr = {sp, it: {taxon: c.t, obs: c.o}, mode, hx: c.x, hz: c.z, lift: c.K[2][0] + Math.random() * (c.K[2][1] - c.K[2][0]), ph: Math.random() * 6.283, r: mode === 'fly' ? 3 + Math.random() * 4 : 1 + Math.random(), sz: c.K[1]};
-        sp.scale.set(c.K[1], c.K[1], 1); sp.userData = cr; scene.add(sp); critters.push(cr); made++;
-        if (mode !== 'fly' && mode !== 'buzz' && typeof contactShadowMesh === 'function') { cr.shadow = contactShadowMesh(T, c.K[1] * 0.45); scene.add(cr.shadow); }
-        gimg(c.u).then(im => { if (token === G.token) { sp.material.map = badge(c.t, im); sp.material.needsUpdate = true; } }).catch(() => {});
+        let w = wet(c.x, c.z); let mode = c.K[3]; if (mode === 'swim' && !w) mode = 'still';
+        if (w && mode !== 'swim' && mode !== 'fly' && mode !== 'buzz') {
+          const dry = place(c.t.iconic_taxon_name, false); if (dry) { c.x = dry[0]; c.z = dry[1]; w = false; }
+          mode = 'still';
+        }
+        const sp = new T.Sprite(new T.SpriteMaterial({map: cutoutTexture(c.t, null), fog: true}));
+        mountSprite(sp, mode);
+        const grounded = mode !== 'fly' && mode !== 'buzz';
+        const cr = {sp, it: {taxon: c.t, obs: c.o}, mode, hx: c.x, hz: c.z, lift: grounded ? 0 : c.K[2][0] + Math.random() * (c.K[2][1] - c.K[2][0]), ph: Math.random() * 6.283, r: mode === 'fly' ? 3 + Math.random() * 4 : 1 + Math.random(), sz: c.K[1]};
+        sp.scale.set(c.K[1] * 1.15, c.K[1] * (c.t.iconic_taxon_name === 'Plantae' || c.t.iconic_taxon_name === 'Fungi' ? 1.8 : 1.25), 1); sp.userData = cr; scene.add(sp); critters.push(cr); made++;
+        if (grounded && typeof contactShadowMesh === 'function') { cr.shadow = contactShadowMesh(T, c.K[1] * 0.45); scene.add(cr.shadow); }
+        gimg(c.u).then(im => { if (token === G.token) { sp.material.map = cutoutTexture(c.t, im); sp.material.needsUpdate = true; } }).catch(() => {});
       }
       return made;
     }
@@ -342,13 +404,15 @@ async function enterGround(lat, lng) {
         const t = it.taxon || {}, K = KIND[t.iconic_taxon_name]; if (!K || seen.has(t.id) || treeIds.has(t.id)) continue; seen.add(t.id);
         count[t.iconic_taxon_name] = (count[t.iconic_taxon_name] || 0) + 1; if (count[t.iconic_taxon_name] > K[0]) continue;
         const xy = place(t.iconic_taxon_name, K[3] === 'swim'); if (!xy) continue;
-        const sp = new T.Sprite(new T.SpriteMaterial({map: badge(t, null), fog: true}));
-        const c = {sp, it, mode: K[3], hx: xy[0], hz: xy[1], lift: K[2][0] + Math.random() * (K[2][1] - K[2][0]), ph: Math.random() * 6.283, r: K[3] === 'fly' ? 4 + Math.random() * 10 : 1 + Math.random() * 3, sz: K[1]};
-        sp.scale.set(K[1], K[1], 1); sp.userData = c; scene.add(sp); critters.push(c); made++;
-        if (K[3] !== 'fly' && K[3] !== 'buzz' && typeof contactShadowMesh === 'function') { c.shadow = contactShadowMesh(T, K[1] * 0.45); scene.add(c.shadow); }
+        const sp = new T.Sprite(new T.SpriteMaterial({map: cutoutTexture(t, null), fog: true}));
+        mountSprite(sp, K[3]);
+        const grounded = K[3] !== 'fly' && K[3] !== 'buzz';
+        const c = {sp, it, mode: K[3], hx: xy[0], hz: xy[1], lift: grounded ? 0 : K[2][0] + Math.random() * (K[2][1] - K[2][0]), ph: Math.random() * 6.283, r: K[3] === 'fly' ? 4 + Math.random() * 10 : 1 + Math.random() * 3, sz: K[1]};
+        sp.scale.set(K[1] * 1.15, K[1] * (t.iconic_taxon_name === 'Plantae' || t.iconic_taxon_name === 'Fungi' ? 1.8 : 1.25), 1); sp.userData = c; scene.add(sp); critters.push(c); made++;
+        if (grounded && typeof contactShadowMesh === 'function') { c.shadow = contactShadowMesh(T, K[1] * 0.45); scene.add(c.shadow); }
         shown.push([t, sp]);
       }
-      openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = badge(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
+      openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = cutoutTexture(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
       gmsg(made ? '' : 'No recorded wildlife near here yet, so the scene is empty of animals.');
     }
     if (composition.wildlife === false) gmsg('Ground here is ' + composition.label + '.');
@@ -424,7 +488,9 @@ async function enterGround(lat, lng) {
         else if (c.mode === 'buzz') { x += Math.sin(t * 2.3 + c.ph) * .8; z += Math.cos(t * 1.9 + c.ph) * .8; y += Math.sin(t * 5 + c.ph) * .15; }
         else if (c.mode === 'roam') { x += Math.cos(t * .12 + c.ph) * c.r; z += Math.sin(t * .12 + c.ph) * c.r; }
         else if (c.mode === 'swim') { x += Math.cos(t * .3 + c.ph) * c.r; z += Math.sin(t * .3 + c.ph) * c.r; y += Math.sin(t * 2 + c.ph) * .08; if (!wet(x, z)) { x = c.hx; z = c.hz; } }
-        c.sp.position.set(x, hAt(x, z) + y + c.sz * .1, z);
+        const grounded = c.mode !== 'fly' && c.mode !== 'buzz';
+        const swimY = c.mode === 'swim' ? 0.28 : 0.02;
+        c.sp.position.set(x, hAt(x, z) + (grounded ? swimY : y + c.sz * .1), z);
         if (c.shadow) c.shadow.position.set(x - 0.06, hAt(x, z) + (wet(x, z) ? 0.34 : 0.04), z + 0.04);
         if (sd && satOK && c.sp.material) {
           const X = Math.max(0, Math.min(SS - 1, Math.round((x / size + .5) * (SS - 1))));
