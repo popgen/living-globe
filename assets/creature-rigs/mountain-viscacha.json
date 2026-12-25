@@ -1,0 +1,24 @@
+{
+  "id": "mountain-viscacha",
+  "image": "assets/machu-picchu/wildlife/mammals/mountain-viscacha/mountain-viscacha-cutout.webp",
+  "size": [202, 296],
+  "faces": "right",
+  "model": "quadruped",
+  "metres": 0.32,
+  "ground": 288,
+  "behaviours": ["sit", "hop"],
+  "default": "sit",
+  "params": {"breathHz": 1.1, "breath": 0.014, "lookHz": 0.35, "headTurn": 6, "earEvery": 2.6, "hopEvery": 1.3, "hopHeight": 0.1, "hopLen": 0.45},
+  "notes": "Machu Picchu pack cutout (not on this branch). Sitting upright with the legs tucked under, so there are no legs to step: it breathes, looks about, flicks its ears, quivers its whiskers, and hops as a whole body.",
+  "parts": {
+    "body": {"pivot": [100, 286]},
+    "head": {"pivot": [126, 100], "overlap": 28,
+      "poly": [[100, 74], [110, 66], [150, 44], [176, 56], [192, 84], [202, 104], [206, 118], [198, 134], [186, 138], [170, 134], [150, 128], [128, 124], [106, 112]]},
+    "earF": {"parent": "head", "z": 0.5, "pivot": [98, 66], "overlap": 9,
+      "poly": [[81, 66], [81, 30], [85, 0], [98, -2], [104, 4], [104, 22], [109, 48], [108, 68], [96, 72]]},
+    "earN": {"parent": "head", "pivot": [128, 66], "overlap": 12,
+      "poly": [[109, 48], [104, 22], [104, 4], [112, -3], [128, -3], [145, 26], [151, 50], [147, 66], [128, 72], [110, 68]]},
+    "whiskers": {"parent": "head", "cut": false, "pivot": [176, 134],
+      "poly": [[158, 130], [190, 136], [196, 148], [188, 176], [170, 176], [160, 156]]}
+  }
+}

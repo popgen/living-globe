@@ -555,7 +555,8 @@ var CreatureMotion = (function () {
       P.rot('body', dir * (p.lean * ww * DEG + .6 * DEG * Math.sin(TAU * 2 * cyc + 1) * ww) + sway * .7 * DEG);
       breathe(P, 'body', p.breathHz, .012);
       // head-bobbing: the head is held still in space while the body moves on (hold), then thrust forward to a new place, once per step
-      const us = fract(2 * cyc + .15), h = p.headHold, amp = stepLen * h * p.headBob;
+      // (the thrust starts as the swinging foot lands and both feet are down: Nyakatura and Andrada 2014; one bob per step in herons: Fujita and Kawakami 2003)
+      const h = p.headHold, us = fract(2 * cyc + h), amp = stepLen * h * p.headBob;
       const hb = (us < h ? .5 - us / h : -.5 + smooth((us - h) / (1 - h))) * amp * ww;
       // standing: slow neck sway and sudden small looks
       const look = sacc(t, p.lookHz, sd + 5, .14), nod = noise(t * .31, sd + 9);
@@ -636,21 +637,23 @@ var CreatureMotion = (function () {
   // view 'below': both wings spread (soaring raptors and vultures seen from below or above). Wings are chains from shoulder to tip.
   // view 'side': the bird seen side-on; the near wing is a rigid part that swings through the body line, with an outer part that folds on the upstroke.
   MODELS.flyer = {
-    behaviours: ['soar', 'flap'],
+    behaviours: ['soar', 'flap', 'hover', 'glide'],
     pad: [.16, .3, .3],
-    defaults: {view: 'below', flapHz: 3, amp: 34, burst: 4, every: 7, bank: .07, tipFlex: 7, fold: 26, lag: .18, tailTwist: 7, lookHz: .35, bob: .03, pitch: 3},
+    defaults: {view: 'below', flapHz: 3, amp: 34, burst: 4, every: 7, bank: .07, tipFlex: 7, fold: 26, lag: .18, tailTwist: 7, lookHz: .35, bob: .03, pitch: 3, hoverRate: 1.3, hoverAmp: 24, fan: .4, tuck: .08},
     pose(P) {
       const p = P.p, A = P.A, t = P.t, sd = P.seed, ax = axisOf(A), size = Math.max(A.W, A.H), dir = P.dir;
-      const wflap = P.w('flap'), beat = P.clock('beat', p.flapHz * P.speed);
+      // hover: beating all the time on the spot, tail fanned and working, head held still. glide: wings set and drawn in a little, tail closed.
+      const wflap = P.w('flap'), wh = P.w('hover'), wg = P.w('glide'), beat = P.clock('beat', p.flapHz * P.speed * (1 + (p.hoverRate - 1) * wh));
+      const amp = p.amp * (1 - wh) + p.hoverAmp * wh;
       // soaring birds flap in short bursts; in 'flap' the beat is continuous
       const burst = p.burst > 0 ? flapEnvelope(t, sd, p.every, 1 - Math.min(.9, p.burst / p.flapHz / p.every)) : 0;
-      const env = wflap + (1 - wflap) * burst, ph = TAU * beat;
+      const env = wflap + wh + Math.max(0, 1 - wflap - wh - wg) * burst, ph = TAU * beat;
       const roll = noise(t * .11, sd), gust = noise(t * .7, sd + 1);
       if (p.view === 'side') {
         // Each wing swings about its hinge (the line where it joins the body). The photo catches it `wingAngle` degrees above the body line;
         // its length on screen goes with the sine of the stroke angle, and below zero it shows under the body.
         const a0 = (p.wingAngle != null ? p.wingAngle : 55) * DEG, glideA = (p.glideAngle != null ? p.glideAngle : 8) * DEG;
-        const strokeAt = lagc => env * ((p.mid != null ? p.mid : 6) * DEG + p.amp * DEG * Math.sin(ph - lagc)) + (1 - env) * glideA;
+        const strokeAt = lagc => env * ((p.mid != null ? p.mid : 6) * DEG + amp * DEG * Math.sin(ph - lagc)) + (1 - env) * glideA;
         const up = Math.max(0, Math.cos(ph)) * env;   // 1 while the wing is rising fastest
         for (const n of ['wingF', 'wing']) {
           const w = A.by[n]; if (!w) continue;
@@ -679,18 +682,23 @@ var CreatureMotion = (function () {
           const flutter = noise(t * .9, sd + (side > 0 ? 20 : 30));
           // span as seen from below shortens as the wing rises or falls; the outer wing lags the inner
           P.shift(n, (s, o, q) => {
-            const stroke = env * p.amp * DEG * Math.sin(ph - p.lag * TAU * s), k = Math.cos(stroke * (.35 + .65 * s)) * (1 + side * p.bank * roll) * (1 - .012 * (1 + flutter) * s), along = (q.x - r.x) * ax0 + (q.y - r.y) * ay0;
+            const stroke = env * amp * DEG * Math.sin(ph - p.lag * TAU * s), k = Math.cos(stroke * (.35 + .65 * s)) * (1 + side * p.bank * roll * (1 - wh)) * (1 - .012 * (1 + flutter) * s) * (1 - p.tuck * wg), along = (q.x - r.x) * ax0 + (q.y - r.y) * ay0;
             o[0] = (k - 1) * along * ax0; o[1] = (k - 1) * along * ay0;
           });
           // wrist: the hand sweeps back on the upstroke; soaring, the tips flex and feather in the moving air
           P.bend(n, s => back * (p.fold * Math.max(0, Math.cos(ph - p.lag * TAU)) * env + p.tipFlex * (.35 + .65 * flutter) * (1 - env * .5) + 3 * side * roll) * DEG * smooth((s - .45) / .5));
         }
-        P.rot('body', (3.5 * roll + 1.2 * gust) * DEG);
-        P.move('body', 0, -p.bob * size * Math.cos(ph - .6) * env);
+        P.rot('body', (3.5 * roll * (1 - wh) + 1.2 * gust) * DEG);
+        P.move('body', .004 * size * noise(t * 1.9, sd + 14) * wh, -p.bob * size * Math.cos(ph - .6) * env * (1 - .6 * wh) + .004 * size * noise(t * 2.3, sd + 15) * wh);
         // tail: steers. A forked tail (parts tailA, tailB) also opens and closes like scissors
-        for (const n in A.by) if (/^tail/.test(n)) { const fork = n === 'tailA' ? 1 : n === 'tailB' ? -1 : 0; P.bend(n, s => (p.tailTwist * noise(t * .45, sd + 2) + 5 * roll + fork * p.tailTwist * .8 * noise(t * .3, sd + 12)) * DEG * s); }
-        P.bend('head', s => 10 * sacc(t, p.lookHz, sd + 3, .25) * DEG * s);
-        P.bend('neck', s => 10 * sacc(t, p.lookHz, sd + 3, .25) * DEG * s);
+        for (const n in A.by) if (/^tail/.test(n)) {
+          const fork = n === 'tailA' ? 1 : n === 'tailB' ? -1 : 0;
+          P.bend(n, s => (p.tailTwist * noise(t * (.45 + 1.6 * wh), sd + 2) + 5 * roll + fork * p.tailTwist * .8 * noise(t * .3, sd + 12)) * DEG * s);
+          if (A.by[n].chain) P.swell(n, s => 1 + (p.fan * wh * (1 + .15 * noise(t * 2.1, sd + 13)) - p.tuck * 3 * wg) * s);
+        }
+        const hl = (10 * sacc(t, p.lookHz, sd + 3, .25) * (1 - wh) - (3.5 * roll * (1 - wh) + 1.2 * gust)) * DEG;   // the head stays level while the body rolls
+        if (A.by.head && !A.by.head.chain) P.rot('head', hl); else P.bend('head', s => hl * s);
+        P.bend('neck', s => hl * s);
       }
       P.out = 0;
     }
@@ -701,6 +709,7 @@ var CreatureMotion = (function () {
   const GAITS = {
     walk: {legHN: 0, legFN: .25, legHF: .5, legFF: .75},    // lateral sequence: a hind foot, then the fore foot on the same side
     trot: {legHN: 0, legFF: 0, legFN: .5, legHF: .5},       // diagonal pairs together
+    highwalk: {legHN: 0, legFN: .465, legHF: .5, legFF: .965},   // alligator walking trot: fore foot lands 46.5% of a stride after the hind foot on its side (Willey et al. 2004)
     bound: {legHN: 0, legHF: .03, legFN: .42, legFF: .45}   // both hind feet, then both fore feet
   };
   function fourLegs(P, o) {
@@ -722,27 +731,36 @@ var CreatureMotion = (function () {
     return {cyc, drop: g, legs, L};
   }
   MODELS.quadruped = {
-    behaviours: ['stand', 'walk', 'bound'],
+    behaviours: ['stand', 'walk', 'bound', 'graze', 'sit', 'hop'],
     pad: [.45, .25, .12],
-    defaults: {gait: 'walk', strideHz: 1.1, duty: .64, step: .3, lift: .14, bendFore: -1, bendHind: 1, boundHz: 2.6, hop: .22, nod: .012, tailSway: 8, tailWave: 0, spine: 0, breathHz: .5, breath: .012, lookHz: .3, headTurn: 5, pitch: 1, swing: 14},
+    defaults: {gait: 'walk', strideHz: 1.1, duty: .64, step: .3, lift: .14, bendFore: -1, bendHind: 1, boundHz: 2.6, hop: .22, nod: .012, tailSway: 8, tailWave: 0, spine: 0, breathHz: .5, breath: .012, lookHz: .3, headTurn: 5, pitch: 1, swing: 14,
+      grazeAngle: 95, grazeReach: .06, chewHz: 1.6, hopEvery: 1.3, hopDur: .34, hopHeight: .12, hopLen: .5, earEvery: 3.1, whiskerHz: 7},
     pose(P) {
       const p = P.p, A = P.A, dir = P.dir, t = P.t, sd = P.seed, size = Math.max(A.W, A.H);
-      const ww = P.w('walk') + P.w('trot'), wb = P.w('bound'), mv = ww + wb;
+      const ww = P.w('walk') + P.w('trot'), wb = P.w('bound'), mv = ww + wb, wgz = P.w('graze'), whop = P.w('hop');
       const bounding = wb > ww, o = bounding ? {gait: 'bound', hz: p.boundHz * P.speed, duty: .3, step: p.step * 1.5, lift: p.lift * 2.2, move: mv} : {gait: P.w('trot') > P.w('walk') ? 'trot' : p.gait, hz: p.strideHz * P.speed, duty: p.duty, step: p.step, lift: p.lift, move: mv};
       const r = fourLegs(P, o), cyc = r.cyc, ph = TAU * cyc, g = r.drop;
       // trunk: sinks so every foot reaches, rocks between fore and hind support; in a bound it arcs through the air and the back flexes
       const air = bounding ? Math.max(0, Math.sin(Math.PI * clamp((fract(cyc) - .3) / .5, 0, 1))) : 0;
       const hopY = -p.hop * size * air * wb, flex = bounding ? Math.sin(ph + .6) * wb : 0;
-      P.move('body', 0, g.drop * (1 - wb) + hopY);
-      P.rot('body', dir * ((g.rear - g.front) / (size * .5) * p.pitch * (1 - wb) + 9 * DEG * flex) + noise(t * .2, sd) * .5 * DEG * (1 - mv));
+      // a short hop without visible legs (a sitting viscacha, a rabbit): crouch, spring up and forward in an arc, land and settle
+      const hc = fract(P.clock('hop', (whop > .02 ? 1 : 0) / p.hopEvery)), hd = p.hopDur / p.hopEvery, inAir = hc < hd ? hc / hd : -1;
+      const arc = inAir < 0 ? 0 : Math.sin(Math.PI * inAir), crouch = (smooth((hc - (1 - .16)) / .16) + (inAir < 0 ? 1 - smooth((hc - hd) / .1) : 0)) * whop;
+      if (whop > .02) { const st = (.07 * arc - .06 * crouch) * whop; P.lin('body', 1 - st * .6, 0, 0, 1 + st); if (inAir >= 0) P.out = p.hopLen * size / p.hopDur * whop; }
+      P.move('body', 0, g.drop * (1 - wb) + hopY - p.hopHeight * size * arc * whop);
+      P.rot('body', dir * ((g.rear - g.front) / (size * .5) * p.pitch * (1 - wb) + 9 * DEG * flex - 7 * DEG * (inAir < 0 ? 0 : Math.cos(Math.PI * inAir)) * whop) + noise(t * .2, sd) * .5 * DEG * (1 - mv));
       breathe(P, 'body', p.breathHz * (1 + 1.5 * mv), p.breath);
       // head: counter-moves to the trunk so the eyes stay level, nods once per fore step in a walk, looks about when standing
-      const look = sacc(t, p.lookHz, sd + 5, .3) * (1 - .6 * mv), nod = Math.sin(2 * ph + 1) * ww;
-      const neckMove = (s, oo) => { const k = smooth(s); oo[0] = dir * look * .01 * size * k; oo[1] = (nod * p.nod * size - g.drop * .5 * (1 - wb) - hopY * .15) * k; };
-      if (A.by.neck && A.by.neck.chain) { P.shift('neck', neckMove); P.bend('neck', s => -dir * 8 * DEG * flex * s); }
-      else if (P.has('neck')) P.rot('neck', dir * (2 * nod + look * 2 - 8 * flex) * DEG);
-      P.rot('head', dir * (look * p.headTurn + 2.5 * nod - 6 * flex) * DEG);
-      for (const n of ['earN', 'earF']) if (P.has(n)) P.rot(n, dir * 14 * DEG * bump(event(t, 3.1, sd + n.length, .22)));
+      const look = sacc(t, p.lookHz, sd + 5, .3) * (1 - .6 * mv) * (1 - .8 * wgz), nod = Math.sin(2 * ph + 1) * ww;
+      // grazing: the neck swings the head down to the ground, the muzzle works at the grass, and now and then the head comes up to look and chew
+      const up = bump(event(t, 9, sd + 21, 2.6)), down = wgz * (1 - .75 * smooth(up * 1.6)), chew = Math.sin(TAU * p.chewHz * t + sd) * wgz;
+      const neckMove = (s, oo) => { const k = smooth(s); oo[0] = dir * (look * .01 + p.grazeReach * .5 * down) * size * k; oo[1] = (nod * p.nod * size - g.drop * .5 * (1 - wb) - hopY * .15 + p.grazeReach * size * down) * k; };
+      if (A.by.neck && A.by.neck.chain) { P.shift('neck', neckMove); P.bend('neck', s => dir * (-8 * flex * s + (p.grazeAngle * down + 2.5 * chew * down) * smooth(s * 1.15)) * DEG); }
+      else if (P.has('neck')) P.rot('neck', dir * (2 * nod + look * 2 - 8 * flex + p.grazeAngle * down) * DEG);
+      P.rot('head', dir * (look * p.headTurn + 2.5 * nod - 6 * flex + 3 * chew * (1 - down * .5)) * DEG);
+      // ears flick one at a time; whiskers and nose quiver in short runs
+      for (const n of ['earN', 'earF']) if (P.has(n)) P.rot(n, dir * (14 * bump(event(t, p.earEvery, sd + (n === 'earN' ? 31 : 47), .22)) + 2 * noise(t * .7, sd + n.length)) * DEG);
+      if (P.has('whiskers')) P.rot('whiskers', dir * 4 * DEG * Math.sin(TAU * p.whiskerHz * t) * (.25 + .75 * bump(event(t, 2.2, sd + 33, .9))));
       // tail: hangs and sways with the stride; streams behind in a bound; a lazy flick now and then
       const flick = bump(event(t, 4.3, sd + 9, .5));
       if (A.by.tail && A.by.tail.chain) P.bend('tail', s => dir * ((p.tailSway * Math.sin(ph - 2.2 * s) * mv + 3 * noise(t * .5, sd + 4) + 12 * flick * Math.sin(TAU * 3 * t)) * s - 14 * flex * s + p.tailWave * Math.sin(ph - TAU * s) * mv * s) * DEG);
@@ -754,7 +772,7 @@ var CreatureMotion = (function () {
   MODELS.crocodilian = {
     behaviours: ['bask', 'walk'],
     pad: [.12, .3, .3],
-    defaults: {gait: 'trot', strideHz: .55, duty: .7, step: .34, lift: .1, bendFore: 1, bendHind: -1, tailWave: 9, headSway: 3, yaw: 1.6, breathHz: .1, breath: .02, swing: 12, jawHz: .05},
+    defaults: {gait: 'highwalk', strideHz: .32, duty: .78, step: .34, lift: .1, bendFore: 1, bendHind: -1, tailWave: 9, headSway: 3, yaw: 1.6, breathHz: .1, breath: .02, swing: 12, jawHz: .05},
     pose(P) {
       const p = P.p, A = P.A, dir = P.dir, t = P.t, sd = P.seed, mv = P.w('walk');
       const r = fourLegs(P, {gait: p.gait, hz: p.strideHz * P.speed, duty: p.duty, step: p.step, lift: p.lift, move: mv}), ph = TAU * r.cyc;
@@ -834,20 +852,33 @@ var CreatureMotion = (function () {
       P.swell(bodyName, s => 1 + .03 * br * Math.sin(Math.PI * clamp(s * 1.6, 0, 1)));
       // head: lifts and casts from side to side a little
       P.bend(bodyName, s => (4 * noise(t * .5, sd + 2) + 3 * Math.sin(TAU * cyc) * mv) * DEG * (1 - smooth(s / .2)));
-      const st = A.by[bodyName].chain; P.out = st ? st.len / p.waves * p.waveHz * P.speed * mv * .8 : 0;
+      // without slipping, a snake moves forward as fast as the wave runs back along it (Jayne 2020)
+      const st = A.by[bodyName].chain; P.out = st ? st.len / p.waves * p.waveHz * P.speed * mv : 0;
     }
   };
 
   // ---------------------------------------------------------------- perched birds: small quick head turns, tail flicks, feathers settling
   MODELS.percher = {
-    behaviours: ['perch', 'alert'],
-    pad: [.15, .15, .15],
-    defaults: {lookHz: 1.1, lookDur: .09, headTurn: 11, flickEvery: 3.2, flick: 16, breathHz: 1, breath: .012, wingFan: 2.5, neckSway: 6, bobEvery: 5},
+    behaviours: ['perch', 'alert', 'hop', 'peck'],
+    pad: [.2, .3, .15],
+    defaults: {lookHz: 1.1, lookDur: .09, headTurn: 11, flickEvery: 3.2, flick: 16, breathHz: 1, breath: .012, wingFan: 2.5, neckSway: 6, bobEvery: 5,
+      hopHz: 3.5, hopBout: 2.2, hopShare: .55, hopHeight: .1, hopLen: .45, peckAngle: 40, peckEvery: 2, pecks: 3, wingFlick: 13, wingEvery: 4.5},
     pose(P) {
-      const p = P.p, A = P.A, dir = P.dir, t = P.t, sd = P.seed, al = P.w('alert'), size = Math.max(A.W, A.H);
+      const p = P.p, A = P.A, dir = P.dir, t = P.t, sd = P.seed, al = P.w('alert'), whop = P.w('hop'), wpk = P.w('peck'), size = Math.max(A.W, A.H);
       breathe(P, 'body', p.breathHz, p.breath);
+      // ground birds: hops come in short runs with a pause between; each hop is a low arc with the legs tucked
+      const bt = fract(t / p.hopBout + hash(sd + 2)), hopping = smooth(bt / .06) * (1 - smooth((bt - p.hopShare) / .06)) * whop, hc = P.clock('hop', p.hopHz * P.speed * (hopping > .05 ? 1 : 0));
+      const arc = Math.abs(Math.sin(Math.PI * hc)) * hopping;
+      P.out = p.hopLen * size * p.hopHz * P.speed * hopping;
+      // pecking: the whole bird tips forward from the legs so the bill meets the ground, a few quick jabs, then up to look round
+      const pe = event(t, p.peckEvery, sd + 9, p.pecks * .26), jab = pe < 0 ? 0 : Math.pow(Math.abs(Math.sin(Math.PI * p.pecks * pe)), 1.5) * wpk, tip = (pe < 0 ? 0 : smooth(Math.sin(Math.PI * pe) * 3) * .45 + .55 * jab) * wpk;
+      P.rot('body', dir * (p.peckAngle * tip - 6 * arc) * DEG);
+      P.move('body', 0, -p.hopHeight * size * arc);
+      if (P.has('legs')) { P.rot('legs', -dir * (p.peckAngle * tip + 28 * arc) * DEG); P.lin('legs', 1, 0, 0, 1 - .3 * arc); }
+      // a quick lift of the folded wing now and then, more often when alert or hopping
+      if (P.has('wing')) { const wf = event(t, p.wingEvery / (1 + al + whop), sd + 10, .24); P.rot('wing', -dir * p.wingFlick * DEG * (wf < 0 ? 0 : Math.sin(Math.PI * wf) * Math.abs(Math.cos(TAU * wf)))); }
       // head: holds, then snaps to a new angle. Squeezing it along the bill line reads as a turn towards or away from the viewer.
-      const rate = p.lookHz * (1 + al), look = sacc(t, rate, sd + 1, p.lookDur), turn = sacc(t, rate * .7, sd + 2, p.lookDur);
+      const rate = p.lookHz * (1 + al), look = sacc(t, rate, sd + 1, p.lookDur) * (1 - tip) - 1.2 * tip, turn = sacc(t, rate * .7, sd + 2, p.lookDur);
       const hd = A.by.head;
       if (hd && hd.chain) P.bend('head', s => dir * p.headTurn * look * DEG * smooth(s));
       else if (hd) { P.rot('head', dir * p.headTurn * look * DEG); const bx = hd.d.bill ? hd.d.bill[0] - hd.pivot[0] : dir, by = hd.d.bill ? hd.d.bill[1] - hd.pivot[1] : 0, bl = Math.hypot(bx, by) || 1; P.squash('head', bx / bl, by / bl, 1 - .1 * Math.max(0, turn), 0); }
@@ -857,7 +888,7 @@ var CreatureMotion = (function () {
       const tl = A.by.tail, tailA = dir * (p.flick * flick + 2 * noise(t * .6, sd + 5)) * DEG;
       if (tl && tl.chain) P.bend('tail', s => tailA * s); else if (tl) P.rot('tail', tailA);
       // whole bird: a small bob when the tail flicks; settles between
-      const bob = bump(event(t, p.bobEvery, sd + 6, .35));
+      const bob = bump(event(t, p.bobEvery, sd + 6, .35)) * (1 - whop) * (1 - wpk);
       P.move('body', 0, .012 * size * bob); P.rot('body', dir * (-1.5 * bob + .5 * noise(t * .3, sd + 7)) * DEG);
       // spread wings (anhingas and cormorants drying): the wings ease in and out and shiver now and then
       const shiver = bump(event(t, 6.5, sd + 8, 1.1));
