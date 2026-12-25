@@ -25,7 +25,7 @@ async function realPhotos(lat, lng, maxMeters) {
     if (run !== SV.run) return false;
     SV.pano = new google.maps.StreetViewPanorama($('svpano'), {pano: data.location.pano, pov: {heading: 0, pitch: 0}, addressControl: false, fullscreenControl: false, motionTracking: false});
     SV.pano.addListener('pano_changed', () => { clearTimeout(SV.t); SV.t = setTimeout(svWildlife, 700); });
-    $('svmsg').hidden = true; svCaption(data); svAlternatives(svc, lat, lng, run);
+    $('svmsg').hidden = true; svCaption(data); svAlternatives(svc, lat, lng, run); $('svcount').textContent = ''; SV.t = setTimeout(svWildlife, 1500);
     return true;
   } catch (e) {
     if (run === SV.run) $('svmsg').textContent = 'No real 360° photos were found within ' + svDist(maxMeters || 5000) + ' of this spot.';
@@ -52,12 +52,12 @@ async function svAlternatives(svc, lat, lng, run) {
 async function svWildlife() {
   if (!SV.pano || $('sv').hidden) return;
   const pos = SV.pano.getPosition(); if (!pos) return;
-  const here = [pos.lat(), pos.lng()], id = SV.pano.getPano();
-  for (const m of SV.pins) m.setMap(null); SV.pins = [];
+  const here = [pos.lat(), pos.lng()], id = SV.pano.getPano(), wr = SV.wrun = (SV.wrun || 0) + 1;
   let res = [];
   try { const r = await fetch(`https://api.inaturalist.org/v1/observations?lat=${here[0].toFixed(5)}&lng=${here[1].toFixed(5)}&radius=1.5&photos=true&geo=true&quality_grade=research&per_page=200&order_by=votes&locale=en`);
     if (r.ok) res = (await r.json()).results || []; } catch (e) {}
-  if (!SV.pano || SV.pano.getPano() !== id) return;
+  if (!SV.pano || SV.pano.getPano() !== id || wr !== SV.wrun) return;
+  for (const m of SV.pins) m.setMap(null); SV.pins = [];
   const cand = [];
   for (const o of res) { const g = o.geojson && o.geojson.coordinates, ph = o.photos && o.photos[0]; if (!g || o.obscured || !ph || !/^https:\/\//.test(ph.url || '')) continue;
     const [d, b] = svMeters(here, [g[1], g[0]]); cand.push({o, d, b, url: ph.url}); }
