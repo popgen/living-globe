@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Living globe</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: satellite globe fills the screen; a field-guide panel docks right (bottom sheet on phones). */
+:root{
+  --space:#05080c; --panel:#0e1512f2; --panel-solid:#0e1512; --line:#24332c;
+  --ink:#eef3ee; --muted:#9fb0a6; --leaf:#8fd694; --leaf-ink:#06210c; --chip:#17221d;
+  --display:"Fraunces",Georgia,serif; --body:"Inter",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;background:var(--space);color:var(--ink);font:14px/1.45 var(--body);overflow:hidden}
+#map{position:absolute;inset:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--leaf);outline-offset:2px}
+
+#top{position:absolute;left:12px;top:12px;z-index:3;display:flex;flex-direction:column;gap:8px;max-width:min(360px,calc(100vw - 24px))}
+.brand{font:600 20px/1 var(--display);letter-spacing:.01em;text-shadow:0 1px 8px #000}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+.pill{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 11px;font-size:12.5px;backdrop-filter:blur(6px)}
+.pill[aria-pressed="true"]{background:var(--leaf);color:var(--leaf-ink);border-color:var(--leaf);font-weight:600}
+
+#panel{position:absolute;z-index:4;right:12px;top:12px;bottom:12px;width:min(400px,calc(100vw - 24px));
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;backdrop-filter:blur(8px);overflow:hidden}
+#panel header{padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+#panel h1{font:600 19px/1.2 var(--display);margin:0 0 2px;text-wrap:balance}
+#where{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums}
+#cats{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+#cats button{flex:none;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:12.5px;white-space:nowrap}
+#cats button[aria-pressed="true"]{background:var(--leaf);color:var(--leaf-ink);border-color:var(--leaf);font-weight:600}
+#status{padding:10px 16px 0;color:var(--muted);font-size:12.5px;min-height:1.2em}
+#list{flex:1;overflow-y:auto;padding:10px 16px 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px;align-content:start;grid-auto-rows:max-content}
+.card{background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:0;text-align:left;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card img,.card .noimg{width:100%;aspect-ratio:1;object-fit:cover;background:#1d2a24;display:block;flex:none}
+.card .t{padding:7px 8px 8px;min-width:0}
+.card .n{font-weight:600;font-size:12.5px;line-height:1.25;overflow-wrap:anywhere}
+.card .s{font-style:italic;color:var(--muted);font-size:11.5px;overflow-wrap:anywhere}
+.card .c{color:var(--muted);font-size:11px;margin-top:2px}
+#hint{grid-column:1/-1;color:var(--muted);padding:18px 4px;font-size:13.5px;line-height:1.55}
+#hint b{color:var(--ink)}
+#foot{padding:8px 16px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+#foot a,#detail a{color:var(--leaf)}
+
+#detail{position:absolute;inset:0;background:var(--panel-solid);display:flex;flex-direction:column;overflow-y:auto}
+#detail img{width:100%;max-height:52%;object-fit:cover;background:#1d2a24}
+#detail .body{padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+#detail h2{font:600 22px/1.15 var(--display);margin:0}
+#detail .s{font-style:italic;color:var(--muted)}
+#detail .credit{font-size:11px;color:var(--muted)}
+#back{align-self:flex-start;margin:10px 16px 0;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+#toggle{display:none}
+
+.sub{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-shadow:0 1px 6px #000;margin-top:2px}
+#b-stand{border-color:var(--leaf);color:var(--leaf)}
+#ground{position:fixed;inset:0;z-index:20;background:#bcd7ea}
+#gcanvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#gexit{position:absolute;left:12px;top:12px}
+#gwalk{position:absolute;right:16px;bottom:64px;padding:16px 20px;font-weight:600;touch-action:none;user-select:none}
+#ghelp{position:absolute;left:12px;right:12px;bottom:12px;text-align:center;font-size:12px;color:#fff;text-shadow:0 1px 4px #000;pointer-events:none}
+#gmsg{position:absolute;left:50%;top:60px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px;max-width:calc(100vw - 32px);text-align:center}
+#gtag{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12.5px;max-width:calc(100vw - 150px);pointer-events:none}
+#gcard{position:absolute;left:12px;top:60px;width:min(300px,calc(100vw - 24px));background:var(--panel-solid);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+#gcard h2{font:600 19px/1.15 var(--display);margin:0}
+#gcard .s{font-style:italic;color:var(--muted)}
+#gcard a{color:var(--leaf)}
+
+#g360{position:absolute;right:12px;top:12px}
+#sv{position:fixed;inset:0;z-index:30;background:#0b100e}
+#svpano{position:absolute;inset:0}
+#svexit{position:absolute;left:12px;top:12px;z-index:2}
+#svmsg,#svkey{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;background:var(--panel-solid);border:1px solid var(--line);border-radius:12px;padding:16px;width:min(420px,calc(100vw - 32px))}
+#svkey{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+#svkey span{color:var(--muted);font-size:13px}
+#svkey input{width:100%;font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--ink)}
+
+#fatal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:50;background:#2a1512;border:1px solid #a4553f;color:#ffe9e2;border-radius:12px;padding:16px 18px;width:min(460px,calc(100vw - 32px));font-size:14px;line-height:1.5}
+
+@media (max-width:720px){
+  #panel{left:0;right:0;top:auto;bottom:0;width:auto;height:52%;border-radius:14px 14px 0 0;border-width:1px 0 0}
+  #panel.min{height:auto}
+  #panel.min #cats,#panel.min #status,#panel.min #list,#panel.min #foot{display:none}
+  #toggle{display:block;position:absolute;right:12px;top:12px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px}
+  #panel header{padding-right:84px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="map" aria-label="Satellite globe"></div>
+<div id="fatal" hidden></div>
+
+<div id="top">
+  <div class="brand">Living globe</div>
+  <div class="row" id="places"></div>
+  <div class="row">
+    <button class="pill" id="b-relief" aria-pressed="true">3D relief</button>
+    <button class="pill" id="b-labels" aria-pressed="false">Place names</button>
+    <button class="pill" id="b-tilt" aria-pressed="false">Tilt view</button>
+    <button class="pill" id="b-stand">Stand here</button>
+    <button class="pill" id="b-360">Real 360° photos</button>
+  </div>
+  <div class="sub">Walk around on the ground</div>
+  <div class="row" id="gplaces"></div>
+</div>
+
+<aside id="panel" aria-live="polite">
+  <header>
+    <h1 id="title">What lives here</h1>
+    <div id="where">Zoom in on any spot to see its wildlife</div>
+    <button id="toggle">Hide</button>
+  </header>
+  <div id="cats" role="toolbar" aria-label="Kind of life"></div>
+  <div id="status"></div>
+  <div id="list"></div>
+  <div id="foot">Species records and photos: <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a> community. Imagery: Esri, Maxar, Earthstar Geographics.</div>
+  <div id="detail" hidden></div>
+</aside>
+
+<script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script>
+function fatal(msg){ const d=document.getElementById('fatal'); if(!d.hidden) return; d.textContent=msg; d.hidden=false; }
+window.addEventListener('error', e => { if (e.message) fatal('Something went wrong: ' + e.message + (e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : '')); });
+if (!window.maplibregl) { fatal('The map engine could not load. This usually means the file is being shown in a preview that blocks outside sites. Download the file and open it in Chrome, Edge or Safari with an internet connection.'); throw new Error('map engine missing'); }
+const CATS = [
+  {id:'fish',    label:'Fish',        q:'iconic_taxa=Actinopterygii'},
+  {id:'plants',  label:'Trees & plants', q:'iconic_taxa=Plantae'},
+  {id:'flowers', label:'In flower',   q:'iconic_taxa=Plantae&term_id=12&term_value_id=13'},
+  {id:'fruits',  label:'In fruit',    q:'iconic_taxa=Plantae&term_id=12&term_value_id=14'},
+  {id:'insects', label:'Insects',     q:'iconic_taxa=Insecta'},
+  {id:'birds',   label:'Birds',       q:'iconic_taxa=Aves'},
+  {id:'mammals', label:'Mammals',     q:'iconic_taxa=Mammalia'},
+  {id:'reptiles',label:'Reptiles',    q:'iconic_taxa=Reptilia'},
+  {id:'amphib',  label:'Amphibians',  q:'iconic_taxa=Amphibia'},
+  {id:'spiders', label:'Spiders',     q:'iconic_taxa=Arachnida'},
+  {id:'mollusk', label:'Snails & shellfish', q:'iconic_taxa=Mollusca'},
+  {id:'fungi',   label:'Fungi',       q:'iconic_taxa=Fungi'},
+  {id:'other',   label:'Other animals', q:'iconic_taxa=Animalia'}
+];
+const PLACES = [
+  ['Amazon, Peru', -76.36, -6.49, 11.5],
+  ['Great Barrier Reef', 145.78, -16.75, 10.5],
+  ['Serengeti', 34.83, -2.33, 10],
+  ['Borneo', 117.6, 5.05, 10.5],
+  ['Yellowstone', -110.5, 44.6, 10],
+  ['Whole Earth', -60, -5, 1.6]
+];
+const MIN_ZOOM = 7;       // below this the view covers too much ground to mean "this area"
+const $ = id => document.getElementById(id);
+let cat = 'fish', ctl = null, timer = null;
+const cache = new Map();
+
+const map = new maplibregl.Map({
+  container:'map', center:[-60,-5], zoom:1.6, maxPitch:80, attributionControl:false,
+  style:{
+    version:8, projection:{type:'globe'},
+    sources:{
+      sat:{type:'raster', tileSize:256, maxzoom:19,
+        tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],
+        attribution:'Imagery © Esri, Maxar, Earthstar Geographics'},
+      names:{type:'raster', tileSize:256, maxzoom:19,
+        tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}']},
+      dem:{type:'raster-dem', encoding:'terrarium', tileSize:256, maxzoom:14,
+        tiles:['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],
+        attribution:'Terrain: Mapzen / AWS'}
+    },
+    layers:[
+      {id:'space', type:'background', paint:{'background-color':'#05080c'}},
+      {id:'sat', type:'raster', source:'sat'},
+      {id:'names', type:'raster', source:'names', layout:{visibility:'none'}}
+    ],
+    sky:{'atmosphere-blend':['interpolate',['linear'],['zoom'],0,1,5,1,8,0]}
+  }
+});
+map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'bottom-left');
+map.addControl(new maplibregl.AttributionControl({compact:true}), 'bottom-left');
+let tileFails = 0, tileOK = false;
+map.on('data', e => { if (e.dataType === 'source' && e.tile) tileOK = true; });
+map.on('error', e => { if (tileOK) return; if (++tileFails === 6) fatal('The satellite imagery is not loading. If you are looking at this inside a preview pane, download the file and open it in a normal browser window instead. Otherwise check the internet connection.'); });
+map.on('load', () => { try { map.setTerrain({source:'dem', exaggeration:1.3}); } catch(e){} });
+map.on('moveend', () => { clearTimeout(timer); timer = setTimeout(refresh, 450); });
+
+// ---- controls
+for (const [name,lng,lat,z] of PLACES) {
+  const b = document.createElement('button'); b.className = 'pill'; b.textContent = name;
+  b.onclick = () => map.flyTo({center:[lng,lat], zoom:z, pitch: z>5?50:0, duration:6000, essential:true});
+  $('places').append(b);
+}
+for (const c of CATS) {
+  const b = document.createElement('button'); b.textContent = c.label; b.dataset.id = c.id;
+  b.setAttribute('aria-pressed', c.id===cat);
+  b.onclick = () => { cat = c.id; for (const x of $('cats').children) x.setAttribute('aria-pressed', x.dataset.id===cat); refresh(); };
+  $('cats').append(b);
+}
+const press = (b,on) => b.setAttribute('aria-pressed', on);
+$('b-relief').onclick = e => { const on = !map.getTerrain(); map.setTerrain(on ? {source:'dem', exaggeration:1.3} : null); press(e.currentTarget,on); };
+$('b-labels').onclick = e => { const on = map.getLayoutProperty('names','visibility')==='none'; map.setLayoutProperty('names','visibility', on?'visible':'none'); press(e.currentTarget,on); };
+$('b-tilt').onclick = e => { const on = map.getPitch() < 30; map.easeTo({pitch:on?60:0, duration:900}); press(e.currentTarget,on); };
+$('toggle').onclick = e => { const m = $('panel').classList.toggle('min'); e.currentTarget.textContent = m ? 'Show' : 'Hide'; };
+
+// ---- species lookup
+function viewRadiusKm() {
+  const b = map.getBounds(), c = map.getCenter();
+  const km = Math.abs(b.getEast() - b.getWest()) / 2 * 111.32 * Math.cos(c.lat * Math.PI / 180);
+  return Math.max(1, Math.min(150, Math.round(km)));
+}
+const fmt = (v,pos,neg) => Math.abs(v).toFixed(3) + '° ' + (v >= 0 ? pos : neg);
+
+function hint(html) { const d = document.createElement('div'); d.id = 'hint'; d.innerHTML = html; $('list').replaceChildren(d); }
+
+async function lookup(c, lat, lng, km, signal) {
+  const key = [c.id, lat.toFixed(2), lng.toFixed(2), km].join('|');
+  if (cache.has(key)) return cache.get(key);
+  const url = 'https://api.inaturalist.org/v1/observations/species_counts?' + c.q +
+    `&lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&radius=${km}&quality_grade=research&per_page=40&locale=en`;
+  const r = await fetch(url, {signal});
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const j = await r.json();
+  const out = {total: j.total_results || 0, items: j.results || []};
+  cache.set(key, out);
+  return out;
+}
+
+async function refresh() {
+  $('detail').hidden = true;
+  if (ctl) ctl.abort();
+  const z = map.getZoom(), c = map.getCenter();
+  if (z < MIN_ZOOM) {
+    $('title').textContent = 'What lives here';
+    $('where').textContent = 'Zoom in on any spot to see its wildlife';
+    $('status').textContent = '';
+    hint('Spin the globe and <b>zoom in</b> on a river, forest, reef or mountainside. Once you are close, this panel fills with the species actually recorded there, with photos. Or pick a place at the top left.');
+    return;
+  }
+  const C = CATS.find(x => x.id === cat);
+  let km = viewRadiusKm();
+  $('title').textContent = C.label + ' recorded here';
+  $('where').textContent = `${fmt(c.lat,'N','S')}, ${fmt(c.lng,'E','W')} · within ${km} km`;
+  $('status').textContent = 'Looking up records…';
+  ctl = new AbortController();
+  try {
+    let res = await lookup(C, c.lat, c.lng, km, ctl.signal), widened = false;
+    if (!res.items.length && km < 150) {
+      km = Math.min(150, km * 4); widened = true;
+      res = await lookup(C, c.lat, c.lng, km, ctl.signal);
+    }
+    if (!res.items.length) {
+      $('status').textContent = '';
+      hint(`No verified ${C.label.toLowerCase()} records within ${km} km of this spot yet. That means nobody has logged one here, not that none live here. Try another kind of life, or a spot nearer a trail, town or park.`);
+      return;
+    }
+    $('where').textContent = `${fmt(c.lat,'N','S')}, ${fmt(c.lng,'E','W')} · within ${km} km`;
+    $('status').textContent = (widened ? 'Nothing logged in view, so the search was widened. ' : '') +
+      `${res.total.toLocaleString()} species recorded` + (res.total > res.items.length ? `, showing the ${res.items.length} most often seen` : '');
+    $('list').replaceChildren(...res.items.map(card));
+    $('list').scrollTop = 0;
+  } catch (e) {
+    if (e.name === 'AbortError') return;
+    $('status').textContent = '';
+    hint('Could not reach the species database just now. Check the connection, then move the map a little to try again.');
+  }
+}
+
+function card(it) {
+  const t = it.taxon || {}, p = t.default_photo;
+  const b = document.createElement('button'); b.className = 'card';
+  let im;
+  if (p && /^https:\/\//.test(p.medium_url || p.square_url || '')) {
+    im = document.createElement('img'); im.loading = 'lazy'; im.alt = ''; im.src = p.medium_url || p.square_url;
+  } else { im = document.createElement('div'); im.className = 'noimg'; }
+  const box = document.createElement('div'); box.className = 't';
+  const n = document.createElement('div'); n.className = 'n'; n.textContent = t.preferred_common_name || t.name || 'Unnamed';
+  const s = document.createElement('div'); s.className = 's'; s.textContent = t.preferred_common_name ? (t.name || '') : '';
+  const k = document.createElement('div'); k.className = 'c'; k.textContent = it.count + (it.count === 1 ? ' sighting' : ' sightings');
+  box.append(n, s, k); b.append(im, box);
+  b.onclick = () => showDetail(it);
+  return b;
+}
+
+function showDetail(it) {
+  const t = it.taxon || {}, p = t.default_photo, d = $('detail');
+  const back = document.createElement('button'); back.id = 'back'; back.textContent = '← Back to list';
+  back.onclick = () => { d.hidden = true; };
+  const kids = [back];
+  if (p && /^https:\/\//.test(p.medium_url || '')) {
+    const im = document.createElement('img'); im.alt = t.preferred_common_name || t.name || ''; im.src = p.medium_url.replace('/medium.', '/large.');
+    im.onerror = () => { im.onerror = null; im.src = p.medium_url; };
+    kids.push(im);
+  }
+  const body = document.createElement('div'); body.className = 'body';
+  const h = document.createElement('h2'); h.textContent = t.preferred_common_name || t.name || 'Unnamed';
+  const s = document.createElement('div'); s.className = 's'; s.textContent = t.name || '';
+  const k = document.createElement('div'); k.textContent = `${it.count} verified ${it.count === 1 ? 'sighting' : 'sightings'} in this area` +
+    (t.observations_count ? ` · ${t.observations_count.toLocaleString()} worldwide` : '');
+  body.append(h, s, k);
+  if (t.id) { const a = document.createElement('a'); a.href = 'https://www.inaturalist.org/taxa/' + encodeURIComponent(t.id); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Photos, range map and more on iNaturalist'; body.append(a); }
+  const wiki = (t.wikipedia_url || '').replace(/^http:\/\//, 'https://');
+  if (/^https:\/\/[a-z-]+\.wikipedia\.org\//.test(wiki)) { const a = document.createElement('a'); a.href = wiki; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Read about it on Wikipedia'; body.append(a); }
+  if (p && p.attribution) { const c = document.createElement('div'); c.className = 'credit'; c.textContent = 'Photo: ' + p.attribution; body.append(c); }
+  kids.push(body);
+  d.replaceChildren(...kids); d.hidden = false; d.scrollTop = 0;
+}
+
+refresh();
+</script>
+<div id="ground" hidden>
+  <canvas id="gcanvas"></canvas>
+  <div id="gmsg"></div>
+  <div id="gtag" hidden></div>
+  <button class="pill" id="gexit">← Back to the globe</button>
+  <button class="pill" id="gwalk">Hold to walk</button>
+  <div id="ghelp">Drag to look around · W A S D or arrow keys to walk · Shift to run · tap an animal or plant</div>
+  <div id="gcard" hidden></div>
+  <button class="pill" id="g360">Real 360° photos near here</button>
+</div>
+<div id="sv" hidden>
+  <div id="svpano"></div>
+  <button class="pill" id="svexit">← Back</button>
+  <div id="svmsg" hidden></div>
+  <form id="svkey" hidden>
+    <b>Real 360° photos need a Google Maps key</b>
+    <span>Street-level 360° photos come from Google Street View, which only works with your own Google Maps key (Maps JavaScript API enabled). Paste it once and this browser remembers it.</span>
+    <input id="svinput" type="text" autocomplete="off" placeholder="Google Maps API key" aria-label="Google Maps API key">
+    <button class="pill" type="submit">Save key and look</button>
+  </form>
+</div>
+<script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+// ---------- Ground view: real terrain + satellite drape + locally recorded species ----------
+const G = {run:false};
+const gimg = url => new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = () => rej(new Error('tile')); i.src = url; });
+const gmsg = t => { $('gmsg').textContent = t; $('gmsg').hidden = !t; };
+
+// ---------- Species-informed vegetation ----------
+const FAM = { palm:[48867], conifer:[47562,47374,49382,70279,47556],
+  tree:[47852,49155,47567,58321,50998,48809,51816,53724,48874,48377,48165,54497,53548,47733,48877,50899,62970,49585,62825,60337,68691,64517,62890,49663,53581,71506,53781,70248,57279],
+  tropTree:[47122,48797,50623,51885], shrub:[47693,48889,133387], skip:[47434,47903] };
+const RX_PALM = /\bpalms?\b/i, RX_CON = /\b(pine|fir|spruce|cedar|cypress|juniper|larch|hemlock|redwood|sequoia|yew)s?\b/i,
+  RX_TREE = /\b(tree|oak|maple|birch|willow|poplar|aspen|cottonwood|fig|ceiba|kapok|mahogany|acacia|eucalyptus|elm|beech|alder|walnut|hickory|cecropia|balsa|mango|guava|cacao|teak|ebony|baobab|mangrove|laurel|magnolia|sycamore|chestnut|linden|olive|locust|mesquite)s?\b/i,
+  RX_SHRUB = /\b(shrub|bush)\b/i;
+function plantForm(t, tropical) {
+  const a = t.ancestor_ids || [], has = l => l.some(id => a.includes(id)), nm = t.preferred_common_name || '';
+  if (has(FAM.skip)) return null;
+  if (has(FAM.palm) || RX_PALM.test(nm)) return 'palm';
+  if (has(FAM.conifer) || RX_CON.test(nm)) return 'conifer';
+  if (has(FAM.tree) || RX_TREE.test(nm) || (tropical && has(FAM.tropTree))) return tropical ? 'tropical' : 'round';
+  if (has(FAM.shrub) || RX_SHRUB.test(nm)) return 'shrub';
+  return null;
+}
+// iNaturalist serves only openly licensed photos in a way 3D graphics can use; find one per species
+async function openPhotos(taxa) {
+  const out = {}, need = [];
+  for (const t of taxa) { const u = t.default_photo && (t.default_photo.medium_url || t.default_photo.square_url); if (u && u.includes('inaturalist-open-data')) out[t.id] = u; else if (t.id) need.push(t.id); }
+  for (let i = 0; i < need.length && i < 90; i += 30) {
+    try { const j = await (await fetch('https://api.inaturalist.org/v1/taxa/' + need.slice(i, i + 30).join(','))).json();
+      for (const t of j.results || []) { const p = (t.taxon_photos || []).map(x => x.photo).find(p => p && /inaturalist-open-data/.test(p.medium_url || '')); if (p) out[t.id] = p.medium_url; }
+    } catch (e) {}
+  }
+  return out;
+}
+function foliageColor(im, fallback) {
+  try { const c = document.createElement('canvas'); c.width = c.height = 24; const x = c.getContext('2d'); x.drawImage(im, 0, 0, 24, 24);
+    const d = x.getImageData(0, 0, 24, 24).data; let r = 0, g = 0, b = 0, k = 0;
+    for (let i = 0; i < d.length; i += 4) if (d[i+1] > d[i] * .95 && d[i+1] > d[i+2] * 1.05) { r += d[i]; g += d[i+1]; b += d[i+2]; k++; }
+    if (k < 30) return fallback;
+    const col = new THREE.Color().setRGB(r/k/255, g/k/255, b/k/255, THREE.SRGBColorSpace), h = {}; col.getHSL(h);
+    return col.setHSL(Math.min(.42, Math.max(.17, h.h)), Math.min(.7, Math.max(.3, h.s)), Math.min(.5, Math.max(.24, h.l)));
+  } catch (e) { return fallback; }
+}
+const FORM_COLOR = {tropical:0x2f6b2a, round:0x4a7a35, conifer:0x2a5238, palm:0x4f8a3a, shrub:0x5a8440};
+async function floraFor(lat, lng) {
+  const tropical = Math.abs(lat) < 23.5; let trees = [], shrubs = [];
+  for (const km of [25, 90]) {
+    const r = await fetch(`https://api.inaturalist.org/v1/observations/species_counts?iconic_taxa=Plantae&lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&radius=${km}&quality_grade=research&per_page=200&locale=en`);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    trees = []; shrubs = [];
+    for (const it of (await r.json()).results || []) { const f = plantForm(it.taxon || {}, tropical); if (f) (f === 'shrub' ? shrubs : trees).push({it, form: f, w: Math.sqrt(it.count), color: new THREE.Color(FORM_COLOR[f])}); }
+    if (trees.length >= 4) break;
+  }
+  trees = trees.slice(0, 25); shrubs = shrubs.slice(0, 8);
+  const all = trees.concat(shrubs), urls = await openPhotos(all.map(s => s.it.taxon));
+  await Promise.race([Promise.allSettled(all.map(async s => { const u = urls[s.it.taxon.id]; if (u) { s.img = await gimg(u); s.color = foliageColor(s.img, s.color); } })), new Promise(r => setTimeout(r, 6000))]);
+  return {trees, shrubs};
+}
+function gmerge(list) {
+  let n = 0; list = list.map(g => g.index ? g.toNonIndexed() : g); list.forEach(g => n += g.attributes.position.count);
+  const P = new Float32Array(n*3), Nn = new Float32Array(n*3), U = new Float32Array(n*2); let o = 0;
+  for (const g of list) { P.set(g.attributes.position.array, o*3); Nn.set(g.attributes.normal.array, o*3); U.set(g.attributes.uv.array, o*2); o += g.attributes.position.count; }
+  const m = new THREE.BufferGeometry();
+  m.setAttribute('position', new THREE.BufferAttribute(P, 3)); m.setAttribute('normal', new THREE.BufferAttribute(Nn, 3)); m.setAttribute('uv', new THREE.BufferAttribute(U, 2));
+  return m;
+}
+function treeForms() {
+  const T = THREE;
+  const cyl = (r0, r1, h) => { const g = new T.CylinderGeometry(r0, r1, h, 7); g.translate(0, h/2, 0); return g; };
+  const cone = (r, h, y) => { const g = new T.ConeGeometry(r, h, 9); g.translate(0, y, 0); return g; };
+  const blob = (x, y, z, sx, sy, sz, s) => { const g = new T.IcosahedronGeometry(1, 1), p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const a = p.getX(i), b = p.getY(i), c = p.getZ(i), k = 1 + .2 * Math.sin(a*5 + s) * Math.cos(b*4 + s*2) + .1 * Math.sin(c*7 + s*3); p.setXYZ(i, a*k*sx + x, b*k*sy + y, c*k*sz + z); }
+    const u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * 3, u.getY(i) * 2); return g; };
+  const frond = (ang, tilt, len) => { const g = new T.PlaneGeometry(.085, len, 1, 5); g.translate(0, len/2, 0); const p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const y = p.getY(i); p.setZ(i, y * y * 1.6); }
+    g.rotateX(tilt); g.rotateY(ang); g.translate(0, .86, 0); g.computeVertexNormals(); return g; };
+  const fr = []; for (let i = 0; i < 8; i++) fr.push(frond(i * .785, .85, .36)); for (let i = 0; i < 5; i++) fr.push(frond(i * 1.257 + .4, .35, .28));
+  return {
+    tropical:{trunk:cyl(.012,.026,.68), crown:gmerge([blob(0,.8,0,.34,.15,.34,1), blob(.2,.72,.05,.2,.11,.2,2), blob(-.18,.73,.12,.2,.1,.2,3), blob(.02,.71,-.22,.2,.1,.2,4), blob(-.05,.7,.2,.17,.09,.17,5)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.36,.15,.36,36,.2,7)},
+    round:{trunk:cyl(.022,.04,.48), crown:gmerge([blob(0,.7,0,.28,.28,.28,1), blob(.17,.58,.04,.19,.18,.19,2), blob(-.15,.6,.1,.19,.17,.19,3), blob(0,.57,-.17,.18,.17,.18,4)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.3,.28,.3,36,.2,11)},
+    conifer:{trunk:cyl(.018,.03,.3), crown:gmerge([cone(.24,.42,.42), cone(.18,.36,.64), cone(.11,.3,.85)]), h:[12,30], bark:0x4d3b2e},
+    palm:{trunk:cyl(.011,.02,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true},
+    shrub:{trunk:cyl(.02,.03,.3), crown:gmerge([blob(0,.55,0,.5,.42,.5,1), blob(.3,.4,.1,.35,.3,.35,2), blob(-.28,.42,-.1,.35,.3,.35,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.5,0,.55,.42,.55,22,.42,13)}
+  };
+}
+function leafTexture() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#6f6f6f'; x.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 1500; i++) { const v = 110 + Math.random() * 145 | 0; x.fillStyle = `rgb(${v},${v},${v})`; x.beginPath(); x.ellipse(Math.random()*256, Math.random()*256, 3 + Math.random()*5, 1.5 + Math.random()*2.5, Math.random()*3.14, 0, 6.283); x.fill(); }
+  for (let i = 0; i < 260; i++) { x.fillStyle = 'rgba(20,20,20,.55)'; x.beginPath(); x.arc(Math.random()*256, Math.random()*256, 1 + Math.random()*3, 0, 6.283); x.fill(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+function groundDetail() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#a0a0a0'; x.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 5000; i++) { const v = 90 + Math.random() * 150 | 0; x.fillStyle = `rgb(${v},${v},${v})`; const px = Math.random()*256, py = Math.random()*256; x.fillRect(px, py, 1 + Math.random()*2, 1 + Math.random()*5); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; return t;
+}
+
+// ---------- Photo-textured foliage, grass, sky, water ----------
+function leafCluster(im, base) {
+  const S = 256, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d', {willReadFrequently: true});
+  const hs = {}; base.getHSL(hs);
+  const paint = () => { x.fillStyle = `hsl(${hs.h*360},${hs.s*100}%,${hs.l*70}%)`; x.fillRect(0, 0, S, S);
+    for (let i = 0; i < 1100; i++) { x.fillStyle = `hsl(${hs.h*360 + (Math.random()-.5)*16},${hs.s*100}%,${hs.l*100*(.55 + Math.random()*.9)}%)`; x.beginPath(); x.ellipse(Math.random()*S, Math.random()*S, 5 + Math.random()*8, 2 + Math.random()*3, Math.random()*3.14, 0, 6.283); x.fill(); } };
+  let real = false;
+  if (im) { try { const s = Math.min(im.width, im.height) * .8; x.drawImage(im, (im.width - s)/2, (im.height - s)/2, s, s, 0, 0, S, S);
+      const d = x.getImageData(0, 0, S, S), a = d.data; let r = 0, g = 0, b = 0, k = 0;
+      for (let i = 0; i < a.length; i += 4) if (a[i+1] > a[i]*.95 && a[i+1] > a[i+2]*1.05) { r += a[i]; g += a[i+1]; b += a[i+2]; k++; }
+      if (k > S*S*.25) { r /= k; g /= k; b /= k; // keep the real leaves; repaint sky, flowers and bark in the plant's own green
+        for (let i = 0; i < a.length; i += 4) if (!(a[i+1] > a[i]*.95 && a[i+1] > a[i+2]*1.05)) { const v = .55 + Math.random()*.6; a[i] = r*v; a[i+1] = g*v; a[i+2] = b*v; }
+        x.putImageData(d, 0, 0); real = true; } } catch (e) {} }
+  if (!real) paint();
+  const m = document.createElement('canvas'); m.width = m.height = S; const mx = m.getContext('2d'); mx.fillStyle = '#fff';
+  for (let i = 0; i < 80; i++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*104; mx.beginPath(); mx.ellipse(128 + Math.cos(a)*r, 128 + Math.sin(a)*r, 13 + Math.random()*13, 5 + Math.random()*6, Math.random()*3.14, 0, 6.283); mx.fill(); }
+  x.globalCompositeOperation = 'destination-in'; x.drawImage(m, 0, 0); x.globalCompositeOperation = 'source-over';
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.userData = {real}; return t;
+}
+function leafCards(cx, cy, cz, rx, ry, rz, n, sz, seed) {
+  const gs = []; let s = seed; const rnd = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+  for (let i = 0; i < n; i++) { const g = new THREE.PlaneGeometry(sz*(.8 + rnd()*.6), sz*(.8 + rnd()*.6)); g.rotateX((rnd() - .5)*1.8); g.rotateY(rnd()*6.283);
+    const th = rnd()*6.283, ph = Math.acos(2*rnd() - 1), r = .9 + rnd()*.35; g.translate(cx + rx*r*Math.sin(ph)*Math.cos(th), cy + ry*r*Math.cos(ph), cz + rz*r*Math.sin(ph)*Math.sin(th)); gs.push(g); }
+  const m = gmerge(gs), nn = m.attributes.normal; for (let i = 0; i < nn.count; i++) nn.setXYZ(i, 0, 1, 0); return m;
+}
+function barkTexture() {
+  const c = document.createElement('canvas'); c.width = 64; c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#b0b0b0'; x.fillRect(0, 0, 64, 256);
+  for (let i = 0; i < 260; i++) { const v = 70 + Math.random()*150 | 0; x.fillStyle = `rgb(${v},${v},${v})`; x.fillRect(Math.random()*64, Math.random()*256, 1 + Math.random()*2, 8 + Math.random()*40); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 4); return t;
+}
+function grassTexture() {
+  const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');
+  for (let i = 0; i < 46; i++) { const bx = 6 + Math.random()*116, h = 50 + Math.random()*74, lean = (Math.random() - .5)*34, v = 150 + Math.random()*105 | 0;
+    x.strokeStyle = `rgb(${v},${v},${v})`; x.lineWidth = 2 + Math.random()*2.5; x.beginPath(); x.moveTo(bx, 128); x.quadraticCurveTo(bx + lean*.3, 128 - h*.6, bx + lean, 128 - h); x.stroke(); }
+  return new THREE.CanvasTexture(c);
+}
+function waterNormals() {
+  const S = 128, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d'), d = x.createImageData(S, S), k = 6.283 / S;
+  const h = (u, v) => Math.sin(k*(3*u + 2*v)) + .7*Math.sin(k*(5*u - 4*v) + 1) + .5*Math.sin(k*(9*v + u) + 2) + .35*Math.sin(k*(13*u + 7*v) + 4);
+  for (let v = 0; v < S; v++) for (let u = 0; u < S; u++) { const dx = h(u+1, v) - h(u-1, v), dy = h(u, v+1) - h(u, v-1), l = Math.hypot(dx, dy, 2), p = (v*S + u)*4;
+    d.data[p] = (-dx/l*.5 + .5)*255; d.data[p+1] = (-dy/l*.5 + .5)*255; d.data[p+2] = (2/l*.5 + .5)*255; d.data[p+3] = 255; }
+  x.putImageData(d, 0, 0); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(700, 700); return t;
+}
+function skyDome() {
+  const g = new THREE.SphereGeometry(8500, 24, 14), p = g.attributes.position, col = new Float32Array(p.count*3), lo = new THREE.Color(0xd4e6f3), hi = new THREE.Color(0x3f7fc9), c = new THREE.Color();
+  for (let i = 0; i < p.count; i++) { const t = Math.pow(Math.max(0, p.getY(i)/8500), .55); c.copy(lo).lerp(hi, t); col[i*3] = c.r; col[i*3+1] = c.g; col[i*3+2] = c.b; }
+  g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  return new THREE.Mesh(g, new THREE.MeshBasicMaterial({vertexColors: true, side: THREE.BackSide, fog: false, depthWrite: false}));
+}
+// ---------- Real 360° street-level photos (Google Street View, needs the owner's own key) ----------
+function loadGoogle(key) { return new Promise((res, rej) => { if (window.google && google.maps && google.maps.StreetViewService) return res();
+  window.__gm = () => res(); window.gm_authFailure = () => { try { localStorage.removeItem('gkey'); } catch (e) {} $('svmsg').textContent = 'Google rejected that key. Check that the Maps JavaScript API is enabled for it, then reload this page and paste it again.'; $('svmsg').hidden = false; };
+  const s = document.createElement('script'); s.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(key) + '&callback=__gm&v=weekly'; s.onerror = () => rej(new Error('load')); document.head.append(s); }); }
+async function realPhotos(lat, lng) {
+  let key = ''; try { key = localStorage.getItem('gkey') || ''; } catch (e) {}
+  $('sv').hidden = false; $('svmsg').hidden = true; $('svkey').hidden = !!key; G.sv = [lat, lng];
+  if (!key) return;
+  $('svmsg').textContent = 'Looking for real 360° photos near this spot…'; $('svmsg').hidden = false;
+  try { await loadGoogle(key);
+    const {data} = await new google.maps.StreetViewService().getPanorama({location: {lat, lng}, radius: 5000, preference: 'nearest', sources: ['outdoor']});
+    new google.maps.StreetViewPanorama($('svpano'), {pano: data.location.pano, pov: {heading: 0, pitch: 0}, addressControl: true, fullscreenControl: false});
+    $('svmsg').hidden = true;
+  } catch (e) { $('svmsg').textContent = 'No 360° photos were found within 5 km of this spot. Try nearer a road, town, beach or viewpoint.'; }
+}
+
+async function enterGround(lat, lng) {
+  G.lat = lat; G.lng = lng;
+  if (G.run) return;
+  if (!window.THREE) { $('status').textContent = 'The 3D engine did not load. Check the connection and reload.'; return; }
+  $('ground').hidden = false; $('gcard').hidden = true; $('gtag').hidden = true; gmsg('Building the terrain from elevation data…');
+  G.run = true; G.token = {};
+  const token = G.token;
+  try {
+    const Z = 14, n = 2 ** Z, S = 768;
+    const fx = (lng + 180) / 360 * n, fy = (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * n;
+    const tx = Math.floor(fx) - 1, ty = Math.floor(fy) - 1;
+    // elevation
+    const hc = document.createElement('canvas'); hc.width = hc.height = S;
+    const hx = hc.getContext('2d', {willReadFrequently:true});
+    const jobs = [];
+    for (let j = 0; j < 3; j++) for (let i = 0; i < 3; i++)
+      jobs.push(gimg(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${Z}/${tx+i}/${ty+j}.png`).then(im => hx.drawImage(im, i*256, j*256)));
+    await Promise.all(jobs);
+    if (token !== G.token) return;
+    const hd = hx.getImageData(0, 0, S, S).data, H = new Float32Array(S * S);
+    for (let p = 0; p < S * S; p++) H[p] = hd[p*4] * 256 + hd[p*4+1] + hd[p*4+2] / 256 - 32768;
+    const mpp = 40075016.686 * Math.cos(lat * Math.PI / 180) / n / 256, size = S * mpp;
+    // water = cells that are dead flat in the elevation data (lakes and wide rivers)
+    const W = new Uint8Array(S * S);
+    for (let y = 1; y < S - 1; y++) for (let x = 1; x < S - 1; x++) {
+      let lo = 1e9, hi = -1e9;
+      for (let b = -1; b <= 1; b++) for (let a = -1; a <= 1; a++) { const v = H[(y+b)*S + x+a]; if (v < lo) lo = v; if (v > hi) hi = v; }
+      if (hi - lo < 0.3) W[y*S + x] = 1;
+    }
+    // satellite drape (best effort)
+    gmsg('Laying satellite imagery over it…');
+    const SS = 1536, sc = document.createElement('canvas'); sc.width = sc.height = SS;
+    const sx = sc.getContext('2d', {willReadFrequently:true}); sx.fillStyle = '#4c6b3c'; sx.fillRect(0, 0, SS, SS);
+    const sj = [];
+    for (let j = 0; j < 6; j++) for (let i = 0; i < 6; i++)
+      sj.push(gimg(`https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/15/${ty*2+j}/${tx*2+i}`).then(im => sx.drawImage(im, i*256, j*256)));
+    const satOK = (await Promise.allSettled(sj)).some(r => r.status === 'fulfilled');
+    if (token !== G.token) return;
+    let sd = null; try { sd = sx.getImageData(0, 0, SS, SS).data; } catch (e) {}
+
+    const lim0 = size / 2 - 40;
+    const toPx = (x, z) => [ (x / size + .5) * (S - 1), (z / size + .5) * (S - 1) ];
+    const hAt = (x, z) => {
+      let [px, py] = toPx(x, z); px = Math.max(0, Math.min(S - 1.001, px)); py = Math.max(0, Math.min(S - 1.001, py));
+      const x0 = px | 0, y0 = py | 0, ax = px - x0, ay = py - y0, p = y0 * S + x0;
+      return (H[p] * (1-ax) + H[p+1] * ax) * (1-ay) + (H[p+S] * (1-ax) + H[p+S+1] * ax) * ay;
+    };
+    const wet = (x, z) => { const [px, py] = toPx(x, z); const X = Math.round(px), Y = Math.round(py); return X < 0 || Y < 0 || X >= S || Y >= S ? true : !!W[Y*S + X]; };
+    const green = (x, z) => { if (!sd || !satOK) return Math.random() < .6; const X = Math.round((x/size+.5)*(SS-1)), Y = Math.round((z/size+.5)*(SS-1)), p = (Y*SS+X)*4; return sd[p+1] > sd[p] * 1.02 && sd[p+1] > sd[p+2]; };
+
+    // start point: the nearest shoreline if water is close, facing the water
+    let px0 = (fx - tx) * 256, py0 = (fy - ty) * 256, yaw = 0, best = 1e9, shore = null;
+    const R = 90, cx = Math.round(px0), cy = Math.round(py0);
+    for (let y = Math.max(2, cy-R); y < Math.min(S-2, cy+R); y++) for (let x = Math.max(2, cx-R); x < Math.min(S-2, cx+R); x++) {
+      if (W[y*S+x]) continue;
+      let wx = 0, wy = 0, k = 0;
+      for (let b = -2; b <= 2; b++) for (let a = -2; a <= 2; a++) if (W[(y+b)*S + x+a]) { wx += a; wy += b; k++; }
+      if (k < 3) continue;
+      const d = (x-cx)**2 + (y-cy)**2;
+      if (d < best) { best = d; shore = [x, y, wx, wy]; }
+    }
+    if (shore) { px0 = shore[0]; py0 = shore[1]; yaw = Math.atan2(-shore[2], -shore[3]); }
+    const start = new THREE.Vector3((px0/(S-1) - .5) * size, 0, (py0/(S-1) - .5) * size);
+
+    // scene
+    const T = THREE, cv = $('gcanvas');
+    const ren = new T.WebGLRenderer({canvas: cv, antialias: true});
+    ren.setPixelRatio(Math.min(2, devicePixelRatio || 1));
+    const scene = new T.Scene(), sky = new T.Color(0xbcd7ea);
+    scene.background = sky; scene.fog = new T.Fog(new T.Color(0xcfe2f0), 250, 5200);
+    ren.toneMapping = T.ACESFilmicToneMapping; ren.toneMappingExposure = 1.05;
+    const dome = skyDome(); scene.add(dome);
+    const cam = new T.PerspectiveCamera(70, 1, .3, 9000);
+    scene.add(new T.HemisphereLight(0xdfeeff, 0x6b7a52, 1.9));
+    const sun = new T.DirectionalLight(0xfff0d0, 2.4); sun.position.set(.5, 1, .3); scene.add(sun);
+
+    const N = 384, geo = new T.PlaneGeometry(size, size, N, N); geo.rotateX(-Math.PI / 2);
+    const pos = geo.attributes.position;
+    for (let i = 0; i < pos.count; i++) pos.setY(i, hAt(pos.getX(i), pos.getZ(i)));
+    geo.computeVertexNormals();
+    const stex = new T.CanvasTexture(sc); stex.colorSpace = T.SRGBColorSpace; stex.anisotropy = 8;
+    const gmat = new T.MeshLambertMaterial({map: stex}), dtex = groundDetail();
+    gmat.onBeforeCompile = sh => { sh.uniforms.detailMap = {value: dtex};
+      sh.fragmentShader = 'uniform sampler2D detailMap;\n' + sh.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\n float dfar = smoothstep(40.0, 260.0, gl_FragCoord.z / gl_FragCoord.w);\n diffuseColor.rgb *= mix(texture2D(detailMap, vMapUv * 1400.0).rgb * 1.55, vec3(1.0), dfar);'); };
+    scene.add(new T.Mesh(geo, gmat));
+    // water sheet, shown only where the mask says water
+    const mc = document.createElement('canvas'); mc.width = mc.height = S; const mx = mc.getContext('2d'), mi = mx.createImageData(S, S);
+    for (let p = 0; p < S * S; p++) { const v = W[p] ? 255 : 0; mi.data[p*4] = mi.data[p*4+1] = mi.data[p*4+2] = v; mi.data[p*4+3] = 255; }
+    mx.putImageData(mi, 0, 0);
+    const wnm = waterNormals();
+    const wgeo = geo.clone(); wgeo.translate(0, .25, 0);
+    const water = new T.Mesh(wgeo, new T.MeshPhongMaterial({color: 0x2f6f86, shininess: 160, specular: 0xdff2ff, transparent: true, opacity: .9, alphaMap: new T.CanvasTexture(mc), depthWrite: false, normalMap: wnm, normalScale: new T.Vector2(.5, .5)}));
+    scene.add(water);
+
+    // vegetation: read the imagery for canopy / grass / bare ground, then plant the kinds of trees recorded here
+    const cover = (x, z) => { if (!sd || !satOK) return Math.random() < .5 ? 2 : 1; const X = Math.round((x/size+.5)*(SS-1)), Y = Math.round((z/size+.5)*(SS-1)), p = (Y*SS+X)*4, r = sd[p], g = sd[p+1], b = sd[p+2];
+      if (!(g >= r * .95 && g > b)) return 0; return (r + g + b) / 3 < 105 ? 2 : 1; };
+    gmsg('Working out which trees grow here…');
+    let flora = {trees: [], shrubs: []};
+    try { flora = await floraFor(lat, lng); } catch (e) {}
+    if (token !== G.token) return;
+    const tropical = Math.abs(lat) < 23.5, known = flora.trees.length > 0;
+    if (!known) { const f = tropical ? 'tropical' : Math.abs(lat) > 52 ? 'conifer' : 'round'; flora.trees = [{it: null, form: f, w: 5, color: new T.Color(FORM_COLOR[f])}]; if (tropical) flora.trees.push({it: null, form: 'palm', w: 1, color: new T.Color(FORM_COLOR.palm)}); }
+    if (!flora.shrubs.length) flora.shrubs = [{it: null, form: 'shrub', w: 1, color: new T.Color(FORM_COLOR.shrub)}];
+    const wpick = (list, u) => { let tot = 0; for (const s of list) tot += s.w; let a = u * tot; for (const s of list) { a -= s.w; if (a <= 0) return s; } return list[list.length - 1]; };
+    const frac = v => v - Math.floor(v), plants = {};
+    for (let k = 0, made = 0; k < 16000 && made < 1900; k++) {
+      const a = Math.random() * 6.283, r = 5 + Math.sqrt(Math.random()) * 520, x = start.x + Math.cos(a) * r, z = start.z + Math.sin(a) * r;
+      if (Math.abs(x) > lim0 || Math.abs(z) > lim0 || wet(x, z)) continue;
+      const cv2 = cover(x, z), u = Math.random(); let sp = null;
+      if (cv2 === 2 || (cv2 === 1 && u < .05)) { const cell = frac(Math.sin(Math.floor(x/45) * 127.1 + Math.floor(z/45) * 311.7) * 43758.5453); sp = wpick(flora.trees, Math.random() < .65 ? cell : Math.random()); }
+      else if (cv2 === 1 && u < .16) sp = wpick(flora.shrubs, Math.random());
+      if (!sp) continue;
+      (plants[sp.form] = plants[sp.form] || []).push([x, z, sp]); made++;
+    }
+    const forms = treeForms(), ltex = leafTexture(), btex = barkTexture(), crowns = [], bySp = new Map();
+    for (const f in plants) for (const e of plants[f]) { if (!bySp.has(e[2])) bySp.set(e[2], []); bySp.get(e[2]).push(e); }
+    let photoKinds = 0;
+    for (const [sp, list] of bySp) {
+      const F = forms[sp.form], n = list.length, it = sp.it;
+      const trunk = new T.InstancedMesh(F.trunk, new T.MeshLambertMaterial({color: F.bark, map: btex}), n);
+      const core = new T.InstancedMesh(F.crown, F.two ? new T.MeshBasicMaterial({color: sp.color.clone().multiplyScalar(1.25), map: ltex, side: T.DoubleSide}) : new T.MeshLambertMaterial({color: F.cards ? sp.color.clone().multiplyScalar(.75) : sp.color.clone().multiplyScalar(1.3), map: ltex}), n);
+      let cards = null;
+      if (F.cards) { const tex = leafCluster(sp.img, sp.color); if (tex.userData.real) photoKinds++; cards = new T.InstancedMesh(F.cards, new T.MeshBasicMaterial({map: tex, alphaTest: .45, side: T.DoubleSide}), n); }
+      const m4 = new T.Matrix4(), q = new T.Quaternion(), up = new T.Vector3(0, 1, 0), col = new T.Color();
+      list.forEach(([x, z], i) => {
+        const h = F.h[0] + Math.random() * (F.h[1] - F.h[0]), w = h * (.85 + Math.random() * .4);
+        q.setFromAxisAngle(up, Math.random() * 6.283); m4.compose(new T.Vector3(x, hAt(x, z) - .3, z), q, new T.Vector3(w, h, w));
+        trunk.setMatrixAt(i, m4); core.setMatrixAt(i, m4);
+        if (cards) { cards.setMatrixAt(i, m4); const v = .68 + Math.random() * .32; cards.setColorAt(i, col.setRGB(v, v, v)); }
+      });
+      for (const o of [trunk, core, cards]) if (o) { o.userData.it = it; scene.add(o); crowns.push(o); }
+    }
+    // grass underfoot, coloured from the satellite pixel beneath it
+    const gt = []; for (let k = 0; k < 30000 && gt.length < 9000; k++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*120, x = start.x + Math.cos(a)*r, z = start.z + Math.sin(a)*r; if (!wet(x, z) && cover(x, z) > 0) gt.push([x, z]); }
+    if (gt.length) {
+      const q1 = new T.PlaneGeometry(.7, .5); q1.translate(0, .25, 0); const q2 = q1.clone(); q2.rotateY(1.57); const gg = gmerge([q1, q2]), gn = gg.attributes.normal; for (let i = 0; i < gn.count; i++) gn.setXYZ(i, 0, 1, 0);
+      const grass = new T.InstancedMesh(gg, new T.MeshBasicMaterial({map: grassTexture(), alphaTest: .4, side: T.DoubleSide}), gt.length);
+      const m4 = new T.Matrix4(), q = new T.Quaternion(), up = new T.Vector3(0, 1, 0), col = new T.Color();
+      gt.forEach(([x, z], i) => { const sc = .7 + Math.random()*1.3; q.setFromAxisAngle(up, Math.random()*3.14); m4.compose(new T.Vector3(x, hAt(x, z) - .03, z), q, new T.Vector3(sc, sc*(.7 + Math.random()*.9), sc)); grass.setMatrixAt(i, m4);
+        if (sd && satOK) { const X = Math.round((x/size+.5)*(SS-1)), Y = Math.round((z/size+.5)*(SS-1)), p = (Y*SS+X)*4; col.setRGB(sd[p]/255, sd[p+1]/255, sd[p+2]/255, T.SRGBColorSpace).multiplyScalar(1.15 + Math.random() * .3); } else col.set(0x6f9a4a);
+        grass.setColorAt(i, col); });
+      scene.add(grass);
+    }
+    const treeIds = new Set(flora.trees.concat(flora.shrubs).filter(s => s.it).map(s => s.it.taxon.id));
+    const names = flora.trees.filter(s => s.it).slice(0, 4).map(s => s.it.taxon.preferred_common_name || s.it.taxon.name);
+    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · tap a tree, plant or animal' +
+      (known && photoKinds ? ` · ${photoKinds} kinds wear leaves from real photos` : '') +
+      (known ? ` · Trees here come from local records: ${names.join(', ')}${flora.trees.length > 4 ? ' and ' + (flora.trees.length - 4) + ' more' : ''}` : ' · No tree records here, so the trees are generic for this climate');
+
+    // player
+    const P = {x: start.x, z: start.z, yaw, pitch: -.05}, keys = {}; let walk = false, drag = null, moved = 0;
+    const lim = size / 2 - 40;
+    const kd = e => { keys[e.code] = true; if (/^Arrow/.test(e.code)) e.preventDefault(); if (e.code === 'Escape') exitGround(); }, ku = e => { keys[e.code] = false; };
+    addEventListener('keydown', kd); addEventListener('keyup', ku);
+    cv.onpointerdown = e => { drag = [e.clientX, e.clientY]; moved = 0; cv.setPointerCapture(e.pointerId); };
+    cv.onpointermove = e => { if (!drag) return; const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; moved += Math.abs(dx) + Math.abs(dy); drag = [e.clientX, e.clientY]; P.yaw -= dx * .004; P.pitch = Math.max(-1.2, Math.min(1.2, P.pitch - dy * .004)); };
+    cv.onpointerup = e => { drag = null; if (moved < 6) pick(e.clientX, e.clientY); };
+    const wb = $('gwalk'); wb.onpointerdown = e => { walk = true; e.preventDefault(); }; wb.onpointerup = wb.onpointerleave = wb.onpointercancel = () => { walk = false; };
+
+    // wildlife
+    const critters = [], ray = new T.Raycaster();
+    const KIND = { // [how many, size m, height above ground, behaviour]
+      Aves:[12,1.3,[2.5,10],'fly'], Mammalia:[5,1.7,[.9,.9],'roam'], Reptilia:[4,.8,[.45,.45],'roam'], Amphibia:[4,.5,[.3,.3],'still'],
+      Insecta:[10,.45,[.8,2.2],'buzz'], Arachnida:[3,.4,[.4,1.2],'still'], Plantae:[14,1.6,[.85,.85],'still'], Fungi:[3,.5,[.3,.3],'still'],
+      Mollusca:[2,.4,[.25,.25],'still'], Actinopterygii:[8,.9,[.15,.15],'swim']
+    };
+    function badge(t, im) {
+      const c = document.createElement('canvas'); c.width = c.height = 192; const x = c.getContext('2d');
+      x.save(); x.beginPath(); x.arc(96, 96, 88, 0, 6.283); x.clip();
+      if (im) { const s = Math.min(im.width, im.height); x.drawImage(im, (im.width-s)/2, (im.height-s)/2, s, s, 0, 0, 192, 192); }
+      else { x.fillStyle = '#2f5d48'; x.fillRect(0, 0, 192, 192); x.fillStyle = '#eef3ee'; x.font = '600 26px sans-serif'; x.textAlign = 'center';
+        const words = (t.preferred_common_name || t.name || '?').split(' ').slice(0, 3); words.forEach((w, i) => x.fillText(w.slice(0, 12), 96, 104 + (i - (words.length-1)/2) * 30)); }
+      x.restore(); x.lineWidth = 8; x.strokeStyle = '#fff'; x.beginPath(); x.arc(96, 96, 88, 0, 6.283); x.stroke();
+      const tex = new T.CanvasTexture(c); tex.colorSpace = T.SRGBColorSpace; return tex;
+    }
+    function place(kind, needWet) {
+      for (let k = 0; k < 60; k++) { const a = P.yaw + Math.PI + (Math.random() - .5) * 2.6, r = 8 + Math.random() * (needWet ? 140 : 90), x = P.x - Math.sin(a) * -r, z = P.z - Math.cos(a) * -r;
+        if (Math.abs(x) < lim && Math.abs(z) < lim && wet(x, z) === needWet) return [x, z]; }
+      return null;
+    }
+    async function populateReal() {
+      const r = await fetch(`https://api.inaturalist.org/v1/observations?lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&radius=3&photos=true&geo=true&quality_grade=research&per_page=200&order_by=votes&locale=en`);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const res = (await r.json()).results || []; if (token !== G.token) return 0;
+      const cand = [];
+      for (const o of res) { const t = o.taxon || {}, K = KIND[t.iconic_taxon_name], g = o.geojson && o.geojson.coordinates; if (!K || !g || o.obscured || treeIds.has(t.id)) continue;
+        const ph = (o.photos || []).find(p => /inaturalist-open-data/.test(p.url || '')); if (!ph) continue;
+        const ox = ((g[0] + 180) / 360 * n - tx) * 256, oy = ((1 - Math.asinh(Math.tan(g[1] * Math.PI / 180)) / Math.PI) / 2 * n - ty) * 256;
+        const x = (ox/(S-1) - .5) * size, z = (oy/(S-1) - .5) * size; if (Math.abs(x) > lim || Math.abs(z) > lim) continue;
+        cand.push({o, t, K, x, z, u: ph.url.replace('/square.', '/medium.'), d: Math.hypot(x - P.x, z - P.z)}); }
+      cand.sort((a, b) => a.d - b.d); const per = {}; let made = 0;
+      for (const c of cand) { if (made >= 140) break; per[c.t.id] = (per[c.t.id] || 0) + 1; if (per[c.t.id] > 3) continue;
+        const w = wet(c.x, c.z); let mode = c.K[3]; if (mode === 'swim' && !w) mode = 'still'; if (w && mode !== 'swim' && mode !== 'fly' && mode !== 'buzz') mode = 'still';
+        const sp = new T.Sprite(new T.SpriteMaterial({map: badge(c.t, null), fog: true}));
+        const cr = {sp, it: {taxon: c.t, obs: c.o}, mode, hx: c.x, hz: c.z, lift: c.K[2][0] + Math.random() * (c.K[2][1] - c.K[2][0]), ph: Math.random() * 6.283, r: mode === 'fly' ? 3 + Math.random() * 4 : 1 + Math.random(), sz: c.K[1]};
+        sp.scale.set(c.K[1], c.K[1], 1); sp.userData = cr; scene.add(sp); critters.push(cr); made++;
+        gimg(c.u).then(im => { if (token === G.token) { sp.material.map = badge(c.t, im); sp.material.needsUpdate = true; } }).catch(() => {});
+      }
+      return made;
+    }
+    async function populate() {
+      const base = `https://api.inaturalist.org/v1/observations/species_counts?lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&quality_grade=research&locale=en`;
+      const get = async q => { const r = await fetch(base + q); if (!r.ok) throw new Error('HTTP ' + r.status); return (await r.json()).results || []; };
+      let all = [];
+      for (const km of [15, 60]) { const [a, f] = await Promise.all([get(`&radius=${km}&per_page=120`), get(`&radius=${km}&per_page=12&iconic_taxa=Actinopterygii`)]); all = a.concat(f); if (a.length > 15) break; }
+      if (token !== G.token) return;
+      const seen = new Set(), count = {}, shown = []; let made = 0;
+      for (const it of all) {
+        const t = it.taxon || {}, K = KIND[t.iconic_taxon_name]; if (!K || seen.has(t.id) || treeIds.has(t.id)) continue; seen.add(t.id);
+        count[t.iconic_taxon_name] = (count[t.iconic_taxon_name] || 0) + 1; if (count[t.iconic_taxon_name] > K[0]) continue;
+        const xy = place(t.iconic_taxon_name, K[3] === 'swim'); if (!xy) continue;
+        const sp = new T.Sprite(new T.SpriteMaterial({map: badge(t, null), fog: true}));
+        const c = {sp, it, mode: K[3], hx: xy[0], hz: xy[1], lift: K[2][0] + Math.random() * (K[2][1] - K[2][0]), ph: Math.random() * 6.283, r: K[3] === 'fly' ? 4 + Math.random() * 10 : 1 + Math.random() * 3, sz: K[1]};
+        sp.scale.set(K[1], K[1], 1); sp.userData = c; scene.add(sp); critters.push(c); made++;
+        shown.push([t, sp]);
+      }
+      openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = badge(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
+      gmsg(made ? '' : 'No recorded wildlife near here yet, so the scene is empty of animals.');
+    }
+    populateReal().then(k => { if (token !== G.token) return; if (k >= 8) { gmsg(''); G.dbg.real = k; return; } return populate(); })
+      .catch(() => populate()).catch(() => gmsg('Could not reach the species database, so no wildlife is shown. The terrain is real.'));
+
+    const itemOf = hit => hit.object.userData.it;
+    function pick(cx, cy) {
+      const r = cv.getBoundingClientRect(); ray.setFromCamera(new T.Vector2((cx - r.left) / r.width * 2 - 1, -(cy - r.top) / r.height * 2 + 1), cam);
+      ray.far = 160; const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit); if (!it) { $('gcard').hidden = true; return; }
+      const t = it.taxon || {}, d = $('gcard');
+      const h = document.createElement('h2'); h.textContent = t.preferred_common_name || t.name || 'Unnamed';
+      const s = document.createElement('div'); s.className = 's'; s.textContent = t.name || '';
+      const k = document.createElement('div'); k.textContent = it.obs ? `Photographed at this exact spot${it.obs.observed_on ? ' on ' + it.obs.observed_on : ''}${it.obs.user && it.obs.user.login ? ' by ' + it.obs.user.login : ''}` : `${it.count} verified ${it.count === 1 ? 'sighting' : 'sightings'} around here`;
+      const x = document.createElement('button'); x.className = 'pill'; x.textContent = 'Close'; x.onclick = () => { d.hidden = true; };
+      const kids = [h, s, k];
+      if (t.id) { const a = document.createElement('a'); a.href = 'https://www.inaturalist.org/taxa/' + encodeURIComponent(t.id); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'More on iNaturalist'; kids.push(a); }
+      kids.push(x); d.replaceChildren(...kids); d.hidden = false;
+    }
+
+    const fit = () => { const w = cv.clientWidth, h = cv.clientHeight; ren.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    addEventListener('resize', fit); fit();
+    let last = performance.now(), raf = 0, tick = 0; const center = new T.Vector2(0, 0);
+    function frame(now) {
+      raf = requestAnimationFrame(frame);
+      const dt = Math.min(.05, (now - last) / 1000), t = now / 1000; last = now;
+      let f = (keys.KeyW || keys.ArrowUp || walk ? 1 : 0) - (keys.KeyS || keys.ArrowDown ? 1 : 0), s = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0);
+      if (f || s) {
+        const v = (keys.ShiftLeft || keys.ShiftRight ? 16 : 5) * dt, sn = Math.sin(P.yaw), cs = Math.cos(P.yaw);
+        const nx = P.x + (-sn * f + cs * s) * v, nz = P.z + (-cs * f - sn * s) * v;
+        if (Math.abs(nx) < lim && Math.abs(nz) < lim && !wet(nx, nz)) { P.x = nx; P.z = nz; }
+      }
+      cam.position.set(P.x, hAt(P.x, P.z) + 1.7, P.z); cam.rotation.set(P.pitch, P.yaw, 0, 'YXZ');
+      water.position.y = Math.sin(t * .8) * .04; wnm.offset.set(t * .012, t * .007); dome.position.copy(cam.position);
+      for (const c of critters) {
+        const dx = c.hx - P.x, dz = c.hz - P.z, d = Math.hypot(dx, dz);
+        if ((c.mode === 'fly' || c.mode === 'roam') && d < 6 && !c.flee) { // startled: move off
+          const a = Math.atan2(dz, dx) + (Math.random() - .5), tx2 = c.hx + Math.cos(a) * 28, tz2 = c.hz + Math.sin(a) * 28;
+          if (Math.abs(tx2) < lim && Math.abs(tz2) < lim && !wet(tx2, tz2)) c.flee = [tx2, tz2];
+        }
+        if (c.flee) { const ex = c.flee[0] - c.hx, ez = c.flee[1] - c.hz, e = Math.hypot(ex, ez), st = 14 * dt; if (e < st) c.flee = null; else { c.hx += ex / e * st; c.hz += ez / e * st; } }
+        let x = c.hx, z = c.hz, y = c.lift;
+        if (c.mode === 'fly') { x += Math.cos(t * .5 + c.ph) * c.r; z += Math.sin(t * .5 + c.ph) * c.r; y += Math.sin(t * 1.3 + c.ph) * .8; }
+        else if (c.mode === 'buzz') { x += Math.sin(t * 2.3 + c.ph) * .8; z += Math.cos(t * 1.9 + c.ph) * .8; y += Math.sin(t * 5 + c.ph) * .15; }
+        else if (c.mode === 'roam') { x += Math.cos(t * .12 + c.ph) * c.r; z += Math.sin(t * .12 + c.ph) * c.r; }
+        else if (c.mode === 'swim') { x += Math.cos(t * .3 + c.ph) * c.r; z += Math.sin(t * .3 + c.ph) * c.r; y += Math.sin(t * 2 + c.ph) * .08; if (!wet(x, z)) { x = c.hx; z = c.hz; } }
+        c.sp.position.set(x, hAt(x, z) + y + c.sz * .1, z);
+      }
+      if (++tick % 8 === 0) { ray.far = 70; ray.setFromCamera(center, cam); const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit), tag = $('gtag');
+        if (it) { const tx3 = it.taxon || {}; tag.textContent = (tx3.preferred_common_name || tx3.name || '') + ' · tap it to learn more'; tag.hidden = false; } else tag.hidden = true; }
+      ren.render(scene, cam);
+    }
+    raf = requestAnimationFrame(frame);
+    G.stop = () => { cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
+    G.dbg = {P, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known};
+    gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
+  } catch (e) {
+    if (token !== G.token) return;
+    gmsg('Could not build this spot: the elevation data did not load. Go back and try again, or try another place.');
+  }
+}
+function exitGround() { if (G.stop) G.stop(); G.stop = null; G.run = false; G.token = null; $('ground').hidden = true; }
+$('gexit').onclick = exitGround;
+$('g360').onclick = () => realPhotos(G.lat, G.lng);
+$('b-360').onclick = () => { if (map.getZoom() < 10) { $('where').textContent = 'Zoom in closer first, then press Real 360° photos'; return; } const c = map.getCenter(); realPhotos(c.lat, c.lng); };
+$('svexit').onclick = () => { $('sv').hidden = true; $('svpano').replaceChildren(); };
+$('svkey').onsubmit = e => { e.preventDefault(); const k = $('svinput').value.trim(); if (!k) return; try { localStorage.setItem('gkey', k); } catch (err) {} $('svinput').value = ''; realPhotos(G.sv[0], G.sv[1]); };
+$('b-stand').onclick = () => { if (map.getZoom() < 10) { $('where').textContent = 'Zoom in closer first, then press Stand here'; return; } const c = map.getCenter(); enterGround(c.lat, c.lng); };
+for (const [name, lat, lng] of [['Laguna Azul, Peru', -6.700, -76.222], ['Lake Naivasha, Kenya', -0.752, 36.418], ['Yellowstone Lake, USA', 44.537, -110.403]]) {
+  const b = document.createElement('button'); b.className = 'pill'; b.textContent = name; b.onclick = () => enterGround(lat, lng); $('gplaces').append(b);
+}
+</script>
+</body>
+</html>
