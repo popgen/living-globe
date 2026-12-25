@@ -4,10 +4,10 @@ const PLACE = {name: 'Anhinga Trail', sub: 'Everglades National Park, Florida', 
 // Longest body dimension in metres, how it behaves, and how many to place
 const KINDS = {
   'anhinga': [0.9, 'stand', 5], 'purple-gallinule': [0.33, 'stand', 4], 'cormorant': [0.8, 'stand', 4], 'great-blue-heron': [1.2, 'stand', 3],
-  'great-egret': [1.0, 'stand', 3], 'green-heron': [0.45, 'stand', 3], 'black-vulture': [1.5, 'soar', 3], 'swallow-tailed-kite': [1.2, 'soar', 1],
-  'white-ibis': [0.65, 'stand', 3], 'tricolored-heron': [0.65, 'stand', 2], 'wood-stork': [1.1, 'stand', 2], 'red-winged-blackbird': [0.22, 'stand', 3],
+  'great-egret': [1.0, 'stand', 3], 'green-heron': [0.45, 'stand', 3], 'black-vulture': [1.5, 'soar', 4], 'swallow-tailed-kite': [1.2, 'soar', 2],
+  'white-ibis': [0.65, 'stand', 4], 'tricolored-heron': [0.65, 'stand', 2], 'wood-stork': [1.1, 'stand', 2], 'red-winged-blackbird': [0.22, 'stand', 3],
   'alligator': [2.6, 'bask', 8], 'red-bellied-cooter': [0.33, 'bask', 5], 'softshell-turtle': [0.45, 'bask', 3], 'brown-anole': [0.18, 'near', 2],
-  'lubber-grasshopper': [0.08, 'near', 3], 'halloween-pennant': [0.07, 'dart', 2], 'white-peacock': [0.07, 'flutter', 3], 'eastern-pondhawk': [0.06, 'dart', 2], 'florida-gar': [0.6, 'bask', 0]
+  'lubber-grasshopper': [0.08, 'near', 3], 'halloween-pennant': [0.07, 'dart', 2], 'white-peacock': [0.07, 'flutter', 4], 'eastern-pondhawk': [0.06, 'dart', 2], 'florida-gar': [0.6, 'bask', 0]
 };
 const IM = {actors: [], raf: 0, pano: null, mini: null, on: false};
 const CAM_H = 2.2;   // height of the camera that took the panoramas, metres
@@ -96,7 +96,7 @@ function tick(now) {
     if (zc <= .05 || px < 7 || d > 190) { a.el.style.display = 'none'; continue; }
     const X = W / 2 + f * xr / zc, Y = H / 2 - f * yc / zc, sc = px / Math.max(a.m.w, a.m.h), w = a.m.w * sc, h = a.m.h * sc;
     if (X < -w || X > W + w || Y < -h || Y > H + h) { a.el.style.display = 'none'; continue; }
-    const want = (a.m.faces === 'left' ? -1 : 1) * face;   // flip so the animal faces the way it moves
+    const want = a.m.faces === 'front' ? 1 : (a.m.faces === 'left' ? -1 : 1) * face;   // flip so the animal faces the way it moves
     a.el.style.display = ''; a.el.style.width = w + 'px'; a.el.style.height = h + 'px'; a.el.style.zIndex = Math.round(100000 / d);
     a.el.style.transform = `translate(${X - w / 2}px,${Y - h * anchor}px) rotate(${rot}deg) scale(${sx * want},${sy})`;
   }
