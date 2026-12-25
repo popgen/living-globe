@@ -12,6 +12,8 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 ## Working on now
 
+- **Claude (agent), 2026-12-24:** creature motion library, so wildlife cutouts move like the animal (butterfly wing beats, bird flight and walking, mammal and reptile gaits). New files only, on branch `visuals/creature-motion`: `js/creature-motion.js`, `assets/creature-rigs/`, `tests/creature-motion.html`, `docs/creature-motion.md`. Not wired into `index.html`, `js/immersive.js` or `js/environment.js`; integration to be agreed in review.
+
 - ChatGPT: connect environmental engine to `index.html` and `js/immersive.js` on `visuals/environment-motion`, with Claude paused on app code by user direction; preserve existing wildlife and sailing.
 
 - ChatGPT: reusable environmental motion engine in `js/environment.js`, `tests/environment.cjs`, and `assets/environment/README.md`; isolated branch, no changes to Claude's Machu Picchu assets or immersive.js until review.
