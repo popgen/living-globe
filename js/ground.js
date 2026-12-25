@@ -1,4 +1,4 @@
-// Walk-around ground view: terrain mesh, water, vegetation placement, wildlife. Owner: Claude (visuals and wildlife).
+// Walk-around ground view: terrain mesh, water, trees, grass, lakes, and wind. Life is a separate layer in js/world-life.js.
 // ---------- Ground view: real terrain + satellite drape + locally recorded species ----------
 const G = {run:false};
 const gimg = url => new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = () => rej(new Error('tile')); i.src = url; });
@@ -261,7 +261,9 @@ async function enterGround(lat, lng) {
     }
     const treeIds = new Set(flora.trees.concat(flora.shrubs).filter(s => s.it).map(s => s.it.taxon.id));
     const names = flora.trees.filter(s => s.it).slice(0, 4).map(s => s.it.taxon.preferred_common_name || s.it.taxon.name);
-    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · Space or Jump to hop · F or Pick up for grass or rock · E to look at something nearby · tap a tree, plant or animal' +
+    const lifeOn = !!(window.WorldLife && WorldLife.enabled());
+    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · Space or Jump to hop' +
+      (lifeOn ? ' · F or Pick up for grass or rock · E to look at something nearby · tap a tree, plant or animal' : ' · E to look at a nearby tree · tap a tree') +
       (known && photoKinds ? ` · ${photoKinds} kinds wear leaves from real photos` : '') +
       (composition.vegetation === 'none' ? ` · Ground here is ${composition.label}` : known ? ` · Trees here come from local records: ${names.join(', ')}${flora.trees.length > 4 ? ' and ' + (flora.trees.length - 4) + ' more' : ''}` : ' · No tree records here, so the trees are generic for this climate');
 
@@ -278,146 +280,17 @@ async function enterGround(lat, lng) {
     const mover = typeof createGroundMove === 'function' ? createGroundMove({T, scene, hAt, wet, lim, composition, P, start}) : null;
     window.groundMove = mover;
     const jb = $('gjump'); if (jb) jb.onclick = () => mover && mover.jump();
-    const pickup = typeof createGroundPickup === 'function' ? createGroundPickup({T, scene, hAt, wet, lim, composition, start}) : null;
-    window.groundPickup = pickup;
-    const pb = $('gpick'); if (pb) pb.onclick = () => { const bit = pickup && pickup.nearest(P); if (bit) pickup.openMacro(bit); };
     const boat = sailing(scene, P, wet, hAt, lim, keys, wb);
-    const clearShore = shore && Math.abs(lat+6.7)<.01 && Math.abs(lng+76.222)<.01
-      ? shoreLife(scene,P,hAt,wet,token,crowns) : null;
-    // wildlife
-    const critters = [], ray = new T.Raycaster();
-    const KIND = { // [how many, size m, height above ground, behaviour]
-      Aves:[12,1.3,[2.5,10],'fly'], Mammalia:[5,1.7,[.9,.9],'roam'], Reptilia:[4,.8,[.45,.45],'roam'], Amphibia:[4,.5,[.3,.3],'still'],
-      Insecta:[10,.45,[.8,2.2],'buzz'], Arachnida:[3,.4,[.4,1.2],'still'], Plantae:[14,1.6,[.85,.85],'still'], Fungi:[3,.5,[.3,.3],'still'],
-      Mollusca:[2,.4,[.25,.25],'still'], Actinopterygii:[8,.9,[.15,.15],'swim']
-    };
-    function drawGrowingPlant(x, tint) {
-      const g = tint || [62, 110, 48];
-      x.clearRect(0, 0, 256, 256);
-      x.strokeStyle = `rgb(${g[0] * 0.55 | 0},${g[1] * 0.6 | 0},${g[2] * 0.45 | 0})`;
-      x.lineWidth = 10; x.lineCap = 'round';
-      x.beginPath(); x.moveTo(128, 252); x.quadraticCurveTo(116, 160, 132, 36); x.stroke();
-      for (let i = 0; i < 11; i++) {
-        const y = 228 - i * 17, side = i % 2 ? 1 : -1, len = 48 + (i % 3) * 12;
-        x.fillStyle = `rgb(${Math.min(255, g[0] + i * 4)},${Math.min(255, g[1] + 8)},${g[2]})`;
-        x.beginPath();
-        x.moveTo(128, y);
-        x.quadraticCurveTo(128 + side * len * 0.6, y - 16, 128 + side * len, y - 4);
-        x.quadraticCurveTo(128 + side * len * 0.45, y + 10, 128, y + 6);
-        x.fill();
-      }
-    }
-    function photoTint(im, fallback) {
-      if (!im) return fallback;
-      try {
-        const c = document.createElement('canvas'); c.width = c.height = 24;
-        const x = c.getContext('2d', {willReadFrequently: true});
-        x.drawImage(im, 0, 0, 24, 24);
-        const d = x.getImageData(0, 0, 24, 24).data; let r = 0, g = 0, b = 0, n = 0;
-        for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
-        return [r / n, g / n, b / n];
-      } catch (e) { return fallback; }
-    }
-    function drawCreature(x, kind, tint) {
-      const src = tint || [70, 78, 62];
-      const g = [Math.min(120, src[0] * 0.55 + 28), Math.min(130, src[1] * 0.55 + 32), Math.min(100, src[2] * 0.5 + 22)];
-      const fill = `rgb(${g[0] | 0},${g[1] | 0},${g[2] | 0})`;
-      const dark = `rgb(${g[0] * 0.55 | 0},${g[1] * 0.55 | 0},${g[2] * 0.55 | 0})`;
-      x.clearRect(0, 0, 256, 256);
-      x.fillStyle = fill;
-      if (kind === 'Aves') {
-        x.beginPath(); x.ellipse(112, 148, 62, 30, -0.15, 0, 6.283); x.fill();
-        x.beginPath(); x.ellipse(168, 124, 22, 18, 0, 0, 6.283); x.fill();
-        x.fillStyle = dark; x.beginPath(); x.moveTo(58, 150); x.lineTo(12, 118); x.lineTo(70, 168); x.fill();
-        x.beginPath(); x.moveTo(96, 138); x.quadraticCurveTo(118, 62, 196, 96); x.quadraticCurveTo(140, 118, 100, 156); x.fill();
-      } else if (kind === 'Actinopterygii') {
-        x.beginPath(); x.ellipse(124, 150, 58, 22, 0, 0, 6.283); x.fill();
-        x.fillStyle = dark; x.beginPath(); x.moveTo(176, 150); x.lineTo(214, 128); x.lineTo(214, 172); x.fill();
-      } else if (kind === 'Insecta' || kind === 'Arachnida') {
-        x.beginPath(); x.ellipse(128, 150, 28, 16, 0, 0, 6.283); x.fill();
-        x.strokeStyle = dark; x.lineWidth = 3;
-        for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { x.beginPath(); x.moveTo(128, 150); x.lineTo(128 + s * (28 + i * 8), 132 + i * 16); x.stroke(); }
-      } else {
-        x.beginPath(); x.ellipse(120, 168, 52, 26, 0, 0, 6.283); x.fill();
-        x.beginPath(); x.ellipse(168, 146, 20, 16, 0, 0, 6.283); x.fill();
-        x.fillStyle = dark;
-        x.fillRect(92, 186, 8, 28); x.fillRect(140, 186, 8, 28);
-      }
-    }
-    function cutoutTexture(t, im) {
-      const S = 256, c = document.createElement('canvas'); c.width = c.height = S;
-      const x = c.getContext('2d', {willReadFrequently: true});
-      const kind = t.iconic_taxon_name || '';
-      const plant = kind === 'Plantae' || kind === 'Fungi';
-      const tint = photoTint(im, plant ? [62, 110, 48] : [78, 74, 64]);
-      if (plant) drawGrowingPlant(x, [Math.min(150, tint[0] * 0.7 + 30), Math.min(180, tint[1] * 0.75 + 40), Math.min(100, tint[2] * 0.6 + 16)]);
-      else drawCreature(x, kind, tint);
-      const tex = new T.CanvasTexture(c); tex.colorSpace = T.SRGBColorSpace; return tex;
-    }
-    function mountSprite(sp, mode) {
-      const grounded = mode !== 'fly' && mode !== 'buzz';
-      sp.center.set(0.5, grounded ? 0 : 0.5);
-      sp.material.transparent = true;
-      sp.material.alphaTest = 0.18;
-      sp.material.depthWrite = false;
-    }
-    function place(kind, needWet) {
-      for (let k = 0; k < 60; k++) { const a = P.yaw + Math.PI + (Math.random() - .5) * 2.6, r = 8 + Math.random() * (needWet ? 140 : 90), x = P.x - Math.sin(a) * -r, z = P.z - Math.cos(a) * -r;
-        if (Math.abs(x) < lim && Math.abs(z) < lim && wet(x, z) === needWet) return [x, z]; }
-      return null;
-    }
-    async function populateReal() {
-      const r = await fetch(`https://api.inaturalist.org/v1/observations?lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&radius=3&photos=true&geo=true&quality_grade=research&per_page=200&order_by=votes&locale=en`);
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      const res = (await r.json()).results || []; if (token !== G.token) return 0;
-      const cand = [];
-      for (const o of res) { const t = o.taxon || {}, K = KIND[t.iconic_taxon_name], g = o.geojson && o.geojson.coordinates; if (!K || !g || o.obscured || treeIds.has(t.id)) continue;
-        const ph = (o.photos || []).find(p => /inaturalist-open-data/.test(p.url || '')); if (!ph) continue;
-        const ox = ((g[0] + 180) / 360 * n - tx) * 256, oy = ((1 - Math.asinh(Math.tan(g[1] * Math.PI / 180)) / Math.PI) / 2 * n - ty) * 256;
-        const x = (ox/(S-1) - .5) * size, z = (oy/(S-1) - .5) * size; if (Math.abs(x) > lim || Math.abs(z) > lim) continue;
-        cand.push({o, t, K, x, z, u: ph.url.replace('/square.', '/medium.'), d: Math.hypot(x - P.x, z - P.z)}); }
-      cand.sort((a, b) => a.d - b.d); const per = {}; let made = 0;
-      for (const c of cand) { if (made >= 140) break; per[c.t.id] = (per[c.t.id] || 0) + 1; if (per[c.t.id] > 3) continue;
-        let w = wet(c.x, c.z); let mode = c.K[3]; if (mode === 'swim' && !w) mode = 'still';
-        if (w && mode !== 'swim' && mode !== 'fly' && mode !== 'buzz') {
-          const dry = place(c.t.iconic_taxon_name, false); if (dry) { c.x = dry[0]; c.z = dry[1]; w = false; }
-          mode = 'still';
-        }
-        const sp = new T.Sprite(new T.SpriteMaterial({map: cutoutTexture(c.t, null), fog: true}));
-        mountSprite(sp, mode);
-        const grounded = mode !== 'fly' && mode !== 'buzz';
-        const cr = {sp, it: {taxon: c.t, obs: c.o}, mode, hx: c.x, hz: c.z, lift: grounded ? 0 : c.K[2][0] + Math.random() * (c.K[2][1] - c.K[2][0]), ph: Math.random() * 6.283, r: mode === 'fly' ? 3 + Math.random() * 4 : 1 + Math.random(), sz: c.K[1]};
-        sp.scale.set(c.K[1] * 1.15, c.K[1] * (c.t.iconic_taxon_name === 'Plantae' || c.t.iconic_taxon_name === 'Fungi' ? 1.8 : 1.25), 1); sp.userData = cr; scene.add(sp); critters.push(cr); made++;
-        if (grounded && typeof contactShadowMesh === 'function') { cr.shadow = contactShadowMesh(T, c.K[1] * 0.45); scene.add(cr.shadow); }
-        gimg(c.u).then(im => { if (token === G.token) { sp.material.map = cutoutTexture(c.t, im); sp.material.needsUpdate = true; } }).catch(() => {});
-      }
-      return made;
-    }
-    async function populate() {
-      const base = `https://api.inaturalist.org/v1/observations/species_counts?lat=${lat.toFixed(4)}&lng=${lng.toFixed(4)}&quality_grade=research&locale=en`;
-      const get = async q => { const r = await fetch(base + q); if (!r.ok) throw new Error('HTTP ' + r.status); return (await r.json()).results || []; };
-      let all = [];
-      for (const km of [15, 60]) { const [a, f] = await Promise.all([get(`&radius=${km}&per_page=120`), get(`&radius=${km}&per_page=12&iconic_taxa=Actinopterygii`)]); all = a.concat(f); if (a.length > 15) break; }
-      if (token !== G.token) return;
-      const seen = new Set(), count = {}, shown = []; let made = 0;
-      for (const it of all) {
-        const t = it.taxon || {}, K = KIND[t.iconic_taxon_name]; if (!K || seen.has(t.id) || treeIds.has(t.id)) continue; seen.add(t.id);
-        count[t.iconic_taxon_name] = (count[t.iconic_taxon_name] || 0) + 1; if (count[t.iconic_taxon_name] > K[0]) continue;
-        const xy = place(t.iconic_taxon_name, K[3] === 'swim'); if (!xy) continue;
-        const sp = new T.Sprite(new T.SpriteMaterial({map: cutoutTexture(t, null), fog: true}));
-        mountSprite(sp, K[3]);
-        const grounded = K[3] !== 'fly' && K[3] !== 'buzz';
-        const c = {sp, it, mode: K[3], hx: xy[0], hz: xy[1], lift: grounded ? 0 : K[2][0] + Math.random() * (K[2][1] - K[2][0]), ph: Math.random() * 6.283, r: K[3] === 'fly' ? 4 + Math.random() * 10 : 1 + Math.random() * 3, sz: K[1]};
-        sp.scale.set(K[1] * 1.15, K[1] * (t.iconic_taxon_name === 'Plantae' || t.iconic_taxon_name === 'Fungi' ? 1.8 : 1.25), 1); sp.userData = c; scene.add(sp); critters.push(c); made++;
-        if (grounded && typeof contactShadowMesh === 'function') { c.shadow = contactShadowMesh(T, K[1] * 0.45); scene.add(c.shadow); }
-        shown.push([t, sp]);
-      }
-      openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = cutoutTexture(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
-      gmsg(made ? '' : 'No recorded wildlife near here yet, so the scene is empty of animals.');
-    }
-    if (composition.wildlife === false) gmsg('Ground here is ' + composition.label + '.');
-    else populateReal().then(k => { if (token !== G.token) return; if (k >= 8) { gmsg(''); G.dbg.real = k; return; } return populate(); })
-      .catch(() => populate()).catch(() => gmsg('Could not reach the species database, so no wildlife is shown. The terrain is real.'));
+    const ray = new T.Raycaster();
+    const life = lifeOn && typeof createWorldLife === 'function' ? createWorldLife({
+      T, scene, lat, lng, n, tx, ty, S, size, lim, P, token, treeIds, wet, hAt, composition, sd, satOK, SS, shore, start, crowns
+    }) : null;
+    const pickup = life ? life.pickup : null;
+    window.groundPickup = pickup;
+    const pb = $('gpick'); if (pb) { pb.hidden = !pickup; pb.onclick = () => { const bit = pickup && pickup.nearest(P); if (bit) pickup.openMacro(bit); }; }
+    const critters = life ? life.critters : [];
+    if (life) life.start();
+    else gmsg('Life is off. The ground, trees, lakes, water, and wind are still here.');
 
     const itemOf = hit => hit.object.userData.it;
     function takePickup(cx, cy) {
@@ -476,30 +349,7 @@ async function enterGround(lat, lng) {
       if (boat.ship.visible) hull.set(boat.ship.position.x,boat.ship.rotation.y,boat.ship.position.z);
       else hull.x=1e6;
       water.position.y = Math.sin(t * .8) * .04; wnm.offset.set(t * .012, t * .007); dome.position.copy(cam.position);
-      for (const c of critters) {
-        const dx = c.hx - P.x, dz = c.hz - P.z, d = Math.hypot(dx, dz);
-        if ((c.mode === 'fly' || c.mode === 'roam') && d < 6 && !c.flee) { // startled: move off
-          const a = Math.atan2(dz, dx) + (Math.random() - .5), tx2 = c.hx + Math.cos(a) * 28, tz2 = c.hz + Math.sin(a) * 28;
-          if (Math.abs(tx2) < lim && Math.abs(tz2) < lim && !wet(tx2, tz2)) c.flee = [tx2, tz2];
-        }
-        if (c.flee) { const ex = c.flee[0] - c.hx, ez = c.flee[1] - c.hz, e = Math.hypot(ex, ez), st = 14 * dt; if (e < st) c.flee = null; else { c.hx += ex / e * st; c.hz += ez / e * st; } }
-        let x = c.hx, z = c.hz, y = c.lift;
-        if (c.mode === 'fly') { x += Math.cos(t * .5 + c.ph) * c.r; z += Math.sin(t * .5 + c.ph) * c.r; y += Math.sin(t * 1.3 + c.ph) * .8; }
-        else if (c.mode === 'buzz') { x += Math.sin(t * 2.3 + c.ph) * .8; z += Math.cos(t * 1.9 + c.ph) * .8; y += Math.sin(t * 5 + c.ph) * .15; }
-        else if (c.mode === 'roam') { x += Math.cos(t * .12 + c.ph) * c.r; z += Math.sin(t * .12 + c.ph) * c.r; }
-        else if (c.mode === 'swim') { x += Math.cos(t * .3 + c.ph) * c.r; z += Math.sin(t * .3 + c.ph) * c.r; y += Math.sin(t * 2 + c.ph) * .08; if (!wet(x, z)) { x = c.hx; z = c.hz; } }
-        const grounded = c.mode !== 'fly' && c.mode !== 'buzz';
-        const swimY = c.mode === 'swim' ? 0.28 : 0.02;
-        c.sp.position.set(x, hAt(x, z) + (grounded ? swimY : y + c.sz * .1), z);
-        if (c.shadow) c.shadow.position.set(x - 0.06, hAt(x, z) + (wet(x, z) ? 0.34 : 0.04), z + 0.04);
-        if (sd && satOK && c.sp.material) {
-          const X = Math.max(0, Math.min(SS - 1, Math.round((x / size + .5) * (SS - 1))));
-          const Y = Math.max(0, Math.min(SS - 1, Math.round((z / size + .5) * (SS - 1))));
-          const p = (Y * SS + X) * 4, lum = (sd[p] + sd[p + 1] + sd[p + 2]) / 3;
-          const lift = Math.max(0.86, Math.min(1.06, 0.78 + lum / 420));
-          c.sp.material.color.setRGB(lift, lift * (sd[p + 1] > sd[p] ? 1.01 : 0.99), lift * 0.98);
-        }
-      }
+      if (life) life.frame(t, dt, P);
       if (++tick % 8 === 0) { ray.far = 70; ray.setFromCamera(center, cam); const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit), tag = $('gtag');
         const near = mover ? mover.nearby(critters, crowns) : null; window.groundNear = near;
         if (it) { const tx3 = it.taxon || {}; tag.textContent = (tx3.preferred_common_name || tx3.name || '') + ' · tap it to learn more'; tag.hidden = false; }
@@ -509,15 +359,16 @@ async function enterGround(lat, lng) {
       if (!(window.Realism && Realism.frame(t, dt, cam, hull))) ren.render(scene, cam);
     }
     raf = requestAnimationFrame(frame);
-    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); pickup?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
-    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition};
-    gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
+    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; life?.dispose(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
+    G.dbg = {P, boat, critters, shore: !!shore, life: !!life, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition};
+    if (!lifeOn) gmsg('Life is off. The ground, trees, lakes, water, and wind are still here.');
+    else gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
   } catch (e) {
     if (token !== G.token) return;
     gmsg('Could not build this spot: the elevation data did not load. Go back and try again, or try another place.');
   }
 }
-function exitGround() { if (G.stop) G.stop(); G.stop = null; G.run = false; G.token = null; $('ground').hidden = true; }
+function exitGround() { if (G.stop) G.stop(); G.stop = null; G.dbg = null; G.run = false; G.token = null; $('ground').hidden = true; }
 $('gexit').onclick = exitGround;
 $('b-stand').onclick = () => { if (map.getZoom() < 10) { $('where').textContent = 'Zoom in closer first, then press Stand here'; return; } const c = map.getCenter(); enterGround(c.lat, c.lng); };
 for (const [name, lat, lng] of [['Laguna Azul, Peru', -6.700, -76.222], ['Lake Naivasha, Kenya', -0.752, 36.418], ['Yellowstone Lake, USA', 44.537, -110.403]]) {
