@@ -14,8 +14,6 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
 
-- **ChatGPT, 2026-12-24** — Update `TASKS.md` with five nature sites and environmental motion, wildlife and macro-view requirements. No app files.
-
 - **Claude, started 2026-12-24:** "Immersive place" mode for one well-documented location, the Anhinga Trail in Everglades National Park (90+ linked Street View panoramas, about 32,000 wildlife photo records within 1 km). One continuous walkable area with animated wildlife cut out from real photos. Touches: `js/streetview.js` (rewrite), new `js/immersive.js`, new `assets/wildlife/`, and the Street View parts of `index.html` and `css/styles.css`. Please leave these alone until this line moves to Done.
 
 - **ChatGPT (Astra), 2026-12-24, awaiting review [#1](https://github.com/popgen/living-globe/pull/1)** — Species panel caching and tests in `js/globe.js`, `tests/species.cjs`, `tests/smoke.py`.
@@ -52,7 +50,24 @@ Before starting any work, add a line here saying what you are changing and which
 - [ ] 3D models for a first set of signature animals at Laguna Azul
 - [ ] Sharper ground close up
 
+## Nature immersion • five additional sites
+
+Initial 8K photo panoramas from Poly Haven, one pre-stitched viewpoint each. These are candidates for exploration, not completed walks. Prioritize habitat and wildlife over landmarks.
+
+- [ ] [Rainforest Trail](https://polyhaven.com/a/rainforest_trail) — follow the canopy trail and investigate insects on leaves.
+- [ ] [Crystal Falls](https://polyhaven.com/a/crystal_falls) — find connected viewpoints along the cascade.
+- [ ] [Shudu Lake](https://polyhaven.com/a/shudu_lake) — trace the shoreline and match ripples to wind.
+- [ ] [Monbachtal Riverbank](https://polyhaven.com/a/monbachtal_riverbank) — follow the stream and examine moss close up.
+- [ ] [Nkuhlu](https://polyhaven.com/a/nkuhlu) — locate riverbank wildlife observation points.
+- [ ] For each site verify coordinates, rights, credits and local species. Gather adjacent views, stitch overlapping shots from each camera position, link positions and check seams and horizon through a full turn.
+- [ ] Keep photography true to place with gentle warmth and saturation. Match plants, animals and insects to scale, lighting, shadows, focus and occlusion.
+- [ ] Vary breezes through trees, grass and shifting sunlight. Add flowing water, reflections and ripples that respond to wildlife.
+- [ ] Give animals natural pauses and reactions. Use directional water, wind, bird and insect sounds. Watch for two minutes to catch obvious loops.
+- [ ] Keep eye-level perspective and subtle parallax. Smoothly focus on tiny life on a leaf or flower, then return to the same heading and zoom.
+
 ## Done
+
+- Recorded the five-site photo shortlist and immersion requirements in TASKS.md (2026-12-24).
 
 - Ground entry is photo-first: Street View panoramas with wildlife sightings pinned in, the drawn 3D scene only as a fallback. Committed straight to main by Claude at Lucas's request, in `js/streetview.js`, `js/ground.js`, `index.html`, `css/styles.css`.
 
