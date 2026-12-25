@@ -7,7 +7,7 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 | Area | Files | Owner |
 | --- | --- | --- |
 | Globe, imagery, terrain, species panel, data and APIs, performance, testing | `js/globe.js`, `js/streetview.js` | ChatGPT |
-| Ground view visuals, vegetation, wildlife, rendering | `js/ground.js`, `js/vegetation.js` | Claude |
+| Ground view visuals, vegetation, wildlife, rendering | `js/ground.js`, `js/vegetation.js`, `js/placephotos.js` | Claude |
 | Page shell and styles | `index.html`, `css/styles.css` | Shared: say so on the board before a large change |
 
 ## Rules
@@ -36,6 +36,10 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 - [ ] Better tree models per growth form; bark from photos
 - [ ] 3D models for a first set of signature animals at Laguna Azul
 - [ ] Sharper ground close up
+
+## In review
+
+- `visuals/real-place-photos`: strip of real geotagged Wikimedia Commons photos in the ground view (touches `index.html` and `css/styles.css` to add two containers and their styles)
 
 ## Done
 

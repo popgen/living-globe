@@ -224,6 +224,7 @@ async function enterGround(lat, lng) {
       openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = badge(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
       gmsg(made ? '' : 'No recorded wildlife near here yet, so the scene is empty of animals.');
     }
+    loadPlacePhotos(lat, lng, token);
     populateReal().then(k => { if (token !== G.token) return; if (k >= 8) { gmsg(''); G.dbg.real = k; return; } return populate(); })
       .catch(() => populate()).catch(() => gmsg('Could not reach the species database, so no wildlife is shown. The terrain is real.'));
 
@@ -282,7 +283,7 @@ async function enterGround(lat, lng) {
     gmsg('Could not build this spot: the elevation data did not load. Go back and try again, or try another place.');
   }
 }
-function exitGround() { if (G.stop) G.stop(); G.stop = null; G.run = false; G.token = null; $('ground').hidden = true; }
+function exitGround() { $('gphotos').hidden = true; $('gphoto').hidden = true; if (G.stop) G.stop(); G.stop = null; G.run = false; G.token = null; $('ground').hidden = true; }
 $('gexit').onclick = exitGround;
 $('b-stand').onclick = () => { if (map.getZoom() < 10) { $('where').textContent = 'Zoom in closer first, then press Stand here'; return; } const c = map.getCenter(); enterGround(c.lat, c.lng); };
 for (const [name, lat, lng] of [['Laguna Azul, Peru', -6.700, -76.222], ['Lake Naivasha, Kenya', -0.752, 36.418], ['Yellowstone Lake, USA', 44.537, -110.403]]) {
