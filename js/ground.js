@@ -112,7 +112,7 @@ async function enterGround(lat, lng) {
       dome.material.toneMapped = false;
     }
     const cam = new T.PerspectiveCamera(70, 1, .3, 9000);
-    scene.add(new T.HemisphereLight(0xdfeeff, 0x6b7a52, 1.9));
+    const hemi = new T.HemisphereLight(0xdfeeff, 0x6b7a52, 1.9); scene.add(hemi);
     const sun = new T.DirectionalLight(0xfff0d0, 2.4); sun.position.set(.5, 1, .3); scene.add(sun);
 
     const N = 384, geo = new T.PlaneGeometry(size, size, N, N); geo.rotateX(-Math.PI / 2);
@@ -165,7 +165,7 @@ async function enterGround(lat, lng) {
           diffuseColor.rgb *= .18 + .82*shade;`);
       };
     }
-    scene.add(new T.Mesh(geo, gmat));
+    const groundMesh = new T.Mesh(geo, gmat); scene.add(groundMesh);
     // water sheet, shown only where the mask says water
     const mc = document.createElement('canvas'); mc.width = mc.height = S; const mx = mc.getContext('2d'), mi = mx.createImageData(S, S);
     for (let p = 0; p < S * S; p++) { const v = W[p] ? 255 : 0; mi.data[p*4] = mi.data[p*4+1] = mi.data[p*4+2] = v; mi.data[p*4+3] = 255; }
@@ -261,26 +261,31 @@ async function enterGround(lat, lng) {
     }
     const treeIds = new Set(flora.trees.concat(flora.shrubs).filter(s => s.it).map(s => s.it.taxon.id));
     const names = flora.trees.filter(s => s.it).slice(0, 4).map(s => s.it.taxon.preferred_common_name || s.it.taxon.name);
-    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · Space or Jump to hop · F or Pick up for grass or rock · E to look at something nearby · tap a tree, plant or animal' +
+    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · Space or Jump to hop · F or Pick up for grass or rock · E to look at something nearby · tap a tree, plant or animal · Build to place blocks · tap the clock to skip time' +
       (known && photoKinds ? ` · ${photoKinds} kinds wear leaves from real photos` : '') +
       (composition.vegetation === 'none' ? ` · Ground here is ${composition.label}` : known ? ` · Trees here come from local records: ${names.join(', ')}${flora.trees.length > 4 ? ' and ' + (flora.trees.length - 4) + ' more' : ''}` : ' · No tree records here, so the trees are generic for this climate');
 
     // player
     const P = {x: start.x, z: start.z, yaw, pitch: -.05}, keys = {}; let walk = false, drag = null, moved = 0;
     const lim = size / 2 - 40;
-    const kd = e => { keys[e.code] = true; if (/^Arrow/.test(e.code) || e.code === 'Space') e.preventDefault(); if (e.code === 'Escape') exitGround(); if (e.code === 'Space' && window.groundMove) groundMove.jump(); if (e.code === 'KeyE' && window.groundNear) showItem(window.groundNear.it); if (e.code === 'KeyF' && window.groundPickup) { const bit = groundPickup.nearest(P); if (bit) groundPickup.openMacro(bit); } }, ku = e => { keys[e.code] = false; };
+    const kd = e => { keys[e.code] = true; if (/^Arrow/.test(e.code) || e.code === 'Space') e.preventDefault(); if (e.code === 'Escape') exitGround(); if (e.code === 'Space' && window.groundMove) groundMove.jump(); if (e.code === 'KeyE' && window.groundNear) showItem(window.groundNear.it); if (e.code === 'KeyF' && window.groundPickup) { const bit = groundPickup.nearest(P); if (bit) groundPickup.openMacro(bit); } if (window.groundBuild && window.groundBuild.on && /^Digit[1-4]$/.test(e.code)) groundBuild.select(+e.code.slice(5) - 1); if (e.code === 'KeyQ' && window.groundBuild) groundBuild.breakAimed(); if (e.code === 'KeyB') { if (window.groundBuild) groundBuild.setBuild(!groundBuild.on); } }, ku = e => { keys[e.code] = false; };
     addEventListener('keydown', kd); addEventListener('keyup', ku);
     cv.onpointerdown = e => { drag = [e.clientX, e.clientY]; moved = 0; cv.setPointerCapture(e.pointerId); };
     cv.onpointermove = e => { if (!drag) return; const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; moved += Math.abs(dx) + Math.abs(dy); drag = [e.clientX, e.clientY]; P.yaw -= dx * .004; P.pitch = Math.max(-1.2, Math.min(1.2, P.pitch - dy * .004)); };
-    cv.onpointerup = e => { drag = null; if (moved < 6 && !pick(e.clientX, e.clientY) && !takePickup(e.clientX, e.clientY) && window.groundMove) groundMove.jump(); };
+    cv.onpointerup = e => { drag = null; if (moved >= 6) return; if (window.groundBuild && groundBuild.on) { groundBuild.use(); return; } if (!pick(e.clientX, e.clientY) && !takePickup(e.clientX, e.clientY) && window.groundMove) groundMove.jump(); };
     const wb = $('gwalk'); wb.onpointerdown = e => { walk = true; e.preventDefault(); }; wb.onpointerup = wb.onpointerleave = wb.onpointercancel = () => { walk = false; };
 
-    const mover = typeof createGroundMove === 'function' ? createGroundMove({T, scene, hAt, wet, lim, composition, P, start}) : null;
+    const day = typeof createDayCycle === 'function' ? createDayCycle({T, scene, dome, sun, hemi, sky, fog: scene.fog, panorama, root: $('ground'), exposure: v => { ren.toneMappingExposure = v; }}) : null;
+    window.groundDay = day;
+    let build = null;
+    const mover = typeof createGroundMove === 'function' ? createGroundMove({T, scene, hAt, wet, lim, composition, P, start, extraObstacles: () => build ? build.obstacles : []}) : null;
     window.groundMove = mover;
     const jb = $('gjump'); if (jb) jb.onclick = () => mover && mover.jump();
     const pickup = typeof createGroundPickup === 'function' ? createGroundPickup({T, scene, hAt, wet, lim, composition, start}) : null;
     window.groundPickup = pickup;
     const pb = $('gpick'); if (pb) pb.onclick = () => { const bit = pickup && pickup.nearest(P); if (bit) pickup.openMacro(bit); };
+    build = typeof createGroundBuild === 'function' ? createGroundBuild({T, scene, cam, canvas: cv, hAt, wet, lim, composition, P, ground: groundMesh, root: $('ground'), feet: () => (mover ? mover.update(0) - 1.7 : hAt(P.x, P.z))}) : null;
+    window.groundBuild = build;
     const boat = sailing(scene, P, wet, hAt, lim, keys, wb);
     const clearShore = shore && Math.abs(lat+6.7)<.01 && Math.abs(lng+76.222)<.01
       ? shoreLife(scene,P,hAt,wet,token,crowns) : null;
@@ -476,6 +481,8 @@ async function enterGround(lat, lng) {
       if (boat.ship.visible) hull.set(boat.ship.position.x,boat.ship.rotation.y,boat.ship.position.z);
       else hull.x=1e6;
       water.position.y = Math.sin(t * .8) * .04; wnm.offset.set(t * .012, t * .007); dome.position.copy(cam.position);
+      if (day) day.frame(dt, cam);
+      if (build) build.frame();
       for (const c of critters) {
         const dx = c.hx - P.x, dz = c.hz - P.z, d = Math.hypot(dx, dz);
         if ((c.mode === 'fly' || c.mode === 'roam') && d < 6 && !c.flee) { // startled: move off
@@ -506,11 +513,13 @@ async function enterGround(lat, lng) {
         else if (near) { const tx3 = near.it.taxon || {}; tag.textContent = (tx3.preferred_common_name || tx3.name || 'Nearby') + ' · press E or tap to look'; tag.hidden = false; }
         else if (pickup && pickup.nearest(P)) { tag.textContent = 'A ' + pickup.kind.label + ' is at your feet · press F or Pick up'; tag.hidden = false; }
         else tag.hidden = true; }
-      if (!(window.Realism && Realism.frame(t, dt, cam, hull))) ren.render(scene, cam);
+      const realismDrew = window.Realism && Realism.frame(t, dt, cam, hull);
+      if (day) day.apply(cam);
+      if (!realismDrew) ren.render(scene, cam);
     }
     raf = requestAnimationFrame(frame);
-    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); pickup?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
-    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition};
+    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); pickup?.dispose(); build?.dispose(); day?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; window.groundBuild = null; window.groundDay = null; clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
+    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition, day, build};
     gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
   } catch (e) {
     if (token !== G.token) return;

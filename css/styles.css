@@ -56,6 +56,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--leaf);outline-offse
 #gwalk{position:absolute;right:16px;bottom:64px;padding:16px 20px;font-weight:600;touch-action:none;user-select:none}
 #gjump{position:absolute;right:16px;bottom:118px;padding:12px 18px;font-weight:600}
 #gpick{position:absolute;right:16px;bottom:164px;padding:12px 18px;font-weight:600}
+#gbuild{position:absolute;right:16px;bottom:210px;padding:12px 18px;font-weight:600}
+#gtime{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:2}
+#gbuildbar{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);display:flex;gap:6px;z-index:2;flex-wrap:wrap;justify-content:center;max-width:calc(100vw - 24px)}
+#gbuildbar .slot,#gbuildbar .pill{min-width:64px;padding:8px 10px;border-radius:10px;border:1px solid #ffffff66;color:#fff;font-weight:600;text-shadow:0 1px 3px #000}
+#gbuildbar .slot.on,#gbuildbar .pill.on{outline:2px solid #fff;outline-offset:1px}
 #gmacro{position:absolute;inset:0;z-index:4;background:#05080cf2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px}
 #gmacro img{max-width:min(720px,92vw);max-height:68vh;object-fit:contain;border-radius:12px;background:#111}
 #gmacro h2{font:600 22px/1.2 var(--display);margin:0}
