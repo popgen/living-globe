@@ -1,0 +1,389 @@
+[
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "chinstrap-penguin",
+  "common": "Chinstrap Penguin",
+  "sci": "Pygoscelis antarcticus",
+  "taxon_id": 54549,
+  "local_records": 301
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "gentoo-penguin",
+  "common": "Gentoo Penguin",
+  "sci": "Pygoscelis papua",
+  "taxon_id": 3808,
+  "local_records": 75
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "kelp-gull",
+  "common": "Kelp Gull",
+  "sci": "Larus dominicanus",
+  "taxon_id": 4388,
+  "local_records": 66
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "snowy-sheathbill",
+  "common": "Snowy Sheathbill",
+  "sci": "Chionis albus",
+  "taxon_id": 72660,
+  "local_records": 62
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "imperial-shag",
+  "common": "Imperial Shag",
+  "sci": "Leucocarbo atriceps",
+  "taxon_id": 1289591,
+  "local_records": 32
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "antarctic-tern",
+  "common": "Antarctic Tern",
+  "sci": "Sterna vittata",
+  "taxon_id": 4470,
+  "local_records": 23
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "brown-skua",
+  "common": "Brown Skua",
+  "sci": "Stercorarius antarcticus",
+  "taxon_id": 339921,
+  "local_records": 23
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "southern-giant-petrel",
+  "common": "Southern Giant Petrel",
+  "sci": "Macronectes giganteus",
+  "taxon_id": 4198,
+  "local_records": 21
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "adelie-penguin",
+  "common": "Adelie Penguin",
+  "sci": "Pygoscelis adeliae",
+  "taxon_id": 3810,
+  "local_records": 14
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "wilsons-storm-petrel",
+  "common": "Wilson's Storm-Petrel",
+  "sci": "Oceanites oceanicus",
+  "taxon_id": 4146,
+  "local_records": 12
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "south-polar-skua",
+  "common": "South Polar Skua",
+  "sci": "Stercorarius maccormicki",
+  "taxon_id": 144296,
+  "local_records": 12
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "pintado-petrel",
+  "common": "Pintado Petrel",
+  "sci": "Daption capense",
+  "taxon_id": 4168,
+  "local_records": 9
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "light-mantled-albatross",
+  "common": "Light-mantled Albatross",
+  "sci": "Phoebetria palpebrata",
+  "taxon_id": 4191,
+  "local_records": 7
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "macaroni-penguin",
+  "common": "Macaroni Penguin",
+  "sci": "Eudyptes chrysolophus",
+  "taxon_id": 3825,
+  "local_records": 6
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "southern-fulmar",
+  "common": "Southern Fulmar",
+  "sci": "Fulmarus glacialoides",
+  "taxon_id": 4184,
+  "local_records": 3
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "northern-giant-petrel",
+  "common": "Northern Giant Petrel",
+  "sci": "Macronectes halli",
+  "taxon_id": 4197,
+  "local_records": 3
+ },
+ {
+  "group": "birds",
+  "folder": "wildlife/birds",
+  "slug": "gray-headed-albatross",
+  "common": "Gray-headed Albatross",
+  "sci": "Thalassarche chrysostoma",
+  "taxon_id": 4090,
+  "local_records": 2
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "weddell-seal",
+  "common": "Weddell Seal",
+  "sci": "Leptonychotes weddellii",
+  "taxon_id": 41731,
+  "local_records": 58
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "antarctic-fur-seal",
+  "common": "Antarctic Fur Seal",
+  "sci": "Arctocephalus gazella",
+  "taxon_id": 41751,
+  "local_records": 34
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "southern-elephant-seal",
+  "common": "Southern Elephant Seal",
+  "sci": "Mirounga leonina",
+  "taxon_id": 41729,
+  "local_records": 26
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "humpback-whale",
+  "common": "Humpback Whale",
+  "sci": "Megaptera novaeangliae",
+  "taxon_id": 41566,
+  "local_records": 7
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "leopard-seal",
+  "common": "Leopard Seal",
+  "sci": "Hydrurga leptonyx",
+  "taxon_id": 41724,
+  "local_records": 4
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "antarctic-minke-whale",
+  "common": "Antarctic Minke Whale",
+  "sci": "Balaenoptera bonaerensis",
+  "taxon_id": 41549,
+  "local_records": 2
+ },
+ {
+  "group": "mammals",
+  "folder": "wildlife/mammals",
+  "slug": "crabeater-seal",
+  "common": "Crabeater Seal",
+  "sci": "Lobodon carcinophaga",
+  "taxon_id": 41700,
+  "local_records": 2
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "marbled-rockcod",
+  "common": "Marbled Rockcod",
+  "sci": "Notothenia rossii",
+  "taxon_id": 541733,
+  "local_records": 1
+ },
+ {
+  "group": "fish",
+  "folder": "wildlife/fish",
+  "slug": "blackfin-icefish",
+  "common": "Blackfin Icefish",
+  "sci": "Chaenocephalus aceratus",
+  "taxon_id": 610056,
+  "local_records": 1
+ },
+ {
+  "group": "invertebrates",
+  "folder": "wildlife/invertebrates",
+  "slug": "eriopis-connexa",
+  "common": "Eriopis connexa",
+  "sci": "Eriopis connexa",
+  "taxon_id": 418185,
+  "local_records": 1
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "antarctic-limpet",
+  "common": "Antarctic limpet",
+  "sci": "Nacella concinna",
+  "taxon_id": 867918,
+  "local_records": 15
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "antarctic-starfish",
+  "common": "Antarctic starfish",
+  "sci": "Odontaster validus",
+  "taxon_id": 543493,
+  "local_records": 10
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "antarctic-sun-starfish",
+  "common": "Antarctic Sun starfish",
+  "sci": "Labidiaster annulatus",
+  "taxon_id": 533716,
+  "local_records": 7
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "salpa-thompsoni",
+  "common": "Salpa thompsoni",
+  "sci": "Salpa thompsoni",
+  "taxon_id": 800860,
+  "local_records": 5
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "clione-antarctica",
+  "common": "Clione antarctica",
+  "sci": "Clione antarctica",
+  "taxon_id": 1044710,
+  "local_records": 5
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "antarctic-krill",
+  "common": "Antarctic Krill",
+  "sci": "Euphausia superba",
+  "taxon_id": 344134,
+  "local_records": 2
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "pyura-bouvetensis",
+  "common": "Pyura bouvetensis",
+  "sci": "Pyura bouvetensis",
+  "taxon_id": 800260,
+  "local_records": 2
+ },
+ {
+  "group": "marine-and-other",
+  "folder": "wildlife/marine-and-other",
+  "slug": "curnon-granulosa",
+  "common": "Curnon granulosa",
+  "sci": "Curnon granulosa",
+  "taxon_id": 949417,
+  "local_records": 2
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "antarctic-hairgrass",
+  "common": "Antarctic Hairgrass",
+  "sci": "Deschampsia antarctica",
+  "taxon_id": 344042,
+  "local_records": 40
+ },
+ {
+  "group": "plants",
+  "folder": "vegetation/plants",
+  "slug": "prasiola-crispa",
+  "common": "Prasiola crispa",
+  "sci": "Prasiola crispa",
+  "taxon_id": 928183,
+  "local_records": 1
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "elegant-sunburst-lichen",
+  "common": "Elegant Sunburst Lichen",
+  "sci": "Rusavskia elegans",
+  "taxon_id": 532267,
+  "local_records": 3
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "cystosphaera-jacquinotii",
+  "common": "Cystosphaera jacquinotii",
+  "sci": "Cystosphaera jacquinotii",
+  "taxon_id": 884479,
+  "local_records": 3
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "himantothallus-grandifolius",
+  "common": "Himantothallus grandifolius",
+  "sci": "Himantothallus grandifolius",
+  "taxon_id": 707790,
+  "local_records": 2
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "desmarestia-anceps",
+  "common": "Desmarestia anceps",
+  "sci": "Desmarestia anceps",
+  "taxon_id": 708049,
+  "local_records": 2
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "black-eye-lichen",
+  "common": "Black-eye Lichen",
+  "sci": "Tephromela atra",
+  "taxon_id": 232383,
+  "local_records": 1
+ },
+ {
+  "group": "fungi-and-lichens",
+  "folder": "vegetation/fungi-and-lichens",
+  "slug": "mastodia-tessellata",
+  "common": "Mastodia tessellata",
+  "sci": "Mastodia tessellata",
+  "taxon_id": 403746,
+  "local_records": 1
+ }
+]

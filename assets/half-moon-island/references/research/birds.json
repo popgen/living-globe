@@ -1,0 +1,1803 @@
+[
+ {
+  "slug": "chinstrap-penguin",
+  "common_name": "Chinstrap Penguin",
+  "scientific_name": "Pygoscelis antarcticus",
+  "inat_taxon_id": 54549,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Pingüino barbijo",
+    "language": "Spanish (as used on the Spanish Wikipedia page for the island; Argentina runs the summer base there)",
+    "source": "https://es.wikipedia.org/wiki/Isla_Media_Luna"
+   },
+   {
+    "name": "Ringed penguin",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+   },
+   {
+    "name": "Bearded penguin",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+   },
+   {
+    "name": "Stonecracker penguin",
+    "language": "English (alternative name, from its harsh call)",
+    "source": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+   }
+  ],
+  "status_at_site": "Signature species and the only penguin with a breeding colony on the island. Native summer breeder: 3,342 pairs in 1995/96, about 1,630 to 2,160 nests in counts from 2007 to 2016, and roughly 920 to 1,540 nests in counts from 2018 to 2025 (MAPPPD database). Absent in winter, when the species stays at sea north of the pack ice. Also the most recorded bird here on iNaturalist (301 records near the site).",
+  "where_seen": [
+   "Small hill topped by a navigation tower at the eastern end of the island (Closed Area B of the Antarctic Treaty visitor guidelines): chinstraps breed here, among igneous rock outcrops.",
+   "The narrow 'penguin pass' between rock outcrops on the route to the eastern tip, where walkers must step aside and give penguins right of way.",
+   "The penguin access route above the small beach point just east of the main landing beach (Closed Area A).",
+   "The 2 km walking track on the southern part of the island, described as giving views of the chinstrap penguins (Wikipedia)."
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "mudflat-or-beach",
+   "water-edge",
+   "open-water",
+   "underwater"
+  ],
+  "habitat": "Species in general: ice-free rocky slopes, headlands, foreshores and cliff ledges, often higher up than Adelie penguins; feeds at sea close to the colony. At this site: igneous rock outcrops on a small hill with scree on its north side and cliffs to the south and east, reached from raised cobble beaches.",
+  "elevation_or_depth_range": "Site: the hills in the south of the island are 40 m (Baliza) and 93 m (La Morenita); highest point of the island 101 m. Species in general: at King George Island most nests were above 20 m, up to about 75 m above sea level. Feeding dives are mostly shallower than 45 m (deepest 70 m at Signy Island; over 100 m recorded at King George Island during chick rearing).",
+  "size": {
+   "length_cm": 75,
+   "height_cm": 72,
+   "wingspan_cm": null,
+   "weight": "3.2 to 5.3 kg depending on season; in the South Shetlands live males averaged about 4.4 kg and females about 3.9 kg",
+   "notes": "Total length 71 to 76 cm (HANZAB) or 68 to 76 cm (Wikipedia); 75 cm is the single figure given by NZ Birds Online. Standing height about 72 cm (Animal Diversity Web). Flightless: flipper length 17 to 20 cm, so no wingspan. Males are larger and heavier than females but look the same. About the same size as an Adelie penguin."
+  },
+  "appearance": "Adult: black crown, back and long black tail; white face, chin and underparts, with white reaching above the eye; a thin black line runs from ear to ear under the chin, like a helmet strap. Black bill, reddish-brown eyes, pink to orange feet with black soles; flippers black above with a white edge and white below. Sexes alike. Juvenile (first year): like the adult but with dark spotting on the face and throat, densest around the eye, and slimmer with a weaker bill. Chick: hatches in short silver-grey down with a whitish head and pale grey underparts; at about 20 days (2 to 3 weeks) a second, darker grey down appears on the back and crown, paler grey below; down is shed from about 30 days and from early February, and the chick goes to sea in juvenile feathers at 50 to 60 days.",
+  "behaviour": [
+   "Walks with a waddle, flippers held out and pointing slightly back; when it falls on snow it pushes itself along with the feet, and it uses flippers and feet together (all four limbs) when climbing rock. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Leaps more than a metre onto slippery footholds and can jump large distances; toboggans on its belly over snow, pushing with the feet and steering with the flippers, though it belly-slides less than other penguins. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "At sea it swims with regular flipper beats followed by glides and porpoises (leaps clear of the water) frequently. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Feeds almost entirely on Antarctic krill, caught by pursuit diving: most dives are shallower than 45 m and foraging dives last about 1.5 minutes. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Forages day and night, with diving concentrated around midnight and noon, and stays near shore. (source: https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/)",
+   "Highly gregarious: colonies can hold thousands of pairs; nests are about 60 cm apart, and chicks gather in loose creches from about 23 to 29 days old. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Nest is a roughly circular platform of small stones 30 to 50 cm across and 5 to 10 cm high with a shallow cup; birds collect stones in and around the colony and carry them back one at a time in the bill. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Ecstatic display: the bird stretches its neck straight up with the head arched back and flippers held out and gives a loud, shrill series of clipped notes lasting 5 to 10 seconds; both sexes do it and neighbours join in, so calling spreads through the colony. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Mutual display at the nest: partners face each other and sway their heads from side to side, cackling loudly with open bills or humming softly with closed bills; it is used when changing over at the nest and when calling chicks out of a creche. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Call written as a braying 'ah, kauk, kauk, kauk', given with flippers out and head swaying; colonies are very noisy. (source: https://www.nzbirdsonline.org.nz/species/chinstrap-penguin)",
+   "Bold and quarrelsome: disputes involve staring, pointing and charging, and birds peck and strike rivals with the flippers; regarded as the most aggressive penguin. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Both parents share incubation in shifts and both guard and feed the chicks by regurgitation; chicks beg by tapping the parent's bill. (source: https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf)",
+   "Sleeps in thousands of micro-naps of about 4 seconds while nesting, more than 10,000 a day. (source: https://en.wikipedia.org/wiki/Chinstrap_penguin)",
+   "On land, skuas, sheathbills and southern giant petrels take eggs and chicks, and leopard seals take adults at sea (species in general; all three of these birds are recorded at this site). (source: https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/)"
+  ],
+  "seasonality": "Months present at the site: late October to early April (ashore to breed and moult); absent in winter. Arrives late October to early November; eggs laid about 19 November to 3 December (mean about 25 November; mean clutch start 22 November in 2024 at Cape Shirreff on neighbouring Livingston Island); incubation 33 to 37 days; hatching mid to late December in the South Shetlands region; chicks guarded on the nest for about 3 to 4 weeks, then form creches (late January); chicks fledge at 7 to 8 weeks, late February to mid-March; adults moult in February to March for about 13 days; the last adults leave in early April (King George Island) and the birds winter at sea north of the pack ice. At this site, nest counts have been made from mid-November to mid-January and chick counts from mid-January to mid-February; the visitor guidelines discourage walking beyond the pass to the eastern tip from October until after mid-January, the early incubation period.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International assessment, cited as 2020 on Wikipedia). A 2020 global assessment estimated 3.42 million breeding pairs at 375 sites, with about 40 to 45% of comparable colonies having declined since the 1980s; a 2026 study of the Zavodovski Island colony proposed reclassifying the species as Endangered.",
+  "animation_notes": "INTERPRETATION. This is the centrepiece. Place the colony on the rocky hillside and outcrops at the eastern end: a dense patch of several hundred to about 1,500 nests, each a low ring of pebbles roughly 40 cm across, spaced a little more than half a metre apart, with one adult lying or standing on each nest. Around it, a steady two-way traffic of single birds and small files walking between colony and beach along a worn route through a narrow gap in the rocks: waddle with flippers out and back, short two-footed hops down rock steps, scrambling on all fours up steep rock, and belly-sliding only where there is snow (early season). At the water's edge, groups gather before entering, and returning birds porpoise in low arcs offshore then pop out onto the cobbles. Colony loops: (1) an adult stretches upright, head back, flippers out, and brays for 5 to 10 seconds, then neighbours answer; (2) a pair facing each other swaying heads at a nest changeover; (3) a bird walking in with one pebble in its bill, placing it on the nest rim and bowing; (4) a neighbour lunging with its bill at a passer-by. By month: November to mid-December, adults sitting tight on eggs, some snow cover; late December to mid-January, small silver-grey chicks under or beside a parent; late January to February, darker grey woolly chicks standing in loose creches with adults arriving to feed them, pink guano staining the rocks; late February to March, patchy moulting chicks and scruffy moulting adults standing still. Add a snowy sheathbill or two walking between nests and a skua standing on a nearby rock. Height about 72 cm standing.",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Half Moon Island's chinstrap colony was counted at 3,342 pairs in 1995/96, up from 1,197 in 1965/66, 2,500 in 1986/87 and 1,747 in January 1991 (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "MAPPPD nest counts for Half Moon Island: 3,312 (26 Nov 1998); 1,732 (14 Dec 2007); 2,023 (18 Dec 2008); 2,036 (21 Dec 2010); 2,161 (2 Dec 2011); 2,094 (25 Dec 2012); 1,818 (15 Dec 2013); 1,937 (15 Dec 2014); 2,129 (7 Dec 2015); 1,903 (3 Dec 2016); 1,216 (13 Jan 2019); 1,170 to 1,532 (Dec 2019); 922 (22 Nov 2022) and 1,083 (4 Jan 2023); 1,263 (13 Dec 2023) and 1,230 by drone (7 Jan 2024); 1,053 (16 Dec 2024); 1,493 on the ground and 1,542 by drone (16 Nov 2025) (site-specific).",
+    "source": "https://penguinmap.com/mapppd/site/HALF"
+   },
+   {
+    "text": "MAPPPD chick counts for Half Moon Island: 2,263 (17 Jan 2009); 2,574 (29 Jan 2011); 1,696 (24 Jan 2015); 2,749 (21 Jan 2017); 1,119 (12 Feb 2022); 1,393 (7 Feb 2024); 1,237 (21 Jan 2025); 1,202 to 1,578 (20 Jan to 1 Feb 2026) (site-specific).",
+    "source": "https://penguinmap.com/mapppd/site/HALF"
+   },
+   {
+    "text": "The Key Biodiversity Area factsheet gives about 2,094 chinstrap pairs for the island in December 2012 (site-specific).",
+    "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"
+   },
+   {
+    "text": "Chinstraps breed on the small hill topped by a navigation tower (Closed Area B), and penguin routes cross the area above Closed Area A and the narrow pass to the eastern tip, where visitors must give penguins right of way (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "Visits through or beyond the pass to the eastern tip are strongly discouraged from October until after mid-January, the early incubation period; no more than 100 visitors may be ashore at once and landings stop between 22:00 and 04:00 (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The colony area has rock outcrops carrying the lichen Usnea antarctica and crustose lichens (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "Total length 71 to 76 cm, flipper 17 to 20 cm; live males in the South Shetlands averaged about 4.4 kg and females about 3.9 kg (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "Length 68 to 76 cm and weight 3.2 to 5.3 kg depending on time of year (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+   },
+   {
+    "text": "Standing height about 72 cm; weight peaks before the moult and is lowest during brooding (species in general).",
+    "source": "https://animaldiversity.org/accounts/Pygoscelis_antarcticus/"
+   },
+   {
+    "text": "The nest is a roughly circular platform of small stones 30 to 50 cm across and 5 to 10 cm high; stones measure about 52 by 12 mm and are carried singly in the bill (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "Two eggs of about 67 by 52 mm and 113 g are laid about 3 days apart; lost clutches are not replaced (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "Incubation takes about 34 to 36 days in shifts; the female takes the first shift of about 6 days (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "Both chicks are usually raised and, unlike in some penguins, the stronger chick is not favoured at feeding (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   },
+   {
+    "text": "Chicks hatch in silver to light grey down and grow a darker grey down at 2 to 3 weeks (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   },
+   {
+    "text": "Chicks stay on the nest about 3 weeks (nestling period 23 to 29 days), then join a creche, and go to sea at 50 to 60 days (mean 54) (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/chinstrap-penguin"
+   },
+   {
+    "text": "In the South Shetlands and Antarctic Peninsula birds arrive from late October to early November and lay between 19 November and 3 December; fledging runs from late February to mid-March; adults moult in February and March (species in general, regional dates).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "In the South Shetlands region egg laying is usually over by mid to late November and hatching falls in mid to late December; mean clutch initiation at Cape Shirreff, Livingston Island, was 22 November in 2024.",
+    "source": "https://link.springer.com/article/10.1007/s00300-025-03428-z"
+   },
+   {
+    "text": "Returns to colonies in October and November, lays in late November, and leaves between March and early May to winter north of the pack ice (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   },
+   {
+    "text": "Diet is almost exclusively Antarctic krill; most dives are shallower than 45 m, to a maximum of 70 m (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/chinstrap-penguin"
+   },
+   {
+    "text": "The ecstatic call is a loud, shrill series lasting 5 to 10 seconds with peak energy near 4 kHz, and it sets off neighbours (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "Juveniles have dark spotting on the face and throat and gain the clean chinstrap pattern at their first moult (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf"
+   },
+   {
+    "text": "Lifespan is 16 to 20 years and first breeding is at about 3 years (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   },
+   {
+    "text": "A 2020 assessment estimated 3.42 million breeding pairs worldwide at 375 sites and found about 40% of colonies with 1980s counts had declined (species in general).",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7655846"
+   },
+   {
+    "text": "Listed as Least Concern by the IUCN; a 2026 study of the Zavodovski Island colony suggested uplisting to Endangered (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+   },
+   {
+    "text": "301 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/54549"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://penguinmap.com/mapppd/site/HALF",
+   "https://www.keybiodiversityareas.org/site/factsheet/29441",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://www.nzbirdsonline.org.nz/assets/95597/1691727507-043_chinstrap-20penguin.pdf",
+   "https://en.wikipedia.org/wiki/Chinstrap_penguin",
+   "https://animaldiversity.org/accounts/Pygoscelis_antarcticus/",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/",
+   "https://www.nzbirdsonline.org.nz/species/chinstrap-penguin",
+   "https://link.springer.com/article/10.1007/s00300-025-03428-z",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7655846",
+   "https://www.inaturalist.org/taxa/54549",
+   "https://es.wikipedia.org/wiki/Isla_Media_Luna"
+  ],
+  "confidence_notes": "Colony counts are solid: García Esponda et al. 2000 (Marine Ornithology 28: 59-62) and the MAPPPD database, which lists 51 chinstrap counts for the site. Nest counts are not strictly comparable between years because they were made on dates from mid-November to mid-January (later counts miss failed nests), and the 2019 season has three different counts (1,170, 1,298 and 1,532); MAPPPD's own source references were not opened. Trend in plain terms (my arithmetic from those counts): about 3,300 nests in 1995-1998, mostly 1,700 to 2,160 in 2007-2016, 920 to 1,530 in 2018-2024 (most counts 1,050 to 1,300), and about 1,500 in November 2025, so recent counts are roughly 30 to 45% of the 1990s peak. The visitor guidelines were read from a copy hosted by Japan's Ministry of the Environment, not from ats.aq. That the tower hill (Closed Area B) is the 40 m 'Baliza Hill' of the Argentine paper is my inference from the name (baliza means beacon) and is not stated in either source. Laying and hatching dates are regional (South Shetlands, Signy, King George Island), not measured on Half Moon Island; HANZAB's Signy Island dates run about two weeks later than the South Shetlands dates. No sourced swimming speed for this species. Stone stealing from neighbours is widely described for the genus but the sources fetched describe only stone collecting and carrying, so stealing is not claimed. Animal Diversity Web's population figures (7.5 million pairs, 'stable') are out of date and were not used. The BirdLife and IUCN pages did not load, so the IUCN status is taken from Wikipedia and the Australian Antarctic Division."
+ },
+ {
+  "slug": "gentoo-penguin",
+  "common_name": "Gentoo Penguin",
+  "scientific_name": "Pygoscelis papua",
+  "inat_taxon_id": 3808,
+  "group": "bird",
+  "local_names": [],
+  "status_at_site": "Regular visitor in small numbers rather than a breeder: none of the site sources fetched (Antarctic Treaty visitor guidelines, the 1995/96 breeding bird survey, the Key Biodiversity Area factsheet) lists it as breeding, and the MAPPPD penguin database holds no gentoo counts for the island. Evidence of presence is the iNaturalist record count (75 records near the site, second only to the chinstrap). Native to the region.",
+  "where_seen": [],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "open-water",
+   "underwater",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: nests on ice-free ground on beaches and low coastal slopes (among tussock grass farther north) and feeds inshore, usually within 20 km of the colony. At this site the suitable ground is the raised cobble beaches and the landing beach.",
+  "elevation_or_depth_range": "Feeds mainly near the surface but can dive below 160 m (species in general). No site-specific elevation data.",
+  "size": {
+   "length_cm": 80,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "about 5 kg typical; 4.5 to 8.5 kg through the year",
+   "notes": "NZ Birds Online gives 80 cm and 5 kg; Wikipedia gives 70 to 90 cm overall, with southern birds (the form in the South Shetlands) 75 to 80 cm. Australian Antarctic Division gives 5 to 8 kg. The third-largest living penguin, clearly bigger than a chinstrap. Flightless, so no wingspan; no standing height found."
+  },
+  "appearance": "Adult: dark grey to black head, neck and back, white underparts; a white triangle above each eye joined by a thin white band across the top of the head, with a few scattered white feathers elsewhere on the head; bright orange-red bill; pale pinkish to orange feet; the longest tail of any penguin, which sweeps from side to side as the bird walks. Sexes alike, males slightly larger. Chick: grey back and white front.",
+  "behaviour": [
+   "Walks with its long tail sweeping from side to side. (source: https://www.nzbirdsonline.org.nz/species/gentoo-penguin)",
+   "The fastest penguin underwater, reaching up to 36 km/h. (source: https://www.nzbirdsonline.org.nz/species/gentoo-penguin)",
+   "Feeds inshore, mainly near the surface, on krill, fish and squid, usually within 20 km of the colony. (source: https://www.nzbirdsonline.org.nz/species/gentoo-penguin)",
+   "Main call is a loud crowing or trumpeting 'ah, aha, aha, aha, eh' given with the bill pointed at the sky; a short 'caw' is the contact call at sea and on landing. (source: https://www.nzbirdsonline.org.nz/species/gentoo-penguin)",
+   "Tends to stay near its breeding sites all year rather than migrating. (source: https://www.antarctica.gov.au/about-antarctica/animals/penguins/gentoo-penguin/)",
+   "Builds a circular nest of stones about 20 cm high and 25 cm across (grass is added farther north); stones are guarded and fought over (Wikipedia; this applies at colonies, not on Half Moon Island). (source: https://en.wikipedia.org/wiki/Gentoo_penguin)",
+   "Colonies range from 2 to about 12,000 pairs. (source: https://www.nzbirdsonline.org.nz/species/gentoo-penguin)"
+  ],
+  "seasonality": "Months present at the site: seen during the visiting season, November to March; whether birds also come ashore in winter is not sourced. No sourced dates for Half Moon Island. Species in general: present all year at many breeding areas; two eggs, incubation 34 to 37 days, chicks join creches at about 26 to 30 days and fledge at 62 to 82 days in the south of the range. At this site visits happen in the austral summer (mostly November to March), so the iNaturalist records presumably date from those months.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2020 assessment, cited on Wikipedia); population stable overall and increasing around the Antarctic Peninsula.",
+  "animation_notes": "INTERPRETATION. Treat as a visitor, not a colony: one to five birds standing or resting on the cobble beach or the snow near the landing, or walking through among chinstraps. They read as larger (about 80 cm long) with an orange-red bill and a white patch over the eye, which contrasts with the chinstrap's black bill and white face. Walk cycle: upright waddle with the long stiff tail brushing side to side behind. Idle loops: standing preening, lying on the belly, one bird tipping its head back and trumpeting skyward. At sea, fast low porpoising in a small group close inshore. No nests or chicks should be shown here.",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The MAPPPD penguin count database lists only chinstrap and macaroni penguin counts for Half Moon Island, none for gentoo (site-specific).",
+    "source": "https://penguinmap.com/mapppd/site/HALF"
+   },
+   {
+    "text": "75 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3808"
+   },
+   {
+    "text": "Length 80 cm and weight about 5 kg; white triangle over each eye joined across the crown; bright orange bill and feet; long tail swept from side to side when walking (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/gentoo-penguin"
+   },
+   {
+    "text": "Length 70 to 90 cm; southern birds are 75 to 80 cm and average about 700 g lighter and 10 cm shorter than northern birds; weight ranges from about 4.5 kg while guarding chicks to about 8.5 kg before the moult (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Gentoo_penguin"
+   },
+   {
+    "text": "Third-largest living penguin, 5 to 8 kg; chicks join creches at about 26 days (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/gentoo-penguin/"
+   },
+   {
+    "text": "Swims underwater at up to 36 km/h and can dive below 160 m (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/gentoo-penguin"
+   },
+   {
+    "text": "The southern form, Pygoscelis papua ellsworthi, is the one found on the Antarctic Peninsula, South Orkney and South Shetland Islands; a 2026 study proposed treating it as a separate species (Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Gentoo_penguin"
+   },
+   {
+    "text": "Incubation 34 to 37 days; fledging at 62 to 82 days in the south of the range (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/gentoo-penguin"
+   },
+   {
+    "text": "The maritime Antarctic population is increasing as birds colonise new sites farther south (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Gentoo_penguin"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://penguinmap.com/mapppd/site/HALF",
+   "https://www.inaturalist.org/taxa/3808",
+   "https://www.nzbirdsonline.org.nz/species/gentoo-penguin",
+   "https://en.wikipedia.org/wiki/Gentoo_penguin",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/gentoo-penguin/"
+  ],
+  "confidence_notes": "No source fetched says where on the island gentoos are seen or how many, so where_seen is empty and the status rests on the iNaturalist count plus the absence of gentoo from every breeding list for the site; treating them as non-breeding visitors is my inference. No standing height found. Wikipedia's nest and breeding paragraph is uncited there. Taxonomy: the South Shetlands birds belong to the southern form ellsworthi, which a 2026 paper proposes to split as a species; iNaturalist taxon 3808 is the broad Pygoscelis papua. IUCN page not fetched; status is from Wikipedia and the Australian Antarctic Division."
+ },
+ {
+  "slug": "kelp-gull",
+  "common_name": "Kelp Gull",
+  "scientific_name": "Larus dominicanus",
+  "inat_taxon_id": 4388,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Gaviota cocinera",
+    "language": "Spanish (as used on the Spanish Wikipedia page for the island)",
+    "source": "https://es.wikipedia.org/wiki/Isla_Media_Luna"
+   },
+   {
+    "name": "Southern black-backed gull",
+    "language": "English (New Zealand name)",
+    "source": "https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull"
+   }
+  ],
+  "status_at_site": "Native breeder in small numbers: 39 pairs in 1995/96, down from 57 nests in 1990 and 45 in 1992/93; listed as a confirmed breeder in the Antarctic Treaty visitor guidelines. No more recent count was found. 66 iNaturalist records near the site.",
+  "where_seen": [
+   "Closed Area A of the visitor guidelines: a small beach point just east of the main landing beach, where terns and kelp gulls regularly nest."
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "rocks-and-cliffs",
+   "air-low",
+   "open-water"
+  ],
+  "habitat": "Species in general: coasts; nests on beaches, rocks, ledges, glacial moraines and offshore islets. At this site: a low beach point beside the landing beach, shared with nesting Antarctic terns.",
+  "elevation_or_depth_range": "Sea level and low shore at this site; no sourced range.",
+  "size": {
+   "length_cm": 60,
+   "height_cm": null,
+   "wingspan_cm": 135,
+   "weight": "about 1.0 kg (range 540 to 1,390 g; males about 1,000 g, females about 900 g)",
+   "notes": "Length 60 cm is the NZ Birds Online figure; Wikipedia gives 54 to 65 cm. Wingspan 128 to 142 cm (Wikipedia); 135 is the midpoint of that range, and the Australian Antarctic Division gives a wider 106 to 142 cm. The only gull on the island's breeding lists."
+  },
+  "appearance": "Adult: white head, neck, underparts, rump and tail; slate-black back and upperwings with small white spots ('mirrors') at the wingtips; yellow bill with a red spot near the tip of the lower mandible; greenish-yellow legs. Sexes alike. Juvenile: mottled dark grey-brown with whitish feather edges, black bill, dull legs and a dark band on the tail; the bill base soon turns pale and the head and underparts whiten, with full adult plumage reached at about 3 to 4 years.",
+  "behaviour": [
+   "Opportunistic predator and scavenger: eats molluscs, fish, crustaceans, other seabirds and eggs and chicks, including those of its own kind. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/kelp-gull/)",
+   "Scavenges carcasses and fish remains at the water's edge. (source: https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull)",
+   "Nests are bowls, low mounds or shallow scrapes built of whatever is to hand, such as seaweed, shells and debris. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/kelp-gull/)",
+   "Defends the nest with loud, persistent calling; some birds swoop at intruders, usually without making contact. (source: https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull)",
+   "Voice is a long series of loud notes, written 'ee-ah-ha-ha-ha', given in territorial and aggressive situations. (source: https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull)",
+   "Nests singly or in colonies; both parents incubate and feed the chicks, and go on feeding them for at least a month after fledging. (source: https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull)",
+   "Terns and smaller gulls harass kelp gulls that come near their colonies. (source: https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull)",
+   "Some populations (Cape gulls in South Africa) carry shellfish several metres up and drop them on rocks to break them; not confirmed for this site. (source: https://en.wikipedia.org/wiki/Kelp_gull)"
+  ],
+  "seasonality": "Months present at the site: breeding birds are there at least from November to February (nests counted December to February); winter presence is not sourced. No sourced dates for Half Moon Island, and no source found on whether birds stay through the winter. Species in general (subantarctic): three eggs laid in November to December, incubation 23 to 30 days, chicks fledge at 45 to 61 days. The 1995/96 island survey counted gulls during the brooding period, between December and February.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia).",
+  "animation_notes": "INTERPRETATION. A few pairs, not a crowd: two to six adults on the low beach point east of the landing and along the tide line. Typical loops: an adult standing on a shore rock facing the wind; walking the water's edge and pecking at the cobbles; a slow, heavy flap-and-glide patrol low along the shore and over the penguin colony edge; a bird on a nest among the cobbles with its mate standing nearby; a pair calling loudly with heads stretched forward when another gull or a skua passes. Terns nesting on the same point should dive at any gull that flies over them. From late January add one or two mottled brown juveniles standing with adults. Wingspan about 1.3 m, noticeably bigger than the terns and smaller-winged than a giant petrel.",
+  "facts": [
+   {
+    "text": "39 pairs bred on Half Moon Island in 1995/96, with the same distribution as in 1991; earlier counts were 57 nests (1990) and 45 (1992/93), a decline (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Kelp gulls and Antarctic terns regularly nest on a small beach point just east of the main landing beach, which is closed to visitors (Closed Area A) (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "66 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4388"
+   },
+   {
+    "text": "Total length 54 to 65 cm, wingspan 128 to 142 cm, weight 540 to 1,390 g (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Kelp_gull"
+   },
+   {
+    "text": "About 60 cm long and about 1.0 kg; juveniles are dark mottled brown with black bill and legs and reach adult plumage at about 3 years (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull"
+   },
+   {
+    "text": "Wingspan 106 to 142 cm; adults have a yellow bill with a red spot near the tip of the lower mandible (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/kelp-gull/"
+   },
+   {
+    "text": "The subspecies in Antarctica and on Antarctic islands is Larus dominicanus austrinus (Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Kelp_gull"
+   },
+   {
+    "text": "In the subantarctic three eggs are laid in November to December; incubation takes 23 to 30 days and chicks fledge at 45 to 61 days (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/kelp-gull/"
+   },
+   {
+    "text": "Call written as a strident 'ki-och' (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Kelp_gull"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://www.inaturalist.org/taxa/4388",
+   "https://en.wikipedia.org/wiki/Kelp_gull",
+   "https://www.nzbirdsonline.org.nz/species/southern-black-backed-gull",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/kelp-gull/",
+   "https://es.wikipedia.org/wiki/Isla_Media_Luna"
+  ],
+  "confidence_notes": "Site numbers are from the 1995/96 survey (García Esponda et al. 2000) and are 30 years old; no later count was found. Wingspan differs between sources (128 to 142 cm on Wikipedia, 106 to 142 cm from the Australian Antarctic Division). Most behaviour comes from New Zealand and general accounts, not from Antarctic birds; limpet feeding, often described for Antarctic kelp gulls, was not in any page fetched and is not claimed. Whether kelp gulls overwinter here is not sourced. IUCN page not fetched; status from Wikipedia and the Australian Antarctic Division."
+ },
+ {
+  "slug": "snowy-sheathbill",
+  "common_name": "Snowy Sheathbill",
+  "scientific_name": "Chionis albus",
+  "inat_taxon_id": 72660,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Greater sheathbill",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Snowy_sheathbill"
+   },
+   {
+    "name": "Pale-faced sheathbill",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Snowy_sheathbill"
+   },
+   {
+    "name": "Paddy",
+    "language": "English (informal)",
+    "source": "https://en.wikipedia.org/wiki/Snowy_sheathbill"
+   }
+  ],
+  "status_at_site": "Native breeder in small numbers that lives around the penguin colony: 11 occupied nests in 1995/96, up from 6 pairs in 1991; a confirmed breeder in the Antarctic Treaty visitor guidelines. No more recent count was found. 62 iNaturalist records near the site.",
+  "where_seen": [
+   "Near the chinstrap penguin colonies at the eastern end of the island, where the 1995/96 survey found all occupied nests."
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "mudflat-or-beach",
+   "water-edge",
+   "air-low"
+  ],
+  "habitat": "Species in general: a land bird of Antarctic and subantarctic shores that lives on the ground in and around penguin and seal colonies and along the tide line; the only Antarctic bird without webbed feet. At this site: the rocky chinstrap colony at the eastern end and the adjoining beaches.",
+  "elevation_or_depth_range": "Sea level to the top of the colony hill at this site; no sourced range.",
+  "size": {
+   "length_cm": 40,
+   "height_cm": null,
+   "wingspan_cm": 78,
+   "weight": "460 to 780 g",
+   "notes": "Length about 38 to 41 cm and wingspan about 76 to 80 cm (Wikipedia); oiseaux-birds.com gives 34 to 41 cm, 75 to 80 cm and 460 to 780 g. The figures given are rounded midpoints of the Wikipedia ranges. Females are smaller than males. Plump and pigeon-shaped, about half the length of a chinstrap penguin."
+  },
+  "appearance": "A plump, all-white, pigeon-like bird that walks about among the penguins. Bare pink, warty skin on the face around the eye and above the bill; a horny sheath covers the base of the stout upper bill, which has a blackish tip; grey to blackish legs with unwebbed toes; dark eyes. No seasonal change. Sexes alike, female smaller. Juvenile: like the adult but with a smaller bill sheath and smaller facial warts. Chick: dense brown down, later mottled grey down.",
+  "behaviour": [
+   "Lives mostly on the ground and walks rather than flies, moving somewhat like a rail; it takes to the air only when alarmed or migrating, and then looks like a pigeon. (source: https://en.wikipedia.org/wiki/Sheathbill)",
+   "Steals krill and fish that penguins regurgitate for their chicks, and takes penguin eggs and small chicks when it can. (source: https://en.wikipedia.org/wiki/Snowy_sheathbill)",
+   "Mated pairs work together to harass an adult penguin, dodging its pecks, to get at an egg, a chick or the spilled krill. (source: https://en.wikipedia.org/wiki/Sheathbill)",
+   "During the penguin breeding season, which is also its own, each pair holds a territory covering several penguin nests. (source: https://en.wikipedia.org/wiki/Sheathbill)",
+   "Also eats carrion, faeces, seal afterbirth and stillborn pups, and invertebrates between the tide lines. (source: https://en.wikipedia.org/wiki/Sheathbill)",
+   "In one study, actively foraging birds spent about 38% of the day hunting, 20% eating, 23% resting, 14% on preening and other comfort activities and 3% in disputes. (source: https://en.wikipedia.org/wiki/Snowy_sheathbill)",
+   "Spends a lot of time cleaning itself because of its messy diet. (source: https://en.wikipedia.org/wiki/Sheathbill)",
+   "Nests out of sight in crevices and rock cavities, on an untidy lining of seaweed, stones, feathers, guano and bones; lays 2 or 3 blotchy white eggs. (source: https://en.wikipedia.org/wiki/Sheathbill)",
+   "Greeting or 'bowing' display: partners bob their heads rapidly up and down with staccato calls, also used when an intruder appears; the threat posture is a forward lean with loud calls. (source: https://oiseaux-birds.com/card-snowy-sheathbill.html)",
+   "Drives off intruders by running at them, flying at them or in a flapping run. (source: https://oiseaux-birds.com/card-snowy-sheathbill.html)",
+   "Scrapes algae and small animals off rocks between the tides; it wades but avoids deep water and swims only when it must. (source: https://oiseaux-birds.com/card-snowy-sheathbill.html)",
+   "Flight, when it does fly, is strong and direct with continuous wingbeats. (source: https://oiseaux-birds.com/card-snowy-sheathbill.html)",
+   "Breeding pairs roost in their nest cavity; other birds roost on rock platforms by the shore, and outside the breeding season birds forage in groups. (source: https://oiseaux-birds.com/card-snowy-sheathbill.html)",
+   "Calls are harsh and throaty, 'cow, cow, cow', plus low muttering, loud enough to carry over the noise of a penguin colony. (source: https://oiseaux-birds.com/card-snowy-sheathbill.html)",
+   "Call also reported as a soft 'mutt, mutt, mutt' (Wikipedia marks this as needing a citation). (source: https://en.wikipedia.org/wiki/Sheathbill)"
+  ],
+  "seasonality": "Months present at the site: about October or November to April (general arrival and departure dates). Summer only at this latitude. No sourced dates for Half Moon Island. Species in general: arrives at breeding areas in October and November and breeds during the penguin breeding season (at this site the chinstraps are ashore from about late October to March); incubation 28 to 32 days and young fledge 50 to 60 days after hatching, flying at about 9 weeks; birds leave between April and June and migrate north to the Falkland Islands, Tierra del Fuego and Patagonia.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2024 assessment, cited on Wikipedia).",
+  "animation_notes": "INTERPRETATION. Place one or two pairs inside and around the edge of the chinstrap colony, always on the ground: a small white bird (about 40 cm long) walking briskly between penguin nests with a pigeon-like gait, pausing, pecking at the ground. Loops: (1) walking the gaps between nests and picking at scraps and droppings; (2) a pair sidling up to a penguin that is feeding its chick, one darting in to snatch spilled krill while the penguin lunges and misses; (3) standing on a rock preening at length; (4) a short, low, fluttering flight of a few metres with quick wingbeats when a skua or person comes close, then landing and walking again; (5) picking along the tide line on the beach; (6) two birds of a pair facing each other and bobbing their heads quickly up and down. It should look bold and busy, never soaring. Up to about 11 pairs bred on the whole island, so keep numbers low: two to four birds in any view.",
+  "facts": [
+   {
+    "text": "11 occupied nests were found in 1995/96, all near the chinstrap penguin colonies; 6 pairs were recorded in 1991 (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Listed among the island's confirmed breeding birds (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "62 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/72660"
+   },
+   {
+    "text": "About 38 to 41 cm long with a wingspan of about 76 to 80 cm; pure white with grey legs and a pink, warty face (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Snowy_sheathbill"
+   },
+   {
+    "text": "Sheathbills are the only Antarctic birds without webbed feet, and have a horny sheath over part of the upper bill (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Sheathbill"
+   },
+   {
+    "text": "Lays 2 or 3 eggs in a crevice or rock cavity; incubation lasts 28 to 32 days and the young fledge 50 to 60 days later (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Sheathbill"
+   },
+   {
+    "text": "Birds that breed far south migrate north in winter to Argentina, Chile and the Falkland Islands (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Snowy_sheathbill"
+   },
+   {
+    "text": "Length 34 to 41 cm, wingspan 75 to 80 cm, weight 460 to 780 g; chicks have dense brown down, later mottled grey; juveniles have a smaller sheath and facial wattles (species in general).",
+    "source": "https://oiseaux-birds.com/card-snowy-sheathbill.html"
+   },
+   {
+    "text": "Arrives at breeding areas in October and November and leaves between April and June; breeding pairs defend territories that include part of a penguin or cormorant colony (species in general).",
+    "source": "https://oiseaux-birds.com/card-snowy-sheathbill.html"
+   },
+   {
+    "text": "Sheathbills are among the land predators that take chinstrap penguin eggs and chicks (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   },
+   {
+    "text": "Listed as Least Concern by the IUCN (BirdLife International 2024, cited on Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Snowy_sheathbill"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://www.inaturalist.org/taxa/72660",
+   "https://en.wikipedia.org/wiki/Snowy_sheathbill",
+   "https://en.wikipedia.org/wiki/Sheathbill",
+   "https://oiseaux-birds.com/card-snowy-sheathbill.html",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+  ],
+  "confidence_notes": "General biology comes from two Wikipedia articles (the species page and the family page) and oiseaux-birds.com, an enthusiast site that summarises handbooks; Animal Diversity Web has no page for the species and Birds of the World was not accessible, so treat numbers as indicative. Leg colour is grey on Wikipedia and blackish on oiseaux-birds.com. The two call descriptions differ, and the 'mutt mutt' one is flagged as uncited on Wikipedia. Site counts are from 1995/96 (García Esponda et al. 2000) with no later count found. The statement that it breeds while the chinstraps are ashore is general, and the months given for this site are inferred from the chinstrap calendar."
+ },
+ {
+  "slug": "imperial-shag",
+  "common_name": "Imperial Shag",
+  "scientific_name": "Leucocarbo atriceps",
+  "inat_taxon_id": 1289591,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Antarctic shag (Leucocarbo bransfieldensis)",
+    "language": "English (name of the South Shetlands and Antarctic Peninsula form when treated as its own species)",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_shag"
+   },
+   {
+    "name": "Blue-eyed shag",
+    "language": "English (name used in the Antarctic Treaty visitor guidelines)",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "name": "Antarctic cormorant",
+    "language": "English (name used in the 1995/96 island survey)",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   }
+  ],
+  "status_at_site": "Native breeder in low numbers: 29 pairs in 1995/96 (recorded as Antarctic Cormorant), a 34% drop from 1991; listed as a confirmed breeder ('blue-eyed shag') in the Antarctic Treaty visitor guidelines and as breeding in low numbers by the Key Biodiversity Area factsheet. No more recent count was found. 32 iNaturalist records near the site.",
+  "where_seen": [],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "water-edge",
+   "open-water",
+   "underwater",
+   "air-low"
+  ],
+  "habitat": "The Antarctic form in general: low sea cliffs, rocky slopes, outcrops and flat ground on coasts and islets; stays close inshore near islands and pack ice. At this site: no source says where the nests are; the island has cliffs on the south and east sides of the eastern hill.",
+  "elevation_or_depth_range": "Dives average about 25 m and reach about 60 m (the Antarctic form in general).",
+  "size": {
+   "length_cm": 76,
+   "height_cm": null,
+   "wingspan_cm": 124,
+   "weight": "2.5 to 3.0 kg (another source gives 1.5 to 3.5 kg)",
+   "notes": "Length 75 to 77 cm and wingspan 124 cm (oiseaux-birds.com; Wikipedia gives the same 75 to 77 cm figure as height). 76 is the midpoint. Males are larger than females with bigger bills. Figures are for the Antarctic form, Leucocarbo bransfieldensis."
+  },
+  "appearance": "Breeding adult: black head, upperparts and wings with a blue to greenish gloss, white underparts, a white patch in the middle of the back and a narrow white bar on the wing; a black crest on the crown, a ring of bright blue skin around the eye and a pair of yellow warty knobs (caruncles) above the base of the bill; dark bill, pink legs and webbed feet. Outside breeding the crest is much reduced and the knobs and eye ring are duller and smaller. Sexes alike, male larger. Juvenile: mostly dark brown and duller, with no white back patch and no knobs. Chicks hatch naked and then grow blackish-brown down.",
+  "behaviour": [
+   "Catches its prey (mainly fish, plus crustaceans, squid and bottom-living invertebrates) by pursuit diving, with average dives of about 25 m and a maximum of about 60 m. (source: https://en.wikipedia.org/wiki/Antarctic_shag)",
+   "Forages alone or in small groups, often swimming and diving in unison; after breeding, birds move farther out to sea in large flocks. (source: https://oiseaux-birds.com/card-antarctic-shag.html)",
+   "Flight is strong and direct with regular wingbeats and occasional glides, at up to about 50 km/h. (source: https://en.wikipedia.org/wiki/Antarctic_shag)",
+   "Does not need to hold its wings out to dry after diving, because of its dense inner plumage. (source: https://oiseaux-birds.com/card-antarctic-shag.html)",
+   "Returns to the colony or roost before sunset. (source: https://oiseaux-birds.com/card-antarctic-shag.html)",
+   "Nest is a truncated cone of seaweed, feathers and debris cemented with droppings, built by both adults and often reused from year to year. (source: https://oiseaux-birds.com/card-antarctic-shag.html)",
+   "Displays at the nest include a wing-waving display, pointing the bill up and forward, and a 'gargling' display with the head thrown back to touch the rump. (source: https://oiseaux-birds.com/card-antarctic-shag.html)",
+   "Males honk during breeding and give an 'aaark' when threatened; females hiss. (source: https://oiseaux-birds.com/card-antarctic-shag.html)",
+   "Sedentary, moving only short distances in winter to find ice-free water. (source: https://oiseaux-birds.com/card-antarctic-shag.html)"
+  ],
+  "seasonality": "Months present at the site: resident in the region all year; at the nests from about October to February or March. No sourced dates for Half Moon Island. The Antarctic form in general: stays in the region all year; eggs laid from October to December (sometimes to mid-January), clutch 2 or 3, incubation 28 to 31 days, chicks brooded for about three weeks and fledging 40 to 45 days after hatching. The 1995/96 island survey counted pairs during the brooding period, between December and February.",
+  "conservation_status": "IUCN category not found in the sources fetched. The Antarctic form is described as not globally threatened, with about 700 pairs in 21 colonies in the South Shetland Islands and about 10,000 pairs on the Antarctic Peninsula (oiseaux-birds.com).",
+  "animation_notes": "INTERPRETATION. A small colony or roost of roughly 10 to 30 birds on a rock ledge or low cliff top just above the sea, not among the penguins: tall black-and-white birds standing upright (they look like slim penguins at a distance, but with long necks) beside cone-shaped seaweed nests. Loops: standing preening; a pair greeting with necks stretched and heads thrown back; an adult arriving with a strand of seaweed in its bill; fast, low, straight flight over the water with the neck stretched out and steady wingbeats, singly or in a short line; on the water, two or three birds swimming low and diving together. From January show brown downy chicks crowding the nests, then brown juveniles. Do not show them drying spread wings.",
+  "facts": [
+   {
+    "text": "29 pairs bred in 1995/96, 34% fewer than in 1991; the authors suggested local prey depletion, possibly with human activity or environmental factors (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "'Blue-eyed shag' is listed among the island's confirmed breeding birds (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "Breeds on the island in low numbers (site-specific).",
+    "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"
+   },
+   {
+    "text": "32 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/1289591"
+   },
+   {
+    "text": "The form found on the Antarctic Peninsula, South Shetland Islands and Elephant Island is the Antarctic shag, Leucocarbo bransfieldensis, which some authorities treat as part of the imperial shag and others (IOC, Clements) as a separate species (Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_shag"
+   },
+   {
+    "text": "Length 75 to 77 cm, wingspan 124 cm, weight 2,500 to 3,000 g; breeding adults have a black crest, bright yellow caruncles, a blue eye ring, a white wing bar and a white back patch (the Antarctic form in general).",
+    "source": "https://oiseaux-birds.com/card-antarctic-shag.html"
+   },
+   {
+    "text": "Juveniles are mostly dark brown, without the white back patch or caruncles (the Antarctic form in general).",
+    "source": "https://oiseaux-birds.com/card-antarctic-shag.html"
+   },
+   {
+    "text": "Average dive about 25 m, maximum about 60 m; flight speed up to about 50 km/h; weight 1.5 to 3.5 kg (the Antarctic form in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_shag"
+   },
+   {
+    "text": "Lays 2 or 3 eggs between October and December; incubation 28 to 31 days; young fledge 40 to 45 days after hatching; colonies usually hold 20 to 40 pairs (the Antarctic form in general).",
+    "source": "https://oiseaux-birds.com/card-antarctic-shag.html"
+   },
+   {
+    "text": "About 700 pairs in 21 colonies were estimated for the South Shetland Islands (the Antarctic form in general).",
+    "source": "https://oiseaux-birds.com/card-antarctic-shag.html"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://www.keybiodiversityareas.org/site/factsheet/29441",
+   "https://www.inaturalist.org/taxa/1289591",
+   "https://en.wikipedia.org/wiki/Antarctic_shag",
+   "https://oiseaux-birds.com/card-antarctic-shag.html"
+  ],
+  "confidence_notes": "Taxonomy: iNaturalist taxon 1289591 is the broad Imperial Shag, Leucocarbo atriceps; the birds at Half Moon Island are the Antarctic form bransfieldensis, split as Antarctic Shag by IOC and Clements. All size and behaviour data here are for that form. Sources are weak: Wikipedia and oiseaux-birds.com (an enthusiast site that summarises handbooks); no primary account was fetched, so treat numbers as indicative. The two disagree on fledging (Wikipedia says about 3 weeks, oiseaux-birds 40 to 45 days; the latter is used because 3 weeks matches the brooding period). No source gives the nest location on the island, so where_seen is empty. Site count is from 1995/96 only. No IUCN category was found. The wing display is spelled 'wing-weaving' in the source, taken here to mean wing-waving."
+ },
+ {
+  "slug": "antarctic-tern",
+  "common_name": "Antarctic Tern",
+  "scientific_name": "Sterna vittata",
+  "inat_taxon_id": 4470,
+  "group": "bird",
+  "local_names": [],
+  "status_at_site": "Native breeder with a stable small colony: 125 nests in 1995/96 (122 in 1990, 120 in 1993); a confirmed breeder in the Antarctic Treaty visitor guidelines. No more recent count was found. 23 iNaturalist records near the site.",
+  "where_seen": [
+   "Closed Area A of the visitor guidelines: a small beach point just east of the main landing beach, where terns and kelp gulls regularly nest.",
+   "Elsewhere in some years: the guidelines warn that terns may change nesting places between seasons."
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "air-low",
+   "water-edge",
+   "open-water",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: nests on bare rock, gravel, moraine and beaches near the sea and fishes close inshore, just beyond the surf. At this site: a low beach point by the landing and the raised cobble beaches.",
+  "elevation_or_depth_range": "Low shore at this site; fishes at the sea surface. No sourced range.",
+  "size": {
+   "length_cm": 38,
+   "height_cm": null,
+   "wingspan_cm": 77,
+   "weight": "150 to 180 g (140 g in the New Zealand account)",
+   "notes": "Length 35 to 40 cm and wingspan 74 to 79 cm (Wikipedia, from Birds of the World); the figures given are rounded midpoints. The Australian Antarctic Division gives about 40 cm and 80 cm, NZ Birds Online 36 cm. Much smaller and slimmer than the kelp gull."
+  },
+  "appearance": "Breeding adult (the plumage seen at this site in summer): slim, pale grey body and wings, black cap from the bill to the nape, white cheeks, white rump and deeply forked white tail, bright red bill and red legs. Non-breeding adult: the cap shrinks to behind the eyes, underparts turn white and the bill goes dull reddish-black. Juvenile: back barred and spotted buff, grey and white, buff wash on the flanks and breast, dull black bill and dull red legs. Chick: buff-brown down with black spots on the head and back and a greyish-white belly, well camouflaged on the stones.",
+  "behaviour": [
+   "Hovers a few metres above the sea to spot prey, then plunge-dives and goes fully under; in rough water it only dips the bill in while flying. (source: https://en.wikipedia.org/wiki/Antarctic_tern)",
+   "Feeds close inshore, alone or in flocks of up to about 100 birds, on small fish and crustaceans. (source: https://www.nzbirdsonline.org.nz/species/antarctic-tern)",
+   "Fishing flocks of up to several hundred can form just beyond the surf zone; birds also pick stranded animals from the shore between the tides. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/)",
+   "Defends its nest by dive-bombing intruders again and again, sometimes striking them with the bill; adults in a colony cooperate in defence. (source: https://www.nzbirdsonline.org.nz/species/antarctic-tern)",
+   "Nest is a shallow scrape on the ground lined with pebbles or shells; eggs and chicks are hard to see against the stones. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/)",
+   "Calls: 'trr-trr-kriah' in flight and when fishing, and a harsh 'chrrrr' when defending the nest. (source: https://www.nzbirdsonline.org.nz/species/antarctic-tern)",
+   "Loosely colonial, usually with fewer than 40 widely spaced nests in one place. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/)",
+   "After breeding, birds gather in flocks at regular roosts on rocky points by the sea. (source: https://www.nzbirdsonline.org.nz/species/antarctic-tern)",
+   "Skuas and kelp gulls take eggs and chicks from unguarded nests. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/)"
+  ],
+  "seasonality": "Months present at the site: about October to March (general dates; nests counted December to February). No sourced dates for Half Moon Island. Species in general: returns to colonies in September and October; eggs laid between October and January (usually November and December); incubation 23 to 25 days, so chicks hatch from December to February; chicks fly at 27 to 32 days and are fed for several weeks more; fledging runs from January to May. The 1995/96 island count of 125 nests was made between December and February.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2019 assessment, cited on Wikipedia); population stable at about 132,000 to 145,000 birds.",
+  "animation_notes": "INTERPRETATION. Place over and on the low beach point just east of the landing and along the raised cobble beach: a loose colony with birds sitting singly on the stones several metres apart (10 to 30 visible), each barely showing above the cobbles, plus birds in the air. Flight is light and buoyant on narrow wings with a forked tail. Loops: (1) hovering a few metres above the shallows with fast wingbeats and bill pointing down, then a short vertical plunge and up again with a small fish; (2) a bird flying in low with a fish held crosswise and landing by its mate; (3) the alarm response, which is the key one: when a skua, gull or the viewer comes near, several terns rise, scream 'chrrrr' and take turns diving steeply at the intruder's head, pulling up at the last moment; (4) a sitting bird shuffling on its scrape. From late December show speckled buff chicks crouching flat among the stones. Body length about 38 cm, wingspan about 77 cm.",
+  "facts": [
+   {
+    "text": "125 nests of territorial pairs were counted in 1995/96; numbers were stable (122 in 1990, 120 in 1993) (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Terns and kelp gulls regularly nest on a small beach point just east of the main landing beach (Closed Area A); terns may move their nesting places between seasons, so visitors are told to stay alert and keep their distance (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "23 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4470"
+   },
+   {
+    "text": "Length 35 to 40 cm, wingspan 74 to 79 cm, weight 150 to 180 g (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_tern"
+   },
+   {
+    "text": "About 40 cm long with an 80 cm wingspan; the head is black in summer and streaked with white in winter (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/"
+   },
+   {
+    "text": "The subspecies of the South Shetland Islands and Antarctic Peninsula is Sterna vittata gaini, which makes up most of the world population (Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_tern"
+   },
+   {
+    "text": "Lays one or two eggs (up to three); incubation 23 to 25 days by both parents; chicks fledge at 27 to 32 days (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_tern"
+   },
+   {
+    "text": "Returns to colonies in September and October, lays between October and January, and chicks fledge between January and May (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/"
+   },
+   {
+    "text": "Breeding adults have a black cap reaching the bright red bill, white cheeks and an even grey body; juveniles are marked buff, grey and white above with a dull black bill (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/antarctic-tern"
+   },
+   {
+    "text": "Listed as Least Concern, with a stable population of about 45,000 breeding pairs (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_tern"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://www.inaturalist.org/taxa/4470",
+   "https://en.wikipedia.org/wiki/Antarctic_tern",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/antarctic-tern/",
+   "https://www.nzbirdsonline.org.nz/species/antarctic-tern"
+  ],
+  "confidence_notes": "Site count (125 nests) is from 1995/96 and no later figure was found. The visitor guidelines say nesting places shift between seasons, so the beach point is the regular site, not a fixed one. Breeding months are general and partly from subantarctic islands; laying at 62 degrees south is likely at the later end (November to January), but that is my reading, not a sourced statement. The Spanish Wikipedia page for the island names the Arctic tern (Sterna paradisaea) as nesting there, which conflicts with every other source and was ignored. Size figures differ slightly between sources (36 to 40 cm)."
+ },
+ {
+  "slug": "brown-skua",
+  "common_name": "Brown Skua",
+  "scientific_name": "Stercorarius antarcticus",
+  "inat_taxon_id": 339921,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Subantarctic skua",
+    "language": "English (alternative name, used in the 1995/96 island survey)",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   }
+  ],
+  "status_at_site": "Native breeder in very small numbers, working the penguin colony: 3 pairs in 1995/96 (only one laid eggs), down from up to 26 pairs in 1990/91, 5 in 1993/94 and 6 in 1994/95; four further mixed pairs with south polar skuas were recorded in 1995/96. 'Skua' is a confirmed breeder in the Antarctic Treaty visitor guidelines. 23 iNaturalist records near the site.",
+  "where_seen": [
+   "Two of the three 1995/96 pairs held territories next to the chinstrap penguin colony; the third was on La Morenita Hill (93 m) in the south of the island."
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "mudflat-or-beach",
+   "air-low",
+   "water-edge"
+  ],
+  "habitat": "Species in general: nests on raised ground or sheltered rocky areas next to penguin colonies, and hunts and scavenges in those colonies and along the shore. At this site: territories beside the chinstrap colony and on La Morenita Hill.",
+  "elevation_or_depth_range": "Site: from the shore to La Morenita Hill (93 m). No sourced range for the species.",
+  "size": {
+   "length_cm": 58,
+   "height_cm": null,
+   "wingspan_cm": 143,
+   "weight": "1.2 to 2.18 kg; females larger than males",
+   "notes": "Length 52 to 64 cm and wingspan 126 to 160 cm (Wikipedia); the figures given are midpoints. NZ Birds Online gives 64 cm, 1.5 to 2.2 kg and wings about 1.5 m across. The heaviest skua, bulkier and bigger-billed than the south polar skua, which also breeds here."
+  },
+  "appearance": "A large, heavy-set, dark brown, gull-like bird with a black hooked bill, black legs and a wedge-shaped tail. A bold white patch at the base of the outer wing feathers flashes in flight and when the wings are raised. Sexes alike, females noticeably larger. No sourced description of juvenile plumage.",
+  "behaviour": [
+   "Hunts and scavenges at penguin colonies in the breeding season, taking eggs and chicks rather than adults, and usually specialises on one or a few prey species. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Nests next to penguin colonies, on raised ground or in sheltered rocky spots; some pairs nest alone. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/skuas/)",
+   "Fiercely territorial: defends its territory against other skuas and attacks intruders, including people, with repeated high-speed stoops while giving an ear-splitting scream. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Territorial display: stands with both wings raised straight up (likened to a Viking helmet) showing the white wing patches, and gives a descending 'ah-ah-ah' long call. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Gives quack-like anxiety calls on the ground; otherwise quiet in flight and at sea. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Chases other seabirds until they drop or disgorge their food. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Also scavenges at seal colonies, eating dead pups, afterbirth and faeces. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Non-breeding birds gather in loose 'clubs' on open ground, often near water. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Nest is a bare or lightly lined scrape on the ground; usually 2 mottled brown eggs; chicks can leave the nest when a day old. (source: https://www.nzbirdsonline.org.nz/species/subantarctic-skua)",
+   "Hybridises with the south polar skua where the two meet. (source: https://en.wikipedia.org/wiki/Brown_skua)"
+  ],
+  "seasonality": "Months present at the site: summer; pairs were recorded in the December to February survey, and exact arrival and departure months are not sourced. No sourced dates for Half Moon Island, apart from a note that heavy snow delayed skua hatching there by about three weeks in 1990/91. Species in general: breeds in summer; incubation 28 to 32 days and chicks fledge at 55 to 60 days; most adults leave the colonies in winter.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2017 assessment, cited on Wikipedia).",
+  "animation_notes": "INTERPRETATION. One pair only, tied to the chinstrap colony: one bird standing on a prominent rock overlooking the nests, its mate nearby. Loops: (1) slow, heavy patrol flight a few metres above the penguins, wings broad with white flashes, head turning to look down, penguins below lunging upward as it passes; (2) landing at the colony edge and walking in to grab an unguarded egg or a small chick, then carrying it off to the rock; (3) the 'long call': both wings lifted vertically, neck stretched forward, calling; (4) two birds tugging at a carcass; (5) loose groups standing together on open ground near water are non-breeders. If the viewer walks toward its rock, it should lift off and swoop low at head height. Clearly bigger and darker than a kelp gull juvenile, with a wingspan of about 1.4 m.",
+  "facts": [
+   {
+    "text": "Three pairs of Subantarctic (brown) Skua held territories in 1995/96, two near the penguin colony and one on La Morenita Hill, and only one pair laid; earlier counts were up to 26 pairs (1990/91), 5 (1993/94) and 6 (1994/95) (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Four mixed pairs of brown and south polar skuas were found in 1995/96, and the island held 110 skua pairs of both species combined (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "23 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/339921"
+   },
+   {
+    "text": "Length 52 to 64 cm, wingspan 126 to 160 cm, weight 1.2 to 2.18 kg; the heaviest of the skuas (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Brown_skua"
+   },
+   {
+    "text": "About 64 cm long and 1.5 to 2.2 kg; brown with a black hooked bill and a white outer-wing patch; females substantially larger (species in general, subspecies lonnbergi).",
+    "source": "https://www.nzbirdsonline.org.nz/species/subantarctic-skua"
+   },
+   {
+    "text": "Grey-brown or dark brown wings with white patches, a wedge-shaped tail and a short, heavy black bill; typically lays two eggs (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/skuas/"
+   },
+   {
+    "text": "Incubation 28 to 32 days, shared; chicks fledge at 55 to 60 days and are independent at 70 to 100 days (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/subantarctic-skua"
+   },
+   {
+    "text": "Most adults leave their colonies in winter (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/skuas/"
+   },
+   {
+    "text": "Skua hatching on Half Moon Island was delayed by about three weeks in 1990/91 after heavy snowfall (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Skuas are among the land predators of chinstrap penguin eggs and chicks (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.inaturalist.org/taxa/339921",
+   "https://en.wikipedia.org/wiki/Brown_skua",
+   "https://www.nzbirdsonline.org.nz/species/subantarctic-skua",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/skuas/",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+  ],
+  "confidence_notes": "Conflict: the Australian Antarctic Division page says this skua forages at Antarctic islands in small numbers but does not breed there, whereas the 1995/96 survey recorded breeding pairs on Half Moon Island; the site survey is followed. Site counts are from 1990 to 1996 only, and numbers were falling (26 pairs to 3), so the species may now be scarcer or absent as a breeder; the 23 iNaturalist records show birds are still seen. Brown and south polar skuas are hard to tell apart and interbreed here, so some records of either species may be misidentified. Behaviour comes largely from the New Zealand account of the same subspecies (lonnbergi). No juvenile description and no Antarctic breeding dates were found."
+ },
+ {
+  "slug": "southern-giant-petrel",
+  "common_name": "Southern Giant Petrel",
+  "scientific_name": "Macronectes giganteus",
+  "inat_taxon_id": 4198,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Sea vulture",
+    "language": "English (nickname shared by both giant petrels)",
+    "source": "https://www.nzbirdsonline.org.nz/species/southern-giant-petrel"
+   }
+  ],
+  "status_at_site": "Regular non-breeding visitor: not on any breeding list for the island (visitor guidelines, 1995/96 survey, Key Biodiversity Area factsheet), but recorded 21 times on iNaturalist near the site, so it is seen fairly often in summer. Native; the species breeds on the Antarctic Peninsula and on subantarctic islands. The evidence for its presence here is the iNaturalist count only.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "open-water",
+   "mudflat-or-beach",
+   "water-edge"
+  ],
+  "habitat": "Species in general: open sea and coasts; comes ashore on beaches and around seal and penguin colonies to scavenge, and nests on ice-free coastal flats, bluffs and offshore rocks. At this site (inferred, not sourced): the bay, the beaches where seals haul out, and the airspace over the penguin colony.",
+  "elevation_or_depth_range": "Sea level and low airspace; takes fish and squid at the surface or by shallow plunges. No sourced range.",
+  "size": {
+   "length_cm": 92,
+   "height_cm": null,
+   "wingspan_cm": 195,
+   "weight": "2.3 to 5.6 kg; South Orkney males averaged 4.94 kg and females 3.85 kg",
+   "notes": "Length 86 to 99 cm and wingspan 185 to 205 cm (Wikipedia); figures given are midpoints. NZ Birds Online gives 80 to 100 cm and 3.8 to 5.0 kg. Males are about 20% heavier than females with larger bills. The largest flying bird among the regularly recorded species here, about the size of a small albatross."
+  },
+  "appearance": "A huge, heavy, hunchbacked petrel with a massive pale yellowish-horn bill tipped pale green (the green tip separates it from the northern giant petrel). Dark morph adult: mottled grey-brown body and wings with an off-white head, neck and upper breast, giving a two-toned look; pale grey eyes. White morph (about 5 to 10% of birds): almost all white with a few scattered dark flecks. Juvenile dark morph: uniformly sooty black-brown with a yellowish bill, paling with age. Legs grey-brown. Sexes alike, male larger.",
+  "behaviour": [
+   "The main scavenger of Antarctic shores, feeding on penguin, seal and whale carrion; it also kills penguin chicks and other seabirds. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)",
+   "Unusually for a petrel it walks strongly on land and competes aggressively for carrion along the shore. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)",
+   "Opens a seal carcass by making a hole with its bill and reaching inside, so the head and neck become bloodied. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)",
+   "Threat display at a carcass: wings spread, tail raised and fanned, neck arched and the open bill pointing down. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)",
+   "Males lean toward carrion and females take more live prey at sea. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/)",
+   "Males keep females away from carcasses. (source: https://en.wikipedia.org/wiki/Southern_giant_petrel)",
+   "Looks hunchbacked in flight; wings are shorter and narrower than an albatross's. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)",
+   "Often follows fishing boats and cruise ships for waste. (source: https://en.wikipedia.org/wiki/Southern_giant_petrel)",
+   "When disturbed, adults and chicks squirt foul-smelling stomach oil a metre or more. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/)",
+   "Gives guttural growls and whinnying calls in threat and courtship, snaps its bill when threatened, and is noisy when feeding in a group. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)",
+   "Non-breeding birds rest in groups of up to 100 on beaches. (source: https://www.nzbirdsonline.org.nz/species/southern-giant-petrel)"
+  ],
+  "seasonality": "Months present at the site: seen during the visiting season, November to March. No sourced dates for Half Moon Island; visits, and so presumably the iNaturalist records, are confined to the summer season. Species in general: lays one egg between August and November depending on latitude (Wikipedia gives mid-October for the start of the breeding season); incubation about 60 days; chicks fledge 100 to 130 days after hatching, from March to late May.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia; moved down from Near Threatened in 2009).",
+  "animation_notes": "INTERPRETATION. A scarce, large visitor, usually one or two at a time. Loops: (1) a single bird gliding low and stiff-winged along the shore or over the colony on a wingspan of about 1.95 m, with slow, laboured flaps between glides and a humped back, looking far heavier than a skua; (2) one or two birds sitting on the water just off the beach; (3) at a dead seal pup or penguin on the beach, a bird tearing at the carcass with head and neck stained red, then spreading its wings, fanning its raised tail and lowering its open bill to drive off an approaching skua or second petrel; (4) walking heavily on the cobbles. Most birds should be the dark form with a pale head; an occasional all-white bird is correct but should be rare. Keep it away from the visitor path and have it take off with a run into the wind if approached (wariness and the take-off run are my assumptions, not sourced).",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The 1995/96 breeding bird survey of the island found ten breeding species (chinstrap penguin, pintado petrel, Wilson's and black-bellied storm petrels, Antarctic cormorant, two skuas, kelp gull, Antarctic tern and sheathbill); this species was not among them (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "21 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4198"
+   },
+   {
+    "text": "Length 86 to 99 cm, wingspan 185 to 205 cm, weight 2.3 to 5.6 kg; South Orkney males averaged 4.94 kg and females 3.85 kg (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Southern_giant_petrel"
+   },
+   {
+    "text": "The bill is huge, yellowish-horn with a pale green tip; the green tip is the reliable way to tell it from the northern giant petrel, whose bill tip is red-brown (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/southern-giant-petrel"
+   },
+   {
+    "text": "White-phase birds are almost entirely white with a few dark feathers and make up at most about 5% of a population (species in general); NZ Birds Online gives about 10%.",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/"
+   },
+   {
+    "text": "Breeds on the Antarctic continent, the Antarctic Peninsula and subantarctic islands (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/"
+   },
+   {
+    "text": "Southern giant petrels are among the land predators of chinstrap penguin eggs and chicks (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+   },
+   {
+    "text": "One white egg; incubation about 60 days; chicks fledge at 100 to 130 days, between March and late May (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/southern-giant-petrel"
+   },
+   {
+    "text": "Listed as Least Concern after being moved from Near Threatened in 2009 (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Southern_giant_petrel"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.inaturalist.org/taxa/4198",
+   "https://en.wikipedia.org/wiki/Southern_giant_petrel",
+   "https://www.nzbirdsonline.org.nz/species/southern-giant-petrel",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/chinstrap-penguin/"
+  ],
+  "confidence_notes": "Nothing site-specific beyond the iNaturalist count: no source says where on or around the island the birds are seen, how many, or what they do there, so where_seen is empty and the placement is inferred from general behaviour. Sources disagree on the share of white-morph birds (at most 5% versus about 10%). Wikipedia's population figures are internally inconsistent and were not used. Giant petrels are sensitive to disturbance at nests according to general knowledge, but that was not in the pages fetched and is not claimed. Wariness and the take-off run in the animation note are my assumptions."
+ },
+ {
+  "slug": "adelie-penguin",
+  "common_name": "Adelie Penguin",
+  "scientific_name": "Pygoscelis adeliae",
+  "inat_taxon_id": 3810,
+  "group": "bird",
+  "local_names": [],
+  "status_at_site": "Occasional non-breeding visitor: it is not on any breeding list for the island and the MAPPPD penguin database holds no Adelie counts for the site. Evidence of presence is the iNaturalist record count only (14 records near the site). Native; the species breeds elsewhere in the South Shetland Islands.",
+  "where_seen": [],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "water-edge",
+   "rocks-and-cliffs",
+   "open-water",
+   "underwater"
+  ],
+  "habitat": "Species in general: breeds on ice-free rocky ground around the Antarctic coast and its islands, and lives among pack ice at sea. At this site: the beaches and the edges of the chinstrap colony, where a visiting bird would stand.",
+  "elevation_or_depth_range": "Usually feeds in the upper 70 m (normally shallower than 40 m); deepest dives recorded 175 m (species in general).",
+  "size": {
+   "length_cm": 70,
+   "height_cm": 70,
+   "wingspan_cm": null,
+   "weight": "3 to 6 kg (about 5 kg typical; up to 8.2 kg before the moult)",
+   "notes": "Length 70 cm (NZ Birds Online) or 70 to 73 cm (Wikipedia); about 70 cm tall (Australian Antarctic Division). Weight 3.8 to 8.2 kg on Wikipedia. About the same size as a chinstrap penguin. Flightless, so no wingspan."
+  },
+  "appearance": "Adult: all-black head, face and chin (no white on the face), black back and long tail, white underparts, and a distinct white ring around the eye; the bill is mostly covered by black feathers so it looks short and stubby; pinkish feet. It raises the feathers at the back of the crown into an angular peak when displaying. Sexes alike. Juvenile: bluish-black back, a white chin and throat with the black-and-white border passing below the eye, and a faint or absent eye ring; it can be mistaken for a chinstrap, whose white face extends above the eye. Chick: pale silvery-grey first down with a darker head, then a darker smoky grey-brown second down.",
+  "behaviour": [
+   "Walks at about 2.5 km/h and toboggans on its belly when there is enough snow. (source: https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/)",
+   "Swims at about 4 to 8 km/h and catches prey by pursuit diving. (source: https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/)",
+   "Can leap about 3 m out of the water to land on rock or ice. (source: https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin)",
+   "Travels at sea in groups that porpoise (a photo on the NZ Birds Online page shows a group porpoising among brash ice). (source: https://www.nzbirdsonline.org.nz/species/adelie-penguin)",
+   "Highly gregarious, often resting in flocks on sea ice. (source: https://www.nzbirdsonline.org.nz/species/adelie-penguin)",
+   "At its colonies it builds a pebble nest and is known for squabbling and for stealing pebbles from neighbours (this applies at breeding colonies, not on Half Moon Island). (source: https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/)",
+   "Call is a loud, throbbing bray, 'arr-rar-rar-rar-raah'; the contact call is a sharp bark, 'aark'. (source: https://www.nzbirdsonline.org.nz/species/adelie-penguin)",
+   "Eats mainly krill, with some fish, amphipods and squid. (source: https://www.nzbirdsonline.org.nz/species/adelie-penguin)"
+  ],
+  "seasonality": "Months present at the site: seen occasionally during the visiting season, November to March. No sourced dates for Half Moon Island; visits, and so presumably the iNaturalist records, are confined to the summer season. Species in general: ashore for breeding from October to February; two eggs in mid-November, chicks hatch in December, form creches in January at about 3 weeks, and go to sea in February at 7 to 9 weeks; winters at sea in the pack ice.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2020 assessment, cited on Wikipedia); colonies on the Antarctic Peninsula have declined since the early 1980s, with increases reported in East Antarctica.",
+  "animation_notes": "INTERPRETATION. Use sparingly: a single bird, or two, standing on the beach or at the edge of the chinstrap colony, the 'odd one out' a careful viewer can spot. Same size as the chinstraps (about 70 cm) but with a fully black head, a white eye ring and a stubby-looking bill. Loops: standing and looking about with small head turns; an upright waddle across the cobbles; dropping onto its belly and pushing along with feet and flippers where there is snow; preening. No nest, no chicks and no display calling here. At sea it can be shown porpoising with a small group of penguins.",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The MAPPPD penguin count database lists only chinstrap and macaroni penguin counts for Half Moon Island, none for Adelie (site-specific).",
+    "source": "https://penguinmap.com/mapppd/site/HALF"
+   },
+   {
+    "text": "14 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3810"
+   },
+   {
+    "text": "Length 70 to 73 cm, weight 3.8 to 8.2 kg; adults have a white ring around the eye and a bill mostly covered by black feathers (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
+   },
+   {
+    "text": "About 70 cm tall and 3 to 6 kg; walks at about 2.5 km/h, swims at 4 to 8 km/h and toboggans on snow (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+   },
+   {
+    "text": "Juveniles have a white chin with the black-and-white line passing below the eye, whereas in the chinstrap the line passes above the eye and the cheeks are fully white (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/adelie-penguin"
+   },
+   {
+    "text": "Some birds dive as deep as 175 m but they usually feed in the upper 70 m (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+   },
+   {
+    "text": "Breeds in the South Shetland Islands among other places (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
+   },
+   {
+    "text": "Breeding on land runs from October to February: eggs in mid-November, hatching in December, creches in January and departure in February at 7 to 9 weeks (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://penguinmap.com/mapppd/site/HALF",
+   "https://www.inaturalist.org/taxa/3810",
+   "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/",
+   "https://www.nzbirdsonline.org.nz/species/adelie-penguin"
+  ],
+  "confidence_notes": "No site-specific information beyond the iNaturalist count; where_seen is empty and treating the birds as stray visitors is my inference from the absence of any breeding record. General accounts disagree on arrival (September to October in NZ Birds Online, late October to November on Wikipedia) and on incubation (32 to 34 days versus a mean of 37). Much of the general material comes from East Antarctica and the Ross Sea, where timing may differ from the South Shetlands. Wikipedia's Peninsula decline figure relies on a newspaper article and one statement there is tagged as needing a citation."
+ },
+ {
+  "slug": "wilsons-storm-petrel",
+  "common_name": "Wilson's Storm-Petrel",
+  "scientific_name": "Oceanites oceanicus",
+  "inat_taxon_id": 4146,
+  "group": "bird",
+  "local_names": [],
+  "status_at_site": "Native breeder nesting out of sight in scree: an estimated 377 pairs in 1995/96 (219 on La Morenita Hill from night calls and 158 on Baliza Hill by direct count, with the Gabriel Hill colony not counted); named as a key feature and confirmed breeder in the Antarctic Treaty visitor guidelines. No more recent count was found. 12 iNaturalist records near the site.",
+  "where_seen": [
+   "Scree on the small hill topped by a navigation tower at the eastern end (Closed Area B), where the birds burrow.",
+   "La Morenita Hill (93 m), Baliza Hill (40 m) and Gabriel Hill (101 m), the three colonies named in the 1995/96 survey."
+  ],
+  "habitat_zones": [
+   "open-water",
+   "air-low",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: open sea, where it feeds at the surface; nests in colonies near the sea in rock crevices and small burrows. At this site: burrows in the scree slopes of the hills; by day the birds are out over the water of the bay and strait.",
+  "elevation_or_depth_range": "Site: colonies on hills 40 m, 93 m and 101 m high. Feeds at the sea surface and very rarely dives.",
+  "size": {
+   "length_cm": 18,
+   "height_cm": null,
+   "wingspan_cm": 40,
+   "weight": "about 35 to 40 g",
+   "notes": "Length 16 to 18.5 cm and wingspan 38 to 42 cm (Wikipedia); 18 cm and about 40 cm are the Australian Antarctic Division figures. Tiny: by far the smallest seabird at the site."
+  },
+  "appearance": "Very small, sooty brown-black seabird with a broad white band across the rump that wraps onto the flanks, a paler brownish bar across the upperwing, short rounded wings and a square-ended tail. The long thin black legs trail just beyond the tail in flight, and the webs between the toes are yellow (seen only at close range). Sexes and ages alike.",
+  "behaviour": [
+   "Feeds by pattering: it runs along the water surface with wings outstretched, dipping its bill or whole head to pick small prey from the surface. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/)",
+   "Hovers and patters slowly over the water, picking small prey from the surface, and very rarely makes shallow dives. (source: https://www.nzbirdsonline.org.nz/species/wilsons-storm-petrel)",
+   "Flies low over the sea, more directly and with more gliding than other small petrels; when feeding it flutters and hovers with wings held high, using the breeze off the waves. (source: https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel)",
+   "Gregarious at sea; follows ships and gathers behind fishing boats, and can form flocks of thousands at migration staging points. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/)",
+   "Comes to the colony only at night, to avoid gulls and skuas, and avoids landing on clear moonlit nights. (source: https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel)",
+   "Nests on the ground inside a rock cavity or small burrow; lays a single egg, and both parents incubate in shifts of about two days. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/)",
+   "Call at the colony is a loud, wheezy, nasal grating 'aark aark' given from the ground; at sea it is mostly silent apart from soft squeaks or peeping in feeding flocks. (source: https://www.nzbirdsonline.org.nz/species/wilsons-storm-petrel)",
+   "Skuas kill adults at nesting sites, and snow blocking the burrow entrance can starve chicks. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/)",
+   "Eats small crustaceans (krill and amphipods), small fish and squid, and scavenges fishing waste. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/)"
+  ],
+  "seasonality": "Months present at the site: about November to April (general dates). Summer breeder; no sourced dates for Half Moon Island, where the 1995/96 count was made between December and February. Species in general: returns to colonies in November and December; the egg is laid in mid-December; incubation takes 39 to 48 days; the chick is fed for about 50 to 70 days; fledging begins in April and May; birds then migrate north of the Equator for the southern winter.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia); one of the most numerous seabirds, with 8 to 20 million birds estimated in 2022.",
+  "animation_notes": "INTERPRETATION. Do not place it on land in daylight: the nests are hidden in scree and adults only come and go in the dark. By day show it over the water close inshore: one to several tiny dark birds (18 cm long, 40 cm wingspan) with a flashing white rump, skimming a few centimetres above the surface, then stalling into the wind with wings raised in a shallow V and legs dangling, feet pattering on the water as if walking on it while the bill dips to pick at the surface, then moving on a few metres and repeating. Flight between feeding bouts is low and steady with short glides. They look like dark flecks beside the gulls, so place them near the camera or in a small loose group of 3 to 10 over a patch of water. An optional dusk or night scene could have fluttering shapes arriving over the scree slope with grating 'aark aark' calls coming from under the rocks.",
+  "facts": [
+   {
+    "text": "An estimated 377 pairs nested in 1995/96: 219 on La Morenita Hill (estimated from calls at night) and 158 on Baliza Hill (direct count); a third colony on Gabriel Hill was not counted (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Wilson's storm-petrels burrow in the scree of the small hill topped by a navigation tower (Closed Area B); damage to breeding burrows is listed as a potential visitor impact (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "12 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4146"
+   },
+   {
+    "text": "Length 16 to 18.5 cm, wingspan 38 to 42 cm, weight about 40 g; dark brown apart from the white rump and flanks; the feet extend just beyond the square tail in flight (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel"
+   },
+   {
+    "text": "About 18 cm long with a wingspan of roughly 40 cm; a conspicuous white rump and a pale brown band across the wing coverts (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/"
+   },
+   {
+    "text": "Weight 35 g; black bill and legs with bright yellow webs between the toes (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/wilsons-storm-petrel"
+   },
+   {
+    "text": "Returns to colonies in November and December and lays in mid-December; incubation 39 to 48 days in shifts of about 48 hours; chicks are fed for up to 52 days and fledging begins in April and May (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/"
+   },
+   {
+    "text": "Incubation about 45 days; the chick leaves at 50 to 70 days (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/wilsons-storm-petrel"
+   },
+   {
+    "text": "Visits colonies strictly at night and finds its burrow and mate by smell (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel"
+   },
+   {
+    "text": "Migrates north of the Equator in the Atlantic, Indian and Pacific Oceans for the southern winter (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://www.inaturalist.org/taxa/4146",
+   "https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/",
+   "https://www.nzbirdsonline.org.nz/species/wilsons-storm-petrel"
+  ],
+  "confidence_notes": "The island estimate (377 pairs) dates from 1995/96, left out one colony and mixed two methods (night calls and direct counts), so the authors themselves called for better counts; no later figure was found. The Australian Antarctic Division page gives fledging from April to May, which is later than a mid-December laying date plus the stated incubation and feeding periods would suggest (about March to April by my arithmetic); both are reported. The black-bellied storm petrel also breeds on the island (7 pairs in 1995/96) and could be confused with this species at sea; it is not in this pack. Flock sizes near the island are not sourced."
+ },
+ {
+  "slug": "south-polar-skua",
+  "common_name": "South Polar Skua",
+  "scientific_name": "Stercorarius maccormicki",
+  "inat_taxon_id": 144296,
+  "group": "bird",
+  "local_names": [],
+  "status_at_site": "Native breeder and the species for which the island qualifies as an Important Bird Area: 103 pairs in 1995/96 (89 in 1993/94, 99 in 1994/95), plus 110 non-breeding birds that summer. No more recent count was found. 12 iNaturalist records near the site.",
+  "where_seen": [
+   "Nests mostly in the north of the island (the broad, high northern part with Gabriel and Xenia Hills).",
+   "Non-breeding flocks in 1995/96: about 50 birds on the northern shore and about 60 in the centre of the island."
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "mudflat-or-beach",
+   "air-low",
+   "open-water",
+   "water-edge"
+  ],
+  "habitat": "Species in general: nests on the ground in sheltered spots on rocky outcrops, mossy slopes and valley floors on Antarctic coasts, and feeds mainly at sea. At this site: the broad, hilly northern part of the island for nesting, and the northern shore and the middle of the island where non-breeders gather.",
+  "elevation_or_depth_range": "Site: nests mostly in the north, where the hills reach 96 m and 101 m. Feeds at or just below the sea surface.",
+  "size": {
+   "length_cm": 53,
+   "height_cm": null,
+   "wingspan_cm": 140,
+   "weight": "1.2 to 1.5 kg (Audubon gives 0.9 to 1.6 kg)",
+   "notes": "Length 53 cm in the Wikipedia, Australian Antarctic Division and NZ Birds Online accounts; Audubon gives 51 to 58 cm and a wingspan of 1.3 to 1.5 m, of which 140 cm is the midpoint. Smaller and stubbier-billed than the brown skua, which also occurs here."
+  },
+  "appearance": "A stocky, barrel-chested, gull-like bird with a black hooked bill, black legs and a whitish patch at the base of the outer wing feathers in all plumages. Colour varies: pale birds have a soft buff to honey-coloured head and underparts, often with a yellowish patch on the nape, against dark brown wings; intermediate birds are grey-brown to straw-brown with dark wings; dark birds are chocolate brown all over and are very hard to tell from brown skuas except by smaller size and smaller bill. Sexes alike.",
+  "behaviour": [
+   "Feeds mainly on fish taken at or just below the sea surface; it also takes penguin eggs and chicks. (source: https://www.nzbirdsonline.org.nz/species/south-polar-skua)",
+   "Robs other seabirds of their catch by force and often follows ships. (source: https://en.wikipedia.org/wiki/South_polar_skua)",
+   "Fishes by plunging into the water from flight or by seizing prey while sitting on the surface. (source: https://www.audubon.org/birds/south-polar-skua)",
+   "Intensely territorial when breeding: attacks intruding skuas, people and seals (but not penguins) with repeated fast stoops. (source: https://www.nzbirdsonline.org.nz/species/south-polar-skua)",
+   "Territorial display: raises both wings straight up and gives a harsh, descending 'ah-ah-ah' long call that sounds cracked compared with the brown skua's. (source: https://www.nzbirdsonline.org.nz/species/south-polar-skua)",
+   "Gives quack-like anxiety calls on the ground and an ear-splitting alarm scream, started by the sitting bird and taken up by its mate. (source: https://www.nzbirdsonline.org.nz/species/south-polar-skua)",
+   "Non-breeders gather in non-territorial 'clubs', often by meltwater pools or on beaches. (source: https://www.nzbirdsonline.org.nz/species/south-polar-skua)",
+   "Nest is a bare scrape on the ground in a sheltered spot; usually two mottled pale green eggs. (source: https://www.nzbirdsonline.org.nz/species/south-polar-skua)",
+   "Flight is direct and powerful. (source: https://en.wikipedia.org/wiki/South_polar_skua)",
+   "Southern giant petrels and other skuas raid unattended skua nests and take wandering chicks. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/south-polar-skua/)"
+  ],
+  "seasonality": "Months present at the site: about late October to March (general dates). Summer only. No sourced dates for Half Moon Island beyond the count season (December to February) and a note that heavy snow delayed skua hatching there by about three weeks in 1990/91. Species in general: arrives at colonies from late October to mid-December; eggs laid in November and December; incubation 24 to 34 days; chicks hatch from late December to late January and fledge at 45 to 50 days; adults and young mostly leave in March and winter at sea as far as the North Pacific and North Atlantic.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia).",
+  "animation_notes": "INTERPRETATION. The common skua of the island, but mostly away from the penguin colony: scatter single pairs widely over the open, stony and mossy ground of the hills, each pair standing or sitting on its own patch 50 m or more from the next (spacing is my estimate; about 100 pairs shared the northern part of the island). Loops: (1) a bird sitting on a ground scrape while its mate stands guard on a nearby rock; (2) the wings-up long-call display, both wings held vertical to flash the pale wing patches; (3) a fast, direct, powerful flight low over the ground, and a steep swoop at head height at anything that walks into the territory, pulling up at the last second and circling to repeat; (4) a 'club' of 10 to 60 non-breeding birds standing loosely together on the beach or in the middle of the island, some preening, a few squabbling; (5) birds flying out over the strait to fish. Mix plumages: mostly pale-headed and mid-brown birds, a few dark ones. From January add a downy chick or two walking near a nest. Body 53 cm long.",
+  "facts": [
+   {
+    "text": "103 pairs bred in 1995/96, mostly in the north of the island; earlier counts were 89 pairs (1993/94) and 99 (1994/95) (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "110 non-breeding south polar skuas were present in 1995/96 in two groups: 50 on the northern shore and 60 in the centre of the island (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "The island qualifies as an Important Bird Area on the basis of its south polar skua colony (site-specific).",
+    "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"
+   },
+   {
+    "text": "12 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/144296"
+   },
+   {
+    "text": "About 53 cm long; greyish brown above, with pale birds having a whitish head and underparts and intermediate birds straw-brown; white wing flashes and a barrel chest (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/South_polar_skua"
+   },
+   {
+    "text": "Length 53 cm, weight 1.2 to 1.5 kg; pale morph buff to honey-coloured with dark wings and often a yellowish nape, dark morph chocolate brown, intermediate grey-brown; smaller and stubbier-billed than the brown (subantarctic) skua (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/south-polar-skua"
+   },
+   {
+    "text": "Length 51 to 58 cm, wingspan 1.3 to 1.5 m, weight 900 g to 1.6 kg; a bulky brown bird with wide wings, a white wing flash and a paler nape (species in general; Audubon field guide).",
+    "source": "https://www.audubon.org/birds/south-polar-skua"
+   },
+   {
+    "text": "Arrives at colonies from late October to mid-December; eggs hatch from late December to late January after 24 to 34 days (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/south-polar-skua/"
+   },
+   {
+    "text": "Usually two eggs laid in November and December; incubation 26 to 34 days; chicks fledge at 45 to 50 days; birds mostly leave the breeding grounds in March (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/south-polar-skua"
+   },
+   {
+    "text": "Breeds only in Antarctica, south of 60 degrees south, and leaves each winter, dispersing as far as Japan, British Columbia and Greenland (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/south-polar-skua"
+   },
+   {
+    "text": "In summer, skuas nesting near penguin colonies take eggs and young, while others feed only on fish and krill (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/south-polar-skua/"
+   },
+   {
+    "text": "Skua hatching on Half Moon Island was delayed by about three weeks in 1990/91 after heavy snowfall (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Four mixed pairs of brown and south polar skuas were found on the island in 1995/96 (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.keybiodiversityareas.org/site/factsheet/29441",
+   "https://www.inaturalist.org/taxa/144296",
+   "https://en.wikipedia.org/wiki/South_polar_skua",
+   "https://www.nzbirdsonline.org.nz/species/south-polar-skua",
+   "https://www.audubon.org/birds/south-polar-skua",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/south-polar-skua/"
+  ],
+  "confidence_notes": "Site counts date from 1993 to 1996; no later census was found, although the Key Biodiversity Area listing still rests on them. Wingspan comes only from the Audubon field guide (a North American guide). Brown and south polar skuas interbreed on this island and dark birds are hard to separate, so the low iNaturalist count (12, against 23 for brown skua) may partly reflect identification rather than true numbers; that is my inference. Nest spacing and club behaviour details in the animation note are interpretation. Wikipedia's statement about flying at the head of intruders is tagged there as needing a citation; the same behaviour is confirmed by NZ Birds Online."
+ },
+ {
+  "slug": "pintado-petrel",
+  "common_name": "Pintado Petrel",
+  "scientific_name": "Daption capense",
+  "inat_taxon_id": 4168,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Cape petrel",
+    "language": "English (the more widely used name)",
+    "source": "https://en.wikipedia.org/wiki/Cape_petrel"
+   },
+   {
+    "name": "Cape pigeon",
+    "language": "English (historical name)",
+    "source": "https://en.wikipedia.org/wiki/Cape_petrel"
+   },
+   {
+    "name": "Cape fulmar",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Cape_petrel"
+   }
+  ],
+  "status_at_site": "Native, scarce breeder: 8 active nests in 1995/96, all on Xenia Hill, the first breeding record for the island; the Key Biodiversity Area factsheet lists it as breeding in low numbers. Otherwise seen flying offshore. 9 iNaturalist records near the site.",
+  "where_seen": [
+   "Xenia Hill (96 m) in the north of the island: all 8 nests found in 1995/96."
+  ],
+  "habitat_zones": [
+   "open-water",
+   "air-low",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: open sea, where it feeds at the surface, often around ships; nests under overhanging rock or in crevices on cliffs and rocky ground within about a kilometre of the sea. At this site: rock ledges on Xenia Hill for the few nests, and the surrounding water for feeding birds.",
+  "elevation_or_depth_range": "Site: nests on Xenia Hill, which is 96 m high. Feeds at the sea surface and rarely dives.",
+  "size": {
+   "length_cm": 38,
+   "height_cm": null,
+   "wingspan_cm": 85,
+   "weight": "about 450 g",
+   "notes": "Length 35 to 40 cm and wingspan 80 to 90 cm (Wikipedia); figures given are midpoints. NZ Birds Online gives 40 cm and 450 g."
+  },
+  "appearance": "Unmistakable chequered black-and-white petrel: black head, neck and upper back; lower back, rump and inner upperwing white, boldly spotted and chequered with black; black outer wings with broad white patches; white underparts; white underwing with a black border; white tail with a black tip; black bill, legs and feet.",
+  "behaviour": [
+   "Feeds on krill and other small crustaceans, small fish and squid taken from the sea surface; it rarely plunges or dives. (source: https://www.nzbirdsonline.org.nz/species/cape-petrel)",
+   "Also filters krill from the water and dives for it at times. (source: https://en.wikipedia.org/wiki/Cape_petrel)",
+   "A well-known ship follower that scavenges scraps, offal and carcasses. (source: https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/cape-petrel/)",
+   "Gregarious at sea: forms large, dense, noisy and quarrelsome flocks around fishing vessels and swarms of crustaceans. (source: https://www.nzbirdsonline.org.nz/species/cape-petrel)",
+   "Appears to run across the water when taking off. (source: https://en.wikipedia.org/wiki/Cape_petrel)",
+   "Calls are cackling and chirring, given when squabbling over food and at the nest. (source: https://www.nzbirdsonline.org.nz/species/cape-petrel)",
+   "Spits stomach oil at rivals, including other Cape petrels, and to defend its nest. (source: https://en.wikipedia.org/wiki/Cape_petrel)",
+   "Nests in loose colonies; the nest is a scrape lined with rock chips or pebbles, tucked under an overhang or in a crevice, and holds one white egg. (source: https://www.nzbirdsonline.org.nz/species/cape-petrel)"
+  ],
+  "seasonality": "Months present at the site: about November to March (general breeding dates). Summer breeder; no sourced dates for Half Moon Island, where nests were found in the 1995/96 survey (December to February). Species in general: one egg laid in November to early December; incubation about 45 days by both parents; the chick is brooded for about ten days and fledges about 45 to 52 days after hatching, around March. In winter it ranges north as far as subtropical Australian seas.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia); about 2 million adults.",
+  "animation_notes": "INTERPRETATION. Mainly an offshore bird here: show small groups of 3 to 15 over and on the water of the bay and strait, especially near a ship or zodiac. The chequered black-and-white upper side is the thing to get right, since it flashes as the birds bank. Flight: stiff-winged, quick shallow flaps alternating with glides low over the waves (the flap-and-glide pattern is general petrel flight, my assumption). Loops: (1) a loose group sitting on the water, picking at the surface and squabbling with cackling calls; (2) a bird pattering across the surface with wings half open to take off; (3) singles gliding past the cliffs. On land they are scarce: at most a bird or two sitting on a sheltered ledge of the high northern hill, well away from the visitor area. Body 38 cm, wingspan 85 cm.",
+  "facts": [
+   {
+    "text": "Eight active nests were found in 1995/96, all on Xenia Hill; the species had not been recorded breeding on the island before (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "Breeds on the island in low numbers (site-specific).",
+    "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"
+   },
+   {
+    "text": "9 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4168"
+   },
+   {
+    "text": "Length 35 to 40 cm, wingspan 80 to 90 cm; black head and neck, white belly, black-and-white speckled back and upperwings, white underwing with a black border and a black band on the tail (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Cape_petrel"
+   },
+   {
+    "text": "Length 40 cm, weight 450 g; outer upperwings black with broad white patches (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/cape-petrel"
+   },
+   {
+    "text": "One white egg is laid between November and early December (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/cape-petrel/"
+   },
+   {
+    "text": "Incubation about 45 days by both sexes; the chick is brooded for ten days and fledges about 45 days later, around March (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Cape_petrel"
+   },
+   {
+    "text": "Incubation about 45 days; chicks fledge at about 52 days (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/cape-petrel"
+   },
+   {
+    "text": "About 80% of the diet is crustaceans, with krill favoured (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Cape_petrel"
+   },
+   {
+    "text": "Southern fulmars and Cape petrels often feed together in flocks where food is concentrated (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Southern_fulmar"
+   }
+  ],
+  "sources": [
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.keybiodiversityareas.org/site/factsheet/29441",
+   "https://www.inaturalist.org/taxa/4168",
+   "https://en.wikipedia.org/wiki/Cape_petrel",
+   "https://www.nzbirdsonline.org.nz/species/cape-petrel",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/cape-petrel/",
+   "https://en.wikipedia.org/wiki/Southern_fulmar"
+  ],
+  "confidence_notes": "The breeding record (8 nests, 1995/96) is the only site-specific breeding evidence and is 30 years old; the Key Biodiversity Area factsheet repeats it as 'low numbers'. Where the 9 iNaturalist records were made (ashore or from ships) is unknown. Fledging period differs between sources (about 45 days after a ten-day brood period on Wikipedia, about 52 days on NZ Birds Online). The flap-and-glide flight description in the animation note is my assumption; no fetched page described the flight style. iNaturalist uses the name Pintado Petrel; most references say Cape Petrel."
+ },
+ {
+  "slug": "light-mantled-albatross",
+  "common_name": "Light-mantled Albatross",
+  "scientific_name": "Phoebetria palpebrata",
+  "inat_taxon_id": 4191,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Light-mantled sooty albatross",
+    "language": "English (alternative name)",
+    "source": "https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross"
+   }
+  ],
+  "status_at_site": "Scarce visitor seen in flight or at sea, not a breeder on the island. The only evidence of presence is the iNaturalist record count (7 records near the site). Native to the Southern Ocean; Wikipedia lists King George Island, also in the South Shetlands, among its breeding places.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "air-high",
+   "open-water"
+  ],
+  "habitat": "Species in general: open ocean right around the Southern Ocean, foraging from about 40 degrees south to the edge of the Antarctic pack ice; nests on vegetated cliff ledges of subantarctic islands. At this site: the airspace over the strait and bay, and along the island's cliffs.",
+  "elevation_or_depth_range": "Feeds at or near the sea surface, within about 5 m, with one dive recorded to 12 m (species in general).",
+  "size": {
+   "length_cm": 84,
+   "height_cm": null,
+   "wingspan_cm": 208,
+   "weight": "2.5 to 3.7 kg",
+   "notes": "Length 79 to 89 cm and wingspan 183 to 232 cm (Wikipedia); figures given are midpoints. NZ Birds Online gives 80 to 90 cm and 2.8 to 3.1 kg. A small, slim albatross, but still with a wingspan of about two metres, similar to a giant petrel's."
+  },
+  "appearance": "A slender, all-dark albatross: sooty-brown head, wings and tail, darkest on the head, with grey upperparts from the nape to the base of the tail, palest on the mantle and back. A thin pale crescent of feathers partly encircles the eye. Black bill with a thin pale blue line along the lower mandible. Wings are long, narrow and very pointed, and the tail is long and wedge-shaped. Sexes alike.",
+  "behaviour": [
+   "Flight is effortless, on very pointed wings built for speed. (source: https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross)",
+   "Solitary at sea and follows ships much less than most small albatrosses. (source: https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross)",
+   "Feeds mainly on squid, with fish and krill, taken at or close to the surface; it forages nearer the Antarctic than other albatrosses. (source: https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross)",
+   "At breeding sites, courting pairs fly together in close, synchronised formation and give a 'pee-aahh' sky call (not expected at Half Moon Island, where it does not breed). (source: https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross)",
+   "Voice is loud, shrill and trumpet-like; it is generally silent at sea. (source: https://en.wikipedia.org/wiki/Light-mantled_albatross)"
+  ],
+  "seasonality": "Months present at the site: occasional sightings during the visiting season, November to March. No sourced dates for Half Moon Island; visits, and so presumably the iNaturalist records, are confined to the summer season. Species in general: breeds every second year; one egg laid in October or November; hatching in December or January after 65 to 72 days; chicks fledge in May or June.",
+  "conservation_status": "IUCN Red List: Near Threatened (BirdLife International 2018 assessment, cited on Wikipedia); about 58,000 breeding pairs estimated in 1998, and declining.",
+  "animation_notes": "INTERPRETATION. A rare, elegant fly-by, never on the ground here: one bird (occasionally two together) gliding on stiff, narrow, sharply pointed wings about 2 m across, with almost no flapping, tilting from wingtip to wingtip as it rises over a swell and sweeps down again, or cruising along the cliff line. Dark all over with a paler grey back and a long tapering tail. Use it as an occasional distant pass over the water rather than a resident; if two are shown, let the second bird follow the first closely and copy its turns (paired formation flight is sourced for breeding sites only).",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The 1995/96 breeding bird survey of the island found ten breeding species (chinstrap penguin, pintado petrel, Wilson's and black-bellied storm petrels, Antarctic cormorant, two skuas, kelp gull, Antarctic tern and sheathbill); this species was not among them (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "7 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4191"
+   },
+   {
+    "text": "Length 79 to 89 cm, wingspan 183 to 232 cm, weight 2.5 to 3.7 kg (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Light-mantled_albatross"
+   },
+   {
+    "text": "Sooty-brown with a greyish mantle and back, a white crescent of feathers around the eye, a black bill with a pale blue stripe on the lower mandible, extremely pointed wings and a wedge-shaped tail (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross"
+   },
+   {
+    "text": "Ranges around the Southern Ocean from the Antarctic pack ice north to about 35 degrees south; the southernmost record is 78 degrees south in the Ross Sea (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Light-mantled_albatross"
+   },
+   {
+    "text": "Breeding sites include South Georgia and King George Island (62 degrees south) as well as subantarctic islands such as Kerguelen, Macquarie and Campbell (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Light-mantled_albatross"
+   },
+   {
+    "text": "Breeds once every two years, laying one egg in October or November; the chick fledges in May or June at about 141 days (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross"
+   },
+   {
+    "text": "Listed as Near Threatened, with an estimated decline of 20 to 29% over 100 years (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Light-mantled_albatross"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.inaturalist.org/taxa/4191",
+   "https://en.wikipedia.org/wiki/Light-mantled_albatross",
+   "https://www.nzbirdsonline.org.nz/species/light-mantled-sooty-albatross"
+  ],
+  "confidence_notes": "No site-specific information beyond 7 iNaturalist records within 6 km of the island centre, an area that includes open water, so the birds were probably seen from ships or from shore in flight; that is my inference. Wikipedia describes the eye crescent as grey and NZ Birds Online as white. Flight style details in the animation note beyond 'effortless' are interpretation. King George Island as a breeding site is from Wikipedia only and was not checked against a primary source."
+ },
+ {
+  "slug": "macaroni-penguin",
+  "common_name": "Macaroni Penguin",
+  "scientific_name": "Eudyptes chrysolophus",
+  "inat_taxon_id": 3825,
+  "group": "bird",
+  "local_names": [],
+  "status_at_site": "Non-breeding stray: the MAPPPD database logs just 1 or 2 adults during ground counts on the island in November 2011, January 2017, January 2019, December 2019 and January 2024, and no nests. Native to the region but far more numerous farther north. 6 iNaturalist records near the site. A 2019 expedition blog describes one individual that had been seen among the chinstraps for a few years.",
+  "where_seen": [
+   "Among the chinstrap penguins of the colony at the eastern end, where a single bird was reported 'trying to blend in' in December 2019 (expedition blog)."
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "mudflat-or-beach",
+   "water-edge",
+   "open-water",
+   "underwater"
+  ],
+  "habitat": "Species in general: dense colonies on rocky slopes and hillsides of subantarctic islands, reaching the northern South Shetland Islands and the Antarctic Peninsula at the southern edge of its range. At this site: inside the chinstrap colony on the rocky hill.",
+  "elevation_or_depth_range": "Most dives reach 15 to 50 m (up to 70 m in another account) and rarely last over two minutes; over 220 m is possible (species in general).",
+  "size": {
+   "length_cm": 70,
+   "height_cm": 71,
+   "wingspan_cm": null,
+   "weight": "about 5.5 kg on average (4 to 7 kg through the year)",
+   "notes": "Length about 70 cm (Wikipedia); stands about 70 to 71 cm tall (Australian Antarctic Division, Animal Diversity Web). Males are slightly larger with bigger bills. Similar in height to a chinstrap but stockier, with a much heavier bill. Flightless, so no wingspan (Animal Diversity Web's 71 cm 'wingspan' is not usable)."
+  },
+  "appearance": "Adult: black head, chin, throat and upperparts sharply cut off from white underparts; golden yellow-orange crest plumes start on the forehead and sweep back to the nape; red eyes; a very thick, bulbous orange-brown bill with a patch of bare pink skin at its base; pink legs and feet. Sexes alike. Juvenile: smaller, with a duller brown bill, dark grey chin and throat, and only a few scattered yellow feathers instead of a crest; the full crest takes 3 to 4 years to grow. Among chinstraps it stands out at once by its black face and yellow crest.",
+  "behaviour": [
+   "A single bird has been seen among the chinstrap penguins at Half Moon Island for a few years, 'trying to blend in'; the expedition guides call it Elvis. (source: https://southernocean.wp.st-andrews.ac.uk/2019/12/12/half-moon-island/)",
+   "Displays with head and flipper waving, bowing and preening; in the 'ecstatic display' a bird pumps its chest, stretches its head up with flippers out and brays loudly, which can set off others. (source: https://animaldiversity.org/accounts/Eudyptes_chrysolophus/)",
+   "Feeds mainly on Antarctic krill caught by diving, usually to 15 to 70 m. (source: https://en.wikipedia.org/wiki/Macaroni_penguin)",
+   "At its own colonies it nests in a shallow scrape among rocks, sometimes lined with pebbles, in very dense colonies (not at this site). (source: https://en.wikipedia.org/wiki/Macaroni_penguin)"
+  ],
+  "seasonality": "Months present at the site: recorded from mid-November to mid-January. At Half Moon Island single adults have been logged between mid-November and mid-January (11 November, 21 December, 4, 9 and 13 January in different years), and a blog reported one in December 2019. Species in general: arrives at colonies in late October, lays in early November, incubates for about 34 to 37 days, and chicks go to sea at 60 to 70 days; birds leave the colonies by April or May.",
+  "conservation_status": "IUCN Red List: Vulnerable (BirdLife International 2020 assessment, cited on Wikipedia).",
+  "animation_notes": "INTERPRETATION. Exactly one bird, as an 'Easter egg' inside the chinstrap colony: standing upright among the chinstraps on the rocks, same height but stockier, with a black face, big orange-brown bill, red eye and golden crest plumes. Loops: standing and looking around; preening; occasionally stretching up with flippers out and braying. It should have no mate, nest or chick. Locomotion: crested penguins are usually described as hopping with both feet together over rocks, but no page fetched for this pack states that, so treat a two-footed hop as likely rather than sourced.",
+  "facts": [
+   {
+    "text": "Counts of macaroni penguins on Half Moon Island are of 1 adult (11 Nov 2011), 2 adults (9 Jan 2017), 2 adults (13 Jan 2019), 1 adult (21 Dec 2019) and 1 adult (4 Jan 2024); no nests have been logged (site-specific).",
+    "source": "https://penguinmap.com/mapppd/site/HALF"
+   },
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "A University of St Andrews expedition blog from December 2019 reports one macaroni penguin, nicknamed Elvis by the guides, that had been seen for a few years among the chinstraps on Half Moon Island (site-specific; blog).",
+    "source": "https://southernocean.wp.st-andrews.ac.uk/2019/12/12/half-moon-island/"
+   },
+   {
+    "text": "6 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/3825"
+   },
+   {
+    "text": "About 70 cm long and about 5.5 kg on average; yellow crest from the forehead back to the nape, red iris, bulbous orange-brown bill 7 to 8 cm long with bare pink skin at the base (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Macaroni_penguin"
+   },
+   {
+    "text": "About 70 cm tall and 4 to 7 kg; most dives reach 15 to 50 m, with dives over 220 m possible (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/macaroni-penguin/"
+   },
+   {
+    "text": "Stands about 71 cm tall and weighs 5 to 6 kg (species in general).",
+    "source": "https://animaldiversity.org/accounts/Eudyptes_chrysolophus/"
+   },
+   {
+    "text": "Juveniles have a duller bill, grey chin and throat and little or no crest; the full crest develops at 3 to 4 years (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Macaroni_penguin"
+   },
+   {
+    "text": "The range reaches the northern South Shetland Islands and the Antarctic Peninsula (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Macaroni_penguin"
+   },
+   {
+    "text": "Listed as Vulnerable; the breeding population was estimated at 6.3 million pairs in 2013 after a rapid decline (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/macaroni-penguin/"
+   }
+  ],
+  "sources": [
+   "https://penguinmap.com/mapppd/site/HALF",
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://southernocean.wp.st-andrews.ac.uk/2019/12/12/half-moon-island/",
+   "https://www.inaturalist.org/taxa/3825",
+   "https://en.wikipedia.org/wiki/Macaroni_penguin",
+   "https://www.antarctica.gov.au/about-antarctica/animals/penguins/macaroni-penguin/",
+   "https://animaldiversity.org/accounts/Eudyptes_chrysolophus/"
+  ],
+  "confidence_notes": "Site evidence is good for presence (MAPPPD logs plus an expedition blog) but thin on detail; the blog is informal and gives no exact location within the colony. Whether the MAPPPD records of 2 adults (2017, 2019) mean a second bird was present is unknown. Hopping locomotion is not stated in any page fetched, so it is flagged as unverified. The NZ Birds Online page failed to load. Animal Diversity Web's population statement ('stable and increasing') conflicts with the Vulnerable listing and was not used."
+ },
+ {
+  "slug": "southern-fulmar",
+  "common_name": "Southern Fulmar",
+  "scientific_name": "Fulmarus glacialoides",
+  "inat_taxon_id": 4184,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Antarctic fulmar",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Southern_fulmar"
+   },
+   {
+    "name": "Silver-grey fulmar",
+    "language": "English (alternative name)",
+    "source": "https://en.wikipedia.org/wiki/Southern_fulmar"
+   }
+  ],
+  "status_at_site": "Rare visitor at sea, not a breeder on the island. The only evidence of presence is the iNaturalist record count (3 records near the site). Native: the species breeds on cliffs elsewhere in the South Shetland Islands and around Antarctica.",
+  "where_seen": [],
+  "habitat_zones": [
+   "open-water",
+   "air-low"
+  ],
+  "habitat": "Species in general: cold open sea and pack ice, where it is one of the commonest birds in summer; breeds in colonies on cliff ledges and steep rocky slopes of Antarctic coasts and islands. At this site: the open water of the strait and bay.",
+  "elevation_or_depth_range": "Feeds at the sea surface with only occasional shallow dives; nests up to 200 m above the sea at its colonies (species in general).",
+  "size": {
+   "length_cm": 48,
+   "height_cm": null,
+   "wingspan_cm": 115,
+   "weight": "700 to 1,000 g (males average about 795 g, females about 740 g)",
+   "notes": "Length 45 to 50 cm and wingspan 110 to 120 cm in both sources; figures given are midpoints. Smaller than a kelp gull."
+  },
+  "appearance": "A gull-like petrel that is pale all over: white head with a pale grey crown, pale silvery-grey back and upperwings, white underparts and underwings, and blackish wingtips with a large white flash near the tip; darker rear edge to the wing. The bill is pink with a black hooked tip and bluish tube nostrils on top; legs and feet pale bluish to pinkish. Broad, rounded wings held stiff. There is no dark form. Sexes alike.",
+  "behaviour": [
+   "Looks like a gull but flies like a small albatross: shallow flaps mixed with long glides, soaring over the waves on stiff wings, often looking down at the water. (source: https://www.nzbirdsonline.org.nz/species/antarctic-fulmar)",
+   "Feeds mainly by picking krill, small fish and squid from the surface, by skimming and by occasional shallow dives. (source: https://www.nzbirdsonline.org.nz/species/antarctic-fulmar)",
+   "Highly sociable: feeds and rests in flocks, often mixed with Cape petrels, and is noisy and aggressive in feeding groups. (source: https://www.nzbirdsonline.org.nz/species/antarctic-fulmar)",
+   "Usually silent at sea, but gives loud cackling or rattling calls in feeding flocks and at the nest. (source: https://www.nzbirdsonline.org.nz/species/antarctic-fulmar)",
+   "Gathers where food is concentrated, such as krill swarms and around trawlers. (source: https://en.wikipedia.org/wiki/Southern_fulmar)",
+   "Has difficulty taking off from land. (source: https://www.nzbirdsonline.org.nz/species/antarctic-fulmar)"
+  ],
+  "seasonality": "Months present at the site: rare sightings during the visiting season, November to March. No sourced dates for Half Moon Island; visits, and so presumably the iNaturalist records, are confined to the summer season. Species in general: returns to colonies from October, lays one egg in late November or December, incubates for about 45 to 47 days, and the chick fledges in March, 50 to 52 days after hatching; in winter it moves north, regularly to about 40 degrees south.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia); at least 4 million birds.",
+  "animation_notes": "INTERPRETATION. Offshore only, and uncommon: one to a few pale grey-and-white birds gliding low over the water with stiff, straight wings, a few quick shallow flaps and then a long glide, banking to show a white flash near each dark wingtip. They can be mixed into a feeding group of Cape petrels on the water, sitting on the water and picking at the surface. Never place it on the beach or among the penguins. Body 48 cm, wingspan 115 cm; it reads as a pale, clean 'gull' with a pink bill.",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The 1995/96 breeding bird survey of the island found ten breeding species (chinstrap penguin, pintado petrel, Wilson's and black-bellied storm petrels, Antarctic cormorant, two skuas, kelp gull, Antarctic tern and sheathbill); this species was not among them (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "3 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4184"
+   },
+   {
+    "text": "Length 45 to 50 cm, wingspan 110 to 120 cm; males average 795 g and females about 740 g; pale silvery-grey above and white below, with blackish wingtips carrying a large white patch and a pink bill with a black tip (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Southern_fulmar"
+   },
+   {
+    "text": "Weight 700 to 1,000 g; always pale, with no dark morph (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/antarctic-fulmar"
+   },
+   {
+    "text": "Breeds on the Antarctic coast and surrounding islands including the South Sandwich, South Orkney and South Shetland Islands (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Southern_fulmar"
+   },
+   {
+    "text": "One egg laid in late November or early December; incubation about 45 days; fledging about 52 days later (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Southern_fulmar"
+   },
+   {
+    "text": "In summer it is one of the commonest birds of the circumpolar pack ice (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/antarctic-fulmar"
+   },
+   {
+    "text": "Listed as Least Concern, with a world population of about 4 million (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/antarctic-fulmar"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.inaturalist.org/taxa/4184",
+   "https://en.wikipedia.org/wiki/Southern_fulmar",
+   "https://www.nzbirdsonline.org.nz/species/antarctic-fulmar"
+  ],
+  "confidence_notes": "Only 3 iNaturalist records within 6 km and no other site-specific information, so presence, numbers and placement are weakly supported; the records were probably made from ships, which is my inference. All behaviour is general. No conflicts between the two sources."
+ },
+ {
+  "slug": "northern-giant-petrel",
+  "common_name": "Northern Giant Petrel",
+  "scientific_name": "Macronectes halli",
+  "inat_taxon_id": 4197,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Nelly",
+    "language": "English (alternative name)",
+    "source": "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel"
+   },
+   {
+    "name": "Stinker",
+    "language": "English (alternative name)",
+    "source": "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel"
+   },
+   {
+    "name": "Sea vulture",
+    "language": "English (nickname shared by both giant petrels)",
+    "source": "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel"
+   }
+  ],
+  "status_at_site": "Rare visitor, not a breeder: the species nests only on subantarctic islands between about 46 and 54 degrees south, far north of this site, and normally ranges between 30 and 64 degrees south. The only evidence of presence is the iNaturalist record count (3 records near the site), against 21 for the very similar southern giant petrel.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "open-water",
+   "mudflat-or-beach"
+  ],
+  "habitat": "Species in general: open ocean from subtropical to Antarctic waters; scavenges on coasts around seal and penguin colonies and nests on low vegetated ground on subantarctic islands. At this site (inferred, not sourced): the same places as the southern giant petrel, that is, the water offshore and occasionally a beach with a carcass.",
+  "elevation_or_depth_range": "Sea level; takes food at the surface or by shallow plunges to about 2 m (species in general).",
+  "size": {
+   "length_cm": 90,
+   "height_cm": null,
+   "wingspan_cm": 180,
+   "weight": "2.5 to 5.8 kg; South Georgia males average 4.9 kg and females 3.72 kg",
+   "notes": "Average length 90 cm, range 80 to 95 cm; wingspan 150 to 210 cm, of which 180 is the midpoint (Wikipedia). NZ Birds Online gives 80 to 95 cm and 3 to 5 kg. Same size and shape as the southern giant petrel; females are about 20% smaller than males."
+  },
+  "appearance": "A huge, heavy, dark grey-brown petrel, very like the dark form of the southern giant petrel. Adults are paler on the face and chin (in South Atlantic birds the pale grey can extend onto the neck and breast) and become more mottled with age; eyes pale grey. The massive bill is pinkish-yellow horn with a red-brown tip, which is the only reliable difference from the southern species, whose bill tip is pale green. Juveniles are uniformly sooty black-brown with dark eyes and a yellowish bill. There is no white form.",
+  "behaviour": [
+   "Scavenges penguin, seal and whale carrion and kills penguin chicks and weak or injured birds, like the southern giant petrel. (source: https://www.nzbirdsonline.org.nz/species/northern-giant-petrel)",
+   "Walks strongly on land; males scavenge along the coast around seal and penguin colonies, while the smaller females feed more at sea. (source: https://www.nzbirdsonline.org.nz/species/northern-giant-petrel)",
+   "Threat display at a carcass: wings spread, tail raised and fanned, neck arched, open bill pointing down. (source: https://www.nzbirdsonline.org.nz/species/northern-giant-petrel)",
+   "More strongly attracted to fishing vessels than the southern giant petrel. (source: https://www.nzbirdsonline.org.nz/species/northern-giant-petrel)",
+   "Follows fishing boats and cruise ships for discarded food. (source: https://en.wikipedia.org/wiki/Northern_giant_petrel)",
+   "Whinnies, growls and snaps its bill when threatened, and squirts foul-smelling stomach oil in defence. (source: https://www.nzbirdsonline.org.nz/species/northern-giant-petrel)",
+   "Breeds about six weeks earlier than the southern giant petrel, on islands the two species share. (source: https://en.wikipedia.org/wiki/Northern_giant_petrel)"
+  ],
+  "seasonality": "Months present at the site: rare sightings during the visiting season, November to March. No sourced dates for Half Moon Island; visits, and so presumably the iNaturalist records, are confined to the summer season. Species in general: arrives at its subantarctic colonies from early August to September, lays one egg in August or September, incubates for about 60 days, and chicks fledge in February and March; in summer the birds at sea range from subantarctic to Antarctic waters.",
+  "conservation_status": "IUCN Red List: Least Concern (BirdLife International 2018 assessment, cited on Wikipedia; moved down from Near Threatened).",
+  "animation_notes": "INTERPRETATION. Optional and rare: reuse the southern giant petrel model in its dark form and change only the bill tip from pale green to dull red-brown, with a darker body and a pale face only. One bird at most, gliding low over the water or sitting on the sea offshore, or at a beach carcass alongside southern giant petrels. Unless the bill tip can be seen it should not be distinguishable, so there is little value in showing it at a distance. Body about 90 cm long, wingspan about 1.8 m.",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The 1995/96 breeding bird survey of the island found ten breeding species (chinstrap penguin, pintado petrel, Wilson's and black-bellied storm petrels, Antarctic cormorant, two skuas, kelp gull, Antarctic tern and sheathbill); this species was not among them (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "3 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4197"
+   },
+   {
+    "text": "Average length 90 cm (range 80 to 95 cm), wingspan 150 to 210 cm, weight 2.5 to 5.8 kg; South Georgia males average 4.9 kg and females 3.72 kg (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Northern_giant_petrel"
+   },
+   {
+    "text": "The bill is pinkish-yellow horn with a red-brown tip, against a pale green tip in the southern giant petrel; this is the only reliable way to tell all-dark birds of the two species apart (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel"
+   },
+   {
+    "text": "Breeds on subantarctic islands and South Georgia between 46 and 54 degrees south, not on the Antarctic continent; arrives at colonies from early August to September and chicks fledge from February to March (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/northern-giant-petrel/"
+   },
+   {
+    "text": "Ranges generally between 30 and 64 degrees south, moving into subantarctic and Antarctic open ocean in summer (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel"
+   },
+   {
+    "text": "One egg laid in August or September; incubation about 60 days; fledging at about 112 days (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel"
+   },
+   {
+    "text": "Listed as Least Concern, with populations increasing (species in general).",
+    "source": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/northern-giant-petrel/"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.inaturalist.org/taxa/4197",
+   "https://en.wikipedia.org/wiki/Northern_giant_petrel",
+   "https://www.nzbirdsonline.org.nz/species/northern-giant-petrel",
+   "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/northern-giant-petrel/"
+  ],
+  "confidence_notes": "Weakest entry for site evidence: only 3 iNaturalist records, at a latitude (62.6 degrees south) close to the southern limit given for the species (64 degrees south), and the two giant petrels are easily confused unless the bill tip is seen well, so some records could be misidentified southern giant petrels; that caution is mine. No source describes it at Half Moon Island. Wikipedia calls the bill tip brown and NZ Birds Online red-brown. Population figures differ between sources (17,000 to 21,000 mature birds in 2001 on Wikipedia; 11,000 to 14,000 pairs on NZ Birds Online)."
+ },
+ {
+  "slug": "gray-headed-albatross",
+  "common_name": "Gray-headed Albatross",
+  "scientific_name": "Thalassarche chrysostoma",
+  "inat_taxon_id": 4090,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Grey-headed mollymawk",
+    "language": "English (New Zealand name)",
+    "source": "https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk"
+   }
+  ],
+  "status_at_site": "Rare visitor at sea, not a breeder on the island. The only evidence of presence is the iNaturalist record count (2 records near the site, the fewest of any bird in this pack). Native to the Southern Ocean; the largest breeding population is on South Georgia.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "air-high",
+   "open-water"
+  ],
+  "habitat": "Species in general: deep open ocean right around the Southern Ocean, with breeding birds foraging in or south of the Antarctic Polar Frontal Zone; nests on steep tussock-covered slopes and cliffs of subantarctic islands. At this site: the airspace and open water of the strait.",
+  "elevation_or_depth_range": "Feeds mainly at the sea surface; can dive to about 6 or 7 m but rarely does (species in general).",
+  "size": {
+   "length_cm": 81,
+   "height_cm": null,
+   "wingspan_cm": 220,
+   "weight": "2.8 to 4.4 kg (mean 3.65 kg)",
+   "notes": "Averages 81 cm long with a 2.2 m wingspan (Wikipedia). NZ Birds Online gives 81 cm and 3.0 to 3.25 kg. A medium-sized albatross, slightly wider-winged than a southern giant petrel."
+  },
+  "appearance": "Adult: white body and rump with a dark ashy-grey head, throat and upper neck; back, upperwings and tail brownish-black; a small white crescent behind the eye; underwing white with a broad dark leading edge. The bill is black along the sides with a bright yellow ridge along the top and another along the bottom, shading to pink-orange at the tip. Juvenile: darker head and nape, an all-dark bill and an almost completely dark underwing; as the plumage wears the head whitens, leaving a grey collar.",
+  "behaviour": [
+   "Solitary at sea, though birds sometimes rest on the water in small groups. (source: https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk)",
+   "Shows little interest in boats and follows ships much less than most small albatrosses. (source: https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk)",
+   "Feeds mainly on squid, with some fish, taken at the surface; it is a poor diver. (source: https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk)",
+   "Breeding birds forage within or south of the Antarctic Polar Frontal Zone. (source: https://en.wikipedia.org/wiki/Grey-headed_albatross)",
+   "Calls (braying and a repeated 'nap-nap-nap') are given at the colonies, not expected here. (source: https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk)"
+  ],
+  "seasonality": "Months present at the site: rare sightings during the visiting season, November to March. No sourced dates for Half Moon Island; visits, and so presumably the iNaturalist records, are confined to the summer season. Species in general: breeds only every second year; returns to colonies in September, lays one egg in October, hatches in January or February after about 72 days, and the chick fledges around May at about 141 days.",
+  "conservation_status": "IUCN Red List: Endangered (BirdLife International 2018 assessment, cited on Wikipedia), because of rapid declines on South Georgia, which holds about half the world population.",
+  "animation_notes": "INTERPRETATION. A very occasional distant fly-by over open water, one bird only, and never on land here: long, narrow, straight wings about 2.2 m across, held stiff in a glide with very little flapping, rising and falling in long arcs over the swell (the arcing glide is general albatross flight, my assumption, not sourced). From above it shows a dark back and wings with a white rump and grey head; from below a white body and white underwings edged in black. If shown close, add the black bill with yellow top and bottom stripes. Lowest priority of the 17 birds: leave it out unless the scene includes open sea well away from the beach.",
+  "facts": [
+   {
+    "text": "Half Moon Island is visited on Antarctic cruises mostly between November and March (site-specific; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+   },
+   {
+    "text": "Not listed among the island's confirmed breeding birds, which are Antarctic tern, blue-eyed shag, chinstrap penguin, kelp gull, skua, snowy sheathbill and Wilson's storm-petrel (site-specific).",
+    "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+   },
+   {
+    "text": "The 1995/96 breeding bird survey of the island found ten breeding species (chinstrap penguin, pintado petrel, Wilson's and black-bellied storm petrels, Antarctic cormorant, two skuas, kelp gull, Antarctic tern and sheathbill); this species was not among them (site-specific).",
+    "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+   },
+   {
+    "text": "2 research-grade iNaturalist records near the site.",
+    "source": "https://www.inaturalist.org/taxa/4090"
+   },
+   {
+    "text": "Averages 81 cm long with a 2.2 m wingspan; weight 2.8 to 4.4 kg, mean 3.65 kg (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Grey-headed_albatross"
+   },
+   {
+    "text": "Dark ashy-grey head, throat and upper neck; almost black upperwings, mantle and tail; white rump and underparts; black bill with bright yellow upper and lower ridges shading to pink-orange at the tip (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Grey-headed_albatross"
+   },
+   {
+    "text": "Juveniles have a completely dark bill and often a whitish cheek patch; adults have a white underwing with a broad dark leading edge (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk"
+   },
+   {
+    "text": "The largest colony is on South Georgia, with others on Diego Ramirez, Kerguelen, Crozet, Marion, Prince Edward, Campbell and Macquarie Islands (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Grey-headed_albatross"
+   },
+   {
+    "text": "Pairs typically breed once every two years; one egg is laid in October, incubated for about 72 days, and the chick fledges at about 141 days, around May (species in general).",
+    "source": "https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk"
+   },
+   {
+    "text": "Listed as Endangered; South Georgia had about 48,000 pairs in 2006 and was declining (species in general; Wikipedia).",
+    "source": "https://en.wikipedia.org/wiki/Grey-headed_albatross"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Half_Moon_Island",
+   "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+   "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+   "https://www.inaturalist.org/taxa/4090",
+   "https://en.wikipedia.org/wiki/Grey-headed_albatross",
+   "https://www.nzbirdsonline.org.nz/species/grey-headed-mollymawk"
+  ],
+  "confidence_notes": "Only 2 iNaturalist records within 6 km and no other site-specific information; the records were probably made from ships in the strait, which is my inference. Nothing is known of numbers or behaviour near the island. Flight description in the animation note is general albatross flight and is not from a fetched page. iNaturalist spells the name 'Gray-headed'; most references use 'Grey-headed'."
+ }
+]

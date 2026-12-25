@@ -1,0 +1,636 @@
+[
+  {
+    "slug": "site-overview",
+    "name": "Half Moon Island",
+    "other_names": ["Halfmoon Island"],
+    "type": "overview",
+    "parent_location": null,
+    "coordinates": {"lat": -62.59, "lng": -59.9203, "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+    "elevation_m": 101,
+    "description": "A small, crescent (horseshoe) shaped, mostly ice-free rocky island about 2 km long in McFarlane Strait / Moon Bay, between Livingston Island and Greenwich Island in the South Shetland Islands. Four rocky hills stand at the ends of the crescent (Xenia Hill 96 m at the north-east end, Gabriel Hill 101 m in the north-west, La Morenita 93 m in the south-west, Baliza Hill 40 m at the south-east extremity) and are joined by low raised beaches and gravel bars (tombolos) of rounded cobbles, wrapped around Menguante Cove, which opens east. The hills are uplifted marine platforms of dark igneous rock (andesite in the north, tonalite at La Morenita, gabbro at Baliza Point) edged by scree slopes and scarps; the lower ground is stepped cobble beach up to 18 m above the sea. There are no trees or shrubs: plant cover is moss carpet, moss turf and lichens on about 12.5% of the island, plus sparse Antarctic hair grass. The south-east end holds the chinstrap penguin rookeries and the tourist landing beach with a derelict wooden whaling dory; the Argentine summer station Camara sits at the head of the cove on the opposite (western) side. Two small residual ice masses remain on the high ground between Xenia and Gabriel Hills.",
+    "dimensions": "About 2 km long (ATS guideline); about 2 km east-west and 2 km north-south, area 152 ha (Schmitz et al. 2018); about 1.6 km2 (Schmitz et al. 2024); 171 ha (Wikipedia); 1.5065 km2 (KBA factsheet). Northern part is the widest, up to 700 m (Garcia Esponda et al. 2000). Menguante Cove is 1.47 km wide and indents 1.22 km. Baliza Hill is 1.2 km east of La Morenita and 1.54 km south-south-east of Xenia Hill; Xenia Hill is 690 m north-east of Gabriel Hill; Gabriel Hill is 1.03 km north by west of La Morenita. The island lies 1.35 km north of Burgas Peninsula, Livingston Island.",
+    "what_you_see_from_here": "From the low ground the island reads as a curved arm of grey-brown cobble beach with dark rock knolls at each end, enclosing the cove where ships anchor and Zodiacs run in. To the south, about 1.5 km across Mugla Passage, is the predominantly ice-covered Burgas Peninsula of Livingston Island, with the Delchev Ridge of the Tangra Mountains behind; the mountains of Greenwich Island lie the other way across McFarlane Strait. An expedition report from the island's highest point describes views of glaciers and the peaks of Livingston Island.",
+    "access": "No permanent population, no airport; reached only by sea (or helicopter). Tourist visits are by expedition ship with Zodiac landings, mainly November to March. Not an Antarctic Specially Protected Area: no permit beyond the normal authorisation of the expedition, no fee, no visitor centre. Landings are governed by the Antarctic Treaty Visitor Site Guideline no. 18 (2019 revision, read December 2026): ships of no more than 500 passengers, one ship at a time, at most three ships a day (only two of them carrying more than 200 passengers), at most 100 visitors ashore at once with 1 guide per 20 visitors, and no landings between 22:00 and 04:00. The guideline covers the eastern end of the island only; Camara station to the west is excluded from it.",
+    "light_and_season": "East-facing slopes are usually snow-covered (KBA factsheet). The dory on the landing beach may still be under snow early in the season (ATS guideline). An 11 December 2022 expedition report found the beaches covered in snow and large pebbles. See atmosphere.json for sun, climate and the penguin calendar.",
+    "wildlife_and_plants_here": "Ten breeding bird species were recorded in 1995/96: chinstrap penguin (3,342 pairs), Cape petrel (8 nests), Wilson's storm petrel (377), black-bellied storm petrel (7 pairs), Antarctic (imperial/blue-eyed) shag (29 pairs), brown (subantarctic) skua (3 pairs), south polar skua (103 pairs), kelp gull (39 pairs), Antarctic tern (125 pairs) and snowy sheathbill (11 nests). Chinstrap nest counts have since fallen to roughly 1,000 to 1,550 (2022 to 2025 seasons). One or two macaroni penguins are occasionally present among the chinstraps. Antarctic fur seals and Weddell seals regularly haul out; southern elephant seals have been recorded; humpback and fin whales are seen in the surrounding water. Flora: 37 or 38 bryophytes (35 mosses, 2 liverworts), 59 lichens, one flowering plant (Antarctic hair grass, Deschampsia antarctica) and two macroscopic land algae (Prasiola crispa, P. calophylla).",
+    "facts": [
+      {"text": "The ATS visitor guideline describes Half Moon Island as a 2 km long crescent-shaped island between Greenwich and Livingston Islands, at 62 deg 35 min 24 s S, 59 deg 55 min 13 s W.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Key features listed by the guideline: chinstrap penguins, vegetation, Wilson's storm-petrels, and a Weddell and fur seal haul-out.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Topography per the guideline: raised cobbled beaches through the centre and south-east end, a small hill and igneous rock outcrops in the south-east; the hill's north side is steep scree and its south and east sides are cliffs.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "The island lies in McFarlane Strait, 1.35 km north of Burgas Peninsula on Livingston Island; it is uninhabited, administered under the Antarctic Treaty System, and reachable only by sea or helicopter (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"},
+      {"text": "Geology (Wikipedia): gravel bars (tombolos) connect former bedrock islets; andesitic intrusions at the north end, a tonalite intrusion near the Argentine base, gabbro intrusions near the chinstrap colony, and andesitic lavas with lapilli at the south-eastern tip. The gravel bars result from post-glacial isostatic uplift.", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"},
+      {"text": "Gabriel Hill (101 m) is the island's summit; Xenia Hill is 96 m, La Morenita 93 m and Baliza Hill 40 m in the 1995/96 bird survey paper, which says the crescent's northern part is the widest (up to 700 m) and highest and that most of the island is ice-free.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "A 2024 soil and landform study gives the area as about 1.6 km2 and describes the hills as uplifted marine platforms (upper platforms at 70 to 90 m, middle platforms about 40 m, raised beaches below 18 m) bordered by scree slopes and scarps.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "Up to 14 raised-beach levels climb from sea level to 18 m; land uplift since the highest beach formed is 18 to 20 m, averaging 2.8 mm per year. The tombolo linking La Morenita to Baliza Point formed about 1,900 to 2,200 years ago.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "Patterned ground is extensively developed above 18 m; stone stripes, solifluction lobes, nivation niches and debris cones occur between about 20 and 80 m; permafrost is inferred to be present.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "Two residual ice masses, remnants of a former glacial dome, remain on the platform between Xenia and Gabriel Hills.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "Area 152 ha; plant communities cover about 19.17 ha, 12.5% of the island; the substrate is mostly rounded rocks in plateau-shaped deposits that do not hold soil, so vegetation is mainly rock-dwelling.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Flora recorded in 2013/14 and 2014/15: 37 bryophytes (35 mosses, 2 liverworts; 38 in the abstract), 59 lichens, Antarctic hair grass as the only vascular plant, and two Prasiola algae. Antarctic pearlwort (Colobanthus quitensis) was not found, although the ATS guideline lists it.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Breeding birds in 1995/96: 3,342 pairs of chinstrap penguin, 8 Cape petrel nests, 377 Wilson's storm petrel, 7 pairs of black-bellied storm petrel, 29 pairs of Antarctic cormorant, 3 pairs of subantarctic skua, 103 pairs of south polar skua, 39 pairs of kelp gull, 125 pairs of Antarctic tern, 11 sheathbill nests.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "Chinstrap nest counts held by MAPPPD: 2,500 (1987 season), 1,747 (January 1991), 3,342 (1996 season), 3,312 (November 1998), about 1,700 to 2,160 through 2007 to 2016, 1,216 (January 2019), 922 to 1,083 (2022 season), 1,053 (December 2024) and 1,493 by ground count / 1,542 by drone (16 November 2025).", "source": "https://penguinmap.com/mapppd/site/HALF"},
+      {"text": "The island is a Key Biodiversity Area / Important Bird Area (criterion D1a) because of its south polar skua colony; protected-area coverage is given as 0%.", "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"},
+      {"text": "Weddell seals and Antarctic fur seals regularly haul out on the beaches; southern elephant seals have been recorded; whales are often seen close to shore (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"},
+      {"text": "Early 19th-century sealers working from nearby Yankee Harbour visited the area and whalers came later; the cove appears on British charts from 1822 (Powell's survey in the sloop Dove) (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Menguante_Cove"},
+      {"text": "Camara station was inaugurated on 1 April 1953, was in service until the 1959/60 summer, and reopened in December 1988 for summer-only use (Wikipedia). The 1995/96 bird paper instead says it was closed for about ten years in the 1980s and reopened in 1990/91.", "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"},
+      {"text": "The hill names Xenia, Gabriel, La Morenita and Baliza were first published in 2000 after Argentine ornithological work on the island; Saddleback Ridge was named after British Antarctic Survey geological work in 1975/76 (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Xenia_Hill"},
+      {"text": "Google added Street View imagery of the island in September 2010 (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"},
+      {"text": "9,760 visitors landed in the 2009/10 season (KBA factsheet, citing IAATO statistics).", "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"},
+      {"text": "IAATO operators made 131 landed visits in 2018-19, 155 in 2019-20, 78 in 2021-22, 130 in 2022-23 and 132 in 2023-24, when Half Moon Island (chinstrap colony) ranked 9th among Antarctic Peninsula landing sites.", "source": "https://iaato.org/system/files/2025-01/ATCM46_ip104_e_A-Five-Year-Overview-and-2023-24-Season-Report-on-IAATO-Operator-Use-of-Antarctic-Peninsula-Landing-Sites-and-ATCM-Visitor-Site-Guidelines.pdf"},
+      {"text": "Tourism to the island grew about eightfold between 1999 and 2014; amphibious vehicles used in 2008/09 left tracks that were still visible on the central plateaus.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Known visitor impacts are track erosion and trampling of vegetation; potential impacts are wildlife disturbance, damage to breeding burrows and damage to the dory.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://www.ats.aq/devAS/e/Ats/Guideline/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://penguinmap.com/mapppd/site/HALF",
+      "https://www.keybiodiversityareas.org/site/factsheet/29441",
+      "https://en.wikipedia.org/wiki/Menguante_Cove",
+      "https://en.wikipedia.org/wiki/C%C3%A1mara_Base",
+      "https://en.wikipedia.org/wiki/Xenia_Hill",
+      "https://en.wikipedia.org/wiki/Burgas_Peninsula",
+      "https://iaato.org/system/files/2025-01/ATCM46_ip104_e_A-Five-Year-Overview-and-2023-24-Season-Report-on-IAATO-Operator-Use-of-Antarctic-Peninsula-Landing-Sites-and-ATCM-Visitor-Site-Guidelines.pdf",
+      "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"
+    ],
+    "confidence_notes": "AREA: sources disagree (152 ha, about 160 ha, 171 ha, 150.65 ha). HEIGHT: the Argentine survey and both Schmitz papers give Gabriel Hill 101 m as the summit; the 2024 paper gives Xenia about 90 m and La Morenita about 85 m; Wikipedia's Saddleback Ridge article (USGS-derived) says the ridge rises to 125 m, and the KBA factsheet lists an elevation range of 0 to 250 m; 101 m is used here. SHAPE: five Wikipedia gazetteer entries agree that Menguante Cove indents the EAST side (Xenia Hill north of it, Baliza Hill south-south-east, La Morenita south-west, Gabriel Hill north-west); the fetched summary of Garcia Esponda et al. 2000 said the crescent opens to the north-west with the cove on the north, which conflicts and was not used. STATION DATES conflict between sources (see facts). Wikipedia is used for the gazetteer details and is noted as such. No tidal figures for the island itself were found (see atmosphere.json). The pack's own config.json lists iNaturalist-derived totals near the site (23 birds, 8 mammals, 2 fish, 1 invertebrate, 22 marine and other, 2 plants, 8 fungi and lichens); that is a record tally, not a published species list. The ATS site map image could not be read, so the positions of the route and closed areas are taken from the guideline text only. The Expeditions.com report is a tour operator source, used only for what the party saw that day."
+  },
+  {
+    "slug": "landing-beach",
+    "name": "Primary landing beach (dory beach)",
+    "other_names": ["main landing beach"],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "A small cobble beach on the north (cove-facing) shore of the island's south-east tip, on the south-east coast of Menguante Cove. It is the main Zodiac landing and is marked by a derelict wooden whaling dory lying on the beach. The surface is rounded cobbles and large pebbles, snow-covered early in the season; behind it the ground steps up in raised cobble terraces towards dark igneous outcrops where the chinstraps nest.",
+    "dimensions": null,
+    "what_you_see_from_here": "The beach faces into Menguante Cove (1.47 km wide), where the ship lies at anchor. Immediately east is a small beach point (Closed Area A) with nesting terns and kelp gulls; immediately west is the second cobble landing beach. Above and to the south-east is the small hill with the navigation tower (Closed Area B), its north side a steep scree. INFERRED FROM MAPPED POSITIONS, not from a description: Xenia Hill (96 m) stands about 1.5 km to the north-north-west across the cove, and La Morenita (93 m) with Camara station at its foot is about 1.2 km to the west along the curve of the southern arm.",
+    "access": "Open to visitors under the ATS Visitor Site Guideline (2019 revision, read December 2026). Visitors may roam freely around this beach. At most 100 visitors ashore at once, 1 guide per 20; no landings 22:00 to 04:00. The landing is exposed to swell from the east.",
+    "light_and_season": "The dory may be covered by snow early in the season. On 11 December 2022 the beaches were covered in snow and large pebbles.",
+    "wildlife_and_plants_here": "Fur seals and Weddell seals haul out on the beaches; fur seals blend into the landscape. Chinstrap penguins cross between the sea and the colonies. Terns and kelp gulls nest on the point just to the east, and tern nesting sites can shift between seasons.",
+    "facts": [
+      {"text": "The primary landing area is a small beach on the north shore of the south-east tip, marked by the dory; the dory may be snow-covered early in the season.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Visitors may roam freely around the primary landing beach but should watch for vegetation and for fur seals, which blend into the landscape.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "The landing site is exposed to swells from the east.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Wikipedia places the whaling dory on the main landing beach on the south-east coast of Menguante Cove.", "source": "https://en.wikipedia.org/wiki/Menguante_Cove"},
+      {"text": "An expedition party on 11 December 2022 found the beaches covered in snow and large pebbles and walked along terraced beaches (tour operator report).", "source": "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://en.wikipedia.org/wiki/Menguante_Cove",
+      "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"
+    ],
+    "confidence_notes": "No published coordinates or measurements for the beach were found, so lat/lng are null. It lies near Baliza Hill (62.59611 S, 59.898167 W), on the cove side. The distances to Xenia Hill and La Morenita are the published distances from Baliza Hill, used as an approximation."
+  },
+  {
+    "slug": "secondary-landing-beach",
+    "name": "Secondary landing beach",
+    "other_names": [],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "A cobbled beach just west of the primary landing beach, on the same cove-facing shore, used as the alternative Zodiac landing.",
+    "dimensions": null,
+    "what_you_see_from_here": "The same outlook as the primary beach: the cove and anchored ship to the north, the dory beach and tern point to the east, the raised cobble terraces behind.",
+    "access": "Open as an alternative landing under the ATS Visitor Site Guideline (2019 revision, read December 2026); same limits as the primary beach.",
+    "light_and_season": null,
+    "wildlife_and_plants_here": null,
+    "facts": [
+      {"text": "The secondary landing area is the cobbled beach just west of the primary site.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"}
+    ],
+    "sources": ["https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"],
+    "confidence_notes": "Only one sentence of sourcing. No coordinates, size or description beyond 'cobbled' were found; the view text is an inference from its position."
+  },
+  {
+    "slug": "penguin-pass",
+    "name": "Penguin pass (preferred route to the eastern tip)",
+    "other_names": [],
+    "type": "location",
+    "parent_location": "eastern-tip",
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "A narrow gap between igneous rock outcrops on the preferred walking route from the landing beach to the eastern tip. Penguins use the same gap as their path between the sea and the nests, and their access route runs above Closed Area A and between the outcrops.",
+    "dimensions": null,
+    "what_you_see_from_here": "Rock outcrops close on either side with chinstrap nesting groups on them, penguins filing through the gap at walking pace, the scree of the tower hill to one side, and the cove behind.",
+    "access": "Guided only. Visitors must step aside, keep their distance and wait for nearby penguins to clear the pass. Visits through or beyond the pass are strongly discouraged from October (start of breeding) until after mid-January (ATS guideline, 2019 revision, read December 2026).",
+    "light_and_season": "Effectively closed to walkers from October to mid-January in most seasons; passable with a guide later in the summer.",
+    "wildlife_and_plants_here": "Chinstrap penguins commuting on foot; Usnea and crustose lichens on the outcrops near the colonies.",
+    "facts": [
+      {"text": "The preferred route passes a narrow penguin pass, where visitors should step aside, keep their distance and wait for nearby penguins to clear.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Visits through or beyond the pass are strongly discouraged from October until after mid-January.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Wildlife has right of way on the penguin access route above Closed Area A and between the outcrops.", "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+    ],
+    "confidence_notes": "The pass is named only in the guideline text; its width, length and exact position are not published in any page read. The view text is an inference."
+  },
+  {
+    "slug": "eastern-tip",
+    "name": "Eastern tip and chinstrap rookeries (Baliza Point)",
+    "other_names": ["Baliza Point", "south-east end"],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.59611, "lng": -59.898167, "source": "https://en.wikipedia.org/wiki/Baliza_Hill"},
+    "elevation_m": 40,
+    "description": "The rocky south-east extremity of the island: a conspicuous 40 m rocky hill (Baliza Hill) and a cluster of dark gabbro and andesite outcrops rising from raised cobble beaches. The chinstrap penguin nesting groups sit on the outcrops and on the hill; the rock near them carries orange and grey crustose lichens and tufts of Usnea, and the ground around the colonies is ornithogenic (guano-enriched) soil. The hill's north side is steep scree and its south and east sides are sea cliffs.",
+    "dimensions": "Baliza Hill is 40 m high; it stands 1.2 km east of La Morenita and 1.5 km from the north coast of Burgas Peninsula, Livingston Island.",
+    "what_you_see_from_here": "Nesting chinstraps on every outcrop, with skuas and sheathbills working the colony edges. Baliza Hill overlooks Menguante Cove to the north-north-west, McFarlane Strait to the north-east and east, and Mugla Passage to the south, with the ice-covered Burgas Peninsula of Livingston Island 1.5 km away beyond it.",
+    "access": "Guided walking area: walks to the eastern tip must be led by a guide, and access is assessed against wildlife activity in summer. The hill itself (Closed Area B) is closed. Visits beyond the penguin pass are strongly discouraged from October to mid-January (ATS guideline, 2019 revision, read December 2026).",
+    "light_and_season": "The beach around the foot of the hill is narrow, especially at high tide, which is why walking round it is discouraged.",
+    "wildlife_and_plants_here": "The island's chinstrap rookeries are concentrated here. In 1995/96 the 11 sheathbill nests were near the penguins, two of the three brown skua pairs were near the penguin colony, and 158 Wilson's storm petrel nests were counted on Baliza Hill. One or two macaroni penguins have been recorded among the chinstraps in several seasons. Moss turf (Polytrichastrum alpinum, Sanionia uncinata) grows at the entrance to the colony, where fur seals are constantly present.",
+    "facts": [
+      {"text": "Baliza Hill is a conspicuous rocky hill, 40 m high, at the south-east extremity of the island; the name is Spanish for beacon (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Baliza_Hill"},
+      {"text": "Walks to the eastern tip should be guided, giving wildlife right of way at penguin routes and between outcrops.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Penguin rookeries are concentrated at Baliza Point; moss turf occurs at the entrance to the colony, where fur seals are constantly present.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Gabbro crops out at Baliza Point, locally intruding andesitic lavas; ornithogenic soils (about 7.7% of mapped soils) are restricted to the Baliza Point beaches.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "In 1995/96, 158 Wilson's storm petrel nests were counted directly on Baliza Hill; sheathbills nested near the penguins and two brown skua pairs held territories near the penguin colony.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "Usnea and crustose lichens grow on the rock outcrops near the penguin colonies.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baliza_Hill",
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://penguinmap.com/mapppd/site/HALF"
+    ],
+    "confidence_notes": "The coordinates are those of Baliza Hill. Identifying the guideline's 'small hill with a navigation tower' (Closed Area B) with Baliza Hill is my inference from the name (beacon), the height and the matching storm petrel records; no page states it outright. Lichen colours are not given in the sources; 'orange and grey' is a general expectation for coastal crustose lichens and should be checked against photographs. No count of separate nesting groups was found."
+  },
+  {
+    "slug": "southern-raised-beach",
+    "name": "Raised beach along the south shore",
+    "other_names": [],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "The broad raised cobble beach that runs west from the landing area along the southern shore of the island's southern arm, between Baliza Hill and La Morenita. It is a stepped series of old storm ridges of rounded grey cobbles (up to 14 levels, the highest about 18 m above the sea), with patches of moss, lichen and sparse hair grass on the stable ground and bare gravel where it is disturbed.",
+    "dimensions": "The southern arm is about 1.2 km long between La Morenita and Baliza Hill. Raised beaches reach a maximum of 18 m above sea level in up to 14 levels.",
+    "what_you_see_from_here": "South across Mugla Passage to the predominantly ice-covered Burgas Peninsula of Livingston Island, about 1.35 to 1.5 km away, with the Delchev Ridge of the Tangra Mountains behind it; east to the outcrops and tower hill of the penguin end; west to the brown rock of La Morenita.",
+    "access": "Free roaming area under the ATS Visitor Site Guideline (2019 revision, read December 2026): visitors may walk freely along the raised beach on the south shore towards the west, watching for vegetation and for fur seals. A guide is recommended between this area and the landing beach.",
+    "light_and_season": null,
+    "wildlife_and_plants_here": "Fur seals lying among the cobbles; Antarctic hair grass, pearlwort (per the guideline) and small moss patches on the raised beaches; crustose lichens on gravel and rock near the shore.",
+    "facts": [
+      {"text": "Visitors may roam freely along the raised beach on the south shore toward the west; a guide is recommended between this area and the landing beach.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Deschampsia grass, pearlwort and moss patches grow on the raised beaches and among the outcrops.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Raised and stepped beaches run from sea level to 18 m in up to 14 levels.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "The crustose lichen community (Verrucaria, Buellia, Lecidea) is the island's largest (8.46 ha) and grows on gravel and rock at low altitude near the beach, under wind and salt spray, staying under snow for long periods.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Burgas Peninsula is 10 km long and 4.7 km wide, predominantly ice-covered, with the Delchev Ridge of the Tangra Mountains in its interior; Mugla Passage and Moon Bay lie on its north side (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Burgas_Peninsula"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://en.wikipedia.org/wiki/Burgas_Peninsula",
+      "https://en.wikipedia.org/wiki/La_Morenita_(Antarctica)"
+    ],
+    "confidence_notes": "No coordinates or width published. The 1.2 km figure is the published distance between the two hills, not a measured beach length. The view south is assembled from gazetteer positions, not from a published description of this spot. Pearlwort is listed by the guideline but was not found in the 2013 to 2015 vegetation survey."
+  },
+  {
+    "slug": "menguante-cove-shore",
+    "name": "Menguante Cove beach walk",
+    "other_names": ["Half Moon trail"],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.59111, "lng": -59.90556, "source": "https://en.wikipedia.org/wiki/Menguante_Cove"},
+    "elevation_m": null,
+    "description": "The inner, cove-facing cobble shore of the crescent. A walking track about 2,000 m long starts on the south side of Menguante Cove, runs west along the beach to Camara station, turns north along the head of the cove and climbs north-east to the top of Xenia Hill. The beach is rounded cobble and gravel with brash ice and snow banks early in the season.",
+    "dimensions": "Track length 2,000 m (Wikipedia). The cove is 1.47 km wide and indents 1.22 km.",
+    "what_you_see_from_here": "The whole horseshoe of the island around the water: the penguin outcrops and tower hill at one end, the station buildings at the head of the cove, and the northern hills at the other end; ships at anchor in the cove.",
+    "access": "Wikipedia describes the 2,000 m track; the ATS guideline (2019) covers only the eastern end and treats the station area as excluded, so walking west of the free-roaming raised beach depends on the expedition leader and on the station. Not confirmed as open in every season.",
+    "light_and_season": null,
+    "wildlife_and_plants_here": "Seals hauled out on the beaches; moss carpets (Sanionia) are largest along the northern beaches near sea level.",
+    "facts": [
+      {"text": "A 2,000 m walking track on the southern part starts on the south side of Menguante Cove, runs west along the beach to Camara Base, turns north along the head of the cove and climbs north-east to the top of Xenia Hill (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"},
+      {"text": "Menguante Cove is 1.47 km wide and indents the east coast of the horseshoe-shaped island for 1.22 km; Camara station is at its head and cruise ships frequent it (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Menguante_Cove"},
+      {"text": "Moss carpets are largest along the northern beaches near sea level and on hilltops.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://en.wikipedia.org/wiki/Menguante_Cove",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031"
+    ],
+    "confidence_notes": "The coordinates are the cove's midpoint (on the water), not a point on the beach. The track description comes only from Wikipedia, which cites a 2010 Google map; current expedition practice may differ. Brash ice and snow banks on this beach are an expectation, not a sourced observation for this spot."
+  },
+  {
+    "slug": "menguante-cove-anchorage",
+    "name": "Menguante Cove (anchorage and Zodiac approach)",
+    "other_names": [],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.59111, "lng": -59.90556, "source": "https://en.wikipedia.org/wiki/Menguante_Cove"},
+    "elevation_m": 0,
+    "description": "The sheltered bay enclosed by the crescent, open to the east. Expedition ships anchor here and run Zodiacs to the landing beach on its south-east shore.",
+    "dimensions": "1.47 km wide, indenting 1.22 km (Wikipedia).",
+    "what_you_see_from_here": "From a Zodiac at water level: the low cobble arm of the island curving round on three sides, dark knolls at each end, the landing beach with its boat wreck ahead and penguin groups on the outcrops above it. On the approach in December 2022 whale blows were visible in every direction, with fin and humpback whales, petrels and groups of porpoising penguins.",
+    "access": "By Zodiac from the ship. One ship at a time; the landing is exposed to easterly swell (ATS guideline, 2019).",
+    "light_and_season": "A gentle rolling swell was noted on a calm December morning (2022 expedition report).",
+    "wildlife_and_plants_here": "Porpoising chinstrap penguins, petrels, humpback and fin whales in the approaches (expedition report, 11 December 2022); whales are often seen close to the shores (Wikipedia).",
+    "facts": [
+      {"text": "Cruise ships frequent Menguante Cove (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Menguante_Cove"},
+      {"text": "On 11 December 2022 whale blows were seen in every direction on the approach, including fin and humpback whales, with petrels and porpoising penguins (tour operator report).", "source": "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"},
+      {"text": "Only one ship may visit at a time, and no more than three ships a day.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Menguante_Cove",
+      "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11",
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"
+    ],
+    "confidence_notes": "No depth, anchorage position or ice information for the cove was found. The Wikipedia page prints the longitude once as 62.90556 W, an obvious typo for 59.90556 W, which is used here."
+  },
+  {
+    "slug": "camara-station",
+    "name": "Camara Station",
+    "other_names": ["Base Camara", "Estacion Camara", "Teniente Camara", "Destacamento Naval Luna"],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.594847, "lng": -59.918558, "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"},
+    "elevation_m": 22,
+    "description": "A small Argentine summer-only station at the head of Menguante Cove, on the northern foot of La Morenita hill. Four buildings were listed in 2014; facilities are a main house, an emergency house, an infirmary (16 m2), a laboratory, a freezing chamber, a warehouse and a store. About 20 people in summer and none in winter (2017).",
+    "dimensions": "4 buildings (2014); infirmary 16 m2. Elevation 22 m.",
+    "what_you_see_from_here": "The station looks north-east down Menguante Cove; La Morenita (93 m) rises directly behind it to the south.",
+    "access": "Excluded from the ATS visitor guideline. The general visitor guidelines require permission before visiting any station and reconfirmation of scheduled visits. Occupied only in some summers; closed in winter.",
+    "light_and_season": "Staffed occasionally in summer, closed in winter (Wikipedia).",
+    "wildlife_and_plants_here": "Wilson's storm petrels nest on La Morenita above the station (about 219 pairs estimated from night calls in 1995/96).",
+    "facts": [
+      {"text": "Camara Base is at 62 deg 35 min 41 s S, 59 deg 55 min 07 s W, elevation 22 m, on the northern foothills of La Morenita hill at Menguante Cove (Wikipedia).", "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"},
+      {"text": "Inaugurated 1 April 1953 as Destacamento Naval Luna and later renamed after naval aviator Juan Ramon Camara, who died on duty on 16 January 1955 at Potter Cove (Wikipedia).", "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"},
+      {"text": "In service from 1953 to the 1959/60 summer, then closed; reopened in December 1988 for summer campaigns only (Wikipedia).", "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"},
+      {"text": "Four buildings (2014): main house, emergency house, infirmary of 16 m2, laboratory, freezing chamber, warehouse and deposit; 20 people in summer and none in winter (2017); solar power (Wikipedia).", "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"},
+      {"text": "The KBA factsheet gives the station a capacity of about 36 people.", "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"},
+      {"text": "The station is to the west of the visitor area and is excluded from the guideline; its scientists work at various places on the island in summer.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Visitors must get permission before visiting any station and follow its site-specific rules (General Guidelines for Visitors, Resolution 4 (2025)).", "source": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/C%C3%A1mara_Base",
+      "https://www.keybiodiversityareas.org/site/factsheet/29441",
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+    ],
+    "confidence_notes": "No sourced description of the buildings' colour, cladding or layout was found; do not invent these, use photographs. Opening dates conflict: Wikipedia says 1 April 1953 and reopening December 1988; Garcia Esponda et al. say established 1952/53 and reopened 1990/91; Schmitz et al. 2024 say built 1951/52. Whether the station was staffed in any given recent summer was not established."
+  },
+  {
+    "slug": "central-isthmus",
+    "name": "Central raised beaches and plateau",
+    "other_names": ["central tombolo"],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": 40,
+    "description": "The middle of the crescent between the southern arm and the northern hills: a tombolo and stepped platforms of rounded cobbles and gravel, firmer than the ground near the sea, with stone stripes and patterned ground on the higher steps. Vehicle tracks left by amphibious vehicles in 2008/09 were still visible here years later.",
+    "dimensions": "Central tombolo and middle platforms at about 40 m above sea level; raised beaches below 18 m (Schmitz et al. 2024).",
+    "what_you_see_from_here": "Open gravel flats with the cove on one side and Moon Bay on the other, the northern hills ahead and La Morenita behind.",
+    "access": "Outside the area described by the ATS visitor guideline; crossed by the 2,000 m track that Wikipedia describes from the station to Xenia Hill. Access not confirmed for every season.",
+    "light_and_season": "Crustose lichen ground near the beaches lies under snow for long periods.",
+    "wildlife_and_plants_here": "About 60 non-breeding south polar skuas gathered in the centre of the island in 1995/96. Skua nest sites accumulate fine soil and guano, and vegetation follows the nests.",
+    "facts": [
+      {"text": "A central tombolo at about 40 m above sea level links the northern hills to the south of the island.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "The island is mostly rounded rocks in plateau-shaped deposits; the central plateaus are firmer than sites near the sea, and tracks from amphibious vehicles used in 2008/09 were still visible on them.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "In 1995/96 there were 110 non-breeding south polar skuas in two groups, about 50 on the northern shore and 60 in the centre of the island.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"}
+    ],
+    "sources": [
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+    ],
+    "confidence_notes": "This location is my grouping of what the papers call the central plateaus and central tombolo; it has no official name or coordinates. The 40 m figure is from one fetched summary and seems high for a tombolo; treat as approximate. The view text is an inference from the island's shape."
+  },
+  {
+    "slug": "xenia-hill",
+    "name": "Xenia Hill",
+    "other_names": [],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.58475, "lng": -59.915222, "source": "https://en.wikipedia.org/wiki/Xenia_Hill"},
+    "elevation_m": 96,
+    "description": "A rocky andesite hill at the north-east end of the island and the end point of the island walk. Its top is an old marine platform with patterned ground and moss turf; a steep slope near it carries the island's densest stand of the fruticose lichen Usnea, and its flanks are scree.",
+    "dimensions": "96 m high (Wikipedia; Garcia Esponda et al. 2000); about 90 m (Schmitz et al. 2024). 690 m north-east of Gabriel Hill and 1.54 km north-north-west of Baliza Hill.",
+    "what_you_see_from_here": "McFarlane Strait to the north and east with Greenwich Island beyond, and Menguante Cove below to the south-south-east with the whole crescent, the station and the penguin end laid out; hikers to the island's high ground report views of the glaciers and peaks of Livingston Island.",
+    "access": "Reached by the 2,000 m track described on Wikipedia; outside the area covered by the ATS guideline. Some expedition parties hike to the island's highest point (tour operator report, December 2022).",
+    "light_and_season": "East-facing slopes on the island are usually snow-covered.",
+    "wildlife_and_plants_here": "All 8 active Cape petrel nests found in 1995/96 were on Xenia Hill. South polar skuas nest mostly in the north of the island. Former penguin rookeries are recorded on the upper platforms and slopes of Xenia and Gabriel Hills. Moss turf on the summit; Usnea aurantiaco-atra on the steep slope.",
+    "facts": [
+      {"text": "Xenia Hill is a 96 m rocky hill at the north-east end of the island, overlooking McFarlane Strait to the north and east and Menguante Cove to the south-south-east (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Xenia_Hill"},
+      {"text": "All 8 active Cape (pintado) petrel nests in 1995/96 were on Xenia Hill.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "The fruticose lichen community (Usnea aurantiaco-atra, Sphaerophorus globosus) is found mainly on north-facing slopes, with its densest Usnea on a steep slope near Xenia Hill; moss turf occurs on the tops of La Morenita, Gabriel and Xenia hills.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Former penguin rookeries are located on the upper platforms and slopes of Xenia and Gabriel Hills; andesite intrusions form these northern hills.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "Some of an expedition party hiked to the island's highest point for views of glaciers and the peaks on Livingston Island (tour operator report, 11 December 2022).", "source": "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xenia_Hill",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11",
+      "https://www.keybiodiversityareas.org/site/factsheet/29441"
+    ],
+    "confidence_notes": "Schmitz et al. 2018 also mention a slope of Xenia Hill rising to about 250 m, which cannot be right for a 96 m hill and is ignored. The expedition report does not name the hill its party climbed."
+  },
+  {
+    "slug": "gabriel-hill",
+    "name": "Gabriel Hill",
+    "other_names": [],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.5875, "lng": -59.92722, "source": "https://en.wikipedia.org/wiki/Gabriel_Hill"},
+    "elevation_m": 101,
+    "description": "The rocky summit of the island, at its north-west extremity: an andesite hill topped by an uplifted marine platform with moss turf and patterned ground, bordered by scree.",
+    "dimensions": "101 m high; 690 m south-west of Xenia Hill and 1.03 km north by west of La Morenita.",
+    "what_you_see_from_here": "Moon Bay and the ice of Livingston Island to the west, Menguante Cove to the south-east.",
+    "access": "Outside the area covered by the ATS visitor guideline; no published route. Access not confirmed.",
+    "light_and_season": null,
+    "wildlife_and_plants_here": "A Wilson's storm petrel colony was noted but not counted in 1995/96. Moss turf (Polytrichastrum alpinum, Sanionia uncinata, Pohlia) on the top.",
+    "facts": [
+      {"text": "Gabriel Hill is the summit of Half Moon Island, a rocky hill 101 m high at the north-west extremity, overlooking Moon Bay to the west and Menguante Cove to the south-east (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Gabriel_Hill"},
+      {"text": "An uncounted Wilson's storm petrel colony was on Gabriel Hill in 1995/96.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "Moss turf dominated by Polytrichastrum alpinum, Sanionia uncinata and Pohlia grows on the tops of La Morenita, Gabriel and Xenia hills.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gabriel_Hill",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"
+    ],
+    "confidence_notes": "Thinly sourced as a visitor location; included because it is the island's highest point and a named landmark in every view of the northern half."
+  },
+  {
+    "slug": "saddleback-ridge",
+    "name": "Saddleback Ridge and the northern slopes",
+    "other_names": [],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.585472, "lng": -59.918694, "source": "https://en.wikipedia.org/wiki/Saddleback_Ridge"},
+    "elevation_m": null,
+    "description": "The ridge forming the northern part of the island, running between the Gabriel and Xenia summits. Its lower central part carries permanent ice (the 'saddle' of the name); two residual ice masses remain on the platform between the two hills. Slopes are steep scree rising from the shore, with nivation hollows, debris lobes and talus.",
+    "dimensions": "0.75 mile (about 1.2 km) long (Wikipedia, from USGS). Wikipedia gives 'rises to 125 m', which conflicts with the 101 m summit in the survey papers.",
+    "what_you_see_from_here": "McFarlane Strait and Greenwich Island to the north and east, Moon Bay to the west, the cove to the south.",
+    "access": "Outside the area covered by the ATS visitor guideline. Access not confirmed.",
+    "light_and_season": "The saddle holds ice all year. East-facing slopes are usually snow-covered. Glacier ice on the island is retreating; the equilibrium line has risen above 90 m since the Little Ice Age.",
+    "wildlife_and_plants_here": "South polar skuas (103 pairs in 1995/96) nest mostly in the north of the island; about 50 non-breeding skuas gathered on the northern shore. Fruticose lichens on north-facing slopes; moss carpets along the northern beaches.",
+    "facts": [
+      {"text": "Saddleback Ridge is 0.75 mile long in the north part of the island; the name refers to permanent ice cover on the lower, central part of the ridge and was given after British Antarctic Survey geological work in 1975/76 (Wikipedia, from USGS).", "source": "https://en.wikipedia.org/wiki/Saddleback_Ridge"},
+      {"text": "Two residual ice masses, remnants of a former glacial dome, remain on the platform between Xenia and Gabriel Hills; glaciers are retreating and the equilibrium line has risen above 90 m.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "South polar skuas (103 pairs in 1995/96) were mostly in the north of the island.", "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"},
+      {"text": "Steep scree slopes rise to a low northern summit; east-facing slopes are usually snow-covered.", "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saddleback_Ridge",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://www.keybiodiversityareas.org/site/factsheet/29441",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031"
+    ],
+    "confidence_notes": "That the ridge joins Gabriel and Xenia hills is inferred from the coordinates and from the 2024 paper placing the ice between those hills; the Wikipedia entry itself only says 'north part of the island'. Height conflict noted under dimensions."
+  },
+  {
+    "slug": "la-morenita-hill",
+    "name": "La Morenita",
+    "other_names": ["La Morenita Hill"],
+    "type": "location",
+    "parent_location": null,
+    "coordinates": {"lat": -62.59639, "lng": -59.92139, "source": "https://en.wikipedia.org/wiki/La_Morenita_(Antarctica)"},
+    "elevation_m": 93,
+    "description": "A rocky hill of brown igneous rock (tonalite) at the south-west end of the island, rising directly above Camara station, which sits on its northern foot. Its name means 'the brown one', after the colour of the rock. The top carries moss turf; the slopes are scree and rock ledges used by storm petrels.",
+    "dimensions": "93 m high (Wikipedia; Garcia Esponda et al. 2000); about 85 m (Schmitz et al. 2024). 1.2 km west of Baliza Hill and 1.03 km south-south-east of Gabriel Hill.",
+    "what_you_see_from_here": "Menguante Cove to the north-east with the station roofs below, Mugla Passage and the ice of Livingston Island's Burgas Peninsula to the south.",
+    "access": "Behind the station, outside the area covered by the ATS visitor guideline. Access not confirmed.",
+    "light_and_season": null,
+    "wildlife_and_plants_here": "About 219 pairs of Wilson's storm petrel were estimated here from night calls in 1995/96, and one brown skua pair held a territory on the hill.",
+    "facts": [
+      {"text": "La Morenita is a 93 m rocky hill at the south-west end of the island, above Camara station; the name is Spanish for 'the brown one', after the colour of the local rock (Wikipedia).", "source": "https://en.wikipedia.org/wiki/La_Morenita_(Antarctica)"},
+      {"text": "About 219 Wilson's storm petrel pairs were estimated on La Morenita from night calls in 1995/96; one of the three brown skua pairs was on the hill.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "Tonalite intrusions form the south of the island at La Morenita Hill.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Morenita_(Antarctica)",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031"
+    ],
+    "confidence_notes": "Wikipedia attributes the brown colour to 'volcanic rocks' while the 2024 paper maps tonalite (an intrusive rock) here."
+  },
+  {
+    "slug": "whaling-dory",
+    "name": "Wooden whaling dory",
+    "other_names": ["boat wreck", "old whaling boat"],
+    "type": "feature",
+    "parent_location": "landing-beach",
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "The weathered remains of a wooden whaling boat (a dory) lying on the cobbles of the main landing beach; it serves as the landmark for the landing. It is often partly or wholly buried in snow early in the season.",
+    "dimensions": null,
+    "what_you_see_from_here": "Seen with the cove behind it from the beach, or with the penguin outcrops and tower hill behind it from the water.",
+    "access": "Look only: visitors must not touch or climb on the dory (ATS guideline, 2019 revision).",
+    "light_and_season": "May be snow-covered early in the season.",
+    "wildlife_and_plants_here": null,
+    "facts": [
+      {"text": "A whaling dory lies on the main landing beach; visitors must not touch or climb it, and damage to it is listed as a potential visitor impact.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Wikipedia describes it as the wreck of an old whaling boat at the island's south end.", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://en.wikipedia.org/wiki/Menguante_Cove"
+    ],
+    "confidence_notes": "No source read gives the boat's length, age, origin, timber or state of decay; model it from photographs. 'Weathered' is my wording."
+  },
+  {
+    "slug": "closed-area-a-tern-point",
+    "name": "Closed Area A: tern and gull point",
+    "other_names": [],
+    "type": "feature",
+    "parent_location": "landing-beach",
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "A small low beach point on the coast just east of the primary landing beach where Antarctic terns and kelp gulls nest on the open cobbles and rock.",
+    "dimensions": null,
+    "what_you_see_from_here": "Seen from the landing beach: a low point with gulls standing on it and terns hovering and diving at anything that comes close.",
+    "access": "Closed to visitors (ATS guideline, 2019 revision). The penguins' own route to the colony runs above it.",
+    "light_and_season": "Tern nesting sites can change from season to season, so the birds may also be outside the marked area.",
+    "wildlife_and_plants_here": "Antarctic terns (125 pairs island-wide in 1995/96) and kelp gulls (39 pairs island-wide).",
+    "facts": [
+      {"text": "Closed Area A is a small coastal beach point just east of the primary landing, where terns and kelp gulls nest.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Terns may change nesting sites between seasons, so visitors should stay alert and keep their distance.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "125 pairs of Antarctic tern and 39 pairs of kelp gull bred on the island in 1995/96; terns nest on rocky outcrops.", "source": "https://www.keybiodiversityareas.org/site/factsheet/29441"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://www.keybiodiversityareas.org/site/factsheet/29441"
+    ],
+    "confidence_notes": "The island-wide pair counts are from 1995/96 and are not specific to this point. The hovering and diving behaviour in the view text is general tern behaviour, not a sourced observation here."
+  },
+  {
+    "slug": "closed-area-b-tower-hill",
+    "name": "Closed Area B: hill with the navigation tower",
+    "other_names": ["Baliza Hill (probable)"],
+    "type": "feature",
+    "parent_location": "eastern-tip",
+    "coordinates": {"lat": -62.59611, "lng": -59.898167, "source": "https://en.wikipedia.org/wiki/Baliza_Hill"},
+    "elevation_m": 40,
+    "description": "A small rocky hill carrying a navigation tower. Chinstrap penguins breed on it and Wilson's storm petrels burrow in the scree on its north side; its south and east sides are cliffs. A narrow beach runs round its foot.",
+    "dimensions": "Hill about 40 m high if it is Baliza Hill. Wikipedia's Camara Base article lists the station's navigation light as a cylindrical fibreglass tower with balcony and light, black with yellow horizontal bands, 9 m (also given as 12 m) tall, focal height 18 m, range 6 nautical miles, one white flash every 10 seconds.",
+    "what_you_see_from_here": "From the route below: a dark knoll with penguin groups on its ledges, a banded tower on top, and a grey scree apron on the side facing the landing beach.",
+    "access": "Closed to visitors. Walking round the hill is discouraged because the beach is narrow, especially at high tide (ATS guideline, 2019 revision).",
+    "light_and_season": "The beach at its foot narrows at high tide.",
+    "wildlife_and_plants_here": "Breeding chinstrap penguins; Wilson's storm petrel burrows in the scree (158 nests counted on Baliza Hill in 1995/96).",
+    "facts": [
+      {"text": "Closed Area B is a small hill with a navigation tower, where chinstrap penguins breed and Wilson's storm-petrels burrow in the scree; walking around it is discouraged because the beach is narrow, especially at high tide.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "The hill's north side is steep scree, with cliffs to the south and east.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Navigation light listed for Camara: cylindrical fibreglass tower with balcony, black with yellow horizontal bands, focal height 18 m, range 6 nautical miles, flashing white every 10 s (Wikipedia).", "source": "https://en.wikipedia.org/wiki/C%C3%A1mara_Base"}
+    ],
+    "sources": [
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://en.wikipedia.org/wiki/Baliza_Hill",
+      "https://en.wikipedia.org/wiki/C%C3%A1mara_Base",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"
+    ],
+    "confidence_notes": "UNVERIFIED LINKS: (1) that this hill is Baliza Hill, and (2) that the tower on it is the fibreglass light described in Wikipedia's Camara Base article. An 18 m focal height does not fit a tower on top of a 40 m hill, so the listed light may stand elsewhere or the tower here may be a different beacon. The Lighthouse Directory page for Antarctica has no entry for Half Moon Island. Check photographs before modelling the tower."
+  },
+  {
+    "slug": "chinstrap-rookeries",
+    "name": "Chinstrap penguin rookeries",
+    "other_names": [],
+    "type": "feature",
+    "parent_location": "eastern-tip",
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "Nesting groups of chinstrap penguins on the igneous outcrops and the tower hill at the south-east end. Nests are on bare rock; the surrounding rock is stained by guano and carries nitrogen-loving crustose lichens. Penguins walk to and from the sea on fixed routes through the outcrops. Roughly 1,000 to 1,550 nests in recent seasons, down from more than 3,300 in the 1990s.",
+    "dimensions": "Nests: 3,342 (1996 season), 3,312 (26 November 1998), 1,732 (14 December 2007), 2,094 (25 December 2012), 1,903 (3 December 2016), 1,216 (13 January 2019), 922 (22 November 2022), 1,263 (13 December 2023), 1,053 (16 December 2024), 1,493 ground / 1,542 drone (16 November 2025). Chicks: 2,749 (21 January 2017), 1,393 (7 February 2024), 1,237 (21 January 2025), 1,578 (1 February 2026).",
+    "what_you_see_from_here": "From the colony margin: tight clusters of black-and-white birds on dark rock, each on a small nest, with lines of walkers going to and from the shore.",
+    "access": "Viewed from the guided route and the colony margins only; visitors keep at least 5 m from wildlife and stay outside colony margins (General Guidelines, Resolution 4 (2025)).",
+    "light_and_season": "Adults on eggs from late November; chicks from late December or early January; chick counts run from mid-January to mid-February (count dates in MAPPPD). See atmosphere.json seasonal_calendar.",
+    "wildlife_and_plants_here": "Chinstrap penguins; occasional single or paired macaroni penguins (1 to 2 adults in the 2011, 2016, 2018, 2019 and 2023 seasons); sheathbills nesting beside the penguins; skuas at the edges. Guano-loving lichens such as Acarospora macrocyclos near the colonies.",
+    "facts": [
+      {"text": "MAPPPD holds 56 counts for Half Moon Island from the 1986 to 2025 seasons, all chinstrap except five records of 1 to 2 adult macaroni penguins.", "source": "https://penguinmap.com/mapppd/site/HALF"},
+      {"text": "Chinstrap nests numbered 3,342 in the 1996 season and 3,312 on 26 November 1998, about 1,700 to 2,160 between 2007 and 2016, and 922 to 1,542 between 2022 and 2025.", "source": "https://penguinmap.com/mapppd/site/HALF"},
+      {"text": "The 1995/96 Argentine survey counted 3,342 chinstrap pairs.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "Sites near the penguin colonies carry nitrogen-loving lichens such as Acarospora macrocyclos.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Visitors should stay outside colony margins and keep at least 5 m from wildlife on land.", "source": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"}
+    ],
+    "sources": [
+      "https://penguinmap.com/mapppd/site/HALF",
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"
+    ],
+    "confidence_notes": "No source read maps or numbers the individual nesting groups. MAPPPD's site point (-62.596, -59.918) is near La Morenita, not at the colony, so it is not used as the colony position. The MAPPPD page did not show each count's accuracy code or citation."
+  },
+  {
+    "slug": "raised-cobble-beaches",
+    "name": "Raised cobble beaches and terraces",
+    "other_names": ["tombolos", "gravel bars"],
+    "type": "feature",
+    "parent_location": "southern-raised-beach",
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": 18,
+    "description": "Flights of old beach ridges made of rounded, wave-worn cobbles and gravel, lifted above the sea by post-glacial rebound. They form the low ground of the centre and south-east of the island and the bars that tie the rocky hills together. Up to 14 levels step up from the present shore to about 18 m.",
+    "dimensions": "Sea level to 18 m in up to 14 levels; uplift 18 to 20 m in total, about 2.8 mm a year; net gravel transport round the shoreline about 13,200 m3 a year.",
+    "what_you_see_from_here": "Long, gently curved ridges and swales of grey cobble running parallel to the shore, like wide shallow steps.",
+    "access": "The south-shore terraces are the free-roaming area; visitors should avoid the vegetated patches.",
+    "light_and_season": "Snow lies in the swales between ridges into early summer (the beaches were snow-covered on 11 December 2022).",
+    "wildlife_and_plants_here": "Fur seals and Weddell seals resting on the cobbles; hair grass and moss patches on stable ridges.",
+    "facts": [
+      {"text": "Raised and stepped beaches run from sea level to 18 m with up to 14 levels; uplift since the highest beach is 18 to 20 m, about 2.8 mm per year; net gravel transport round the shoreline is 13,200 m3 per year.", "source": "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en"},
+      {"text": "Terraced beaches formed by isostatic uplift and storm surge were walked on 11 December 2022 (tour operator report).", "source": "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"},
+      {"text": "Gravel bars (tombolos) connecting the bedrock islets result from post-glacial isostatic uplift (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"}
+    ],
+    "sources": [
+      "https://www.scielo.br/j/aabc/a/XykTxDJDyk5tD9cs738Dw7L/?lang=en",
+      "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island"
+    ],
+    "confidence_notes": "Cobble size and colour are not given in the sources ('large pebbles' in one report). Snow in the swales is an inference from one dated report."
+  },
+  {
+    "slug": "scree-and-petrel-burrows",
+    "name": "Scree slopes with storm petrel burrows",
+    "other_names": [],
+    "type": "feature",
+    "parent_location": "eastern-tip",
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "Steep aprons of loose angular rock below the hills, notably on the north side of the tower hill and around La Morenita and Gabriel Hill. Wilson's storm petrels nest out of sight in the gaps between the stones; black-bellied storm petrels use medium-sloped rocky cliffs.",
+    "dimensions": null,
+    "what_you_see_from_here": "By day, bare grey-brown rubble with no sign of the birds; they come and go at night.",
+    "access": "Visitors keep off: the general guidelines tell walkers to avoid scree, and damage to breeding burrows is a listed potential impact.",
+    "light_and_season": "Storm petrels were surveyed by their calls at night.",
+    "wildlife_and_plants_here": "Wilson's storm petrel: 377 in 1995/96 (about 219 on La Morenita, 158 on Baliza Hill, plus an uncounted colony on Gabriel Hill). Black-bellied storm petrel: 7 pairs.",
+    "facts": [
+      {"text": "Wilson's storm petrels numbered 377 in 1995/96: about 219 on La Morenita (from night calls), 158 on Baliza Hill (counted directly), with an uncounted colony on Gabriel Hill; 7 pairs of black-bellied storm petrel nested scattered on medium-sloped rocky cliffs.", "source": "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology"},
+      {"text": "Wilson's storm-petrels burrow in the scree of the tower hill; damage to breeding burrows is a potential visitor impact.", "source": "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"},
+      {"text": "Walkers without a track should avoid vegetation, fragile terrain, scree and wildlife.", "source": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"}
+    ],
+    "sources": [
+      "https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1393&context=marine_ornithology",
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf",
+      "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"
+    ],
+    "confidence_notes": "Counts are from one season 30 years ago. Rock colour is not sourced."
+  },
+  {
+    "slug": "moss-and-lichen-cover",
+    "name": "Moss carpets, moss turf and lichen cover",
+    "other_names": [],
+    "type": "feature",
+    "parent_location": null,
+    "coordinates": {"lat": null, "lng": null, "source": null},
+    "elevation_m": null,
+    "description": "The island's only ground cover, in five mapped communities on about 12.5% of its area: crustose lichens on gravel and rock near the beach (8.46 ha); fruticose (shrubby, tufted) lichens, mainly Usnea aurantiaco-atra, on north-facing slopes (5.08 ha); moss carpets of Sanionia on gentle slopes, drainage lines and meltwater seeps, largest along the northern beaches and on hilltops (4.30 ha); moss turf of Polytrichastrum on the hilltops and at the colony entrance (0.70 ha); and lichens growing over moss on the upper hills (0.64 ha). The green alga Prasiola crispa occurs within several of them. Antarctic hair grass is sparse.",
+    "dimensions": "Total 19.17 ha (12.5% of the island): crustose lichen 8.46 ha, fruticose lichen 5.08 ha, moss carpet 4.30 ha, moss turf 0.70 ha, muscicolous lichen 0.64 ha.",
+    "what_you_see_from_here": "Low mats and cushions only a few centimetres high between the stones: nothing taller than a tuft of lichen.",
+    "access": "Visitors must not walk on moss beds or lichen-covered rocks (General Guidelines, Resolution 4 (2025)); trampling of vegetation is a known impact at this site.",
+    "light_and_season": "Lichen ground near the beach stays under snow for long periods; fieldwork was done in February and March when it is exposed.",
+    "wildlife_and_plants_here": "Sanionia spp. (most abundant moss, in 71.78% of sample plots), Usnea aurantiaco-atra, Polytrichastrum alpinum, Ochrolechia frigida, Sphaerophorus globosus, Verrucaria, Buellia, Lecidea, Acarospora macrocyclos near penguins, Prasiola crispa, Deschampsia antarctica (frequency 0.28%). Vegetation follows bird nests: seven guano-fed patches lie around skua, Cape petrel and penguin sites.",
+    "facts": [
+      {"text": "Five plant communities cover 19.17 ha: fruticose lichen 5.08 ha, moss carpet 4.30 ha, muscicolous lichen 0.64 ha, crustose lichen 8.46 ha and moss turf 0.70 ha.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Sanionia mosses are the most important species (present in 71.78% of plots), followed by Usnea aurantiaco-atra, Polytrichastrum alpinum and Ochrolechia frigida; Deschampsia antarctica is sparse (0.28% frequency).", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Moss carpets occur on soft slopes, near drainage lines and where meltwater flows, and are largest along the northern beaches near sea level and on hilltops.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Birds provide most of the nutrients for plant growth, and guano-fed communities occur at seven areas, mostly around skua, Cape petrel and penguin sites.", "source": "https://polarresearch.net/index.php/polar/article/download/2641/6031"},
+      {"text": "Visitors should not walk on moss beds or lichen-covered rocks.", "source": "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf"}
+    ],
+    "sources": [
+      "https://polarresearch.net/index.php/polar/article/download/2641/6031",
+      "https://media.gadventures.com/media-server/dynamic/admin/flatpages/ATCM_Visitor_Guidelines_Resolution_4_2025.en.pdf",
+      "https://guidelines.ats.aq/GuideLinePDF/d31a8aaf-cc8b-4d3b-9215-9b0e661bf70c/18_Half_2019_e_rev1.pdf"
+    ],
+    "confidence_notes": "The vegetation paper gives no colours and no plant heights; 'a few centimetres' is my general expectation for these growth forms. The pack's plants.json covers the species."
+  },
+  {
+    "slug": "livingston-island-backdrop",
+    "name": "Livingston Island ice and mountains (the southern and western skyline)",
+    "other_names": ["Burgas Peninsula", "Tangra Mountains"],
+    "type": "feature",
+    "parent_location": "southern-raised-beach",
+    "coordinates": {"lat": -62.62778, "lng": -59.9, "source": "https://en.wikipedia.org/wiki/Burgas_Peninsula"},
+    "elevation_m": 1700,
+    "description": "The backdrop to almost every view on the island. Livingston Island's Burgas Peninsula, 10 km long and predominantly ice-covered, lies 1.35 to 1.5 km south of Half Moon Island across Mugla Passage, and the Tangra Mountains (32 km long, summit Mount Friesland about 1,700 m) run behind it. Ice cliffs form most of Livingston Island's coastline, and the glaciers are heavily crevassed near their fronts and on steep slopes.",
+    "dimensions": "Burgas Peninsula 10 km by 4.7 km; Tangra Mountains 32 km long and 8.5 km wide; Mount Friesland 1,700.2 m (1,693 m in a December 2016 measurement); McFarlane Strait 3.3 km wide; Livingston Island 73 km long, 798 km2.",
+    "what_you_see_from_here": "A wall of glacier ice ending in ice cliffs at the sea, rising to snow peaks. Greenwich Island closes the view to the north-east across McFarlane Strait.",
+    "access": "View only. Ski parties are landed from cruise ships near Half Moon Island onto Livingston's north-eastern slopes between Elena Peak and Renier Point (Wikipedia).",
+    "light_and_season": "Livingston's weather is described as changeable, windy, humid and sunless, with frequent whiteouts, so the mountains are often hidden in cloud.",
+    "wildlife_and_plants_here": null,
+    "facts": [
+      {"text": "Burgas Peninsula forms the east extremity of Livingston Island, 10 km long and 4.7 km wide, predominantly ice-covered, with the Delchev Ridge of the Tangra Mountains in its interior; Moon Bay and Mugla Passage bound it to the north (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Burgas_Peninsula"},
+      {"text": "Baliza Hill is 1.5 km from the north coast of Burgas Peninsula (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Baliza_Hill"},
+      {"text": "Ice cliffs form most of Livingston Island's coastline; the Tangra Mountains are 32 km long with Mount Friesland at 1,700.2 m; McFarlane Strait is 3.3 km wide (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Livingston_Island"},
+      {"text": "Wikipedia describes Livingston's weather as changeable, windy, humid and sunless, with common whiteouts and blizzards possible at any time of year.", "source": "https://en.wikipedia.org/wiki/Livingston_Island"},
+      {"text": "The island walk gives views of the mountains of Livingston and Greenwich Islands (Wikipedia).", "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burgas_Peninsula",
+      "https://en.wikipedia.org/wiki/Baliza_Hill",
+      "https://en.wikipedia.org/wiki/Livingston_Island",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://expeditions.com/expedition-stories/daily-expedition-reports/half-moon-island-south-shetland-islands-antarctica-EX-2022-12-11"
+    ],
+    "confidence_notes": "All gazetteer facts here are from Wikipedia. Which named glaciers and peaks are actually visible from Half Moon Island was not established from any page read; the description of the view is assembled from positions and one expedition report. Heights of the Delchev Ridge peaks were not found."
+  }
+]

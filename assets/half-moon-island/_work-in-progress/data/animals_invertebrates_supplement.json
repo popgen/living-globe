@@ -1,0 +1,519 @@
+[
+ {
+  "slug": "eriopis-connexa",
+  "common_name": "Eriopis connexa (a South American ladybird)",
+  "scientific_name": "Eriopis connexa",
+  "inat_taxon_id": 418185,
+  "group": "insect",
+  "local_names": [],
+  "status_at_site": "Very unlikely to be part of the island's fauna. This is a South American ladybird of farmland; the only evidence here is 1 research-grade iNaturalist record within 6 km, and the Wikipedia page for the species does not mention Antarctica. Treat the record as a stray carried by a ship or the wind, or as a mislocated record, and do not place the beetle in the scene.",
+  "where_seen": [],
+  "habitat_zones": [],
+  "habitat": "Species in general: crops and other farmland in South America (cotton, maize, sorghum, pine, citrus, soybean, wheat).",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced size."
+  },
+  "appearance": "Oblong ladybird, dark brown to black with large, separate yellowish spots: three on each wing case and two smaller ones on the plate behind the head, both with a yellowish margin. The photos in this pack show the spots as white and orange-red.",
+  "behaviour": [
+   "Feeds mainly on aphids; also scale insects, mites, moth eggs and whiteflies (species in general).",
+   "Used for biological pest control and introduced to the United States for that purpose (species in general)."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: Leave it out of the Half Moon Island scene. The cutouts are kept only because the species is on the iNaturalist list for the site.",
+  "facts": [
+   {
+    "text": "Eriopis connexa is native to South America; Wikipedia lists Argentina, Bolivia, Brazil, Ecuador, Paraguay, Peru, Uruguay and Venezuela.",
+    "source": "https://en.wikipedia.org/wiki/Eriopis_connexa"
+   },
+   {
+    "text": "It is dark brown to black with large separate yellowish dots, three on each wing case and two smaller ones on the pronotum.",
+    "source": "https://en.wikipedia.org/wiki/Eriopis_connexa"
+   },
+   {
+    "text": "Its main food is aphids, and it has been introduced to the United States for pest control.",
+    "source": "https://en.wikipedia.org/wiki/Eriopis_connexa"
+   },
+   {
+    "text": "1 research-grade iNaturalist record within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/418185"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eriopis_connexa",
+   "https://www.inaturalist.org/taxa/418185"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. The Antarctic record was not examined; no source explains it."
+ },
+ {
+  "slug": "antarctic-limpet",
+  "common_name": "Antarctic limpet",
+  "scientific_name": "Nacella concinna",
+  "inat_taxon_id": 867918,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native. 15 research-grade iNaturalist records within 6 km, the most of any marine invertebrate on the list, and Wikipedia includes the South Shetland Islands in its range. No fetched source describes it at Half Moon Island itself.",
+  "where_seen": [],
+  "habitat_zones": [
+   "water-edge",
+   "rocks-and-cliffs",
+   "underwater"
+  ],
+  "habitat": "Species in general: on rock and soft bottoms from the shore down; most are found in water a few metres deep.",
+  "elevation_or_depth_range": "Intertidal zone down to 935 m; mostly a few metres",
+  "size": {
+   "length_cm": 6,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Grows to about 6 cm; deep-water animals are smaller. Slow growing: 41 mm in 21 years, living up to 60 years."
+  },
+  "appearance": "An elongated oval, moderately raised cone with the low peak set towards the front. About 30 faint ribs radiate from the peak, crossed by fine growth lines. Pale brown and grey outside; the inside is creamy-brown in shallow-water shells and dark purplish-brown in deep-water ones. The soft body has a fringe of short tentacles.",
+  "behaviour": [
+   "Creeps over rock and soft bottoms grazing algae and diatoms.",
+   "Spawns during the spring algal bloom; adults stack into 'spawning towers' of up to 35 animals that can last a week or more."
+  ],
+  "seasonality": "Spawning in the spring algal bloom (species in general); no months sourced for this site.",
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: Scatter singly and in small clusters on wet rock at and just below the waterline and in tide pools, each 3 to 6 cm long. They are effectively still: at most a very slow creep of a few centimetres a minute when submerged. Empty shells can lie on rock above the shore (one of the pack's photos, taken on the island, shows empty shells on a boulder).",
+  "facts": [
+   {
+    "text": "Nacella concinna grows to about 6 cm long; growth is slow (41 mm in 21 years) and it can live up to 60 years.",
+    "source": "https://en.wikipedia.org/wiki/Nacella_concinna"
+   },
+   {
+    "text": "It lives from the intertidal zone down to 935 m, but most are found in water a few metres deep.",
+    "source": "https://en.wikipedia.org/wiki/Nacella_concinna"
+   },
+   {
+    "text": "Its range runs from Tierra del Fuego to the Antarctic Peninsula and includes the South Shetland Islands.",
+    "source": "https://en.wikipedia.org/wiki/Nacella_concinna"
+   },
+   {
+    "text": "It feeds on algae and diatoms while moving over rock and soft substrates.",
+    "source": "https://en.wikipedia.org/wiki/Nacella_concinna"
+   },
+   {
+    "text": "Adults synchronise spawning in 'spawning towers' of up to 35 individuals during the spring algal bloom.",
+    "source": "https://en.wikipedia.org/wiki/Nacella_concinna"
+   },
+   {
+    "text": "15 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/867918"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nacella_concinna",
+   "https://www.inaturalist.org/taxa/867918"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Predators, seasonal movement between shore and deeper water and conservation status were not on the page fetched."
+ },
+ {
+  "slug": "antarctic-starfish",
+  "common_name": "Antarctic starfish (red cushion star)",
+  "scientific_name": "Odontaster validus",
+  "inat_taxon_id": 543493,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native. 10 research-grade iNaturalist records within 6 km; Wikipedia calls it the most common sea star in Antarctica and includes the South Shetland Islands in its range. No fetched source describes it at Half Moon Island itself.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "water-edge"
+  ],
+  "habitat": "Species in general: the sea floor around Antarctica and in the Southern Ocean.",
+  "elevation_or_depth_range": "Down to 900 m",
+  "size": {
+   "length_cm": 10,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "About 10 cm across (diameter, not arm length)."
+  },
+  "appearance": "A thick, cushion-like disc with five short arms, wide at the base and tapering sharply; arm tips are often lifted off the bottom, showing pale tube feet. Surface finely granular in radial rows. Plain red above and pink below according to Wikipedia; the photos in this pack also show orange and purple-pink animals.",
+  "behaviour": [
+   "An omnivorous scavenger: eats carrion, detritus, seal faeces, red algae, sponges, other sea stars, sea urchins, small crustaceans and diatoms.",
+   "Gathers on damaged mussel beds and on injured sea stars of another species; does not attack its own kind.",
+   "Slow-lived: 3 to 6 years to mature and may live for 100 years.",
+   "Eaten by sea anemones and other sea stars."
+  ],
+  "seasonality": "At McMurdo Sound, far to the south, it spawns from May to September; nothing sourced for this site.",
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: Place on rock and gravel in shallow water and tide pools, 5 to 10 cm across, mostly red with a few orange or pink ones. Movement is a barely visible glide; a group converging on a dead fish or a scrap of carrion is a believable event. Arm tips can be slightly raised.",
+  "facts": [
+   {
+    "text": "Odontaster validus grows to about 10 cm in diameter and has five short arms that taper sharply from a broad, cushion-like disc.",
+    "source": "https://en.wikipedia.org/wiki/Odontaster_validus"
+   },
+   {
+    "text": "Wikipedia describes it as the most common sea star in Antarctica, found down to 900 m, with a range that includes the South Shetland Islands.",
+    "source": "https://en.wikipedia.org/wiki/Odontaster_validus"
+   },
+   {
+    "text": "It is an omnivorous scavenger whose food includes carrion, detritus, seal faeces, red algae, sponges and other sea stars.",
+    "source": "https://en.wikipedia.org/wiki/Odontaster_validus"
+   },
+   {
+    "text": "It takes 3 to 6 years to mature and may live for 100 years.",
+    "source": "https://en.wikipedia.org/wiki/Odontaster_validus"
+   },
+   {
+    "text": "10 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/543493"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Odontaster_validus",
+   "https://www.inaturalist.org/taxa/543493"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Colour variation beyond red and pink is from looking at the pack's photos, not from a text source. Conservation status not found."
+ },
+ {
+  "slug": "antarctic-sun-starfish",
+  "common_name": "Antarctic sun starfish",
+  "scientific_name": "Labidiaster annulatus",
+  "inat_taxon_id": 533716,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native to the region. 7 research-grade iNaturalist records within 6 km; Wikipedia gives its range as the Antarctic Peninsula, South Georgia and the South Sandwich Islands. Most often found well below the shore (30 to 400 m), so the local records are probably of animals brought up or seen from the water; this is not documented.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater"
+  ],
+  "habitat": "Species in general: the sea floor on sand, mud, gravel and among rocks.",
+  "elevation_or_depth_range": "Intertidal zone to 554 m; most common between 30 and 400 m",
+  "size": {
+   "length_cm": 60,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to 60 cm across, with 40 to 45 rays."
+  },
+  "appearance": "A wide, slightly swollen central disc raised above the bases of 40 to 45 long, narrow, flexible rays, each ringed with bands of small pincer-like organs. Colour was not given on the page fetched; the photos in this pack show orange and cream animals.",
+  "behaviour": [
+   "A predator and scavenger: it climbs onto a rock or a large sponge, grips with some rays and holds the others out into the water like fishing rods.",
+   "Prey that brushes a ray is seized by the pincers, wrapped by neighbouring rays and passed along to the mouth.",
+   "Krill and amphipods were the most frequent stomach contents; fish remains, brittle stars and smaller sun stars were also found.",
+   "Moves over the sea floor using different combinations of its rays."
+  ],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: An underwater animal only. Perch one on a boulder or sponge with a few rays gripping and the rest lifted and slowly waving in the water; when a krill touches a ray, that ray and its neighbours curl inwards over a few seconds. Up to 60 cm across, so it is large beside the limpets and cushion stars.",
+  "facts": [
+   {
+    "text": "Labidiaster annulatus reaches 60 cm in diameter and has 40 to 45 long, narrow rays.",
+    "source": "https://en.wikipedia.org/wiki/Labidiaster_annulatus"
+   },
+   {
+    "text": "It lives from the intertidal zone to 554 m and is most common between 30 and 400 m.",
+    "source": "https://en.wikipedia.org/wiki/Labidiaster_annulatus"
+   },
+   {
+    "text": "It catches swimming prey by holding rays up like fishing rods; pincer-like pedicellariae snap shut on anything that touches them.",
+    "source": "https://en.wikipedia.org/wiki/Labidiaster_annulatus"
+   },
+   {
+    "text": "Krill and amphipods were the most frequent items in a stomach-content analysis.",
+    "source": "https://en.wikipedia.org/wiki/Labidiaster_annulatus"
+   },
+   {
+    "text": "7 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/533716"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Labidiaster_annulatus",
+   "https://www.inaturalist.org/taxa/533716"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Colour and conservation status were not on the page fetched. The South Shetland Islands are not named in the range given by Wikipedia, though the Antarctic Peninsula is."
+ },
+ {
+  "slug": "salpa-thompsoni",
+  "common_name": "Salpa thompsoni (a Southern Ocean salp)",
+  "scientific_name": "Salpa thompsoni",
+  "inat_taxon_id": 800860,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native to the Southern Ocean; 5 research-grade iNaturalist records within 6 km. No fetched source describes it at Half Moon Island itself.",
+  "where_seen": [],
+  "habitat_zones": [
+   "open-water",
+   "underwater"
+  ],
+  "habitat": "Species in general: open water from the Subtropical Convergence south to coastal Antarctic seas, most abundant in the Antarctic Polar Frontal Zone.",
+  "elevation_or_depth_range": "Night-time abundance is highest in the upper 200 m (measured off New Zealand)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced adult size. The only figure found is 6-10 mm for young chain-form animals in a growth study."
+  },
+  "appearance": "No description was on the pages fetched. The photos in this pack show a transparent, barrel-shaped jelly animal with a single orange-red knot of gut, alone or joined end to end and side by side in long chains.",
+  "behaviour": [
+   "Has two alternating forms: solitary animals (oozooids) and chain-forming animals (blastozooids), the latter released as chains.",
+   "An efficient filter feeder with high feeding rates and fast-sinking faecal pellets.",
+   "Moves up towards the surface at night: medium-sized chain animals and large solitary ones contribute most to the higher numbers in the upper 200 m after dark (study off New Zealand).",
+   "Cold water below about 1 °C holds back its reproduction, which limits it in the coldest, krill-dominated Antarctic waters."
+  ],
+  "seasonality": "Published surveys were made in the austral summer (January to March); generation time is estimated at between 3 and 9 months.",
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: Show in the water just off the beach and among brash ice: single transparent barrels a few centimetres long and drifting chains, each with one orange dot, pulsing gently. They drift with the water rather than swim with purpose. The size in the scene is a guess: no adult length was sourced.",
+  "facts": [
+   {
+    "text": "Salpa thompsoni is found from the Subtropical Convergence south to coastal Antarctic seas and is most abundant in the Antarctic Polar Frontal Zone.",
+    "source": "https://epic2-clone.awi.de/50945/1/2018_Henschke_etal_2018.pdf"
+   },
+   {
+    "text": "Temperatures below 1 °C hamper its reproductive development, which limits it in krill-dominated high-Antarctic waters.",
+    "source": "https://epic2-clone.awi.de/50945/1/2018_Henschke_etal_2018.pdf"
+   },
+   {
+    "text": "Generation time has been estimated at 9 months (Loeb and Santora 2012) and as short as 3 months (Pakhomov and Hunt 2017).",
+    "source": "https://epic2-clone.awi.de/50945/1/2018_Henschke_etal_2018.pdf"
+   },
+   {
+    "text": "Medium-sized chain-form animals and large solitary animals account for most of the increase in numbers in the upper 200 m at night.",
+    "source": "https://link.springer.com/article/10.1007/s00227-020-03783-x"
+   },
+   {
+    "text": "The species has high ingestion rates and fast-sinking faecal pellets, and a shift from krill to salps has been reported in the Southern Ocean.",
+    "source": "https://link.springer.com/article/10.1007/s00227-020-03783-x"
+   },
+   {
+    "text": "5 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/800860"
+   }
+  ],
+  "sources": [
+   "https://epic2-clone.awi.de/50945/1/2018_Henschke_etal_2018.pdf",
+   "https://link.springer.com/article/10.1007/s00227-020-03783-x",
+   "https://www.inaturalist.org/taxa/800860"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Adult size, chain length and a description of the animal were not found. The Springer page is an editorial about a study made off New Zealand, not in Antarctica."
+ },
+ {
+  "slug": "clione-antarctica",
+  "common_name": "Clione antarctica (Antarctic sea angel)",
+  "scientific_name": "Clione antarctica",
+  "inat_taxon_id": 1044710,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native to Antarctic waters; 5 research-grade iNaturalist records within 6 km. No fetched source describes it at Half Moon Island itself.",
+  "where_seen": [],
+  "habitat_zones": [
+   "open-water",
+   "underwater"
+  ],
+  "habitat": "Species in general: open polar water around Antarctica.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": "1-3",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Body length 1 to 3 cm."
+  },
+  "appearance": "No description was on the page fetched. The photos in this pack show a translucent, shell-less swimming sea slug with orange-red organs showing through, two small 'horns' on the head and a pair of wing-like flaps near the front.",
+  "behaviour": [
+   "Preys on the swimming sea snail Limacina antarctica.",
+   "Can survive about six months without food by drawing on its fat reserves.",
+   "Makes a chemical, pteroenone, that puts off fish; a small amphipod (Hyperiella dilatata) carries the sea angel on its back to share the protection.",
+   "Lays its eggs in spring; eaten by the jellyfish Diplulmaris antarctica."
+  ],
+  "seasonality": "Eggs laid in spring (species in general).",
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: A tiny mid-water animal, 1 to 3 cm, visible only in a close-up or underwater view: body held upright or tilted, the two flaps beating like wings. The beat rate was not sourced.",
+  "facts": [
+   {
+    "text": "Clione antarctica is 1 to 3 cm long and lives in polar waters around Antarctica.",
+    "source": "https://en.wikipedia.org/wiki/Clione_antarctica"
+   },
+   {
+    "text": "It preys on the sea snail Limacina antarctica and can survive about six months without food on its lipid reserves.",
+    "source": "https://en.wikipedia.org/wiki/Clione_antarctica"
+   },
+   {
+    "text": "It produces pteroenone, a compound that deters fish; the amphipod Hyperiella dilatata carries it to gain the same protection.",
+    "source": "https://en.wikipedia.org/wiki/Clione_antarctica"
+   },
+   {
+    "text": "5 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/1044710"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Clione_antarctica",
+   "https://www.inaturalist.org/taxa/1044710"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Appearance, swimming and depth were not on the page fetched; the appearance text describes the pack's photos."
+ },
+ {
+  "slug": "antarctic-krill",
+  "common_name": "Antarctic Krill",
+  "scientific_name": "Euphausia superba",
+  "inat_taxon_id": 344134,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native and the base of the local food web (prey of the penguins, seals and whales on this list); 2 research-grade iNaturalist records within 6 km. No fetched source gives numbers for the waters round the island.",
+  "where_seen": [],
+  "habitat_zones": [
+   "open-water",
+   "underwater"
+  ],
+  "habitat": "Species in general: open water throughout the Southern Ocean, north to about 55° S; also under pack ice, where it grazes ice algae.",
+  "elevation_or_depth_range": "Surface waters, with one to three daily trips down to about 100 m",
+  "size": {
+   "length_cm": 6,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "up to 2 g",
+   "notes": "Up to 6 cm long; lives up to six years."
+  },
+  "appearance": "A shrimp-like animal with a transparent body through which the green, food-filled gut often shows, and large dark compound eyes. It gives off flashes of yellow-green light lasting 2 to 3 seconds. The photos in this pack show red-orange speckling on a clear body.",
+  "behaviour": [
+   "Lives in swarms that can reach 10,000 to 30,000 animals per cubic metre.",
+   "Makes between one and three vertical migrations a day between the surface layer and about 100 m.",
+   "Escapes by flipping its tail and shooting backwards ('lobstering') at over 0.6 m per second.",
+   "Filters tiny diatoms from the water with a basket formed by its front legs, and scrapes algae from the underside of sea ice.",
+   "Eaten by whales, seals, squid, icefish, penguins, albatrosses and many other birds."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, as shown on Wikipedia)",
+  "animation_notes": "INTERPRETATION: Never a single animal: show a loose pinkish cloud in the water off the beach or under brash ice, each krill about 4 to 6 cm, all facing roughly the same way and paddling steadily, with the odd individual darting backwards. Use it as the thing penguins, shags and whales are feeding on. Washed-up krill on the beach are small pink streaks (one of the pack's photos shows this).",
+  "facts": [
+   {
+    "text": "Antarctic krill grow to 6 cm, weigh up to 2 g and can live up to six years.",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_krill"
+   },
+   {
+    "text": "Swarms sometimes reach 10,000 to 30,000 animals per cubic metre.",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_krill"
+   },
+   {
+    "text": "Krill escape by swimming backwards with flips of the tail at over 0.6 m per second.",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_krill"
+   },
+   {
+    "text": "They emit yellow-green light for up to 2 to 3 seconds at a time.",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_krill"
+   },
+   {
+    "text": "Total biomass is put at roughly 500 million tonnes, and the species is listed as Least Concern.",
+    "source": "https://en.wikipedia.org/wiki/Antarctic_krill"
+   },
+   {
+    "text": "2 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/344134"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Antarctic_krill",
+   "https://www.inaturalist.org/taxa/344134"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Wikipedia only."
+ },
+ {
+  "slug": "pyura-bouvetensis",
+  "common_name": "Pyura bouvetensis (a sea squirt)",
+  "scientific_name": "Pyura bouvetensis",
+  "inat_taxon_id": 800260,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native to Antarctic waters; 2 research-grade iNaturalist records within 6 km. No openly licensed photo was found, so the folder holds facts only.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater"
+  ],
+  "habitat": "Species in general: fixed to the sea floor; recorded on moraine deposits at 30 m.",
+  "elevation_or_depth_range": "0 to 1,376 m",
+  "size": {
+   "length_cm": 3.5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Maximum body length 3.5 cm (SeaLifeBase)."
+  },
+  "appearance": null,
+  "behaviour": [
+   "A sea squirt: it lives attached to the bottom and does not move about."
+  ],
+  "seasonality": null,
+  "conservation_status": "Not evaluated (no Red List category shown on SeaLifeBase)",
+  "animation_notes": "INTERPRETATION: Underwater dressing only: small, fixed, sack-like animals on rock. With no photo and no description sourced, do not model it in detail.",
+  "facts": [
+   {
+    "text": "Pyura bouvetensis is an ascidian of the family Pyuridae, found right round Antarctica from 0 to 1,376 m.",
+    "source": "https://sealifebase.ca/summary/55279"
+   },
+   {
+    "text": "Its maximum recorded body length is 3.5 cm.",
+    "source": "https://sealifebase.ca/summary/55279"
+   },
+   {
+    "text": "2 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/800260"
+   }
+  ],
+  "sources": [
+   "https://sealifebase.ca/summary/55279",
+   "https://www.inaturalist.org/taxa/800260"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. No description of its shape, colour or stalk was obtained."
+ },
+ {
+  "slug": "curnon-granulosa",
+  "common_name": "Curnon granulosa (an Antarctic sea slug)",
+  "scientific_name": "Curnon granulosa",
+  "inat_taxon_id": 949417,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native to Antarctic waters; 2 research-grade iNaturalist records within 6 km. No openly licensed photo was found on iNaturalist, so the folder holds facts only.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater"
+  ],
+  "habitat": "Species in general: the sea floor; the first specimen came from 40 m.",
+  "elevation_or_depth_range": "First described from 40 m",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No sourced size."
+  },
+  "appearance": "A translucent white sea slug with the pink branches of its digestive gland showing through the skin, an opaque white edge to the mantle, and a back covered in pointed bumps tipped with white. The two head tentacles are translucent with white tips.",
+  "behaviour": [],
+  "seasonality": null,
+  "conservation_status": null,
+  "animation_notes": "INTERPRETATION: Underwater dressing only: a small white, bumpy slug creeping slowly over rock or seaweed. No size or behaviour was sourced.",
+  "facts": [
+   {
+    "text": "Curnon granulosa (first described as Charcotia granulosa in 1906) is the only species of its genus, in the family Curnonidae.",
+    "source": "https://en.wikipedia.org/wiki/Charcotia_granulosa"
+   },
+   {
+    "text": "It is translucent white with pink digestive-gland branches visible through the skin and white-tipped pointed tubercles on its back.",
+    "source": "https://en.wikipedia.org/wiki/Charcotia_granulosa"
+   },
+   {
+    "text": "Wikipedia gives its known localities as Booth Island and Signy Island; the first specimen came from 40 m depth.",
+    "source": "https://en.wikipedia.org/wiki/Charcotia_granulosa"
+   },
+   {
+    "text": "2 research-grade iNaturalist records within 6 km of the site centre.",
+    "source": "https://www.inaturalist.org/taxa/949417"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charcotia_granulosa",
+   "https://www.inaturalist.org/taxa/949417"
+  ],
+  "confidence_notes": "Compiled by the pack lead on 2026-12-25 because the invertebrate researcher reached the web-fetch limit and delivered placeholders only. One or two sources per species, read through a summarising fetch tool; thinner than the other research files. Size, diet and behaviour were not on the page fetched."
+ }
+]

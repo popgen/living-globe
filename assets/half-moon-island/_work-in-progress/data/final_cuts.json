@@ -1,0 +1,883 @@
+{
+ "chinstrap-penguin/standing": {
+  "idx": 2,
+  "pose": "standing",
+  "faces": "right",
+  "mode": "mask",
+  "w": 435,
+  "h": 640,
+  "full_w": 783,
+  "full_h": 1152
+ },
+ "chinstrap-penguin/walking": {
+  "idx": 14,
+  "pose": "walking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 530,
+  "full_w": 1218,
+  "full_h": 1008
+ },
+ "chinstrap-penguin/porpoising": {
+  "idx": 64,
+  "pose": "porpoising",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 287,
+  "full_w": 1434,
+  "full_h": 642
+ },
+ "chinstrap-penguin/on-nest-with-chick": {
+  "idx": 72,
+  "pose": "on-nest-with-chick",
+  "faces": "front",
+  "mode": "mask",
+  "w": 510,
+  "h": 640,
+  "full_w": 614,
+  "full_h": 771
+ },
+ "chinstrap-penguin/swimming": {
+  "idx": 128,
+  "pose": "swimming",
+  "faces": "right",
+  "mode": "mask",
+  "w": 453,
+  "h": 103,
+  "full_w": 453,
+  "full_h": 103
+ },
+ "chinstrap-penguin/incubating": {
+  "idx": 47,
+  "pose": "incubating",
+  "faces": "right",
+  "mode": "mask",
+  "w": 610,
+  "h": 640,
+  "full_w": 814,
+  "full_h": 854
+ },
+ "gentoo-penguin/standing": {
+  "idx": 5,
+  "pose": "standing",
+  "faces": "right",
+  "mode": "mask",
+  "w": 430,
+  "h": 640,
+  "full_w": 647,
+  "full_h": 964
+ },
+ "gentoo-penguin/walking": {
+  "idx": 21,
+  "pose": "walking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 626,
+  "h": 640,
+  "full_w": 909,
+  "full_h": 929
+ },
+ "gentoo-penguin/swimming": {
+  "idx": 94,
+  "pose": "swimming",
+  "faces": "left",
+  "mode": "mask",
+  "w": 491,
+  "h": 304,
+  "full_w": 491,
+  "full_h": 304
+ },
+ "antarctic-fur-seal/sitting": {
+  "idx": 79,
+  "pose": "sitting",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 527,
+  "full_w": 1398,
+  "full_h": 1152
+ },
+ "antarctic-fur-seal/lying": {
+  "idx": 18,
+  "pose": "lying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 170,
+  "full_w": 1193,
+  "full_h": 317
+ },
+ "antarctic-fur-seal/front": {
+  "idx": 8,
+  "pose": "front",
+  "faces": "front",
+  "mode": "mask",
+  "w": 481,
+  "h": 640,
+  "full_w": 851,
+  "full_h": 1132
+ },
+ "weddell-seal/lying": {
+  "idx": 17,
+  "pose": "lying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 140,
+  "full_w": 1466,
+  "full_h": 320
+ },
+ "weddell-seal/head-up": {
+  "idx": 32,
+  "pose": "head-up",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 353,
+  "full_w": 1347,
+  "full_h": 744
+ },
+ "weddell-seal/rolling": {
+  "idx": 0,
+  "pose": "rolling",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 401,
+  "full_w": 1648,
+  "full_h": 1033
+ },
+ "southern-elephant-seal/lying": {
+  "idx": 7,
+  "pose": "lying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 186,
+  "full_w": 1523,
+  "full_h": 443
+ },
+ "southern-elephant-seal/head-up": {
+  "idx": 18,
+  "pose": "head-up",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 339,
+  "full_w": 841,
+  "full_h": 445
+ },
+ "southern-elephant-seal/calling": {
+  "idx": 41,
+  "pose": "calling",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 314,
+  "full_w": 1232,
+  "full_h": 604
+ },
+ "brown-skua/standing": {
+  "idx": 22,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 565,
+  "full_w": 1240,
+  "full_h": 1094
+ },
+ "brown-skua/flying": {
+  "idx": 3,
+  "pose": "flying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 480,
+  "h": 640,
+  "full_w": 527,
+  "full_h": 703
+ },
+ "brown-skua/sitting": {
+  "idx": 18,
+  "pose": "sitting",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 266,
+  "full_w": 1457,
+  "full_h": 605
+ },
+ "kelp-gull/standing": {
+  "idx": 11,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 514,
+  "full_w": 1007,
+  "full_h": 808
+ },
+ "kelp-gull/flying": {
+  "idx": 25,
+  "pose": "flying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 411,
+  "h": 223,
+  "full_w": 411,
+  "full_h": 223
+ },
+ "kelp-gull/swimming": {
+  "idx": 8,
+  "pose": "swimming",
+  "faces": "left",
+  "mode": "mask",
+  "w": 316,
+  "h": 166,
+  "full_w": 316,
+  "full_h": 166
+ },
+ "antarctic-tern/perched": {
+  "idx": 68,
+  "pose": "perched",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 268,
+  "full_w": 1201,
+  "full_h": 502
+ },
+ "antarctic-tern/flying": {
+  "idx": 0,
+  "pose": "flying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 499,
+  "h": 640,
+  "full_w": 712,
+  "full_h": 913
+ },
+ "antarctic-tern/gliding": {
+  "idx": 42,
+  "pose": "gliding",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 638,
+  "full_w": 1100,
+  "full_h": 1097
+ },
+ "snowy-sheathbill/standing": {
+  "idx": 4,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 517,
+  "h": 507,
+  "full_w": 517,
+  "full_h": 507
+ },
+ "snowy-sheathbill/walking": {
+  "idx": 2,
+  "pose": "walking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 628,
+  "h": 640,
+  "full_w": 1130,
+  "full_h": 1151
+ },
+ "snowy-sheathbill/flying": {
+  "idx": 44,
+  "pose": "flying",
+  "faces": "front",
+  "mode": "mask",
+  "w": 640,
+  "h": 229,
+  "full_w": 1972,
+  "full_h": 707
+ },
+ "wilsons-storm-petrel/flying": {
+  "idx": 62,
+  "pose": "flying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 510,
+  "h": 334,
+  "full_w": 510,
+  "full_h": 334
+ },
+ "wilsons-storm-petrel/pattering": {
+  "idx": 4,
+  "pose": "pattering",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 433,
+  "full_w": 728,
+  "full_h": 493
+ },
+ "wilsons-storm-petrel/banking": {
+  "idx": 36,
+  "pose": "banking",
+  "faces": "left",
+  "mode": "mask",
+  "w": 291,
+  "h": 429,
+  "full_w": 291,
+  "full_h": 429
+ },
+ "imperial-shag/standing": {
+  "idx": 32,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 353,
+  "h": 535,
+  "full_w": 353,
+  "full_h": 535
+ },
+ "imperial-shag/flying": {
+  "idx": 27,
+  "pose": "flying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 314,
+  "full_w": 1807,
+  "full_h": 886
+ },
+ "imperial-shag/on-nest": {
+  "idx": 26,
+  "pose": "on-nest",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 623,
+  "full_w": 1589,
+  "full_h": 1547
+ },
+ "humpback-whale/breaching": {
+  "idx": 10,
+  "pose": "breaching",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 249,
+  "full_w": 1622,
+  "full_h": 630
+ },
+ "humpback-whale/fluke": {
+  "idx": 23,
+  "pose": "fluke",
+  "faces": "front",
+  "mode": "mask",
+  "w": 640,
+  "h": 229,
+  "full_w": 1077,
+  "full_h": 385
+ },
+ "humpback-whale/surfacing": {
+  "idx": 3,
+  "pose": "surfacing",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 134,
+  "full_w": 1701,
+  "full_h": 356
+ },
+ "macaroni-penguin/standing": {
+  "idx": 38,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 493,
+  "h": 640,
+  "full_w": 894,
+  "full_h": 1161
+ },
+ "macaroni-penguin/walking": {
+  "idx": 37,
+  "pose": "walking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 547,
+  "h": 640,
+  "full_w": 751,
+  "full_h": 879
+ },
+ "macaroni-penguin/front": {
+  "idx": 25,
+  "pose": "front",
+  "faces": "front",
+  "mode": "mask",
+  "w": 387,
+  "h": 640,
+  "full_w": 529,
+  "full_h": 875
+ },
+ "south-polar-skua/standing": {
+  "idx": 72,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 594,
+  "h": 640,
+  "full_w": 819,
+  "full_h": 883
+ },
+ "south-polar-skua/flying": {
+  "idx": 43,
+  "pose": "flying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 440,
+  "full_w": 955,
+  "full_h": 656
+ },
+ "southern-giant-petrel/sitting": {
+  "idx": 1,
+  "pose": "sitting",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 366,
+  "full_w": 1672,
+  "full_h": 957
+ },
+ "southern-giant-petrel/flying": {
+  "idx": 10,
+  "pose": "flying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 374,
+  "full_w": 1242,
+  "full_h": 725
+ },
+ "southern-giant-petrel/gliding": {
+  "idx": 25,
+  "pose": "gliding",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 288,
+  "full_w": 1520,
+  "full_h": 683
+ },
+ "adelie-penguin/standing": {
+  "idx": 19,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 426,
+  "h": 640,
+  "full_w": 662,
+  "full_h": 995
+ },
+ "adelie-penguin/walking": {
+  "idx": 43,
+  "pose": "walking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 415,
+  "h": 640,
+  "full_w": 602,
+  "full_h": 929
+ },
+ "adelie-penguin/front": {
+  "idx": 15,
+  "pose": "front",
+  "faces": "front",
+  "mode": "mask",
+  "w": 326,
+  "h": 640,
+  "full_w": 999,
+  "full_h": 1963
+ },
+ "south-polar-skua/sitting": {
+  "idx": 10,
+  "pose": "sitting",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 436,
+  "full_w": 1485,
+  "full_h": 1012
+ },
+ "pintado-petrel/flying": {
+  "idx": 9,
+  "pose": "flying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 364,
+  "h": 640,
+  "full_w": 546,
+  "full_h": 959
+ },
+ "pintado-petrel/swimming": {
+  "idx": 54,
+  "pose": "swimming",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 242,
+  "full_w": 1584,
+  "full_h": 598
+ },
+ "pintado-petrel/sitting": {
+  "idx": 13,
+  "pose": "sitting",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 295,
+  "full_w": 1483,
+  "full_h": 683
+ },
+ "light-mantled-albatross/flying": {
+  "idx": 31,
+  "pose": "flying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 557,
+  "full_w": 1104,
+  "full_h": 960
+ },
+ "light-mantled-albatross/gliding": {
+  "idx": 27,
+  "pose": "gliding",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 512,
+  "full_w": 832,
+  "full_h": 665
+ },
+ "light-mantled-albatross/banking": {
+  "idx": 56,
+  "pose": "banking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 425,
+  "full_w": 1593,
+  "full_h": 1057
+ },
+ "southern-fulmar/flying": {
+  "idx": 50,
+  "pose": "flying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 409,
+  "full_w": 1296,
+  "full_h": 829
+ },
+ "southern-fulmar/banking": {
+  "idx": 41,
+  "pose": "banking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 634,
+  "full_w": 1135,
+  "full_h": 1124
+ },
+ "southern-fulmar/swimming": {
+  "idx": 58,
+  "pose": "swimming",
+  "faces": "right",
+  "mode": "mask",
+  "w": 325,
+  "h": 122,
+  "full_w": 325,
+  "full_h": 122
+ },
+ "northern-giant-petrel/flying": {
+  "idx": 47,
+  "pose": "flying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 468,
+  "full_w": 1315,
+  "full_h": 961
+ },
+ "northern-giant-petrel/swimming": {
+  "idx": 65,
+  "pose": "swimming",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 307,
+  "full_w": 1082,
+  "full_h": 519
+ },
+ "northern-giant-petrel/standing": {
+  "idx": 20,
+  "pose": "standing",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 458,
+  "full_w": 1563,
+  "full_h": 1119
+ },
+ "gray-headed-albatross/flying": {
+  "idx": 40,
+  "pose": "flying",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 326,
+  "full_w": 1462,
+  "full_h": 745
+ },
+ "gray-headed-albatross/banking": {
+  "idx": 0,
+  "pose": "banking",
+  "faces": "right",
+  "mode": "mask",
+  "w": 489,
+  "h": 640,
+  "full_w": 761,
+  "full_h": 995
+ },
+ "gray-headed-albatross/from-below": {
+  "idx": 45,
+  "pose": "from-below",
+  "faces": "left",
+  "mode": "mask",
+  "w": 447,
+  "h": 561,
+  "full_w": 447,
+  "full_h": 561
+ },
+ "leopard-seal/lying": {
+  "idx": 11,
+  "pose": "lying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 219,
+  "full_w": 1727,
+  "full_h": 592
+ },
+ "leopard-seal/sleeping": {
+  "idx": 37,
+  "pose": "sleeping",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 321,
+  "full_w": 1151,
+  "full_h": 577
+ },
+ "leopard-seal/watching": {
+  "idx": 34,
+  "pose": "watching",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 221,
+  "full_w": 1408,
+  "full_h": 487
+ },
+ "antarctic-minke-whale/surfacing": {
+  "idx": 6,
+  "pose": "surfacing",
+  "faces": "right",
+  "mode": "mask",
+  "w": 550,
+  "h": 183,
+  "full_w": 550,
+  "full_h": 183
+ },
+ "antarctic-minke-whale/lunging": {
+  "idx": 2,
+  "pose": "lunging",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 316,
+  "full_w": 1489,
+  "full_h": 736
+ },
+ "crabeater-seal/lying": {
+  "idx": 20,
+  "pose": "lying",
+  "faces": "left",
+  "mode": "mask",
+  "w": 640,
+  "h": 213,
+  "full_w": 1175,
+  "full_h": 391
+ },
+ "crabeater-seal/head-up": {
+  "idx": 21,
+  "pose": "head-up",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 320,
+  "full_w": 1227,
+  "full_h": 613
+ },
+ "crabeater-seal/looking-back": {
+  "idx": 0,
+  "pose": "looking-back",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 424,
+  "full_w": 1588,
+  "full_h": 1052
+ },
+ "eriopis-connexa/walking": {
+  "idx": 26,
+  "pose": "walking",
+  "faces": "left",
+  "mode": "mask",
+  "w": 443,
+  "h": 314,
+  "full_w": 443,
+  "full_h": 314
+ },
+ "eriopis-connexa/top": {
+  "idx": 38,
+  "pose": "top",
+  "faces": "left",
+  "mode": "mask",
+  "w": 375,
+  "h": 372,
+  "full_w": 375,
+  "full_h": 372
+ },
+ "antarctic-limpet/top": {
+  "idx": 31,
+  "pose": "top",
+  "faces": "front",
+  "mode": "mask",
+  "w": 576,
+  "h": 640,
+  "full_w": 738,
+  "full_h": 820
+ },
+ "antarctic-limpet/side": {
+  "idx": 29,
+  "pose": "side",
+  "faces": "front",
+  "mode": "mask",
+  "w": 640,
+  "h": 406,
+  "full_w": 1026,
+  "full_h": 651
+ },
+ "antarctic-limpet/shell-inside": {
+  "idx": 21,
+  "pose": "shell-inside",
+  "faces": "front",
+  "mode": "mask",
+  "w": 441,
+  "h": 640,
+  "full_w": 1345,
+  "full_h": 1950
+ },
+ "antarctic-starfish/top": {
+  "idx": 1,
+  "pose": "top",
+  "faces": "front",
+  "mode": "mask",
+  "w": 640,
+  "h": 561,
+  "full_w": 1176,
+  "full_h": 1031
+ },
+ "antarctic-sun-starfish/top": {
+  "idx": 4,
+  "pose": "top",
+  "faces": "front",
+  "mode": "mask",
+  "w": 494,
+  "h": 636,
+  "full_w": 1070,
+  "full_h": 1374,
+  "fixed": "dark glove removed by colour threshold"
+ },
+ "salpa-thompsoni/single": {
+  "idx": 25,
+  "pose": "single",
+  "faces": "front",
+  "mode": "mask",
+  "w": 640,
+  "h": 322,
+  "full_w": 1035,
+  "full_h": 520
+ },
+ "salpa-thompsoni/chain": {
+  "idx": 3,
+  "pose": "chain",
+  "faces": "front",
+  "mode": "mask",
+  "w": 506,
+  "h": 640,
+  "full_w": 897,
+  "full_h": 1134
+ },
+ "clione-antarctica/swimming": {
+  "idx": 5,
+  "pose": "swimming",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 284,
+  "full_w": 1210,
+  "full_h": 537
+ },
+ "clione-antarctica/top": {
+  "idx": 6,
+  "pose": "top",
+  "faces": "front",
+  "mode": "mask",
+  "w": 485,
+  "h": 640,
+  "full_w": 802,
+  "full_h": 1058
+ },
+ "antarctic-krill/swimming": {
+  "idx": 11,
+  "pose": "swimming",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 242,
+  "full_w": 1797,
+  "full_h": 680
+ },
+ "antarctic-krill/curled": {
+  "idx": 6,
+  "pose": "curled",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 377,
+  "full_w": 1191,
+  "full_h": 701
+ },
+ "blackfin-icefish/resting": {
+  "idx": 0,
+  "pose": "resting",
+  "faces": "right",
+  "mode": "mask",
+  "w": 640,
+  "h": 272,
+  "full_w": 866,
+  "full_h": 368
+ }
+}

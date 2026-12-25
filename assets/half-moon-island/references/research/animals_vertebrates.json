@@ -1,0 +1,1101 @@
+[
+  {
+    "slug": "weddell-seal",
+    "common_name": "Weddell Seal",
+    "scientific_name": "Leptonychotes weddellii",
+    "inat_taxon_id": 41731,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native; the seal most likely to be seen here. The Antarctic Treaty visitor site guide lists it (with fur seal) as regularly hauling out, Wikipedia says the same, and a tour operator calls it the seal most often seen. 58 research-grade iNaturalist records within 6 km. No source gives counts or months for this island, and none says it breeds here.",
+    "where_seen": [
+      "Hauled out on the island's beaches (Wikipedia, Half Moon Island)",
+      "The visitor site guide, which covers the eastern end of the island, lists a 'Weddell and fur seal haul-out' as a key feature; the beaches there are raised cobble beaches along the centre and south-eastern end"
+    ],
+    "habitat_zones": [
+      "mudflat-or-beach",
+      "water-edge",
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Species in general: coastal Antarctic waters and fast ice, hauling out to rest, moult and pup. At this site: hauled out on the beaches, which the visitor guide describes as raised cobble beaches.",
+    "elevation_or_depth_range": "Sea level when hauled out; dives measured to 600 m (Animal Diversity Web) or 720 m (Australian Antarctic Program), lasting up to 45 to 60 minutes",
+    "size": {
+      "length_cm": 300,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "400-600 kg (adult)",
+      "notes": "By sex: Animal Diversity Web gives males 250-290 cm and females up to 350 cm; the Australian Antarctic Program says both sexes are about 300 cm and 400-500 kg; Wikipedia says males are usually about 500 kg or less and lighter than females. Females are the slightly larger sex. Pups 25-30 kg at birth. length_cm is the typical adult figure, not a maximum."
+    },
+    "appearance": "A large true seal, about 3 m long, with a head that looks small for its body and a short, upturned, cat-like mouth line. Back dappled grey and black (bluish-black to dark grey), belly mostly white to silver-grey; the coat often fades with age. Fore flippers are short for the body. Sexes look alike, females slightly larger. Pups have a grey first coat that is replaced by a dark coat after 3 to 4 weeks.",
+    "behaviour": [
+      "Placid and sedentary; hauled-out animals mostly lie still and tolerate approach without much apparent stress (Australian Antarctic Program).",
+      "Often lies on its side when ashore (Wikipedia).",
+      "Moves on land and ice with a slow humping motion; it cannot walk on its flippers (Animal Diversity Web; true seals in general cannot turn the hind flippers forward, per Wikipedia's Pinniped article).",
+      "Swims at about 5 to 7 knots using fore and hind flippers (Animal Diversity Web).",
+      "Usually alone or in small loose groups; Wikipedia describes small groups around ice cracks, Animal Diversity Web classes it as solitary.",
+      "Deep diver: to 600-720 m and up to 45-60 minutes (Animal Diversity Web; Australian Antarctic Program).",
+      "Vocal underwater rather than in air: falling whistles, chirp series, descending tones and male trills, audible through ice (Australian Antarctic Program; Wikipedia).",
+      "Feeds on fish, squid, octopus and prawns (Australian Antarctic Program)."
+    ],
+    "seasonality": "No month-by-month data found for Half Moon Island. Species in general: pups born early September to November, mating late November to December, moult around the start of summer (Wikipedia). At Ryder Bay, much further south on the Peninsula, sightings peak in summer but vary less through the year than other seals (Clarke et al. 2026). The site is visited in the austral summer, and the visitor guide treats the haul-out as a regular feature.",
+    "conservation_status": "Least Concern (IUCN; 2015 assessment, as cited on Wikipedia)",
+    "animation_notes": "INTERPRETATION: Place one to three animals lying well apart on the upper cobble beach or on a snow patch, a few metres above the waterline, not among the penguins. Model at about 3 m long. The idle loop is almost motionless: lying on side or belly, slow breathing, an occasional head lift and look around, a yawn, a slow scratch of the flank with a fore flipper, a roll onto the other side. If it moves, it should hunch forward caterpillar-style on its belly with fore flippers pressed in, a body length or two at a time, then rest. No walking on flippers. Its described calls are underwater ones, so keep it quiet on the beach. A second optional loop is a head surfacing just off the beach, then sliding under. Yawning, scratching and rolling are my suggestions for filling the idle loop and are not taken from the sources; check them against video.",
+    "facts": [
+      {
+        "text": "SITE: The Antarctic Treaty visitor site guide for Half Moon Island lists a Weddell and fur seal haul-out among the island's key features and names Weddell seal as one of two seals that regularly haul out.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SITE: Wikipedia's Half Moon Island article says Weddell and Antarctic fur seals regularly haul out on the beaches; it gives no months.",
+        "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+      },
+      {
+        "text": "SITE: A tour operator that lands here describes the Weddell seal as the seal it sees most often at Half Moon Island (operator page, not a survey).",
+        "source": "https://oceanwide-expeditions.com/to-do/experiences/half-moon-island"
+      },
+      {
+        "text": "SITE: 58 research-grade iNaturalist records within 6 km of the site centre, the highest count of any animal in this non-bird list.",
+        "source": "https://www.inaturalist.org/taxa/41731"
+      },
+      {
+        "text": "SITE: The beaches covered by the visitor guide are raised cobble beaches running along the centre and south-eastern end of the island.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SPECIES: Both sexes are about 3 m long and weigh roughly 400 to 500 kg according to the Australian Antarctic Program.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: Animal Diversity Web gives males 2.5 to 2.9 m and females up to 3.5 m, with mass 400 to 600 kg; females are the larger sex.",
+        "source": "https://animaldiversity.org/accounts/Leptonychotes_weddellii/"
+      },
+      {
+        "text": "SPECIES: Wikipedia gives 2.5 to 3.5 m and 400 to 600 kg, with males usually about 500 kg or less and lighter than females.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      {
+        "text": "SPECIES: Pups weigh about 25 to 30 kg at birth and reach 110 to 140 kg by the end of about six weeks of nursing; they can swim and haul out from one week old.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: The head is small for the body; the back is usually dappled grey and black and the belly mostly white.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: The face is often compared to a cat's because of the short, upturned mouth line and the whiskers; adults are bluish-black to dark grey above and light grey to silver below, and the coat often fades with age.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      {
+        "text": "SPECIES: On land and ice it moves with a slow humping motion; in water it swims at about 5 to 7 knots using fore and hind flippers.",
+        "source": "https://animaldiversity.org/accounts/Leptonychotes_weddellii/"
+      },
+      {
+        "text": "SPECIES: It is often seen lying on its side on land, and its fore flippers are short relative to body length.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      {
+        "text": "SPECIES: Described as placid and sedentary; it can be approached without much apparent stress.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: Dives have been measured to 600 m, and it can stay under for up to an hour.",
+        "source": "https://animaldiversity.org/accounts/Leptonychotes_weddellii/"
+      },
+      {
+        "text": "SPECIES: The Australian Antarctic Program gives dives as deep as 720 m and up to 45 minutes underwater.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: Both sexes vocalise underwater; described calls include a long high whistle that falls in tone, a run of repeated chirps, and a single slowly descending tone.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: Males sometimes produce trills, and the calls can be heard through the ice.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      {
+        "text": "SPECIES: Gathers in small groups around cracks and holes in the ice (no numbers given); Animal Diversity Web classes it as solitary.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      {
+        "text": "SPECIES: Eats mid-water and bottom-living fish, squid, octopus and prawns.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/"
+      },
+      {
+        "text": "SPECIES: Births run from early September to November, earlier at lower latitudes; mating is in late November and December; the coat is moulted around the beginning of summer.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      {
+        "text": "REGIONAL (not this site): In a 26-year sighting record at Ryder Bay, about 67.6 degrees South on the western Antarctic Peninsula, Weddell seals were seen most often in summer and varied less through the year than crabeater seals.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Least Concern; Wikipedia cites the 2015 assessment by Hückstädt.",
+        "source": "https://en.wikipedia.org/wiki/Weddell_seal"
+      }
+    ],
+    "sources": [
+      "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://oceanwide-expeditions.com/to-do/experiences/half-moon-island",
+      "https://www.inaturalist.org/taxa/41731",
+      "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/",
+      "https://animaldiversity.org/accounts/Leptonychotes_weddellii/",
+      "https://en.wikipedia.org/wiki/Weddell_seal",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf",
+      "https://en.wikipedia.org/wiki/Pinniped"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. No counts, months or exact haul-out spot were found for this island; 'regular haul-out' rests on the Treaty visitor guide, Wikipedia and a tour operator page. Size figures differ slightly between sources (Animal Diversity Web gives males shorter than females; the Australian Antarctic Program gives both about 3 m). Dive maxima differ (600 m vs 720 m). The Ryder Bay seasonality is from about 67.6 degrees South, far south of this island at about 62.6 degrees South, so use it only as a regional guide. The Australian Antarctic Program page says the species stays near fast ice; beach haul-outs in the South Shetlands are documented here only through the site sources. IUCN year taken from Wikipedia's citation, not from the IUCN site."
+  },
+  {
+    "slug": "antarctic-fur-seal",
+    "common_name": "Antarctic Fur Seal",
+    "scientific_name": "Arctocephalus gazella",
+    "inat_taxon_id": 41751,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native; a regular haul-out species according to the Antarctic Treaty visitor site guide and Wikipedia; 34 research-grade iNaturalist records within 6 km. The visitor guide lists it only as hauling out, not breeding. No counts or months were found for this island; elsewhere in the South Shetlands the animals ashore are mostly males and numbers peak in February to mid-March.",
+    "where_seen": [
+      "Raised beach along the southern shore, where the visitor site guide warns that fur seals lie camouflaged in the landscape",
+      "Hauled out on the island's beaches (Wikipedia, Half Moon Island)"
+    ],
+    "habitat_zones": [
+      "mudflat-or-beach",
+      "rocks-and-cliffs",
+      "grass-and-low-plants",
+      "water-edge",
+      "open-water"
+    ],
+    "habitat": "Species in general: spends much of its time at sea; ashore it prefers rocky ground but also uses beaches and vegetated areas (Animal Diversity Web). At this site: raised cobble beaches, where it lies among rocks and low vegetation and is easy to overlook.",
+    "elevation_or_depth_range": "Sea level to the raised beaches when ashore; foraging dives typically about 30 m, maximum 350 m (males) and 210 m (females)",
+    "size": {
+      "length_cm": 180,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males about 133 kg; females about 34 kg",
+      "notes": "By sex: males average 180 cm (up to 200 cm) and 133 kg; females average 129 cm (up to 140 cm) and 34 kg (Animal Diversity Web; Wikipedia). length_cm is the male figure because animals hauled out in the South Shetlands in late summer are mostly males (Lions Rump study). Pups average 67 cm and under 6 kg at birth, but breeding is not recorded here."
+    },
+    "appearance": "A mid-sized eared seal with a pointed muzzle, prominent external ears, a fairly long neck and very long whiskers (35 to 50 cm in adult males). Adult males are dark brown to greyish brown with a heavy grizzled mane; females and juveniles are much smaller and paler, almost grey, with a lighter chest and underside. A rare creamy white to yellowish (leucistic) form occurs. Resting animals blend into the landscape, according to the visitor guide.",
+    "behaviour": [
+      "Walks and gallops on all four flippers with the hind flippers turned forward, head and neck swaying; it does not hunch along like a true seal (Wikipedia, Pinniped article, for eared seals in general).",
+      "Fast and agile ashore: up to 20 km/h on smooth ground and quicker than a person over slippery rock (Animal Diversity Web).",
+      "Swims with wing-like strokes of the fore flippers (Wikipedia, Pinniped article).",
+      "Lies camouflaged among rocks and vegetation on the raised beach, which is why the visitor guide asks for special care (Antarctic Treaty site guide).",
+      "Males roar as a threat and give a 'huff-chuff' call (Animal Diversity Web).",
+      "Elsewhere in the South Shetlands hauled-out animals are mostly adult males that gather in late summer to moult (Lions Rump study; Wikipedia).",
+      "Feeds at sea, mainly on krill in this region, diving at night (Wikipedia)."
+    ],
+    "seasonality": "No month data for Half Moon Island itself. At Cape Lions Rump, King George Island (same island group), fur seals haul out mainly December to March and peak from February to mid-March (Grebieniow et al. 2020); along the Peninsula males gather to moult in late summer and early autumn (Wikipedia). Expect few or none early in the summer and most late in the season; this is an inference from nearby sites.",
+    "conservation_status": "Endangered (IUCN; moved from Least Concern in April 2026, as reported on Wikipedia). Older pages such as Animal Diversity Web still show Least Concern.",
+    "animation_notes": "INTERPRETATION: Late-summer animal. Scatter two to eight males over the raised cobble beach and among low rocks and moss, each a few metres from the next, most of them asleep and hard to spot. Male body about 1.8 m; clearly smaller and slimmer than the Weddell seal. Idle loop: lying or sitting propped on the fore flippers, resting. Alert loop: rises on the fore flippers, head and neck swaying, with a huff-chuff call or a roar toward a neighbour. Movement loop: a four-flippered walk with the hind flippers tucked forward under the body, which can speed up to a run far quicker than any true seal. In the water, wing-like strokes of the fore flippers. Use few or none in scenes set early in the summer. Exact resting postures, sparring and group spacing are my suggestions, not taken from the sources; check them against site photos.",
+    "facts": [
+      {
+        "text": "SITE: The Antarctic Treaty visitor site guide lists fur seal as one of two seals that regularly haul out on Half Moon Island and names the Weddell and fur seal haul-out as a key feature.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SITE: The visitor guide warns that fur seals camouflage themselves in the surrounding landscape on the raised beach of the southern shore and asks visitors to take special care there.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SITE: Wikipedia's Half Moon Island article says Antarctic fur seals regularly haul out on the beaches.",
+        "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+      },
+      {
+        "text": "SITE: 34 research-grade iNaturalist records within 6 km of the site centre.",
+        "source": "https://www.inaturalist.org/taxa/41751"
+      },
+      {
+        "text": "SITE: The visitor guide's list of confirmed breeders contains only birds; fur seals appear only under seals that haul out.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "REGIONAL (South Shetland Islands, not this island): At Cape Lions Rump on King George Island, fur seals hauled out mainly from December to March over seven summers, with peak numbers from February to mid-March and a highest single count of 3,487 on 27 February 2016.",
+        "source": "https://link.springer.com/article/10.1007/s00300-020-02694-3"
+      },
+      {
+        "text": "REGIONAL (South Shetland Islands, not this island): The animals ashore at Lions Rump were mainly adult males, with females and young of the year only occasional, and moulting was observed.",
+        "source": "https://link.springer.com/article/10.1007/s00300-020-02694-3"
+      },
+      {
+        "text": "REGIONAL: Leucistic (pale-coated) fur seals were recorded 47 times in seven seasons at Lions Rump and usually stayed ashore about one day.",
+        "source": "https://link.springer.com/article/10.1007/s00300-020-02694-3"
+      },
+      {
+        "text": "REGIONAL: Adult and subadult males may form groups while moulting along the Antarctic Peninsula in late summer and early autumn.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+      },
+      {
+        "text": "REGIONAL (not this site): At Ryder Bay, about 67.6 degrees South, fur seals were present roughly February to June with a peak in March.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: Males average 180 cm and 133 kg, females 129 cm and 34 kg; males are four to five times heavier and about one and a half times longer.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_gazella/"
+      },
+      {
+        "text": "SPECIES: Wikipedia gives males up to 2 m with a mean weight of 133 kg and females up to 1.4 m with a mean weight of 34 kg.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+      },
+      {
+        "text": "SPECIES: Adult males are dark brown; females and juveniles are paler, almost grey with lighter undersides; the muzzle is pointed, the neck long, and the external ears are prominent.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+      },
+      {
+        "text": "SPECIES: Bulls carry a heavy grizzled mane and the longest whiskers of any pinniped, up to about 45 cm; females often have a white to grey chest and neck.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_gazella/"
+      },
+      {
+        "text": "SPECIES: About 1 pup in 100 is leucistic, with creamy white to yellowish-white fur.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_gazella/"
+      },
+      {
+        "text": "SPECIES (eared seals in general): Fur seals can turn the hind flippers forward under the body and walk on all fours, swaying the head and neck to build momentum.",
+        "source": "https://en.wikipedia.org/wiki/Pinniped"
+      },
+      {
+        "text": "SPECIES (eared seals in general): They swim with the large fore flippers in a wing-like stroke with a glide between strokes; the hind flippers steer.",
+        "source": "https://en.wikipedia.org/wiki/Pinniped"
+      },
+      {
+        "text": "SPECIES: On land it can cross slippery rocks faster than a person and reach up to 20 km/h on smooth ground.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_gazella/"
+      },
+      {
+        "text": "SPECIES: Males give a threatening roar and a 'huff-chuff' call; females give a high-pitched call that their pups learn.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_gazella/"
+      },
+      {
+        "text": "SPECIES: In the Atlantic sector the diet is mainly Antarctic krill; feeding dives are made at night.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+      },
+      {
+        "text": "SPECIES: Typical foraging dives are about 30 m deep and about two minutes long; maximum depths are 350 m for males and 210 m for females.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_gazella/"
+      },
+      {
+        "text": "SPECIES: Breeding (not at this site): males set up territories in October to early November and females arrive in December; pups are weaned at about four months.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+      },
+      {
+        "text": "SPECIES: Wikipedia reports that the IUCN moved the species from Least Concern to Endangered in April 2026, citing a fall in mature animals from about 2,187,000 in 1999 to 944,000 in 2025.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+      }
+    ],
+    "sources": [
+      "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://www.inaturalist.org/taxa/41751",
+      "https://link.springer.com/article/10.1007/s00300-020-02694-3",
+      "https://en.wikipedia.org/wiki/Antarctic_fur_seal",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf",
+      "https://animaldiversity.org/accounts/Arctocephalus_gazella/",
+      "https://en.wikipedia.org/wiki/Pinniped"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. Timing and sex composition at Half Moon Island are inferred from Cape Lions Rump (King George Island) and general Peninsula statements; no counts for this island were found. The walking-on-all-fours description comes from Wikipedia's general Pinniped article, since the species pages fetched did not describe gait. Conservation status is in flux: Wikipedia reports an April 2026 uplisting to Endangered, which I could not confirm on the IUCN site itself (fetch limit reached); Animal Diversity Web's Least Concern and its population of four to seven million are older. Whisker length differs slightly between sources (up to 45 cm vs 35-50 cm)."
+  },
+  {
+    "slug": "southern-elephant-seal",
+    "common_name": "Southern Elephant Seal",
+    "scientific_name": "Mirounga leonina",
+    "inat_taxon_id": 41729,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native; an occasional rather than regular visitor on the evidence found. Wikipedia says it has 'been recorded', a tour operator lists it as possible, and the Treaty visitor guide does not list it among regular haul-outs. 26 research-grade iNaturalist records within 6 km suggest visitors do meet it fairly often. No breeding is reported here.",
+    "where_seen": [],
+    "habitat_zones": [
+      "mudflat-or-beach",
+      "water-edge",
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Species in general: at sea for most of the year; ashore on beaches only to breed, pup and moult (Animal Diversity Web). At this site the specific beach is not documented.",
+    "elevation_or_depth_range": "Sea level when ashore; dives usually 300-800 m, record 2,388 m",
+    "size": {
+      "length_cm": 280,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males 1,500-3,700 kg; females 350-900 kg",
+      "notes": "By sex (Wikipedia): bulls 420-580 cm and 1,500-3,700 kg; females 260-300 cm and 350-900 kg, exceptionally 370 cm and 1,000 kg. Animal Diversity Web gives males up to 600 cm and females 'just above 2 m', which is shorter than other sources. length_cm (280) is a typical adult female; which sex and age class turns up at Half Moon Island is not documented, so check photos before choosing a model. Weaned pups average 120 kg."
+    },
+    "appearance": "An enormous torpedo-shaped seal with short brown fur, wide rear flippers and large, round, black eyes. Adult bulls are several times heavier than cows and have a large trunk-like nose (proboscis) and a scarred neck. During the summer moult hair and outer skin are shed, exposing grey skin. Pups are born black.",
+    "behaviour": [
+      "Cumbersome on land: heaves forward on its belly, propped on the front flippers, in short bursts of up to about 8 km/h, then collapses to rest (Wikipedia; Australian Antarctic Program).",
+      "Hauls out in summer to moult hair and skin, January to April (Australian Antarctic Program).",
+      "Gathers in groups only on land, for breeding and moulting; otherwise solitary at sea (Animal Diversity Web; Wikipedia).",
+      "Spends much of the day inert (daytime torpor) (Animal Diversity Web).",
+      "Males rear up and give a loud coughing roar through the proboscis; pups bark or yap (Animal Diversity Web; Wikipedia).",
+      "At sea it is propelled by the hind flippers and dives for about 30 minutes at a time to 300-800 m (Wikipedia; Australian Antarctic Program)."
+    ],
+    "seasonality": "No month data for Half Moon Island. Species in general: breeds late September to early November at subantarctic colonies and hauls out to moult January to April (Australian Antarctic Program). At Ryder Bay on the Peninsula it is present about November to June, most often in the summer moult (Clarke et al. 2026).",
+    "conservation_status": "Least Concern (IUCN; 2015 assessment, as cited on Wikipedia)",
+    "animation_notes": "INTERPRETATION: Optional mid to late summer extra. Place one animal, or two or three lying pressed together, on the beach just above the tide line. Use a female or young male about 2.8 m long unless site photos show big bulls. Idle loop: lying flat and inert for long periods (the sources describe daytime torpor), slow breathing, patchy moulting coat showing grey skin. Occasional loop: props itself up on the front flippers, opens the mouth and gives a coughing roar at a neighbour, then slumps. Movement, used rarely: a short belly-heave of a few metres propped on the front flippers. Do not show harems or fighting bulls, which belong to spring breeding colonies elsewhere. Lying pressed together and the details of the idle loop are my suggestions, not taken from the sources.",
+    "facts": [
+      {
+        "text": "SITE: Wikipedia's Half Moon Island article says southern elephant seals have been recorded on the island, without frequency or timing.",
+        "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+      },
+      {
+        "text": "SITE: A tour operator lists southern elephant seals as a possible sighting at Half Moon Island, after Weddell seals (operator page).",
+        "source": "https://oceanwide-expeditions.com/to-do/experiences/half-moon-island"
+      },
+      {
+        "text": "SITE: 26 research-grade iNaturalist records within 6 km of the site centre.",
+        "source": "https://www.inaturalist.org/taxa/41729"
+      },
+      {
+        "text": "SITE: The Antarctic Treaty visitor site guide names only fur seal and Weddell seal as regularly hauling out; elephant seal is not listed.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SPECIES: Bulls are 4.2 to 5.8 m long and 1,500 to 3,700 kg; females are 2.6 to 3 m and 350 to 900 kg, with a maximum female of 3.7 m and 1,000 kg.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      },
+      {
+        "text": "SPECIES: The Australian Antarctic Program gives adult males up to 3,000 kg and females 300 to 900 kg just before pupping; pups are about 40 kg at birth and average 120 kg when weaned at 24 days.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/"
+      },
+      {
+        "text": "SPECIES: Animal Diversity Web gives males up to 6 m and over 3,700 kg.",
+        "source": "https://animaldiversity.org/accounts/Mirounga_leonina/"
+      },
+      {
+        "text": "SPECIES: Males are much larger and grow a proboscis; older males have scarred necks. The fur is short and brown, moulting exposes grey skin, and the body is torpedo-shaped with wide rear flippers.",
+        "source": "https://animaldiversity.org/accounts/Mirounga_leonina/"
+      },
+      {
+        "text": "SPECIES: The eyes are large, round and black; pups are born with black fur.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      },
+      {
+        "text": "SPECIES: The hind limbs are of no use on land, so the animal props itself on its front flippers; it can reach about 8 km/h over short distances.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      },
+      {
+        "text": "SPECIES: Described as big and cumbersome on land.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/"
+      },
+      {
+        "text": "SPECIES: In water the hind flippers provide the thrust and the front flippers are used little.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      },
+      {
+        "text": "SPECIES: Animals come ashore from January to April to moult hair and skin; breeding is in spring, late September to early November.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/"
+      },
+      {
+        "text": "SPECIES: Large gatherings happen only on land, for pupping, mating and moulting; the species also shows daytime torpor.",
+        "source": "https://animaldiversity.org/accounts/Mirounga_leonina/"
+      },
+      {
+        "text": "SPECIES: Challenging males roar through the proboscis and rear up; losers give high-pitched cries.",
+        "source": "https://animaldiversity.org/accounts/Mirounga_leonina/"
+      },
+      {
+        "text": "SPECIES: The male call is described as a coughing roar used for recognition and to judge size; newborn pups bark or yap.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      },
+      {
+        "text": "SPECIES: Most dives last about 30 minutes to 300-800 m, with only about two minutes at the surface between dives.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/"
+      },
+      {
+        "text": "SPECIES: The deepest recorded dive is 2,388 m.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      },
+      {
+        "text": "SPECIES: Eats squid and fish.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/"
+      },
+      {
+        "text": "REGIONAL (not this site): At Ryder Bay, about 67.6 degrees South, elephant seals were present from about November to June and most often seen during the summer moult.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Least Concern; Wikipedia cites a 2015 assessment.",
+        "source": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://oceanwide-expeditions.com/to-do/experiences/half-moon-island",
+      "https://www.inaturalist.org/taxa/41729",
+      "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+      "https://en.wikipedia.org/wiki/Southern_elephant_seal",
+      "https://www.antarctica.gov.au/about-antarctica/animals/seals/elephant-seal/",
+      "https://animaldiversity.org/accounts/Mirounga_leonina/",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. Site status rests on a single Wikipedia sentence, a tour operator page and the iNaturalist count; no named beach, count, month or age class was found, so where_seen is empty. Wallowing or huddling during the moult is widely described but was not on the pages fetched, so it is given only as interpretation. Female length conflicts between Wikipedia (2.6-3 m) and Animal Diversity Web ('just above 2 m'); male maximum weight differs (3,000 kg vs 3,700 kg). The Australian Antarctic Program page speaks of moulting on sub-Antarctic islands; Peninsula timing is from Ryder Bay, far to the south."
+  },
+  {
+    "slug": "humpback-whale",
+    "common_name": "Humpback Whale",
+    "scientific_name": "Megaptera novaeangliae",
+    "inat_taxon_id": 41566,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native summer visitor to the surrounding waters, seen from ship or shore rather than at the beach. A tour operator calls it 'not uncommon' around the island and Wikipedia says unnamed whales often patrol the shores; 7 research-grade iNaturalist records within 6 km. No survey data for this site were found.",
+    "where_seen": [
+      "Waters around the island (tour operator page); Wikipedia says whales are often seen patrolling the shores"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Species in general: cold, krill-rich feeding waters in summer and warm low-latitude breeding waters in winter. At this site: the strait and bays around the island (Half Moon Island lies in McFarlane Strait between Livingston and Greenwich Islands).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 1500,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to about 40 tonnes",
+      "notes": "By sex: adults 1,400-1,700 cm, with females usually 100-150 cm longer than males; no separate weights by sex were found. Flippers about one third of body length (about 5 m on a 15 m whale, by calculation); flukes up to about 5.5 m across. Calves about 430 cm and 680 kg at birth (Wikipedia)."
+    },
+    "appearance": "A stout, stocky, mostly black whale with extremely long flippers, about a third of the body length and partly white, and broad flukes with a serrated trailing edge, pointed tips and an individually unique pattern on the underside. Southern Hemisphere animals show more white on flippers and belly. When it dives it typically lifts the flukes clear, showing the underside.",
+    "behaviour": [
+      "Surfacing sequence: several breaths, then the tail flukes are raised to show the underside as it goes down; summer dives are usually five minutes or less (Wikipedia).",
+      "Active at the surface: breaching, tail slapping (lobtailing), flipper slapping and peduncle throws (Wikipedia; Australian Antarctic Program).",
+      "Rests lying horizontally at the surface (Wikipedia).",
+      "Slow swimmer, cruising at roughly 8 to 15 km/h (Wikipedia).",
+      "Feeds on krill here; gulps prey after lunging, and can blow rings or curtains of bubbles to corral it (bubble-net feeding) (NOAA; Australian Antarctic Program).",
+      "Group size varies from single animals to feeding gatherings of up to 200 in the Southern Hemisphere (Wikipedia).",
+      "Males sing songs that are usually under 10 minutes but may be repeated for hours, thought to advertise to females (Australian Antarctic Program)."
+    ],
+    "seasonality": "No month data for Half Moon Island. Species in general: feeds in cold waters in summer and breeds near the equator in winter (Wikipedia). At Ryder Bay on the western Peninsula, sightings run December to May and peak in February (Clarke et al. 2026); Wikipedia notes dense late-autumn concentrations in Wilhelmina Bay.",
+    "conservation_status": "Least Concern (IUCN, 2018 assessment, as cited on Wikipedia)",
+    "animation_notes": "INTERPRETATION: A distant, occasional event out in the strait, several hundred metres or more from the beach, never close inshore among the penguins. One or two animals, sometimes a cow with calf. Loop: a blow, the black back rolling through, repeated a few times, then the flukes (up to about 5.5 m across) lift clear showing the patterned underside and slide under; nothing for up to five minutes; repeat further along. Rare variants: a flipper slap, a tail slap (lobtail), or a full breach. For feeding, a lunge up through the surface with the mouth open. Scale at about 15 m. Distance from shore, the number of breaths between dives and the look of the blow were not sourced, so match them to video reference.",
+    "facts": [
+      {
+        "text": "SITE: A tour operator says humpback whales are not uncommon in the waters around Half Moon Island (operator page; no months or locations given).",
+        "source": "https://oceanwide-expeditions.com/to-do/experiences/half-moon-island"
+      },
+      {
+        "text": "SITE: Wikipedia's Half Moon Island article says whales are often seen patrolling the shores, without naming species.",
+        "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+      },
+      {
+        "text": "SITE: 7 research-grade iNaturalist records within 6 km of the site centre.",
+        "source": "https://www.inaturalist.org/taxa/41566"
+      },
+      {
+        "text": "SPECIES: Adults are 14 to 17 m long (14-15 m is typical) and weigh up to 40 tonnes; females are usually 1 to 1.5 m longer than males.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: The Australian Antarctic Program gives about 15 m and 40 tonnes, with females slightly larger.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/humpback-whale/"
+      },
+      {
+        "text": "SPECIES: Each flipper is about one third of the body length.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: The body is mostly black with varying white on the flippers, belly and underside of the flukes; Southern Hemisphere animals tend to have more white.",
+        "source": "https://www.fisheries.noaa.gov/species/humpback-whale"
+      },
+      {
+        "text": "SPECIES: The flukes are up to 18 feet (about 5.5 m) wide, serrated along the trailing edge and pointed at the tips, with a pattern unique to each whale.",
+        "source": "https://www.fisheries.noaa.gov/species/humpback-whale"
+      },
+      {
+        "text": "SPECIES: Stout and stocky with very long flippers, and a much slower swimmer than blue, sei or minke whales.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/humpback-whale/"
+      },
+      {
+        "text": "SPECIES: When it dives it typically raises the tail flukes, showing the underside.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: Dives usually last no more than five minutes in summer.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: Surface behaviour includes breaching, lobtailing, flipper slapping and peduncle throws; resting animals lie horizontally at the surface.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: Cruising speed is 7.9 to 15.1 km/h.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: Feeds by filtering krill and small fish through baleen; in bubble-net feeding it blows curtains of bubbles to concentrate prey and then lunges up through the net.",
+        "source": "https://www.fisheries.noaa.gov/species/humpback-whale"
+      },
+      {
+        "text": "SPECIES: In Antarctic waters the food is krill.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/humpback-whale/"
+      },
+      {
+        "text": "REGIONAL (Antarctic Peninsula, not this site): Krill and humpbacks are abundant along the western Antarctic Peninsula in late autumn, especially in Wilhelmina Bay, where a May 2009 study counted 5.1 whales per square kilometre.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: Foraging gatherings in the Southern Hemisphere can number up to 200 animals.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "SPECIES: Males sing; a song is usually under 10 minutes but may be repeated for hours, and is thought to be mainly advertisement to females.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/humpback-whale/"
+      },
+      {
+        "text": "REGIONAL (not this site): At Ryder Bay, about 67.6 degrees South, humpbacks were seen December to May with a peak in February.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Least Concern as of the 2018 assessment, with about 135,000 whales worldwide.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      }
+    ],
+    "sources": [
+      "https://oceanwide-expeditions.com/to-do/experiences/half-moon-island",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://www.inaturalist.org/taxa/41566",
+      "https://en.wikipedia.org/wiki/Humpback_whale",
+      "https://www.antarctica.gov.au/about-antarctica/animals/whales/humpback-whale/",
+      "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. Presence at the site rests on a tour operator page, an unspecific Wikipedia sentence and 7 iNaturalist records; where exactly whales pass (the bay, the strait, offshore) and in which months is not documented. Blow shape and height were not found on any fetched page and are left unsourced. Weight by sex was not found. Bubble-net feeding is described from the species in general (NOAA); I did not find a source confirming it at this site. Ryder Bay seasonality is from about 67.6 degrees South."
+  },
+  {
+    "slug": "leopard-seal",
+    "common_name": "Leopard Seal",
+    "scientific_name": "Hydrurga leptonyx",
+    "inat_taxon_id": 41724,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native but rarely seen by visitors here: the only site evidence is 4 research-grade iNaturalist records within 6 km. It is not mentioned by the Treaty visitor guide, Wikipedia's site article or the tour operator page. A solitary pack-ice predator that sometimes stays near penguin colonies.",
+    "where_seen": [],
+    "habitat_zones": [
+      "open-water",
+      "underwater",
+      "water-edge"
+    ],
+    "habitat": "Species in general: Antarctic pack ice and the water around it, resting on ice floes; some reach subantarctic islands (Australian Antarctic Program). At this site: most plausibly in the water off the penguin landing beaches or resting on a drifting ice floe; this placement is inferred, not documented.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 300,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males about 320 kg; females about 370 kg (large females over 500 kg)",
+      "notes": "By sex (Australian Antarctic Program): males about 280 cm and 320 kg; females about 300 cm and 370 kg, large females over 350 cm and 500 kg. Animal Diversity Web: males to 300 cm and 300 kg, females to 380 cm and 500 kg. Females are the larger sex. Newborn pups about 120 cm and 30 kg."
+    },
+    "appearance": "Long and slender with a large head, a long snout, massive jaws with very long canine teeth, and long fore flippers. Countershaded: silver to dark grey above and white to light grey below, with dark and light leopard-like spots over the body. Females are the bigger sex.",
+    "behaviour": [
+      "Solitary (all three species sources).",
+      "Rests on ice floes; much less agile on ice than in water (Australian Antarctic Program; Animal Diversity Web).",
+      "Swims with large fore flippers, steering and turning sharply like a sea lion (Wikipedia).",
+      "Lurks nearly submerged along ice edges and off penguin colonies, catches penguins as they enter the water and thrashes them on the surface (Wikipedia; Australian Antarctic Program).",
+      "Also strains krill through its teeth (Wikipedia).",
+      "Males call loudly underwater for many hours a day in summer with trills and hoots, hanging upside down and rocking (Wikipedia)."
+    ],
+    "seasonality": "No data for Half Moon Island. On the Peninsula at Ryder Bay it is present all year with no clear peak (Clarke et al. 2026). Pups are born on sea ice in November and mating is in December to January (Australian Antarctic Program; Wikipedia).",
+    "conservation_status": "Least Concern (IUCN; 2015 assessment, as cited on Wikipedia)",
+    "animation_notes": "INTERPRETATION: A rare, single animal; most visits should not show one. Option A: lying alone on a small ice floe drifting in the bay, long body stretched out, large head raised and turned slowly, then lowered; it slides off the floe into the water. Option B: a head cruising almost fully submerged along the shore off the place where penguins enter the water, sinking and reappearing. About 3 m long. Keep it solitary, and keep it off the cobble beach unless a site photo shows one there. The floe poses and the reaction of penguins are my suggestions, not taken from the sources.",
+    "facts": [
+      {
+        "text": "SITE: 4 research-grade iNaturalist records within 6 km of the site centre; this is the only evidence found for the species at Half Moon Island.",
+        "source": "https://www.inaturalist.org/taxa/41724"
+      },
+      {
+        "text": "SITE: The Antarctic Treaty visitor site guide does not list leopard seal among the seals that regularly haul out here.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SPECIES: Males are about 2.8 m and 320 kg and females about 3.0 m and 370 kg; large females may exceed 3.5 m and 500 kg.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/"
+      },
+      {
+        "text": "SPECIES: Animal Diversity Web gives males up to 3 m and about 300 kg and females up to 3.8 m and 500 kg.",
+        "source": "https://animaldiversity.org/accounts/Hydrurga_leptonyx/"
+      },
+      {
+        "text": "SPECIES: Wikipedia gives an overall range of 2.4 to 3.5 m and 200 to 600 kg, with females up to 50 percent larger.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      {
+        "text": "SPECIES: The body is slender with long fore flippers and a large head; the jaws hold very long canines and complex pointed molars.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/"
+      },
+      {
+        "text": "SPECIES: The coat is countershaded: silver to dark grey with leopard-like spots above, white to light grey below.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      {
+        "text": "SPECIES: Solitary, living on and around the pack ice, including ice floes.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/"
+      },
+      {
+        "text": "SPECIES: Much more agile in the water than on ice, and spends much of its time in the water.",
+        "source": "https://animaldiversity.org/accounts/Hydrurga_leptonyx/"
+      },
+      {
+        "text": "SPECIES: The fore flippers are very large for a true seal and are used for steering and agile hunting, in a way similar to sea lions.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      {
+        "text": "SPECIES: It patrols near ice edges almost fully submerged, waiting for penguins to enter the water, seizes one and beats it against the surface.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      {
+        "text": "SPECIES: It chases or grabs penguins in the water and thrashes them back and forth; some individuals stay near penguin colonies to hunt.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/"
+      },
+      {
+        "text": "SPECIES: Krill is taken by suction and strained through the teeth; Animal Diversity Web calls krill the primary food.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      {
+        "text": "SPECIES: Diet also includes penguins, fish, squid and the pups of other seals.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/"
+      },
+      {
+        "text": "SPECIES: Males give loud underwater calls for many hours a day in the austral summer, hanging upside down and rocking; the calls are trills and hoots.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      {
+        "text": "SPECIES: A single pup is born on sea ice in November; mating follows in December to January.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/"
+      },
+      {
+        "text": "REGIONAL (not this site): At Ryder Bay, about 67.6 degrees South, leopard seals showed no clear seasonal peak and were only slightly less often seen in July to September.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Least Concern; Wikipedia cites the 2015 assessment.",
+        "source": "https://en.wikipedia.org/wiki/Leopard_seal"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/41724",
+      "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+      "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seal/",
+      "https://animaldiversity.org/accounts/Hydrurga_leptonyx/",
+      "https://en.wikipedia.org/wiki/Leopard_seal",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. Site presence rests only on 4 iNaturalist records; no place, month or behaviour is documented for this island, so where_seen is empty and placement is interpretation. Sources disagree on what the seal does with penguins: the Australian Antarctic Program says it thrashes prey until the skin peels away, while Wikipedia says reports of skinning are incorrect; the thrashing itself is agreed. Size figures vary between sources. Population estimates on Wikipedia conflict (35,000 vs 220,000-440,000)."
+  },
+  {
+    "slug": "antarctic-minke-whale",
+    "common_name": "Antarctic Minke Whale",
+    "scientific_name": "Balaenoptera bonaerensis",
+    "inat_taxon_id": 41549,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native; rarely seen by visitors here. The only site evidence is 2 research-grade iNaturalist records within 6 km; no site source names the species. It is a small, fast whale tied to pack ice, so it is seen far less often than the humpback.",
+    "where_seen": [],
+    "habitat_zones": [
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Species in general: circumpolar in the Southern Ocean with a strong liking for open pack ice in summer, breathing in leads and cracks (Wikipedia; Australian Antarctic Program). At this site: the open water of the strait and bays; not documented in detail.",
+    "elevation_or_depth_range": "Feeding dives shallower than 40 m at night and deeper than 100 m by day (Wikipedia)",
+    "size": {
+      "length_cm": 880,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males about 6.9 tonnes; females about 8.1 tonnes (averages)",
+      "notes": "By sex (Wikipedia): males average 836-860 cm and 6.85 tonnes, females 889-890 cm and 8.11 tonnes; maxima 963 cm (male) and 1,022 cm (female). Females are larger. Flukes about 2.6-2.7 m wide. Calves about 2.7 m at birth."
+    },
+    "appearance": "A small baleen whale, dark grey above and clean white below, with a prominent, upright, hooked dorsal fin about two thirds of the way along the back. Flippers are narrow, pointed and plain light grey, with no white band. A little over half the length of a humpback.",
+    "behaviour": [
+      "Curious: circles small boats and comes up to moving ships, then speeds away (Australian Antarctic Program).",
+      "Blow can be prominent in calm, cold conditions (Wikipedia).",
+      "Spyhops in cracks in the ice to breathe (Wikipedia).",
+      "Feeds on krill by lunging onto its side, then makes a run of short dives followed by one of up to 14 minutes (Wikipedia).",
+      "Usually alone, in pairs or small groups, average about 2.4 (Wikipedia).",
+      "Fast: typically about 1.9 m per second, with bursts to 30 km/h (Wikipedia).",
+      "Makes the underwater 'bio-duck' pulse sound (Wikipedia)."
+    ],
+    "seasonality": "No data for Half Moon Island. At Ryder Bay on the Peninsula most sightings are November to April (Clarke et al. 2026). Many migrate to warmer waters to breed in winter, though some stay in the ice (Australian Antarctic Program).",
+    "conservation_status": "Near Threatened (IUCN, 2018 assessment, as cited on Wikipedia). The Australian Antarctic Program page, which treats minkes together, says least concern.",
+    "animation_notes": "INTERPRETATION: A rare extra; most scenes should not include it. One or two animals in open water off the island, best near drifting brash ice or beside a small boat. Loop: a quick roll at the surface showing the dark back and the hooked fin, with a blow that is visible in calm cold air, repeated 2 to 15 times as short dives, then gone for up to 14 minutes. Near a boat, it circles or passes close alongside, or lifts the head vertically for a look (spyhop), then speeds away. About 8.5 to 9 m long, a little over half the length of a humpback. I have assumed the tail stays under water on the dive; the sources did not say, so check video.",
+    "facts": [
+      {
+        "text": "SITE: 2 research-grade iNaturalist records within 6 km of the site centre; this is the only evidence found for the species at Half Moon Island.",
+        "source": "https://www.inaturalist.org/taxa/41549"
+      },
+      {
+        "text": "SITE: Wikipedia's Half Moon Island article says whales are often seen patrolling the shores but names no species.",
+        "source": "https://en.wikipedia.org/wiki/Half_Moon_Island"
+      },
+      {
+        "text": "SPECIES: At physical maturity females average 8.9 m and males 8.6 m; one large sample averaged 8.36 m and 6.85 tonnes for males and 8.89 m and 8.11 tonnes for females.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: The longest measured in that sample were a 10.22 m female and a 9.63 m male; the heaviest were 12.5 and 11.05 tonnes.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: The Australian Antarctic Program says minkes grow to nearly 9 m and about 10 tonnes.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/minke-whale/"
+      },
+      {
+        "text": "SPECIES: Dark grey above and clean white below, with a prominent, upright, hooked dorsal fin about two thirds of the way along the back.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: The flippers are narrow, pointed and plain light grey or two-toned, lacking the bright white band of the common minke.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: It often has a prominent blow, most visible in calm water near pack ice.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: Very inquisitive: it often circles a small vessel repeatedly and approaches moving ships before veering away at speed.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/minke-whale/"
+      },
+      {
+        "text": "SPECIES: It spyhops in narrow cracks and holes in pack ice to breathe.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: When feeding it lunges onto its side into dense prey, then makes 2 to 15 short dives before a longer dive of up to 14 minutes.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: Group size in the Antarctic averages about 2.4; about a quarter of sightings are single animals and a fifth are pairs.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: Feeds almost exclusively on Antarctic krill in Antarctic waters and may gather in groups of hundreds where food is plentiful.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/minke-whale/"
+      },
+      {
+        "text": "SPECIES: Its favoured summer habitat is open pack ice.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/whales/minke-whale/"
+      },
+      {
+        "text": "SPECIES: It makes the 'bio-duck' sound, a series of 3 to 12 low pulse trains at 50 to 200 Hz repeated every 1.5 to 3 seconds, attributed to this species in 2014.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "SPECIES: Most tracked whales averaged 1.9 m per second; one reached 8.3 m per second (30 km/h).",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      },
+      {
+        "text": "REGIONAL (not this site): At Ryder Bay, about 67.6 degrees South, most sightings fell between November and April.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Near Threatened, assessed in 2018.",
+        "source": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/41549",
+      "https://en.wikipedia.org/wiki/Half_Moon_Island",
+      "https://en.wikipedia.org/wiki/Antarctic_minke_whale",
+      "https://www.antarctica.gov.au/about-antarctica/animals/whales/minke-whale/",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. Site presence rests on 2 iNaturalist records only. Whether it raises its flukes on diving was not stated on the pages fetched; the assumption in animation_notes that the tail stays under water is mine and should be checked against video. The Australian Antarctic Program page covers minke whales generally and does not give separate figures by sex or a blow description. Conservation category differs between Wikipedia (Near Threatened, 2018) and the Australian page (least concern)."
+  },
+  {
+    "slug": "crabeater-seal",
+    "common_name": "Crabeater Seal",
+    "scientific_name": "Lobodon carcinophaga",
+    "inat_taxon_id": 41700,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native; rarely seen by visitors here. The only site evidence is 2 research-grade iNaturalist records within 6 km, and no site source mentions it. It is a pack-ice seal, so at this island it is most likely to appear on a drifting floe rather than on the beach.",
+    "where_seen": [],
+    "habitat_zones": [
+      "open-water",
+      "water-edge",
+      "underwater"
+    ],
+    "habitat": "Species in general: lives entirely in the pack-ice zone around Antarctica, resting on floes and feeding in the surrounding water (Australian Antarctic Program). At this site: no documented spot; a floe drifting in the bay is the most plausible setting (inferred).",
+    "elevation_or_depth_range": "Usually feeds in the upper 20 m; dives to 250 m (Australian Antarctic Program)",
+    "size": {
+      "length_cm": 230,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 200 kg (males) to 215 kg (females) in summer; up to 300 kg",
+      "notes": "By sex (Wikipedia): adults average 230 cm; females about 6 cm longer and 8 kg heavier than males. Animal Diversity Web: males 203-241 cm, females 216-241 cm, 200-300 kg. The Australian Antarctic Program's 'up to 2.5 m and 400 kg' is higher than the other sources. Pups about 120 cm and 20-30 kg at birth."
+    },
+    "appearance": "A slender seal with a long, pointed snout. Freshly moulted animals are dark brown above grading to blonde below; the coat fades until most are nearly all blonde by summer, with the flippers the darkest part. Most adults show long scars along the sides from leopard seal attacks. The sexes are similar in size.",
+    "behaviour": [
+      "Rests on ice floes; lives in the pack ice all year (Australian Antarctic Program).",
+      "Very quick on ice, up to about 25 km/h, moving with a snake-like side-to-side motion with head raised, fore flippers alternating and hind flippers held together (Animal Diversity Web; Wikipedia).",
+      "Porpoises and spyhops in the water (Wikipedia).",
+      "Adults are usually alone or in twos and threes; young animals can form very large groups (Wikipedia).",
+      "Eats almost only krill, strained through sieve-like teeth, mostly in the top 20 m (Wikipedia; Australian Antarctic Program).",
+      "Hunted by leopard seals and killer whales (Animal Diversity Web)."
+    ],
+    "seasonality": "No data for Half Moon Island. At Ryder Bay on the Peninsula sightings peak in late summer (Clarke et al. 2026). Pups are born on pack ice September to December (Wikipedia); the species generally moves south in spring and north in autumn with the ice (Australian Antarctic Program).",
+    "conservation_status": "Least Concern (IUCN; 2026 errata of the 2025 assessment, as cited on Wikipedia)",
+    "animation_notes": "INTERPRETATION: A rare extra. One to three pale, slender seals lying on a flat ice floe drifting past the island. Idle loop: lying on the floe, lifting the head high to look around, then lowering it. If it moves, it goes fast, head held high and swinging from side to side in time with the hips, fore flippers stroking alternately, hind flippers held together off the ice, then slips into the water. Colour it pale blonde with darker flippers and add a few long scars on the sides. About 2.3 m long. Do not place it on the cobble beach unless a site photo shows that. The resting pose is my suggestion, not taken from the sources.",
+    "facts": [
+      {
+        "text": "SITE: 2 research-grade iNaturalist records within 6 km of the site centre; this is the only evidence found for the species at Half Moon Island.",
+        "source": "https://www.inaturalist.org/taxa/41700"
+      },
+      {
+        "text": "SITE: The Antarctic Treaty visitor site guide does not list crabeater seal among the seals that regularly haul out here.",
+        "source": "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf"
+      },
+      {
+        "text": "SPECIES: Adults average 2.3 m and about 200 kg; females average 6 cm longer and about 8 kg heavier, with summer weights of about 200 kg for males and 215 kg for females and large animals up to 300 kg.",
+        "source": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      },
+      {
+        "text": "SPECIES: Animal Diversity Web gives females 216 to 241 cm, males 203 to 241 cm and mass 200 to 300 kg.",
+        "source": "https://animaldiversity.org/accounts/Lobodon_carcinophaga/"
+      },
+      {
+        "text": "SPECIES: The Australian Antarctic Program says both sexes reach 2.5 m and 400 kg.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/"
+      },
+      {
+        "text": "SPECIES: Slender with a long snout; fur ranges from dark brown to blonde and becomes lighter in summer.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/"
+      },
+      {
+        "text": "SPECIES: Dark brown above grading to blonde below after the moult, fading to nearly all blonde by summer; the flippers are the darkest part.",
+        "source": "https://animaldiversity.org/accounts/Lobodon_carcinophaga/"
+      },
+      {
+        "text": "SPECIES: Most adults carry long scars on the sides from leopard seal attacks survived when young.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/"
+      },
+      {
+        "text": "SPECIES: It spends its whole life in the pack-ice zone, resting, breeding and moulting on floes and feeding in the water around them.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/"
+      },
+      {
+        "text": "SPECIES: Probably the fastest seal on land or ice, up to 25 km/h: the head is held high and swung from side to side in time with the pelvis, the fore flippers stroke alternately and the hind flippers are held together off the ground.",
+        "source": "https://animaldiversity.org/accounts/Lobodon_carcinophaga/"
+      },
+      {
+        "text": "SPECIES: Wikipedia describes the gait as serpentine, with speeds of 19 to 26 km/h over short distances, and says it porpoises and spyhops when swimming.",
+        "source": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      },
+      {
+        "text": "SPECIES: Adults are usually alone or in groups of up to three; hauled-out aggregations of up to 1,000, mainly younger animals, and swimming groups of several hundred also occur.",
+        "source": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      },
+      {
+        "text": "SPECIES: Antarctic krill makes up over 90 percent of the diet, sieved through finely divided, many-cusped cheek teeth.",
+        "source": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      },
+      {
+        "text": "SPECIES: It usually feeds within the top 20 m of water, though it can dive to 250 m.",
+        "source": "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/"
+      },
+      {
+        "text": "SPECIES: Leopard seals and killer whales are its main predators.",
+        "source": "https://animaldiversity.org/accounts/Lobodon_carcinophaga/"
+      },
+      {
+        "text": "SPECIES: Pups are born on the pack ice from September to December and weaned in about three weeks.",
+        "source": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      },
+      {
+        "text": "REGIONAL (not this site): At Ryder Bay, about 67.6 degrees South, crabeaters were seen most often in late summer and much less in winter.",
+        "source": "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Least Concern; Wikipedia cites a 2026 errata version of the 2025 assessment.",
+        "source": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/41700",
+      "https://www.env.go.jp/earth/nankyoku/kankyohogo/database/jyouyaku/atcm/atcm_pdf_en/18_en.pdf",
+      "https://en.wikipedia.org/wiki/Crabeater_seal",
+      "https://animaldiversity.org/accounts/Lobodon_carcinophaga/",
+      "https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/",
+      "https://nora.nerc.ac.uk/id/eprint/540239/1/Ecology%20and%20Evolution%20-%202026%20-%20Clarke%20-%20A%2026%E2%80%90Year%20Record%20of%20Seasonality%20and%20Interannual%20Variability%20in%20Marine%20Mammal.pdf"
+    ],
+    "confidence_notes": "No Spanish or other local name was sourced. Site presence rests on 2 iNaturalist records only. No vocalisation information was on the pages fetched, so sounds are null. Weight figures conflict (about 200-300 kg on Wikipedia and Animal Diversity Web versus up to 400 kg on the Australian Antarctic Program page). Population estimates vary widely between sources (7 million to 75 million). The scientific name appears as Lobodon carcinophaga and L. carcinophagus in different sources."
+  },
+  {
+    "slug": "marbled-rockcod",
+    "common_name": "Marbled Rockcod",
+    "scientific_name": "Notothenia rossii",
+    "inat_taxon_id": 541733,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Native fish of the inshore sea floor; visitors on land will not see it. The only site evidence is 1 research-grade iNaturalist record within 6 km. Its published range includes the northern Antarctic Peninsula and Scotia Arc.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "Species in general: young fish live in shallow water of fjords and bays, near the bottom at about 5 to 20 m; adults move to deeper shelf water down to 350 m (FishBase). At this site: the shallow sea bed around the island, inferred from the general habitat.",
+    "elevation_or_depth_range": "5-350 m; juveniles mostly 5-20 m",
+    "size": {
+      "length_cm": 50,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 10 kg (maximum published)",
+      "notes": "Common length 50 cm, maximum 92 cm total length (FishBase). No size difference between the sexes was given on the pages fetched. Fish in shallow inshore water are immature and so smaller than the common adult length; no sourced juvenile length was found."
+    },
+    "appearance": "A spindle-shaped (fusiform) fish with a dorsal fin in two parts, a short spiny front part and a long soft-rayed rear part. Adults are dark brown with darker marbling on the back and paler underneath, with a dark spot between each spine of the first dorsal fin. Young bottom-living fish are yellowish to golden; the earlier free-swimming stage is silvery.",
+    "behaviour": [
+      "Juveniles live inshore in shallow bays and fjords and stay near the bottom at 10 to 20 m (FishBase).",
+      "Yearlings feed on small zooplankton in the water at 5 to 15 m (FishBase).",
+      "Adults leave the shallows for deeper shelf water (FishBase; Wikipedia).",
+      "Spawns once a year; slow to mature, with females first breeding at about six years (FishBase)."
+    ],
+    "seasonality": null,
+    "conservation_status": "Not Evaluated by IUCN (per FishBase, Red List version 2025-2); historically overfished and depleted by 1980 (Wikipedia)",
+    "animation_notes": "INTERPRETATION: Underwater scenes only. One or two yellowish to golden juveniles close to the bottom in 10 to 20 m of water in a sheltered bay, moving slowly and settling on the bottom. Not visible from the beach. No sourced length for these inshore juveniles was found; they are smaller than the 50 cm common adult length, so check a photo for scale. How the fish swims and rests is my suggestion, not taken from the sources.",
+    "facts": [
+      {
+        "text": "SITE: 1 research-grade iNaturalist record within 6 km of the site centre; this is the only evidence found for the species at Half Moon Island.",
+        "source": "https://www.inaturalist.org/taxa/541733"
+      },
+      {
+        "text": "SPECIES: Maximum length 92 cm total length, common length 50 cm, maximum published weight 10 kg.",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      },
+      {
+        "text": "SPECIES: A bottom-living marine fish recorded from 5 to 350 m, in water of about -1 to 5 degrees Celsius.",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      },
+      {
+        "text": "SPECIES: Range covers the northern end of the Antarctic Peninsula, the Scotia Arc and several subantarctic islands.",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      },
+      {
+        "text": "SPECIES: Immature fish stay in shallow water, mainly in shallow fjord bays; yearlings feed on small zooplankton at 5 to 15 m, older fish live on the bottom at 10 to 20 m, and mature fish move out to the shelf.",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      },
+      {
+        "text": "SPECIES: Adults are typically dark brown with dark marbling above and paler below, with a dark spot in the membrane between each spine of the first dorsal fin.",
+        "source": "https://en.wikipedia.org/wiki/Notothenia_rossii"
+      },
+      {
+        "text": "SPECIES: Bottom-living juveniles are yellowish or golden, and the earlier open-water juveniles are silvery.",
+        "source": "https://en.wikipedia.org/wiki/Notothenia_rossii"
+      },
+      {
+        "text": "SPECIES: Females mature at about six years; males can live up to twelve years, and the maximum reported age is 16 years.",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      },
+      {
+        "text": "SPECIES: Spawns once a year.",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      },
+      {
+        "text": "SPECIES: Heavily fished by Soviet fleets in the 1960s and 1970s, with catches above 100,000 tonnes in some seasons; depleted across the Southern Ocean by 1980 and took about 20 years to show signs of recovery.",
+        "source": "https://en.wikipedia.org/wiki/Notothenia_rossii"
+      },
+      {
+        "text": "SPECIES: Not evaluated for the IUCN Red List according to FishBase (Red List version 2025-2).",
+        "source": "https://www.fishbase.se/summary/Notothenia-rossii.html"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/541733",
+      "https://www.fishbase.se/summary/Notothenia-rossii.html",
+      "https://en.wikipedia.org/wiki/Notothenia_rossii"
+    ],
+    "confidence_notes": "No local name was sourced. Site presence rests on a single iNaturalist record. Neither source names the South Shetland Islands explicitly, though both give the northern Antarctic Peninsula and Scotia Arc. Adult diet, spawning months, predators and any link with seaweed beds were not on the pages fetched and are left out. No sourced size for the inshore juveniles. Wikipedia was used for colour and fishing history."
+  },
+  {
+    "slug": "blackfin-icefish",
+    "common_name": "Blackfin Icefish",
+    "scientific_name": "Chaenocephalus aceratus",
+    "inat_taxon_id": 610056,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Native bottom-living fish; visitors on land will not see it. The only site evidence is 1 research-grade iNaturalist record within 6 km. The species is known from the South Shetland Islands and the northern Antarctic Peninsula.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "Species in general: adults live on the sea floor from 5 to 770 m in water close to freezing; larvae and juveniles are more often in open water and nearer to shore (FishBase; Wikipedia). At this site: the sea bed around the island, inferred.",
+    "elevation_or_depth_range": "5-770 m",
+    "size": {
+      "length_cm": 50,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 3.7 kg (maximum published)",
+      "notes": "Common length 50 cm, maximum 72 cm total length (FishBase). By sex: females mature at 48-49 cm and males at 34-40 cm (Wikipedia), so females are the larger sex."
+    },
+    "appearance": "A scaleless fish with a long, tapering body, a flattened head and snout and a large mouth with small teeth. Grey to brown, sometimes with dark vertical stripes on the sides. There are two dorsal fins; the first is longer and darker in males. The gills are creamy white and the blood translucent because it has no haemoglobin.",
+    "behaviour": [
+      "Adults are sedentary: they sit motionless on the sea bed and ambush passing prey (Wikipedia).",
+      "Feeds irregularly, taking large meals of fish and krill (Wikipedia; FishBase).",
+      "Juveniles are more active, swim in the water column and stay closer to shore (Wikipedia).",
+      "In autumn and winter males dig shallow circular nests on the bottom and guard the eggs for months (Wikipedia)."
+    ],
+    "seasonality": "Present all year as a resident fish; spawning mainly in autumn and winter, outside the visitor season (Wikipedia). No site-specific data.",
+    "conservation_status": "Vulnerable (IUCN, assessed 2023, as shown on FishBase)",
+    "animation_notes": "INTERPRETATION: Underwater scenes only, and optional. A single fish about 40 to 50 cm long sitting completely still on the sea floor. Rare event: a sudden lunge at passing prey with the large mouth opening, then settling again. Colour it grey to brown with faint darker vertical stripes and, for a male, a dark first dorsal fin. Not visible from shore. The type of sea bed and the small idle movements are for the animator to choose; the sources did not describe them.",
+    "facts": [
+      {
+        "text": "SITE: 1 research-grade iNaturalist record within 6 km of the site centre; this is the only evidence found for the species at Half Moon Island.",
+        "source": "https://www.inaturalist.org/taxa/610056"
+      },
+      {
+        "text": "SPECIES: Maximum length 72 cm total length, common length 50 cm, maximum published weight 3.7 kg.",
+        "source": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+      },
+      {
+        "text": "SPECIES: A bottom-living polar marine fish with a depth range of 5 to 770 m.",
+        "source": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+      },
+      {
+        "text": "SPECIES: Range is the Southern Ocean near Bouvet Island, the Scotia Sea and the northern part of the Antarctic Peninsula.",
+        "source": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+      },
+      {
+        "text": "SPECIES: The South Shetland Islands are among the places where the species has been studied.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: At sexual maturity females are 48 to 49 cm and males 34 to 40 cm.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: Grey to brown, sometimes with dark vertical stripes on the side; the body is long, tapered and scaleless with thin skin, the head and snout are flattened, and the mouth is large with small teeth.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: Males have longer, darker first dorsal fins than females.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: Icefishes have no haemoglobin, so the blood is translucent and the gills creamy white; the blood carries about a tenth of the oxygen of other bony fishes.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: Adults are sedentary ambush predators that sit on the sea floor until prey passes, and they feed irregularly, taking large meals.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: Adults eat mostly fish and krill.",
+        "source": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+      },
+      {
+        "text": "SPECIES: Young fish eat krill and switch to fish at about 30 cm; larvae and juveniles are more active in the water column and usually closer to shore.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: Spawning is mainly in autumn and winter; males dig shallow circular nests and guard the eggs for months until they hatch.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      },
+      {
+        "text": "SPECIES: IUCN Red List category Vulnerable, assessed 29 November 2023, as shown on FishBase.",
+        "source": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+      },
+      {
+        "text": "SPECIES: Not targeted commercially; caught as bycatch in trawls for mackerel icefish.",
+        "source": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/610056",
+      "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html",
+      "https://en.wikipedia.org/wiki/Blackfin_icefish"
+    ],
+    "confidence_notes": "No local name was sourced. Site presence rests on a single iNaturalist record. Maximum age and adult predators were not on the pages fetched. Whether it props itself on its pelvic fins while resting was not stated in the sources, so that detail is omitted. Wikipedia gives a depth range starting at 0 m, FishBase at 5 m. The IUCN category and date are taken from FishBase's display of the Red List, not from the IUCN site itself."
+  }
+]
