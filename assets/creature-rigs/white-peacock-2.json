@@ -1,0 +1,24 @@
+{
+  "id": "white-peacock-2",
+  "image": "assets/wildlife/white-peacock-2.webp",
+  "size": [520, 523],
+  "faces": "left",
+  "model": "butterfly",
+  "metres": 0.07,
+  "axis": [[148, 318], [380, 395]],
+  "behaviours": ["rest", "flutter", "glide"],
+  "default": "rest",
+  "params": {"view": "side"},
+  "notes": "Side view with the wings closed. In flight the one visible wing swings down through the body line; the far wing is hidden behind it.",
+  "parts": {
+    "body": {"pivot": [200, 345]},
+    "antA": {"chain": [[142, 304], [80, 268], [10, 222]], "width": 10, "segments": 5},
+    "antB": {"chain": [[136, 308], [86, 304], [34, 305]], "width": 10, "segments": 5},
+    "grass1": {"hide": true,
+      "poly": [[190, 468], [206, 455], [214, 470], [210, 496], [192, 496]]},
+    "grass2": {"hide": true,
+      "poly": [[264, 452], [276, 456], [300, 505], [290, 528], [272, 528], [268, 480]]},
+    "wing": {"pivot": [200, 340], "tip": [300, 20],
+      "poly": [[168, 330], [150, 300], [150, 250], [160, 190], [174, 140], [198, 80], [228, 25], [256, -6], [312, -6], [347, 28], [372, 88], [402, 148], [442, 172], [472, 228], [527, 243], [527, 300], [512, 347], [472, 383], [400, 393], [340, 404], [290, 408], [255, 398], [232, 382], [215, 360], [195, 345]]}
+  }
+}

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creature motion: demo and visual test</title>
+<style>
+  :root { color-scheme: dark; --ink: #eef1ee; --muted: #a9b3ad; --line: #3a423e; --panel: #1b201e; --chip: #262d2a; --leaf: #8fd3a0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #141816; color: var(--ink); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 20; background: var(--panel); border-bottom: 1px solid var(--line); padding: 10px 16px; }
+  h1 { font-size: 17px; margin: 0 0 2px; font-weight: 600; }
+  h2 { font-size: 15px; margin: 22px 16px 6px; font-weight: 600; }
+  p.note { margin: 0 16px 8px; color: var(--muted); max-width: 900px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 6px; }
+  .controls label { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+  select, button, input[type=range] { font: inherit; color: var(--ink); background: var(--chip); border: 1px solid var(--line); border-radius: 7px; padding: 3px 8px; }
+  input[type=range] { padding: 0; width: 110px; accent-color: var(--leaf); }
+  button { cursor: pointer; } button:hover { border-color: var(--leaf); }
+  #status { color: var(--muted); margin-left: auto; font-variant-numeric: tabular-nums; }
+  #wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1px; background: #6d6d6d; margin: 0 16px; border: 1px solid #6d6d6d; }
+  .card { position: relative; background: #808080; height: 270px; overflow: hidden; }
+  .card .slot { position: absolute; left: 0; right: 0; top: 0; bottom: 44px; }
+  .card .cap { position: absolute; left: 0; right: 0; bottom: 0; height: 44px; padding: 4px 8px; background: #0006; display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+  .card .cap b { font-weight: 600; font-size: 13px; line-height: 1.15; }
+  .card .cap small { display: block; color: #d6dbd8; font-size: 11px; font-weight: 400; }
+  .card.missing { background: #6b6b6b; } .card.missing .slot::after { content: "Image not on this branch"; position: absolute; inset: 0; display: grid; place-items: center; color: #d0d0d0; }
+  .stage { position: relative; margin: 0 16px; height: 440px; overflow: hidden; border: 1px solid var(--line); border-radius: 8px;
+    background: linear-gradient(180deg, #7ba7c9 0%, #a9c6d6 34%, #d8dccf 50%, #93a66b 53%, #6f8a4c 66%, #5c7340 80%, #46582f 100%); }
+  .stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 62%, #b5c08a66 0, transparent 45%), radial-gradient(ellipse at 78% 86%, #2f3f2266 0, transparent 50%), radial-gradient(ellipse at 70% 18%, #ffffff55 0, transparent 30%); }
+  #stress { height: 520px; background: #808080; } #stress::before { display: none; }
+  .creature { position: absolute; left: 0; top: 0; will-change: transform; }
+  footer { color: var(--muted); padding: 18px 16px 40px; max-width: 900px; }
+  code { background: var(--chip); padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Creature motion</h1>
+  <div>One still cutout per animal, moved by <code>js/creature-motion.js</code>. No video, no image model. Open this file straight from disk.</div>
+  <div class="controls">
+    <label>Behaviour <select id="c-beh"><option value="">each animal's own</option></select></label>
+    <label>Speed <input id="c-speed" type="range" min="0" max="2.5" step="0.05" value="1"><span id="v-speed">1.00</span></label>
+    <label>Time <select id="c-time"><option value="1">real time</option><option value="0.5">half speed</option><option value="0.25">quarter speed</option><option value="0.1">tenth speed</option><option value="0">paused</option></select></label>
+    <label>Light <select id="c-light"><option value="">none</option><option>morning</option><option>noon</option><option>evening</option><option>overcast</option></select></label>
+    <label><input id="c-shadow" type="checkbox"> ground shadows</label>
+    <label><input id="c-debug" type="checkbox"> show mesh and bones</label>
+    <label><input id="c-flip" type="checkbox"> face left</label>
+    <span id="status">loading…</span>
+  </div>
+</header>
+
+<h2>Every rigged animal, on mid-grey</h2>
+<p class="note">Each card plays the behaviour chosen under it. Animals whose photo is not on this branch (the Machu Picchu pack) show an empty card. The last card has no rig and shows the plain image.</p>
+<div id="wall"></div>
+
+<h2>On a photo-like gradient, moving as a host page would move them</h2>
+<p class="note">Walkers are carried along at the ground speed the library reports, so planted feet do not slide. Fliers follow simple paths set by this page. Choose a light above to see shading and ground shadows change.</p>
+<div class="stage" id="scene"></div>
+
+<h2>Stress test</h2>
+<p class="note"><button id="b-stress">Run 70 animals for 4 seconds</button> <span id="stress-out">Not run yet.</span></p>
+<div class="stage" id="stress"></div>
+
+<footer>Rigs live in <code>assets/creature-rigs/</code>. How it works, the rig format and the sources for the motion numbers are in <code>docs/creature-motion.md</code>. Headless check: <code>node tests/creature-motion.cjs</code>.</footer>
+
+<script src="../js/creature-motion.js"></script>
+<script src="../assets/creature-rigs/rigs.js"></script>
+<script>
+(function () {
+  'use strict';
+  const CM = CreatureMotion, ROOT = '../', $ = id => document.getElementById(id);
+  const q = new URLSearchParams(location.search);
+  // behaviours that mean "travelling", in order of preference, for the scene and the stress test
+  const MOVING = ['walk', 'bound', 'flap', 'soar', 'flutter', 'hover', 'slither', 'dart'];
+  const ui = {beh: '', speed: 1, time: 1, light: '', shadow: false, debug: false, facing: 1};
+  const demo = window.CM_DEMO = {cards: [], scene: [], stress: [], t: 0, paused: false, ui};
+  const names = id => id.replace(/-(\d)$/, ' ($1)').replace(/-/g, ' ');
+
+  function make(id, opts) {
+    const rig = CM.rigs[id];
+    return CM.create(Object.assign({image: ROOT + rig.image, rig: id, seed: opts && opts.seed != null ? opts.seed : id.length * 7.3 + id.charCodeAt(0)}, opts));
+  }
+  const fit = (rig, box) => { const k = box / Math.max(rig.size[0], rig.size[1]); return [rig.size[0] * k, rig.size[1] * k]; };
+  const applyLook = c => { c.setLight(ui.light || null); c.shadow = ui.shadow && c.asset && /wader|quadruped|crocodilian|lizard|turtle|snake/.test(c.asset.rig.model || '') ? {type: /crocodilian|turtle|snake|lizard/.test(c.asset.rig.model) ? 'blob' : 'cast'} : null; c.debug = ui.debug; };
+
+  // ---- wall of cards
+  const ids = Object.keys(CM.rigs), behs = new Set();
+  for (const id of ids) {
+    const rig = CM.rigs[id], card = document.createElement('div'), slot = document.createElement('div'), cap = document.createElement('div'), sel = document.createElement('select');
+    card.className = 'card'; slot.className = 'slot'; cap.className = 'cap'; card.dataset.id = id;
+    const [w, h] = fit(rig, 190), c = make(id, {width: w, height: h});
+    c.el.classList.add('creature'); c.el.style.transform = `translate(${(250 - w) / 2}px,${(226 - h) / 2 + 4}px)`; c.el.style.left = 'calc(50% - 125px)';
+    for (const b of rig.behaviours || CM.models[rig.model].behaviours) { const o = document.createElement('option'); o.textContent = b; sel.append(o); behs.add(b); }
+    sel.value = rig.default || sel.options[0].value;
+    const lab = document.createElement('b'); lab.textContent = names(id); const sm = document.createElement('small'); sm.textContent = rig.model; lab.append(sm);
+    cap.append(lab, sel); slot.append(c.el); card.append(slot, cap); $('wall').append(card);
+    const item = {id, c, sel, card, ok: false}; demo.cards.push(item);
+    c.ready.then(() => { item.ok = c.loaded; if (!c.loaded) card.classList.add('missing'); });
+  }
+  { // one animal with no rig: must still show the plain picture
+    const card = document.createElement('div'), slot = document.createElement('div'), cap = document.createElement('div');
+    card.className = 'card'; slot.className = 'slot'; cap.className = 'cap'; card.dataset.id = 'no-rig';
+    const c = CM.create({image: ROOT + 'assets/wildlife/purple-gallinule.webp', rig: null, width: 190, height: 190 * 454 / 551});
+    c.el.classList.add('creature'); c.el.style.transform = `translate(30px,${(226 - 190 * 454 / 551) / 2 + 4}px)`; c.el.style.left = 'calc(50% - 125px)';
+    const lab = document.createElement('b'); lab.textContent = 'purple gallinule'; const sm = document.createElement('small'); sm.textContent = 'no rig: plain image'; lab.append(sm);
+    cap.append(lab); slot.append(c.el); card.append(slot, cap); $('wall').append(card);
+    const item = {id: 'no-rig', c, sel: {value: ''}, card, ok: false, plain: true}; demo.cards.push(item); c.ready.then(() => { item.ok = c.loaded; });
+  }
+  for (const b of behs) { const o = document.createElement('option'); o.textContent = b; $('c-beh').append(o); }
+
+  // ---- scene: the page moves the animals, the library moves their bodies
+  function sceneSize(rig) { return 150 * Math.pow(rig.metres || .5, .3); }
+  function travelBeh(rig) { const list = rig.behaviours || CM.models[rig.model].behaviours; return MOVING.find(b => list.indexOf(b) >= 0) || rig.default || list[0]; }
+  function addActor(list, stage, id, i, n, box) {
+    const rig = CM.rigs[id], [w, h] = fit(rig, box || sceneSize(rig)), c = make(id, {width: w, height: h, seed: i * 3.7 + 1});
+    c.el.classList.add('creature'); stage.append(c.el);
+    const air = /flyer|butterfly|dragonfly/.test(rig.model), a = {id, c, w, h, air, beh: travelBeh(rig), x: (i + .5) / n, y: air ? .12 + .3 * ((i * 37) % 10) / 10 : .7 + .22 * ((i * 53) % 10) / 10, dir: i % 3 === 0 ? -1 : 1, ph: i * 1.7, ok: false, px: w / (rig.metres || 1) * (rig.size[0] / Math.max(rig.size[0], rig.size[1]))};
+    list.push(a); c.ready.then(() => { a.ok = c.loaded; if (!c.loaded) c.el.style.display = 'none'; });
+    return a;
+  }
+  ids.forEach((id, i) => addActor(demo.scene, $('scene'), id, i, ids.length));
+
+  function place(a, t, dt, W, H) {
+    const c = a.c, n = CM.util.noise; let x, y, rot = 0, face = a.dir;
+    if (a.air) {
+      const model = c.asset.rig.model;
+      if (model === 'flyer') { // wide slow circles for soarers, a straight pass for flappers
+        const soar = a.beh === 'soar', r = soar ? .2 : .6, w = soar ? .12 : .22;
+        x = (soar ? a.x : .5) + r * Math.sin(t * w + a.ph); y = a.y + (soar ? .1 * Math.cos(t * w + a.ph) : .03 * Math.sin(t * .7 + a.ph)); face = Math.cos(t * w + a.ph) > 0 ? 1 : -1;
+        rot = soar ? 10 * Math.sin(t * w + a.ph) : 0;
+      } else { // insects: short hops between hang points, never quite still
+        x = a.x + .08 * n(t * .35, a.ph) + .015 * n(t * 2.3, a.ph + 1); y = a.y + .2 + .1 * n(t * .3, a.ph + 2) + .012 * n(t * 2.9, a.ph + 3);
+        face = n(t * .35 + .05, a.ph) > n(t * .35, a.ph) ? 1 : -1; rot = 8 * n(t * .8, a.ph + 4);
+      }
+      x *= W; y *= H;
+    } else {
+      // ground speed comes from the library (metres per second), so stance feet stay planted
+      a.gx = (a.gx == null ? a.x * W : a.gx) + a.dir * c.speed * a.px * dt;
+      if (a.gx > W + a.w) a.gx = -a.w; if (a.gx < -a.w) a.gx = W + a.w;
+      x = a.gx; y = a.y * H;
+    }
+    const front = c.asset.rig.faces === 'front';
+    c.el.style.transform = `translate(${x - a.w / 2}px,${y - (a.air ? a.h / 2 : a.h)}px) rotate(${rot}deg)`;
+    c.el.style.zIndex = a.air ? 5000 : Math.round(y);
+    return front ? 1 : face;
+  }
+
+  // ---- stress test
+  function stress(n, seconds) {
+    const stage = $('stress'); stage.replaceChildren(); demo.stress.length = 0;
+    const ok = demo.cards.filter(k => k.ok && !k.plain).map(k => k.id);
+    for (let i = 0; i < n; i++) addActor(demo.stress, stage, ok[i % ok.length], i, n, 60 + (i * 29) % 90);
+    return Promise.all(demo.stress.map(a => a.c.ready)).then(() => new Promise(done => {
+      demo.meter = {frames: 0, ms: 0, t0: performance.now(), until: performance.now() + (seconds || 4) * 1000, done, n};
+    }));
+  }
+  demo.runStress = stress;
+  $('b-stress').onclick = () => { $('stress-out').textContent = 'Running…'; stress(70, 4).then(r => { $('stress-out').textContent = `${r.n} animals, ${r.triangles} mesh triangles: ${r.fps.toFixed(1)} frames a second, ${r.ms.toFixed(1)} ms of drawing per frame.`; }); };
+
+  // ---- frame loop
+  function draw(dt) {
+    const t = demo.t;
+    const only = demo.meter ? demo.stress : null;   // while the stress test is timing, draw nothing else
+    if (!only) for (const k of demo.cards) if (k.ok) { applyLook(k.c); k.c.update(t, {behaviour: ui.beh || k.sel.value, speed: ui.speed, facing: ui.facing}); }
+    for (const list of only ? [only] : [demo.scene, demo.stress]) {
+      const stage = list === demo.scene ? $('scene') : $('stress'), W = stage.clientWidth, H = stage.clientHeight;
+      for (const a of list) if (a.ok) {
+        if (list === demo.scene) applyLook(a.c); else { a.c.light = null; a.c.shadow = null; a.c.debug = false; }
+        const face = place(a, t, dt, W, H);
+        a.c.update(t, {behaviour: ui.beh && a.c.behaviours.indexOf(ui.beh) >= 0 ? ui.beh : a.beh, speed: ui.speed, facing: face});
+      }
+    }
+  }
+  let last = 0;
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const real = Math.min(.1, (now - last) / 1000 || 0); last = now;
+    if (demo.paused) return;
+    const dt = real * ui.time; demo.t += dt;
+    const m0 = performance.now(); draw(dt); const cost = performance.now() - m0;
+    const m = demo.meter;
+    if (m) { m.frames++; m.ms += cost; if (now >= m.until) { demo.meter = null; m.done({n: m.n, fps: m.frames * 1000 / (performance.now() - m.t0), ms: m.ms / m.frames, triangles: demo.stress.reduce((s, a) => s + (a.c.asset ? a.c.asset.tris : 0), 0)}); } }
+    fpsN++; if (now - fpsT > 500) { $('status').textContent = `${demo.cards.filter(k => k.ok).length} animals · ${(fpsN * 1000 / (now - fpsT)).toFixed(0)} fps`; fpsN = 0; fpsT = now; }
+  }
+  let fpsN = 0, fpsT = 0;
+  // for the headless test: stop the clock and draw one exact moment
+  demo.seek = t => { demo.paused = true; const dt = Math.max(0, t - demo.t); demo.t = t; draw(dt); };
+  demo.ready = Promise.all(demo.cards.map(k => k.c.ready).concat(demo.scene.map(a => a.c.ready))).then(() => { requestAnimationFrame(frame); return demo; });
+
+  // ---- controls
+  $('c-beh').onchange = e => { ui.beh = e.target.value; };
+  $('c-speed').oninput = e => { ui.speed = +e.target.value; $('v-speed').textContent = ui.speed.toFixed(2); };
+  $('c-time').onchange = e => { ui.time = +e.target.value; };
+  $('c-light').onchange = e => { ui.light = e.target.value; };
+  $('c-shadow').onchange = e => { ui.shadow = e.target.checked; };
+  $('c-debug').onchange = e => { ui.debug = e.target.checked; };
+  $('c-flip').onchange = e => { ui.facing = e.target.checked ? -1 : 1; };
+  if (q.get('stress')) demo.ready.then(() => $('b-stress').click());
+})();
+</script>
+</body>
+</html>

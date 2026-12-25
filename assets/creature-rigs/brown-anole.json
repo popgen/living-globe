@@ -1,0 +1,17 @@
+{
+  "id": "brown-anole",
+  "image": "assets/wildlife/brown-anole.webp",
+  "size": [656, 146],
+  "faces": "left",
+  "model": "lizard",
+  "metres": 0.18,
+  "behaviours": ["rest", "dart"],
+  "notes": "The legs are tucked and blurred into the body, so a dart shows as a body and tail wave only. The paler strip above the tail is part of the photo and stays still.",
+  "parts": {
+    "body": {"pivot": [250, 75]},
+    "tail": {"chain": [[380, 96], [450, 101], [520, 112], [590, 128], [652, 143]], "segments": 9,
+      "poly": [[380, 68], [420, 72], [470, 80], [530, 90], [582, 102], [634, 116], [664, 134], [664, 152], [600, 150], [540, 134], [480, 124], [420, 121], [380, 121]]},
+    "head": {"chain": [[122, 70], [70, 62], [4, 78]], "segments": 5,
+      "poly": [[126, 22], [60, 26], [20, 48], [-6, 70], [-2, 94], [40, 96], [80, 104], [126, 116]]}
+  }
+}
