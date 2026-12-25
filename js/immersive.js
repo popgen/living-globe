@@ -118,26 +118,31 @@ function onLeg(leg, s, side) {
 // Called on every new panorama: which viewpoint is this, and which animals are on the path here
 async function arrive(run) {
   const pano = IM.pano; if (!pano || !IM.on || run !== SV.run) return;
-  const id = pano.getPano(), pos = pano.getPosition(); if (!id || !pos) return;
-  const links = (pano.getLinks() || []).filter(l => l && l.pano).slice(0, 4), sig = id + '|' + links.map(l => l.pano).join();
-  if (IM.at === sig) return; IM.at = sig; IM.pid = id;
-  const here = [pos.lat(), pos.lng()];
-  // A viewpoint matches by panorama id, or by standing within a metre and a half of where it was set up if Google has renumbered it
-  IM.station = (PLACE.stations || []).find(s => s.pano === id || (s.lat && svMeters(here, [s.lat, s.lng])[0] < 1.5)) || null;
-  if (IM.station && IM.station.pano !== id) { IM.station.pano = id; for (const l of IM.station._layers || []) l.pano = id; }
-  for (const b of document.querySelectorAll('#svstations button')) b.setAttribute('aria-pressed', String(!!IM.station && b.dataset.id === IM.station.id));
+  const id = pano.getPano(); if (!id || IM.at === id) return; IM.at = id;
+  // Ask where this panorama is rather than trusting the viewer, which still reports the previous position for a moment after a jump
+  const meta = await panoAt(id); if (run !== SV.run || IM.at !== id) return;
+  const pos = pano.getPosition(), here = meta ? meta.at : pos ? [pos.lat(), pos.lng()] : null, links = meta ? meta.links.slice(0, 4) : [];
+  IM.pid = id;
+  // A viewpoint matches by panorama id. Only if no viewpoint has this id does standing within a metre and a half of one count,
+  // which covers Google renumbering a panorama.
+  const all = PLACE.stations || [];
+  let st = all.find(s => s.pano === id) || null;
+  if (!st && here) { st = all.find(s => s.lat && svMeters(here, [s.lat, s.lng])[0] < 1.5) || null; if (st) { st.pano = id; for (const l of st._layers || []) l.pano = id; } }
+  IM.station = st;
+  for (const b of document.querySelectorAll('#svstations button')) b.setAttribute('aria-pressed', String(!!st && b.dataset.id === st.id));
+  if (!here) return;
   const pool = IM.actors.filter(a => a.where === 'path'); for (const a of pool) a.live = false;
   // Where slopes and stairs make the ground ahead unknowable, path animals appear only at viewpoints marked as level ground
   if (!pool.length || (PLACE.pathAt === 'viewpoints' ? !(IM.station && IM.station.path) : (IM.station && IM.station.clearPath))) return;
   // The path away from here, as a line through the next panorama and the one after it: ground the camera really crossed
   const legs = [];
   for (const l of links.slice(0, 3)) {
-    const one = await panoAt(l.pano); if (run !== SV.run || IM.at !== sig) return; if (!one) continue;
+    const one = await panoAt(l.pano); if (run !== SV.run || IM.at !== id) return; if (!one) continue;
     const [d1, b1] = svMeters(here, one.at); if (d1 < 1.5 || d1 > 30) continue;
     const pts = [[0, 0], [Math.sin(b1) * d1, Math.cos(b1) * d1]];
     // carry on through the link that bends least
     const on = one.links.filter(x => x.pano !== id).sort((x, y) => Math.abs(turn(x.heading, b1)) - Math.abs(turn(y.heading, b1)))[0];
-    if (on && Math.abs(turn(on.heading, b1)) < 75) { const two = await panoAt(on.pano); if (run !== SV.run || IM.at !== sig) return;
+    if (on && Math.abs(turn(on.heading, b1)) < 75) { const two = await panoAt(on.pano); if (run !== SV.run || IM.at !== id) return;
       if (two) { const [d2, b2] = svMeters(here, two.at); if (d2 > d1 + 1 && d2 < 40) pts.push([Math.sin(b2) * d2, Math.cos(b2) * d2]); } }
     let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
     legs.push({pts, len});
