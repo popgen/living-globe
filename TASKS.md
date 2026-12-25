@@ -16,6 +16,7 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 - Change the other owner's files only through a pull request they review.
 - The scripts are plain classic scripts that share globals (`$`, `map`, `G`, `gimg`), loaded in the order in `index.html`. Say so here before renaming or removing a shared global.
 - The page must keep working when opened straight from disk, so no build step and no ES modules for now.
+- Live preview: https://living-globe-gac6.netlify.app (private to the Netlify team login). It rebuilds on every push to main.
 
 ## Known state
 
@@ -38,5 +39,7 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 - [ ] Sharper ground close up
 
 ## Done
+
+- Google Maps key now comes from the Netlify environment variable `GOOGLE_MAPS_KEY` through `/api/config` (`netlify/functions/config.mjs`, small change in `js/streetview.js`). Committed straight to main by Claude at Lucas's request; the paste box remains as the fallback when the page is opened from disk.
 
 - Split the single page into separate files and added this board

@@ -5,6 +5,7 @@ function loadGoogle(key) { return new Promise((res, rej) => { if (window.google 
   const s = document.createElement('script'); s.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(key) + '&callback=__gm&v=weekly'; s.onerror = () => rej(new Error('load')); document.head.append(s); }); }
 async function realPhotos(lat, lng) {
   let key = ''; try { key = localStorage.getItem('gkey') || ''; } catch (e) {}
+  if (!key) { try { const r = await fetch('/api/config'); if (r.ok) key = String((await r.json()).googleMapsKey || ''); } catch (e) {} }
   $('sv').hidden = false; $('svmsg').hidden = true; $('svkey').hidden = !!key; G.sv = [lat, lng];
   if (!key) return;
   $('svmsg').textContent = 'Looking for real 360° photos near this spot…'; $('svmsg').hidden = false;
