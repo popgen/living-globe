@@ -10,7 +10,10 @@ const source = fs.readFileSync(require.resolve('../js/sailing.js'),'utf8');
 function setup(wet) {
   const root = {append(node){this.ui=node;}};
   const document = {createElement:()=>({
-    style:{}, children:[], append(child){this.children.push(child);},
+    style:{}, children:[], dataset:{},
+    append(child){this.children.push(child);},
+    setAttribute(){},
+    getContext(){return null;},
     remove(){root.ui=null;}
   })};
   const context = vm.createContext({THREE,document,$:()=>root});
@@ -40,6 +43,8 @@ test('walking to shore, boarding, steering, stopping at the boundary and returni
   assert.ok(boat.ship.visible);
   const board=root.ui.children[0];
   board.onclick();
+  assert.ok(boat.aboard);
+  assert.equal(typeof boat.heading,'number');
   const start=boat.ship.position.clone(), angle=boat.ship.rotation.y;
   for(let i=0;i<48;i++) step(1,1);
   assert.ok(boat.aboard);

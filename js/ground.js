@@ -281,7 +281,7 @@ async function enterGround(lat, lng) {
     const pickup = typeof createGroundPickup === 'function' ? createGroundPickup({T, scene, hAt, wet, lim, composition, start}) : null;
     window.groundPickup = pickup;
     const pb = $('gpick'); if (pb) pb.onclick = () => { const bit = pickup && pickup.nearest(P); if (bit) pickup.openMacro(bit); };
-    const boat = sailing(scene, P, wet, hAt, lim, keys, wb);
+    const boat = sailing(scene, P, wet, hAt, lim, keys, wb, {size, sat: satOK ? sc : null});
     const clearShore = shore && Math.abs(lat+6.7)<.01 && Math.abs(lng+76.222)<.01
       ? shoreLife(scene,P,hAt,wet,token,crowns) : null;
     // wildlife
