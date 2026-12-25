@@ -1,0 +1,728 @@
+{
+ "slug": "hairy-golden-orb-weaving-spider",
+ "common_name": "Hairy Golden Orb-weaving Spider",
+ "scientific_name": "Trichonephila fenestrata",
+ "inat_taxon_id": 904338,
+ "inat_url": "https://www.inaturalist.org/taxa/904338",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/hairy-golden-orb-weaving-spider",
+ "research_grade_records_within_3_km": 18,
+ "openly_licensed_observations": {
+  "near": 0,
+  "region": 142
+ },
+ "photos": [
+  {
+   "file": "hairy-golden-orb-weaving-spider-1.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Coombe Road, Southern Suburbs, WC, ZA",
+    "lat": -34.026223,
+    "lng": 18.486797,
+    "km_from_site": 19.19,
+    "date": "2021-05-18",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/79244237",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129781518/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Simon Tamblyn, some rights reserved (CC BY)",
+   "width": 540,
+   "height": 720
+  },
+  {
+   "file": "hairy-golden-orb-weaving-spider-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Kirstenbosch, Cape Town, 7824, South Africa",
+    "lat": -33.9871096787,
+    "lng": 18.4250401534,
+    "km_from_site": 23.36,
+    "date": "2022-02-16",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/106856930",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179600885/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 720
+  },
+  {
+   "file": "hairy-golden-orb-weaving-spider-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+    "lat": -33.9870111111,
+    "lng": 18.4330277778,
+    "km_from_site": 23.3,
+    "date": "2025-03-29",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/267523011",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480771641/original.jpeg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 422,
+   "height": 560
+  },
+  {
+   "file": "hairy-golden-orb-weaving-spider-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+    "lat": -33.9874210365,
+    "lng": 18.4331404248,
+    "km_from_site": 23.26,
+    "date": "2012-06-15",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/134616218",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229482046/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Martin Kalfatovic, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 540
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "hairy-golden-orb-weaving-spider-cutout-legs-spread.webp",
+   "pose": "legs-spread",
+   "faces": "front",
+   "derived_from": "wildlife/invertebrates/hairy-golden-orb-weaving-spider/hairy-golden-orb-weaving-spider-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/79244237",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129781518/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Simon Tamblyn, some rights reserved (CC BY)",
+   "width": 483,
+   "height": 640
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113575195",
+   "observed_on": "2022-04-29",
+   "place": "M4 n of Partrige Point, Cape Point ",
+   "km_from_site": 5.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191838502,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191838502/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113588520",
+   "observed_on": "2022-04-29",
+   "place": " M4 n of Partrige Point, Cape Point",
+   "km_from_site": 5.63,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191887267,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191887267/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113588520",
+   "observed_on": "2022-04-29",
+   "place": " M4 n of Partrige Point, Cape Point",
+   "km_from_site": 5.63,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191887158,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191887158/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113996091",
+   "observed_on": "2022-04-29",
+   "place": "Smitswiinkel Trail e of offices, Table Mountain National Park",
+   "km_from_site": 6.84,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 192522850,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192522850/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/76250690",
+   "observed_on": "2021-04-30",
+   "place": "Patridge Point - Smitswinkel Bay area on M4 Cape Peninsula",
+   "km_from_site": 6.97,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 124727796,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124727796/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/76250690",
+   "observed_on": "2021-04-30",
+   "place": "Patridge Point - Smitswinkel Bay area on M4 Cape Peninsula",
+   "km_from_site": 6.97,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 124727751,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124727751/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10950399",
+   "observed_on": "2014-04-19",
+   "place": " Approach St",
+   "km_from_site": 11.95,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 15402562,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15402562/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10950399",
+   "observed_on": "2014-04-19",
+   "place": " Approach St",
+   "km_from_site": 11.95,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 15402563,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15402563/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "http://www.inaturalist.org/observations/1477537",
+   "observed_on": "2015-04-23",
+   "place": "Lakeside, Cape Town",
+   "km_from_site": 12.23,
+   "observer": "glynn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Glynn Morris, some rights reserved (CC BY)",
+   "photo_id": 1831716,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1831716/original.JPG"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "http://www.inaturalist.org/observations/1477537",
+   "observed_on": "2015-04-23",
+   "place": "Lakeside, Cape Town",
+   "km_from_site": 12.23,
+   "observer": "glynn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Glynn Morris, some rights reserved (CC BY)",
+   "photo_id": 1831717,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1831717/original.JPG"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/342542786",
+   "observed_on": "2026-03-11",
+   "place": "5 St Lucy Cl, Seawinds, Cape Town, 7945, South Africa",
+   "km_from_site": 12.26,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 623813016,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/623813016/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/127709001",
+   "observed_on": "2022-04-05",
+   "place": "Capricorn, Cape Town, 7948, South Africa",
+   "km_from_site": 12.31,
+   "observer": "kimgordon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "photo_id": 216840767,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/216840767/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/114429383",
+   "observed_on": "2022-05-01",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 12.48,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 193210846,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/193210846/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/114429383",
+   "observed_on": "2022-05-01",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 12.48,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 193211006,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/193211006/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/114429385",
+   "observed_on": "2022-05-01",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 12.48,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 193211098,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/193211098/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/114391382",
+   "observed_on": "2022-05-01",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 12.54,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 193167758,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/193167758/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/158532566",
+   "observed_on": "2023-04-29",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 12.83,
+   "observer": "joe1550",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe van Dorsten, some rights reserved (CC BY)",
+   "photo_id": 273974782,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273974782/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/158532566",
+   "observed_on": "2023-04-29",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 12.83,
+   "observer": "joe1550",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joe van Dorsten, some rights reserved (CC BY)",
+   "photo_id": 273974814,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/273974814/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "http://www.inaturalist.org/observations/1477557",
+   "observed_on": "2015-04-24",
+   "place": "Kommetjie, Cape Town",
+   "km_from_site": 13.4,
+   "observer": "glynn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Glynn Morris, some rights reserved (CC BY)",
+   "photo_id": 1831736,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1831736/original.JPG"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/45053527",
+   "observed_on": "2020-05-06",
+   "place": "6 Afrikaner Ave",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 71431044,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71431044/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/140235857",
+   "observed_on": "2022-04-18",
+   "place": "6 Afrikaner Ave",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 240021338,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/240021338/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/140235878",
+   "observed_on": "2022-04-18",
+   "place": "6 Afrikaner Ave",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 240021367,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/240021367/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/140235878",
+   "observed_on": "2022-04-18",
+   "place": "6 Afrikaner Ave",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 240021489,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/240021489/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/43349915",
+   "observed_on": "2020-04-25",
+   "place": "Kommetjie, Cape Town, 7975, South Africa",
+   "km_from_site": 13.44,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 68794338,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68794338/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/105676212",
+   "observed_on": "2022-01-27",
+   "place": "Upper Kirstenhof wetland",
+   "km_from_site": 13.54,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 177360591,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177360591/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/105676212",
+   "observed_on": "2022-01-27",
+   "place": "Upper Kirstenhof wetland",
+   "km_from_site": 13.54,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 177360593,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177360593/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/117480405",
+   "observed_on": "2022-05-15",
+   "place": "Riverside Trail, Silvermine River, SIlvermine West, Table Mountain National Park ",
+   "km_from_site": 13.76,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 198391900,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/198391900/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/117480405",
+   "observed_on": "2022-05-15",
+   "place": "Riverside Trail, Silvermine River, SIlvermine West, Table Mountain National Park ",
+   "km_from_site": 13.76,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 198392039,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/198392039/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10957581",
+   "observed_on": "2014-04-28",
+   "place": "Monkey Valley",
+   "km_from_site": 13.8,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15417275,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15417275/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10957581",
+   "observed_on": "2014-04-28",
+   "place": "Monkey Valley",
+   "km_from_site": 13.8,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15417278,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15417278/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/208269113",
+   "observed_on": "2024-04-20",
+   "place": "Grassy Park, Cape Town, 7941, South Africa",
+   "km_from_site": 15.72,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 368478073,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368478073/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/340650821",
+   "observed_on": "2026-02-27",
+   "place": "Nbal403 Flagstaff Stream, Upper Tokai section of Table Mountain National Park",
+   "km_from_site": 15.87,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 619944077,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/619944077/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/340650821",
+   "observed_on": "2026-02-27",
+   "place": "Nbal403 Flagstaff Stream, Upper Tokai section of Table Mountain National Park",
+   "km_from_site": 15.87,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 619944070,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/619944070/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/48840904",
+   "observed_on": "2020-06-04",
+   "place": "Dreyersdal Road, Bergvliet",
+   "km_from_site": 15.89,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 77505567,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77505567/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/48840904",
+   "observed_on": "2020-06-04",
+   "place": "Dreyersdal Road, Bergvliet",
+   "km_from_site": 15.89,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 77505404,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77505404/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/76250439",
+   "observed_on": "2021-04-30",
+   "place": "Dreyersdal Rd, Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 124707500,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124707500/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/76250439",
+   "observed_on": "2021-04-30",
+   "place": "Dreyersdal Rd, Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 124707724,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124707724/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/24402742",
+   "observed_on": "2019-04-29",
+   "place": "Dreyersdal Road, Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 37727549,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37727549/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/24402742",
+   "observed_on": "2019-04-29",
+   "place": "Dreyersdal Road, Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 37727510,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37727510/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10941291",
+   "observed_on": "2014-02-02",
+   "place": "Slangkop Lighthouse trail",
+   "km_from_site": 15.93,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15384027,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15384027/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "hairy-golden-orb-weaving-spider",
+  "common_name": "Hairy Golden Orb-weaving Spider",
+  "scientific_name": "Trichonephila fenestrata",
+  "inat_taxon_id": 904338,
+  "group": "arachnid",
+  "local_names": [
+   {
+    "name": "black-legged golden orb-web spider",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+   },
+   {
+    "name": "black-legged nephila",
+    "language": "English",
+    "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+   }
+  ],
+  "status_at_site": "Native to South Africa but a recent arrival on the Cape Peninsula: one compiled account says it crossed the Hottentots Holland range after 2002 and is now the most commonly seen orb-web spider on the Peninsula. Seasonal as an adult, January to about June or August. Site-level evidence is the iNaturalist count only: 18 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "tree-trunks-and-branches",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Species in general: hangs large orb webs between trees and shrubs, in or close to wooded areas; also found in citrus and prickly-pear orchards; sampled from all South African biomes except Desert and Succulent Karoo.",
+  "elevation_or_depth_range": "0-1,795 m above sea level in South Africa",
+  "size": {
+   "length_cm": 2.5,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Female body length 20-30 mm (legs not included); 2.5 cm is the middle. Males are much smaller, with no figure given. Web diameter was not found."
+  },
+  "appearance": "The female is a large, long-legged spider with black legs; the first, second and fourth pairs carry a brush of bristles on one segment (the 'hairy' of the name), while the short third pair has none. The abdomen is elongated and cream to yellow with the rear part black or blue, and the pattern varies enormously between individuals; the underside carries a 'window' pattern, which with the black legs is the key identification feature. Males are much smaller. She sits in a large orb web of golden-yellow silk.",
+  "behaviour": [
+   "Builds a large, complete orb web of golden-yellow silk strung between trees and shrubs.",
+   "The female waits in the web; the much smaller male approaches her while she is busy eating, and mating can last up to 15 hours.",
+   "Males often shed legs, which is interpreted as a counter to being eaten by the female.",
+   "Spiderlings eat one another and then disperse.",
+   "Its bite is painful but not dangerous, and bites are very unlikely.",
+   "Where it is common many webs occur close together: 30 or more can be seen on one walk at Kirstenbosch or Newlands Forest in Cape Town."
+  ],
+  "seasonality": "Seen from January to the end of June, sometimes to the end of August (compiled account; southern Africa).",
+  "conservation_status": "Least Concern on the South African (SANBI) national list because of its wide range; no global IUCN assessment found.",
+  "animation_notes": "INTERPRETATION: A fixed feature rather than a mover, for late-summer to winter scenes (January to about June). Hang a large wheel-shaped web with a yellow sheen across a gap between two shrubs or small trees in the thicket beside the path, with the female, body 2 to 3 cm and legs spanning several times that, hanging motionless head-down at the hub. Motion comes from the web: it sways and bellies in the sea breeze and glints gold in sun. The spider only flexes a leg or makes a short dash to a trapped insect. A tiny male can sit near the web edge. Several webs along one stretch of thicket are realistic.",
+  "facts": [
+   {
+    "text": "It builds large, complete, golden-yellow orb webs between trees and shrubs.",
+    "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+   },
+   {
+    "text": "In South Africa it is recorded from all provinces, from sea level to 1,795 m, and in more than 20 protected areas.",
+    "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+   },
+   {
+    "text": "Males frequently shed legs, a counter-adaptation to sexual cannibalism by females.",
+    "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+   },
+   {
+    "text": "SANBI lists it as Least Concern because of its wide range.",
+    "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+   },
+   {
+    "text": "The World Spider Catalog gives its distribution as South Africa, Lesotho and Eswatini; it was described as Nephila fenestrata in 1859 and moved to Trichonephila in 2019.",
+    "source": "https://wsc.nmbe.ch/species/22443"
+   },
+   {
+    "text": "The female's body is 20-30 mm long and the male is much smaller.",
+    "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+   },
+   {
+    "text": "The female has black legs with a brush of bristles on the first, second and fourth pairs, and an elongated cream to yellow abdomen with a black or blue rear section and very variable patterning.",
+    "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+   },
+   {
+    "text": "It is the only Nephila-type spider in the Western Cape; since 2002 it has crossed the Hottentots Holland range and become the most commonly seen orb-web spider on the Cape Peninsula.",
+    "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+   },
+   {
+    "text": "It is seen from January to the end of June or even the end of August, in or near wooded areas.",
+    "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+   },
+   {
+    "text": "18 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/904338"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Trichonephila_fenestrata",
+   "https://wsc.nmbe.ch/species/22443",
+   "https://www.jungledragon.com/specie/3362/black-legged-nephila.html",
+   "https://www.inaturalist.org/taxa/904338"
+  ],
+  "confidence_notes": "Size, colour, season and the Cape Peninsula colonisation story come from a JungleDragon species page, a community photo site that compiles text from Biodiversity Explorer, EOL and Wikipedia; treat it as secondary and not peer reviewed. No web diameter or web height was found. Wikipedia says three subspecies exist elsewhere in Africa while the World Spider Catalog page lists no accepted subspecies under this name. Common names differ between the species file, Wikipedia and JungleDragon."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

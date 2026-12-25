@@ -1,0 +1,706 @@
+{
+ "slug": "tree-pincushion",
+ "common_name": "tree pincushion",
+ "scientific_name": "Leucospermum conocarpodendron",
+ "inat_taxon_id": 320039,
+ "inat_url": "https://www.inaturalist.org/taxa/320039",
+ "group": "plants",
+ "folder": "vegetation/plants/tree-pincushion",
+ "research_grade_records_within_3_km": 58,
+ "openly_licensed_observations": {
+  "near": 18,
+  "region": 1701
+ },
+ "photos": [
+  {
+   "file": "tree-pincushion-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Avian Leisure, Simons Town",
+    "lat": -34.2061702,
+    "lng": 18.4537241,
+    "km_from_site": 1.02,
+    "date": "2010-11-05",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/10892194",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15303406/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Brian du Preez, some rights reserved (CC BY-SA)",
+   "width": 680,
+   "height": 510
+  },
+  {
+   "file": "tree-pincushion-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Tokai Forest Reserve, Hout Bay, WC, ZA",
+    "lat": -34.0564833333,
+    "lng": 18.36873,
+    "km_from_site": 17.32,
+    "date": "2021-09-09",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/94241644",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/156309243/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "width": 510,
+   "height": 680
+  },
+  {
+   "file": "tree-pincushion-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simonstown Waterfall track, above Maritime Information Technology, Table Mountain National Park",
+    "lat": -34.190245089,
+    "lng": 18.4237049432,
+    "km_from_site": 2.65,
+    "date": "2026-03-13",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/343537380",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625793394/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 626,
+   "height": 418
+  },
+  {
+   "file": "tree-pincushion-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Ridge walk up Swartkops, Table Mountain National Park",
+    "lat": -34.20895377,
+    "lng": 18.4437768199,
+    "km_from_site": 1.47,
+    "date": "2025-08-31",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/336467182",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611424614/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 680,
+   "height": 454
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336391246",
+   "observed_on": "2025-08-31",
+   "place": "ruin above Seaforth, up to Blockhouse Gap path, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.73,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611276387,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611276387/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336486995",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611471726,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611471726/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614277",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.93,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570877,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570877/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336441826",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.94,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611378771,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611378771/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395318363",
+   "observed_on": "2026-08-23",
+   "place": "Swartkops Trail, quarry to Block House Gap, Swartkops section of Table Mountain Nationa Park",
+   "km_from_site": 0.94,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 724830357,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724830357/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336441822",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.94,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611378676,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611378676/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614286",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.94,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570949,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570949/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395411814",
+   "observed_on": "2026-08-23",
+   "place": "Swartkops Trail, quarry to Block House Gap, Swartkops section of Table Mountain Nationa Park",
+   "km_from_site": 0.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 725027499,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/725027499/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336441940",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 1.22,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611379861,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611379861/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91462570",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown - midslopes",
+   "km_from_site": 1.23,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151287450,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151287450/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10824258",
+   "observed_on": "2012-02-19",
+   "place": "Simonsberg: trail Seaforth to Blockhouse Gap: Swartkop section Table Mountain National Park",
+   "km_from_site": 1.3,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15165100,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15165100/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336482782",
+   "observed_on": "2025-08-31",
+   "place": "Ridge walk up Swartkops, Table Mountain National Park ",
+   "km_from_site": 1.4,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611442294,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611442294/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91653490",
+   "observed_on": "2021-08-15",
+   "place": "Summit ridge Simonskop, above Blockhouse Trail, Simonstown",
+   "km_from_site": 1.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151637191,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151637191/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91653490",
+   "observed_on": "2021-08-15",
+   "place": "Summit ridge Simonskop, above Blockhouse Trail, Simonstown",
+   "km_from_site": 1.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151637207,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151637207/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91653495",
+   "observed_on": "2021-08-15",
+   "place": "Summit ridge Simonskop, above Blockhouse Trail, Simonstown",
+   "km_from_site": 1.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151637429,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151637429/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336467182",
+   "observed_on": "2025-08-31",
+   "place": "Ridge walk up Swartkops, Table Mountain National Park",
+   "km_from_site": 1.47,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611424613,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611424613/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/343537448",
+   "observed_on": "2026-03-13",
+   "place": "Simonstown Waterfall track, above Maritime Information Technology, Table Mountain National Park",
+   "km_from_site": 2.67,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 625793957,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/625793957/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/343537448",
+   "observed_on": "2026-03-13",
+   "place": "Simonstown Waterfall track, above Maritime Information Technology, Table Mountain National Park",
+   "km_from_site": 2.67,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 625793972,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/625793972/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/18265396",
+   "observed_on": "2018-11-07",
+   "place": "Bo-kloof, Red Hill, Simonstown",
+   "km_from_site": 4.41,
+   "observer": "vynbos",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
+   "photo_id": 27902002,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27902002/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/52185957",
+   "observed_on": "2020-07-04",
+   "place": "track s  Elses Peak above quarry, Table Mountain National Park ",
+   "km_from_site": 5.33,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 82930171,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/82930171/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/374331896",
+   "observed_on": "2026-06-20",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 5.46,
+   "observer": "adele84",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Adele SL, some rights reserved (CC BY)",
+   "photo_id": 684193531,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/684193531/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/374331896",
+   "observed_on": "2026-06-20",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 5.46,
+   "observer": "adele84",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Adele SL, some rights reserved (CC BY)",
+   "photo_id": 684193650,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/684193650/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/259249887",
+   "observed_on": "2025-01-04",
+   "place": "Els Peak from  Berg Road, n route, Table Mountain National Park",
+   "km_from_site": 6.27,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 465325985,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465325985/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62946951",
+   "observed_on": "2020-10-18",
+   "place": "Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 6.43,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100940665,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100940665/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62946951",
+   "observed_on": "2020-10-18",
+   "place": "Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 6.43,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100940692,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100940692/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113947989",
+   "observed_on": "2022-04-29",
+   "place": "w Rooihoogte w Arnoldsnek,  Cape of Good Hope section of Table Mountain National Park",
+   "km_from_site": 6.45,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 192428995,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192428995/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/69644445",
+   "observed_on": "2009-07-01",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 7.1,
+   "observer": "kenkneidel",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 113049378,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113049378/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190576808",
+   "observed_on": "2023-08-11",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 7.32,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 334120762,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334120762/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190576808",
+   "observed_on": "2023-08-11",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 7.32,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 334120776,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334120776/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/89060580",
+   "observed_on": "2021-07-25",
+   "place": "Jonkersdam Trail Glencairne Express end, Table Mountain National Park",
+   "km_from_site": 7.33,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 147026676,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/147026676/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190578928",
+   "observed_on": "2023-08-11",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 7.42,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 334127885,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334127885/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190578928",
+   "observed_on": "2023-08-11",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 7.42,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 334127907,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334127907/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/102401471",
+   "observed_on": "2021-10-10",
+   "place": "Mule Track, Kalk Bay Mtns, Silvermine East, Table Mountain National Park",
+   "km_from_site": 8.67,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 171164322,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/171164322/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/192440391",
+   "observed_on": "2023-11-26",
+   "place": "slopes twixt Spes Bona and old gravel tracks, above Jacobs Ladder, Silvermine section of Table Mountain National Park ",
+   "km_from_site": 8.83,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 337822379,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/337822379/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/211688695",
+   "observed_on": "2024-04-28",
+   "place": "monitor transect se of Sirkelsveli, Cape of Good Hope section of Table Mountain National Park",
+   "km_from_site": 8.9,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 374144822,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374144822/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/8622472",
+   "observed_on": "2017-10-29",
+   "place": "Nellies Pool to Spes Bona Lookout Sivlermine section of Table Mountain national Park",
+   "km_from_site": 9.3,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 11534756,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11534756/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/96620184",
+   "observed_on": "2021-08-29",
+   "place": "Oliftantsbos trail, n end, above Skaife, Cape of Good Hope Nature Reserve section of Table  Mountain National Park",
+   "km_from_site": 9.44,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 160534230,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160534230/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/96620184",
+   "observed_on": "2021-08-29",
+   "place": "Oliftantsbos trail, n end, above Skaife, Cape of Good Hope Nature Reserve section of Table  Mountain National Park",
+   "km_from_site": 9.44,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 160534287,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160534287/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/129169862",
+   "observed_on": "2022-06-16",
+   "place": "Kleintuinkloof ridge - decent upper to mid ridge, Silvermine East section of Table Mountain National Park",
+   "km_from_site": 9.65,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 219466859,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/219466859/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/117351453",
+   "observed_on": "2022-04-27",
+   "place": "Kleintuinkloof track, lower, Silvermine East section of Table Mountain National Park",
+   "km_from_site": 9.66,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 198158636,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/198158636/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "tree-pincushion",
+  "common_name": "Tree Pincushion",
+  "scientific_name": "Leucospermum conocarpodendron",
+  "inat_taxon_id": 320039,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "groenkreupelhout",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/node/10526"
+   },
+   {
+    "name": "kreupelboom",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/node/10526"
+   },
+   {
+    "name": "goudboom",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/node/10526"
+   },
+   {
+    "name": "vaalkreupelhout",
+    "language": "Afrikaans (grey subspecies)",
+    "source": "https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron"
+   }
+  ],
+  "status_at_site": "Native. Evidence for the site is the iNaturalist count (58 research-grade records within 3 km). Two subspecies exist: Wikipedia places the green-leaved subsp. viridum from Kirstenbosch south to the Cape of Good Hope, and the grey-leaved subsp. conocarpodendron only on the northern Peninsula, so plants near Simon's Town are expected to be the green form (interpretation; not confirmed by a site source). The sourced habitat is mountain fynbos, so the records near the site are taken to come from the slopes above Simon's Town and not from the beach or the penguin colony (interpretation from the habitat data).",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy"
+  ],
+  "habitat": "Fynbos, mainly in the lowlands on well-drained sandy soils derived from sandstone, often in fairly dense stands.",
+  "elevation_or_depth_range": "Mostly sea level to 150 m, sometimes to 300 m (Wikipedia)",
+  "size": {
+   "length_cm": null,
+   "height_cm": 500,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "3-5 m tall and 3-6 m across (Wikipedia); up to 5 m by 6 m (PlantZAfrica). Trunk 15-40 cm thick with bark 3-5 cm thick. Leaves 6-11.5 cm long and 2.5-5 cm wide; flower heads 7-9 cm across (both sources agree)."
+  },
+  "appearance": "The largest pincushion: a rounded, rigid-crowned large shrub or small tree on a single thick trunk with corky, fissured grey to blackish bark. Leaves are stalkless, packed along the branches, egg- to lance-shaped with 3 to 10 reddish teeth at the tip; deep green and smooth in the green subspecies, grey and felted in the grey one. Flower heads are bright yellow globes 7 to 9 cm across, usually two or three together at the branch tips, bristling with long yellow styles.",
+  "behaviour": [
+   "Cape sugarbirds are the main pollinators; bees and wasps also visit, and the birds eat insects drawn to the nectar. [source: https://pza.sanbi.org/node/10526]",
+   "Ants carry the seeds underground to eat the fatty attachment; in one experiment seeds were moved about 2 m on average and 10 m at most. [source: https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron]",
+   "The thick bark protects the trunk in fires and the tree resprouts from the tips of higher branches; repeated mild fires give it an umbrella shape. [source: https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron]",
+   "Branches come off at roughly right angles, giving a stiff crown. [source: https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron]"
+  ],
+  "seasonality": "Flowers August to December; seeds are released one to two months after flowering (PlantZAfrica, Wikipedia).",
+  "conservation_status": "Near Threatened: Wikipedia's infobox gives the species as Near Threatened (IUCN 3.1), and PlantZAfrica gives subsp. viridum as Near Threatened after an estimated 24% habitat loss in 60 years. Wikipedia describes subsp. conocarpodendron as vulnerable. Assessment years not found.",
+  "animation_notes": "INTERPRETATION: A mountain-slope and lowland-fynbos tree, not a beach plant. Show single, wide, dome- or umbrella-shaped trees 3-5 m high standing above lower fynbos, each on one thick trunk. The crown is rigid and should barely move in wind. From August to December stud the canopy with yellow pincushion heads in twos and threes, and animate a Cape sugarbird perching on a head, probing, then flying to the next tree. Use green leaves for this southern-Peninsula site.",
+  "facts": [
+   {
+    "text": "General: an evergreen large shrub 3-5 m high and 3-6 m across with a rounded, rigid crown, a trunk 15-40 cm thick and bark 3-5 cm thick.",
+    "source": "https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron"
+   },
+   {
+    "text": "General: leaves are stalkless, 6-11.5 cm long and 2.5-5 cm wide with three to ten teeth near the tip; flower heads are 7-9 cm across and yellow, usually two or three together, from August to December.",
+    "source": "https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron"
+   },
+   {
+    "text": "General: subsp. conocarpodendron (grey leaves) is confined to the northern Cape Peninsula, while subsp. viridum (green leaves) occurs from Kirstenbosch to the Cape of Good Hope and eastward to Stanford.",
+    "source": "https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron"
+   },
+   {
+    "text": "General: grows mostly between sea level and 150 m, sometimes to 300 m; ants disperse the seeds about 2 m on average and at most about 10 m.",
+    "source": "https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron"
+   },
+   {
+    "text": "General (subsp. viridum): up to 5 m tall and 6 m across with a trunk to 400 mm and corky bark to 50 mm; leaves 60-115 mm by 25-50 mm with 3-10 reddish teeth; flower heads 70-90 mm, bright yellow, often in threes, August to December.",
+    "source": "https://pza.sanbi.org/node/10526"
+   },
+   {
+    "text": "General (subsp. viridum): the Cape sugarbird is the main pollinator; ants bury the seeds; the subspecies is Near Threatened after losing an estimated 24% of its habitat in 60 years.",
+    "source": "https://pza.sanbi.org/node/10526"
+   },
+   {
+    "text": "Site: 58 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/320039"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leucospermum_conocarpodendron",
+   "https://pza.sanbi.org/node/10526",
+   "https://www.inaturalist.org/taxa/320039"
+  ],
+  "confidence_notes": "Which subspecies occurs near Simon's Town is inferred from the range statements, not from a site source. The PlantZAfrica page for the species-level name returned an error, so the subsp. viridum page was used. Record counts are research-grade iNaturalist observations within 3 km of the site centre (-34.1972, 18.4513); that circle takes in the town and the mountain slopes above Simon's Town as well as the beach, so a high count does not by itself mean the species grows in the penguin colony."
+ },
+ "research_file": "references/research/plants.json"
+}

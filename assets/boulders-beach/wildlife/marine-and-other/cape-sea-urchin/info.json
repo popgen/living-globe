@@ -1,0 +1,745 @@
+{
+ "slug": "cape-sea-urchin",
+ "common_name": "Cape sea urchin",
+ "scientific_name": "Parechinus angulosus",
+ "inat_taxon_id": 553172,
+ "inat_url": "https://www.inaturalist.org/taxa/553172",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/cape-sea-urchin",
+ "research_grade_records_within_3_km": 429,
+ "openly_licensed_observations": {
+  "near": 135
+ },
+ "photos": [
+  {
+   "file": "cape-sea-urchin-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.1973,
+    "lng": 18.4572,
+    "km_from_site": 0.54,
+    "date": "2021-10-24",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/99683773",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166226351/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 428
+  },
+  {
+   "file": "cape-sea-urchin-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+    "lat": -34.2078,
+    "lng": 18.4624,
+    "km_from_site": 1.56,
+    "date": "2015-07-12",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/11199649",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15875193/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "width": 720,
+   "height": 540
+  },
+  {
+   "file": "cape-sea-urchin-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "City of Cape Town Metropolitan Municipality, South Africa",
+    "lat": -34.19952,
+    "lng": 18.455615,
+    "km_from_site": 0.47,
+    "date": "2026-09-12",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/419186199",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772466524/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 540,
+   "height": 720
+  },
+  {
+   "file": "cape-sea-urchin-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "City of Cape Town Metropolitan Municipality, South Africa",
+    "lat": -34.2014331978,
+    "lng": 18.4572516032,
+    "km_from_site": 0.72,
+    "date": "2026-12-05",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/420651915",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775439202/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "width": 560,
+   "height": 420
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "cape-sea-urchin-cutout-from-above.webp",
+   "pose": "from-above",
+   "faces": "top",
+   "derived_from": "wildlife/marine-and-other/cape-sea-urchin/cape-sea-urchin-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/99683773",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166226351/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 401,
+   "height": 315,
+   "note": "Carrying shell fragments on its spines."
+  },
+  {
+   "file": "cape-sea-urchin-cutout-side-view.webp",
+   "pose": "side-view",
+   "faces": "front",
+   "derived_from": "wildlife/marine-and-other/cape-sea-urchin/cape-sea-urchin-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/11199649",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15875193/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 453
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/257839820",
+   "observed_on": "2025-01-08",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.37,
+   "observer": "sisyphus_happy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Muhammad Uzair Davids, some rights reserved (CC BY)",
+   "photo_id": 462563936,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462563936/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/257839820",
+   "observed_on": "2025-01-08",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.37,
+   "observer": "sisyphus_happy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Muhammad Uzair Davids, some rights reserved (CC BY)",
+   "photo_id": 462563963,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462563963/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/419186198",
+   "observed_on": "2026-09-12",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.47,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 772466511,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/772466511/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/419179037",
+   "observed_on": "2026-09-13",
+   "place": "South Atlantic Ocean, Western Cape, ZA",
+   "km_from_site": 0.47,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 772452525,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/772452525/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/402913992",
+   "observed_on": "2026-09-12",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.48,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 739709003,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/739709003/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/418849446",
+   "observed_on": "2026-09-13",
+   "place": "South Atlantic Ocean, Western Cape, ZA",
+   "km_from_site": 0.49,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 771772897,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/771772897/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/239657501",
+   "observed_on": "2024-09-02",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.51,
+   "observer": "kristopher48468",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 426846741,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426846741/original.png"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/239657501",
+   "observed_on": "2024-09-02",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.51,
+   "observer": "kristopher48468",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 426847587,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426847587/original.png"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/99683773",
+   "observed_on": "2021-10-24",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 166226400,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/166226400/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77321910",
+   "observed_on": "2021-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126434925,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126434925/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115690851",
+   "observed_on": "2022-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 195258548,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195258548/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11071265",
+   "observed_on": "2014-04-28",
+   "place": "Photographers Reef",
+   "km_from_site": 0.54,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15624948,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15624948/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11071265",
+   "observed_on": "2014-04-28",
+   "place": "Photographers Reef",
+   "km_from_site": 0.54,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15624951,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15624951/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77322027",
+   "observed_on": "2021-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126435971,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126435971/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115500389",
+   "observed_on": "2022-04-30",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 194928236,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194928236/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115704346",
+   "observed_on": "2022-05-02",
+   "place": "Photographer's Reef",
+   "km_from_site": 0.54,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 195282850,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195282850/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115704346",
+   "observed_on": "2022-05-02",
+   "place": "Photographer's Reef",
+   "km_from_site": 0.54,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 195282836,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195282836/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115497603",
+   "observed_on": "2022-04-30",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 194924500,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194924500/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11025344",
+   "observed_on": "2010-09-21",
+   "place": "Ark Rock Boiler wreck #1",
+   "km_from_site": 0.55,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15549176,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15549176/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247932767",
+   "observed_on": "2024-10-18",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.58,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442907445,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442907445/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11023435",
+   "observed_on": "2011-10-01",
+   "place": "Ark Rock",
+   "km_from_site": 0.6,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15545528,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15545528/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/282098585",
+   "observed_on": "2025-05-18",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.65,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 506794356,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/506794356/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/252032955",
+   "observed_on": "2024-11-17",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.67,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 451085551,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451085551/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215896021",
+   "observed_on": "2024-05-15",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.7,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 381758563,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/381758563/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11020257",
+   "observed_on": "2015-06-27",
+   "place": "Windmill Beach: Nominal position for dive site extending about 100m radius from this point and some small reefs further offshore",
+   "km_from_site": 0.71,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15539448,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15539448/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11020257",
+   "observed_on": "2015-06-27",
+   "place": "Windmill Beach: Nominal position for dive site extending about 100m radius from this point and some small reefs further offshore",
+   "km_from_site": 0.71,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15539453,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15539453/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/420599163",
+   "observed_on": "2026-12-05",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.71,
+   "observer": "donalddavesne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "photo_id": 775331762,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775331762/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/420599163",
+   "observed_on": "2026-12-05",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.71,
+   "observer": "donalddavesne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "photo_id": 775331760,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775331760/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91928929",
+   "observed_on": "2021-08-16",
+   "place": "maidstone pinnacles Cape Point, Cape Town, South Africa",
+   "km_from_site": 0.79,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 152134234,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/152134234/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91928929",
+   "observed_on": "2021-08-16",
+   "place": "maidstone pinnacles Cape Point, Cape Town, South Africa",
+   "km_from_site": 0.79,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 152134229,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/152134229/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/109166471",
+   "observed_on": "2022-03-20",
+   "place": "Fisherman's beach, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.93,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 183939263,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/183939263/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/109166471",
+   "observed_on": "2022-03-20",
+   "place": "Fisherman's beach, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.93,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 183939225,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/183939225/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/80740612",
+   "observed_on": "2021-05-24",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 132356666,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/132356666/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115701198",
+   "observed_on": "2022-05-02",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 195275686,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195275686/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/142580617",
+   "observed_on": "2022-11-11",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 244467442,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/244467442/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/158820306",
+   "observed_on": "2023-04-30",
+   "place": "Outer Photographers reef",
+   "km_from_site": 1.27,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 274389505,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/274389505/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11067447",
+   "observed_on": "2011-05-18",
+   "place": "Outer Photographers Reef",
+   "km_from_site": 1.27,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15617284,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15617284/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77568642",
+   "observed_on": "2021-05-02",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126866451,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126866451/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/21591301",
+   "observed_on": "2019-03-24",
+   "place": "outer photographers false bay",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 33421377,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33421377/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/21591301",
+   "observed_on": "2019-03-24",
+   "place": "outer photographers false bay",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 33421381,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33421381/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "cape-sea-urchin",
+  "common_name": "Cape Sea Urchin",
+  "scientific_name": "Parechinus angulosus",
+  "inat_taxon_id": 553172,
+  "group": "marine invertebrate",
+  "local_names": [
+   {
+    "name": "Cape urchin",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa"
+   }
+  ],
+  "status_at_site": "Native. 429 research-grade iNaturalist records within 3 km (the only site-level evidence). Its numbers on the south-western Cape coast crashed in some areas after 1994 when rock lobsters increased.",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "rocks-and-cliffs",
+   "water-edge"
+  ],
+  "habitat": "Species in general: rock pools throughout the Western and Eastern Cape, the flatter parts of rocky reefs, and in vast numbers on shallow reefs inside kelp forests. Mobile but slow, living on the rock surface.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 6.0,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Shell (test) up to 60 mm across (maximum); spines short, no longer than a fifth of the test diameter, so at most about 12 mm."
+  },
+  "appearance": "A round urchin densely covered in short, sharp spines. Typically the shell is green and the spines purple, but animals may be purple, green, red or pale off-white.",
+  "behaviour": [
+   "Grazes on seaweed and on drifting kelp and algal debris.",
+   "Lives in dense aggregations on shallow reef; it was once so thick on the south-western Cape shore that walking to the water at low tide meant treading on urchins.",
+   "Juvenile abalone shelter under its spines from octopus, klipfish and rock lobster; almost all young abalone choose an urchin over a rock.",
+   "Its grazing keeps newly settled kelp plants in check.",
+   "Eaten by West Coast rock lobster; where lobsters increased after 1994 urchins almost disappeared within two years.",
+   "Its density affects how well kelp settles."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN assessment found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Scatter groups of 5 to 20 urchins, up to 6 cm across, over flat and gently sloping rock, in hollows and along crevice edges, in low-tide pools and on shallow reef under kelp. Mix purple, green, red and pale animals in one group. They look static; add life with slow waving of spines and, in close-up, fine tube feet reaching out. They hold firm in the surge and do not roll. A small abalone shell peeping from under an urchin is a sourced detail.",
+  "facts": [
+   {
+    "text": "The test grows to 60 mm across and the spines are short and sharp, no more than 20% of the test diameter.",
+    "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+   },
+   {
+    "text": "The test is usually green and the spines usually purple, with green, red or off-white variants.",
+    "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+   },
+   {
+    "text": "It grazes on seaweeds and is abundant on flatter areas of rocky reef in the Cape.",
+    "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+   },
+   {
+    "text": "It shelters juvenile abalone and its density influences kelp settlement; West Coast rock lobster prey on it.",
+    "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+   },
+   {
+    "text": "It lives in vast numbers on shallow reefs within kelp forests and feeds on kelp and algal debris.",
+    "source": "https://www.aquarium.co.za/animals/cape-sea-urchin"
+   },
+   {
+    "text": "In 1994, after rock lobster numbers rose, urchins became virtually extinct in some areas within two years, leaving juvenile abalone exposed.",
+    "source": "https://www.aquarium.co.za/animals/cape-sea-urchin"
+   },
+   {
+    "text": "It is found in rock pools throughout the Western and Eastern Cape, grows to 6 cm, and has spines that are most often purple but can be green, red or cream.",
+    "source": "https://oceanadventures.co.za/colourful-cape-sea-urchins"
+   },
+   {
+    "text": "Almost all juvenile abalone shelter beneath an urchin rather than under a rock.",
+    "source": "https://oceanadventures.co.za/colourful-cape-sea-urchins"
+   },
+   {
+    "text": "A pale 'albino' Cape urchin is listed among the top rock-pool finds at the Dalebrook Marine Sanctuary on the False Bay shore.",
+    "source": "https://saveourseas.com/sosf-shark-education-centre/top-10-rock-pool-finds/"
+   },
+   {
+    "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "429 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/553172"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Parechinus_angulosus",
+   "https://www.aquarium.co.za/animals/cape-sea-urchin",
+   "https://oceanadventures.co.za/colourful-cape-sea-urchins",
+   "https://saveourseas.com/sosf-shark-education-centre/top-10-rock-pool-finds/",
+   "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa",
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+   "https://www.inaturalist.org/taxa/553172"
+  ],
+  "confidence_notes": "Depth range was not given in the sources fetched. Rock-pool occurrence is sourced for the Cape in general (a tour operator's referenced blog article, Ocean Blue Adventures) and for Dalebrook on the False Bay shore north of the site (Save Our Seas Foundation), not for Boulders itself. Any habit of holding shell fragments over itself was not found in a fetched source, so it is left out; unverified."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

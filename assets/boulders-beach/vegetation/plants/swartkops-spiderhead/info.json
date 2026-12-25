@@ -1,0 +1,697 @@
+{
+ "slug": "swartkops-spiderhead",
+ "common_name": "Swartkops Spiderhead",
+ "scientific_name": "Serruria hirsuta",
+ "inat_taxon_id": 594464,
+ "inat_url": "https://www.inaturalist.org/taxa/594464",
+ "group": "plants",
+ "folder": "vegetation/plants/swartkops-spiderhead",
+ "research_grade_records_within_3_km": 265,
+ "openly_licensed_observations": {
+  "near": 51
+ },
+ "photos": [
+  {
+   "file": "swartkops-spiderhead-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Blockhouse Trail, upper end, Simonstown to Swartkop",
+    "lat": -34.20703868,
+    "lng": 18.44563904,
+    "km_from_site": 1.21,
+    "date": "2021-08-15",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/91640804",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151613612/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 680,
+   "height": 454
+  },
+  {
+   "file": "swartkops-spiderhead-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Blockhouse Trail, Simonstown to Swartkop",
+    "lat": -34.20598627,
+    "lng": 18.44508859,
+    "km_from_site": 1.13,
+    "date": "2021-08-15",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/91614376",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151571576/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 626,
+   "height": 418
+  },
+  {
+   "file": "swartkops-spiderhead-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.2012135219,
+    "lng": 18.4437276609,
+    "km_from_site": 0.83,
+    "date": "2020-08-26",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/58767025",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93844786/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Brian du Preez, some rights reserved (CC BY-SA)",
+   "width": 510,
+   "height": 680
+  },
+  {
+   "file": "swartkops-spiderhead-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.2038233017,
+    "lng": 18.4452516586,
+    "km_from_site": 0.92,
+    "date": "2026-07-09",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/379704610",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/694585996/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Ian Webb, some rights reserved (CC BY)",
+   "width": 382,
+   "height": 680
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/105548833",
+   "observed_on": "2021-08-04",
+   "place": "Swartkop, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.63,
+   "observer": "dianastuder",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "photo_id": 177121357,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177121357/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/105548833",
+   "observed_on": "2021-08-04",
+   "place": "Swartkop, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.63,
+   "observer": "dianastuder",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "photo_id": 177121331,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177121331/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/86786019",
+   "observed_on": "1990-12-02",
+   "place": "Simonstown",
+   "km_from_site": 0.65,
+   "observer": "tomlloydevans",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tom Lloyd Evans, some rights reserved (CC BY-SA)",
+   "photo_id": 143030023,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/143030023/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/129288798",
+   "observed_on": "2022-08-03",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.74,
+   "observer": "dianastuder",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "photo_id": 219693264,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/219693264/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/129288798",
+   "observed_on": "2022-08-03",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.74,
+   "observer": "dianastuder",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "photo_id": 219693321,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/219693321/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336487198",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.81,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611471865,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611471865/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336487198",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.81,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611471859,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611471859/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614259",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570630,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570630/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614259",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570590,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570590/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/23709268",
+   "observed_on": "2019-04-28",
+   "place": "Cape Point National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.82,
+   "observer": "jeanetteclarke",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jeanette Clarke, some rights reserved (CC BY-SA)",
+   "photo_id": 36692441,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/36692441/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395311292",
+   "observed_on": "2026-08-23",
+   "place": "hike above Seaforth, track quarry to Blockhouse, Swartkop section of Table Mountain National Park",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 724786503,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724786503/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395311320",
+   "observed_on": "2026-08-23",
+   "place": "hike above Seaforth, track quarry to Blockhouse, Swartkop section of Table Mountain National Park",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 724786663,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724786663/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614257",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570557,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570557/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614257",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570535,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570535/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395311303",
+   "observed_on": "2026-08-23",
+   "place": "hike above Seaforth, track quarry to Blockhouse, Swartkop section of Table Mountain National Park",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 724786547,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724786547/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395311309",
+   "observed_on": "2026-08-23",
+   "place": "hike above Seaforth, track quarry to Blockhouse, Swartkop section of Table Mountain National Park",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 724786605,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724786605/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395311309",
+   "observed_on": "2026-08-23",
+   "place": "hike above Seaforth, track quarry to Blockhouse, Swartkop section of Table Mountain National Park",
+   "km_from_site": 0.82,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 724786619,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/724786619/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/58767025",
+   "observed_on": "2020-08-26",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.83,
+   "observer": "mr_fab",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Brian du Preez, some rights reserved (CC BY-SA)",
+   "photo_id": 93844819,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/93844819/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395814232",
+   "observed_on": "2026-08-30",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.83,
+   "observer": "jeanetteclarke",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Jeanette Clarke, some rights reserved (CC BY-SA)",
+   "photo_id": 725800950,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/725800950/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336487106",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.83,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611471811,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611471811/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336487106",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.83,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611471806,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611471806/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614222",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.84,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570220,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570220/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614222",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.84,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570244,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570244/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91132256",
+   "observed_on": "2021-08-14",
+   "place": "Cape Point, Simon's Town, WC, ZA",
+   "km_from_site": 0.84,
+   "observer": "c_brunke",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Charleen Brunke, some rights reserved (CC BY)",
+   "photo_id": 150692950,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/150692950/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91132256",
+   "observed_on": "2021-08-14",
+   "place": "Cape Point, Simon's Town, WC, ZA",
+   "km_from_site": 0.84,
+   "observer": "c_brunke",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Charleen Brunke, some rights reserved (CC BY)",
+   "photo_id": 150693123,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/150693123/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91462582",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse trail, Simonstown - lower traverse",
+   "km_from_site": 0.84,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151288111,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151288111/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/80342939",
+   "observed_on": "1990-12-02",
+   "place": "Simonstown ",
+   "km_from_site": 0.84,
+   "observer": "tomlloydevans",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tom Lloyd Evans, some rights reserved (CC BY-SA)",
+   "photo_id": 131673523,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/131673523/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614268",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.88,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570791,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570791/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10820890",
+   "observed_on": "2012-02-19",
+   "place": "Swartkops Trail above Froggy Pond Simonstown: Swartkops section Table Mountain National Park",
+   "km_from_site": 0.88,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15158746,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15158746/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10820890",
+   "observed_on": "2012-02-19",
+   "place": "Swartkops Trail above Froggy Pond Simonstown: Swartkops section Table Mountain National Park",
+   "km_from_site": 0.88,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15158749,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15158749/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395411816",
+   "observed_on": "2026-08-23",
+   "place": "Swartkops Trail, quarry to Block House Gap, Swartkops section of Table Mountain Nationa Park",
+   "km_from_site": 0.88,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 725027526,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/725027526/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336441812",
+   "observed_on": "2025-08-31",
+   "place": "ruin above Seaforth, up to Blockhouse Gap path, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.9,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611378454,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611378454/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336486998",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611471734,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611471734/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336441817",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611378519,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611378519/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336441830",
+   "observed_on": "2025-08-31",
+   "place": "Blockhouse Gap path from Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.94,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611378884,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611378884/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395411813",
+   "observed_on": "2026-08-23",
+   "place": "Swartkops Trail, quarry to Block House Gap, Swartkops section of Table Mountain Nationa Park",
+   "km_from_site": 0.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 725027497,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/725027497/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614287",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570960,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570960/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614287",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151570975,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151570975/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614289",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.96,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151571001,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151571001/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/395411811",
+   "observed_on": "2026-08-23",
+   "place": "Swartkops Trail, quarry to Block House Gap, Swartkops section of Table Mountain Nationa Park",
+   "km_from_site": 0.96,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 725027482,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/725027482/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "swartkops-spiderhead",
+  "common_name": "Swartkops Spiderhead",
+  "scientific_name": "Serruria hirsuta",
+  "inat_taxon_id": 594464,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "Swartkop-spinnekopbossie",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   },
+   {
+    "name": "hairy spiderhead",
+    "language": "English",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   }
+  ],
+  "status_at_site": "Native, and found nowhere else: the whole species is confined to Swartkop Mountain above Simon's Town, at 360 to 470 m (PlantZAfrica, Wikipedia). 265 research-grade iNaturalist records within 3 km, the highest count on the plant list, which fits a species whose entire range lies inside that circle. It is a mountain plant, not a beach plant: it does not grow in the penguin colony.",
+  "where_seen": [
+   "Swartkop Mountain above Simon's Town, sandstone slopes at 360 to 470 m (PlantZAfrica)"
+  ],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey"
+  ],
+  "habitat": "Fynbos on sandstone-derived soils on mountain slopes.",
+  "elevation_or_depth_range": "360-470 m above sea level",
+  "size": {
+   "length_cm": null,
+   "height_cm": 50,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Height 30-50 cm with a spread of about 50 cm and a main stem about 2 cm thick (PlantZAfrica). Leaves 30-35 mm long; flower heads 20-45 mm long and 25-30 mm wide (PlantZAfrica)."
+  },
+  "appearance": "A compact, rounded, evergreen knee-high bush. The leaves stand erect, are silky-hairy and are cut at the tip into 9 to 15 fine points, which gives the foliage a soft, feathery, silvery look. Flower heads are stalkless and globular, sit at the branch tips and are silvery pink; each small headlet holds 30 to 40 flowers.",
+  "behaviour": [
+   "Flower heads are stalkless and sit upright on the branch tips; they do not hang. [source: https://pza.sanbi.org/serruria-hirsuta]",
+   "Flowers are visited and pollinated by insects, including honey bees. [source: https://pza.sanbi.org/serruria-hirsuta]",
+   "Fruits drop about two months after flowering and ants carry the seeds to their underground nests. [source: https://en.wikipedia.org/wiki/Serruria_hirsuta]",
+   "Fire kills the adult bushes; the population comes back from seed that germinates after a fire. [source: https://pza.sanbi.org/serruria-hirsuta]"
+  ],
+  "seasonality": "Flowers July to October according to PlantZAfrica (winter and spring); Wikipedia gives June to October. Fruit falls about two months after flowering (Wikipedia).",
+  "conservation_status": "Vulnerable on the Red List of South African Plants as reported by PlantZAfrica; Wikipedia's infobox also shows Vulnerable (IUCN 3.1). Assessment year not found.",
+  "animation_notes": "INTERPRETATION: Do not place this at the beach. Use it only in a mountain-fynbos scene on the sandstone slopes above Simon's Town, as knee-high (30-50 cm) rounded cushions scattered a metre or more apart among other low fynbos, a handful to a few dozen in view. The stiff, finely divided silky leaves should shiver in wind while the bush as a whole hardly moves. From July to October add silvery-pink ball-shaped heads sitting tight on the branch tips with a few honey bees working them; in other months show foliage only. After a fire show bare ground with small seedlings.",
+  "facts": [
+   {
+    "text": "General and site: the species is endemic to Swartkop Mountain above Simon's Town in the southern Cape Peninsula, on sandstone soils at 360-470 m.",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   },
+   {
+    "text": "General: an erect, compact, rounded evergreen shrub 300-500 mm tall with a spread of about 500 mm.",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   },
+   {
+    "text": "General: leaves are 30-35 mm long, silky-hairy and divided into 9-15 points at the tip; flower heads are stalkless, globular, 20-45 mm long and 25-30 mm wide, with silvery pink flowers.",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   },
+   {
+    "text": "General: flowering is from July to October; pollination is by insects including honey bees, and ants collect and bury the seeds.",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   },
+   {
+    "text": "General and site: more than 3000 plants are reported, all inside Table Mountain National Park, with a stable population; firebreak construction and invasive alien plants are named as threats.",
+    "source": "https://pza.sanbi.org/serruria-hirsuta"
+   },
+   {
+    "text": "General: Wikipedia gives a height of up to 50 cm, flowering June to October, fruit fall about two months after flowering, and an altitude range of 360-470 m.",
+    "source": "https://en.wikipedia.org/wiki/Serruria_hirsuta"
+   },
+   {
+    "text": "Site: 265 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/594464"
+   }
+  ],
+  "sources": [
+   "https://pza.sanbi.org/serruria-hirsuta",
+   "https://en.wikipedia.org/wiki/Serruria_hirsuta",
+   "https://www.inaturalist.org/taxa/594464"
+  ],
+  "confidence_notes": "PlantZAfrica and Wikipedia differ by one month on the start of flowering (July vs June). The SANBI Red List page itself was not fetched, so the status is second-hand from PlantZAfrica and Wikipedia and has no assessment year. Record counts are research-grade iNaturalist observations within 3 km of the site centre (-34.1972, 18.4513); that circle takes in the town and the mountain slopes above Simon's Town as well as the beach, so a high count does not by itself mean the species grows in the penguin colony."
+ },
+ "research_file": "references/research/plants.json"
+}

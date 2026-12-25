@@ -1,0 +1,990 @@
+[
+ {
+  "slug": "site-overview",
+  "name": "Boulders penguin colony, Simon's Town",
+  "other_names": [
+   "Boulders Beach",
+   "Boulders Bay",
+   "Boulders Penguin Colony",
+   "The Boulders",
+   "Boulders section of Table Mountain National Park",
+   "Boulders Coastal Park (former name)"
+  ],
+  "type": "overview",
+  "parent_location": null,
+  "coordinates": {
+   "lat": -34.197,
+   "lng": 18.451,
+   "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+  },
+  "elevation_m": null,
+  "description": "A mainland breeding colony of African penguins (Spheniscus demersus) on the False Bay shore of the Cape Peninsula, inside the town of Simon's Town. The shore here is a run of small, sheltered white-sand coves divided by large rounded granite boulders, with a belt of indigenous coastal bush above the high-water mark on the landward side and the clear water of False Bay on the seaward side. SANParks describes the Boulders section as three beaches, one penguin viewing area and three boardwalks. A northern entrance (the visitor centre on Kleintuin Road) leads along boardwalks to raised viewing platforms at Foxy Beach, where people stay on the boards; a southern entrance gives access to Boulders Beach, where people swim and penguins come and go on the same sand. South of the fee-paying section the free Burgher's Walk boardwalk runs through more penguin nesting ground towards Windmill Beach. The sea in front is a no-take zone of the Table Mountain National Park Marine Protected Area.",
+  "dimensions": "No sourced figure for the land area of the Boulders section was found. Marine context: the Table Mountain National Park MPA covers 953.25 km2 with 127 km of coastline (the area of its Boulders restricted zone is not given); False Bay is about 30 km long and wide, about 1,090 km2, average depth about 40 m. Depth off the site: about 8 m maximum on sand near the inshore reefs at Windmill Beach, with the 10 m contour about 300 m offshore. Tidal range at Simon's Town about 1.9 to 2 m at the largest spring tides.",
+  "what_you_see_from_here": "From the shore a visitor looks east and south-east over False Bay, across pale sand, rounded grey granite boulders standing in and out of the water, and penguins on the sand, among the bush and swimming in the shallows. Behind the shore is the town of Simon's Town with Simonsberg (548 m) above it.",
+  "access": "Fee-paying section of Table Mountain National Park with two gates (visitor centre for the Foxy Beach boardwalks; southern gate for Boulders Beach). Hours published by Cape Town Magazine (page undated, fetched December 2026): December to January 07:00 to 19:30; February to March 08:00 to 18:30; April to September 08:00 to 17:00; October to November 08:00 to 18:30. Fees: see atmosphere.json visitor_conditions. Burgher's Walk, Seaforth Beach and Windmill Beach are outside the pay points.",
+  "light_and_season": "The amount of dry sand depends on the tide, and SANParks advises visiting Boulders Beach at low tide. Early morning and late afternoon are recommended for photographing the penguins. December to February is described as hot and windy.",
+  "wildlife_and_plants_here": "African penguins all year: 790 breeding pairs (about 2,528 birds) at the June 2026 census. A rock hyrax (dassie) is pictured at the site on Wikipedia. Land predators named for the colony are mongooses, genets, caracal, domestic cats and dogs, and kelp gulls (eggs and chicks); at sea, sharks, Cape fur seals and occasionally killer whales.",
+  "facts": [
+   {
+    "text": "SANParks calls Boulders a land-based colony of African penguins, one of only a few in the world, and says the Boulders section has 3 beaches, 1 penguin viewing area and 3 boardwalks.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "The site falls under Table Mountain National Park, managed by SANParks. It began as Boulders Coastal Park under the then Simonstown Municipality and was incorporated into the national park in 1998.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "There are two entrances: the southern one gives beach access where swimming is allowed, and the northern one leads along boardwalks to elevated viewing platforms.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Wikipedia gives the position as 34.197 S, 18.451 E and describes a sheltered beach of inlets between granite boulders, with indigenous bush above the high-water mark and False Bay on the other side.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "The granite boulders are said to be 540 million years old.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "Wikipedia's marine protected area article instead dates the intrusion of the Peninsula granite batholith to about 630 million years ago, into late Precambrian Malmesbury Group rock.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "The Table Mountain National Park Marine Protected Area was proclaimed on 4 June 2004; it covers 953.25 km2 and 127 km of coast, with six no-take zones totalling 56.4 km2.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "The Boulders restricted (no-take) zone lies seaward of the high-water mark between Rocklands and Seaforth; all fishing and harvesting of marine life is prohibited in it.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "BirdLife International identified Boulders Beach as an Important Bird Area in 1998 for its African penguins (700 breeding pairs recorded in 1997); its 2013 assessment recorded 2,900 individuals and classed the habitat as marine coastal/supratidal.",
+    "source": "https://datazone.birdlife.org/site/factsheet/boulders-beach-iba-south-africa/details"
+   },
+   {
+    "text": "Penguins settled in 1982, starting with two breeding pairs.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "There is no record of penguins at Boulders before 1982.",
+    "source": "https://en.wikipedia.org/wiki/Simon%27s_Town"
+   },
+   {
+    "text": "SANParks' own page dates the colony's establishment to 1983.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "South African Tourism says the story began in 1983 when a pair was seen on Foxy Beach, and that the birds came to False Bay from Dyer Island.",
+    "source": "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins"
+   },
+   {
+    "text": "A 2024 valuation report for the Endangered Wildlife Trust and DFFE says penguins first settled in 1985.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Wikipedia attributes the colony's growth partly to a ban on commercial pelagic trawling in False Bay, which left more sardine and anchovy for the birds.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "The colony peaked at about 3,900 birds in 2005 and was down to about 2,100 birds in 2011.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "The 2023 count was 845 breeding pairs, about 10% of the remaining population.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "The June 2026 census found 790 breeding pairs, up from 698 in 2025; SANParks puts that at about 2,528 individual penguins, roughly 8 to 9% of South Africa's African penguins.",
+    "source": "https://www.sanparks.org/news/african-penguin-population-grows-at-boulders-colony"
+   },
+   {
+    "text": "The census is carried out every June by SANParks with DFFE, the City of Cape Town, SANCCOB, rangers and volunteers.",
+    "source": "https://www.sanparks.org/news/african-penguin-population-grows-at-boulders-colony"
+   },
+   {
+    "text": "The African penguin was uplisted to Critically Endangered in 2024 after the global total fell below 10,000 breeding pairs in 2023.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "Visitor numbers from SANParks data: about 578,000 in 2004, a peak of about 924,000 in 2017 and about 792,900 in 2019; the busiest months are November to January with about 2,000 to 5,000 visitors a day.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "SANParks and the City of Cape Town have invested in boardwalks, access-control and administration buildings, fencing and parking.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Tides at Simon's Town are regular and semi-diurnal; the range is about 2 m at the highest astronomical tide and about 0.56 m at mean neaps.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Nest boxes were first installed at Boulders in 2003 (62 formacrete boxes).",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "Off this shore the seabed is flat white sand with granite outcrops; maximum depth is about 8 m near the inshore reefs and the 10 m contour is about 300 m out.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "Simonsberg, the peak above Simon's Town, is 548 m high.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   }
+  ],
+  "sources": [
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf",
+   "https://en.wikipedia.org/wiki/Boulders_Beach",
+   "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area",
+   "https://datazone.birdlife.org/site/factsheet/boulders-beach-iba-south-africa/details",
+   "https://en.wikipedia.org/wiki/Simon%27s_Town",
+   "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins",
+   "https://www.sanparks.org/news/african-penguin-population-grows-at-boulders-colony",
+   "https://en.wikipedia.org/wiki/African_penguin",
+   "https://en.wikipedia.org/wiki/False_Bay",
+   "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes",
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+  ],
+  "confidence_notes": "Founding year conflicts between sources: 1982 with two pairs (Wikipedia, Cape Town Magazine and others), 1983 (SANParks; South African Tourism), 1985 (2024 valuation report). Granite age conflicts: 540 million years (Wikipedia Boulders Beach, repeated by tourism pages) versus about 630 million years for the batholith (Wikipedia MPA and False Bay articles). Population figures use two units (birds versus breeding pairs) and do not line up neatly: an IOL article of May 2015 quotes about 3,500 penguins, more than BirdLife's 2,900 for 2013. Visitor numbers: South African Tourism's page says 'over 60,000' a year, far below SANParks gate data (hundreds of thousands); the gate data are used. No source gave the land area, an elevation, or a total species count for the site; the pack's config.json holds iNaturalist-derived totals compiled by the coordinator, not checked here. The fetched summary of the SANParks page named the no-take zone as part of the 'Robben Island' MPA, which contradicts the MPA article and the dive guide (both place Boulders in the Table Mountain National Park MPA); the latter is used. Wikipedia is the source for several items and is flagged as such by its URL."
+ },
+ {
+  "slug": "boulders-visitor-centre",
+  "name": "Boulders Visitor Centre (Kleintuin Road entrance)",
+  "other_names": [
+   "Boulders information centre",
+   "northern entrance",
+   "main entrance"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": -34.1957,
+   "lng": 18.4472,
+   "source": "https://capetown.travel/your-guide-to-boulders-beach/"
+  },
+  "elevation_m": null,
+  "description": "The SANParks pay point and information centre at the northern end of the colony, on Kleintuin Road, where the boardwalks to Foxy Beach begin. The entrance has toilets and a small shop, and craft sellers set up stalls just outside. It is about two blocks' walk from the parking area above Seaforth Beach.",
+  "dimensions": null,
+  "what_you_see_from_here": "The gate building, craft stalls and the start of the wooden boardwalk heading into coastal bush towards Foxy Beach. Penguins and their nests can already be seen from the path beside this entrance.",
+  "access": "Open daily within the hours listed in site-overview; a daily conservation fee is paid here (Wild Card holders enter free). Street address 1 Kleintuin Road, Simon's Town. Table Mountain National Park staff offer guided tours. Parking is limited in peak summer.",
+  "light_and_season": null,
+  "wildlife_and_plants_here": "Wandering penguins and nests are visible from the path beside the entrance.",
+  "facts": [
+   {
+    "text": "Foxy Beach is reached through the information centre on Kleintuin Road.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "A path beside the Kleintuin Road entrance also lets visitors see wandering penguins and their nests.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "The visitor information centre stands at the start of the boardwalk; the main entrance has toilets and a small shop, and crafters have stalls near it.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "Visitors park at the bottom of Seaforth Road just above Seaforth Beach and walk about two blocks to the centre.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "The northern entrance leads via boardwalks to elevated viewing platforms.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "The address is 1 Kleintuin Road, Simon's Town; the page's map is centred near -34.1957, 18.4472.",
+    "source": "https://capetown.travel/your-guide-to-boulders-beach/"
+   },
+   {
+    "text": "Boulders is a pay point where a daily conservation fee applies; SANParks lists the Boulders Visitor Centre telephone as +27 (0)21 786 2329.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "The walk from the Boulders parking area to the penguins takes about three minutes, and Table Mountain National Park staff offer guided tours.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "The information centre is run by SANParks.",
+    "source": "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins"
+   }
+  ],
+  "sources": [
+   "https://www.capetownmagazine.com/boulders",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf",
+   "https://capetown.travel/your-guide-to-boulders-beach/",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins"
+  ],
+  "confidence_notes": "Coordinates are the centre of a tourism page's embedded map for the street address, not a surveyed point; treat as approximate. No source described the building's size, materials or exhibits."
+ },
+ {
+  "slug": "foxy-beach-boardwalks",
+  "name": "Boardwalks from the visitor centre to Foxy Beach",
+  "other_names": [
+   "Boulders boardwalk",
+   "penguin boardwalk"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "Raised, wheelchair-friendly wooden boardwalks with railings that carry visitors from the visitor centre through the coastal bush and nesting ground to Foxy Beach, passing within a few metres of penguins. Information boards along the way explain the rehabilitation of the beach vegetation and the penguins' life cycle. Visitors must stay on the boards.",
+  "dimensions": null,
+  "what_you_see_from_here": "Penguins standing, resting and nesting in the bush and sand on either side of the boards at close range, artificial nest boxes, and views out across False Bay.",
+  "access": "Inside the fee-paying section; entered through the visitor centre. Wheelchair-friendly. Visitors must remain on the boardwalk and may not touch or feed penguins.",
+  "light_and_season": null,
+  "wildlife_and_plants_here": "Penguins nest in the vegetated areas beside the boards; artificial nest boxes are visible along the route.",
+  "facts": [
+   {
+    "text": "A wheelchair-friendly wooden boardwalk runs within a few metres of the birds at Foxy Beach.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "The boardwalk runs between Seaforth and Boulders, ends at the best viewing point on Foxy Beach, and has information boards on beach vegetation rehabilitation and penguin life cycles, with views across False Bay.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "Within the viewing area visitors must keep to the boardwalks, which are there to keep people and penguins apart; touching or feeding penguins is not allowed.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Penguin monitors have had to stop tourists jumping the railings to touch penguins.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "Visitors walking through the area see the artificial nest boxes.",
+    "source": "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins"
+   }
+  ],
+  "sources": [
+   "https://www.capetownmagazine.com/boulders",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/",
+   "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins"
+  ],
+  "confidence_notes": "The number of boardwalks to Foxy Beach, their lengths, widths and decking material are not given in the sources fetched (SANParks says the Boulders section has three boardwalks in total). No sourced coordinates."
+ },
+ {
+  "slug": "foxy-beach",
+  "name": "Foxy Beach and its viewing platforms",
+  "other_names": [
+   "Foxy Beach viewing platforms",
+   "penguin viewing area"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "The colony's main gathering beach and the one penguin viewing area of the Boulders section: a sandy cove among granite boulders that people do not walk on. The boardwalks end here in elevated wooden viewing platforms that put visitors within a few metres of the birds.",
+  "dimensions": null,
+  "what_you_see_from_here": "Penguins on open sand directly below and in front of the platform, more among the boulders and in the bush behind, birds entering and leaving the sea, and False Bay beyond.",
+  "access": "Viewing only, from the platforms at the end of the boardwalks; the sand itself is closed to visitors. Inside the fee-paying section.",
+  "light_and_season": "Numbers of penguins on the beach vary with the breeding and moulting seasons.",
+  "wildlife_and_plants_here": "The first pair recorded at Boulders was seen on this beach. Penguins nest in burrows at Foxy Beach and in the vegetation behind it.",
+  "facts": [
+   {
+    "text": "Foxy Beach is the best place to watch the penguins; the boardwalks bring visitors within a few metres of them.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "The northern entrance's boardwalks end at elevated viewing platforms.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "SANParks counts one penguin viewing area in the Boulders section.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "The colony's story is said to have begun when a pair was spotted on Foxy Beach in 1983.",
+    "source": "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins"
+   },
+   {
+    "text": "Penguins nest in vegetated areas and in burrows at Foxy Beach.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "How many penguins are on the beach varies with breeding and moulting season.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "At Boulders the penguins let people come to within about a metre.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boulders_Beach",
+   "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://southafrica.net/in/en/travel/article/visit-the-boulders-beach-penguins",
+   "https://www.capetownmagazine.com/boulders",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://en.wikipedia.org/wiki/African_penguin"
+  ],
+  "confidence_notes": "No sourced dimensions for the beach or platforms, no platform count and no coordinates in the pages fetched."
+ },
+ {
+  "slug": "penguin-nesting-areas",
+  "name": "Penguin nesting areas in the coastal bush",
+  "other_names": [
+   "nesting ground",
+   "breeding area"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "The strip of indigenous bush and sand above the high-water mark between the beaches and the houses, where most nests are. Nests are shallow scrapes or burrows dug in sand, often under bushes or against rocks, plus artificial nest boxes set out by park staff. The vegetation is thick enough that monitors have to search it for stray chicks and eggs.",
+  "dimensions": null,
+  "what_you_see_from_here": "From the boardwalks and paths: penguins sitting in scrapes and box entrances under low bushes, pairs standing together at nest sites, and birds walking between the nests and the sea.",
+  "access": "No public entry; seen only from the boardwalks, from the path beside the visitor centre entrance and from Burgher's Walk.",
+  "light_and_season": "Nesting runs from about February to August, with a March to May peak for South African colonies; adults moulting ashore stand in these areas mainly October to December.",
+  "wildlife_and_plants_here": "African penguin nests (two eggs per clutch). Nest predators named for the colony: mongooses, genets, caracal, kelp gulls, domestic cats and dogs.",
+  "facts": [
+   {
+    "text": "Penguins at Boulders nest in vegetated areas and in burrows at Foxy Beach.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "A nest is a shallow scrape or a burrow in the sand; nesting runs from February to August.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "African penguins use sand burrows or nest under rocks or bushes where guano burrows are not available, and lay two eggs that both parents incubate for about 40 days.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "Monitors search the thick vegetation for stray birds, chicks and eggs.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "Burgher's Walk provides nesting ground for a significant share of the colony.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "Tour groups of about 60 people have trampled nests in the area outside the park.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   }
+  ],
+  "sources": [
+   "https://www.capetownmagazine.com/boulders",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://en.wikipedia.org/wiki/African_penguin",
+   "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/",
+   "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+  ],
+  "confidence_notes": "No source gave the extent of the nesting area, nest counts by sector or the plant species that shelter nests."
+ },
+ {
+  "slug": "willis-walk",
+  "name": "Willis Walk",
+  "other_names": [
+   "Willis Walk path"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "The pedestrian path that links the Foxy Beach boardwalk end of the colony with Boulders Beach, running along the landward side of the nesting area.",
+  "dimensions": null,
+  "what_you_see_from_here": "Penguins and nests in the bush beside the path.",
+  "access": "A public path between the two gates; described as a stroll from the boardwalk end to Boulders Beach.",
+  "light_and_season": null,
+  "wildlife_and_plants_here": "Wandering penguins and nests are seen from the path.",
+  "facts": [
+   {
+    "text": "Boulders Beach is reached by strolling along Willis Walk from the end of the boardwalk.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "A path beside the Kleintuin Road entrance lets visitors see wandering penguins and their nests.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   }
+  ],
+  "sources": [
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://www.capetownmagazine.com/boulders"
+  ],
+  "confidence_notes": "Thinly sourced: one travel blog names Willis Walk; length, surface, fencing and coordinates not found in the pages fetched."
+ },
+ {
+  "slug": "boulders-beach",
+  "name": "Boulders Beach",
+  "other_names": [
+   "Boulders Bay",
+   "the swimming beach",
+   "southern entrance"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": -34.197,
+   "lng": 18.451,
+   "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+  },
+  "elevation_m": null,
+  "description": "The swimming beach that gives the site its name: a sheltered sandy beach made up of small inlets between large round granite boulders. The boulders shade the sand and break the wind, currents and big waves, so the water in the cove is calm. Penguins from the neighbouring colony come onto the same sand and swim in the same water as people.",
+  "dimensions": null,
+  "what_you_see_from_here": "Pale sand enclosed by rounded granite boulders, calm clear shallows, penguins standing on the sand and rocks or swimming past bathers, and False Bay through the gaps between the boulders.",
+  "access": "Entered through the southern gate of the fee-paying section; swimming, snorkelling and picnics allowed. Rangers patrol daily. No alcohol, no smoking, and no vessels of any kind including canoes and kayaks. People are restricted to the beaches next to the colony and must not touch or feed penguins.",
+  "light_and_season": "Beach space depends on the tide: low tide is recommended, especially for picnics. The boulders give shade.",
+  "wildlife_and_plants_here": "Penguins share the sand and water with visitors. They bite; a penguin moving its head from side to side is warning that it may.",
+  "facts": [
+   {
+    "text": "Boulders Beach is a sheltered beach of inlets between granite boulders, also called Boulders Bay.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "It is a well-known swimming beach, though people are confined to the beaches next to the penguin colony.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "Large boulders shelter the cove from currents, wind and big waves, which makes it suitable for children.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "How much beach there is depends on the tide, so SANParks advises coming at low tide.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Rangers patrol daily; alcohol, smoking and all vessels, including canoes and kayaks, are prohibited.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "The big round granite boulders give shade and shelter the cove.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "A penguin swinging its head from side to side is a sign it may bite.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "The southern entrance gives access to the beach, where swimming is allowed.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Visitors can join the penguins on the sand but should keep back from their beaks.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "Activities listed are swimming, snorkelling and picnics.",
+    "source": "https://capetown.travel/your-guide-to-boulders-beach/"
+   },
+   {
+    "text": "Boulders Beach was ranked second-best beach in the world in the 2024 Golden Beach Awards.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boulders_Beach",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://www.capetownmagazine.com/boulders",
+   "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://capetown.travel/your-guide-to-boulders-beach/"
+  ],
+  "confidence_notes": "Coordinates are Wikipedia's for 'Boulders Beach' as a whole. No sourced dimensions for the coves or boulders."
+ },
+ {
+  "slug": "seaforth-beach",
+  "name": "Seaforth Beach",
+  "other_names": [
+   "Seaforth"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": -34.19278,
+   "lng": 18.44603,
+   "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+  },
+  "elevation_m": null,
+  "description": "The public beach at the northern end of the Boulders shore, below the parking area at the bottom of Seaforth Road, from which visitors walk about two blocks to the visitor centre. Seaforth marks the northern limit of the Boulders no-take zone.",
+  "dimensions": null,
+  "what_you_see_from_here": "Sand and granite boulders on the Simon's Bay shore; the route to the visitor centre starts above the beach.",
+  "access": "Public beach outside the SANParks pay points; parking just above the beach at the bottom of Seaforth Road.",
+  "light_and_season": null,
+  "wildlife_and_plants_here": null,
+  "facts": [
+   {
+    "text": "Visitors park at the bottom of Seaforth Road, just above Seaforth Beach, and walk about two blocks to the visitor centre.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "The Boulders restricted zone runs from Rocklands to Seaforth, Simon's Town, whose boundary point is given as S34 11.567', E018 26.762'.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Wikipedia's False Bay article lists Boulders Beach as a sandy beach between large granite boulders and brackets it with Seaforth.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   }
+  ],
+  "sources": [
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area",
+   "https://en.wikipedia.org/wiki/False_Bay"
+  ],
+  "confidence_notes": "Thin. Coordinates are the MPA zone's Seaforth boundary point converted from degrees and decimal minutes (-34.19278, 18.44603), not a beach centroid. No sourced description of the beach itself yet."
+ },
+ {
+  "slug": "burghers-walk",
+  "name": "Burgher's Walk",
+  "other_names": [
+   "Burghers' Walk",
+   "Burgher's Walk boardwalk"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "A stretch of public coastline next to the national park section, south of Boulders Beach, where a significant part of the colony nests outside the pay area. It was once a dumping ground with rubble and cement and was used by dog walkers; it was cleared, alien grasses and other exotic plants were removed, indigenous plants were put in, and a wooden boardwalk and formal path with fencing were built so people stay off the nests.",
+  "dimensions": null,
+  "what_you_see_from_here": "Replanted indigenous coastal vegetation with penguins nesting in it on either side of a wooden boardwalk, and the sea beyond.",
+  "access": "Free. Entered by a wooden gate on Bellevue Road or by access ways from Links Avenue. Rules posted on site: keep the gate closed, stay on the path, do not interact with penguins, dogs on a lead at all times; organised tour groups are asked not to use it (City of Cape Town release, 15 December 2011).",
+  "light_and_season": null,
+  "wildlife_and_plants_here": "Nesting ground for a significant share of the Simon's Town penguins. Before 2008 penguins were attacked and killed by dogs here.",
+  "facts": [
+   {
+    "text": "Burgher's Walk is a section of the Simon's Town coast that provides nesting ground for a significant part of the penguin colony.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "It was closed on 1 July 2011 for rehabilitation (erosion control, removal of alien plants, rubble and litter, planting of indigenous vegetation, a new wooden boardwalk) and reopened in December 2011.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "Entry is free, through a wooden gate on Bellevue Road or access ways on Links Avenue.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "Rules: keep the gate closed, stay on the path, do not interact with penguins, keep dogs on a lead; tour guides are asked not to bring groups.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "Penguin monitors are on site during the week.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "The site lies next to the park on public land and was formerly a dump with rubble and cement; exotic grasses were removed and indigenous plants added.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "Before 2008 dog walkers used the area and penguins were attacked and killed there.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "The Burgher's Walk Restoration Project is run by SANParks, the City of Cape Town and SANCCOB and pays for terrain management, monitors and upkeep of the fencing and formalised path.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   }
+  ],
+  "sources": [
+   "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town",
+   "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+  ],
+  "confidence_notes": "No sourced length, width or coordinates. Descriptions date from 2011 and 2015; the current state may differ."
+ },
+ {
+  "slug": "windmill-beach",
+  "name": "Windmill Beach",
+  "other_names": [
+   "Windmill"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": -34.201,
+   "lng": 18.456667,
+   "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+  },
+  "elevation_m": null,
+  "description": "A small sandy beach with granite boulders in the Froggy Pond part of Simon's Town, about halfway between the point at Boulders and Oatlands Point. Large granite rocks divide it into small coves: a very shallow, very sheltered North Cove with a gradual sandy slope and rock near its mouth; an east-facing East Cove with big granite rocks on both sides and a gently shelving sandy bottom; and a South Cove with a steeper start. The granite rises from flat white sand to at or above the surface. A path from the gate passes a municipal toilet and changing block and runs under trees to the sand.",
+  "dimensions": "Maximum depth about 8 m on sand near the inshore reefs; 10 m contour about 300 m offshore; North Cove mouth about 3 to 4 m deep; pinnacles east of North Cove rise from 8 to 9 m to within 3 to 5 m of the surface.",
+  "what_you_see_from_here": "Small coves of pale sand between tall rounded granite boulders, washed-up kelp, and open False Bay to the east and south-east.",
+  "access": "Free public beach reached via Bellevue Road and Links Road, with limited parking at the end of Links Road next to the golf course. It lies wholly inside the Boulders restricted zone of the marine protected area, so nothing may be taken from the sea; divers need an MPA permit. Toilets are sometimes locked.",
+  "light_and_season": "Exposed to south-easterly wind and waves outside the coves; sheltered from short south-westerly swell, though long-period swell causes strong surge between the rocks. Conditions are usually best in winter, when swell is low and wind light or offshore.",
+  "wildlife_and_plants_here": "Kelp, small fish in the shallow North Cove, and many invertebrates and fish around the boulders; purple sea pens on sand at 10 to 12 m offshore.",
+  "facts": [
+   {
+    "text": "Windmill Beach lies about halfway between the point at Boulders and Oatlands Point, in the Froggy Pond area of Simon's Town, at S34 12.06' E018 27.40'.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "It is entirely inside the Boulders Restricted Zone of the marine protected area declared in 2004.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "The bottom is sand with granite outcrops and boulders, some of very high relief, rising from flat sand to near or above the surface; the rock is granite of the late Precambrian Peninsula pluton set in flat white sand.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "North Cove is very shallow with a very gradual sandy slope and is very sheltered from easterly winds; East Cove faces east between large granite rocks and shelves gently over sand.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "The site is exposed to south-easterly wind and waves, protected from short-period south-westerly swell, and usually best in winter.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "Parking is at the end of Links Road, where golf balls are a slight hazard; a path leads past a municipal ablution block and under trees to the beach.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "Marine life includes kelp, small fish in North Cove, and purple sea pens at 10 to 12 m.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "Wikipedia's False Bay article describes Windmill Beach as a small sandy beach with granite boulders.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   }
+  ],
+  "sources": [
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+   "https://en.wikipedia.org/wiki/False_Bay"
+  ],
+  "confidence_notes": "Source is a Wikivoyage dive-site guide (volunteer written). It does not mention penguins at Windmill Beach, and says the origin of the name is unknown. No sourced beach dimensions."
+ },
+ {
+  "slug": "false-bay-offshore",
+  "name": "False Bay off Boulders",
+  "other_names": [
+   "False Bay",
+   "Simon's Bay (north of the site)",
+   "Boulders restricted zone waters"
+  ],
+  "type": "location",
+  "parent_location": null,
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "The sea in front of the colony: the western side of False Bay, a roughly square bay about 30 km across, open to the south. Off Boulders the bottom is flat white sand broken by rounded granite reefs, pinnacles and boulder fields, shallow close in. The peninsula's mountains shelter this shore from the prevailing south-westerly swell, so waves are usually small, but it is open to south-easterly wind and chop.",
+  "dimensions": "False Bay: about 30 km by 30 km, about 1,090 km2, average depth about 40 m, maximum 90 m, about 80 m at the centre of the mouth, shoreline about 116 km. Off the site: about 8 m near the inshore reefs, 10 m contour about 300 m offshore.",
+  "what_you_see_from_here": "Open water to the east and south-east from a low viewpoint, with granite rocks breaking the surface near shore. Penguins leave and return across this water.",
+  "access": "No boats, canoes or kayaks may launch at Boulders. The water from Rocklands to Seaforth is a no-take zone: no fishing, spearfishing or collecting.",
+  "light_and_season": "Surface water is about 19 C on average in summer and about 15 C in winter. Summer south-easters can raise short rough chop that dies down quickly, and can cause upwelling that drops the temperature by a few degrees within hours and cuts underwater visibility from tens of metres to under 5 m.",
+  "wildlife_and_plants_here": "African penguins forage at sea, normally within 20 km of shore. At-sea predators of penguins are sharks, Cape fur seals and occasionally killer whales. False Bay has kelp (Ecklonia maxima), a Cape fur seal colony at Seal Island, great white sharks (sightings have declined) and whales.",
+  "facts": [
+   {
+    "text": "False Bay is roughly square, about 30 km long and wide, about 1,090 km2 in area, averaging about 40 m deep with a maximum of 90 m.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Simon's Bay, on the west side, is well protected from the prevailing south-westerly swell but fairly exposed to south-easterly wind and waves.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Most reefs on the western side are Peninsula granite, in rounded outcrops that form pinnacles, slabs and boulder fields.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "False Bay's surface water averages about 19 C in summer and about 15 C in winter.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Summer south-easterlies can drive upwelling: surface temperature can fall a few degrees in hours and visibility can drop from tens of metres to under 5 m as algae bloom.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Summer south-easterlies can raise short rough chop that dies down quickly.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "All vessels, including canoes and kayaks, are banned at Boulders.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "African penguins normally swim within 20 km of shore; average dives are 25 m deep and last 69 seconds.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "At sea, penguins are preyed on by sharks, Cape fur seals and occasionally killer whales.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "Seal Island, a granite outcrop about 200 m long in False Bay, is one of the main Cape fur seal breeding sites.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Roman Rock, in Simon's Bay, is an exposed rock with a lighthouse.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/False_Bay",
+   "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://en.wikipedia.org/wiki/African_penguin",
+   "https://www.capetownmagazine.com/boulders"
+  ],
+  "confidence_notes": "Bay-wide figures are from Wikipedia. Whether Roman Rock lighthouse or Seal Island can be seen from the Boulders shore was not stated by any source fetched."
+ },
+ {
+  "slug": "granite-boulders",
+  "name": "The granite boulders",
+  "other_names": [
+   "Cape granite corestones",
+   "Peninsula granite"
+  ],
+  "type": "feature",
+  "parent_location": "boulders-beach",
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "Large, smooth, rounded boulders and outcrops of Peninsula granite that stand on the sand, in the shallows and offshore, splitting the shore into small coves and giving Boulders its name. Under water the same rock forms rounded reefs, pinnacles, slabs and boulder fields rising from flat white sand.",
+  "dimensions": "No sourced measurements of individual boulders.",
+  "what_you_see_from_here": "Rounded granite masses around and above a person on the beach, with sheltered water between them.",
+  "access": "Part of Boulders Beach and the neighbouring coves.",
+  "light_and_season": "The boulders shade the sand and block wind and waves.",
+  "wildlife_and_plants_here": "Boulders shelter invertebrates and fish under water; penguins rest on and between them.",
+  "facts": [
+   {
+    "text": "The granite boulders that name the beach are said to be 540 million years old.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "The Peninsula granite batholith was intruded about 630 million years ago; Table Mountain Group sandstone was laid down on top about 450 million years ago.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Granite reefs here are rounded outcrops that form pinnacles, slabs and boulder fields.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "At neighbouring Windmill Beach the granite belongs to the late Precambrian Peninsula pluton and rises from flat white sand to near or above the surface.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "The boulders shelter the cove from currents, wind and large waves.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boulders_Beach",
+   "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area",
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+  ],
+  "confidence_notes": "Age conflict (540 versus about 630 million years) is between Wikipedia articles; neither cites a figure checked here."
+ },
+ {
+  "slug": "artificial-nest-boxes",
+  "name": "Artificial nest boxes",
+  "other_names": [
+   "penguin nest boxes",
+   "artificial nests"
+  ],
+  "type": "feature",
+  "parent_location": "penguin-nesting-areas",
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "Man-made nest shelters set on the sand and among the bushes for penguins to breed in. The first, in 2003, were made of formacrete (a cement-fibre mix); a visitor in 2016 described barrel-shaped fibreglass boxes on the sand; the newest are a design in non-toxic geotextile fabric, shaped from measurements of natural guano burrows.",
+  "dimensions": "No dimensions or colours given in the sources fetched.",
+  "what_you_see_from_here": "Low rounded shelters with an entrance hole, penguins sitting inside or standing at the entrance.",
+  "access": "Seen from the boardwalks; not approachable.",
+  "light_and_season": "Boxes are intended to shelter birds from extreme heat, heavy rain and flooding.",
+  "wildlife_and_plants_here": "Used by breeding African penguins for eggs and chicks.",
+  "facts": [
+   {
+    "text": "Nest boxes were first introduced at Boulders in 2003, when 62 formacrete boxes were installed; their size was later judged to give too little protection.",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "Fifty boxes of the latest design were installed at the end of January 2021, and a later project removed and replaced 58 old boxes.",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "The latest design is made of non-toxic geotextile fabric and is based on measurements of naturally dug guano burrows.",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "The boxes are meant to protect against predators, extreme heat and heavy rain or flooding.",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "In 2016 a visitor described barrel-shaped fibreglass boxes set on the sand, protecting eggs and chicks from mongooses, kelp gulls and domestic cats and dogs.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "On Robben Island, penguins using artificial nest boxes had higher chick survival than those in open nests.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   }
+  ],
+  "sources": [
+   "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://en.wikipedia.org/wiki/African_penguin"
+  ],
+  "confidence_notes": "Materials differ between sources and years (formacrete 2003, fibreglass per a 2016 blog, geotextile fabric 2021 onward). No dimensions."
+ },
+ {
+  "slug": "boulders-restricted-zone",
+  "name": "Boulders restricted (no-take) marine zone",
+  "other_names": [
+   "Boulders Restricted Zone",
+   "Boulders no-take zone"
+  ],
+  "type": "feature",
+  "parent_location": "false-bay-offshore",
+  "coordinates": {
+   "lat": -34.21175,
+   "lng": 18.46302,
+   "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+  },
+  "elevation_m": null,
+  "description": "A no-take zone of the Table Mountain National Park Marine Protected Area covering the sea from the high-water mark between Rocklands in the south and Seaforth in the north, including the water off Windmill Beach, Boulders Beach and Foxy Beach.",
+  "dimensions": "Shore limits: Rocklands S34 12.705', E018 27.781' to Seaforth S34 11.567', E018 26.762'; seaward corner at S34 10.581', E018 27.196', then east to E018 27.781'. Area not given.",
+  "what_you_see_from_here": "Not visible as such; it is the water in front of every viewpoint at the site.",
+  "access": "No fishing, spearfishing or collecting of any marine plant or animal. No vessels at Boulders.",
+  "light_and_season": null,
+  "wildlife_and_plants_here": null,
+  "facts": [
+   {
+    "text": "The Boulders restricted zone lies offshore of the high-water mark between Rocklands (S34 12.705', E018 27.781') and Seaforth (S34 11.567', E018 26.762').",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "All extraction and harvesting of marine plants and animals, including fishing and spearfishing, is prohibited in the zone.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Windmill Beach lies wholly within the zone, and a permit is required to dive there.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "SANParks tells visitors that Boulders is in a no-take zone and that no marine life may be removed.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area",
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+  ],
+  "confidence_notes": "Coordinates given are the Rocklands (southern) boundary point converted to decimal degrees. The fetched summary of the SANParks page attached the name 'Robben Island' to the MPA, which conflicts with the other sources."
+ },
+ {
+  "slug": "fencing-and-penguin-monitors",
+  "name": "Fencing, railings and penguin monitors",
+  "other_names": [
+   "penguin fence",
+   "penguin monitors"
+  ],
+  "type": "feature",
+  "parent_location": "burghers-walk",
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "The colony is edged by fencing, boardwalk railings and gated paths that keep people and dogs out of the nests and keep penguins out of the surrounding streets, backed by a small team of monitors who walk the area.",
+  "dimensions": null,
+  "what_you_see_from_here": "Fence lines and railings along the paths, and monitors in the bush checking for stray penguins.",
+  "access": null,
+  "light_and_season": null,
+  "wildlife_and_plants_here": "Penguins that stray beyond the protected strip risk dogs and cars.",
+  "facts": [
+   {
+    "text": "Funding for the Burgher's Walk project covers upkeep of the fencing and the formalised path.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "Monitors escort penguins out of high-risk places where dogs or cars could hit them, search thick vegetation for strays, chicks and eggs, and rescue injured or oiled birds; sweeps were done three times a week in 2015.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "In 2015 a supervisor worked with three other monitors.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   },
+   {
+    "text": "SANParks and the City of Cape Town have invested in fencing among other infrastructure.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Burgher's Walk is entered through a wooden gate that visitors must keep closed.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   }
+  ],
+  "sources": [
+   "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/",
+   "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf",
+   "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+  ],
+  "confidence_notes": "No source fetched gave the fence's height, material, length or exact line."
+ },
+ {
+  "slug": "coastal-bush",
+  "name": "Indigenous coastal bush",
+  "other_names": [
+   "coastal thicket",
+   "beach vegetation"
+  ],
+  "type": "feature",
+  "parent_location": "penguin-nesting-areas",
+  "coordinates": {
+   "lat": null,
+   "lng": null,
+   "source": null
+  },
+  "elevation_m": null,
+  "description": "The band of indigenous bush above the high-water mark that backs the beaches and holds most nests. Parts were degraded and have been rehabilitated by removing alien plants and exotic grasses and replanting indigenous species.",
+  "dimensions": null,
+  "what_you_see_from_here": "Low dense green bush over sand, with penguins beneath it.",
+  "access": null,
+  "light_and_season": null,
+  "wildlife_and_plants_here": "Penguins nest and moult beneath it.",
+  "facts": [
+   {
+    "text": "Indigenous bush borders the beach above the high-water mark.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "Information boards on the boardwalk explain the rehabilitation of the beach vegetation.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "At Burgher's Walk alien vegetation was removed and indigenous vegetation planted in 2011.",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "Exotic grasses were removed and indigenous plants added at Burgher's Walk.",
+    "source": "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Boulders_Beach",
+   "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town",
+   "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town",
+   "https://iol.co.za/news/2015-05-18-a-job-strictly-for-the-birds/"
+  ],
+  "confidence_notes": "No plant species were named by the sources fetched; see the pack's plant research for species."
+ }
+]

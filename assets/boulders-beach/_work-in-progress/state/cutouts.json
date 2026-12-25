@@ -1,0 +1,6960 @@
+{
+ "african-penguin": {
+  "165530375": {
+   "ok": false,
+   "frac": 0.0001,
+   "W": 1024,
+   "H": 768,
+   "why": "frac"
+  },
+  "304732427": {
+   "ok": true,
+   "frac": 0.1059,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/304732427.png",
+   "w": 310,
+   "h": 149,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.205,
+   "subject_frac": 0.0217,
+   "score": 0.006,
+   "ncomp": 29,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/304732427-group.png",
+    "w": 976,
+    "h": 419,
+    "n": 10,
+    "touch": [
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "281363432": {
+   "ok": true,
+   "frac": 0.5371,
+   "W": 819,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/281363432.png",
+   "w": 795,
+   "h": 962,
+   "touch": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.5371,
+   "score": -0.017,
+   "ncomp": 1
+  },
+  "510126816": {
+   "ok": true,
+   "frac": 0.0494,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/510126816.png",
+   "w": 316,
+   "h": 419,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0494,
+   "score": 0.829,
+   "ncomp": 1
+  },
+  "746794879": {
+   "ok": true,
+   "frac": 0.2455,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/746794879.png",
+   "w": 522,
+   "h": 502,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.573,
+   "subject_frac": 0.1407,
+   "score": 0.494,
+   "ncomp": 14,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/746794879-group.png",
+    "w": 898,
+    "h": 502,
+    "n": 3,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "121694756": {
+   "ok": true,
+   "frac": 0.1317,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/121694756.png",
+   "w": 335,
+   "h": 541,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1317,
+   "score": 0.912,
+   "ncomp": 1
+  },
+  "77397101": {
+   "ok": true,
+   "frac": 0.0119,
+   "W": 1024,
+   "H": 681,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/77397101.png",
+   "w": 222,
+   "h": 109,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0119,
+   "score": 0.792,
+   "ncomp": 3
+  },
+  "108375539": {
+   "ok": true,
+   "frac": 0.2182,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/108375539.png",
+   "w": 280,
+   "h": 500,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.514,
+   "subject_frac": 0.1122,
+   "score": 0.407,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/108375539-group.png",
+    "w": 532,
+    "h": 520,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "108375617": {
+   "ok": true,
+   "frac": 0.1966,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/108375617.png",
+   "w": 777,
+   "h": 281,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.999,
+   "subject_frac": 0.1964,
+   "score": 0.976,
+   "ncomp": 3
+  },
+  "110413050": {
+   "ok": true,
+   "frac": 0.0921,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/110413050.png",
+   "w": 462,
+   "h": 349,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 0.815,
+   "subject_frac": 0.0751,
+   "score": 0.32,
+   "ncomp": 64,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/110413050-group.png",
+    "w": 1002,
+    "h": 364,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  "160138251": {
+   "ok": true,
+   "frac": 0.4334,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/160138251.png",
+   "w": 650,
+   "h": 628,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.4334,
+   "score": 0.437,
+   "ncomp": 1
+  },
+  "555328931": {
+   "ok": true,
+   "frac": 0.2915,
+   "W": 1024,
+   "H": 465,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/555328931.png",
+   "w": 1024,
+   "h": 393,
+   "touch": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 0.993,
+   "subject_frac": 0.2894,
+   "score": 0.223,
+   "ncomp": 30,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/555328931-group.png",
+    "w": 1024,
+    "h": 393,
+    "n": 2,
+    "touch": [
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "392981354": {
+   "ok": true,
+   "frac": 0.2617,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/392981354.png",
+   "w": 588,
+   "h": 635,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2616,
+   "score": 0.608,
+   "ncomp": 14
+  },
+  "602172650": {
+   "ok": true,
+   "frac": 0.3709,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/602172650.png",
+   "w": 654,
+   "h": 755,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3709,
+   "score": 0.849,
+   "ncomp": 2
+  },
+  "15477304": {
+   "ok": true,
+   "frac": 0.0931,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/15477304.png",
+   "w": 334,
+   "h": 453,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0931,
+   "score": 0.873,
+   "ncomp": 2
+  },
+  "178999805": {
+   "ok": true,
+   "frac": 0.0392,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/178999805.png",
+   "w": 171,
+   "h": 166,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.443,
+   "subject_frac": 0.0174,
+   "score": 0.24,
+   "ncomp": 4,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/178999805-group.png",
+    "w": 478,
+    "h": 539,
+    "n": 4,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "181817894": {
+   "ok": true,
+   "frac": 0.0473,
+   "W": 750,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/181817894.png",
+   "w": 220,
+   "h": 374,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0473,
+   "score": 0.827,
+   "ncomp": 3
+  },
+  "191360772": {
+   "ok": true,
+   "frac": 0.2382,
+   "W": 1024,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/191360772.png",
+   "w": 752,
+   "h": 777,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2382,
+   "score": 0.982,
+   "ncomp": 13
+  },
+  "443083233": {
+   "ok": true,
+   "frac": 0.0506,
+   "W": 1024,
+   "H": 684,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/443083233.png",
+   "w": 160,
+   "h": 101,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.156,
+   "subject_frac": 0.0079,
+   "score": -0.056,
+   "ncomp": 86,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/443083233-group.png",
+    "w": 973,
+    "h": 541,
+    "n": 14,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "442913703": {
+   "ok": false,
+   "frac": 0.0034,
+   "W": 768,
+   "H": 1024,
+   "why": "frac"
+  },
+  "740215037": {
+   "ok": true,
+   "frac": 0.3899,
+   "W": 1024,
+   "H": 713,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/740215037.png",
+   "w": 762,
+   "h": 603,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3899,
+   "score": 0.83,
+   "ncomp": 4
+  },
+  "85283947": {
+   "ok": true,
+   "frac": 0.0523,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/85283947.png",
+   "w": 263,
+   "h": 82,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.216,
+   "subject_frac": 0.0113,
+   "score": -0.343,
+   "ncomp": 86,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/85283947-group.png",
+    "w": 948,
+    "h": 638,
+    "n": 11,
+    "touch": [
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "244089651": {
+   "ok": true,
+   "frac": 0.1009,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/244089651.png",
+   "w": 283,
+   "h": 402,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1009,
+   "score": 0.881,
+   "ncomp": 1
+  },
+  "107766678": {
+   "ok": true,
+   "frac": 0.1483,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/107766678.png",
+   "w": 462,
+   "h": 441,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1483,
+   "score": 0.928,
+   "ncomp": 1
+  },
+  "108375182": {
+   "ok": true,
+   "frac": 0.2407,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/108375182.png",
+   "w": 579,
+   "h": 558,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2407,
+   "score": 0.979,
+   "ncomp": 6
+  },
+  "251925719": {
+   "ok": true,
+   "frac": 0.1875,
+   "W": 683,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/251925719.png",
+   "w": 389,
+   "h": 655,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1875,
+   "score": 0.967,
+   "ncomp": 10
+  },
+  "350723217": {
+   "ok": true,
+   "frac": 0.0802,
+   "W": 1024,
+   "H": 767,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/350723217.png",
+   "w": 293,
+   "h": 381,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.809,
+   "subject_frac": 0.0649,
+   "score": 0.654,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/350723217-group.png",
+    "w": 651,
+    "h": 465,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "341162853": {
+   "ok": true,
+   "frac": 0.178,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/341162853.png",
+   "w": 494,
+   "h": 596,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.178,
+   "score": 0.958,
+   "ncomp": 2
+  },
+  "108375160": {
+   "ok": true,
+   "frac": 0.1102,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/108375160.png",
+   "w": 335,
+   "h": 502,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1102,
+   "score": 0.89,
+   "ncomp": 1
+  },
+  "263307291": {
+   "ok": true,
+   "frac": 0.1682,
+   "W": 678,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/263307291.png",
+   "w": 351,
+   "h": 660,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1682,
+   "score": 0.948,
+   "ncomp": 3
+  },
+  "201834626": {
+   "ok": true,
+   "frac": 0.3537,
+   "W": 1024,
+   "H": 676,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/201834626.png",
+   "w": 503,
+   "h": 477,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.545,
+   "subject_frac": 0.1926,
+   "score": 0.517,
+   "ncomp": 8,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/201834626-group.png",
+    "w": 896,
+    "h": 629,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "463383832": {
+   "ok": true,
+   "frac": 0.113,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/463383832.png",
+   "w": 593,
+   "h": 440,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.999,
+   "subject_frac": 0.1128,
+   "score": 0.892,
+   "ncomp": 53
+  },
+  "753352474": {
+   "ok": true,
+   "frac": 0.4531,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/753352474.png",
+   "w": 843,
+   "h": 582,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.4531,
+   "score": 0.417,
+   "ncomp": 1
+  },
+  "753352370": {
+   "ok": true,
+   "frac": 0.1171,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/753352370.png",
+   "w": 432,
+   "h": 436,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1171,
+   "score": 0.897,
+   "ncomp": 18
+  },
+  "13413861": {
+   "ok": true,
+   "frac": 0.1356,
+   "W": 1024,
+   "H": 873,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/13413861.png",
+   "w": 502,
+   "h": 541,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1356,
+   "score": 0.916,
+   "ncomp": 4
+  },
+  "157433856": {
+   "ok": true,
+   "frac": 0.0357,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/157433856.png",
+   "w": 169,
+   "h": 160,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.387,
+   "subject_frac": 0.0138,
+   "score": 0.181,
+   "ncomp": 14,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/157433856-group.png",
+    "w": 821,
+    "h": 275,
+    "n": 5,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "592354844": {
+   "ok": true,
+   "frac": 0.0688,
+   "W": 476,
+   "H": 690,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/592354844.png",
+   "w": 154,
+   "h": 282,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0688,
+   "score": 0.849,
+   "ncomp": 1
+  },
+  "315756418": {
+   "ok": true,
+   "frac": 0.1645,
+   "W": 1024,
+   "H": 498,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/315756418.png",
+   "w": 595,
+   "h": 351,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1645,
+   "score": 0.945,
+   "ncomp": 7
+  },
+  "196941683": {
+   "ok": true,
+   "frac": 0.171,
+   "W": 1024,
+   "H": 894,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/196941683.png",
+   "w": 509,
+   "h": 519,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.171,
+   "score": 0.951,
+   "ncomp": 15
+  },
+  "719486290": {
+   "ok": true,
+   "frac": 0.0721,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/719486290.png",
+   "w": 290,
+   "h": 457,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0721,
+   "score": 0.852,
+   "ncomp": 1
+  },
+  "774379669": {
+   "ok": true,
+   "frac": 0.1786,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/774379669.png",
+   "w": 417,
+   "h": 676,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1786,
+   "score": 0.959,
+   "ncomp": 3
+  },
+  "772744916": {
+   "ok": true,
+   "frac": 0.3297,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/772744916.png",
+   "w": 564,
+   "h": 736,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3297,
+   "score": 0.89,
+   "ncomp": 1
+  },
+  "463384749": {
+   "ok": true,
+   "frac": 0.0094,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/463384749.png",
+   "w": 88,
+   "h": 168,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0094,
+   "score": 0.789,
+   "ncomp": 2
+  },
+  "28357483": {
+   "ok": true,
+   "frac": 0.1433,
+   "W": 976,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/28357483.png",
+   "w": 535,
+   "h": 701,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1433,
+   "score": 0.923,
+   "ncomp": 1
+  },
+  "140868110": {
+   "ok": true,
+   "frac": 0.0286,
+   "W": 1024,
+   "H": 681,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/140868110.png",
+   "w": 197,
+   "h": 269,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0286,
+   "score": 0.809,
+   "ncomp": 1
+  },
+  "18308932": {
+   "ok": true,
+   "frac": 0.088,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/18308932.png",
+   "w": 194,
+   "h": 268,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.404,
+   "subject_frac": 0.0355,
+   "score": 0.219,
+   "ncomp": 8,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/18308932-group.png",
+    "w": 838,
+    "h": 372,
+    "n": 4,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "196941169": {
+   "ok": true,
+   "frac": 0.2655,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/196941169.png",
+   "w": 724,
+   "h": 436,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2655,
+   "score": 0.954,
+   "ncomp": 2
+  },
+  "319395687": {
+   "ok": true,
+   "frac": 0.3144,
+   "W": 1024,
+   "H": 573,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/319395687.png",
+   "w": 1024,
+   "h": 440,
+   "touch": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 0.979,
+   "subject_frac": 0.3078,
+   "score": 0.191,
+   "ncomp": 85,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/319395687-group.png",
+    "w": 904,
+    "h": 440,
+    "n": 2,
+    "touch": [
+     1,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "746836223": {
+   "ok": true,
+   "frac": 0.3308,
+   "W": 1024,
+   "H": 680,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/746836223.png",
+   "w": 939,
+   "h": 373,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3308,
+   "score": 0.539,
+   "ncomp": 3
+  },
+  "380517852": {
+   "ok": true,
+   "frac": 0.0585,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/380517852.png",
+   "w": 151,
+   "h": 397,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.92,
+   "subject_frac": 0.0538,
+   "score": 0.754,
+   "ncomp": 49
+  },
+  "531395903": {
+   "ok": true,
+   "frac": 0.0678,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/531395903.png",
+   "w": 330,
+   "h": 293,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.971,
+   "subject_frac": 0.0658,
+   "score": 0.817,
+   "ncomp": 7
+  },
+  "599532759": {
+   "ok": true,
+   "frac": 0.0499,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/599532759.png",
+   "w": 290,
+   "h": 387,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0499,
+   "score": 0.83,
+   "ncomp": 1
+  },
+  "599532979": {
+   "ok": true,
+   "frac": 0.4422,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/599532979.png",
+   "w": 924,
+   "h": 644,
+   "touch": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.4422,
+   "score": 0.078,
+   "ncomp": 26
+  },
+  "37024598": {
+   "ok": false,
+   "frac": 0.0016,
+   "W": 1024,
+   "H": 768,
+   "why": "frac"
+  },
+  "196940807": {
+   "ok": true,
+   "frac": 0.0228,
+   "W": 1024,
+   "H": 828,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/196940807.png",
+   "w": 205,
+   "h": 139,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.532,
+   "subject_frac": 0.0122,
+   "score": 0.325,
+   "ncomp": 51,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/196940807-group.png",
+    "w": 379,
+    "h": 462,
+    "n": 4,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "492563115": {
+   "ok": true,
+   "frac": 0.0152,
+   "W": 1024,
+   "H": 774,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/492563115.png",
+   "w": 191,
+   "h": 81,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.559,
+   "subject_frac": 0.0085,
+   "score": 0.347,
+   "ncomp": 11,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/492563115-group.png",
+    "w": 375,
+    "h": 283,
+    "n": 3,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "580348": {
+   "ok": true,
+   "frac": 0.0807,
+   "W": 1024,
+   "H": 682,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/580348.png",
+   "w": 332,
+   "h": 380,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0807,
+   "score": 0.861,
+   "ncomp": 1
+  },
+  "749108492": {
+   "ok": true,
+   "frac": 0.1444,
+   "W": 1024,
+   "H": 931,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/749108492.png",
+   "w": 321,
+   "h": 484,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.576,
+   "subject_frac": 0.0832,
+   "score": 0.44,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/749108492-group.png",
+    "w": 592,
+    "h": 885,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "41681879": {
+   "ok": true,
+   "frac": 0.5392,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/41681879.png",
+   "w": 963,
+   "h": 631,
+   "touch": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.5392,
+   "score": -0.019,
+   "ncomp": 3
+  },
+  "238310360": {
+   "ok": true,
+   "frac": 0.2003,
+   "W": 897,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/238310360.png",
+   "w": 446,
+   "h": 782,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2003,
+   "score": 0.98,
+   "ncomp": 3
+  },
+  "264335877": {
+   "ok": true,
+   "frac": 0.0156,
+   "W": 1024,
+   "H": 462,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/264335877.png",
+   "w": 115,
+   "h": 382,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 0.485,
+   "subject_frac": 0.0076,
+   "score": -0.077,
+   "ncomp": 36,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/264335877-group.png",
+    "w": 309,
+    "h": 382,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  "266797564": {
+   "ok": true,
+   "frac": 0.0701,
+   "W": 498,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/266797564.png",
+   "w": 306,
+   "h": 174,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0701,
+   "score": 0.5,
+   "ncomp": 1
+  },
+  "59900262": {
+   "ok": true,
+   "frac": 0.2574,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/59900262.png",
+   "w": 855,
+   "h": 633,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2574,
+   "score": 0.963,
+   "ncomp": 1
+  },
+  "54530147": {
+   "ok": true,
+   "frac": 0.1539,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/54530147.png",
+   "w": 286,
+   "h": 564,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1539,
+   "score": 0.934,
+   "ncomp": 1
+  },
+  "289314397": {
+   "ok": true,
+   "frac": 0.2484,
+   "W": 1024,
+   "H": 682,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/289314397.png",
+   "w": 632,
+   "h": 594,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2483,
+   "score": 0.971,
+   "ncomp": 29
+  },
+  "289315459": {
+   "ok": true,
+   "frac": 0.2212,
+   "W": 1024,
+   "H": 681,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/289315459.png",
+   "w": 317,
+   "h": 427,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.432,
+   "subject_frac": 0.0956,
+   "score": 0.308,
+   "ncomp": 7,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/289315459-group.png",
+    "w": 942,
+    "h": 539,
+    "n": 3,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "344854519": {
+   "ok": true,
+   "frac": 0.0411,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/344854519.png",
+   "w": 171,
+   "h": 308,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0411,
+   "score": 0.821,
+   "ncomp": 1
+  },
+  "599532577": {
+   "ok": true,
+   "frac": 0.2107,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/599532577.png",
+   "w": 460,
+   "h": 575,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2107,
+   "score": 0.991,
+   "ncomp": 1
+  },
+  "328468554": {
+   "ok": true,
+   "frac": 0.2071,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/328468554.png",
+   "w": 502,
+   "h": 449,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2071,
+   "score": 0.987,
+   "ncomp": 1
+  },
+  "471793705": {
+   "ok": true,
+   "frac": 0.0074,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/471793705.png",
+   "w": 55,
+   "h": 109,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.544,
+   "subject_frac": 0.004,
+   "score": 0.328,
+   "ncomp": 8,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/471793705-group.png",
+    "w": 421,
+    "h": 154,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "443082451": {
+   "ok": true,
+   "frac": 0.0142,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/443082451.png",
+   "w": 162,
+   "h": 365,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.994,
+   "subject_frac": 0.0141,
+   "score": 0.788,
+   "ncomp": 58
+  },
+  "582532770": {
+   "ok": true,
+   "frac": 0.175,
+   "W": 1024,
+   "H": 576,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/582532770.png",
+   "w": 745,
+   "h": 331,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.175,
+   "score": 0.605,
+   "ncomp": 16
+  },
+  "70755619": {
+   "ok": true,
+   "frac": 0.0822,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/70755619.png",
+   "w": 624,
+   "h": 265,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0822,
+   "score": 0.862,
+   "ncomp": 1
+  },
+  "382654518": {
+   "ok": true,
+   "frac": 0.014,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/382654518.png",
+   "w": 220,
+   "h": 105,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.014,
+   "score": 0.794,
+   "ncomp": 1
+  },
+  "382654538": {
+   "ok": true,
+   "frac": 0.0301,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/382654538.png",
+   "w": 374,
+   "h": 183,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0301,
+   "score": 0.81,
+   "ncomp": 2
+  },
+  "484536285": {
+   "ok": true,
+   "frac": 0.0263,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/484536285.png",
+   "w": 219,
+   "h": 141,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0263,
+   "score": 0.806,
+   "ncomp": 1
+  },
+  "510126865": {
+   "ok": true,
+   "frac": 0.039,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/510126865.png",
+   "w": 360,
+   "h": 321,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.039,
+   "score": 0.819,
+   "ncomp": 2
+  },
+  "93383367": {
+   "ok": true,
+   "frac": 0.0797,
+   "W": 800,
+   "H": 533,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/93383367.png",
+   "w": 275,
+   "h": 369,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0797,
+   "score": 0.86,
+   "ncomp": 2
+  },
+  "107766686": {
+   "ok": true,
+   "frac": 0.0548,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/107766686.png",
+   "w": 213,
+   "h": 376,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0548,
+   "score": 0.835,
+   "ncomp": 10
+  },
+  "737559736": {
+   "ok": true,
+   "frac": 0.1218,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/737559736.png",
+   "w": 444,
+   "h": 533,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1218,
+   "score": 0.902,
+   "ncomp": 2
+  },
+  "54530199": {
+   "ok": true,
+   "frac": 0.0514,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/54530199.png",
+   "w": 224,
+   "h": 348,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0514,
+   "score": 0.831,
+   "ncomp": 2
+  },
+  "740216132": {
+   "ok": true,
+   "frac": 0.1571,
+   "W": 803,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/740216132.png",
+   "w": 448,
+   "h": 618,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1571,
+   "score": 0.937,
+   "ncomp": 6
+  },
+  "442912114": {
+   "ok": true,
+   "frac": 0.0457,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/442912114.png",
+   "w": 193,
+   "h": 400,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0457,
+   "score": 0.826,
+   "ncomp": 1
+  },
+  "51229863": {
+   "ok": true,
+   "frac": 0.14,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/51229863.png",
+   "w": 309,
+   "h": 441,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.536,
+   "subject_frac": 0.075,
+   "score": 0.391,
+   "ncomp": 35,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/51229863-group.png",
+    "w": 794,
+    "h": 509,
+    "n": 3,
+    "touch": [
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "12685424": {
+   "ok": true,
+   "frac": 0.088,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/12685424.png",
+   "w": 194,
+   "h": 268,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.404,
+   "subject_frac": 0.0355,
+   "score": 0.219,
+   "ncomp": 8,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/12685424-group.png",
+    "w": 838,
+    "h": 372,
+    "n": 4,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "725815969": {
+   "ok": true,
+   "frac": 0.0981,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/725815969.png",
+   "w": 206,
+   "h": 327,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.505,
+   "subject_frac": 0.0496,
+   "score": 0.335,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/725815969-group.png",
+    "w": 673,
+    "h": 413,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "482773848": {
+   "ok": true,
+   "frac": 0.2201,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/482773848.png",
+   "w": 622,
+   "h": 550,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2201,
+   "score": 1.0,
+   "ncomp": 2
+  },
+  "41681855": {
+   "ok": true,
+   "frac": 0.1954,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/41681855.png",
+   "w": 763,
+   "h": 298,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1954,
+   "score": 0.975,
+   "ncomp": 4
+  },
+  "15097203": {
+   "ok": true,
+   "frac": 0.2564,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/15097203.png",
+   "w": 856,
+   "h": 368,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2564,
+   "score": 0.614,
+   "ncomp": 5
+  },
+  "531393563": {
+   "ok": true,
+   "frac": 0.3578,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/531393563.png",
+   "w": 906,
+   "h": 368,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3578,
+   "score": 0.512,
+   "ncomp": 1
+  },
+  "531394049": {
+   "ok": true,
+   "frac": 0.4535,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/531394049.png",
+   "w": 852,
+   "h": 574,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.4535,
+   "score": 0.766,
+   "ncomp": 1
+  },
+  "341325135": {
+   "ok": true,
+   "frac": 0.3061,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/341325135.png",
+   "w": 837,
+   "h": 434,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3061,
+   "score": 0.914,
+   "ncomp": 18
+  },
+  "341163463": {
+   "ok": true,
+   "frac": 0.3259,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/341163463.png",
+   "w": 964,
+   "h": 461,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3259,
+   "score": 0.894,
+   "ncomp": 5
+  },
+  "772745010": {
+   "ok": true,
+   "frac": 0.3177,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/772745010.png",
+   "w": 597,
+   "h": 714,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3177,
+   "score": 0.902,
+   "ncomp": 1
+  },
+  "633641235": {
+   "ok": true,
+   "frac": 0.292,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/633641235.png",
+   "w": 890,
+   "h": 367,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.292,
+   "score": 0.928,
+   "ncomp": 2
+  },
+  "746794073": {
+   "ok": true,
+   "frac": 0.3548,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/746794073.png",
+   "w": 510,
+   "h": 411,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.572,
+   "subject_frac": 0.2029,
+   "score": 0.555,
+   "ncomp": 4,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/746794073-group.png",
+    "w": 885,
+    "h": 563,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  "747273620": {
+   "ok": true,
+   "frac": 0.1696,
+   "W": 1024,
+   "H": 723,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/747273620.png",
+   "w": 380,
+   "h": 662,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1696,
+   "score": 0.6,
+   "ncomp": 31
+  },
+  "235188767": {
+   "ok": true,
+   "frac": 0.3413,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/235188767.png",
+   "w": 491,
+   "h": 832,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.3408,
+   "score": 0.528,
+   "ncomp": 25
+  },
+  "319396965": {
+   "ok": true,
+   "frac": 0.1606,
+   "W": 1024,
+   "H": 684,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/319396965.png",
+   "w": 581,
+   "h": 511,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1606,
+   "score": 0.941,
+   "ncomp": 88
+  },
+  "478560991": {
+   "ok": true,
+   "frac": 0.27,
+   "W": 683,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/478560991.png",
+   "w": 545,
+   "h": 784,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.27,
+   "score": 0.6,
+   "ncomp": 2
+  },
+  "599532619": {
+   "ok": true,
+   "frac": 0.2286,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/599532619.png",
+   "w": 506,
+   "h": 740,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2286,
+   "score": 0.991,
+   "ncomp": 14
+  },
+  "734218886": {
+   "ok": true,
+   "frac": 0.1616,
+   "W": 771,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/734218886.png",
+   "w": 309,
+   "h": 659,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1616,
+   "score": 0.942,
+   "ncomp": 1
+  },
+  "747273959": {
+   "ok": true,
+   "frac": 0.2707,
+   "W": 698,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/747273959.png",
+   "w": 383,
+   "h": 842,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2707,
+   "score": 0.949,
+   "ncomp": 1
+  },
+  "552366115": {
+   "ok": true,
+   "frac": 0.1671,
+   "W": 1024,
+   "H": 713,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/552366115.png",
+   "w": 447,
+   "h": 653,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 0.67,
+   "subject_frac": 0.1119,
+   "score": 0.211,
+   "ncomp": 26,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/552366115-group.png",
+    "w": 950,
+    "h": 682,
+    "n": 4,
+    "touch": [
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "632612295": {
+   "ok": true,
+   "frac": 0.0761,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/632612295.png",
+   "w": 204,
+   "h": 177,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.276,
+   "subject_frac": 0.021,
+   "score": -0.273,
+   "ncomp": 11,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/african-penguin/632612295-group.png",
+    "w": 1024,
+    "h": 482,
+    "n": 5,
+    "touch": [
+     1,
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ "kelp-gull": {
+  "15118121": {
+   "ok": true,
+   "frac": 0.0581,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/15118121.png",
+   "w": 444,
+   "h": 306,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0581,
+   "score": 0.838,
+   "ncomp": 1
+  },
+  "193598177": {
+   "ok": true,
+   "frac": 0.2322,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/193598177.png",
+   "w": 943,
+   "h": 441,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 0.997,
+   "subject_frac": 0.2314,
+   "score": 0.635,
+   "ncomp": 267
+  },
+  "585231429": {
+   "ok": true,
+   "frac": 0.0097,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/585231429.png",
+   "w": 95,
+   "h": 151,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0097,
+   "score": 0.79,
+   "ncomp": 1
+  },
+  "296415665": {
+   "ok": true,
+   "frac": 0.0305,
+   "W": 1024,
+   "H": 684,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/296415665.png",
+   "w": 258,
+   "h": 231,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0305,
+   "score": 0.811,
+   "ncomp": 1
+  },
+  "164901661": {
+   "ok": false,
+   "frac": 0.003,
+   "W": 640,
+   "H": 480,
+   "why": "frac"
+  },
+  "772259732": {
+   "ok": true,
+   "frac": 0.0088,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/772259732.png",
+   "w": 80,
+   "h": 118,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.53,
+   "subject_frac": 0.0047,
+   "score": 0.314,
+   "ncomp": 2
+  },
+  "59900273": {
+   "ok": true,
+   "frac": 0.0914,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/59900273.png",
+   "w": 488,
+   "h": 249,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.588,
+   "subject_frac": 0.0537,
+   "score": 0.422,
+   "ncomp": 2
+  },
+  "166100911": {
+   "ok": true,
+   "frac": 0.0047,
+   "W": 640,
+   "H": 480,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/166100911.png",
+   "w": 63,
+   "h": 53,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0047,
+   "score": 0.785,
+   "ncomp": 1
+  },
+  "739631004": {
+   "ok": true,
+   "frac": 0.2341,
+   "W": 1024,
+   "H": 735,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/739631004.png",
+   "w": 896,
+   "h": 709,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2341,
+   "score": 0.636,
+   "ncomp": 4
+  },
+  "275105702": {
+   "ok": true,
+   "frac": 0.0263,
+   "W": 1024,
+   "H": 696,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/275105702.png",
+   "w": 311,
+   "h": 160,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0263,
+   "score": 0.806,
+   "ncomp": 1
+  },
+  "531391980": {
+   "ok": true,
+   "frac": 0.0234,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/531391980.png",
+   "w": 272,
+   "h": 175,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0234,
+   "score": 0.803,
+   "ncomp": 1
+  },
+  "196940435": {
+   "ok": true,
+   "frac": 0.0524,
+   "W": 1024,
+   "H": 718,
+   "png": "/home/claude/packs/boulders-beach/work/cut/kelp-gull/196940435.png",
+   "w": 404,
+   "h": 170,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0524,
+   "score": 0.832,
+   "ncomp": 1
+  }
+ },
+ "cape-cormorant": {
+  "739630555": {
+   "ok": true,
+   "frac": 0.04,
+   "W": 1024,
+   "H": 718,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/739630555.png",
+   "w": 158,
+   "h": 187,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.532,
+   "subject_frac": 0.0213,
+   "score": 0.333,
+   "ncomp": 4,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/739630555-group.png",
+    "w": 308,
+    "h": 244,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "194635471": {
+   "ok": true,
+   "frac": 0.0495,
+   "W": 1024,
+   "H": 249,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/194635471.png",
+   "w": 188,
+   "h": 79,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.349,
+   "subject_frac": 0.0173,
+   "score": 0.146,
+   "ncomp": 6,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/194635471-group.png",
+    "w": 972,
+    "h": 123,
+    "n": 5,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "166100910": {
+   "ok": true,
+   "frac": 0.0184,
+   "W": 640,
+   "H": 480,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/166100910.png",
+   "w": 92,
+   "h": 66,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.553,
+   "subject_frac": 0.0102,
+   "score": 0.343,
+   "ncomp": 3,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/166100910-group.png",
+    "w": 157,
+    "h": 146,
+    "n": 3,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "108375097": {
+   "ok": true,
+   "frac": 0.1518,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/108375097.png",
+   "w": 823,
+   "h": 156,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1518,
+   "score": 0.932,
+   "ncomp": 1
+  },
+  "649319511": {
+   "ok": true,
+   "frac": 0.0324,
+   "W": 1024,
+   "H": 576,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/649319511.png",
+   "w": 179,
+   "h": 314,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 0.603,
+   "subject_frac": 0.0196,
+   "score": 0.053,
+   "ncomp": 26,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/649319511-group.png",
+    "w": 392,
+    "h": 404,
+    "n": 2,
+    "touch": [
+     0,
+     1,
+     0,
+     0
+    ]
+   }
+  },
+  "193607796": {
+   "ok": true,
+   "frac": 0.044,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/193607796.png",
+   "w": 257,
+   "h": 256,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.501,
+   "subject_frac": 0.0221,
+   "score": 0.303,
+   "ncomp": 3,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/193607796-group.png",
+    "w": 613,
+    "h": 276,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "746835810": {
+   "ok": true,
+   "frac": 0.0811,
+   "W": 1024,
+   "H": 725,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/746835810.png",
+   "w": 305,
+   "h": 462,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.983,
+   "subject_frac": 0.0797,
+   "score": 0.843,
+   "ncomp": 20
+  },
+  "183939379": {
+   "ok": false,
+   "frac": 0.0035,
+   "W": 1024,
+   "H": 768,
+   "why": "frac"
+  },
+  "70755603": {
+   "ok": true,
+   "frac": 0.1501,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/70755603.png",
+   "w": 444,
+   "h": 342,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.799,
+   "subject_frac": 0.1199,
+   "score": 0.699,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/70755603-group.png",
+    "w": 897,
+    "h": 342,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "497313143": {
+   "ok": true,
+   "frac": 0.0645,
+   "W": 640,
+   "H": 480,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/497313143.png",
+   "w": 127,
+   "h": 226,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.517,
+   "subject_frac": 0.0333,
+   "score": 0.33,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/497313143-group.png",
+    "w": 501,
+    "h": 248,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "424918640": {
+   "ok": true,
+   "frac": 0.1768,
+   "W": 1024,
+   "H": 833,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/424918640.png",
+   "w": 716,
+   "h": 429,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.944,
+   "subject_frac": 0.1669,
+   "score": 0.541,
+   "ncomp": 10
+  },
+  "108375265": {
+   "ok": true,
+   "frac": 0.0168,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/108375265.png",
+   "w": 80,
+   "h": 94,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.295,
+   "subject_frac": 0.0049,
+   "score": 0.08,
+   "ncomp": 9,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/cape-cormorant/108375265-group.png",
+    "w": 635,
+    "h": 173,
+    "n": 8,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "red-winged-starling": {
+  "424918519": {
+   "ok": true,
+   "frac": 0.2672,
+   "W": 985,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/424918519.png",
+   "w": 838,
+   "h": 694,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2672,
+   "score": 0.953,
+   "ncomp": 1
+  },
+  "424917848": {
+   "ok": true,
+   "frac": 0.0301,
+   "W": 784,
+   "H": 718,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/424917848.png",
+   "w": 161,
+   "h": 157,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.503,
+   "subject_frac": 0.0151,
+   "score": 0.298,
+   "ncomp": 2
+  },
+  "251367870": {
+   "ok": true,
+   "frac": 0.1038,
+   "W": 1024,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/251367870.png",
+   "w": 665,
+   "h": 807,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1038,
+   "score": 0.534,
+   "ncomp": 6
+  },
+  "495664372": {
+   "ok": true,
+   "frac": 0.1122,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/495664372.png",
+   "w": 642,
+   "h": 389,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1122,
+   "score": 0.892,
+   "ncomp": 9
+  },
+  "41681932": {
+   "ok": true,
+   "frac": 0.0327,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/41681932.png",
+   "w": 197,
+   "h": 476,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0327,
+   "score": 0.813,
+   "ncomp": 5
+  },
+  "719486450": {
+   "ok": true,
+   "frac": 0.0385,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/719486450.png",
+   "w": 539,
+   "h": 505,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 0.801,
+   "subject_frac": 0.0309,
+   "score": 0.262,
+   "ncomp": 96
+  },
+  "424918534": {
+   "ok": true,
+   "frac": 0.1757,
+   "W": 783,
+   "H": 698,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/424918534.png",
+   "w": 671,
+   "h": 489,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 0.994,
+   "subject_frac": 0.1746,
+   "score": 0.599,
+   "ncomp": 3
+  },
+  "743324616": {
+   "ok": true,
+   "frac": 0.1442,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/743324616.png",
+   "w": 824,
+   "h": 464,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1442,
+   "score": 0.924,
+   "ncomp": 1
+  },
+  "633642119": {
+   "ok": true,
+   "frac": 0.076,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-winged-starling/633642119.png",
+   "w": 313,
+   "h": 403,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.076,
+   "score": 0.856,
+   "ncomp": 10
+  }
+ },
+ "cape-wagtail": {
+  "599532821": {
+   "ok": true,
+   "frac": 0.0301,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/599532821.png",
+   "w": 295,
+   "h": 244,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.957,
+   "subject_frac": 0.0288,
+   "score": 0.766,
+   "ncomp": 3
+  },
+  "602172666": {
+   "ok": true,
+   "frac": 0.0556,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/602172666.png",
+   "w": 442,
+   "h": 301,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0556,
+   "score": 0.836,
+   "ncomp": 3
+  },
+  "766807620": {
+   "ok": true,
+   "frac": 0.0227,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/766807620.png",
+   "w": 259,
+   "h": 221,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0227,
+   "score": 0.803,
+   "ncomp": 2
+  },
+  "148096239": {
+   "ok": true,
+   "frac": 0.0777,
+   "W": 1024,
+   "H": 669,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/148096239.png",
+   "w": 639,
+   "h": 275,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0777,
+   "score": 0.858,
+   "ncomp": 4
+  },
+  "54517861": {
+   "ok": true,
+   "frac": 0.0701,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/54517861.png",
+   "w": 605,
+   "h": 256,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0701,
+   "score": 0.85,
+   "ncomp": 1
+  },
+  "599533028": {
+   "ok": true,
+   "frac": 0.1477,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/599533028.png",
+   "w": 807,
+   "h": 308,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1477,
+   "score": 0.578,
+   "ncomp": 8
+  },
+  "510585524": {
+   "ok": true,
+   "frac": 0.0876,
+   "W": 1024,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/510585524.png",
+   "w": 775,
+   "h": 500,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0876,
+   "score": 0.518,
+   "ncomp": 1
+  },
+  "60595259": {
+   "ok": true,
+   "frac": 0.0657,
+   "W": 1024,
+   "H": 703,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/60595259.png",
+   "w": 579,
+   "h": 320,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0657,
+   "score": 0.846,
+   "ncomp": 3
+  },
+  "62153770": {
+   "ok": true,
+   "frac": 0.0395,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/62153770.png",
+   "w": 383,
+   "h": 320,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0395,
+   "score": 0.82,
+   "ncomp": 1
+  },
+  "164902081": {
+   "ok": true,
+   "frac": 0.0805,
+   "W": 640,
+   "H": 479,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-wagtail/164902081.png",
+   "w": 300,
+   "h": 226,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0805,
+   "score": 0.861,
+   "ncomp": 1
+  }
+ },
+ "african-oystercatcher": {
+  "71481456": {
+   "ok": true,
+   "frac": 0.0359,
+   "W": 1024,
+   "H": 767,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/71481456.png",
+   "w": 320,
+   "h": 228,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0359,
+   "score": 0.816,
+   "ncomp": 1
+  },
+  "183939546": {
+   "ok": true,
+   "frac": 0.015,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/183939546.png",
+   "w": 275,
+   "h": 72,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.015,
+   "score": 0.795,
+   "ncomp": 1
+  },
+  "238309623": {
+   "ok": true,
+   "frac": 0.0953,
+   "W": 1024,
+   "H": 797,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/238309623.png",
+   "w": 663,
+   "h": 254,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0953,
+   "score": 0.875,
+   "ncomp": 1
+  },
+  "432991580": {
+   "ok": true,
+   "frac": 0.1159,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/432991580.png",
+   "w": 624,
+   "h": 310,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.592,
+   "subject_frac": 0.0686,
+   "score": 0.09,
+   "ncomp": 5
+  },
+  "424918687": {
+   "ok": true,
+   "frac": 0.0283,
+   "W": 661,
+   "H": 408,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/424918687.png",
+   "w": 92,
+   "h": 113,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.547,
+   "subject_frac": 0.0155,
+   "score": 0.342,
+   "ncomp": 6
+  },
+  "492563157": {
+   "ok": true,
+   "frac": 0.0545,
+   "W": 1024,
+   "H": 770,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/492563157.png",
+   "w": 248,
+   "h": 336,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0545,
+   "score": 0.835,
+   "ncomp": 1
+  },
+  "495666077": {
+   "ok": true,
+   "frac": 0.0473,
+   "W": 1024,
+   "H": 737,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-oystercatcher/495666077.png",
+   "w": 420,
+   "h": 251,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0473,
+   "score": 0.827,
+   "ncomp": 1
+  }
+ },
+ "greater-crested-tern": {
+  "196941360": {
+   "ok": true,
+   "frac": 0.0145,
+   "W": 851,
+   "H": 574,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/196941360.png",
+   "w": 151,
+   "h": 82,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.587,
+   "subject_frac": 0.0085,
+   "score": 0.375,
+   "ncomp": 2,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/196941360-group.png",
+    "w": 333,
+    "h": 83,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "471793723": {
+   "ok": true,
+   "frac": 0.1764,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/471793723.png",
+   "w": 846,
+   "h": 252,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1764,
+   "score": 0.956,
+   "ncomp": 1
+  },
+  "734176413": {
+   "ok": true,
+   "frac": 0.0598,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/734176413.png",
+   "w": 636,
+   "h": 247,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.759,
+   "subject_frac": 0.0453,
+   "score": 0.584,
+   "ncomp": 23,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/734176413-group.png",
+    "w": 771,
+    "h": 402,
+    "n": 5,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "743330517": {
+   "ok": true,
+   "frac": 0.065,
+   "W": 1024,
+   "H": 682,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/743330517.png",
+   "w": 429,
+   "h": 273,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.065,
+   "score": 0.845,
+   "ncomp": 1
+  },
+  "743330761": {
+   "ok": true,
+   "frac": 0.0686,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/743330761.png",
+   "w": 385,
+   "h": 496,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0686,
+   "score": 0.849,
+   "ncomp": 1
+  },
+  "424918646": {
+   "ok": true,
+   "frac": 0.0792,
+   "W": 940,
+   "H": 743,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/424918646.png",
+   "w": 659,
+   "h": 257,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.863,
+   "subject_frac": 0.0684,
+   "score": 0.711,
+   "ncomp": 10,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/424918646-group.png",
+    "w": 844,
+    "h": 272,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "531394966": {
+   "ok": true,
+   "frac": 0.0245,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/531394966.png",
+   "w": 334,
+   "h": 179,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0245,
+   "score": 0.805,
+   "ncomp": 1
+  },
+  "233237824": {
+   "ok": true,
+   "frac": 0.0233,
+   "W": 1024,
+   "H": 681,
+   "png": "/home/claude/packs/boulders-beach/work/cut/greater-crested-tern/233237824.png",
+   "w": 299,
+   "h": 246,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0233,
+   "score": 0.803,
+   "ncomp": 1
+  }
+ },
+ "cape-robin-chat": {
+  "734219538": {
+   "ok": true,
+   "frac": 0.0212,
+   "W": 1024,
+   "H": 771,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/734219538.png",
+   "w": 116,
+   "h": 254,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0212,
+   "score": 0.801,
+   "ncomp": 4
+  },
+  "432994547": {
+   "ok": true,
+   "frac": 0.0237,
+   "W": 1024,
+   "H": 940,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/432994547.png",
+   "w": 116,
+   "h": 280,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.727,
+   "subject_frac": 0.0173,
+   "score": 0.525,
+   "ncomp": 2
+  },
+  "424917839": {
+   "ok": true,
+   "frac": 0.147,
+   "W": 1024,
+   "H": 943,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/424917839.png",
+   "w": 815,
+   "h": 593,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.147,
+   "score": 0.927,
+   "ncomp": 1
+  },
+  "406097636": {
+   "ok": true,
+   "frac": 0.1255,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/406097636.png",
+   "w": 740,
+   "h": 455,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1255,
+   "score": 0.906,
+   "ncomp": 3
+  },
+  "744623588": {
+   "ok": true,
+   "frac": 0.1235,
+   "W": 1024,
+   "H": 650,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/744623588.png",
+   "w": 730,
+   "h": 480,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 0.999,
+   "subject_frac": 0.1234,
+   "score": 0.553,
+   "ncomp": 48
+  },
+  "746795484": {
+   "ok": true,
+   "frac": 0.0323,
+   "W": 1024,
+   "H": 655,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/746795484.png",
+   "w": 349,
+   "h": 225,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0323,
+   "score": 0.812,
+   "ncomp": 1
+  },
+  "424918628": {
+   "ok": true,
+   "frac": 0.183,
+   "W": 1000,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/424918628.png",
+   "w": 763,
+   "h": 823,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.183,
+   "score": 0.963,
+   "ncomp": 1
+  },
+  "585232454": {
+   "ok": true,
+   "frac": 0.0638,
+   "W": 1010,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/585232454.png",
+   "w": 274,
+   "h": 562,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.983,
+   "subject_frac": 0.0627,
+   "score": 0.825,
+   "ncomp": 29
+  },
+  "747274168": {
+   "ok": true,
+   "frac": 0.1046,
+   "W": 1024,
+   "H": 729,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-robin-chat/747274168.png",
+   "w": 535,
+   "h": 448,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1046,
+   "score": 0.885,
+   "ncomp": 8
+  }
+ },
+ "speckled-pigeon": {
+  "266498065": {
+   "ok": true,
+   "frac": 0.0269,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/speckled-pigeon/266498065.png",
+   "w": 291,
+   "h": 190,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0269,
+   "score": 0.807,
+   "ncomp": 2
+  },
+  "406097552": {
+   "ok": true,
+   "frac": 0.1834,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/speckled-pigeon/406097552.png",
+   "w": 770,
+   "h": 513,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1834,
+   "score": 0.963,
+   "ncomp": 1
+  },
+  "510116323": {
+   "ok": true,
+   "frac": 0.1931,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/speckled-pigeon/510116323.png",
+   "w": 796,
+   "h": 455,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1931,
+   "score": 0.973,
+   "ncomp": 1
+  },
+  "585575123": {
+   "ok": true,
+   "frac": 0.2736,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/speckled-pigeon/585575123.png",
+   "w": 742,
+   "h": 477,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2736,
+   "score": 0.946,
+   "ncomp": 1
+  },
+  "263496916": {
+   "ok": true,
+   "frac": 0.2044,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/speckled-pigeon/263496916.png",
+   "w": 809,
+   "h": 402,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2043,
+   "score": 0.984,
+   "ncomp": 6
+  }
+ },
+ "great-cormorant": {
+  "744624864": {
+   "ok": true,
+   "frac": 0.0395,
+   "W": 1024,
+   "H": 662,
+   "png": "/home/claude/packs/boulders-beach/work/cut/great-cormorant/744624864.png",
+   "w": 276,
+   "h": 310,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0395,
+   "score": 0.819,
+   "ncomp": 1
+  },
+  "497313154": {
+   "ok": true,
+   "frac": 0.0274,
+   "W": 640,
+   "H": 480,
+   "png": "/home/claude/packs/boulders-beach/work/cut/great-cormorant/497313154.png",
+   "w": 221,
+   "h": 109,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0274,
+   "score": 0.807,
+   "ncomp": 1
+  },
+  "746832019": {
+   "ok": true,
+   "frac": 0.0482,
+   "W": 1024,
+   "H": 719,
+   "png": "/home/claude/packs/boulders-beach/work/cut/great-cormorant/746832019.png",
+   "w": 367,
+   "h": 236,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0482,
+   "score": 0.828,
+   "ncomp": 2
+  },
+  "753364274": {
+   "ok": true,
+   "frac": 0.0572,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/great-cormorant/753364274.png",
+   "w": 116,
+   "h": 243,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.36,
+   "subject_frac": 0.0206,
+   "score": 0.161,
+   "ncomp": 4
+  },
+  "15196501": {
+   "ok": true,
+   "frac": 0.0796,
+   "W": 1024,
+   "H": 682,
+   "png": "/home/claude/packs/boulders-beach/work/cut/great-cormorant/15196501.png",
+   "w": 206,
+   "h": 457,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0796,
+   "score": 0.509,
+   "ncomp": 8
+  }
+ },
+ "southern-double-collared-sunbird": {
+  "633638484": {
+   "ok": true,
+   "frac": 0.1649,
+   "W": 1024,
+   "H": 682,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-double-collared-sunbird/633638484.png",
+   "w": 623,
+   "h": 556,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1649,
+   "score": 0.945,
+   "ncomp": 11
+  },
+  "424917922": {
+   "ok": true,
+   "frac": 0.0892,
+   "W": 680,
+   "H": 798,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-double-collared-sunbird/424917922.png",
+   "w": 478,
+   "h": 387,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0892,
+   "score": 0.869,
+   "ncomp": 1
+  },
+  "238714152": {
+   "ok": true,
+   "frac": 0.1589,
+   "W": 966,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-double-collared-sunbird/238714152.png",
+   "w": 466,
+   "h": 820,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.999,
+   "subject_frac": 0.1587,
+   "score": 0.938,
+   "ncomp": 13
+  },
+  "424918094": {
+   "ok": true,
+   "frac": 0.0911,
+   "W": 939,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-double-collared-sunbird/424918094.png",
+   "w": 495,
+   "h": 568,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0911,
+   "score": 0.871,
+   "ncomp": 2
+  }
+ },
+ "cape-sugarbird": {
+  "495664542": {
+   "ok": true,
+   "frac": 0.0321,
+   "W": 1024,
+   "H": 998,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-sugarbird/495664542.png",
+   "w": 589,
+   "h": 564,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0321,
+   "score": 0.812,
+   "ncomp": 8
+  },
+  "633640489": {
+   "ok": true,
+   "frac": 0.0962,
+   "W": 683,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-sugarbird/633640489.png",
+   "w": 398,
+   "h": 494,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0962,
+   "score": 0.876,
+   "ncomp": 6
+  },
+  "468945971": {
+   "ok": true,
+   "frac": 0.0665,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-sugarbird/468945971.png",
+   "w": 467,
+   "h": 302,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0665,
+   "score": 0.846,
+   "ncomp": 3
+  },
+  "13740978": {
+   "ok": true,
+   "frac": 0.0446,
+   "W": 1024,
+   "H": 992,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-sugarbird/13740978.png",
+   "w": 492,
+   "h": 729,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.986,
+   "subject_frac": 0.0439,
+   "score": 0.81,
+   "ncomp": 29
+  }
+ },
+ "egyptian-goose": {
+  "28357477": {
+   "ok": true,
+   "frac": 0.111,
+   "W": 1024,
+   "H": 896,
+   "png": "/home/claude/packs/boulders-beach/work/cut/egyptian-goose/28357477.png",
+   "w": 480,
+   "h": 536,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.111,
+   "score": 0.891,
+   "ncomp": 1
+  },
+  "238319713": {
+   "ok": true,
+   "frac": 0.2476,
+   "W": 1024,
+   "H": 722,
+   "png": "/home/claude/packs/boulders-beach/work/cut/egyptian-goose/238319713.png",
+   "w": 845,
+   "h": 491,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2476,
+   "score": 0.972,
+   "ncomp": 2
+  },
+  "743293693": {
+   "ok": true,
+   "frac": 0.1882,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/egyptian-goose/743293693.png",
+   "w": 475,
+   "h": 459,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.566,
+   "subject_frac": 0.1065,
+   "score": 0.452,
+   "ncomp": 2
+  },
+  "424918697": {
+   "ok": true,
+   "frac": 0.1636,
+   "W": 931,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/egyptian-goose/424918697.png",
+   "w": 573,
+   "h": 812,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1636,
+   "score": 0.944,
+   "ncomp": 1
+  }
+ },
+ "karoo-prinia": {
+  "745308990": {
+   "ok": true,
+   "frac": 0.142,
+   "W": 831,
+   "H": 660,
+   "png": "/home/claude/packs/boulders-beach/work/cut/karoo-prinia/745308990.png",
+   "w": 560,
+   "h": 464,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.142,
+   "score": 0.922,
+   "ncomp": 7
+  },
+  "744624004": {
+   "ok": true,
+   "frac": 0.0685,
+   "W": 1024,
+   "H": 733,
+   "png": "/home/claude/packs/boulders-beach/work/cut/karoo-prinia/744624004.png",
+   "w": 369,
+   "h": 513,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0685,
+   "score": 0.848,
+   "ncomp": 1
+  },
+  "424918700": {
+   "ok": true,
+   "frac": 0.1471,
+   "W": 1024,
+   "H": 879,
+   "png": "/home/claude/packs/boulders-beach/work/cut/karoo-prinia/424918700.png",
+   "w": 875,
+   "h": 405,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1471,
+   "score": 0.927,
+   "ncomp": 3
+  },
+  "495707542": {
+   "ok": true,
+   "frac": 0.0488,
+   "W": 974,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/karoo-prinia/495707542.png",
+   "w": 262,
+   "h": 452,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.912,
+   "subject_frac": 0.0445,
+   "score": 0.736,
+   "ncomp": 11
+  }
+ },
+ "hartlaubs-gull": {
+  "15122084": {
+   "ok": true,
+   "frac": 0.2212,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hartlaubs-gull/15122084.png",
+   "w": 818,
+   "h": 570,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2212,
+   "score": 0.999,
+   "ncomp": 8
+  },
+  "238296992": {
+   "ok": true,
+   "frac": 0.1648,
+   "W": 1024,
+   "H": 843,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hartlaubs-gull/238296992.png",
+   "w": 887,
+   "h": 532,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1648,
+   "score": 0.945,
+   "ncomp": 2
+  },
+  "59900285": {
+   "ok": true,
+   "frac": 0.0931,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hartlaubs-gull/59900285.png",
+   "w": 481,
+   "h": 446,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0931,
+   "score": 0.873,
+   "ncomp": 1
+  },
+  "54519453": {
+   "ok": true,
+   "frac": 0.0828,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hartlaubs-gull/54519453.png",
+   "w": 554,
+   "h": 436,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0828,
+   "score": 0.863,
+   "ncomp": 1
+  }
+ },
+ "southern-boubou": {
+  "740785972": {
+   "ok": true,
+   "frac": 0.1103,
+   "W": 1024,
+   "H": 719,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-boubou/740785972.png",
+   "w": 442,
+   "h": 567,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.991,
+   "subject_frac": 0.1093,
+   "score": 0.88,
+   "ncomp": 11
+  },
+  "328468628": {
+   "ok": true,
+   "frac": 0.0824,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-boubou/328468628.png",
+   "w": 537,
+   "h": 409,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.0823,
+   "score": 0.86,
+   "ncomp": 4
+  },
+  "744624403": {
+   "ok": true,
+   "frac": 0.1139,
+   "W": 1024,
+   "H": 738,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-boubou/744624403.png",
+   "w": 593,
+   "h": 569,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.992,
+   "subject_frac": 0.113,
+   "score": 0.885,
+   "ncomp": 19
+  },
+  "583619397": {
+   "ok": true,
+   "frac": 0.1599,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-boubou/583619397.png",
+   "w": 660,
+   "h": 538,
+   "touch": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1599,
+   "score": 0.24,
+   "ncomp": 12
+  }
+ },
+ "crowned-cormorant": {
+  "464161218": {
+   "ok": true,
+   "frac": 0.235,
+   "W": 1024,
+   "H": 969,
+   "png": "/home/claude/packs/boulders-beach/work/cut/crowned-cormorant/464161218.png",
+   "w": 750,
+   "h": 790,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.235,
+   "score": 0.985,
+   "ncomp": 1
+  },
+  "744624683": {
+   "ok": true,
+   "frac": 0.125,
+   "W": 1024,
+   "H": 703,
+   "png": "/home/claude/packs/boulders-beach/work/cut/crowned-cormorant/744624683.png",
+   "w": 714,
+   "h": 306,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.125,
+   "score": 0.905,
+   "ncomp": 1
+  },
+  "493687805": {
+   "ok": true,
+   "frac": 0.0514,
+   "W": 1024,
+   "H": 744,
+   "png": "/home/claude/packs/boulders-beach/work/cut/crowned-cormorant/493687805.png",
+   "w": 662,
+   "h": 263,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0514,
+   "score": 0.481,
+   "ncomp": 5
+  },
+  "495666201": {
+   "ok": true,
+   "frac": 0.1347,
+   "W": 1024,
+   "H": 854,
+   "png": "/home/claude/packs/boulders-beach/work/cut/crowned-cormorant/495666201.png",
+   "w": 588,
+   "h": 542,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1347,
+   "score": 0.915,
+   "ncomp": 1
+  }
+ },
+ "grey-heron": {
+  "137422531": {
+   "ok": true,
+   "frac": 0.1902,
+   "W": 978,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/grey-heron/137422531.png",
+   "w": 871,
+   "h": 983,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1902,
+   "score": 0.62,
+   "ncomp": 5
+  },
+  "455927663": {
+   "ok": true,
+   "frac": 0.1009,
+   "W": 938,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/grey-heron/455927663.png",
+   "w": 482,
+   "h": 864,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1009,
+   "score": 0.881,
+   "ncomp": 3
+  },
+  "117641928": {
+   "ok": true,
+   "frac": 0.178,
+   "W": 964,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/grey-heron/117641928.png",
+   "w": 669,
+   "h": 745,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.178,
+   "score": 0.958,
+   "ncomp": 2
+  },
+  "369333968": {
+   "ok": true,
+   "frac": 0.0643,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/grey-heron/369333968.png",
+   "w": 406,
+   "h": 311,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0643,
+   "score": 0.844,
+   "ncomp": 1
+  },
+  "195019884": {
+   "ok": true,
+   "frac": 0.0757,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/grey-heron/195019884.png",
+   "w": 261,
+   "h": 290,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0757,
+   "score": 0.856,
+   "ncomp": 7
+  }
+ },
+ "cape-bulbul": {
+  "77003721": {
+   "ok": true,
+   "frac": 0.0577,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-bulbul/77003721.png",
+   "w": 463,
+   "h": 264,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0577,
+   "score": 0.838,
+   "ncomp": 1
+  },
+  "424918496": {
+   "ok": true,
+   "frac": 0.1073,
+   "W": 1001,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-bulbul/424918496.png",
+   "w": 460,
+   "h": 619,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1073,
+   "score": 0.887,
+   "ncomp": 1
+  },
+  "633642330": {
+   "ok": true,
+   "frac": 0.0798,
+   "W": 683,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-bulbul/633642330.png",
+   "w": 308,
+   "h": 436,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0798,
+   "score": 0.86,
+   "ncomp": 8
+  },
+  "495707639": {
+   "ok": true,
+   "frac": 0.0989,
+   "W": 785,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-bulbul/495707639.png",
+   "w": 262,
+   "h": 437,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.864,
+   "subject_frac": 0.0855,
+   "score": 0.73,
+   "ncomp": 6
+  }
+ },
+ "blacksmith-lapwing": {
+  "708919843": {
+   "ok": true,
+   "frac": 0.0523,
+   "W": 1024,
+   "H": 685,
+   "png": "/home/claude/packs/boulders-beach/work/cut/blacksmith-lapwing/708919843.png",
+   "w": 436,
+   "h": 237,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0523,
+   "score": 0.832,
+   "ncomp": 1
+  },
+  "482774141": {
+   "ok": true,
+   "frac": 0.0574,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/blacksmith-lapwing/482774141.png",
+   "w": 348,
+   "h": 249,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.52,
+   "subject_frac": 0.0298,
+   "score": 0.329,
+   "ncomp": 3
+  },
+  "569514394": {
+   "ok": true,
+   "frac": 0.1111,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/blacksmith-lapwing/569514394.png",
+   "w": 472,
+   "h": 441,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1111,
+   "score": 0.891,
+   "ncomp": 1
+  },
+  "126909977": {
+   "ok": true,
+   "frac": 0.1132,
+   "W": 911,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/blacksmith-lapwing/126909977.png",
+   "w": 612,
+   "h": 601,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1132,
+   "score": 0.893,
+   "ncomp": 6
+  }
+ },
+ "cape-white-eye": {
+  "238811772": {
+   "ok": true,
+   "frac": 0.2064,
+   "W": 993,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-white-eye/238811772.png",
+   "w": 606,
+   "h": 867,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 0.976,
+   "subject_frac": 0.2015,
+   "score": 0.608,
+   "ncomp": 9
+  },
+  "740785777": {
+   "ok": true,
+   "frac": 0.0699,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-white-eye/740785777.png",
+   "w": 308,
+   "h": 388,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0699,
+   "score": 0.85,
+   "ncomp": 2
+  },
+  "585232589": {
+   "ok": true,
+   "frac": 0.0397,
+   "W": 809,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-white-eye/585232589.png",
+   "w": 468,
+   "h": 370,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.988,
+   "subject_frac": 0.0392,
+   "score": 0.807,
+   "ncomp": 59
+  }
+ },
+ "hadeda-ibis": {
+  "424918895": {
+   "ok": true,
+   "frac": 0.1094,
+   "W": 664,
+   "H": 652,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hadeda-ibis/424918895.png",
+   "w": 464,
+   "h": 364,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1094,
+   "score": 0.889,
+   "ncomp": 1
+  },
+  "740927329": {
+   "ok": true,
+   "frac": 0.2296,
+   "W": 1024,
+   "H": 674,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hadeda-ibis/740927329.png",
+   "w": 922,
+   "h": 442,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2296,
+   "score": 0.99,
+   "ncomp": 1
+  },
+  "424917819": {
+   "ok": true,
+   "frac": 0.186,
+   "W": 1024,
+   "H": 584,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hadeda-ibis/424917819.png",
+   "w": 831,
+   "h": 299,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.186,
+   "score": 0.966,
+   "ncomp": 1
+  },
+  "510118159": {
+   "ok": true,
+   "frac": 0.0683,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hadeda-ibis/510118159.png",
+   "w": 454,
+   "h": 361,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0683,
+   "score": 0.848,
+   "ncomp": 3
+  }
+ },
+ "rock-hyrax": {
+  "442267753": {
+   "ok": true,
+   "frac": 0.1737,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/rock-hyrax/442267753.png",
+   "w": 510,
+   "h": 360,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1737,
+   "score": 0.954,
+   "ncomp": 2
+  },
+  "341164073": {
+   "ok": true,
+   "frac": 0.2477,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/rock-hyrax/341164073.png",
+   "w": 609,
+   "h": 487,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2477,
+   "score": 0.972,
+   "ncomp": 1
+  },
+  "746833735": {
+   "ok": true,
+   "frac": 0.3929,
+   "W": 1024,
+   "H": 772,
+   "png": "/home/claude/packs/boulders-beach/work/cut/rock-hyrax/746833735.png",
+   "w": 957,
+   "h": 479,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3929,
+   "score": 0.827,
+   "ncomp": 3
+  },
+  "160349116": {
+   "ok": true,
+   "frac": 0.1616,
+   "W": 1024,
+   "H": 684,
+   "png": "/home/claude/packs/boulders-beach/work/cut/rock-hyrax/160349116.png",
+   "w": 417,
+   "h": 520,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1616,
+   "score": 0.942,
+   "ncomp": 2
+  }
+ },
+ "brown-fur-seal": {
+  "71481448": {
+   "ok": true,
+   "frac": 0.0334,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-fur-seal/71481448.png",
+   "w": 260,
+   "h": 250,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0334,
+   "score": 0.813,
+   "ncomp": 1
+  },
+  "734172677": {
+   "ok": true,
+   "frac": 0.0317,
+   "W": 1024,
+   "H": 686,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-fur-seal/734172677.png",
+   "w": 333,
+   "h": 244,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0317,
+   "score": 0.812,
+   "ncomp": 1
+  },
+  "275385361": {
+   "ok": true,
+   "frac": 0.0532,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-fur-seal/275385361.png",
+   "w": 499,
+   "h": 245,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0532,
+   "score": 0.833,
+   "ncomp": 2
+  },
+  "424918749": {
+   "ok": true,
+   "frac": 0.0629,
+   "W": 977,
+   "H": 687,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-fur-seal/424918749.png",
+   "w": 524,
+   "h": 202,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0629,
+   "score": 0.843,
+   "ncomp": 1
+  },
+  "772259794": {
+   "ok": true,
+   "frac": 0.0101,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-fur-seal/772259794.png",
+   "w": 83,
+   "h": 103,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.596,
+   "subject_frac": 0.006,
+   "score": 0.382,
+   "ncomp": 6,
+   "group": {
+    "png": "/home/claude/packs/boulders-beach/work/cut/brown-fur-seal/772259794-group.png",
+    "w": 196,
+    "h": 103,
+    "n": 2,
+    "touch": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "chacma-baboon": {
+  "422047935": {
+   "ok": true,
+   "frac": 0.0255,
+   "W": 1024,
+   "H": 816,
+   "png": "/home/claude/packs/boulders-beach/work/cut/chacma-baboon/422047935.png",
+   "w": 200,
+   "h": 199,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0255,
+   "score": 0.806,
+   "ncomp": 1
+  },
+  "772991819": {
+   "ok": true,
+   "frac": 0.1073,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/chacma-baboon/772991819.png",
+   "w": 321,
+   "h": 389,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1073,
+   "score": 0.887,
+   "ncomp": 3
+  },
+  "772870212": {
+   "ok": true,
+   "frac": 0.1705,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/chacma-baboon/772870212.png",
+   "w": 375,
+   "h": 332,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 0.838,
+   "subject_frac": 0.1429,
+   "score": 0.411,
+   "ncomp": 2
+  },
+  "5855975": {
+   "ok": true,
+   "frac": 0.0479,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/chacma-baboon/5855975.png",
+   "w": 328,
+   "h": 245,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0479,
+   "score": 0.828,
+   "ncomp": 2
+  }
+ },
+ "humpback-whale": {
+  "238716113": {
+   "ok": true,
+   "frac": 0.0197,
+   "W": 1024,
+   "H": 681,
+   "png": "/home/claude/packs/boulders-beach/work/cut/humpback-whale/238716113.png",
+   "w": 197,
+   "h": 135,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.985,
+   "subject_frac": 0.0194,
+   "score": 0.784,
+   "ncomp": 2
+  },
+  "424918802": {
+   "ok": true,
+   "frac": 0.0211,
+   "W": 796,
+   "H": 527,
+   "png": "/home/claude/packs/boulders-beach/work/cut/humpback-whale/424918802.png",
+   "w": 374,
+   "h": 49,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0211,
+   "score": 0.801,
+   "ncomp": 3
+  }
+ },
+ "cape-grey-mongoose": {
+  "741990633": {
+   "ok": true,
+   "frac": 0.0749,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-grey-mongoose/741990633.png",
+   "w": 448,
+   "h": 291,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0749,
+   "score": 0.855,
+   "ncomp": 14
+  },
+  "118406571": {
+   "ok": true,
+   "frac": 0.198,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-grey-mongoose/118406571.png",
+   "w": 326,
+   "h": 685,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.198,
+   "score": 0.628,
+   "ncomp": 5
+  },
+  "72769003": {
+   "ok": true,
+   "frac": 0.258,
+   "W": 1024,
+   "H": 631,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-grey-mongoose/72769003.png",
+   "w": 908,
+   "h": 386,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.258,
+   "score": 0.962,
+   "ncomp": 1
+  },
+  "319572102": {
+   "ok": true,
+   "frac": 0.0436,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-grey-mongoose/319572102.png",
+   "w": 252,
+   "h": 252,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0436,
+   "score": 0.824,
+   "ncomp": 1
+  }
+ },
+ "cape-four-striped-grass-mouse": {
+  "100302045": {
+   "ok": true,
+   "frac": 0.2619,
+   "W": 1024,
+   "H": 564,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-four-striped-grass-mouse/100302045.png",
+   "w": 843,
+   "h": 369,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.2614,
+   "score": 0.957,
+   "ncomp": 21
+  },
+  "165437775": {
+   "ok": true,
+   "frac": 0.2907,
+   "W": 1024,
+   "H": 744,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-four-striped-grass-mouse/165437775.png",
+   "w": 763,
+   "h": 464,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2907,
+   "score": 0.929,
+   "ncomp": 5
+  },
+  "576215303": {
+   "ok": true,
+   "frac": 0.0444,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-four-striped-grass-mouse/576215303.png",
+   "w": 320,
+   "h": 206,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0444,
+   "score": 0.824,
+   "ncomp": 1
+  },
+  "292021026": {
+   "ok": true,
+   "frac": 0.0498,
+   "W": 1024,
+   "H": 848,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-four-striped-grass-mouse/292021026.png",
+   "w": 725,
+   "h": 339,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.989,
+   "subject_frac": 0.0492,
+   "score": 0.818,
+   "ncomp": 12
+  }
+ },
+ "african-clawless-otter": {
+  "91107690": {
+   "ok": true,
+   "frac": 0.1007,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/african-clawless-otter/91107690.png",
+   "w": 656,
+   "h": 209,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1007,
+   "score": 0.881,
+   "ncomp": 3
+  }
+ },
+ "cape-porcupine": {
+  "330939054": {
+   "ok": true,
+   "frac": 0.0774,
+   "W": 1024,
+   "H": 789,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-porcupine/330939054.png",
+   "w": 469,
+   "h": 378,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.76,
+   "subject_frac": 0.0588,
+   "score": 0.599,
+   "ncomp": 526
+  },
+  "119475007": {
+   "ok": true,
+   "frac": 0.0382,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-porcupine/119475007.png",
+   "w": 473,
+   "h": 441,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.974,
+   "subject_frac": 0.0372,
+   "score": 0.791,
+   "ncomp": 161
+  }
+ },
+ "southern-rock-agama": {
+  "33665325": {
+   "ok": true,
+   "frac": 0.2869,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-rock-agama/33665325.png",
+   "w": 823,
+   "h": 500,
+   "touch": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2869,
+   "score": 0.233,
+   "ncomp": 2
+  },
+  "742137205": {
+   "ok": true,
+   "frac": 0.0125,
+   "W": 1024,
+   "H": 682,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-rock-agama/742137205.png",
+   "w": 170,
+   "h": 192,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.964,
+   "subject_frac": 0.0121,
+   "score": 0.756,
+   "ncomp": 42
+  },
+  "151616297": {
+   "ok": true,
+   "frac": 0.0472,
+   "W": 1024,
+   "H": 661,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-rock-agama/151616297.png",
+   "w": 569,
+   "h": 185,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0472,
+   "score": 0.827,
+   "ncomp": 7
+  },
+  "151570932": {
+   "ok": true,
+   "frac": 0.0341,
+   "W": 893,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-rock-agama/151570932.png",
+   "w": 267,
+   "h": 528,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0341,
+   "score": 0.814,
+   "ncomp": 2
+  },
+  "612928807": {
+   "ok": true,
+   "frac": 0.0334,
+   "W": 1024,
+   "H": 1019,
+   "png": "/home/claude/packs/boulders-beach/work/cut/southern-rock-agama/612928807.png",
+   "w": 536,
+   "h": 284,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0333,
+   "score": 0.813,
+   "ncomp": 16
+  }
+ },
+ "marbled-leaf-toed-gecko": {
+  "738656651": {
+   "ok": true,
+   "frac": 0.2217,
+   "W": 738,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/marbled-leaf-toed-gecko/738656651.png",
+   "w": 577,
+   "h": 876,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2217,
+   "score": 0.998,
+   "ncomp": 1
+  },
+  "739223437": {
+   "ok": true,
+   "frac": 0.1665,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/marbled-leaf-toed-gecko/739223437.png",
+   "w": 739,
+   "h": 410,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1665,
+   "score": 0.596,
+   "ncomp": 1
+  },
+  "738656964": {
+   "ok": true,
+   "frac": 0.1224,
+   "W": 1024,
+   "H": 719,
+   "png": "/home/claude/packs/boulders-beach/work/cut/marbled-leaf-toed-gecko/738656964.png",
+   "w": 600,
+   "h": 243,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1224,
+   "score": 0.902,
+   "ncomp": 1
+  },
+  "191404525": {
+   "ok": true,
+   "frac": 0.1796,
+   "W": 1024,
+   "H": 519,
+   "png": "/home/claude/packs/boulders-beach/work/cut/marbled-leaf-toed-gecko/191404525.png",
+   "w": 866,
+   "h": 316,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1796,
+   "score": 0.61,
+   "ncomp": 2
+  }
+ },
+ "black-girdled-lizard": {
+  "117642150": {
+   "ok": true,
+   "frac": 0.1455,
+   "W": 910,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/black-girdled-lizard/117642150.png",
+   "w": 709,
+   "h": 624,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1455,
+   "score": 0.575,
+   "ncomp": 2
+  },
+  "424918134": {
+   "ok": true,
+   "frac": 0.1523,
+   "W": 1024,
+   "H": 966,
+   "png": "/home/claude/packs/boulders-beach/work/cut/black-girdled-lizard/424918134.png",
+   "w": 936,
+   "h": 698,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.976,
+   "subject_frac": 0.1487,
+   "score": 0.905,
+   "ncomp": 6
+  },
+  "327884984": {
+   "ok": true,
+   "frac": 0.0653,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/black-girdled-lizard/327884984.png",
+   "w": 404,
+   "h": 489,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0653,
+   "score": 0.845,
+   "ncomp": 4
+  },
+  "424918160": {
+   "ok": true,
+   "frac": 0.0861,
+   "W": 956,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/black-girdled-lizard/424918160.png",
+   "w": 483,
+   "h": 456,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0861,
+   "score": 0.866,
+   "ncomp": 1
+  }
+ },
+ "angulate-tortoise": {
+  "113966531": {
+   "ok": true,
+   "frac": 0.2718,
+   "W": 1024,
+   "H": 641,
+   "png": "/home/claude/packs/boulders-beach/work/cut/angulate-tortoise/113966531.png",
+   "w": 792,
+   "h": 375,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.997,
+   "subject_frac": 0.2711,
+   "score": 0.946,
+   "ncomp": 18
+  },
+  "113577403": {
+   "ok": true,
+   "frac": 0.5039,
+   "W": 1024,
+   "H": 691,
+   "png": "/home/claude/packs/boulders-beach/work/cut/angulate-tortoise/113577403.png",
+   "w": 963,
+   "h": 585,
+   "touch": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.5039,
+   "score": 0.366,
+   "ncomp": 1
+  },
+  "184822081": {
+   "ok": true,
+   "frac": 0.2155,
+   "W": 1024,
+   "H": 681,
+   "png": "/home/claude/packs/boulders-beach/work/cut/angulate-tortoise/184822081.png",
+   "w": 708,
+   "h": 404,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2155,
+   "score": 0.995,
+   "ncomp": 5
+  },
+  "328840076": {
+   "ok": true,
+   "frac": 0.2415,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/angulate-tortoise/328840076.png",
+   "w": 737,
+   "h": 353,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2415,
+   "score": 0.979,
+   "ncomp": 6
+  }
+ },
+ "common-slug-eater": {
+  "88705915": {
+   "ok": true,
+   "frac": 0.4341,
+   "W": 1024,
+   "H": 573,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-slug-eater/88705915.png",
+   "w": 885,
+   "h": 429,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.4341,
+   "score": 0.786,
+   "ncomp": 2
+  },
+  "15175655": {
+   "ok": true,
+   "frac": 0.3602,
+   "W": 1024,
+   "H": 726,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-slug-eater/15175655.png",
+   "w": 877,
+   "h": 553,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3602,
+   "score": 0.86,
+   "ncomp": 1
+  },
+  "724579921": {
+   "ok": true,
+   "frac": 0.0229,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-slug-eater/724579921.png",
+   "w": 684,
+   "h": 183,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0229,
+   "score": 0.803,
+   "ncomp": 1
+  },
+  "432991673": {
+   "ok": true,
+   "frac": 0.0237,
+   "W": 621,
+   "H": 710,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-slug-eater/432991673.png",
+   "w": 438,
+   "h": 165,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0237,
+   "score": 0.804,
+   "ncomp": 1
+  }
+ },
+ "common-dwarf-gecko": {
+  "21955802": {
+   "ok": true,
+   "frac": 0.0584,
+   "W": 700,
+   "H": 525,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-dwarf-gecko/21955802.png",
+   "w": 424,
+   "h": 281,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0584,
+   "score": 0.838,
+   "ncomp": 1
+  },
+  "24982178": {
+   "ok": true,
+   "frac": 0.0904,
+   "W": 1024,
+   "H": 921,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-dwarf-gecko/24982178.png",
+   "w": 861,
+   "h": 305,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0904,
+   "score": 0.87,
+   "ncomp": 21
+  },
+  "124131013": {
+   "ok": true,
+   "frac": 0.0429,
+   "W": 533,
+   "H": 800,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-dwarf-gecko/124131013.png",
+   "w": 258,
+   "h": 466,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.0428,
+   "score": 0.82,
+   "ncomp": 7
+  }
+ },
+ "cape-skink": {
+  "490528546": {
+   "ok": true,
+   "frac": 0.1691,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-skink/490528546.png",
+   "w": 599,
+   "h": 430,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1691,
+   "score": 0.949,
+   "ncomp": 5
+  },
+  "292761994": {
+   "ok": true,
+   "frac": 0.1292,
+   "W": 1024,
+   "H": 792,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-skink/292761994.png",
+   "w": 700,
+   "h": 437,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1292,
+   "score": 0.909,
+   "ncomp": 1
+  },
+  "325998158": {
+   "ok": true,
+   "frac": 0.2367,
+   "W": 1024,
+   "H": 703,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-skink/325998158.png",
+   "w": 916,
+   "h": 442,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2367,
+   "score": 0.983,
+   "ncomp": 4
+  }
+ },
+ "red-sided-skink": {
+  "15668998": {
+   "ok": true,
+   "frac": 0.072,
+   "W": 1024,
+   "H": 582,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-sided-skink/15668998.png",
+   "w": 835,
+   "h": 390,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.072,
+   "score": 0.852,
+   "ncomp": 1
+  },
+  "580804050": {
+   "ok": true,
+   "frac": 0.0564,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-sided-skink/580804050.png",
+   "w": 873,
+   "h": 170,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.965,
+   "subject_frac": 0.0545,
+   "score": 0.45,
+   "ncomp": 125
+  },
+  "16037209": {
+   "ok": true,
+   "frac": 0.0569,
+   "W": 783,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-sided-skink/16037209.png",
+   "w": 372,
+   "h": 866,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0568,
+   "score": 0.487,
+   "ncomp": 3
+  },
+  "714446283": {
+   "ok": true,
+   "frac": 0.0199,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/red-sided-skink/714446283.png",
+   "w": 263,
+   "h": 230,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0199,
+   "score": 0.8,
+   "ncomp": 3
+  }
+ },
+ "hottentot-seabream": {
+  "15599573": {
+   "ok": true,
+   "frac": 0.1219,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hottentot-seabream/15599573.png",
+   "w": 630,
+   "h": 242,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1219,
+   "score": 0.902,
+   "ncomp": 2
+  },
+  "775439795": {
+   "ok": true,
+   "frac": 0.0959,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hottentot-seabream/775439795.png",
+   "w": 565,
+   "h": 298,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0959,
+   "score": 0.876,
+   "ncomp": 3
+  },
+  "126436221": {
+   "ok": true,
+   "frac": 0.2279,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hottentot-seabream/126436221.png",
+   "w": 452,
+   "h": 257,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2279,
+   "score": 0.642,
+   "ncomp": 2
+  },
+  "15411572": {
+   "ok": true,
+   "frac": 0.096,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hottentot-seabream/15411572.png",
+   "w": 516,
+   "h": 410,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.096,
+   "score": 0.876,
+   "ncomp": 2
+  }
+ },
+ "super-klipfish": {
+  "15407673": {
+   "ok": true,
+   "frac": 0.1007,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/super-klipfish/15407673.png",
+   "w": 728,
+   "h": 189,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1007,
+   "score": 0.881,
+   "ncomp": 2
+  },
+  "454848573": {
+   "ok": true,
+   "frac": 0.0965,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/super-klipfish/454848573.png",
+   "w": 732,
+   "h": 280,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0965,
+   "score": 0.876,
+   "ncomp": 2
+  },
+  "196700628": {
+   "ok": true,
+   "frac": 0.3698,
+   "W": 1024,
+   "H": 785,
+   "png": "/home/claude/packs/boulders-beach/work/cut/super-klipfish/196700628.png",
+   "w": 970,
+   "h": 554,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.962,
+   "subject_frac": 0.3557,
+   "score": 0.476,
+   "ncomp": 12
+  }
+ },
+ "roman-seabream": {
+  "451085900": {
+   "ok": true,
+   "frac": 0.205,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/roman-seabream/451085900.png",
+   "w": 761,
+   "h": 309,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.205,
+   "score": 0.635,
+   "ncomp": 3
+  },
+  "191731229": {
+   "ok": true,
+   "frac": 0.1068,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/roman-seabream/191731229.png",
+   "w": 529,
+   "h": 333,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1068,
+   "score": 0.887,
+   "ncomp": 1
+  }
+ },
+ "speckled-klipfish": {
+  "15833228": {
+   "ok": false,
+   "frac": 0.0005,
+   "W": 1024,
+   "H": 768,
+   "why": "frac"
+  },
+  "274373513": {
+   "ok": true,
+   "frac": 0.1152,
+   "W": 1024,
+   "H": 723,
+   "png": "/home/claude/packs/boulders-beach/work/cut/speckled-klipfish/274373513.png",
+   "w": 409,
+   "h": 460,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.982,
+   "subject_frac": 0.1132,
+   "score": 0.876,
+   "ncomp": 91
+  }
+ },
+ "commafin-goby": {
+  "124409156": {
+   "ok": true,
+   "frac": 0.3032,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/commafin-goby/124409156.png",
+   "w": 541,
+   "h": 278,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3032,
+   "score": 0.917,
+   "ncomp": 11
+  },
+  "275360339": {
+   "ok": true,
+   "frac": 0.1263,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/commafin-goby/275360339.png",
+   "w": 367,
+   "h": 326,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.999,
+   "subject_frac": 0.1262,
+   "score": 0.905,
+   "ncomp": 9
+  }
+ },
+ "autumn-klipfish": {
+  "506794451": {
+   "ok": true,
+   "frac": 0.1201,
+   "W": 1024,
+   "H": 769,
+   "png": "/home/claude/packs/boulders-beach/work/cut/autumn-klipfish/506794451.png",
+   "w": 741,
+   "h": 660,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.996,
+   "subject_frac": 0.1196,
+   "score": 0.896,
+   "ncomp": 49
+  },
+  "195307955": {
+   "ok": true,
+   "frac": 0.0093,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/autumn-klipfish/195307955.png",
+   "w": 198,
+   "h": 127,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0093,
+   "score": 0.789,
+   "ncomp": 3
+  }
+ },
+ "cape-lappet": {
+  "747418895": {
+   "ok": true,
+   "frac": 0.0688,
+   "W": 1024,
+   "H": 730,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-lappet/747418895.png",
+   "w": 756,
+   "h": 340,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0688,
+   "score": 0.849,
+   "ncomp": 15
+  },
+  "745866537": {
+   "ok": true,
+   "frac": 0.0398,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-lappet/745866537.png",
+   "w": 433,
+   "h": 200,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.983,
+   "subject_frac": 0.0391,
+   "score": 0.802,
+   "ncomp": 43
+  }
+ },
+ "eastern-dotted-border": {
+  "501085549": {
+   "ok": true,
+   "frac": 0.3525,
+   "W": 1024,
+   "H": 781,
+   "png": "/home/claude/packs/boulders-beach/work/cut/eastern-dotted-border/501085549.png",
+   "w": 982,
+   "h": 665,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.3516,
+   "score": 0.866,
+   "ncomp": 65
+  },
+  "758840163": {
+   "ok": true,
+   "frac": 0.1895,
+   "W": 986,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/eastern-dotted-border/758840163.png",
+   "w": 433,
+   "h": 685,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.994,
+   "subject_frac": 0.1883,
+   "score": 0.962,
+   "ncomp": 18
+  }
+ },
+ "koppie-foam-grasshopper": {
+  "626751928": {
+   "ok": true,
+   "frac": 0.1419,
+   "W": 716,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/koppie-foam-grasshopper/626751928.png",
+   "w": 415,
+   "h": 677,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.989,
+   "subject_frac": 0.1404,
+   "score": 0.91,
+   "ncomp": 7
+  },
+  "449068538": {
+   "ok": true,
+   "frac": 0.0494,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/koppie-foam-grasshopper/449068538.png",
+   "w": 216,
+   "h": 478,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.997,
+   "subject_frac": 0.0492,
+   "score": 0.826,
+   "ncomp": 7
+  }
+ },
+ "cape-autumn-widow": {
+  "267043953": {
+   "ok": true,
+   "frac": 0.2033,
+   "W": 974,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-autumn-widow/267043953.png",
+   "w": 783,
+   "h": 394,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2033,
+   "score": 0.983,
+   "ncomp": 6
+  },
+  "262408380": {
+   "ok": true,
+   "frac": 0.2675,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-autumn-widow/262408380.png",
+   "w": 778,
+   "h": 536,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2675,
+   "score": 0.952,
+   "ncomp": 1
+  }
+ },
+ "brown-tricolour-tiger-moth": {
+  "774384187": {
+   "ok": true,
+   "frac": 0.2307,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-tricolour-tiger-moth/774384187.png",
+   "w": 718,
+   "h": 925,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2307,
+   "score": 0.989,
+   "ncomp": 1
+  },
+  "87283603": {
+   "ok": true,
+   "frac": 0.2852,
+   "W": 1024,
+   "H": 708,
+   "png": "/home/claude/packs/boulders-beach/work/cut/brown-tricolour-tiger-moth/87283603.png",
+   "w": 906,
+   "h": 457,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2852,
+   "score": 0.585,
+   "ncomp": 20
+  }
+ },
+ "western-honey-bee": {
+  "196941208": {
+   "ok": true,
+   "frac": 0.1734,
+   "W": 1024,
+   "H": 821,
+   "png": "/home/claude/packs/boulders-beach/work/cut/western-honey-bee/196941208.png",
+   "w": 719,
+   "h": 599,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1734,
+   "score": 0.953,
+   "ncomp": 4
+  },
+  "37697411": {
+   "ok": true,
+   "frac": 0.076,
+   "W": 1024,
+   "H": 683,
+   "png": "/home/claude/packs/boulders-beach/work/cut/western-honey-bee/37697411.png",
+   "w": 330,
+   "h": 302,
+   "touch": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.675,
+   "subject_frac": 0.0513,
+   "score": 0.157,
+   "ncomp": 8
+  }
+ },
+ "cape-mountain-cockroach": {
+  "450381702": {
+   "ok": true,
+   "frac": 0.1717,
+   "W": 1024,
+   "H": 998,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-mountain-cockroach/450381702.png",
+   "w": 353,
+   "h": 645,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1717,
+   "score": 0.952,
+   "ncomp": 4
+  },
+  "127181428": {
+   "ok": true,
+   "frac": 0.1272,
+   "W": 1024,
+   "H": 764,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-mountain-cockroach/127181428.png",
+   "w": 597,
+   "h": 383,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1272,
+   "score": 0.907,
+   "ncomp": 1
+  }
+ },
+ "hairy-golden-orb-weaving-spider": {
+  "129781518": {
+   "ok": true,
+   "frac": 0.0638,
+   "W": 768,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hairy-golden-orb-weaving-spider/129781518.png",
+   "w": 537,
+   "h": 712,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0638,
+   "score": 0.844,
+   "ncomp": 2
+  },
+  "192522850": {
+   "ok": true,
+   "frac": 0.0411,
+   "W": 1024,
+   "H": 806,
+   "png": "/home/claude/packs/boulders-beach/work/cut/hairy-golden-orb-weaving-spider/192522850.png",
+   "w": 422,
+   "h": 769,
+   "touch": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "keepfrac": 0.97,
+   "subject_frac": 0.0399,
+   "score": 0.44,
+   "ncomp": 838
+  }
+ },
+ "cape-burrowing-scorpion": {
+  "435818179": {
+   "ok": true,
+   "frac": 0.2189,
+   "W": 1024,
+   "H": 660,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-burrowing-scorpion/435818179.png",
+   "w": 815,
+   "h": 429,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2189,
+   "score": 0.999,
+   "ncomp": 25
+  },
+  "232140422": {
+   "ok": true,
+   "frac": 0.0423,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-burrowing-scorpion/232140422.png",
+   "w": 259,
+   "h": 501,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.0423,
+   "score": 0.822,
+   "ncomp": 10
+  }
+ },
+ "garden-locust": {
+  "434023366": {
+   "ok": true,
+   "frac": 0.1391,
+   "W": 683,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/garden-locust/434023366.png",
+   "w": 533,
+   "h": 791,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.139,
+   "score": 0.919,
+   "ncomp": 4
+  },
+  "189675366": {
+   "ok": true,
+   "frac": 0.0551,
+   "W": 763,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/garden-locust/189675366.png",
+   "w": 316,
+   "h": 484,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.997,
+   "subject_frac": 0.055,
+   "score": 0.832,
+   "ncomp": 4
+  }
+ },
+ "garden-acraea": {
+  "346393961": {
+   "ok": true,
+   "frac": 0.1271,
+   "W": 1024,
+   "H": 858,
+   "png": "/home/claude/packs/boulders-beach/work/cut/garden-acraea/346393961.png",
+   "w": 627,
+   "h": 342,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1271,
+   "score": 0.907,
+   "ncomp": 3
+  },
+  "276178512": {
+   "ok": true,
+   "frac": 0.3795,
+   "W": 1024,
+   "H": 767,
+   "png": "/home/claude/packs/boulders-beach/work/cut/garden-acraea/276178512.png",
+   "w": 920,
+   "h": 687,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.3795,
+   "score": 0.841,
+   "ncomp": 1
+  }
+ },
+ "gasflame-nudibranch": {
+  "15828911": {
+   "ok": true,
+   "frac": 0.2731,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/gasflame-nudibranch/15828911.png",
+   "w": 720,
+   "h": 424,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2731,
+   "score": 0.947,
+   "ncomp": 4
+  },
+  "605295953": {
+   "ok": true,
+   "frac": 0.2598,
+   "W": 1024,
+   "H": 685,
+   "png": "/home/claude/packs/boulders-beach/work/cut/gasflame-nudibranch/605295953.png",
+   "w": 619,
+   "h": 468,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2598,
+   "score": 0.96,
+   "ncomp": 3
+  }
+ },
+ "spiny-starfish": {
+  "424847302": {
+   "ok": true,
+   "frac": 0.1328,
+   "W": 1024,
+   "H": 1024,
+   "png": "/home/claude/packs/boulders-beach/work/cut/spiny-starfish/424847302.png",
+   "w": 777,
+   "h": 772,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1328,
+   "score": 0.913,
+   "ncomp": 26
+  },
+  "462563098": {
+   "ok": true,
+   "frac": 0.2502,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/spiny-starfish/462563098.png",
+   "w": 928,
+   "h": 684,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2502,
+   "score": 0.97,
+   "ncomp": 24
+  }
+ },
+ "cape-sea-urchin": {
+  "166226351": {
+   "ok": true,
+   "frac": 0.2071,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-sea-urchin/166226351.png",
+   "w": 401,
+   "h": 315,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.2067,
+   "score": 0.984,
+   "ncomp": 32
+  },
+  "15875193": {
+   "ok": true,
+   "frac": 0.231,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/cape-sea-urchin/15875193.png",
+   "w": 844,
+   "h": 598,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.999,
+   "subject_frac": 0.2308,
+   "score": 0.988,
+   "ncomp": 38
+  }
+ },
+ "false-plum-anemone": {
+  "771806750": {
+   "ok": true,
+   "frac": 0.2997,
+   "W": 1024,
+   "H": 685,
+   "png": "/home/claude/packs/boulders-beach/work/cut/false-plum-anemone/771806750.png",
+   "w": 780,
+   "h": 589,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2997,
+   "score": 0.57,
+   "ncomp": 18
+  },
+  "183939331": {
+   "ok": true,
+   "frac": 0.1397,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/false-plum-anemone/183939331.png",
+   "w": 519,
+   "h": 463,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1397,
+   "score": 0.919,
+   "ncomp": 3
+  }
+ },
+ "black-nudibranch": {
+  "270051105": {
+   "ok": true,
+   "frac": 0.4231,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/black-nudibranch/270051105.png",
+   "w": 449,
+   "h": 392,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.4231,
+   "score": 0.447,
+   "ncomp": 1
+  },
+  "771792672": {
+   "ok": true,
+   "frac": 0.1396,
+   "W": 1024,
+   "H": 685,
+   "png": "/home/claude/packs/boulders-beach/work/cut/black-nudibranch/771792672.png",
+   "w": 509,
+   "h": 496,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.998,
+   "subject_frac": 0.1392,
+   "score": 0.917,
+   "ncomp": 2
+  }
+ },
+ "common-octopus": {
+  "15839697": {
+   "ok": true,
+   "frac": 0.0999,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-octopus/15839697.png",
+   "w": 608,
+   "h": 428,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 0.997,
+   "subject_frac": 0.0995,
+   "score": 0.876,
+   "ncomp": 104
+  },
+  "335718657": {
+   "ok": true,
+   "frac": 0.143,
+   "W": 1024,
+   "H": 576,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-octopus/335718657.png",
+   "w": 479,
+   "h": 289,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.143,
+   "score": 0.923,
+   "ncomp": 6
+  }
+ },
+ "crowned-nudibranch": {
+  "14250244": {
+   "ok": true,
+   "frac": 0.1845,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/crowned-nudibranch/14250244.png",
+   "w": 408,
+   "h": 343,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.1845,
+   "score": 0.964,
+   "ncomp": 1
+  },
+  "275370943": {
+   "ok": true,
+   "frac": 0.2318,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/crowned-nudibranch/275370943.png",
+   "w": 360,
+   "h": 300,
+   "touch": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2318,
+   "score": 0.988,
+   "ncomp": 2
+  }
+ },
+ "common-featherstar": {
+  "493235466": {
+   "ok": true,
+   "frac": 0.2728,
+   "W": 640,
+   "H": 428,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-featherstar/493235466.png",
+   "w": 391,
+   "h": 315,
+   "touch": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "keepfrac": 1.0,
+   "subject_frac": 0.2728,
+   "score": 0.597,
+   "ncomp": 1
+  },
+  "739709108": {
+   "ok": true,
+   "frac": 0.2317,
+   "W": 1024,
+   "H": 768,
+   "png": "/home/claude/packs/boulders-beach/work/cut/common-featherstar/739709108.png",
+   "w": 1004,
+   "h": 768,
+   "touch": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "keepfrac": 0.957,
+   "subject_frac": 0.2218,
+   "score": -0.095,
+   "ncomp": 86
+  }
+ }
+}

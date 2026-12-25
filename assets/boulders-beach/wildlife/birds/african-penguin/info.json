@@ -1,0 +1,1259 @@
+{
+ "slug": "african-penguin",
+ "common_name": "African Penguin",
+ "scientific_name": "Spheniscus demersus",
+ "inat_taxon_id": 3813,
+ "inat_url": "https://www.inaturalist.org/taxa/3813",
+ "group": "birds",
+ "folder": "wildlife/birds/african-penguin",
+ "research_grade_records_within_3_km": 3160,
+ "openly_licensed_observations": {
+  "near": 395
+ },
+ "photos": [
+  {
+   "file": "african-penguin-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.196045,
+    "lng": 18.4504066667,
+    "km_from_site": 0.15,
+    "date": "2024-09-30",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/330605432",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599532619/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Vicente Lopes, some rights reserved (CC BY)",
+   "width": 497,
+   "height": 662
+  },
+  {
+   "file": "african-penguin-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Seaforth, Western Cape, South Africa",
+    "lat": -34.197037,
+    "lng": 18.452031,
+    "km_from_site": 0.07,
+    "date": "2018-12-03",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/44629586",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70755619/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Roy Lowry, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 480
+  },
+  {
+   "file": "african-penguin-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cdad. del Cabo, 7975, Sudáfrica",
+    "lat": -34.1973038044,
+    "lng": 18.4507471704,
+    "km_from_site": 0.05,
+    "date": "2019-05-08",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/26829081",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41681855/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Gonzalo Roget, some rights reserved (CC BY)",
+   "width": 609,
+   "height": 457
+  },
+  {
+   "file": "african-penguin-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "City of Cape Town, ZA-WC, ZA",
+    "lat": -34.1989849556,
+    "lng": 18.4548016583,
+    "km_from_site": 0.38,
+    "date": "2026-09-12",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/406469593",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746794879/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 609,
+   "height": 407
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "african-penguin-cutout-standing.webp",
+   "pose": "standing",
+   "faces": "right",
+   "derived_from": "wildlife/birds/african-penguin/african-penguin-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/330605432",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599532619/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Vicente Lopes, some rights reserved (CC BY)",
+   "width": 438,
+   "height": 640
+  },
+  {
+   "file": "african-penguin-cutout-standing-alt.webp",
+   "pose": "standing-alt",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/341162853/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/194135017",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341162853/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 494,
+   "height": 596
+  },
+  {
+   "file": "african-penguin-cutout-standing-front.webp",
+   "pose": "standing-front",
+   "faces": "front",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/251925719/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/146521884",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251925719/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 380,
+   "height": 640
+  },
+  {
+   "file": "african-penguin-cutout-standing-back.webp",
+   "pose": "standing-back",
+   "faces": "back",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/774379669/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/420122010",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774379669/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 395,
+   "height": 640,
+   "note": "Seen from behind with the head turned to the right."
+  },
+  {
+   "file": "african-penguin-cutout-walking.webp",
+   "pose": "walking",
+   "faces": "right",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/93383367/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/58488192",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93383367/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
+   "width": 275,
+   "height": 369
+  },
+  {
+   "file": "african-penguin-cutout-striding.webp",
+   "pose": "striding",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/737559736/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/401819113",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737559736/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Chris D Thomas, some rights reserved (CC BY)",
+   "width": 444,
+   "height": 533,
+   "note": "Mid-stride, leaning forward. A small patch of background remains between the feet."
+  },
+  {
+   "file": "african-penguin-cutout-walking-front.webp",
+   "pose": "walking-front",
+   "faces": "front",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/510126816/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/283875333",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510126816/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Leonardo Rapisarda, some rights reserved (CC BY)",
+   "width": 316,
+   "height": 419,
+   "note": "Flippers held out; a faint reflection on wet sand remains under the feet."
+  },
+  {
+   "file": "african-penguin-cutout-flippers-spread.webp",
+   "pose": "flippers-spread",
+   "faces": "front",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/510126865/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/283875333",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510126865/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Leonardo Rapisarda, some rights reserved (CC BY)",
+   "width": 360,
+   "height": 321,
+   "note": "Standing in the shallows with both flippers stretched out sideways."
+  },
+  {
+   "file": "african-penguin-cutout-lying.webp",
+   "pose": "lying",
+   "faces": "right",
+   "derived_from": "wildlife/birds/african-penguin/african-penguin-3.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/26829081",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41681855/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Gonzalo Roget, some rights reserved (CC BY)",
+   "width": 640,
+   "height": 250,
+   "note": "Lying on the belly."
+  },
+  {
+   "file": "african-penguin-cutout-lying-alt.webp",
+   "pose": "lying-alt",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/341163463/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/194135289",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341163463/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 640,
+   "height": 306,
+   "note": "Lying on the belly."
+  },
+  {
+   "file": "african-penguin-cutout-resting.webp",
+   "pose": "resting",
+   "faces": "right",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/531394049/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/295192877",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531394049/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 640,
+   "height": 431,
+   "note": "Lying with the head raised, three-quarter view."
+  },
+  {
+   "file": "african-penguin-cutout-swimming.webp",
+   "pose": "swimming",
+   "faces": "left",
+   "derived_from": "wildlife/birds/african-penguin/african-penguin-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/44629586",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70755619/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Roy Lowry, some rights reserved (CC BY)",
+   "width": 624,
+   "height": 265,
+   "note": "Swimming at the surface; the body is cut at the waterline."
+  },
+  {
+   "file": "african-penguin-cutout-swimming-head-up.webp",
+   "pose": "swimming-head-up",
+   "faces": "right",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/382654538/original.jpeg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/216372076",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382654538/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Andre Knocklein, some rights reserved (CC BY)",
+   "width": 374,
+   "height": 183,
+   "note": "Swimming at the surface with the head raised; the body is cut at the waterline."
+  },
+  {
+   "file": "african-penguin-cutout-group.webp",
+   "pose": "group",
+   "faces": "back",
+   "derived_from": "wildlife/birds/african-penguin/african-penguin-4.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/406469593",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746794879/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 522,
+   "height": 502,
+   "note": "About ten birds walking away in a loose bunch."
+  },
+  {
+   "file": "african-penguin-cutout-group-of-three.webp",
+   "pose": "group-of-three",
+   "faces": "front",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/51229863/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/32652078",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51229863/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Patrick Delhalt, some rights reserved (CC BY)",
+   "width": 309,
+   "height": 441,
+   "note": "Three birds walking toward the viewer."
+  },
+  {
+   "file": "african-penguin-cutout-pair.webp",
+   "pose": "pair",
+   "faces": "front",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/482773848/original.jpeg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/268571545",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482773848/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Robin Fokker, some rights reserved (CC BY)",
+   "width": 622,
+   "height": 550,
+   "note": "Two birds side by side, one facing the viewer and one seen from behind."
+  },
+  {
+   "file": "african-penguin-cutout-pair-walking.webp",
+   "pose": "pair-walking",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/289315459/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/167038019",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289315459/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Dirk Froebel, some rights reserved (CC BY)",
+   "width": 317,
+   "height": 427
+  },
+  {
+   "file": "african-penguin-cutout-braying.webp",
+   "pose": "braying",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/289314397/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/167037765",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289314397/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Dirk Froebel, some rights reserved (CC BY)",
+   "width": 632,
+   "height": 594,
+   "note": "Adult braying with the bill wide open, beside a juvenile."
+  },
+  {
+   "file": "african-penguin-cutout-scratching.webp",
+   "pose": "scratching",
+   "faces": "right",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/315756418/original.jpeg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/181193904",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315756418/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Olivier Niederhauser, some rights reserved (CC BY)",
+   "width": 595,
+   "height": 351,
+   "note": "Leaning forward and scratching its head with a foot."
+  },
+  {
+   "file": "african-penguin-cutout-juvenile-standing.webp",
+   "pose": "juvenile-standing",
+   "faces": "front",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/747273959/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/406706408",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747273959/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 291,
+   "height": 640,
+   "note": "Juvenile: grey-blue above, no chest band."
+  },
+  {
+   "file": "african-penguin-cutout-juvenile-walking.webp",
+   "pose": "juvenile-walking",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/740216132/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/403172123",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740216132/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 448,
+   "height": 618,
+   "note": "Juvenile: no chest band or face stripe yet."
+  },
+  {
+   "file": "african-penguin-cutout-chick-lying.webp",
+   "pose": "chick-lying",
+   "faces": "left",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/633641235/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/347513737",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633641235/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 264,
+   "note": "Downy chick."
+  },
+  {
+   "file": "african-penguin-cutout-chicks.webp",
+   "pose": "chicks",
+   "faces": "right",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/746794073/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/406469587",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746794073/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 510,
+   "height": 411,
+   "note": "Two large downy chicks side by side."
+  },
+  {
+   "file": "african-penguin-cutout-adult-with-chicks.webp",
+   "pose": "adult-with-chicks",
+   "faces": "right",
+   "derived_from": "https://inaturalist-open-data.s3.amazonaws.com/photos/772744916/original.jpg",
+   "derived_from_in_pack": false,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/419320332",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772744916/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 490,
+   "height": 640,
+   "note": "Adult with two large downy chicks begging."
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/9804209",
+   "observed_on": "2010-10-20",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.0,
+   "observer": "todd_boland",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Todd Boland, some rights reserved (CC BY)",
+   "photo_id": 13413861,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13413861/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/85600191",
+   "observed_on": "2016-04-10",
+   "place": "Boulders Beach, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.0,
+   "observer": "thibaudaronson",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 140868110,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/140868110/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194135349",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.0,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341163609,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341163609/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/113899813",
+   "observed_on": "2022-04-30",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.0,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 192353288,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192353288/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/68828593",
+   "observed_on": "2011-08-27",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.0,
+   "observer": "mayela_y_ramon",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Mayela y Ramón, some rights reserved (CC BY-SA)",
+   "photo_id": 111545653,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/111545653/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/105969503",
+   "observed_on": "2016-08-20",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, Afrique du Sud",
+   "km_from_site": 0.0,
+   "observer": "jujuwild",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 177923187,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177923187/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/105969503",
+   "observed_on": "2016-08-20",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, Afrique du Sud",
+   "km_from_site": 0.0,
+   "observer": "jujuwild",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 177923233,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177923233/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194213134",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.01,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341324675,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341324675/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194213162",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.01,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341324723,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341324723/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194213181",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.01,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341324774,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341324774/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194213227",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.02,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341324923,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341324923/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194213296",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.02,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341325135,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341325135/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/12376300",
+   "observed_on": "2018-04-30",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.02,
+   "observer": "leandra-k_89",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) leandra-k_89, some rights reserved (CC BY-SA)",
+   "photo_id": 17832536,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17832536/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/12376300",
+   "observed_on": "2018-04-30",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.02,
+   "observer": "leandra-k_89",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) leandra-k_89, some rights reserved (CC BY-SA)",
+   "photo_id": 17832534,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17832534/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/48766812",
+   "observed_on": "2018-03-03",
+   "place": "Simon's Town, Le Cap, 7975, Afrique du Sud",
+   "km_from_site": 0.03,
+   "observer": "donalddavesne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "photo_id": 77397101,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/77397101/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194214243",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.03,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341326771,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341326771/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194214243",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.03,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341326793,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341326793/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/99269376",
+   "observed_on": "2011-08-05",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.03,
+   "observer": "adarrah",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Abby Darrah, some rights reserved (CC BY)",
+   "photo_id": 165447308,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165447308/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194096351",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.03,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341086257,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341086257/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194096351",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.03,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341086271,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341086271/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194214368",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.03,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341326897,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341326897/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194134527",
+   "observed_on": "2023-12-15",
+   "place": "False Bay, WC, ZA",
+   "km_from_site": 0.03,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341161860,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341161860/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/26829081",
+   "observed_on": "2019-05-08",
+   "place": "Simon's Town, Cdad. del Cabo, 7975, Sudáfrica",
+   "km_from_site": 0.05,
+   "observer": "gonsaro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Gonzalo Roget, some rights reserved (CC BY)",
+   "photo_id": 41681879,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/41681879/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/347483417",
+   "observed_on": "2026-04-05",
+   "place": "Willis Walk, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.05,
+   "observer": "alanbedfordshaw",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "photo_id": 633582617,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633582617/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/248022914",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.06,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 443083233,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443083233/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/61799859",
+   "observed_on": "2019-09-29",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.06,
+   "observer": "nevwright",
+   "license": "CC BY 4.0",
+   "attribution": "(c) nevwright, some rights reserved (CC BY)",
+   "photo_id": 98934426,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98934426/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/153074654",
+   "observed_on": "2023-04-01",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.07,
+   "observer": "wesselpretorius",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wessel Pretorius, some rights reserved (CC BY-SA)",
+   "photo_id": 264335877,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/264335877/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/66798984",
+   "observed_on": "2013-07-18",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.08,
+   "observer": "rhondaridley",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Rhonda Ridley, some rights reserved (CC BY-SA)",
+   "photo_id": 107766678,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107766678/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "http://www.inaturalist.org/observations/460255",
+   "observed_on": "2009-09-05",
+   "place": "Boulders Beach",
+   "km_from_site": 0.08,
+   "observer": "pierre_t",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+   "photo_id": 580348,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/580348/original.JPG"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/66798985",
+   "observed_on": "2013-07-18",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.08,
+   "observer": "rhondaridley",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Rhonda Ridley, some rights reserved (CC BY-SA)",
+   "photo_id": 107766686,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107766686/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194096008",
+   "observed_on": "2023-12-15",
+   "place": "Parque Nacional Montanha da Mesa, Simon's Town, WC, ZA",
+   "km_from_site": 0.08,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341085568,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341085568/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194096008",
+   "observed_on": "2023-12-15",
+   "place": "Parque Nacional Montanha da Mesa, Simon's Town, WC, ZA",
+   "km_from_site": 0.08,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341085575,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341085575/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215236596",
+   "observed_on": "2024-05-12",
+   "place": "Boulders Beach, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.09,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 380517852,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/380517852/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215236586",
+   "observed_on": "2024-05-12",
+   "place": "Boulders Beach, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.09,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 380517816,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/380517816/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215236586",
+   "observed_on": "2024-05-12",
+   "place": "Boulders Beach, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.09,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 380517840,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/380517840/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116656675",
+   "observed_on": "2022-04-26",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.1,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196940807,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196940807/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116656675",
+   "observed_on": "2022-04-26",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.1,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196940817,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196940817/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/139343061",
+   "observed_on": "2015-08-21",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.1,
+   "observer": "paalo121",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+   "photo_id": 238310360,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/238310360/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/96395790",
+   "observed_on": "2021-09-27",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.11,
+   "observer": "joeysantore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY)",
+   "photo_id": 160138251,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160138251/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/307849220",
+   "observed_on": "2019-12-12",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.11,
+   "observer": "avsm",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Anil Madhavapeddy, some rights reserved (CC BY)",
+   "photo_id": 555328931,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/555328931/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "african-penguin",
+  "common_name": "African Penguin",
+  "scientific_name": "Spheniscus demersus",
+  "inat_taxon_id": 3813,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "pikkewyn",
+    "language": "Afrikaans",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   },
+   {
+    "name": "nombombiyane",
+    "language": "isiXhosa",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   },
+   {
+    "name": "jackass penguin",
+    "language": "English (older name, from the donkey-like bray)",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "name": "Cape penguin; black-footed penguin",
+    "language": "English",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   }
+  ],
+  "status_at_site": "Native resident and the reason the site exists: a breeding colony inside the Boulders section of Table Mountain National Park, with birds ashore in every month. SANParks' June 2026 census found about 790 breeding pairs (698 in 2025), roughly 2,528 birds (https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626). By far the most recorded bird here: 3,160 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/3813).",
+  "where_seen": [
+   "Foxy Beach",
+   "boardwalks through the dunes and vegetation at Foxy Beach",
+   "main walkway beside the colony (fenced nesting area)",
+   "Boulders Beach",
+   "rock between Foxy Beach and Boulders Beach",
+   "seaward side of Willis Walk",
+   "Middle Beach (closed to visitors)",
+   "outside the park fences in Simon's Town"
+  ],
+  "habitat_zones": [
+   "mudflat-or-beach",
+   "rocks-and-cliffs",
+   "water-edge",
+   "open-water",
+   "underwater",
+   "shrubs-and-understorey",
+   "ground-and-leaf-litter",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "At the site: small sandy coves sheltered by big granite boulders on the False Bay shore, backed by dunes and coastal thicket where the birds nest in burrows, under bushes and in nest boxes (https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony ; https://www.capetown.travel/?p=140780 ; https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). Species in general: coastal shrubland and shore for breeding, inshore and open sea for feeding (https://www.iucnredlist.org/species/22697810/256021744).",
+  "elevation_or_depth_range": "On land from sea level to about 50 m; at sea from the surface to 130 m deep (https://www.iucnredlist.org/species/22697810/256021744). Usual dives are much shallower: typically 15-25 m (https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page).",
+  "size": {
+   "length_cm": null,
+   "height_cm": "60-70",
+   "wingspan_cm": null,
+   "weight": "2.2-3.5 kg",
+   "notes": "Standing height and weight from SANBI (https://www.sanbi.org/animal-of-the-week/african-penguin/) and Wikipedia (https://en.wikipedia.org/wiki/African_penguin). Animal Diversity Web gives a lower figure: about 45 cm tall, 3.1 kg on average (https://animaldiversity.org/accounts/Spheniscus_demersus/). Bill usually 4.8-6.5 cm; males are slightly larger with longer bills (Wikipedia). No source fetched gives a flipper span or a bill-to-tail body length."
+  },
+  "appearance": "Adult: black back, flippers and face; white underside with one narrow black band that loops across the upper chest and runs down both flanks like an upside-down horseshoe; a scatter of black chest spots that is different on every bird; a white stripe curving round the side of the head; bare pink skin above each eye; black bill, black feet, short tail. Sexes look alike, the male with a slightly bigger, broader bill. Juveniles are blue-grey to brownish above and pale below with no chest band, no spots and no white face stripe; they darken to adult black over about three years. Newly independent young have a bluish tinge and come back after 12-18 months at sea as grey-and-white juveniles. Chicks are covered in down (colour not stated in the sources fetched). Sources: https://www.sanbi.org/animal-of-the-week/african-penguin/ ; https://en.wikipedia.org/wiki/African_penguin ; https://animaldiversity.org/accounts/Spheniscus_demersus/ ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+  "behaviour": [
+   "Daily routine (species in general): most adults leave the colony at or before dawn and start feeding around sunrise; numbers on land build again through late afternoon and evening, and most birds are back before dark. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "At breeding sites they are busiest at dawn and dusk; non-breeders spend the day at sea or loafing on the beach in groups; they do not feed at night. Source: https://www.sanbi.org/animal-of-the-week/african-penguin/",
+   "At Boulders the birds are most active in the early morning and late afternoon. Source: https://www.capetown.travel/?p=140780",
+   "Chicks are fed in the late afternoon and evening when parents come ashore, and courtship calling starts at the same time. Sources: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+   "Swimming: paddles on the surface at about 3 km/h, 'flies' underwater with the flippers at about 8 km/h, and porpoises at 10-12 km/h, up to 19 km/h if pressed. Source: https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+   "Porpoising is a run of short shallow dives broken by leaps clear of the water to breathe, used for fast travel or to flee. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "Diving: typical dives are 15-25 m deep and last roughly one to four and a half minutes at most (87-275 seconds recorded); more than 40% of a feeding trip is spent diving. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "At sea they usually travel in groups of 10-50; groups of 12 or fewer dive together in synchrony. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "Breeding birds feed 20-40 km from the colony, alone or in small groups. Source: https://www.sanbi.org/animal-of-the-week/african-penguin/",
+   "Cooling and bathing: hot birds pant and go to bathe, many of them in water only 5-10 m from shore; the pink skin above the eyes turns redder as the bird heats up. Sources: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page ; https://en.wikipedia.org/wiki/African_penguin",
+   "Resting at sea, a bird may float tilted about 45 degrees with one flipper and foot held up out of the water to sun itself. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "The bray ('ecstatic display song'): one bird, usually at its nest in the breeding season, plants its feet apart, points neck and bill straight up, holds the flippers out sideways and gives about 12 syllables, short ones then a long one, over roughly 5 seconds. It is the loudest call. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+   "Pair duet ('mutual display song'): mates at the nest, often facing each other, lean forward with necks stretched and bills wide open and give a shorter bray of about 1.5 seconds; pairs also use it to threaten intruders. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+   "Contact call: a single short note (about half a second) from a bird standing alone with neck stretched up and bill half open. Fight call: a short rough note with the neck thrust at the rival, often with a peck. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+   "Most squabbles are between birds about half a metre apart. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "Small chicks beg from inside the nest with high peeps repeated for minutes; older juveniles stand beside the parent, bill at right angles to the parent's, moaning in short bursts and waggling the head quickly from side to side until fed. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+   "Braying is also heard from birds at sea, especially in the dark or in fog. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "Nests are placed out of the sun: in burrows, in scrapes in sand, or under rocks and bushes; eggs left in direct sun may be abandoned. Sources: https://en.wikipedia.org/wiki/African_penguin ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+   "At Boulders many pairs use artificial nest boxes set out by SANParks. Source: https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes",
+   "Pairs are monogamous and come back to the same nest site each year; both parents take turns incubating the two eggs and guarding small chicks; older chicks gather in creches. Source: https://en.wikipedia.org/wiki/African_penguin",
+   "Moult: each bird stays on land for about three weeks, not feeding and not entering the water, while every feather is replaced. Sources: https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/ ; https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers",
+   "Signs of unease when people are too close: the bird tilts its head to one side, stands up off its nest, or runs. Source: https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers",
+   "Birds are used to people and let them come within about a metre, but will bite with a sharp bill if touched. Sources: https://en.wikipedia.org/wiki/African_penguin ; https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+  ],
+  "seasonality": "Present all year. Breeding can happen in any month, with the South African peak in March-May (https://www.sanbi.org/animal-of-the-week/african-penguin/); nest counts at Boulders were made from March to October and nests were followed from early April to late August in 1998 (https://core.ac.uk/download/478378047.pdf); at the June census pairs are on eggs and chicks (https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626). Moult at Boulders generally runs September-January and peaks around December (https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/); another report gives November-January (https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers), and young birds are noted moulting on the beach in January (https://www.capetown.travel/?p=140780). Fewer birds are on the beach in September-October because they are at sea feeding (https://www.capetown.travel/?p=140780).",
+  "conservation_status": "Critically Endangered (IUCN Red List, assessed 2024): about 19,800 mature individuals, decreasing (https://www.iucnredlist.org/species/22697810/256021744).",
+  "animation_notes": "INTERPRETATION. Scale first: a standing adult is 60-70 cm, about knee-high to a person, so from the boardwalk the birds should look small. Placement: most birds on the sand of Foxy Beach and on the low rounded boulders at the waterline; pairs and single birds half hidden under bushes and in nest boxes behind the fence along the walkway; a few standing in the shade of boulders. Morning loop (dawn to soon after sunrise): parties walk down the sand in loose file, bunch up and hesitate at the water's edge, then wade in, tip forward onto the belly and swim out; beyond the rocks show rafts of 10-50 riding very low, only head, back and tail showing, with an occasional burst of porpoising. Midday: a quieter beach of loafing groups standing or lying on their bellies, preening, some panting with bills open and flippers held away from the body; a few bathing and rolling in the shallows 5-10 m out. Late afternoon: groups ride in on the swell, stand up in the wash, shake, preen and walk back up the beach into the vegetation; braying builds toward dusk. Walk cycle (my reading of photographs and film, not from a fetched text source): upright, short steps, body rocking from side to side with flippers held slightly out for balance; a two-footed hop up or down between rock ledges; a hurried bird may drop to its belly and push along with feet and flippers. Bray loop: feet apart, neck and bill straight up, flippers lifted out sideways, chest heaving through several short wheezes and one long bray, about 5 seconds, then the bird settles. Pair loop at the nest: two birds face to face, leaning forward, bills open for a short duet. From about September to January, and most of all in December, add moulting birds standing still and hunched above the tide line, scruffy and swollen-looking with old feathers lifting off in patches and loose feathers on the sand around them; they never enter the water. Mix in blue-grey juveniles with no chest band. From about March to August show adults lying in burrow mouths and boxes, then downy chicks at nest entrances and in small creches.",
+  "facts": [
+   {
+    "text": "Boulders is one of two mainland African penguin colonies established near Cape Town in the 1980s; the other is Stony Point at Betty's Bay. Almost all other colonies are on offshore islands.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "Two pairs started breeding at Boulders in 1985, according to the Percy FitzPatrick Institute of African Ornithology at the University of Cape Town.",
+    "source": "https://science.uct.ac.za/media/198290"
+   },
+   {
+    "text": "Crawford and colleagues (2000) also date the colony to 1985 and say the first nests were on a rock between Foxy Beach and Boulders Beach.",
+    "source": "https://core.ac.uk/download/478378047.pdf"
+   },
+   {
+    "text": "SANParks' own page says the colony was established in 1983.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Wikipedia says penguins settled at Boulders in 1982, starting with two breeding pairs.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "There were 38-54 pairs in 1989-1990, growth was rapid until 1994, and more than 900 pairs were breeding by 2000.",
+    "source": "https://core.ac.uk/download/478378047.pdf"
+   },
+   {
+    "text": "BirdLife International identified Boulders Beach as an Important Bird Area in 1998 for its penguins; its record lists 700 breeding pairs in 1997 and 2,900 individuals at the 2013 assessment.",
+    "source": "https://datazone.birdlife.org/site/factsheet/boulders-beach-iba-south-africa/details"
+   },
+   {
+    "text": "Around 2003 the colony held more than 1,000 pairs and had almost stopped growing.",
+    "source": "https://science.uct.ac.za/media/198290"
+   },
+   {
+    "text": "Numbers at Boulders peaked at 3,900 birds in 2005 and fell to about 2,100 by 2011.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "A 2021 news report put the Simon's Town colony at about 1,000 breeding pairs, said it extends beyond the park into the town, and called it the only relatively stable colony in South Africa.",
+    "source": "https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers"
+   },
+   {
+    "text": "SANParks' June 2026 census found about 790 breeding pairs, up from 698 in 2025: roughly 2,528 birds, or 8-9% of South Africa's African penguins. The census is done every June.",
+    "source": "https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626"
+   },
+   {
+    "text": "The Boulders section has three beaches, one penguin viewing area and three boardwalks; in the viewing area visitors must stay on the boardwalks.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Foxy Beach is the main place for close views, from three boardwalks that run through the dunes and vegetation.",
+    "source": "https://www.capetown.travel/?p=140780"
+   },
+   {
+    "text": "Nesting birds are best seen from the main walkway beside the colony and from the boardwalk to the main beach; both are fenced, and penguins sometimes turn up outside the fences.",
+    "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"
+   },
+   {
+    "text": "A fence closed in December 1996 moved nesting birds to the seaward side of Willis Walk.",
+    "source": "https://core.ac.uk/download/478378047.pdf"
+   },
+   {
+    "text": "A wall limits the birds' spread into neighbouring gardens; the national park has managed the site since 1998.",
+    "source": "https://science.uct.ac.za/media/198290"
+   },
+   {
+    "text": "Middle Beach is closed to visitors.",
+    "source": "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/"
+   },
+   {
+    "text": "Sixty-two formacrete nest boxes were installed at Boulders in 2003; 50 boxes of a newer design, made of geotextile fabric and shaped from measurements of natural guano burrows, went in at the end of January 2021.",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "The nest boxes shield eggs and chicks from predators, extreme heat and flooding rain.",
+    "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"
+   },
+   {
+    "text": "In 1998 the average clutch at Boulders was 1.79 eggs and each breeding attempt produced 0.61 fledged chicks.",
+    "source": "https://core.ac.uk/download/478378047.pdf"
+   },
+   {
+    "text": "Boulders birds travelled about 30% further and made 25% more dives than birds from Robben and Dassen islands, because a mainland colony has only half the surrounding sea to feed in.",
+    "source": "https://science.uct.ac.za/media/198290"
+   },
+   {
+    "text": "Moult at Boulders generally runs from September to January and peaks around December; each bird takes about three weeks and can lose up to 40% of its body mass.",
+    "source": "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/"
+   },
+   {
+    "text": "A moulting penguin is not waterproof, so it cannot swim, feed or cool off in the sea; if frightened into the water it can die of cold.",
+    "source": "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/"
+   },
+   {
+    "text": "Before moulting, adults feed for about five weeks to fatten up, then fast for about 18 days while the feathers are replaced, then spend about six weeks at sea rebuilding reserves (species in general).",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   },
+   {
+    "text": "Breeding can happen in any month, with a South African peak from March to May.",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   },
+   {
+    "text": "The clutch is two eggs; both parents incubate for about 40 days; chicks are guarded for about a month, then form creches, and fledge at 60-130 days depending on food.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "Young birds spend 12-18 months at sea before returning to the colony as grey-and-white juveniles.",
+    "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"
+   },
+   {
+    "text": "The average dive is 25 m deep and lasts 69 seconds; the deepest recorded was 130 m and lasted 275 seconds.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "Top swimming speed is close to 20 km/h; normal cruising is 4-7 km/h.",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   },
+   {
+    "text": "Older names for the three main calls are the bray (display), the yell (contact and territory defence) and the haw (between a bird on land and one in the water).",
+    "source": "https://animaldiversity.org/accounts/Spheniscus_demersus/"
+   },
+   {
+    "text": "Each bird's pattern of chest spots is unique.",
+    "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"
+   },
+   {
+    "text": "Food is mostly shoaling fish such as sardines and anchovies, plus squid and small crustaceans; a bird eats up to about 540 g a day, and more than 1 kg when feeding large chicks.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "On land, kelp gulls, mongooses, genets, caracals and domestic cats and dogs take eggs and chicks; at sea, sharks and Cape fur seals take penguins (species in general).",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "About 150,000 breeding pairs were counted in 1956; fewer than 10,000 pairs remain.",
+    "source": "https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626"
+   },
+   {
+    "text": "Commercial pelagic trawling is banned in False Bay, which is credited with helping the colony.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "The granite boulders that shelter the coves are about 540 million years old.",
+    "source": "https://en.wikipedia.org/wiki/Boulders_Beach"
+   },
+   {
+    "text": "Before Covid the Boulders section, about two hectares, drew roughly 950,000 visitors a year.",
+    "source": "https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers"
+   },
+   {
+    "text": "Wild African penguins live about 10 to 25 years.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/African_penguin",
+   "https://en.wikipedia.org/wiki/Boulders_Beach",
+   "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+   "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes",
+   "https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626",
+   "https://science.uct.ac.za/media/198290",
+   "https://core.ac.uk/download/478378047.pdf",
+   "https://www.iucnredlist.org/species/22697810/256021744",
+   "https://datazone.birdlife.org/site/factsheet/boulders-beach-iba-south-africa/details",
+   "https://www.sanbi.org/animal-of-the-week/african-penguin/",
+   "https://animaldiversity.org/accounts/Spheniscus_demersus/",
+   "https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+   "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+   "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+   "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/",
+   "https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers",
+   "https://www.capetown.travel/?p=140780",
+   "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+   "https://www.inaturalist.org/taxa/3813"
+  ],
+  "confidence_notes": "Founding year conflicts: 1985 with two pairs (UCT FitzPatrick Institute; Crawford et al. 2000; BirdLife South Africa says first pair nested 1985), 1983 (SANParks, repeated by Time Out and capetown.travel), 1982 (Wikipedia). The 1985 date comes from the research literature and is the safest for first breeding. Colony size: sources mix breeding pairs and total birds, and the 2021 press figure of about 1,000 pairs sits oddly with 698 pairs in 2025, so quote the 2026 census. Height conflict: 60-70 cm (SANBI, Wikipedia) against about 45 cm (Animal Diversity Web). Moult months differ between sources (September-January with a December peak, or November-January); breeding months specific to Boulders come only from the survey dates in Crawford et al. 2000. Not found in any fetched page: a description of the walking gait, hopping or tobogganing (the gait in animation_notes is interpretation), chick down colour, flipper span, and how many nest boxes are in use now. The dawn-out, dusk-back routine is from a species-level fact sheet (San Diego Zoo library), supported for Boulders only by a tourism page. Source quality: Time Out, Daily Maverick and Cape Town ETC are news sites reporting SANParks and SANCCOB staff; capetown.travel is a tourism page; the Stony Point booklet (CapeNature) describes the sister colony at Betty's Bay; Wikipedia used for general biology. The SANCCOB species page and the BirdLife DataZone species page could not be read."
+ },
+ "research_file": "references/research/birds.json"
+}

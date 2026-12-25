@@ -1,0 +1,702 @@
+{
+ "slug": "coastal-camphorbush",
+ "common_name": "Coastal Camphorbush",
+ "scientific_name": "Tarchonanthus littoralis",
+ "inat_taxon_id": 595129,
+ "inat_url": "https://www.inaturalist.org/taxa/595129",
+ "group": "plants",
+ "folder": "vegetation/plants/coastal-camphorbush",
+ "research_grade_records_within_3_km": 87,
+ "openly_licensed_observations": {
+  "near": 14,
+  "region": 468
+ },
+ "photos": [
+  {
+   "file": "coastal-camphorbush-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Protea Road, Simon's Town, Western Cape, ZA",
+    "lat": -34.2084166667,
+    "lng": 18.45777,
+    "km_from_site": 1.38,
+    "date": "2026-09-12",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/399664360",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733283951/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 469,
+   "height": 626
+  },
+  {
+   "file": "coastal-camphorbush-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "City of Cape Town, ZA-WC, ZA",
+    "lat": -34.1959364168,
+    "lng": 18.4502304415,
+    "km_from_site": 0.17,
+    "date": "2024-10-18",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/247935855",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442913553/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "width": 397,
+   "height": 530
+  },
+  {
+   "file": "coastal-camphorbush-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simons town; windmill beach boardwalk",
+    "lat": -34.1990155121,
+    "lng": 18.4545769239,
+    "km_from_site": 0.36,
+    "date": "2019-12-29",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/37064834",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58696859/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Matthew Fainman, some rights reserved (CC BY)",
+   "width": 365,
+   "height": 488
+  },
+  {
+   "file": "coastal-camphorbush-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Boulders Beach Penguins, Table Mountain National Park",
+    "lat": -34.19556264,
+    "lng": 18.4496102901,
+    "km_from_site": 0.24,
+    "date": "2023-09-12",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/183111667",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319387893/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 626,
+   "height": 418
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/97974597",
+   "observed_on": "2021-09-27",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.06,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 163021988,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163021988/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/97974597",
+   "observed_on": "2021-09-27",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.06,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 163021983,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163021983/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111784",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.09,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319393803,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319393803/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111784",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.09,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319393776,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319393776/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/34626273",
+   "observed_on": "2019-10-19",
+   "place": "Boulders Penguin Colony, Simon's Town, Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.12,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 54513512,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/54513512/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/34626273",
+   "observed_on": "2019-10-19",
+   "place": "Boulders Penguin Colony, Simon's Town, Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.12,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 54513462,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/54513462/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111819",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.12,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319396163,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319396163/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111819",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.12,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319396139,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319396139/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111813",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.12,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319395243,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319395243/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111813",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.12,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319395321,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319395321/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/96397151",
+   "observed_on": "2021-09-27",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.14,
+   "observer": "joeysantore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY)",
+   "photo_id": 160148672,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160148672/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/96397151",
+   "observed_on": "2021-09-27",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.14,
+   "observer": "joeysantore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY)",
+   "photo_id": 160148714,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160148714/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116656947",
+   "observed_on": "2022-04-26",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.18,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196941294,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196941294/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116656947",
+   "observed_on": "2022-04-26",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.18,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196941311,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196941311/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111667",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.24,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319387911,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319387911/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111688",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.24,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319388832,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319388832/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111842",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.25,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319397459,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319397459/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247041146",
+   "observed_on": "2024-09-20",
+   "place": "Bellvue, Cape Town, 7975, South Africa",
+   "km_from_site": 0.32,
+   "observer": "agujaceratops",
+   "license": "CC BY 4.0",
+   "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
+   "photo_id": 441137201,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441137201/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247041146",
+   "observed_on": "2024-09-20",
+   "place": "Bellvue, Cape Town, 7975, South Africa",
+   "km_from_site": 0.32,
+   "observer": "agujaceratops",
+   "license": "CC BY 4.0",
+   "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
+   "photo_id": 441137220,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441137220/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/37064834",
+   "observed_on": "2019-12-29",
+   "place": "Simons town; windmill beach boardwalk",
+   "km_from_site": 0.36,
+   "observer": "mattf1996",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matthew Fainman, some rights reserved (CC BY)",
+   "photo_id": 58696866,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58696866/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/243789052",
+   "observed_on": "2024-09-22",
+   "place": "M4 cape Peninsula Millers Point",
+   "km_from_site": 3.73,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 434764566,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434764566/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/207253654",
+   "observed_on": "2024-03-31",
+   "place": "Els Peak to  Berg Rd, Table Mountain National Park",
+   "km_from_site": 5.43,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 366562091,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/366562091/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/287513992",
+   "observed_on": "2025-06-01",
+   "place": "Elses Peak, track from Golconda Str (Glencairn) to the Peak",
+   "km_from_site": 5.57,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 516960049,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/516960049/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113575251",
+   "observed_on": "2022-04-29",
+   "place": "M4 n of Partrige Point, Cape Point ",
+   "km_from_site": 5.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191842565,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191842565/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113575251",
+   "observed_on": "2022-04-29",
+   "place": "M4 n of Partrige Point, Cape Point ",
+   "km_from_site": 5.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191842716,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191842716/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113575234",
+   "observed_on": "2022-04-29",
+   "place": "M4 n of Partrige Point, Cape Point ",
+   "km_from_site": 5.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191840516,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191840516/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113575234",
+   "observed_on": "2022-04-29",
+   "place": "M4 n of Partrige Point, Cape Point ",
+   "km_from_site": 5.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 191840708,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/191840708/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/97974620",
+   "observed_on": "2021-09-27",
+   "place": "Table Mountain National Park, City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 5.63,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 163022287,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163022287/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/97974620",
+   "observed_on": "2021-09-27",
+   "place": "Table Mountain National Park, City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 5.63,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 163022282,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163022282/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62937054",
+   "observed_on": "2020-10-18",
+   "place": "Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 6.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100920935,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100920935/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62937054",
+   "observed_on": "2020-10-18",
+   "place": "Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 6.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100920976,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100920976/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/66301619",
+   "observed_on": "2020-12-05",
+   "place": "Scarborough Mimosa Road",
+   "km_from_site": 7.06,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 106848095,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106848095/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/66301619",
+   "observed_on": "2020-12-05",
+   "place": "Scarborough Mimosa Road",
+   "km_from_site": 7.06,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 106848125,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106848125/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/243760851",
+   "observed_on": "2024-09-22",
+   "place": "Smitswinkel Valley, s side track, below M4, above Smitswinkel Bay",
+   "km_from_site": 7.12,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 434711281,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434711281/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/66301606",
+   "observed_on": "2020-12-05",
+   "place": "Scarborough Mimosa Road",
+   "km_from_site": 7.16,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 106847654,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106847654/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/95847336",
+   "observed_on": "2021-08-29",
+   "place": "just inside gate at Cape of Good Hope Nature Reserve, Table Mountain National Park ",
+   "km_from_site": 7.21,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 159166085,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159166085/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/95847336",
+   "observed_on": "2021-08-29",
+   "place": "just inside gate at Cape of Good Hope Nature Reserve, Table Mountain National Park ",
+   "km_from_site": 7.21,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 159166130,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/159166130/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62944741",
+   "observed_on": "2020-10-18",
+   "place": "Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 7.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100936259,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100936259/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62944741",
+   "observed_on": "2020-10-18",
+   "place": "Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 7.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100936300,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100936300/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/259178268",
+   "observed_on": "2025-01-20",
+   "place": "lower Silvermine Wetlands, Fish Hoek",
+   "km_from_site": 7.71,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 465181451,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465181451/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "coastal-camphorbush",
+  "common_name": "Coastal Camphorbush",
+  "scientific_name": "Tarchonanthus littoralis",
+  "inat_taxon_id": 595129,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "kuskanferbos",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "name": "isiduli selindle",
+    "language": "Xhosa",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "name": "igqeba-elimhlophe",
+    "language": "Zulu",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "name": "isidulu-sehlathi",
+    "language": "Zulu",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   }
+  ],
+  "status_at_site": "Native coastal shrub or small tree; its range starts at the Cape Peninsula and runs east along the coast to KwaZulu-Natal (PlantZAfrica). Evidence that it is common near the site is the iNaturalist count (87 research-grade records within 3 km). No fetched source names it inside the penguin colony itself.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "canopy",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Coastal areas, hillsides, dunes and river banks; grows right beside the sea and tolerates salt spray, strong wind and summer drought.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 800,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "1-8 m tall. Leaves 40-140 mm long and 10-45 mm wide. Male flower heads 5-10 mm across, female about 5 mm; fruit about 4 mm long (all PlantZAfrica)."
+  },
+  "appearance": "A dense, bushy, often multi-stemmed shrub or small tree with crooked trunks and bark that cracks lengthwise and peels in narrow strips. Leaves are leathery and smell of camphor: dark green above, white-grey and velvety below, so the bush looks two-toned. Small white to cream flower heads give a yellowish-cream haze; on female plants they turn into showy tufts of white woolly seeds that stay on for months.",
+  "behaviour": [
+   "Tolerates strong wind and salt spray and grows right next to the sea. [source: https://pza.sanbi.org/tarchonanthus-littoralis]",
+   "Male and female flowers are on separate trees; insects pollinate them and the woolly seeds are carried by wind. [source: https://pza.sanbi.org/tarchonanthus-littoralis]",
+   "Woolly fruiting heads remain decorative on the plant for many months. [source: https://pza.sanbi.org/tarchonanthus-littoralis]",
+   "Resprouts from the base after being cut or after a fire that does not kill it. [source: https://pza.sanbi.org/tarchonanthus-littoralis]"
+  ],
+  "seasonality": "Peak flowering December to March (mid to late summer); woolly seed heads persist for months afterwards (PlantZAfrica).",
+  "conservation_status": "Not threatened, according to PlantZAfrica. IUCN category and year not found.",
+  "animation_notes": "INTERPRETATION: A good structural plant for the coastal thicket behind the beach and along the boardwalks: rounded, wind-shaped domes 2-5 m high with crooked stems, packed together with other thicket shrubs. In gusts the leaves should flip to flash their white undersides, moving as a ripple across the canopy while the trunks stay still. From December to March add a cream haze of small flower heads, then white woolly tufts on some bushes into autumn, with bits of fluff drifting off downwind. Penguins could be shown resting or nesting in the shade beneath, but that association is sourced only for blue kunibush and for bushes in general, not for this species.",
+  "facts": [
+   {
+    "text": "General: a large, dense, bushy shrub or small tree 1-8 m tall, often multi-stemmed with crooked trunks and vertically fissured, strip-flaking bark.",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "text": "General: leaves are aromatic and leathery, 40-140 x 10-45 mm, dark green above and white-grey velvety beneath.",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "text": "General: flowers are white to cream and peak from December to March; male heads are 5-10 mm across and female heads about 5 mm; the fruit is a 4 mm achene covered in white woolly hairs.",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "text": "General: grows in coastal areas, on hillsides, dunes and river banks from the Cape Peninsula to KwaZulu-Natal, right beside the sea, tolerating salt spray and strong wind.",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "text": "General: dioecious, insect-pollinated and wind-dispersed; not threatened.",
+    "source": "https://pza.sanbi.org/tarchonanthus-littoralis"
+   },
+   {
+    "text": "Site: 87 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/595129"
+   }
+  ],
+  "sources": [
+   "https://pza.sanbi.org/tarchonanthus-littoralis",
+   "https://www.inaturalist.org/taxa/595129"
+  ],
+  "confidence_notes": "Single descriptive source. The 1-8 m height range is wide; no source gives the height of plants at this wind-exposed site, so the 2-5 m used in the animation note is a guess. Record counts are research-grade iNaturalist observations within 3 km of the site centre (-34.1972, 18.4513); that circle takes in the town and the mountain slopes above Simon's Town as well as the beach, so a high count does not by itself mean the species grows in the penguin colony."
+ },
+ "research_file": "references/research/plants.json"
+}

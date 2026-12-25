@@ -1,0 +1,723 @@
+{
+ "slug": "rock-hyrax",
+ "common_name": "Rock Hyrax",
+ "scientific_name": "Procavia capensis",
+ "inat_taxon_id": 43086,
+ "inat_url": "https://www.inaturalist.org/taxa/43086",
+ "group": "mammals",
+ "folder": "wildlife/mammals/rock-hyrax",
+ "research_grade_records_within_3_km": 953,
+ "openly_licensed_observations": {
+  "near": 97
+ },
+ "photos": [
+  {
+   "file": "rock-hyrax-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.1982716667,
+    "lng": 18.4519866667,
+    "km_from_site": 0.13,
+    "date": "2024-09-02",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/247607136",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442267753/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 480
+  },
+  {
+   "file": "rock-hyrax-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Boulders Place, Simon's Town, Western Cape, ZA",
+    "lat": -34.1983189315,
+    "lng": 18.4523539124,
+    "km_from_site": 0.16,
+    "date": "2026-09-13",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/405248707",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744327718/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 480
+  },
+  {
+   "file": "rock-hyrax-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Kapstadt, 7975, Südafrika",
+    "lat": -34.1954742397,
+    "lng": 18.4502818583,
+    "km_from_site": 0.21,
+    "date": "2026-03-14",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/351229611",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640908893/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 720,
+   "height": 480
+  },
+  {
+   "file": "rock-hyrax-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.1931983333,
+    "lng": 18.4304483333,
+    "km_from_site": 1.97,
+    "date": "2021-09-27",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/96396121",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160140118/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY)",
+   "width": 662,
+   "height": 442
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "rock-hyrax-cutout-sitting.webp",
+   "pose": "sitting",
+   "faces": "left",
+   "derived_from": "wildlife/mammals/rock-hyrax/rock-hyrax-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/247607136",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442267753/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
+   "width": 510,
+   "height": 360
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/66372779",
+   "observed_on": "2007-12-11",
+   "place": "Kleintuin Rd, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.0,
+   "observer": "lucykeith-diagne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Lucy Keith-Diagne, some rights reserved (CC BY)",
+   "photo_id": 106983741,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106983741/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/237282959",
+   "observed_on": "2024-08-22",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.05,
+   "observer": "jeanjacquesgodon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jean Jacques Godon, some rights reserved (CC BY)",
+   "photo_id": 422265068,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/422265068/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194135475",
+   "observed_on": "2023-12-15",
+   "place": "Parque Nacional Montanha da Mesa, Simon's Town, WC, ZA",
+   "km_from_site": 0.06,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341163771,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341163771/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/96513137",
+   "observed_on": "2021-09-27",
+   "place": "Cape Point, Simon's Town, WC, ZA",
+   "km_from_site": 0.07,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 160349116,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160349116/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/96513137",
+   "observed_on": "2021-09-27",
+   "place": "Cape Point, Simon's Town, WC, ZA",
+   "km_from_site": 0.07,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 160349155,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160349155/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111729",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.07,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319391167,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319391167/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194096022",
+   "observed_on": "2023-12-15",
+   "place": "Parque Nacional Montanha da Mesa, Simon's Town, WC, ZA",
+   "km_from_site": 0.07,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341085616,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341085616/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194096022",
+   "observed_on": "2023-12-15",
+   "place": "Parque Nacional Montanha da Mesa, Simon's Town, WC, ZA",
+   "km_from_site": 0.07,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341085625,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341085625/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/347483381",
+   "observed_on": "2026-04-05",
+   "place": "Willis Walk, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.07,
+   "observer": "alanbedfordshaw",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "photo_id": 633582505,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633582505/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/405394535",
+   "observed_on": "2026-09-13",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.08,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 744618031,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/744618031/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/208495259",
+   "observed_on": "2024-04-21",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.08,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 368897895,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368897895/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/396839922",
+   "observed_on": "2026-09-02",
+   "place": "Willis Walk, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.09,
+   "observer": "caroline_coupland",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Coupland, some rights reserved (CC BY)",
+   "photo_id": 727780095,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/727780095/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/242860377",
+   "observed_on": "2024-09-20",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.09,
+   "observer": "agujaceratops",
+   "license": "CC BY 4.0",
+   "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
+   "photo_id": 432992270,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/432992270/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/421354503",
+   "observed_on": "2026-12-22",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.09,
+   "observer": "nyenyedzi",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily Nyenyedzi Davies, some rights reserved (CC BY)",
+   "photo_id": 776893697,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776893697/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/421354503",
+   "observed_on": "2026-12-22",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.09,
+   "observer": "nyenyedzi",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Emily Nyenyedzi Davies, some rights reserved (CC BY)",
+   "photo_id": 776893720,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776893720/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/39197460",
+   "observed_on": "2019-11-10",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.09,
+   "observer": "earley_bird",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Nathan Earley, some rights reserved (CC BY)",
+   "photo_id": 62153736,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62153736/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/38151206",
+   "observed_on": "2016-08-23",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.1,
+   "observer": "lallen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 60595248,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60595248/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/38151206",
+   "observed_on": "2016-08-23",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.1,
+   "observer": "lallen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 60595254,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60595254/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/14693435",
+   "observed_on": "2018-07-24",
+   "place": "Simonstad, Kaapstad, 7975, Zuid-Afrika",
+   "km_from_site": 0.1,
+   "observer": "andrawaag",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 21906903,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/21906903/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/14693435",
+   "observed_on": "2018-07-24",
+   "place": "Simonstad, Kaapstad, 7975, Zuid-Afrika",
+   "km_from_site": 0.1,
+   "observer": "andrawaag",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 21906919,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/21906919/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/26829088",
+   "observed_on": "2019-05-08",
+   "place": "Simon's Town, Cdad. del Cabo, 7975, Sudáfrica",
+   "km_from_site": 0.1,
+   "observer": "gonsaro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Gonzalo Roget, some rights reserved (CC BY)",
+   "photo_id": 41682022,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/41682022/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/26829088",
+   "observed_on": "2019-05-08",
+   "place": "Simon's Town, Cdad. del Cabo, 7975, Sudáfrica",
+   "km_from_site": 0.1,
+   "observer": "gonsaro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Gonzalo Roget, some rights reserved (CC BY)",
+   "photo_id": 41680825,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/41680825/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116656796",
+   "observed_on": "2022-04-26",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.1,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196940992,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196940992/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116656796",
+   "observed_on": "2022-04-26",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.1,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196941009,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196941009/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/27038748",
+   "observed_on": "2019-05-08",
+   "place": "Simon's Town, Cdad. del Cabo, 7975, Sudáfrica",
+   "km_from_site": 0.1,
+   "observer": "gonsaro",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Gonzalo Roget, some rights reserved (CC BY)",
+   "photo_id": 42018787,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/42018787/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/391848840",
+   "observed_on": "2026-08-16",
+   "place": "Willis Walk, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.11,
+   "observer": "gilawild",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christine Laney, some rights reserved (CC BY)",
+   "photo_id": 718043827,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/718043827/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/347513988",
+   "observed_on": "2026-04-05",
+   "place": "Penguin Viewing Path, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.11,
+   "observer": "alanbedfordshaw",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "photo_id": 633641820,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/633641820/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/406487965",
+   "observed_on": "2026-09-12",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.12,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 746832791,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/746832791/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/400008865",
+   "observed_on": "2026-09-13",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.12,
+   "observer": "jessbu",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jessica Utrup, some rights reserved (CC BY)",
+   "photo_id": 733956410,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/733956410/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/400008865",
+   "observed_on": "2026-09-13",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.12,
+   "observer": "jessbu",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jessica Utrup, some rights reserved (CC BY)",
+   "photo_id": 733956510,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/733956510/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/18537081",
+   "observed_on": "2015-09-13",
+   "place": "Simon's Town, Kapstadt, 7975, Südafrika",
+   "km_from_site": 0.12,
+   "observer": "amzamz",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 28357481,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28357481/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/18537081",
+   "observed_on": "2015-09-13",
+   "place": "Simon's Town, Kapstadt, 7975, Südafrika",
+   "km_from_site": 0.12,
+   "observer": "amzamz",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 28357475,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28357475/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/194135673",
+   "observed_on": "2023-12-15",
+   "place": "Parque Nacional Montanha da Mesa, Simon's Town, WC, ZA",
+   "km_from_site": 0.13,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 341164073,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341164073/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/406469573",
+   "observed_on": "2026-09-12",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.13,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 746793132,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/746793132/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/378137269",
+   "observed_on": "2026-06-20",
+   "place": "Kleinplaas Dam, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.13,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 691531213,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/691531213/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/378137269",
+   "observed_on": "2026-06-20",
+   "place": "Kleinplaas Dam, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.13,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 691531714,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/691531714/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/403172104",
+   "observed_on": "2026-09-12",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.14,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 740214191,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/740214191/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/403172105",
+   "observed_on": "2026-09-12",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.14,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 740214550,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/740214550/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247936990",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.14,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442915373,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442915373/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247936990",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.14,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442915635,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442915635/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "rock-hyrax",
+  "common_name": "Rock Hyrax",
+  "scientific_name": "Procavia capensis",
+  "inat_taxon_id": 43086,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "dassie",
+    "language": "English (South Africa)",
+    "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+   },
+   {
+    "name": "klipdassie (also klipdas)",
+    "language": "Afrikaans",
+    "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+   }
+  ],
+  "status_at_site": "Native resident and by far the most recorded mammal here: 953 research-grade iNaturalist records near the site. A visitor nature guide to Boulders calls hyraxes common in the area, using the dune vegetation and the boardwalks. No official count for the site was found.",
+  "where_seen": [
+   "On the boardwalks at Boulders, where they scavenge (visitor nature guide)",
+   "In the vegetation around the sand dunes, where they run for cover (visitor nature guide)",
+   "Sometimes up in trees, eating leaves (visitor nature guide)"
+  ],
+  "habitat_zones": [
+   "rocks-and-cliffs",
+   "boardwalk-and-trail-edge",
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "tree-trunks-and-branches"
+  ],
+  "habitat": "Species in general: rocky places with crevices for shelter, from deserts and savanna to scrub; it does not dig its own burrow and normally stays close to cover. At Boulders the described cover is dune vegetation, boardwalks and trees.",
+  "elevation_or_depth_range": "Species in general: up to 4,200 m above sea level; at this site it lives at sea level.",
+  "size": {
+   "length_cm": 50,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "about 4 kg (males average 4 kg, females 3.6 kg; maximum 4.3 kg)",
+   "notes": "length_cm is the adult length given by Wikipedia (up to 50 cm). Animal Diversity Web gives total length 30.5 to 55 cm and a tail of only 1.1 to 2.4 cm, so the animal looks tailless. Wikipedia gives a weight range of 4 to 5 kg and says males are about 10% heavier. No shoulder height was found in the fetched sources."
+  },
+  "appearance": "A squat, heavily built animal with no visible tail. Thick grey-brown fur, darker on the back than on the flanks, with a pale cream belly. Pointed head, short neck, small rounded ears and long black whiskers. A patch of longer black, yellow or orange hair on the middle of the back covers a scent gland and is most obvious in dominant males. The upper incisors are long and pointed like small tusks.",
+  "behaviour": [
+   "Active by day. It comes out in the morning and sunbathes for about an hour before feeding (Animal Diversity Web).",
+   "Spends about 95% of its time resting, often basking; animals may pile on top of each other ('heaping'), huddle side by side, or lie apart as the day warms (Animal Diversity Web, Wikipedia).",
+   "Feeding is concentrated in two short bouts of about twenty minutes, roughly three hours after sunrise and two hours before sunset (Animal Diversity Web).",
+   "Lives in groups of 10 to 80 that forage together, usually a territorial male with several related females and young (Wikipedia, Animal Diversity Web).",
+   "A sentry watches from a prominent lookout and gives an alarm call, a high trill, and the group bolts for its refuge (Wikipedia).",
+   "Feeds mostly within about 50 to 60 m of its shelter; mainly eats grass and leaves (Wikipedia, Animal Diversity Web).",
+   "Uses communal latrines; urine leaves white calcium carbonate streaks on the rocks (Animal Diversity Web).",
+   "At Boulders: scurries into the vegetation around the dunes, scavenges on the boardwalks and sometimes climbs trees to eat leaves (visitor nature guide)."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, 2015 assessment as cited by Wikipedia)",
+  "animation_notes": "INTERPRETATION. This is the mammal a daytime visitor is most likely to see. Place small groups of 3 to 8 on sun-facing granite boulders and on or beside the boardwalk, with one animal sitting higher than the rest as a lookout. The idle loop is mostly stillness: lying flat or sitting hunched in the sun, an occasional head turn, a scratch, a slow shuffle to a new spot, two animals pressed together. In the morning and late afternoon let a few walk out in a low, quick, rabbit-like scurry to nibble low plants within a few tens of metres of the rocks, or stand on hind legs against a shrub. Trigger: a short high trill from the lookout, then all of them dash into a crevice or under bushes. Scale check: body up to about 50 cm, with almost no tail.",
+  "facts": [
+   {
+    "text": "Adults are up to about 50 cm long and weigh around 4 kg; the tail is only 1 to 2.5 cm long.",
+    "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+   },
+   {
+    "text": "Males average 4 kg and females 3.6 kg, with a maximum of about 4.3 kg.",
+    "source": "https://animaldiversity.org/accounts/Procavia_capensis/"
+   },
+   {
+    "text": "Hyraxes rest for roughly 95% of the time and bask for about an hour after emerging in the morning.",
+    "source": "https://animaldiversity.org/accounts/Procavia_capensis/"
+   },
+   {
+    "text": "Groups number 10 to 80 and post a sentry that gives a high trilling alarm call.",
+    "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+   },
+   {
+    "text": "It forages up to about 50 m from its refuge (Wikipedia); Animal Diversity Web gives up to 60 m.",
+    "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+   },
+   {
+    "text": "At Boulders hyraxes are described as common, running into the dune vegetation, scavenging on the boardwalks and sometimes climbing trees to eat leaves.",
+    "source": "https://www.ecosystem-guides.com/the-boulders-South-Africa.html"
+   },
+   {
+    "text": "953 research-grade iNaturalist records near the site (within 3 km).",
+    "source": "https://www.inaturalist.org/taxa/43086"
+   }
+  ],
+  "sources": [
+   "https://animaldiversity.org/accounts/Procavia_capensis/",
+   "https://en.wikipedia.org/wiki/Rock_hyrax",
+   "https://www.ecosystem-guides.com/the-boulders-South-Africa.html",
+   "https://www.inaturalist.org/taxa/43086"
+  ],
+  "confidence_notes": "Shoulder height not found in the fetched sources, so height_cm is null. Size and behaviour figures are for the species in general (Animal Diversity Web and Wikipedia), not measured at Boulders. The only site-specific behaviour source is a visitor-style nature guide (Ecosystem Guides, single author), not a park authority; the SANParks Boulders page does not mention hyraxes. Breeding season for the Cape Peninsula was not found (Animal Diversity Web only gives months for Kenya), so seasonality is null."
+ },
+ "research_file": "references/research/animals_vertebrates.json"
+}

@@ -1,0 +1,736 @@
+{
+ "slug": "cape-burrowing-scorpion",
+ "common_name": "Cape Burrowing Scorpion",
+ "scientific_name": "Opistophthalmus capensis",
+ "inat_taxon_id": 510190,
+ "inat_url": "https://www.inaturalist.org/taxa/510190",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/cape-burrowing-scorpion",
+ "research_grade_records_within_3_km": 16,
+ "openly_licensed_observations": {
+  "near": 0,
+  "region": 64
+ },
+ "photos": [
+  {
+   "file": "cape-burrowing-scorpion-1.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Malmesbury, 7300, South Africa",
+    "lat": -33.4687024415,
+    "lng": 18.7379451673,
+    "km_from_site": 84.76,
+    "date": "2024-09-23",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/244339282",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435818179/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Wessel Pretorius, some rights reserved (CC BY-SA)",
+   "width": 662,
+   "height": 427
+  },
+  {
+   "file": "cape-burrowing-scorpion-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Cape Farms, Cape Town, South Africa",
+    "lat": -33.7498375521,
+    "lng": 18.5578188563,
+    "km_from_site": 50.43,
+    "date": "2022-09-22",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/136050775",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232140422/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "width": 515,
+   "height": 386
+  },
+  {
+   "file": "cape-burrowing-scorpion-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Kenilworth Race Course, Cape Town, WC, ZA",
+    "lat": -33.9973366667,
+    "lng": 18.4840966667,
+    "km_from_site": 22.3,
+    "date": "2024-08-14",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/235853973",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419513087/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) safiyyah hattas, some rights reserved (CC BY)",
+   "width": 420,
+   "height": 560
+  },
+  {
+   "file": "cape-burrowing-scorpion-4.jpg",
+   "taken_near_site": null,
+   "taken_at": {
+    "place": "Western Cape, ZA",
+    "lat": null,
+    "lng": null,
+    "km_from_site": null,
+    "date": "2025-07-25",
+    "coordinates_obscured": true
+   },
+   "source_url": "https://www.inaturalist.org/observations/338313979",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615212776/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 609,
+   "height": 408
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "cape-burrowing-scorpion-cutout-walking.webp",
+   "pose": "walking",
+   "faces": "left",
+   "derived_from": "wildlife/invertebrates/cape-burrowing-scorpion/cape-burrowing-scorpion-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/244339282",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435818179/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Wessel Pretorius, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 337
+  },
+  {
+   "file": "cape-burrowing-scorpion-cutout-from-above.webp",
+   "pose": "from-above",
+   "faces": "top",
+   "derived_from": "wildlife/invertebrates/cape-burrowing-scorpion/cape-burrowing-scorpion-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/136050775",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232140422/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "width": 259,
+   "height": 501
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/52857868",
+   "observed_on": "2020-07-04",
+   "place": "Summit ridge, Elses Peak, Table Mountain National Park",
+   "km_from_site": 5.81,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 84032400,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84032400/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/52857868",
+   "observed_on": "2020-07-04",
+   "place": "Summit ridge, Elses Peak, Table Mountain National Park",
+   "km_from_site": 5.81,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 84032445,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/84032445/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/170078825",
+   "observed_on": "2023-06-10",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 9.36,
+   "observer": "justin_p",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Justin Ponder, some rights reserved (CC BY)",
+   "photo_id": 294936505,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/294936505/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/135086395",
+   "observed_on": "2022-09-14",
+   "place": "Imhoff's Gift, Cape Town, 7975, South Africa",
+   "km_from_site": 10.4,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 230359830,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/230359830/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/66473547",
+   "observed_on": "2020-12-12",
+   "place": "Capricorn, Cape Town, 7948, South Africa",
+   "km_from_site": 11.49,
+   "observer": "kimgordon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "photo_id": 107168120,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107168120/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/116323540",
+   "observed_on": "2022-05-06",
+   "place": "Retreat, Cape Town, 7945, South Africa",
+   "km_from_site": 14.8,
+   "observer": "kimgordon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "photo_id": 196344543,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196344543/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/116323540",
+   "observed_on": "2022-05-06",
+   "place": "Retreat, Cape Town, 7945, South Africa",
+   "km_from_site": 14.8,
+   "observer": "kimgordon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "photo_id": 196348393,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196348393/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/238150207",
+   "observed_on": "2024-08-20",
+   "place": "A13 west triangle, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.44,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 423924629,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/423924629/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/238150207",
+   "observed_on": "2024-08-20",
+   "place": "A13 west triangle, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.44,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 423924728,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/423924728/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190293142",
+   "observed_on": "2023-11-01",
+   "place": "A18 old stand, lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 16.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 333551286,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333551286/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190293142",
+   "observed_on": "2023-11-01",
+   "place": "A18 old stand, lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 16.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 333551321,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333551321/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/55470375",
+   "observed_on": "2020-06-13",
+   "place": "Cape Town, South Africa",
+   "km_from_site": 16.07,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 88330412,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/88330412/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/63921004",
+   "observed_on": "2020-10-27",
+   "place": "Block A16 Lower Tokai Park Table Mountain National Park,",
+   "km_from_site": 16.33,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 102669129,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102669129/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/63921004",
+   "observed_on": "2020-10-27",
+   "place": "Block A16 Lower Tokai Park Table Mountain National Park,",
+   "km_from_site": 16.33,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 102669157,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/102669157/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/149235708",
+   "observed_on": "2023-02-20",
+   "place": "Faraday Way, Cape Town, WC, ZA",
+   "km_from_site": 17.67,
+   "observer": "cpvoget",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "photo_id": 257127336,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/257127336/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/242232998",
+   "observed_on": "2024-09-11",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 18.21,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 431834152,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/431834152/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/242232998",
+   "observed_on": "2024-09-11",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 18.21,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 431834185,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/431834185/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/191087019",
+   "observed_on": "2023-10-11",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 19.03,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 335136374,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335136374/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/191087019",
+   "observed_on": "2023-10-11",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 19.03,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 335136391,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335136391/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/240931589",
+   "observed_on": "2024-09-10",
+   "place": "Mitchells Plain, South Africa",
+   "km_from_site": 19.6,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 429323975,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/429323975/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/240931589",
+   "observed_on": "2024-09-10",
+   "place": "Mitchells Plain, South Africa",
+   "km_from_site": 19.6,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 429324000,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/429324000/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/199605282",
+   "observed_on": "2024-02-08",
+   "place": "Strandfontein, Cape Town, 7788, South Africa",
+   "km_from_site": 19.94,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 352032452,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352032452/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/199605282",
+   "observed_on": "2024-02-08",
+   "place": "Strandfontein, Cape Town, 7788, South Africa",
+   "km_from_site": 19.94,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 352032506,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352032506/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/414335282",
+   "observed_on": "2026-11-12",
+   "place": "1 Informal Rd, Strandfontein, Cape Town, 7788, South Africa",
+   "km_from_site": 19.96,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 762740632,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/762740632/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/414335282",
+   "observed_on": "2026-11-12",
+   "place": "1 Informal Rd, Strandfontein, Cape Town, 7788, South Africa",
+   "km_from_site": 19.96,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 762740659,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/762740659/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/237055774",
+   "observed_on": "2024-06-24",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 20.57,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 421515531,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/421515531/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/237055774",
+   "observed_on": "2024-06-24",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 20.57,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 421515553,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/421515553/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/150596732",
+   "observed_on": "2023-03-08",
+   "place": "Kenilworth Racecourse, Cape Town, WC, ZA",
+   "km_from_site": 22.24,
+   "observer": "simontamblyn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Simon Tamblyn, some rights reserved (CC BY)",
+   "photo_id": 259710693,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259710693/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/150596732",
+   "observed_on": "2023-03-08",
+   "place": "Kenilworth Racecourse, Cape Town, WC, ZA",
+   "km_from_site": 22.24,
+   "observer": "simontamblyn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Simon Tamblyn, some rights reserved (CC BY)",
+   "photo_id": 259710755,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259710755/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/193121364",
+   "observed_on": "2023-12-03",
+   "place": "Kenilworth, Cape Town, 7745, South Africa",
+   "km_from_site": 22.26,
+   "observer": "wesselpretorius",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wessel Pretorius, some rights reserved (CC BY-SA)",
+   "photo_id": 339196184,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339196184/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/236049803",
+   "observed_on": "2024-08-14",
+   "place": "Kenilworth, Cape Town, 7745, South Africa",
+   "km_from_site": 22.3,
+   "observer": "kimgordon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "photo_id": 419896793,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/419896793/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/236049803",
+   "observed_on": "2024-08-14",
+   "place": "Kenilworth, Cape Town, 7745, South Africa",
+   "km_from_site": 22.3,
+   "observer": "kimgordon",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "photo_id": 419896812,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/419896812/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11152372",
+   "observed_on": "2015-06-22",
+   "place": "Theresa Ave Jeep Trail, Table Mountain National Park",
+   "km_from_site": 26.3,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 15783062,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15783062/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/187931385",
+   "observed_on": "2023-10-17",
+   "place": "Table Mountain (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 28.28,
+   "observer": "biogeek",
+   "license": "CC BY 4.0",
+   "attribution": "(c) biogeek, some rights reserved (CC BY)",
+   "photo_id": 328766835,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/328766835/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/157542513",
+   "observed_on": "2023-04-29",
+   "place": "Schotsche Kloof, Cape Town, 8001, South Africa",
+   "km_from_site": 30.94,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 272381464,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272381464/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/157542513",
+   "observed_on": "2023-04-29",
+   "place": "Schotsche Kloof, Cape Town, 8001, South Africa",
+   "km_from_site": 30.94,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 272507578,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/272507578/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/141147492",
+   "observed_on": "2022-11-05",
+   "place": "Signal Hill, Cape Town, 8001, South Africa",
+   "km_from_site": 30.98,
+   "observer": "iwebb",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ian Webb, some rights reserved (CC BY)",
+   "photo_id": 241736478,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/241736478/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/354265884",
+   "observed_on": "2026-04-24",
+   "place": "Kuils River, Western Cape, ZA",
+   "km_from_site": 38.5,
+   "observer": "safiyyah_h",
+   "license": "CC BY 4.0",
+   "attribution": "(c) safiyyah hattas, some rights reserved (CC BY)",
+   "photo_id": 646301432,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/646301432/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/354745739",
+   "observed_on": "2026-04-24",
+   "place": "Stellenbosch Farms, South Africa",
+   "km_from_site": 38.65,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 647083933,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647083933/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/354745739",
+   "observed_on": "2026-04-24",
+   "place": "Stellenbosch Farms, South Africa",
+   "km_from_site": 38.65,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 647084049,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647084049/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "cape-burrowing-scorpion",
+  "common_name": "Cape Burrowing Scorpion",
+  "scientific_name": "Opistophthalmus capensis",
+  "inat_taxon_id": 510190,
+  "group": "arachnid",
+  "local_names": [
+   {
+    "name": "Cape Burrower",
+    "language": "English",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "name": "burrowing scorpion; hissing scorpion (names for the genus Opistophthalmus)",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Opistophthalmus"
+   }
+  ],
+  "status_at_site": "Native and endemic to the Cape; its range runs down the coast to the Cape Peninsula, which includes this site. Site-level evidence is the iNaturalist count only: 16 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "rocks-and-cliffs",
+   "mudflat-or-beach"
+  ],
+  "habitat": "Species in general: under rocks and debris, often on coastal dune sand. Genus-level: Opistophthalmus scorpions dig deep, elaborate burrows and stay hidden in them most of the time.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 13.0,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "About 13 cm long with the tail stretched out."
+  },
+  "appearance": "A stout, heavily built burrowing scorpion with broad, powerful pincers (genus-level build). The body ranges from dark brown through light brown to dark orange-yellow, with thin paler bands across the back; the legs are light yellow; the pincers are pale brown to yellow with dark tips and a dark line along the side.",
+  "behaviour": [
+   "Active on warm nights.",
+   "Spends the day hidden under rocks and debris, often on coastal dune sand.",
+   "Genus-level: digs a deep, elaborate burrow, is nervous in disposition and is rarely seen because it hides most of the time.",
+   "Mildly venomous: a sting can be painful but is not medically important."
+  ],
+  "seasonality": "Active on warm nights; months not sourced.",
+  "conservation_status": "No IUCN assessment found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Night scenes only, on warm evenings. Put one on sandy ground at the edge of the dune vegetation or beside a rock, ideally at the mouth of a burrow hole under a stone, pincers held forward and tail arched, walking a short way and then freezing or backing into the hole. By day it should not be visible, except as a reveal under a lifted stone. Never more than one in view. Body about 13 cm long including the tail.",
+  "facts": [
+   {
+    "text": "It is about 13 cm long with the tail extended.",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "text": "The body is dark brown to light brown or dark orange-yellow with thin lighter bands, and the legs are light yellow.",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "text": "The pincers are pale brown to yellow with dark tips and a dark line down the side.",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "text": "It shelters under rocks and debris, often on coastal dune sand, and is active on warm nights.",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "text": "It is classed as mildly venomous; the sting may hurt but is not medically important.",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "text": "It is endemic to the Cape, from about Lambert's Bay south along the coast to the Cape Peninsula and east to around Strand.",
+    "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+   },
+   {
+    "text": "Genus-level: Opistophthalmus scorpions are heavily built with broad, powerful claws, range from yellow through brown to black with legs usually paler than the body, and make deep and elaborate burrows.",
+    "source": "https://en.wikipedia.org/wiki/Opistophthalmus"
+   },
+   {
+    "text": "Genus-level: they are rarely seen because they burrow and hide most of the time.",
+    "source": "https://en.wikipedia.org/wiki/Opistophthalmus"
+   },
+   {
+    "text": "16 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/510190"
+   }
+  ],
+  "sources": [
+   "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/",
+   "https://en.wikipedia.org/wiki/Opistophthalmus",
+   "https://www.inaturalist.org/taxa/510190"
+  ],
+  "confidence_notes": "Species-level detail comes from one source (African Snakebite Institute species page), which does not describe the burrow. Burrowing behaviour is genus-level, from Wikipedia's Opistophthalmus article, which gives no burrow depth. The two sources differ in emphasis: Wikipedia says these scorpions probably leave the burrow only to mate, while the Snakebite Institute says this species is active on warm nights and found under rocks and debris. The English Wikipedia page for the species itself did not exist when fetched."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

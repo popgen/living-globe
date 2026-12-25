@@ -1,0 +1,741 @@
+{
+ "slug": "bietou",
+ "common_name": "Bietou",
+ "scientific_name": "Osteospermum moniliferum",
+ "inat_taxon_id": 404420,
+ "inat_url": "https://www.inaturalist.org/taxa/404420",
+ "group": "plants",
+ "folder": "vegetation/plants/bietou",
+ "research_grade_records_within_3_km": 70,
+ "openly_licensed_observations": {
+  "near": 7,
+  "region": 1994
+ },
+ "photos": [
+  {
+   "file": "bietou-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Swartkops path above Seaforth, Swartberg section of Table Mountain National Park",
+    "lat": -34.2003903889,
+    "lng": 18.4449889167,
+    "km_from_site": 0.68,
+    "date": "2025-08-31",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/336490436",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611479467/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 680,
+   "height": 507
+  },
+  {
+   "file": "bietou-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.1982404838,
+    "lng": 18.4520424483,
+    "km_from_site": 0.13,
+    "date": "2015-08-21",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/139347078",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238318167/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+   "width": 626,
+   "height": 454
+  },
+  {
+   "file": "bietou-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Wilfred Street track below the Waterfall Path, Simonstown",
+    "lat": -34.19342457,
+    "lng": 18.42214516,
+    "km_from_site": 2.72,
+    "date": "2026-03-13",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/343473340",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625647976/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 530,
+   "height": 354
+  },
+  {
+   "file": "bietou-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Murdock Valley, Cape Town, 7975, South Africa",
+    "lat": -34.2082466947,
+    "lng": 18.4609280126,
+    "km_from_site": 1.51,
+    "date": "2024-04-27",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/211016127",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373131599/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "width": 680,
+   "height": 383
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336490436",
+   "observed_on": "2025-08-31",
+   "place": "Swartkops path above Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.68,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611479478,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611479478/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614197",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.7,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151569712,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151569712/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91614197",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown to Swartkop",
+   "km_from_site": 0.7,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151569702,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151569702/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/109166468",
+   "observed_on": "2022-03-20",
+   "place": "Fisherman's beach, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.95,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 183938809,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/183938809/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/109166468",
+   "observed_on": "2022-03-20",
+   "place": "Fisherman's beach, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.95,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 183938830,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/183938830/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/343473340",
+   "observed_on": "2026-03-13",
+   "place": "Wilfred Street track below the Waterfall Path, Simonstown",
+   "km_from_site": 2.72,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 625647959,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/625647959/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/343473346",
+   "observed_on": "2026-03-13",
+   "place": "Simonstown Waterfall path, Table Mountain National Park",
+   "km_from_site": 2.75,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 625648021,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/625648021/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/377156661",
+   "observed_on": "2026-06-20",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 5.4,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 689624861,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/689624861/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/377156661",
+   "observed_on": "2026-06-20",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 5.4,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 689625122,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/689625122/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/249997538",
+   "observed_on": "2024-10-20",
+   "place": "Brakkloofrant trail, west/central, Table Mountain National Park",
+   "km_from_site": 6.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 447000162,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/447000162/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/23103587",
+   "observed_on": "2019-04-26",
+   "place": "3 Cockle Crescent, Fish Hoek, WC, ZA",
+   "km_from_site": 7.92,
+   "observer": "emmspaul",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Paul Emms, some rights reserved (CC BY-SA)",
+   "photo_id": 35818624,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/35818624/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/23103587",
+   "observed_on": "2019-04-26",
+   "place": "3 Cockle Crescent, Fish Hoek, WC, ZA",
+   "km_from_site": 7.92,
+   "observer": "emmspaul",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Paul Emms, some rights reserved (CC BY-SA)",
+   "photo_id": 35818446,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/35818446/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/190837982",
+   "observed_on": "2023-10-15",
+   "place": "old Jeep Track,  Nellies Pool s of Baileyskloof track, Silvermine East section of Table Mountain Park",
+   "km_from_site": 9.59,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 334633803,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334633803/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/64617646",
+   "observed_on": "2020-11-01",
+   "place": "Track to Nellies Pool,  Silvermine East section of Table Mountain National Park",
+   "km_from_site": 10.16,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 103905356,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103905356/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/122542750",
+   "observed_on": "2022-06-16",
+   "place": "Tracks old field e of Sunbird Centre, Silvermine section of Table Mountain Mnational Park",
+   "km_from_site": 10.19,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 207462726,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/207462726/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/243956487",
+   "observed_on": "2024-09-22",
+   "place": "Flats below Muizenberg Mtn, above Boyes Drive, s of Silvermine Hiking Trail, Silvermine East section of Table Mountain National Park",
+   "km_from_site": 11.18,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 435069254,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435069254/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/59773387",
+   "observed_on": "2020-09-06",
+   "place": "Dassenberg, Oukaapseweg, Table Mountain National Park",
+   "km_from_site": 11.29,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 95527799,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/95527799/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/59773387",
+   "observed_on": "2020-09-06",
+   "place": "Dassenberg, Oukaapseweg, Table Mountain National Park",
+   "km_from_site": 11.29,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 95527671,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/95527671/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/61289223",
+   "observed_on": "2020-09-28",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 11.32,
+   "observer": "cpvoget",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "photo_id": 98059961,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98059961/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/31067543",
+   "observed_on": "2019-08-17",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 14.15,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 48585058,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/48585058/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/31067543",
+   "observed_on": "2019-08-17",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 14.15,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 48585149,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/48585149/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/321208447",
+   "observed_on": "2025-10-13",
+   "place": "Swaanswyk plains, NBAL 366, Upper Tokai section of Table Mountain National Park",
+   "km_from_site": 14.96,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 580845832,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/580845832/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/19199776",
+   "observed_on": "2018-12-18",
+   "place": "Silvermine Reservoir TMNP",
+   "km_from_site": 15.14,
+   "observer": "vynbos",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
+   "photo_id": 29489313,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29489313/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/19199776",
+   "observed_on": "2018-12-18",
+   "place": "Silvermine Reservoir TMNP",
+   "km_from_site": 15.14,
+   "observer": "vynbos",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
+   "photo_id": 29489308,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29489308/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/319238076",
+   "observed_on": "2025-09-22",
+   "place": "Level 0-1 around Prinskasteel River, Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.18,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 577039874,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/577039874/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/323066556",
+   "observed_on": "2025-10-25",
+   "place": "s of Upper Arboretum, Upper Tokai Park, Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.28,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 584527525,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/584527525/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/267489197",
+   "observed_on": "2025-03-07",
+   "place": " Friends patch 1 (NBAL 356), Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.37,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 480705161,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/480705161/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/57871972",
+   "observed_on": "2020-08-18",
+   "place": "Block A12 old picnic site, Lower Tokai Park, Table Mountain National Park",
+   "km_from_site": 15.51,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 92344760,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/92344760/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/111234967",
+   "observed_on": "2022-04-12",
+   "place": "Orpen Road A13, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.55,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 187753820,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/187753820/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/115085755",
+   "observed_on": "2022-04-30",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 15.61,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 194266675,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194266675/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/115085755",
+   "observed_on": "2022-04-30",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 15.61,
+   "observer": "jared103",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jared Zachary Herman, some rights reserved (CC BY)",
+   "photo_id": 194266639,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194266639/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/148380930",
+   "observed_on": "2023-02-07",
+   "place": "A13 Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.67,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 255510441,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255510441/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/148380930",
+   "observed_on": "2023-02-07",
+   "place": "A13 Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.67,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 255510469,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255510469/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/170349193",
+   "observed_on": "2023-06-20",
+   "place": "Block A11 triangle, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.79,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 295383074,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/295383074/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/33010198",
+   "observed_on": "2019-09-18",
+   "place": "Block A9e, Tokai, Cape Town, South Africa",
+   "km_from_site": 15.93,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 51812444,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/51812444/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/33010198",
+   "observed_on": "2019-09-18",
+   "place": "Block A9e, Tokai, Cape Town, South Africa",
+   "km_from_site": 15.93,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 51812420,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/51812420/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/206298111",
+   "observed_on": "2024-03-30",
+   "place": "A9 Prinskasteel south, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 364857252,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/364857252/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/366326855",
+   "observed_on": "2026-05-29",
+   "place": "Flagstaff River  Chrysalis Block, Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 668884023,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/668884023/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/321090653",
+   "observed_on": "2025-10-07",
+   "place": "Lower Gum Belt, NBAL403, Upper Tokai Park section of Table Mountain National Park ",
+   "km_from_site": 15.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 580636096,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/580636096/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/321090653",
+   "observed_on": "2025-10-07",
+   "place": "Lower Gum Belt, NBAL403, Upper Tokai Park section of Table Mountain National Park ",
+   "km_from_site": 15.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 580636103,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/580636103/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "bietou",
+  "common_name": "Bietou",
+  "scientific_name": "Osteospermum moniliferum",
+  "inat_taxon_id": 404420,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "bietou",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "bosluisbessie",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "boetabessie",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "skilpadkos",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "inkupheyana",
+    "language": "Zulu",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "itholonja",
+    "language": "Zulu",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "motlempe",
+    "language": "South Sotho",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "tickberry",
+    "language": "English",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "name": "boneseed",
+    "language": "English",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   }
+  ],
+  "status_at_site": "Native dune and strandveld shrub. Evidence for the site is the iNaturalist count (70 research-grade records within 3 km). PlantZAfrica lists coastal dunes, strandveld and fynbos among its habitats, and Wikipedia names it (as Chrysanthemoides monilifera) among the shrubs of Cape Flats Dune Strandveld.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "grass-and-low-plants",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Sunny, well-drained places: coastal dunes, strandveld, fynbos, rocky ground, hills and forest margins. Tolerates poor soil and salt.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 200,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to 2 m tall per PlantZAfrica; Wikipedia gives up to 3 m for the upright 'boneseed' form and 1.5-2 m for the rounded, sprawling form. Leaves about 45 mm long and 24 mm wide (PlantZAfrica) or 2-6 cm by 1.5-5 cm (Wikipedia). Flower heads up to 40 mm across (PlantZAfrica) or up to 30 mm (Wikipedia). Fruit up to 6 mm (PlantZAfrica) or about 8 mm (Wikipedia)."
+  },
+  "appearance": "A fast-growing, spreading, slightly succulent shrub with smooth grey to grey-green branches. Leaves are fleshy, oval to broadly lance-shaped with irregular teeth, green to grey-green, and covered in cobweb-like hairs when young. Bright yellow daisy flower heads with 5 to 8 rays sit at the branch ends in groups of up to five. They are followed by small fleshy berries that turn brown, blackish or purple.",
+  "behaviour": [
+   "Yellow daisy heads are held at the branch ends in groups of up to five. [source: https://pza.sanbi.org/osteospermum-moniliferum]",
+   "Bees are strongly attracted to the flowers. [source: https://pza.sanbi.org/osteospermum-moniliferum]",
+   "Fruit-eating birds take the berries; Wikipedia adds that other animals and ants also eat them and that seed is spread in droppings. [source: https://en.wikipedia.org/wiki/Osteospermum_moniliferum]",
+   "Tolerates salt exposure and nutrient-poor soil. [source: https://en.wikipedia.org/wiki/Osteospermum_moniliferum]"
+  ],
+  "seasonality": "Main flowering in late autumn and winter, though it can flower all year; fruit follows shortly after the flowers (PlantZAfrica).",
+  "conservation_status": "Not threatened, according to PlantZAfrica. IUCN category and year not found.",
+  "animation_notes": "INTERPRETATION: A core shrub of the dune thicket: place rounded 1-2 m bushes singly and in loose groups on sandy ground behind the beach and along the boardwalk edges, mixed with blue kunibush. The fleshy leaves are stiff, so wind moves whole branch ends in slow nods. In late autumn and winter cover the outer shoots with yellow daisies and a few bees; shortly after, add dark berries with small birds hopping through the bush to pick them.",
+  "facts": [
+   {
+    "text": "General: a fast-growing, semi-succulent, spreading shrub up to 2 m tall with grey to grey-green branches that start fleshy and become woody.",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "text": "General: leaves are fleshy, oval to broadly lance-shaped, about 45 mm long and 24 mm wide, with cobwebby hairs when young.",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "text": "General: flower heads are yellow, up to 40 mm across, in groups of up to five at the branch ends, mainly in late autumn and winter but possible all year.",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "text": "General: the fruit is fleshy, egg-shaped, up to 6 mm across and brown, blackish or purple when ripe; it is popular with fruit-eating birds.",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "text": "General: grows on coastal dunes, hills, rocky ground and in fynbos, strandveld, grassland and forest margins across most South African provinces.",
+    "source": "https://pza.sanbi.org/osteospermum-moniliferum"
+   },
+   {
+    "text": "General: Wikipedia gives leaves of 2-6 cm by 1.5-5 cm, flower heads up to 30 mm with 5-8 rays, and berries about 8 mm holding a bone-coloured seed of 6-7 mm.",
+    "source": "https://en.wikipedia.org/wiki/Osteospermum_moniliferum"
+   },
+   {
+    "text": "General: a major environmental weed in Australia and New Zealand, where it is known as boneseed or bitou bush.",
+    "source": "https://en.wikipedia.org/wiki/Osteospermum_moniliferum"
+   },
+   {
+    "text": "General: Chrysanthemoides monilifera (an older name for this plant) is listed among the shrubs of Cape Flats Dune Strandveld.",
+    "source": "https://en.wikipedia.org/wiki/Cape_Flats_Dune_Strandveld"
+   },
+   {
+    "text": "Site: 70 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/404420"
+   }
+  ],
+  "sources": [
+   "https://pza.sanbi.org/osteospermum-moniliferum",
+   "https://en.wikipedia.org/wiki/Osteospermum_moniliferum",
+   "https://en.wikipedia.org/wiki/Cape_Flats_Dune_Strandveld",
+   "https://www.inaturalist.org/taxa/404420"
+  ],
+  "confidence_notes": "PlantZAfrica and Wikipedia give slightly different sizes for flower heads (40 vs 30 mm) and fruit (6 vs 8 mm); both are recorded. The species has several subspecies and the one at this site was not determined. The older name Chrysanthemoides monilifera is still widely used. Record counts are research-grade iNaturalist observations within 3 km of the site centre (-34.1972, 18.4513); that circle takes in the town and the mountain slopes above Simon's Town as well as the beach, so a high count does not by itself mean the species grows in the penguin colony."
+ },
+ "research_file": "references/research/plants.json"
+}

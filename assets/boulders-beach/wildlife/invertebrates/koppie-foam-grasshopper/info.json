@@ -1,0 +1,738 @@
+{
+ "slug": "koppie-foam-grasshopper",
+ "common_name": "Koppie Foam Grasshopper",
+ "scientific_name": "Dictyophorus spumans",
+ "inat_taxon_id": 119211,
+ "inat_url": "https://www.inaturalist.org/taxa/119211",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/koppie-foam-grasshopper",
+ "research_grade_records_within_3_km": 46,
+ "openly_licensed_observations": {
+  "near": 4,
+  "region": 240
+ },
+ "photos": [
+  {
+   "file": "koppie-foam-grasshopper-1.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Scurfteberg 303 walk n of MCSA campsite on vlakte",
+    "lat": -33.0996754722,
+    "lng": 19.2596625556,
+    "km_from_site": 142.36,
+    "date": "2025-09-24",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/344016997",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626751928/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 463,
+   "height": 662
+  },
+  {
+   "file": "koppie-foam-grasshopper-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Overberg, ZA-WC, ZA",
+    "lat": -34.10036229,
+    "lng": 19.24013059,
+    "km_from_site": 73.42,
+    "date": "2024-11-09",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/251021785",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449068538/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "width": 497,
+   "height": 662
+  },
+  {
+   "file": "koppie-foam-grasshopper-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Kapské Město, 7975, Jihoafrická republika",
+    "lat": -34.1978400435,
+    "lng": 18.4262083767,
+    "km_from_site": 2.31,
+    "date": "2024-08-29",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/238661384",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424918261/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) bogsuckers, some rights reserved (CC BY)",
+   "width": 578,
+   "height": 720
+  },
+  {
+   "file": "koppie-foam-grasshopper-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Dorries Drive, Simon's Town, WC, ZA",
+    "lat": -34.2058695984,
+    "lng": 18.4558578531,
+    "km_from_site": 1.05,
+    "date": "2023-11-17",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/191441646",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335846288/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 540,
+   "height": 720
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "koppie-foam-grasshopper-cutout-from-above.webp",
+   "pose": "from-above",
+   "faces": "top",
+   "derived_from": "wildlife/invertebrates/koppie-foam-grasshopper/koppie-foam-grasshopper-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/344016997",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626751928/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 392,
+   "height": 640
+  },
+  {
+   "file": "koppie-foam-grasshopper-cutout-climbing.webp",
+   "pose": "climbing",
+   "faces": "top",
+   "derived_from": "wildlife/invertebrates/koppie-foam-grasshopper/koppie-foam-grasshopper-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/251021785",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449068538/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Kim Gordon, some rights reserved (CC BY)",
+   "width": 216,
+   "height": 478,
+   "note": "On a stem, head up."
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/331885617",
+   "observed_on": "2025-09-04",
+   "place": "Boulders, Cape Town, 7975, South Africa",
+   "km_from_site": 0.21,
+   "observer": "marcus_t",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 602172748,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/602172748/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/191441646",
+   "observed_on": "2023-11-17",
+   "place": "Dorries Drive, Simon's Town, WC, ZA",
+   "km_from_site": 1.05,
+   "observer": "henryfrye",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 335846307,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/335846307/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11219689",
+   "observed_on": "2016-09-21",
+   "place": "Victory Way to Cableway Simonstown",
+   "km_from_site": 2.18,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15916675,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15916675/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11219689",
+   "observed_on": "2016-09-21",
+   "place": "Victory Way to Cableway Simonstown",
+   "km_from_site": 2.18,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15916680,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15916680/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/21569623",
+   "observed_on": "2011-07-15",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 3.31,
+   "observer": "sdjbrown",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Samuel Brown, some rights reserved (CC BY)",
+   "photo_id": 33385328,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33385328/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/21569623",
+   "observed_on": "2011-07-15",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 3.31,
+   "observer": "sdjbrown",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Samuel Brown, some rights reserved (CC BY)",
+   "photo_id": 33385316,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33385316/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/247936626",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 4.45,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442914569,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442914569/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/247936626",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 4.45,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442914625,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442914625/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/377818027",
+   "observed_on": "2026-06-20",
+   "place": "   Kleinplaas Dam Road, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 5.81,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 690935935,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/690935935/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/377818027",
+   "observed_on": "2026-06-20",
+   "place": "   Kleinplaas Dam Road, Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 5.81,
+   "observer": "nicky",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+   "photo_id": 690936029,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/690936029/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/207187053",
+   "observed_on": "2024-04-13",
+   "place": "Hillside Road, Fish Hoek, WC, ZA",
+   "km_from_site": 6.38,
+   "observer": "michaelsilberbauer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Silberbauer, some rights reserved (CC BY)",
+   "photo_id": 366452237,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/366452237/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/207187053",
+   "observed_on": "2024-04-13",
+   "place": "Hillside Road, Fish Hoek, WC, ZA",
+   "km_from_site": 6.38,
+   "observer": "michaelsilberbauer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Michael Silberbauer, some rights reserved (CC BY)",
+   "photo_id": 366452299,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/366452299/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/58488953",
+   "observed_on": "2017-11-08",
+   "place": "Cape Peninsula, Cape Town, South Africa",
+   "km_from_site": 6.7,
+   "observer": "dhfischer",
+   "license": "CC BY 4.0",
+   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
+   "photo_id": 93384833,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/93384833/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/93570620",
+   "observed_on": "2021-09-04",
+   "place": "Scarborough, Cape Town, South Africa",
+   "km_from_site": 7.07,
+   "observer": "desertnaturalist",
+   "license": "CC BY 4.0",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "photo_id": 155102985,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/155102985/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10834337",
+   "observed_on": "2012-12-02",
+   "place": "Blackhill Road, Jonkersdam Parking",
+   "km_from_site": 7.19,
+   "observer": "cpvoget",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "photo_id": 15185242,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15185242/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/67320231",
+   "observed_on": "2020-12-27",
+   "place": "Echo Valley Ascent, Silvermine East Section, Table Mountain National Park ",
+   "km_from_site": 8.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 108736307,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108736307/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/403219656",
+   "observed_on": "2026-09-25",
+   "place": "Boyes Drive, Cape Town, Western Cape, ZA",
+   "km_from_site": 8.58,
+   "observer": "jk6000",
+   "license": "CC BY 4.0",
+   "attribution": "(c) jk6000, some rights reserved (CC BY)",
+   "photo_id": 740309183,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/740309183/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10893508",
+   "observed_on": "2013-06-16",
+   "place": "Cape Point NR, Olifantsbos side",
+   "km_from_site": 8.62,
+   "observer": "magrietb",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) magriet b, some rights reserved (CC BY-SA)",
+   "photo_id": 15306184,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15306184/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10893508",
+   "observed_on": "2013-06-16",
+   "place": "Cape Point NR, Olifantsbos side",
+   "km_from_site": 8.62,
+   "observer": "magrietb",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) magriet b, some rights reserved (CC BY-SA)",
+   "photo_id": 15306186,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15306186/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/408077811",
+   "observed_on": "2026-10-13",
+   "place": "Capri, Cape Town, 7975, South Africa",
+   "km_from_site": 8.93,
+   "observer": "flamelily",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 750044602,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/750044602/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/247603284",
+   "observed_on": "2024-09-02",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 9.3,
+   "observer": "morten",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
+   "photo_id": 442257797,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442257797/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/16519362",
+   "observed_on": "2018-09-13",
+   "place": "Olifantsbos, Cape Point",
+   "km_from_site": 9.56,
+   "observer": "vynbos",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
+   "photo_id": 24864351,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24864351/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/16519362",
+   "observed_on": "2018-09-13",
+   "place": "Olifantsbos, Cape Point",
+   "km_from_site": 9.56,
+   "observer": "vynbos",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
+   "photo_id": 24864366,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/24864366/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/63420471",
+   "observed_on": "2020-10-24",
+   "place": "Olifantsbos side of Cape Point National Park, Cape Town, Western Cape, South Africa",
+   "km_from_site": 9.61,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 101773782,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/101773782/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/32224152",
+   "observed_on": "2019-09-06",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 9.68,
+   "observer": "patrick_d",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Delhalt, some rights reserved (CC BY)",
+   "photo_id": 50521957,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/50521957/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/32224152",
+   "observed_on": "2019-09-06",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 9.68,
+   "observer": "patrick_d",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Patrick Delhalt, some rights reserved (CC BY)",
+   "photo_id": 50521906,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/50521906/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/257385484",
+   "observed_on": "2025-01-04",
+   "place": "Cape Peninsula, Cape Town, South Africa",
+   "km_from_site": 10.43,
+   "observer": "viktor-n",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Viktor, some rights reserved (CC BY)",
+   "photo_id": 461705569,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/461705569/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/144805107",
+   "observed_on": "2022-11-05",
+   "place": "Lakeside, Cape Town, 7945, South Africa",
+   "km_from_site": 11.77,
+   "observer": "ryanvanhuyssteen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "photo_id": 248614952,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248614952/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/115467583",
+   "observed_on": "2022-05-02",
+   "place": "Kommetjie, Cape Town, South Africa",
+   "km_from_site": 12.1,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 194871478,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194871478/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/156780185",
+   "observed_on": "2023-04-25",
+   "place": "A13A east, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.6,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 271125923,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271125923/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/156780185",
+   "observed_on": "2023-04-25",
+   "place": "A13A east, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.6,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 271125880,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271125880/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/341191129",
+   "observed_on": "2026-03-03",
+   "place": "City of Cape Town Metropolitan Municipality, Cape Town, South Africa",
+   "km_from_site": 16.08,
+   "observer": "gugulethu_316",
+   "license": "CC BY 4.0",
+   "attribution": "(c) GUGULETHU NHLANHLA NDLOVU, some rights reserved (CC BY)",
+   "photo_id": 621062751,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621062751/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/341191129",
+   "observed_on": "2026-03-03",
+   "place": "City of Cape Town Metropolitan Municipality, Cape Town, South Africa",
+   "km_from_site": 16.08,
+   "observer": "gugulethu_316",
+   "license": "CC BY 4.0",
+   "attribution": "(c) GUGULETHU NHLANHLA NDLOVU, some rights reserved (CC BY)",
+   "photo_id": 621062772,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/621062772/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11083059",
+   "observed_on": "2014-11-26",
+   "place": "Hout Bay - Orangekloof Rd,TMNP: WfW offices - Hout Bay off Orangekloof Rd",
+   "km_from_site": 21.54,
+   "observer": "shauns",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Swanepoel, some rights reserved (CC BY)",
+   "photo_id": 15647875,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15647875/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11083059",
+   "observed_on": "2014-11-26",
+   "place": "Hout Bay - Orangekloof Rd,TMNP: WfW offices - Hout Bay off Orangekloof Rd",
+   "km_from_site": 21.54,
+   "observer": "shauns",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Swanepoel, some rights reserved (CC BY)",
+   "photo_id": 15647880,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15647880/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/187630917",
+   "observed_on": "2023-10-15",
+   "place": "Boomslang Canopy Trail (Kirstenbosch Tree Canopy Walkway), 7800,, Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 23.1,
+   "observer": "sixolilecokoto",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Sixolile Faith, some rights reserved (CC BY)",
+   "photo_id": 328174123,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/328174123/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/187630917",
+   "observed_on": "2023-10-15",
+   "place": "Boomslang Canopy Trail (Kirstenbosch Tree Canopy Walkway), 7800,, Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 23.1,
+   "observer": "sixolilecokoto",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Sixolile Faith, some rights reserved (CC BY)",
+   "photo_id": 328174165,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/328174165/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/398250433",
+   "observed_on": "2026-09-07",
+   "place": "Newlands, Cape Town, 7725, South Africa",
+   "km_from_site": 23.82,
+   "observer": "jessbu",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jessica Utrup, some rights reserved (CC BY)",
+   "photo_id": 730536201,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/730536201/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/398250433",
+   "observed_on": "2026-09-07",
+   "place": "Newlands, Cape Town, 7725, South Africa",
+   "km_from_site": 23.82,
+   "observer": "jessbu",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jessica Utrup, some rights reserved (CC BY)",
+   "photo_id": 730536282,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/730536282/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/61292373",
+   "observed_on": "2020-09-28",
+   "place": "new illegal cycle track, Oudekraal section, Table Mountain National Park",
+   "km_from_site": 24.23,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 98063840,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98063840/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "koppie-foam-grasshopper",
+  "common_name": "Koppie Foam Grasshopper",
+  "scientific_name": "Dictyophorus spumans",
+  "inat_taxon_id": 119211,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "rooibaadjie",
+    "language": "Afrikaans",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   },
+   {
+    "name": "African foam grasshopper",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   }
+  ],
+  "status_at_site": "Native to southern Africa. Site-level evidence is the iNaturalist count only: 46 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "ground-and-leaf-litter",
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge"
+  ],
+  "habitat": "Not described in the sources fetched beyond 'indigenous to southern Africa'. It feeds on toxic plants such as milkweeds, so expect it on and beside low shrubs.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": 6.0,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Adult males typically 4.5-5 cm long, females 5-7 cm; both sexes can reach 8 cm. 6 cm is a typical female."
+  },
+  "appearance": "A big, heavy-bodied grasshopper with a warty shield behind the head. Colour is highly variable but usually includes bright, contrasting warning colours; a South African mountain reserve describes its animals as gaudy black and red. Females are larger than males.",
+  "behaviour": [
+   "Walks unhurriedly in the open rather than hiding, and only makes an occasional low hop if pushed.",
+   "When grabbed it pumps out a toxic foam from glands just behind the head, made of blood (haemolymph) mixed with air.",
+   "The foam smells foul and usually comes with an audible hiss.",
+   "Feeds on poisonous and distasteful plants such as milkweeds and stores their toxins in its body."
+  ],
+  "seasonality": "Not sourced. One reserve article about it is filed under October and spring, which is weak evidence only.",
+  "conservation_status": "No IUCN assessment found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A slow, deliberate walker. Place one, or two a little apart, in plain view on sand, on a rock or climbing a low shrub beside the path, about 5 to 7 cm long, stepping slowly and pausing to chew. No flying and no big jumps; at most a short clumsy hop when something approaches. An optional close-up reaction: it stops, and a yellowish froth bubbles up behind the head with a faint hiss.",
+  "facts": [
+   {
+    "text": "Adult males are typically 4.5-5 cm long and females 5-7 cm, and either sex can reach 8 cm.",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   },
+   {
+    "text": "Colour is highly variable but usually bright and contrasting, and the neck shield is warty.",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   },
+   {
+    "text": "It defends itself with a toxic foam from the thoracic glands, made of haemolymph mixed with air from the spiracles.",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   },
+   {
+    "text": "Its body is poisonous because it eats toxic plants such as milkweed and keeps their toxins.",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   },
+   {
+    "text": "A South African mountain reserve describes it as black and red, walking casually in the open and hopping only when pushed.",
+    "source": "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/"
+   },
+   {
+    "text": "The foam has a repugnant smell and its release usually comes with a hissing sound.",
+    "source": "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/"
+   },
+   {
+    "text": "The Afrikaans name rooibaadjie means 'red jacket'.",
+    "source": "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/"
+   },
+   {
+    "text": "The nominate subspecies D. s. spumans is the one listed for South Africa.",
+    "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+   },
+   {
+    "text": "46 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/119211"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dictyophorus_spumans",
+   "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/",
+   "https://www.inaturalist.org/taxa/119211"
+  ],
+  "confidence_notes": "Sizes are from Wikipedia. The movement description comes from a nature reserve's own blog-style page (Phillipskop), not a scientific source. Whether adults can fly was not stated in any source fetched, so the 'no flight' advice is interpretation from the walking and 'low hop' description. Habitat and season are not sourced. Colour varies between subspecies; use the site's own photos for the local colour form."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

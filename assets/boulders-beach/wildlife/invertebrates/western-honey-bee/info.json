@@ -1,0 +1,767 @@
+{
+ "slug": "western-honey-bee",
+ "common_name": "Western Honey Bee",
+ "scientific_name": "Apis mellifera",
+ "inat_taxon_id": 47219,
+ "inat_url": "https://www.inaturalist.org/taxa/47219",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/western-honey-bee",
+ "research_grade_records_within_3_km": 21,
+ "openly_licensed_observations": {
+  "near": 3,
+  "region": 887
+ },
+ "photos": [
+  {
+   "file": "western-honey-bee-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+    "lat": -34.1965789146,
+    "lng": 18.4502407033,
+    "km_from_site": 0.12,
+    "date": "2022-04-26",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/116656913",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196941208/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 720,
+   "height": 577
+  },
+  {
+   "file": "western-honey-bee-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "City of Cape Town, Western Cape, South Africa",
+    "lat": -34.2233116667,
+    "lng": 18.87481,
+    "km_from_site": 39.1,
+    "date": "2019-04-26",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/24380480",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37697411/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) magriet b, some rights reserved (CC BY-SA)",
+   "width": 720,
+   "height": 480
+  },
+  {
+   "file": "western-honey-bee-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.2022288409,
+    "lng": 18.4453905121,
+    "km_from_site": 0.78,
+    "date": "2022-08-03",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/129288561",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219692774/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "width": 662,
+   "height": 662
+  },
+  {
+   "file": "western-honey-bee-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Blockhouse Trail, Simonstown - midslopes",
+    "lat": -34.2070635833,
+    "lng": 18.4456320556,
+    "km_from_site": 1.21,
+    "date": "2021-08-15",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/91462576",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151287744/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 720,
+   "height": 493
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "western-honey-bee-cutout-standing.webp",
+   "pose": "standing",
+   "faces": "right",
+   "derived_from": "wildlife/invertebrates/western-honey-bee/western-honey-bee-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/116656913",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196941208/original.jpg",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "no rights reserved",
+   "width": 640,
+   "height": 533
+  },
+  {
+   "file": "western-honey-bee-cutout-flying.webp",
+   "pose": "flying",
+   "faces": "right",
+   "derived_from": "wildlife/invertebrates/western-honey-bee/western-honey-bee-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/24380480",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37697411/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) magriet b, some rights reserved (CC BY-SA)",
+   "width": 330,
+   "height": 302,
+   "note": "Wings blurred by motion."
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/91462576",
+   "observed_on": "2021-08-15",
+   "place": "Blockhouse Trail, Simonstown - midslopes",
+   "km_from_site": 1.21,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 151287720,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/151287720/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10882937",
+   "observed_on": "2013-07-21",
+   "place": "Muizenberg Peak ascent: Silvermine section of Table Mountain National Park",
+   "km_from_site": 11.31,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15284457,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15284457/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10882937",
+   "observed_on": "2013-07-21",
+   "place": "Muizenberg Peak ascent: Silvermine section of Table Mountain National Park",
+   "km_from_site": 11.31,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15284458,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15284458/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/43281697",
+   "observed_on": "2020-04-25",
+   "place": "Brassie St, Lakeside, Cape Town, Western Cape, South Africa",
+   "km_from_site": 12.09,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 68696606,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68696606/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/43281697",
+   "observed_on": "2020-04-25",
+   "place": "Brassie St, Lakeside, Cape Town, Western Cape, South Africa",
+   "km_from_site": 12.09,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 68696547,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68696547/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/146535745",
+   "observed_on": "2022-12-27",
+   "place": "Noordhoek, Cape Town, 7979, South Africa",
+   "km_from_site": 12.26,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 251951592,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251951592/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/406383630",
+   "observed_on": "2026-07-14",
+   "place": "Wild Almond Road, Muizenberg, Western Cape, ZA",
+   "km_from_site": 12.33,
+   "observer": "safiyyah_h",
+   "license": "CC BY 4.0",
+   "attribution": "(c) safiyyah hattas, some rights reserved (CC BY)",
+   "photo_id": 746616346,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/746616346/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/90783519",
+   "observed_on": "2021-08-11",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 13.29,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 150070099,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/150070099/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/90783519",
+   "observed_on": "2021-08-11",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 13.29,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 150070072,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/150070072/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/147648746",
+   "observed_on": "2021-06-05",
+   "place": "6 Africander Ave Kommetjie, Cape Town, South Africa",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 254100888,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/254100888/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/147648752",
+   "observed_on": "2021-06-05",
+   "place": "6 Africander Ave Kommetjie, Cape Town, South Africa",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 254101101,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/254101101/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/322387292",
+   "observed_on": "2025-10-20",
+   "place": "A1 Quarry, Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.03,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 583187659,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/583187659/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/35205675",
+   "observed_on": "2019-10-31",
+   "place": "Block A14c, Lower Tokai Park, Cape Town, Western Cape, South Africa",
+   "km_from_site": 15.73,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 55488781,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/55488781/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/321224578",
+   "observed_on": "2025-10-13",
+   "place": "Lower triangle - Elephants Eye Trail, NBAL 454, Upper Tokai section of Table Mountain National Park",
+   "km_from_site": 15.79,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 580897421,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/580897421/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/321224578",
+   "observed_on": "2025-10-13",
+   "place": "Lower triangle - Elephants Eye Trail, NBAL 454, Upper Tokai section of Table Mountain National Park",
+   "km_from_site": 15.79,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 580897409,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/580897409/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/56556181",
+   "observed_on": "2020-08-02",
+   "place": "23 Dreyersdal Rd, Bergvliet",
+   "km_from_site": 15.9,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 90134310,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/90134310/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10850138",
+   "observed_on": "2012-10-25",
+   "place": "Dreyersdal Bergvliet",
+   "km_from_site": 15.9,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15217764,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15217764/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10850138",
+   "observed_on": "2012-10-25",
+   "place": "Dreyersdal Bergvliet",
+   "km_from_site": 15.9,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15217768,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15217768/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/33339052",
+   "observed_on": "2019-09-19",
+   "place": "Dreyersdal Road, Bergvliet",
+   "km_from_site": 15.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 52346523,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52346523/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/33339052",
+   "observed_on": "2019-09-19",
+   "place": "Dreyersdal Road, Bergvliet",
+   "km_from_site": 15.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 52346529,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/52346529/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/243419792",
+   "observed_on": "2024-09-21",
+   "place": "Dreyersdal, Bergvliet",
+   "km_from_site": 15.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 434023432,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434023432/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/34461958",
+   "observed_on": "2019-09-30",
+   "place": "Dreyersdal, Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 54241047,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/54241047/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/34461958",
+   "observed_on": "2019-09-30",
+   "place": "Dreyersdal, Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 54241055,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/54241055/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/43462075",
+   "observed_on": "2020-04-25",
+   "place": "Dreyersdal Bergvliet",
+   "km_from_site": 15.92,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 68955905,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68955905/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10904078",
+   "observed_on": "2013-08-19",
+   "place": "Tokai Block A15: Tokai Park section of Table Mountain National Park",
+   "km_from_site": 16.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15327647,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15327647/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10904078",
+   "observed_on": "2013-08-19",
+   "place": "Tokai Block A15: Tokai Park section of Table Mountain National Park",
+   "km_from_site": 16.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15327651,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15327651/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11062054",
+   "observed_on": "2014-09-03",
+   "place": "Block A8a Tokai",
+   "km_from_site": 16.33,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15607125,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15607125/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11062054",
+   "observed_on": "2014-09-03",
+   "place": "Block A8a Tokai",
+   "km_from_site": 16.33,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15607128,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15607128/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/168546054",
+   "observed_on": "2023-05-02",
+   "place": "Block A8 Stone Church, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 16.39,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 292106506,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/292106506/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/168546054",
+   "observed_on": "2023-05-02",
+   "place": "Block A8 Stone Church, Lower Tokai Park section of Table Mountain National Park",
+   "km_from_site": 16.39,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 292106347,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/292106347/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10854450",
+   "observed_on": "2013-01-18",
+   "place": "Protea Park Bergvliet",
+   "km_from_site": 16.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15226697,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15226697/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10854450",
+   "observed_on": "2013-01-18",
+   "place": "Protea Park Bergvliet",
+   "km_from_site": 16.42,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15226700,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15226700/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/281465035",
+   "observed_on": "2025-05-16",
+   "place": "Fir Grove, Cape Town, 7848, South Africa",
+   "km_from_site": 17.04,
+   "observer": "flamelily",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 505620206,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/505620206/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/281465035",
+   "observed_on": "2025-05-16",
+   "place": "Fir Grove, Cape Town, 7848, South Africa",
+   "km_from_site": 17.04,
+   "observer": "flamelily",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 505620234,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/505620234/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/61865450",
+   "observed_on": "2020-10-05",
+   "place": "School Side Road, Southern Suburbs, WC, ZA",
+   "km_from_site": 17.77,
+   "observer": "cpvoget",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "photo_id": 99048721,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99048721/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/293849978",
+   "observed_on": "2025-06-15",
+   "place": "Baviaanskloof, from Baviaanskloof Rd to Stonehill Rd, Contantiaberg section of Table Mountain National Park",
+   "km_from_site": 18.63,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 528850743,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/528850743/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/293849978",
+   "observed_on": "2025-06-15",
+   "place": "Baviaanskloof, from Baviaanskloof Rd to Stonehill Rd, Contantiaberg section of Table Mountain National Park",
+   "km_from_site": 18.63,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 528850580,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/528850580/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/143368660",
+   "observed_on": "2022-11-05",
+   "place": "Radleys Dog Park, Long/Boundary Road, Diep River",
+   "km_from_site": 18.88,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 245863872,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/245863872/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/143368660",
+   "observed_on": "2022-11-05",
+   "place": "Radleys Dog Park, Long/Boundary Road, Diep River",
+   "km_from_site": 18.88,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 245863899,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/245863899/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/23554593",
+   "observed_on": "2019-04-27",
+   "place": "Karbonkelberg Houtbay Duiker Ridge",
+   "km_from_site": 21.68,
+   "observer": "vynbos",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
+   "photo_id": 36463648,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/36463648/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "western-honey-bee",
+  "common_name": "Western Honey Bee",
+  "scientific_name": "Apis mellifera",
+  "inat_taxon_id": 47219,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "Cape honeybee (local subspecies Apis mellifera capensis)",
+    "language": "English",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "name": "Kaapse bye",
+    "language": "Afrikaans",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "name": "Inyosi",
+    "language": "isiXhosa",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "name": "nyoxi",
+    "language": "Xitsonga",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   }
+  ],
+  "status_at_site": "Native and resident. The bees here are the Cape honeybee, subspecies A. m. capensis, which is confined to the Western Cape and parts of the Eastern Cape. SANParks documents a bee colony inside an artificial penguin nest at the Boulders colony in September 2021, after a swarm stung 65 penguins to death at Middle Beach; beekeeping is also popular near Boulders. iNaturalist: 21 research-grade records within 3 km.",
+  "where_seen": [
+   "Middle Beach, Boulders penguin colony: scene of the September 2021 stinging incident, with a small bee colony found in an artificial penguin nest nearby"
+  ],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "shrubs-and-understorey",
+   "air-low",
+   "canopy"
+  ],
+  "habitat": "Cape subspecies: natural veld of the fynbos region in the Western and Eastern Cape, and common in urban gardens, peri-urban areas and cropland. Species in general: swarms move into a sheltered cavity such as a hollow tree trunk to build their comb.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No body length was given in the sources fetched. Drones are about 1.5 times the size of workers."
+  },
+  "appearance": "A honeybee that is darker than other honeybees while keeping a striped abdomen; the abdomen can look almost entirely black and lacks the yellow band on the upper abdomen that the African honeybee has. Two pairs of wings hook together in flight. Foragers carry pollen in pollen baskets.",
+  "behaviour": [
+   "Workers forage on nectar and pollen from a wide range of flowering plants.",
+   "Foragers show flower constancy, tending to keep to one kind of flower, and collect pollen in their pollen baskets.",
+   "Foraging is best at air temperatures of 22-25 C, and a bee needs a body temperature of 35 C to fly.",
+   "Returning foragers signal the distance and direction of food to nest-mates by dancing.",
+   "Lives in colonies of one queen and 10,000-50,000 workers.",
+   "Less aggressive than the African honeybee but dangerous when swarming or defending the nest; a bee dies after stinging.",
+   "At Boulders in September 2021 a swarm stung penguins around the eyes and elsewhere, with up to 27 stings on one bird."
+  ],
+  "seasonality": "Colonies persist from year to year (a queen lives three to four years). Workers live a few weeks in summer and several months where winters are long. No flowering or swarming calendar for the site was found.",
+  "conservation_status": "Species: Data Deficient (IUCN, assessed 2025, as reported by Wikipedia). The Cape subspecies is officially classed as not threatened in South Africa.",
+  "animation_notes": "INTERPRETATION: Dark honeybees working the flowers of shrubs and low plants beside the boardwalks on warm, calm, sunny parts of the day, most active at roughly 22 to 25 C and scarce in cold wind. Put three to ten on a bush in bloom: each lands on a flower, crawls over it for a few seconds, lifts off, hovers briefly and moves to the next flower of the same kind, some carrying pollen loads on the legs. Flight between bushes is fast and direct at knee to head height. Keep them away from the penguins in normal scenes; the 2021 mass stinging was a rare event.",
+  "facts": [
+   {
+    "text": "The Cape honeybee, Apis mellifera capensis, occurs only in the Western Cape and parts of the Eastern Cape, in the fynbos biome, and is also common in gardens and cropland.",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "text": "It is darker than other honeybees but keeps the striped abdomen.",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "text": "A colony has a single mated queen and 10,000-50,000 worker daughters; workers live a few weeks in summer.",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "text": "Cape honeybee workers can lay female eggs without mating, which lets them take over colonies of the African honeybee.",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "text": "Its local names include Kaapse bye in Afrikaans, Inyosi in isiXhosa and nyoxi in Xitsonga.",
+    "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+   },
+   {
+    "text": "The Cape honey bee has an almost entirely black abdomen, whereas the African honey bee has a yellow band on the upper abdomen, and it is the less aggressive of the two.",
+    "source": "https://en.wikipedia.org/wiki/Cape_honey_bee"
+   },
+   {
+    "text": "On 17 September 2021, 65 African penguins were found dead at Middle Beach in the Boulders colony; all had bee stings, up to 27 on one bird, and bee venom was judged the most likely cause of death.",
+    "source": "https://www.sanparks.org/conservation/scientific-services/stories/cape-honeybees-kill-african-penguins-in-a-bizarre-incident"
+   },
+   {
+    "text": "After that incident staff found a colony of fewer than 1,500 Cape honeybees inside an artificial penguin nest near the scene, which had not been there two days earlier, and moved it away.",
+    "source": "https://www.sanparks.org/conservation/scientific-services/stories/cape-honeybees-kill-african-penguins-in-a-bizarre-incident"
+   },
+   {
+    "text": "Honey bees need a body temperature of 35 C to fly, and the best air temperature for foraging is 22-25 C.",
+    "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+   },
+   {
+    "text": "Foragers maintain flower constancy, carry pollen in a pollen basket, and use the waggle dance to pass on the distance and direction of food.",
+    "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+   },
+   {
+    "text": "As of 2025 the western honey bee is assessed as Data Deficient on the IUCN Red List.",
+    "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+   },
+   {
+    "text": "21 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/47219"
+   }
+  ],
+  "sources": [
+   "https://www.sanbi.org/animal-of-the-week/cape-honeybee/",
+   "https://en.wikipedia.org/wiki/Cape_honey_bee",
+   "https://www.sanparks.org/conservation/scientific-services/stories/cape-honeybees-kill-african-penguins-in-a-bizarre-incident",
+   "https://en.wikipedia.org/wiki/Western_honey_bee",
+   "https://www.inaturalist.org/taxa/47219"
+  ],
+  "confidence_notes": "No worker body length was found in the sources fetched. The number of penguins killed in 2021 differs between sources: SANParks says 65, Wikipedia says sixty, and press headlines seen in search results (not fetched) say 63. SANParks could not confirm that the bees found in the nest box were the ones that did the stinging. Which plants the bees visit at Boulders was not sourced."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

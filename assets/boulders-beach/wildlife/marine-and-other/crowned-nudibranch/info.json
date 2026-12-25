@@ -1,0 +1,732 @@
+{
+ "slug": "crowned-nudibranch",
+ "common_name": "Crowned Nudibranch",
+ "scientific_name": "Polycera capensis",
+ "inat_taxon_id": 418370,
+ "inat_url": "https://www.inaturalist.org/taxa/418370",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/crowned-nudibranch",
+ "research_grade_records_within_3_km": 273,
+ "openly_licensed_observations": {
+  "near": 53
+ },
+ "photos": [
+  {
+   "file": "crowned-nudibranch-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Outer Photographers, Cape Peninsula, Cape Town, South Africa",
+    "lat": -34.1963,
+    "lng": 18.465,
+    "km_from_site": 1.27,
+    "date": "2018-03-18",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/10290999",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14250244/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 428
+  },
+  {
+   "file": "crowned-nudibranch-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "outer photographers, Cape Point, Cape Town, South Africa",
+    "lat": -34.1963,
+    "lng": 18.465,
+    "km_from_site": 1.27,
+    "date": "2023-04-30",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/159384940",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275370943/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 428
+  },
+  {
+   "file": "crowned-nudibranch-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Brunswick wreck",
+    "lat": -34.1813,
+    "lng": 18.4268,
+    "km_from_site": 2.86,
+    "date": "2006-11-04",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/10966443",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15435666/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "width": 662,
+   "height": 497
+  },
+  {
+   "file": "crowned-nudibranch-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Outer Photographers reef",
+    "lat": -34.1963,
+    "lng": 18.465,
+    "km_from_site": 1.27,
+    "date": "2023-04-30",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/158820074",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274374688/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "width": 720,
+   "height": 405
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "crowned-nudibranch-cutout-crawling.webp",
+   "pose": "crawling",
+   "faces": "left",
+   "derived_from": "wildlife/marine-and-other/crowned-nudibranch/crowned-nudibranch-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/10290999",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14250244/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 408,
+   "height": 343,
+   "note": "Underwater photo."
+  },
+  {
+   "file": "crowned-nudibranch-cutout-crawling-alt.webp",
+   "pose": "crawling-alt",
+   "faces": "right",
+   "derived_from": "wildlife/marine-and-other/crowned-nudibranch/crowned-nudibranch-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/159384940",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275370943/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 360,
+   "height": 300,
+   "note": "Underwater photo."
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77321968",
+   "observed_on": "2021-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126435377,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126435377/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/159190935",
+   "observed_on": "2023-04-22",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 275024833,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275024833/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/82508660",
+   "observed_on": "2021-05-24",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 135425735,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/135425735/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/82508660",
+   "observed_on": "2021-05-24",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 135425725,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/135425725/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/335694603",
+   "observed_on": "2026-01-06",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 609888198,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/609888198/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/335694603",
+   "observed_on": "2026-01-06",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 609888105,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/609888105/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10989446",
+   "observed_on": "2006-03-01",
+   "place": "Photographers Reef",
+   "km_from_site": 0.54,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15480396,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15480396/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115692819",
+   "observed_on": "2022-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 195263473,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195263473/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77321960",
+   "observed_on": "2021-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126435301,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126435301/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/418860860",
+   "observed_on": "2026-11-28",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 771792720,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/771792720/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/62864593",
+   "observed_on": "2020-10-17",
+   "place": "windmill Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.71,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 100796089,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100796089/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/62864593",
+   "observed_on": "2020-10-17",
+   "place": "windmill Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.71,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 100796150,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100796150/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/420599153",
+   "observed_on": "2026-12-05",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.71,
+   "observer": "donalddavesne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "photo_id": 775331669,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775331669/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/420599153",
+   "observed_on": "2026-12-05",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.71,
+   "observer": "donalddavesne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "photo_id": 775331667,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775331667/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/59050486",
+   "observed_on": "2020-09-09",
+   "place": "windmill beach Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.71,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 94320753,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/94320753/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10986174",
+   "observed_on": "2012-07-01",
+   "place": "Maidstone Rock: Nominal position of pinnacle.",
+   "km_from_site": 0.79,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15474483,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15474483/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115714176",
+   "observed_on": "2022-05-02",
+   "place": "JJM junior reef False Bay, South Africa",
+   "km_from_site": 1.09,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 195296874,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195296874/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/158820074",
+   "observed_on": "2023-04-30",
+   "place": "Outer Photographers reef",
+   "km_from_site": 1.27,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 274375581,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/274375581/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/80324220",
+   "observed_on": "2021-05-23",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 131640710,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/131640710/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/80324220",
+   "observed_on": "2021-05-23",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 131640696,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/131640696/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/12817966",
+   "observed_on": "2018-05-25",
+   "place": "outer photographers, Cape Peninsula, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 18590324,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/18590324/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77568663",
+   "observed_on": "2021-05-02",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126866579,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126866579/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77568663",
+   "observed_on": "2021-05-02",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126866519,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126866519/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/199347639",
+   "observed_on": "2024-02-14",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 351542292,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/351542292/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/159384945",
+   "observed_on": "2023-04-30",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 275370978,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275370978/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/159384945",
+   "observed_on": "2023-04-30",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 275370972,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275370972/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77568677",
+   "observed_on": "2021-05-02",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126866676,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126866676/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/117293391",
+   "observed_on": "2022-05-14",
+   "place": "torch reef Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.38,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 198073111,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/198073111/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11183931",
+   "observed_on": "2016-02-28",
+   "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+   "km_from_site": 1.56,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15845456,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15845456/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11183931",
+   "observed_on": "2016-02-28",
+   "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+   "km_from_site": 1.56,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15845461,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15845461/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11163886",
+   "observed_on": "2005-06-26",
+   "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+   "km_from_site": 1.56,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15806331,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15806331/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11163893",
+   "observed_on": "2007-07-14",
+   "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+   "km_from_site": 1.56,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15806353,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15806353/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11170281",
+   "observed_on": "2015-05-10",
+   "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+   "km_from_site": 1.56,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15818914,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15818914/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11174647",
+   "observed_on": "2015-05-10",
+   "place": "A-Frame: Location representative of dive site which extends about 50m radius around this point.",
+   "km_from_site": 1.56,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15827562,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15827562/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11481735",
+   "observed_on": "2018-04-16",
+   "place": "false bay yacht club basin Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 1.68,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 16387577,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/16387577/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/99527509",
+   "observed_on": "2021-10-25",
+   "place": "false bay yacht club basin",
+   "km_from_site": 1.68,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 165933493,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165933493/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10994976",
+   "observed_on": "2010-03-18",
+   "place": "Simons Town harbour wall: Nominal location for north wall and harbour entrance",
+   "km_from_site": 1.83,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15490260,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15490260/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10994982",
+   "observed_on": "2010-03-18",
+   "place": "Simons Town harbour wall: Nominal location for north wall and harbour entrance",
+   "km_from_site": 1.83,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15490272,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15490272/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10994741",
+   "observed_on": "2007-10-06",
+   "place": "Roman Rock",
+   "km_from_site": 1.94,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15489791,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15489791/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/10994738",
+   "observed_on": "2007-10-06",
+   "place": "Roman Rock",
+   "km_from_site": 1.94,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15489787,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15489787/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "crowned-nudibranch",
+  "common_name": "Crowned Nudibranch",
+  "scientific_name": "Polycera capensis",
+  "inat_taxon_id": 418370,
+  "group": "marine invertebrate",
+  "local_names": [],
+  "status_at_site": "Native to southern Africa (and introduced to eastern Australia). 273 research-grade iNaturalist records within 3 km. A Sea Slug Forum record photographed it just outside the Simon's Town harbour wall, close to this site, and a local diver called it one of the commoner species on Cape Peninsula dives.",
+  "where_seen": [
+   "Just outside the Simon's Town harbour wall, about 15 m deep (January 2003 photo record; near the site, not at Boulders itself)"
+  ],
+  "habitat_zones": [
+   "underwater",
+   "rocks-and-cliffs"
+  ],
+  "habitat": "Species in general: on reef, wrecks and other hard surfaces from the intertidal zone to 35 m, on its food, bushy Bugula bryozoans. Mobile crawler.",
+  "elevation_or_depth_range": "Intertidal to 35 m depth",
+  "size": {
+   "length_cm": 5.0,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "May reach 50 mm total length (maximum); many photographed animals are 25-40 mm."
+  },
+  "appearance": "A smooth-bodied sea slug with a white or grey ground colour, usually striped lengthwise in black and yellow or orange, though some are nearly plain white. Six yellow projections stand on the head, and another yellow pair flanks the gills. The gills and head tentacles are black or dark grey, the gills tipped vivid yellow.",
+  "behaviour": [
+   "Feeds on bushy bryozoans of the genus Bugula, usually Bugula dentata.",
+   "Often found in groups on a colony of its food bryozoan; a lone animal is unusual.",
+   "Lays a wavy white collar-shaped egg ribbon.",
+   "Spreads on fouled ship hulls, which is how it is thought to have reached Australia."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN assessment found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: Underwater only. Show two to five animals, 3 to 5 cm long, together on one small bush of bryozoan on a rock wall or jetty pile, each creeping slowly along a branch or rasping at it. The bryozoan tuft and the slugs' gill plumes sway with the surge; the slugs themselves cling tight. Include one paler individual for the natural variation.",
+  "facts": [
+   {
+    "text": "It may reach 50 mm in length and has a white or grey ground colour, usually with black, yellow or orange stripes.",
+    "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+   },
+   {
+    "text": "It has six yellow projections on the head and a pair of yellow projections beside the gills.",
+    "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+   },
+   {
+    "text": "It lives from the intertidal zone to 35 m and feeds on Bugula bryozoans; its egg ribbon is a wavy white collar.",
+    "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+   },
+   {
+    "text": "Its native range runs from Luderitz in Namibia to Port Alfred, and it has been introduced to eastern Australia, first around Sydney in the 1920s.",
+    "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+   },
+   {
+    "text": "A DNA study found that animals identified as this species include a second species, the twin-crowned nudibranch.",
+    "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+   },
+   {
+    "text": "It was photographed just outside the Simon's Town harbour wall at about 15 m in January 2003.",
+    "source": "https://www.seaslugforum.net/showall/polycape"
+   },
+   {
+    "text": "A Cape diver reported it as one of the more common species, seen on nearly every dive on wrecks at 10-20 m.",
+    "source": "https://www.seaslugforum.net/showall/polycape"
+   },
+   {
+    "text": "It is often found in groups on its usual food, the arborescent bryozoan Bugula dentata.",
+    "source": "https://www.seaslugforum.net/showall/polycape"
+   },
+   {
+    "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "273 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/418370"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polycera_capensis",
+   "https://www.seaslugforum.net/showall/polycape",
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+   "https://www.inaturalist.org/taxa/418370"
+  ],
+  "confidence_notes": "Some local records may belong to the look-alike twin-crowned nudibranch, which DNA work split from this species. The Simon's Town and 'commonest' statements are individual divers' reports on the Sea Slug Forum, not surveys. The group-living note comes from Australian observations."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

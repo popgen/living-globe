@@ -1,0 +1,1732 @@
+[
+  {
+    "slug": "cape-lappet",
+    "common_name": "Cape Lappet",
+    "scientific_name": "Eutricha capensis",
+    "inat_taxon_id": 574697,
+    "group": "insect",
+    "local_names": [],
+    "status_at_site": "Native South African moth. The only site-level evidence is the iNaturalist count: 184 research-grade records within 3 km, the most of any insect on this list. No site management page mentioning it was found.",
+    "where_seen": [],
+    "habitat_zones": [
+      "tree-trunks-and-branches",
+      "shrubs-and-understorey",
+      "canopy",
+      "buildings-and-structures"
+    ],
+    "habitat": "Species in general: caterpillars are common both in domestic gardens and in remote wild areas, on a very wide range of trees and shrubs including Acacia, Eucalyptus, Pinus, Populus and Prunus.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": 7.0,
+      "weight": null,
+      "notes": "Adult wingspan averages about 70 mm (Wikipedia). A forum post quoting a taxonomic paper gives males 47-50 mm and females 83-97 mm, so the sexes differ greatly. Caterpillar length was not given in any source fetched."
+    },
+    "appearance": "Adult: large, stocky moth with reddish-brown fore and hind wings; the forewings are flecked with yellow and crossed by three wavy white stripes; females are paler and larger. Caterpillar (the stage most people notice): brightly coloured and very hairy, with orange tufts along the sides, three large coppery tufts and two smaller purple tufts behind the head, and a row of black triangles edged with white down the back.",
+    "behaviour": [
+      "Caterpillars are gregarious and rest clumped together in conspicuous groups on tree trunks (species in general).",
+      "A 2013 study found that clumping did not save water or energy for this species, so the reason for it is not settled.",
+      "Adults have undeveloped mouthparts and do not feed.",
+      "Adults stay passive when disturbed.",
+      "Caterpillars feed on the foliage of many trees and shrubs, including Acacia karroo, Acacia saligna, Eucalyptus, pines, poplars and stone-fruit trees."
+    ],
+    "seasonality": "Adults emerge in early summer (species in general). Months for caterpillars at this site were not found.",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Show the caterpillars, not the moth, as the usual sighting: a tight, motionless cluster of a dozen or more hairy caterpillars pressed side by side on a trunk or thick branch of a garden or thicket tree, with an occasional slow head lift or body ripple. A single caterpillar may crawl slowly along a branch or a wall. The adult (a male about 5 cm across the wings, a female 8 to 10 cm) can sit still with wings roofed on bark or on a lit wall at night in early summer; it does not feed, so never place it on flowers.",
+    "facts": [
+      {
+        "text": "Adult wingspan averages about 70 mm and females are larger and paler than males.",
+        "source": "https://en.wikipedia.org/wiki/Eutricha_capensis"
+      },
+      {
+        "text": "The caterpillars are conspicuously hairy with orange side tufts, coppery and purple tufts near the head and black triangles along the back.",
+        "source": "https://en.wikipedia.org/wiki/Eutricha_capensis"
+      },
+      {
+        "text": "Larvae live in clumps; a 2013 study found no water or energy saving from this aggregation.",
+        "source": "https://en.wikipedia.org/wiki/Eutricha_capensis"
+      },
+      {
+        "text": "Adult moths cannot feed because their mouthparts are undeveloped, and they emerge in early summer.",
+        "source": "https://en.wikipedia.org/wiki/Eutricha_capensis"
+      },
+      {
+        "text": "Recorded food plants include Acacia karroo, Acacia saligna, Eucalyptus, Pinus, Populus, Prunus, mango, Schinus molle, Celtis africana and others.",
+        "source": "https://en.wikipedia.org/wiki/Eutricha_capensis"
+      },
+      {
+        "text": "The species is mainly South African and its caterpillars are common in gardens as well as wild areas.",
+        "source": "https://en.wikipedia.org/wiki/Eutricha_capensis"
+      },
+      {
+        "text": "The synonym Eutricha pithyocampa was described from the Cape of Good Hope, Western Cape.",
+        "source": "https://www.afromoths.net/species/27124"
+      },
+      {
+        "text": "Male wingspan is 47-50 mm and female wingspan 83-97 mm.",
+        "source": "https://africawild-forum.com/viewtopic.php?p=231625"
+      },
+      {
+        "text": "The larvae aggregate conspicuously on tree trunks and have bright orange to reddish tufts of hair along the sides; they can be a garden pest on mango, peach and Brazilian pepper.",
+        "source": "https://africawild-forum.com/viewtopic.php?p=231625"
+      },
+      {
+        "text": "184 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/574697"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eutricha_capensis",
+      "https://www.jungledragon.com/specie/4040/eutricha-capensis.html",
+      "https://www.afromoths.net/species/27124",
+      "https://africawild-forum.com/viewtopic.php?p=231625",
+      "https://www.inaturalist.org/taxa/574697"
+    ],
+    "confidence_notes": "Mostly Wikipedia; the JungleDragon page repeats Wikipedia text and adds nothing independent. The separate male and female wingspans and the tree-trunk clustering come from a post on the Africa Wild forum that quotes a taxonomic paper without naming it clearly; that post describes the wings as yellow-brown to sandy yellow, whereas Wikipedia says reddish-brown, so check adult colour against the pack's photos. Caterpillar length, cocoon, time of day and months of caterpillar activity were not found. The Wikipedia taxobox shows the genus as Dendrolimus while the article title is Eutricha capensis; AfroMoths treats Eutricha capensis as the accepted name. No source ties the species to a named spot at Boulders."
+  },
+  {
+    "slug": "eastern-dotted-border",
+    "common_name": "Eastern Dotted Border",
+    "scientific_name": "Mylothris agathina",
+    "inat_taxon_id": 68485,
+    "group": "insect",
+    "local_names": [
+      {
+        "name": "common dotted border",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "name": "Gewone voelent-witjie",
+        "language": "Afrikaans",
+        "source": "https://dewetswild.com/2020/11/07/common-dotted-border/"
+      }
+    ],
+    "status_at_site": "Native to sub-Saharan Africa, but a recent arrival in the south-western Cape: its South African range spread westward along the coast in the late 20th century. Site-level evidence is the iNaturalist count only: 49 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "air-low",
+      "shrubs-and-understorey",
+      "canopy",
+      "grass-and-low-plants"
+    ],
+    "habitat": "Species in general: anything from fynbos to wooded grassland, savanna and forest, and often parks and suburban gardens, especially around the tops of trees and where many plants are in flower.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": 5.7,
+      "weight": null,
+      "notes": "Wingspan 50-60 mm in males and 52-65 mm in females (Wikipedia); a wildlife blog gives 5 to 7.5 cm. 5.7 cm is the middle of the Wikipedia range."
+    },
+    "appearance": "A white butterfly with a yellow flush on the wings and a neat row of black dots along the wing margins, which gives the 'dotted border'. Females average slightly larger than males.",
+    "behaviour": [
+      "Adults fly slowly and high.",
+      "Often seen in parks and gardens, particularly near the tops of trees.",
+      "Females lay their eggs in clusters of 40 to 70.",
+      "Males gather at damp ground to drink (mud-puddling).",
+      "Adults favour places with many flowering plants.",
+      "Larvae feed on mistletoes and on sandalwood relatives such as Osyris."
+    ],
+    "seasonality": "Adults fly all year, with peaks in October and from late February to April (species in general).",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: One or two white butterflies with dotted wing edges drifting slowly and steadily, high for a butterfly, at shrub-top to tree-top height along the coastal thicket beside the boardwalks, circling the crown of a bush or small tree and settling briefly on flowers with wings closed. Keep the flight leisurely, not darting. Can appear in any month; make it commonest in spring (October) and late summer to autumn (late February to April).",
+    "facts": [
+      {
+        "text": "Wingspan is 50-60 mm in males and 52-65 mm in females.",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "text": "The wings are bright white with yellow shading and black dots along the margins.",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "text": "It is a slow-flying butterfly that often visits suburban gardens, especially near treetops.",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "text": "Adults are on the wing all year, peaking in October and from late February to April.",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "text": "In the late 20th century its range expanded westward along the South African coast, and it now occurs north of Cape Town to beyond Saldanha.",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "text": "Larval food plants include hairy mistletoe (Erianthemum dregei) and Osyris species.",
+        "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+      },
+      {
+        "text": "A South African wildlife blog describes it as flying slow and high, laying clusters of 40 to 70 eggs, and being commonly seen along the southern coast from the Cape Peninsula to KwaZulu-Natal.",
+        "source": "https://dewetswild.com/2020/11/07/common-dotted-border/"
+      },
+      {
+        "text": "Its habitats range from fynbos to wooded grassland, savanna and forest, and it is often found in parks and gardens all year round.",
+        "source": "https://dewetswild.com/2020/11/07/common-dotted-border/"
+      },
+      {
+        "text": "49 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/68485"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mylothris_agathina",
+      "https://dewetswild.com/2020/11/07/common-dotted-border/",
+      "https://www.inaturalist.org/taxa/68485"
+    ],
+    "confidence_notes": "Two sources: Wikipedia and the DeWetsWild wildlife blog (a family nature blog, not a scientific source). The Afrikaans name is given as it appeared in the fetched blog text and may have lost an accent. Wikipedia's text on larval food is internally inconsistent: it says legumes, yet lists mistletoes and sandalwood relatives. The description does not separate male and female colour. The range-expansion statement is about the species, not about Boulders."
+  },
+  {
+    "slug": "koppie-foam-grasshopper",
+    "common_name": "Koppie Foam Grasshopper",
+    "scientific_name": "Dictyophorus spumans",
+    "inat_taxon_id": 119211,
+    "group": "insect",
+    "local_names": [
+      {
+        "name": "rooibaadjie",
+        "language": "Afrikaans",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      },
+      {
+        "name": "African foam grasshopper",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      }
+    ],
+    "status_at_site": "Native to southern Africa. Site-level evidence is the iNaturalist count only: 46 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Not described in the sources fetched beyond 'indigenous to southern Africa'. It feeds on toxic plants such as milkweeds, so expect it on and beside low shrubs.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 6.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Adult males typically 4.5-5 cm long, females 5-7 cm; both sexes can reach 8 cm. 6 cm is a typical female."
+    },
+    "appearance": "A big, heavy-bodied grasshopper with a warty shield behind the head. Colour is highly variable but usually includes bright, contrasting warning colours; a South African mountain reserve describes its animals as gaudy black and red. Females are larger than males.",
+    "behaviour": [
+      "Walks unhurriedly in the open rather than hiding, and only makes an occasional low hop if pushed.",
+      "When grabbed it pumps out a toxic foam from glands just behind the head, made of blood (haemolymph) mixed with air.",
+      "The foam smells foul and usually comes with an audible hiss.",
+      "Feeds on poisonous and distasteful plants such as milkweeds and stores their toxins in its body."
+    ],
+    "seasonality": "Not sourced. One reserve article about it is filed under October and spring, which is weak evidence only.",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: A slow, deliberate walker. Place one, or two a little apart, in plain view on sand, on a rock or climbing a low shrub beside the path, about 5 to 7 cm long, stepping slowly and pausing to chew. No flying and no big jumps; at most a short clumsy hop when something approaches. An optional close-up reaction: it stops, and a yellowish froth bubbles up behind the head with a faint hiss.",
+    "facts": [
+      {
+        "text": "Adult males are typically 4.5-5 cm long and females 5-7 cm, and either sex can reach 8 cm.",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      },
+      {
+        "text": "Colour is highly variable but usually bright and contrasting, and the neck shield is warty.",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      },
+      {
+        "text": "It defends itself with a toxic foam from the thoracic glands, made of haemolymph mixed with air from the spiracles.",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      },
+      {
+        "text": "Its body is poisonous because it eats toxic plants such as milkweed and keeps their toxins.",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      },
+      {
+        "text": "A South African mountain reserve describes it as black and red, walking casually in the open and hopping only when pushed.",
+        "source": "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/"
+      },
+      {
+        "text": "The foam has a repugnant smell and its release usually comes with a hissing sound.",
+        "source": "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/"
+      },
+      {
+        "text": "The Afrikaans name rooibaadjie means 'red jacket'.",
+        "source": "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/"
+      },
+      {
+        "text": "The nominate subspecies D. s. spumans is the one listed for South Africa.",
+        "source": "https://en.wikipedia.org/wiki/Dictyophorus_spumans"
+      },
+      {
+        "text": "46 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/119211"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dictyophorus_spumans",
+      "https://www.phillipskop.co.za/fauna/dictyophorus-spumans/",
+      "https://www.inaturalist.org/taxa/119211"
+    ],
+    "confidence_notes": "Sizes are from Wikipedia. The movement description comes from a nature reserve's own blog-style page (Phillipskop), not a scientific source. Whether adults can fly was not stated in any source fetched, so the 'no flight' advice is interpretation from the walking and 'low hop' description. Habitat and season are not sourced. Colour varies between subspecies; use the site's own photos for the local colour form."
+  },
+  {
+    "slug": "cape-autumn-widow",
+    "common_name": "Cape Autumn Widow",
+    "scientific_name": "Dira clytus",
+    "inat_taxon_id": 527427,
+    "group": "insect",
+    "local_names": [],
+    "status_at_site": "Native butterfly endemic to South Africa; the nominate subspecies D. c. clytus is the one of the south-western Cape. Seasonal: adults fly only in late summer and autumn. Site-level evidence is the iNaturalist count only: 26 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "air-low",
+      "ground-and-leaf-litter",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: grassy areas on mountain slopes and on lower ground. The caterpillars eat a variety of grasses, including lawn grasses such as kikuyu (Pennisetum clandestinum) and buffalo grass (Stenotaphrum secundatum).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": 5.0,
+      "weight": null,
+      "notes": "Wingspan 45-55 mm; 5.0 cm is the middle of that range."
+    },
+    "appearance": "A brown butterfly of the 'browns' group (subfamily Satyrinae). The one written description found calls it a pretty brown butterfly and says that browns generally have camouflaged undersides and often eyespots, without confirming the eyespots for this species; take the exact pattern from the pack's photos.",
+    "behaviour": [
+      "Flies slowly just above the grass.",
+      "Often settles on bare patches of ground.",
+      "Females scatter their eggs in flight.",
+      "Caterpillars are well camouflaged and feed on various grasses; in captive rearing, last-stage caterpillars huddled together in a large group.",
+      "Breeds once a year in the wild, although reared animals produced two emergences within a few months."
+    ],
+    "seasonality": "Adults of the south-western Cape subspecies fly from late February to April; one generation per year in the wild. A Cape Town conservation group reported them flying on its common in April 2010.",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Show only from late February to April. A slow, low flier: keep it within roughly half a metre of the grass tops, drifting in short unhurried hops over grassy patches and path edges, then dropping onto bare sand or a worn patch of ground and sitting there with wings closed, where its brown underside blends in. One to a few scattered over a grassy area is a reasonable default; group size was not sourced. A female can be shown fluttering low and slowly over grass as she scatters eggs.",
+    "facts": [
+      {
+        "text": "Wingspan is 45-55 mm.",
+        "source": "https://en.wikipedia.org/wiki/Dira_clytus"
+      },
+      {
+        "text": "The south-western Cape subspecies flies from late February to April, and there is one generation a year.",
+        "source": "https://en.wikipedia.org/wiki/Dira_clytus"
+      },
+      {
+        "text": "Larvae feed on grasses including Ehrharta erecta, Pennisetum clandestinum and Stenotaphrum secundatum.",
+        "source": "https://en.wikipedia.org/wiki/Dira_clytus"
+      },
+      {
+        "text": "The species is confined to South Africa, with subspecies clytus in the south-western Cape and eurina in the southern Cape.",
+        "source": "https://en.wikipedia.org/wiki/Dira_clytus"
+      },
+      {
+        "text": "These brown butterflies fly slowly just above grass and often settle on bare patches of ground; their preferred habitat is grassy areas on mountain slopes and lower ground.",
+        "source": "https://meadowridgecommon.blogspot.com/2010/04/cape-autumn-widow.html"
+      },
+      {
+        "text": "Females scatter their eggs in flight, and the well-camouflaged larvae feed on various grasses.",
+        "source": "https://meadowridgecommon.blogspot.com/2010/04/cape-autumn-widow.html"
+      },
+      {
+        "text": "A 2025 rearing study in African Invertebrates documented the full life cycle and found two pupation and emergence phases within a few months in captivity, although the species breeds only once a year in the wild.",
+        "source": "https://www.eurekalert.org/news-releases/1072147"
+      },
+      {
+        "text": "Fifth-instar caterpillars were photographed huddling together in a large group during that study.",
+        "source": "https://www.eurekalert.org/news-releases/1072147"
+      },
+      {
+        "text": "26 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/527427"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dira_clytus",
+      "https://meadowridgecommon.blogspot.com/2010/04/cape-autumn-widow.html",
+      "https://www.eurekalert.org/news-releases/1072147",
+      "https://www.inaturalist.org/taxa/527427"
+    ],
+    "confidence_notes": "No source fetched gives a proper description of wing colour and pattern beyond 'brown', so appearance must be checked against the pack's photos. Flight and habitat notes come from the blog of the Friends of Meadowridge Common (a Cape Town conservation group), which credits Picker, Griffiths and Weaving's Field Guide to Insects of South Africa. Group size of adults and time of day were not found."
+  },
+  {
+    "slug": "brown-tricolour-tiger-moth",
+    "common_name": "Brown Tricolour Tiger Moth",
+    "scientific_name": "Rhodogastria amasis",
+    "inat_taxon_id": 344805,
+    "group": "insect",
+    "local_names": [
+      {
+        "name": "tri-coloured tiger moth",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Rhodogastria_amasis"
+      }
+    ],
+    "status_at_site": "Native southern African moth; an identification guide for the genus places this species in the Cape provinces. Site-level evidence is the iNaturalist count only: 24 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "grass-and-low-plants",
+      "ground-and-leaf-litter",
+      "buildings-and-structures"
+    ],
+    "habitat": "Not described in the sources fetched. Larvae feed on a broad mix of shrubs, trees and garden plants (Acacia, Rhus, Senecio, Cotyledon, Passiflora and others), so gardens and coastal thicket both fit.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurement found in the sources fetched."
+    },
+    "appearance": "Only identification points were sourced: the two lines on the thorax are brown (orange in the similar, more northerly R. similis), and the hindwing is mostly white, often with a peach-coloured wash. The caterpillar is densely covered in irritant hairs. Forewing and abdomen colours were not described in the sources fetched.",
+    "behaviour": [
+      "A disturbed adult raises its wings, revealing warning colours (photographed in a female at Somerset West, South Africa).",
+      "Caterpillars are heavily armed with irritating (urticating) hairs.",
+      "Fiscal flycatchers and Cape robin-chats eat the caterpillars after scrubbing the hairs off against the ground; some cuckoos eat them too.",
+      "Larvae feed on many plants, including Acacia, Rhus, Senecio, Cotyledon, Cestrum, Clerodendrum, Tagetes and Passiflora caerulea."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Two safe uses. First, a hairy caterpillar walking briskly across open ground, a path or a wall, or feeding on a low shrub. Second, an adult moth sitting still on a wall or on vegetation with wings folded; if something comes close it lifts its wings to flash the brighter colours beneath and holds that pose. A nice sourced interaction: a Cape robin-chat picks up a caterpillar and rubs it on the ground before swallowing it. Size, adult colours and time of activity were not sourced, so scale and colour the model from the pack's photos.",
+    "facts": [
+      {
+        "text": "It is found in Lesotho, Mozambique, South Africa and Zimbabwe.",
+        "source": "https://en.wikipedia.org/wiki/Rhodogastria_amasis"
+      },
+      {
+        "text": "Larvae feed on Acacia, Calodendrum, Cassia, Cestrum, Clerodendrum, Cotyledon, Passiflora caerulea, Rhus, Senecio and Tagetes.",
+        "source": "https://en.wikipedia.org/wiki/Rhodogastria_amasis"
+      },
+      {
+        "text": "The larvae carry irritant urticating hairs, yet fiscal flycatchers and Cape robin-chats eat them after scrubbing the hairs off on the ground.",
+        "source": "https://en.wikipedia.org/wiki/Rhodogastria_amasis"
+      },
+      {
+        "text": "R. amasis has brown lines on the thorax and a mostly white hindwing, often with a peachy wash, and is the species of the Cape provinces; R. similis has orange thorax lines and a mostly orange hindwing and occurs further north.",
+        "source": "https://www.inaturalist.org/posts/21202-rhodogastria-id-help"
+      },
+      {
+        "text": "A female photographed at Somerset West on 3 November 2011 responded to disturbance by raising her wings to reveal warning colours.",
+        "source": "https://media.eol.org/media/29728953"
+      },
+      {
+        "text": "AfroMoths lists it as an accepted species with South African larval food-plant records from Acacia, Cassia or Senna, Cestrum, Tagetes, Senecio, Rhus, Passiflora and Clerodendrum.",
+        "source": "https://www.afromoths.net/species/41759"
+      },
+      {
+        "text": "24 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/344805"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhodogastria_amasis",
+      "https://www.inaturalist.org/posts/21202-rhodogastria-id-help",
+      "https://media.eol.org/media/29728953",
+      "https://www.afromoths.net/species/41759",
+      "https://www.inaturalist.org/taxa/344805"
+    ],
+    "confidence_notes": "Thin entry: no wingspan, forewing or abdomen colour, flight period or time of activity was found in four sources. The identification points come from an iNaturalist project journal post (expert-community source, not peer reviewed), and the wing-raising display from a single photo caption on EOL (a Wikimedia Commons image). The common name in the species file ('Brown Tricolour') differs from Wikipedia's 'tri-coloured tiger moth'."
+  },
+  {
+    "slug": "western-honey-bee",
+    "common_name": "Western Honey Bee",
+    "scientific_name": "Apis mellifera",
+    "inat_taxon_id": 47219,
+    "group": "insect",
+    "local_names": [
+      {
+        "name": "Cape honeybee (local subspecies Apis mellifera capensis)",
+        "language": "English",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "name": "Kaapse bye",
+        "language": "Afrikaans",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "name": "Inyosi",
+        "language": "isiXhosa",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "name": "nyoxi",
+        "language": "Xitsonga",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      }
+    ],
+    "status_at_site": "Native and resident. The bees here are the Cape honeybee, subspecies A. m. capensis, which is confined to the Western Cape and parts of the Eastern Cape. SANParks documents a bee colony inside an artificial penguin nest at the Boulders colony in September 2021, after a swarm stung 65 penguins to death at Middle Beach; beekeeping is also popular near Boulders. iNaturalist: 21 research-grade records within 3 km.",
+    "where_seen": [
+      "Middle Beach, Boulders penguin colony: scene of the September 2021 stinging incident, with a small bee colony found in an artificial penguin nest nearby"
+    ],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "air-low",
+      "canopy"
+    ],
+    "habitat": "Cape subspecies: natural veld of the fynbos region in the Western and Eastern Cape, and common in urban gardens, peri-urban areas and cropland. Species in general: swarms move into a sheltered cavity such as a hollow tree trunk to build their comb.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No body length was given in the sources fetched. Drones are about 1.5 times the size of workers."
+    },
+    "appearance": "A honeybee that is darker than other honeybees while keeping a striped abdomen; the abdomen can look almost entirely black and lacks the yellow band on the upper abdomen that the African honeybee has. Two pairs of wings hook together in flight. Foragers carry pollen in pollen baskets.",
+    "behaviour": [
+      "Workers forage on nectar and pollen from a wide range of flowering plants.",
+      "Foragers show flower constancy, tending to keep to one kind of flower, and collect pollen in their pollen baskets.",
+      "Foraging is best at air temperatures of 22-25 C, and a bee needs a body temperature of 35 C to fly.",
+      "Returning foragers signal the distance and direction of food to nest-mates by dancing.",
+      "Lives in colonies of one queen and 10,000-50,000 workers.",
+      "Less aggressive than the African honeybee but dangerous when swarming or defending the nest; a bee dies after stinging.",
+      "At Boulders in September 2021 a swarm stung penguins around the eyes and elsewhere, with up to 27 stings on one bird."
+    ],
+    "seasonality": "Colonies persist from year to year (a queen lives three to four years). Workers live a few weeks in summer and several months where winters are long. No flowering or swarming calendar for the site was found.",
+    "conservation_status": "Species: Data Deficient (IUCN, assessed 2025, as reported by Wikipedia). The Cape subspecies is officially classed as not threatened in South Africa.",
+    "animation_notes": "INTERPRETATION: Dark honeybees working the flowers of shrubs and low plants beside the boardwalks on warm, calm, sunny parts of the day, most active at roughly 22 to 25 C and scarce in cold wind. Put three to ten on a bush in bloom: each lands on a flower, crawls over it for a few seconds, lifts off, hovers briefly and moves to the next flower of the same kind, some carrying pollen loads on the legs. Flight between bushes is fast and direct at knee to head height. Keep them away from the penguins in normal scenes; the 2021 mass stinging was a rare event.",
+    "facts": [
+      {
+        "text": "The Cape honeybee, Apis mellifera capensis, occurs only in the Western Cape and parts of the Eastern Cape, in the fynbos biome, and is also common in gardens and cropland.",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "text": "It is darker than other honeybees but keeps the striped abdomen.",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "text": "A colony has a single mated queen and 10,000-50,000 worker daughters; workers live a few weeks in summer.",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "text": "Cape honeybee workers can lay female eggs without mating, which lets them take over colonies of the African honeybee.",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "text": "Its local names include Kaapse bye in Afrikaans, Inyosi in isiXhosa and nyoxi in Xitsonga.",
+        "source": "https://www.sanbi.org/animal-of-the-week/cape-honeybee/"
+      },
+      {
+        "text": "The Cape honey bee has an almost entirely black abdomen, whereas the African honey bee has a yellow band on the upper abdomen, and it is the less aggressive of the two.",
+        "source": "https://en.wikipedia.org/wiki/Cape_honey_bee"
+      },
+      {
+        "text": "On 17 September 2021, 65 African penguins were found dead at Middle Beach in the Boulders colony; all had bee stings, up to 27 on one bird, and bee venom was judged the most likely cause of death.",
+        "source": "https://www.sanparks.org/conservation/scientific-services/stories/cape-honeybees-kill-african-penguins-in-a-bizarre-incident"
+      },
+      {
+        "text": "After that incident staff found a colony of fewer than 1,500 Cape honeybees inside an artificial penguin nest near the scene, which had not been there two days earlier, and moved it away.",
+        "source": "https://www.sanparks.org/conservation/scientific-services/stories/cape-honeybees-kill-african-penguins-in-a-bizarre-incident"
+      },
+      {
+        "text": "Honey bees need a body temperature of 35 C to fly, and the best air temperature for foraging is 22-25 C.",
+        "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+      },
+      {
+        "text": "Foragers maintain flower constancy, carry pollen in a pollen basket, and use the waggle dance to pass on the distance and direction of food.",
+        "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+      },
+      {
+        "text": "As of 2025 the western honey bee is assessed as Data Deficient on the IUCN Red List.",
+        "source": "https://en.wikipedia.org/wiki/Western_honey_bee"
+      },
+      {
+        "text": "21 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/47219"
+      }
+    ],
+    "sources": [
+      "https://www.sanbi.org/animal-of-the-week/cape-honeybee/",
+      "https://en.wikipedia.org/wiki/Cape_honey_bee",
+      "https://www.sanparks.org/conservation/scientific-services/stories/cape-honeybees-kill-african-penguins-in-a-bizarre-incident",
+      "https://en.wikipedia.org/wiki/Western_honey_bee",
+      "https://www.inaturalist.org/taxa/47219"
+    ],
+    "confidence_notes": "No worker body length was found in the sources fetched. The number of penguins killed in 2021 differs between sources: SANParks says 65, Wikipedia says sixty, and press headlines seen in search results (not fetched) say 63. SANParks could not confirm that the bees found in the nest box were the ones that did the stinging. Which plants the bees visit at Boulders was not sourced."
+  },
+  {
+    "slug": "cape-mountain-cockroach",
+    "common_name": "Cape Mountain Cockroach",
+    "scientific_name": "Aptera fusca",
+    "inat_taxon_id": 428358,
+    "group": "insect",
+    "local_names": [
+      {
+        "name": "Table Mountain cockroach",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      },
+      {
+        "name": "giant cockroach",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      }
+    ],
+    "status_at_site": "Native; a Western Cape fynbos species. Site-level evidence is the iNaturalist count only: 19 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "grass-and-low-plants",
+      "shrubs-and-understorey",
+      "rocks-and-cliffs",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Species in general: widespread on low vegetation in open parts of the fynbos biome in the Western Cape; family groups shelter in a hidden crack.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 3.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Females 30-40 mm long; males slightly smaller at about 29 mm. 3.5 cm is a mid-sized female."
+    },
+    "appearance": "A large, chunky cockroach. The head is reddish and the body segments are brown to black, each with an obvious yellow rim, giving a banded look. Females are wingless and armoured-looking; males have dark brown wings and are a little smaller. Nymphs are black.",
+    "behaviour": [
+      "Nocturnal and plant-eating.",
+      "When alarmed it lifts its abdomen and squeaks or hisses loudly, by forcing air out through its breathing holes.",
+      "If handled it releases a foul-smelling fluid from glands on its back that stains skin brown.",
+      "In late summer and autumn it lives in family groups in a hidden crack: one wingless female, two or more males and a brood of black nymphs.",
+      "Gives birth to 18-24 live young and guards them for a while."
+    ],
+    "seasonality": "Family groups with nymphs are found in late summer and autumn (species in general).",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Place a single wingless female, 3 to 4 cm long, clinging to a stem of a low fynbos shrub or restio at knee height, walking slowly with waving antennae, best in a dusk or night scene since it is nocturnal. For a late-summer or autumn scene, tuck a family group into a rock crack: one female, two winged males and a cluster of small black nymphs. Alarm reaction: abdomen tilts up with a short loud squeak. It walks and climbs; do not make it run fast or fly.",
+    "facts": [
+      {
+        "text": "Females are 30-40 mm long and wingless; males are about 29 mm and winged.",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      },
+      {
+        "text": "It has a reddish head and brown-to-black body segments with prominent yellow margins.",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      },
+      {
+        "text": "It is nocturnal and herbivorous, living on low vegetation in open fynbos in the Western Cape.",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      },
+      {
+        "text": "When alarmed it raises its abdomen and squeaks loudly, and it can release a smelly liquid that leaves a brown stain on skin.",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      },
+      {
+        "text": "It bears 18-24 live young, and late-summer and autumn family groups of a female, males and black nymphs share a hidden crack.",
+        "source": "https://en.wikipedia.org/wiki/Aptera_fusca"
+      },
+      {
+        "text": "The Grootbos Foundation's entomology team calls it the largest native cockroach of its region, with wingless females up to 40 mm and winged males up to 29 mm.",
+        "source": "https://xplorio.com/gansbaai/en/blog/general/126080/living-large-and-fierce-meet-the-table-mountain-cockroach"
+      },
+      {
+        "text": "It hisses or squeaks by forcing air through its spiracles and gives off a foul-smelling oily substance when threatened.",
+        "source": "https://xplorio.com/gansbaai/en/blog/general/126080/living-large-and-fierce-meet-the-table-mountain-cockroach"
+      },
+      {
+        "text": "19 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/428358"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aptera_fusca",
+      "https://xplorio.com/gansbaai/en/blog/general/126080/living-large-and-fierce-meet-the-table-mountain-cockroach",
+      "https://www.inaturalist.org/taxa/428358"
+    ],
+    "confidence_notes": "Mainly Wikipedia, with size and defence confirmed by a short article from the Grootbos Foundation entomology team (a Western Cape conservation foundation, published on a local tourism site). Whether winged males actually fly was not stated. The placement on shrub stems is interpretation from 'on low vegetation'."
+  },
+  {
+    "slug": "hairy-golden-orb-weaving-spider",
+    "common_name": "Hairy Golden Orb-weaving Spider",
+    "scientific_name": "Trichonephila fenestrata",
+    "inat_taxon_id": 904338,
+    "group": "arachnid",
+    "local_names": [
+      {
+        "name": "black-legged golden orb-web spider",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+      },
+      {
+        "name": "black-legged nephila",
+        "language": "English",
+        "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+      }
+    ],
+    "status_at_site": "Native to South Africa but a recent arrival on the Cape Peninsula: one compiled account says it crossed the Hottentots Holland range after 2002 and is now the most commonly seen orb-web spider on the Peninsula. Seasonal as an adult, January to about June or August. Site-level evidence is the iNaturalist count only: 18 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: hangs large orb webs between trees and shrubs, in or close to wooded areas; also found in citrus and prickly-pear orchards; sampled from all South African biomes except Desert and Succulent Karoo.",
+    "elevation_or_depth_range": "0-1,795 m above sea level in South Africa",
+    "size": {
+      "length_cm": 2.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Female body length 20-30 mm (legs not included); 2.5 cm is the middle. Males are much smaller, with no figure given. Web diameter was not found."
+    },
+    "appearance": "The female is a large, long-legged spider with black legs; the first, second and fourth pairs carry a brush of bristles on one segment (the 'hairy' of the name), while the short third pair has none. The abdomen is elongated and cream to yellow with the rear part black or blue, and the pattern varies enormously between individuals; the underside carries a 'window' pattern, which with the black legs is the key identification feature. Males are much smaller. She sits in a large orb web of golden-yellow silk.",
+    "behaviour": [
+      "Builds a large, complete orb web of golden-yellow silk strung between trees and shrubs.",
+      "The female waits in the web; the much smaller male approaches her while she is busy eating, and mating can last up to 15 hours.",
+      "Males often shed legs, which is interpreted as a counter to being eaten by the female.",
+      "Spiderlings eat one another and then disperse.",
+      "Its bite is painful but not dangerous, and bites are very unlikely.",
+      "Where it is common many webs occur close together: 30 or more can be seen on one walk at Kirstenbosch or Newlands Forest in Cape Town."
+    ],
+    "seasonality": "Seen from January to the end of June, sometimes to the end of August (compiled account; southern Africa).",
+    "conservation_status": "Least Concern on the South African (SANBI) national list because of its wide range; no global IUCN assessment found.",
+    "animation_notes": "INTERPRETATION: A fixed feature rather than a mover, for late-summer to winter scenes (January to about June). Hang a large wheel-shaped web with a yellow sheen across a gap between two shrubs or small trees in the thicket beside the path, with the female, body 2 to 3 cm and legs spanning several times that, hanging motionless head-down at the hub. Motion comes from the web: it sways and bellies in the sea breeze and glints gold in sun. The spider only flexes a leg or makes a short dash to a trapped insect. A tiny male can sit near the web edge. Several webs along one stretch of thicket are realistic.",
+    "facts": [
+      {
+        "text": "It builds large, complete, golden-yellow orb webs between trees and shrubs.",
+        "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+      },
+      {
+        "text": "In South Africa it is recorded from all provinces, from sea level to 1,795 m, and in more than 20 protected areas.",
+        "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+      },
+      {
+        "text": "Males frequently shed legs, a counter-adaptation to sexual cannibalism by females.",
+        "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+      },
+      {
+        "text": "SANBI lists it as Least Concern because of its wide range.",
+        "source": "https://en.wikipedia.org/wiki/Trichonephila_fenestrata"
+      },
+      {
+        "text": "The World Spider Catalog gives its distribution as South Africa, Lesotho and Eswatini; it was described as Nephila fenestrata in 1859 and moved to Trichonephila in 2019.",
+        "source": "https://wsc.nmbe.ch/species/22443"
+      },
+      {
+        "text": "The female's body is 20-30 mm long and the male is much smaller.",
+        "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+      },
+      {
+        "text": "The female has black legs with a brush of bristles on the first, second and fourth pairs, and an elongated cream to yellow abdomen with a black or blue rear section and very variable patterning.",
+        "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+      },
+      {
+        "text": "It is the only Nephila-type spider in the Western Cape; since 2002 it has crossed the Hottentots Holland range and become the most commonly seen orb-web spider on the Cape Peninsula.",
+        "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+      },
+      {
+        "text": "It is seen from January to the end of June or even the end of August, in or near wooded areas.",
+        "source": "https://www.jungledragon.com/specie/3362/black-legged-nephila.html"
+      },
+      {
+        "text": "18 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/904338"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trichonephila_fenestrata",
+      "https://wsc.nmbe.ch/species/22443",
+      "https://www.jungledragon.com/specie/3362/black-legged-nephila.html",
+      "https://www.inaturalist.org/taxa/904338"
+    ],
+    "confidence_notes": "Size, colour, season and the Cape Peninsula colonisation story come from a JungleDragon species page, a community photo site that compiles text from Biodiversity Explorer, EOL and Wikipedia; treat it as secondary and not peer reviewed. No web diameter or web height was found. Wikipedia says three subspecies exist elsewhere in Africa while the World Spider Catalog page lists no accepted subspecies under this name. Common names differ between the species file, Wikipedia and JungleDragon."
+  },
+  {
+    "slug": "cape-burrowing-scorpion",
+    "common_name": "Cape Burrowing Scorpion",
+    "scientific_name": "Opistophthalmus capensis",
+    "inat_taxon_id": 510190,
+    "group": "arachnid",
+    "local_names": [
+      {
+        "name": "Cape Burrower",
+        "language": "English",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "name": "burrowing scorpion; hissing scorpion (names for the genus Opistophthalmus)",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Opistophthalmus"
+      }
+    ],
+    "status_at_site": "Native and endemic to the Cape; its range runs down the coast to the Cape Peninsula, which includes this site. Site-level evidence is the iNaturalist count only: 16 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "rocks-and-cliffs",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Species in general: under rocks and debris, often on coastal dune sand. Genus-level: Opistophthalmus scorpions dig deep, elaborate burrows and stay hidden in them most of the time.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 13.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "About 13 cm long with the tail stretched out."
+    },
+    "appearance": "A stout, heavily built burrowing scorpion with broad, powerful pincers (genus-level build). The body ranges from dark brown through light brown to dark orange-yellow, with thin paler bands across the back; the legs are light yellow; the pincers are pale brown to yellow with dark tips and a dark line along the side.",
+    "behaviour": [
+      "Active on warm nights.",
+      "Spends the day hidden under rocks and debris, often on coastal dune sand.",
+      "Genus-level: digs a deep, elaborate burrow, is nervous in disposition and is rarely seen because it hides most of the time.",
+      "Mildly venomous: a sting can be painful but is not medically important."
+    ],
+    "seasonality": "Active on warm nights; months not sourced.",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Night scenes only, on warm evenings. Put one on sandy ground at the edge of the dune vegetation or beside a rock, ideally at the mouth of a burrow hole under a stone, pincers held forward and tail arched, walking a short way and then freezing or backing into the hole. By day it should not be visible, except as a reveal under a lifted stone. Never more than one in view. Body about 13 cm long including the tail.",
+    "facts": [
+      {
+        "text": "It is about 13 cm long with the tail extended.",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "text": "The body is dark brown to light brown or dark orange-yellow with thin lighter bands, and the legs are light yellow.",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "text": "The pincers are pale brown to yellow with dark tips and a dark line down the side.",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "text": "It shelters under rocks and debris, often on coastal dune sand, and is active on warm nights.",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "text": "It is classed as mildly venomous; the sting may hurt but is not medically important.",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "text": "It is endemic to the Cape, from about Lambert's Bay south along the coast to the Cape Peninsula and east to around Strand.",
+        "source": "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/"
+      },
+      {
+        "text": "Genus-level: Opistophthalmus scorpions are heavily built with broad, powerful claws, range from yellow through brown to black with legs usually paler than the body, and make deep and elaborate burrows.",
+        "source": "https://en.wikipedia.org/wiki/Opistophthalmus"
+      },
+      {
+        "text": "Genus-level: they are rarely seen because they burrow and hide most of the time.",
+        "source": "https://en.wikipedia.org/wiki/Opistophthalmus"
+      },
+      {
+        "text": "16 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/510190"
+      }
+    ],
+    "sources": [
+      "https://www.africansnakebiteinstitute.com/scorpion/cape-burrower-scorpion/",
+      "https://en.wikipedia.org/wiki/Opistophthalmus",
+      "https://www.inaturalist.org/taxa/510190"
+    ],
+    "confidence_notes": "Species-level detail comes from one source (African Snakebite Institute species page), which does not describe the burrow. Burrowing behaviour is genus-level, from Wikipedia's Opistophthalmus article, which gives no burrow depth. The two sources differ in emphasis: Wikipedia says these scorpions probably leave the burrow only to mate, while the Snakebite Institute says this species is active on warm nights and found under rocks and debris. The English Wikipedia page for the species itself did not exist when fetched."
+  },
+  {
+    "slug": "garden-locust",
+    "common_name": "Garden Locust",
+    "scientific_name": "Acanthacris ruficornis",
+    "inat_taxon_id": 132429,
+    "group": "insect",
+    "local_names": [],
+    "status_at_site": "Native; widespread in Africa south of the Sahara. Site-level evidence is the iNaturalist count only: 13 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "tree-trunks-and-branches",
+      "grass-and-low-plants",
+      "air-low"
+    ],
+    "habitat": "Species in general: on bushes and trees in open ground, especially in stands of Port Jackson willow (Acacia saligna), and in gardens; absent from very arid areas.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 6.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Large; body length about 65 mm."
+    },
+    "appearance": "A large brown grasshopper with a cream stripe running down the middle of the dark brown thorax and folded wings. The hind shins carry strong white and red spines, and the hind wings, seen in flight, are pale lemon. Nymphs are bright green, some turning brown or pink later.",
+    "behaviour": [
+      "Perches on bushes and trees rather than on bare ground.",
+      "The wings make a cracking sound in flight.",
+      "Kicks with its spiny hind legs when held; the spines can break skin.",
+      "Eats leaves, buds and flowers of various trees, and grasses.",
+      "Lays about 120 eggs in a loose pod, often in freshly turned soil."
+    ],
+    "seasonality": "Adults are common in autumn; nymphs appear in October; winter is probably spent as eggs (species in general, southern Africa).",
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Sits lengthwise along a twig or stem of a bush, head up, well camouflaged and still, about 6.5 cm long. When approached it launches into a heavy, direct flight of several metres with a dry crackle, flashing pale lemon hind wings, then drops into another bush. One at a time. Use brown adults in autumn scenes and bright green wingless nymphs on foliage from October through summer.",
+    "facts": [
+      {
+        "text": "It is a large grasshopper with a body length of about 65 mm.",
+        "source": "https://www.jungledragon.com/specie/4600/garden-locust.html"
+      },
+      {
+        "text": "Adults have a cream midline stripe on a dark brown thorax and wings, white and red spines on the hind tibiae, and pale lemon hind wings.",
+        "source": "https://www.jungledragon.com/specie/4600/garden-locust.html"
+      },
+      {
+        "text": "Nymphs are bright green and some later turn brown or pink.",
+        "source": "https://www.jungledragon.com/specie/4600/garden-locust.html"
+      },
+      {
+        "text": "It lives on bushes and trees in open ground, especially stands of Port Jackson willow, and in gardens.",
+        "source": "https://www.jungledragon.com/specie/4600/garden-locust.html"
+      },
+      {
+        "text": "Its wings make a cracking sound in flight, and it can kick hard enough with its spiny hind legs to break skin.",
+        "source": "https://www.jungledragon.com/specie/4600/garden-locust.html"
+      },
+      {
+        "text": "Adults are common in autumn and nymphs appear in October.",
+        "source": "https://www.jungledragon.com/specie/4600/garden-locust.html"
+      },
+      {
+        "text": "The subspecies A. r. ruficornis carries the name Garden Locust, and the species ranges over Africa and southern Europe.",
+        "source": "https://en.wikipedia.org/wiki/Acanthacris_ruficornis"
+      },
+      {
+        "text": "13 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/132429"
+      }
+    ],
+    "sources": [
+      "https://www.jungledragon.com/specie/4600/garden-locust.html",
+      "https://en.wikipedia.org/wiki/Acanthacris_ruficornis",
+      "https://www.inaturalist.org/taxa/132429"
+    ],
+    "confidence_notes": "The detail comes from a JungleDragon species page, a community photo site whose text cites Picker, Griffiths and Weaving's Field Guide to Insects of South Africa; treat it as secondary. The Wikipedia article is a stub with range and subspecies only."
+  },
+  {
+    "slug": "rooikrans-gall-midge",
+    "common_name": "Rooikrans Gall Midge",
+    "scientific_name": "Dasineura dielsi",
+    "inat_taxon_id": 569133,
+    "group": "insect",
+    "local_names": [],
+    "status_at_site": "Introduced on purpose in 2002 as a biological control agent against the invasive wattle rooikrans (Acacia cyclops), and now widespread in the Cape. Site-level evidence is the iNaturalist count only: 12 research-grade records within 3 km; these are almost certainly records of its galls on rooikrans rather than of the tiny fly.",
+    "where_seen": [],
+    "habitat_zones": [
+      "shrubs-and-understorey",
+      "canopy"
+    ],
+    "habitat": "Lives only on rooikrans (Acacia cyclops), an alien shrub that invades fynbos and coastal dunes: eggs are laid in the flower buds and the larvae grow inside galls that replace the seed pods.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "The adult is described only as about half the size of a mosquito. No measurement of the fly or its galls was found."
+    },
+    "appearance": "The adult is a minute, mosquito-like fly about half the size of a mosquito, which a visitor will not notice. What shows is its work: instead of seed pods, galled rooikrans flower heads carry lumpy, many-chambered growths. Gall colour and size were not described in the source fetched.",
+    "behaviour": [
+      "The female lays her eggs in the flower buds of rooikrans.",
+      "The larvae tunnel into the florets and make the developing pods grow into a gall with several chambers, where they develop.",
+      "New adults emerge a season later, completing the cycle; larvae spend the winter dormant inside the galls.",
+      "Galls form in clusters on the flower heads.",
+      "Galling cuts the tree's seed output without killing it or stunting its growth."
+    ],
+    "seasonality": "Tied to rooikrans flowering; larvae overwinter inside the galls and adults emerge about a season after egg laying. Months not sourced.",
+    "conservation_status": "Not assessed in the sources fetched (introduced biocontrol agent).",
+    "animation_notes": "INTERPRETATION: Do not animate the fly; it is too small to see. Represent the species as static detail on any rooikrans bush in the scene: clusters of knobbly galls on the twig tips where pods would otherwise hang, moving only with the branch in the wind. Model gall shape and colour from the pack's photos.",
+    "facts": [
+      {
+        "text": "The adult midge is about half the size of a mosquito.",
+        "source": "https://news.uct.ac.za/edition/-edition/2003-11-17-edition-35/-article/2003-11-17-tiny-midge-used-to-control-the-spread-of-rooikrans"
+      },
+      {
+        "text": "Females lay eggs in rooikrans flower buds, and the larvae deform the developing seed pods into galls with several chambers.",
+        "source": "https://news.uct.ac.za/edition/-edition/2003-11-17-edition-35/-article/2003-11-17-tiny-midge-used-to-control-the-spread-of-rooikrans"
+      },
+      {
+        "text": "The new generation emerges as flies a season later.",
+        "source": "https://news.uct.ac.za/edition/-edition/2003-11-17-edition-35/-article/2003-11-17-tiny-midge-used-to-control-the-spread-of-rooikrans"
+      },
+      {
+        "text": "It was released near Stellenbosch less than 18 months before November 2003, and by then galls had been found more than 500 km away, from Calvinia to George.",
+        "source": "https://news.uct.ac.za/edition/-edition/2003-11-17-edition-35/-article/2003-11-17-tiny-midge-used-to-control-the-spread-of-rooikrans"
+      },
+      {
+        "text": "The midge lowers the plant's seeding capacity without killing it or stunting its growth.",
+        "source": "https://news.uct.ac.za/edition/-edition/2003-11-17-edition-35/-article/2003-11-17-tiny-midge-used-to-control-the-spread-of-rooikrans"
+      },
+      {
+        "text": "It was released in South Africa in 2002; it destroys the flower heads of Acacia cyclops and stops seed pods forming.",
+        "source": "https://open.uct.ac.za/handle/11427/25722"
+      },
+      {
+        "text": "Larvae overwinter inside their galls, galls occur in clusters, and parasitism of the midge had reached 18.5% by the end of a 2004 study.",
+        "source": "https://open.uct.ac.za/handle/11427/25722"
+      },
+      {
+        "text": "Acacia cyclops is an invasive alien plant of fynbos and coastal dunes.",
+        "source": "https://open.uct.ac.za/handle/11427/25722"
+      },
+      {
+        "text": "12 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/569133"
+      }
+    ],
+    "sources": [
+      "https://news.uct.ac.za/edition/-edition/2003-11-17-edition-35/-article/2003-11-17-tiny-midge-used-to-control-the-spread-of-rooikrans",
+      "https://open.uct.ac.za/handle/11427/25722",
+      "https://www.inaturalist.org/taxa/569133"
+    ],
+    "confidence_notes": "Two University of Cape Town sources: a 2003 news article and the abstract of a 2004 thesis (Wheat), which spells the name Dasineura dielsii. Neither states the midge's native range, gall size or colour, or the number of generations a year. The English Wikipedia page for the species did not exist when fetched. Whether rooikrans still stands inside the Boulders section was not checked."
+  },
+  {
+    "slug": "garden-acraea",
+    "common_name": "Garden Acraea",
+    "scientific_name": "Acraea horta",
+    "inat_taxon_id": 339542,
+    "group": "insect",
+    "local_names": [],
+    "status_at_site": "Native; described as one of the commonest acraea butterflies of the Cape and one of the most common garden butterflies in South Africa. Site-level evidence is the iNaturalist count only: 10 research-grade records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "air-low",
+      "shrubs-and-understorey",
+      "canopy",
+      "buildings-and-structures"
+    ],
+    "habitat": "Gardens and other places with its larval food plants: wild peach (Kiggelaria africana), a tree widely planted in gardens and landscaping, and passion-flower vines (Passiflora).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": 5.0,
+      "weight": null,
+      "notes": "Wingspan 45-50 mm in males and 49-53 mm in females; 5.0 cm is a round middle value."
+    },
+    "appearance": "Female: forewing almost wholly see-through, hindwing light yellow to grey-yellow above and whitish below with dark spots along the margin. Male: marked like the related Acraea neobule, with the black forewing dots missing or reduced to one or two, small elongate spots along the hindwing margin, and red on the underside of the hindwing along the inner margin and marginal band. The caterpillar is brown-yellow with black cross-lines, yellow lines along the back and sides, and a black head and black barbed spines.",
+    "behaviour": [
+      "Larvae feed on Kiggelaria africana and on Passiflora and Tacsonia species.",
+      "Caterpillars are spiny, with barbed black spines, and can be so numerous that they strip a wild peach tree of its leaves.",
+      "Full-grown caterpillars leave the tree and often pupate on nearby walls and other structures, each pupa hanging from a small pad of silk.",
+      "Cuckoos are the only birds that have been seen eating the caterpillars."
+    ],
+    "seasonality": "Adults fly all year but are commoner from October to April (species in general).",
+    "conservation_status": "Least Concern (IUCN, as shown in the Wikipedia taxobox; assessment year not given there).",
+    "animation_notes": "INTERPRETATION: One to three butterflies around a tree or vine in a garden-like corner, most often from October to April. The transparent forewings of the female mean the background should show through the front wings. Dozens of spiny caterpillars can be shown feeding on the leaves of a wild peach tree, with a few crawling down the trunk, and pupae hanging head-down in a row under a wall top, fence rail or boardwalk handrail near the tree. Flight style was not sourced: take wing-beat and glide pattern from reference video.",
+    "facts": [
+      {
+        "text": "Wingspan is 45-50 mm in males and 49-53 mm in females.",
+        "source": "https://en.wikipedia.org/wiki/Acraea_horta"
+      },
+      {
+        "text": "The female's forewing is almost entirely transparent and her hindwing is light yellow to grey-yellow.",
+        "source": "https://en.wikipedia.org/wiki/Acraea_horta"
+      },
+      {
+        "text": "Adults fly throughout the year but are more common from October to April.",
+        "source": "https://en.wikipedia.org/wiki/Acraea_horta"
+      },
+      {
+        "text": "Larvae feed on Kiggelaria africana and several Passiflora species.",
+        "source": "https://en.wikipedia.org/wiki/Acraea_horta"
+      },
+      {
+        "text": "The larva is brown-yellow with black transverse lines and yellow lines, and its head and barbed spines are black.",
+        "source": "https://en.wikipedia.org/wiki/Acraea_horta"
+      },
+      {
+        "text": "It is one of the longest known and commonest acraeas of the Cape.",
+        "source": "https://en.wikipedia.org/wiki/Acraea_horta"
+      },
+      {
+        "text": "Its spiny caterpillars can occur in large numbers on wild peach, Kiggelaria africana, and defoliate the trees.",
+        "source": "https://markedwardes.substack.com/p/the-garden-acraea"
+      },
+      {
+        "text": "Fully grown larvae leave the tree and often pupate on walls and other structures nearby, each pupa hanging from a small silk pad.",
+        "source": "https://markedwardes.substack.com/p/the-garden-acraea"
+      },
+      {
+        "text": "Only cuckoos have been observed feeding on the larvae.",
+        "source": "https://markedwardes.substack.com/p/the-garden-acraea"
+      },
+      {
+        "text": "10 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/339542"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Acraea_horta",
+      "https://markedwardes.substack.com/p/the-garden-acraea",
+      "https://www.inaturalist.org/taxa/339542"
+    ],
+    "confidence_notes": "Description and measurements are from Wikipedia, whose text is an old museum-style description; it does not state the male's ground colour in plain words or describe flight, so check male colour against the pack's photos. Caterpillar and pupa behaviour comes from a newsletter post by Mark Edwardes, a pest-control consultant, who cites Claassens (2007); treat it as secondary. Whether wild peach trees grow at Boulders was not checked."
+  },
+  {
+    "slug": "gasflame-nudibranch",
+    "common_name": "Gasflame Nudibranch",
+    "scientific_name": "Bonisa nakaza",
+    "inat_taxon_id": 631977,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native and endemic to South Africa. The most-recorded invertebrate near the site on iNaturalist: 664 research-grade records within 3 km, which reflects heavy diver photography of the Simon's Town reefs as much as abundance.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs"
+    ],
+    "habitat": "Species in general: on reef from the bottom edge of the intertidal zone down to at least 30 m, where its bryozoan food grows. Mobile, crawling on the reef surface.",
+    "elevation_or_depth_range": "Lowest intertidal to at least 30 m depth",
+    "size": {
+      "length_cm": 6.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Usually 50-80 mm long, sometimes up to 120 mm (Wikipedia); the Sea Slug Forum gives growth to 10 cm. 6.5 cm is the middle of the usual range."
+    },
+    "appearance": "A large sea slug whose back is densely covered in finger-like projections (cerata). Colour varies a lot: commonly a translucent to yellow-orange body with cerata that are yellow at the base and shade to blue toward the tip; other animals are pale with orange tips, salmon with brown tips, or black with blue tips. The head tentacles (rhinophores) are ridged and match the body colour.",
+    "behaviour": [
+      "Feeds on bryozoans; the Sea Slug Forum names the heavily calcified bryozoan Tubucellaria levinseni.",
+      "Lays a globular, tightly folded egg mass, usually cream and sometimes pinkish, attached to branching animals such as sea fans.",
+      "Lives from the lower edge of the shore down to at least 30 m."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Underwater only, never in a drying rock pool. Place single animals, 5 to 8 cm long, on rock walls and boulder sides among bryozoan and seaweed turf. It glides forward very slowly on its foot, a body length in tens of seconds, while the crowded cerata sway back and forth together with each passing surge like a tiny field of grass. Vary the colour forms between individuals. An egg mass can be shown as a cream, ruffled ball on a sea fan.",
+    "facts": [
+      {
+        "text": "It is usually 50-80 mm long but can reach 120 mm.",
+        "source": "https://en.wikipedia.org/wiki/Bonisa_nakaza"
+      },
+      {
+        "text": "Colour is highly variable: pale with orange ceratal tips, yellow with blue tips, salmon with brown tips, or black with blue tips.",
+        "source": "https://en.wikipedia.org/wiki/Bonisa_nakaza"
+      },
+      {
+        "text": "It is endemic to South Africa, from the Atlantic coast of the Cape Peninsula to Port Elizabeth, from the intertidal border to at least 30 m.",
+        "source": "https://en.wikipedia.org/wiki/Bonisa_nakaza"
+      },
+      {
+        "text": "Its egg mass is globular and highly convoluted, usually cream, and is normally attached to branched organisms such as gorgonian sea fans.",
+        "source": "https://en.wikipedia.org/wiki/Bonisa_nakaza"
+      },
+      {
+        "text": "The cerata are commonly yellow at the base with blue toward the tip, and the body ranges from translucent clear to yellow-orange.",
+        "source": "https://www.seaslugforum.net/find/boninaka"
+      },
+      {
+        "text": "It eats the heavily calcified bryozoan Tubucellaria levinseni.",
+        "source": "https://www.seaslugforum.net/find/boninaka"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "664 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/631977"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bonisa_nakaza",
+      "https://www.seaslugforum.net/find/boninaka",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/631977"
+    ],
+    "confidence_notes": "Maximum size differs between sources (120 mm on Wikipedia, 10 cm on the Sea Slug Forum). Crawling speed and reaction to surge are interpretation; no source fetched describes movement. No source names it at a specific spot at Boulders. Wikipedia notes the alternative name Janolus nakaza."
+  },
+  {
+    "slug": "spiny-starfish",
+    "common_name": "Spiny Starfish",
+    "scientific_name": "Marthasterias africana",
+    "inat_taxon_id": 700203,
+    "group": "marine invertebrate",
+    "local_names": [
+      {
+        "name": "spiny sea star",
+        "language": "English",
+        "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+      }
+    ],
+    "status_at_site": "Native. Very frequently recorded near the site on iNaturalist: 644 research-grade records within 3 km (the evidence for abundance here is that count only).",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs",
+      "water-edge"
+    ],
+    "habitat": "From the lower limit of the intertidal zone down to the shelf edge at about 200 m; for the genus, on rock and on sheltered soft bottoms. Mobile, creeping over the bottom.",
+    "elevation_or_depth_range": "Lower limit of the intertidal zone to about 200 m depth",
+    "size": {
+      "length_cm": 25.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Diameter across the arms. An aquarium-trade encyclopedia gives 20-25 cm for M. africana. Cape Town's Two Oceans Aquarium gives a usual 25-30 cm and a maximum of 70 cm, but under the name M. glacialis, so those may be European figures. 25 cm is where the two usual ranges meet."
+    },
+    "appearance": "A large starfish with a small central disc and five long, slender, tapering, spiny arms. The Cape Town aquarium describes it as usually brownish-orange or greenish-grey with yellow, red or purple arm tips. South African animals carry either many irregularly placed spines or only two rows of spines along each arm, unlike the three regular rows of the European species.",
+    "behaviour": [
+      "A predator that feeds mostly on molluscs such as snails, oysters and clams.",
+      "Feeds by clamping onto prey and pushing its stomach out through its mouth to digest the prey outside its body.",
+      "Mostly solitary, but gathers in groups at certain times of year to feed.",
+      "Can shed an arm under stress and regrow it.",
+      "Its colouring blends into sand and rock."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: The big, obvious starfish of the scene. Place animals 20 to 30 cm across flat on rock faces, in gullies between the granite boulders and on sand at the foot of the reef, mostly underwater, with an occasional one in a deep low-tide pool. Movement is a barely visible creep on tube feet; the arm tips curl and feel ahead, and the body does not sway in the surge. A feeding pose is the animal humped up over a shellfish. Usually one or two in view; a loose group of several on a shellfish patch is also realistic.",
+    "facts": [
+      {
+        "text": "The spiny sea star has five slender arms on a small central disc and is usually about 25-30 cm across, though it can reach 70 cm (figures given under the name Marthasterias glacialis).",
+        "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+      },
+      {
+        "text": "It is usually brownish-orange or greenish-grey with yellow, red or purple arm tips.",
+        "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+      },
+      {
+        "text": "It eats mostly molluscs and digests them by pushing its stomach out over the prey.",
+        "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+      },
+      {
+        "text": "It is mostly solitary but forms feeding groups at certain times of year, and it can drop and regrow arms.",
+        "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+      },
+      {
+        "text": "A University of Cape Town study of 78 Cape Peninsula animals found South African Marthasterias genetically distinct from European M. glacialis (about 4% in COI) and proposed the name Marthasterias africana for it.",
+        "source": "https://open.uct.ac.za/items/74a1bd4d-2c58-4c80-91a8-1bbb58dfb8ca"
+      },
+      {
+        "text": "European M. glacialis has three regular rows of spines per arm, whereas the South African form has many irregular spines or only two rows per arm.",
+        "source": "https://open.uct.ac.za/items/74a1bd4d-2c58-4c80-91a8-1bbb58dfb8ca"
+      },
+      {
+        "text": "The genus lives on both rock and sheltered muddy bottoms down to about 200 m (stated for M. glacialis).",
+        "source": "https://en.wikipedia.org/wiki/Marthasterias_africana"
+      },
+      {
+        "text": "A marine-aquarium encyclopedia lists Marthasterias africana (Mueller and Troschel, 1842) as endemic to South Africa, 20-25 cm across, living from the lower limit of the intertidal zone to about 200 m and eating clams and carrion.",
+        "source": "https://en.reeflex.net/tiere/17283_Marthasterias_africana.htm"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "644 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/700203"
+      }
+    ],
+    "sources": [
+      "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know",
+      "https://open.uct.ac.za/items/74a1bd4d-2c58-4c80-91a8-1bbb58dfb8ca",
+      "https://en.wikipedia.org/wiki/Marthasterias_africana",
+      "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa",
+      "https://en.reeflex.net/tiere/17283_Marthasterias_africana.htm",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/700203"
+    ],
+    "confidence_notes": "Taxonomy is unsettled between sources. iNaturalist and the UCT thesis (Wright 2013) use Marthasterias africana; Wikipedia's list of South African echinoderms and the Two Oceans Aquarium still call it M. glacialis; the Wikipedia genus page reached from 'Marthasterias africana' names the South Atlantic species M. capensis. The only size and depth figures given under the name M. africana come from Reeflex, an aquarium hobbyist encyclopedia (20-25 cm, lower intertidal to about 200 m); the aquarium and Wikipedia figures were published for M. glacialis and may describe European animals, so check scale against the pack's photos. Kelp-forest occurrence at this site is assumed from the record count, not sourced. No fetched source describes its speed or how it behaves in surge."
+  },
+  {
+    "slug": "cape-sea-urchin",
+    "common_name": "Cape Sea Urchin",
+    "scientific_name": "Parechinus angulosus",
+    "inat_taxon_id": 553172,
+    "group": "marine invertebrate",
+    "local_names": [
+      {
+        "name": "Cape urchin",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa"
+      }
+    ],
+    "status_at_site": "Native. 429 research-grade iNaturalist records within 3 km (the only site-level evidence). Its numbers on the south-western Cape coast crashed in some areas after 1994 when rock lobsters increased.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs",
+      "water-edge"
+    ],
+    "habitat": "Species in general: rock pools throughout the Western and Eastern Cape, the flatter parts of rocky reefs, and in vast numbers on shallow reefs inside kelp forests. Mobile but slow, living on the rock surface.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 6.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shell (test) up to 60 mm across (maximum); spines short, no longer than a fifth of the test diameter, so at most about 12 mm."
+    },
+    "appearance": "A round urchin densely covered in short, sharp spines. Typically the shell is green and the spines purple, but animals may be purple, green, red or pale off-white.",
+    "behaviour": [
+      "Grazes on seaweed and on drifting kelp and algal debris.",
+      "Lives in dense aggregations on shallow reef; it was once so thick on the south-western Cape shore that walking to the water at low tide meant treading on urchins.",
+      "Juvenile abalone shelter under its spines from octopus, klipfish and rock lobster; almost all young abalone choose an urchin over a rock.",
+      "Its grazing keeps newly settled kelp plants in check.",
+      "Eaten by West Coast rock lobster; where lobsters increased after 1994 urchins almost disappeared within two years.",
+      "Its density affects how well kelp settles."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Scatter groups of 5 to 20 urchins, up to 6 cm across, over flat and gently sloping rock, in hollows and along crevice edges, in low-tide pools and on shallow reef under kelp. Mix purple, green, red and pale animals in one group. They look static; add life with slow waving of spines and, in close-up, fine tube feet reaching out. They hold firm in the surge and do not roll. A small abalone shell peeping from under an urchin is a sourced detail.",
+    "facts": [
+      {
+        "text": "The test grows to 60 mm across and the spines are short and sharp, no more than 20% of the test diameter.",
+        "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+      },
+      {
+        "text": "The test is usually green and the spines usually purple, with green, red or off-white variants.",
+        "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+      },
+      {
+        "text": "It grazes on seaweeds and is abundant on flatter areas of rocky reef in the Cape.",
+        "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+      },
+      {
+        "text": "It shelters juvenile abalone and its density influences kelp settlement; West Coast rock lobster prey on it.",
+        "source": "https://en.wikipedia.org/wiki/Parechinus_angulosus"
+      },
+      {
+        "text": "It lives in vast numbers on shallow reefs within kelp forests and feeds on kelp and algal debris.",
+        "source": "https://www.aquarium.co.za/animals/cape-sea-urchin"
+      },
+      {
+        "text": "In 1994, after rock lobster numbers rose, urchins became virtually extinct in some areas within two years, leaving juvenile abalone exposed.",
+        "source": "https://www.aquarium.co.za/animals/cape-sea-urchin"
+      },
+      {
+        "text": "It is found in rock pools throughout the Western and Eastern Cape, grows to 6 cm, and has spines that are most often purple but can be green, red or cream.",
+        "source": "https://oceanadventures.co.za/colourful-cape-sea-urchins"
+      },
+      {
+        "text": "Almost all juvenile abalone shelter beneath an urchin rather than under a rock.",
+        "source": "https://oceanadventures.co.za/colourful-cape-sea-urchins"
+      },
+      {
+        "text": "A pale 'albino' Cape urchin is listed among the top rock-pool finds at the Dalebrook Marine Sanctuary on the False Bay shore.",
+        "source": "https://saveourseas.com/sosf-shark-education-centre/top-10-rock-pool-finds/"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "429 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/553172"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parechinus_angulosus",
+      "https://www.aquarium.co.za/animals/cape-sea-urchin",
+      "https://oceanadventures.co.za/colourful-cape-sea-urchins",
+      "https://saveourseas.com/sosf-shark-education-centre/top-10-rock-pool-finds/",
+      "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/553172"
+    ],
+    "confidence_notes": "Depth range was not given in the sources fetched. Rock-pool occurrence is sourced for the Cape in general (a tour operator's referenced blog article, Ocean Blue Adventures) and for Dalebrook on the False Bay shore north of the site (Save Our Seas Foundation), not for Boulders itself. Any habit of holding shell fragments over itself was not found in a fetched source, so it is left out; unverified."
+  },
+  {
+    "slug": "false-plum-anemone",
+    "common_name": "False Plum Anemone",
+    "scientific_name": "Pseudactinia flagellifera",
+    "inat_taxon_id": 632451,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native. 387 research-grade iNaturalist records within 3 km (the only site-level evidence).",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs",
+      "water-edge"
+    ],
+    "habitat": "Species in general: from the low to mid intertidal zone of rocky shores down to 35 m. Attached by its base, but able to shift position slowly.",
+    "elevation_or_depth_range": "Intertidal to 35 m depth",
+    "size": {
+      "length_cm": 20.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 20 cm in diameter (maximum, across the open animal)."
+    },
+    "appearance": "A big anemone with a smooth orange, yellow or red column and a crown of pale yellow tentacles that often have mauve or purple tips. It cannot easily pull its tentacles in, so it normally looks open. The mouth is round and raised, sometimes on a striped disc, and rows of small round knobs (spherules) sit just outside the tentacles.",
+    "behaviour": [
+      "Feeds mostly on molluscs; a tide-pool guide lists mussels and crustaceans.",
+      "Moves slowly.",
+      "Defends its space by stinging unrelated neighbouring anemones with its spherules.",
+      "Cannot easily retract its tentacles.",
+      "Reported to give people a serious sting."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Fix single anemones, up to 20 cm across, to rock: in shaded pools and gullies at the low-tide mark and on boulder sides underwater. Keep the tentacles open. The animation is tentacle motion: the whole crown streams one way and then back with each surge, tips trailing. Leave a clear gap between neighbours, since it fights other anemones. No crawling at any visible speed.",
+    "facts": [
+      {
+        "text": "It reaches 20 cm in diameter and has a smooth column that may be orange, yellow or red.",
+        "source": "https://en.wikipedia.org/wiki/Pseudactinia_flagellifera"
+      },
+      {
+        "text": "Its tentacle tips are often mauve and it cannot easily retract its tentacles.",
+        "source": "https://en.wikipedia.org/wiki/Pseudactinia_flagellifera"
+      },
+      {
+        "text": "It lives from the intertidal zone down to 35 m and eats mostly molluscs.",
+        "source": "https://en.wikipedia.org/wiki/Pseudactinia_flagellifera"
+      },
+      {
+        "text": "It moves slowly and stings genetically unrelated anemones with the small round spherules outside its tentacles to defend territory.",
+        "source": "https://en.wikipedia.org/wiki/Pseudactinia_flagellifera"
+      },
+      {
+        "text": "It is found around southern Africa from Luderitz to Durban, and also around Madeira.",
+        "source": "https://en.wikipedia.org/wiki/Pseudactinia_flagellifera"
+      },
+      {
+        "text": "The Cape Peninsula and False Bay species list includes it, with the range Luderitz to Durban.",
+        "source": "https://en.wikipedia.org/wiki/List_of_marine_invertebrates_of_the_Cape_Peninsula_and_False_Bay"
+      },
+      {
+        "text": "A tide-pooling guide for Mossel Bay places it in the low to mid intertidal zone and describes a red or orange column with pale yellow, purple-tipped tentacles that cannot readily retract.",
+        "source": "https://www.oceans-research.com/south-african-tide-pooling-guide-part-1/"
+      },
+      {
+        "text": "The same guide gives its diet as mussels and crustaceans and calls it the most toxic of the local anemones.",
+        "source": "https://www.oceans-research.com/south-african-tide-pooling-guide-part-1/"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "387 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/632451"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pseudactinia_flagellifera",
+      "https://en.wikipedia.org/wiki/List_of_marine_invertebrates_of_the_Cape_Peninsula_and_False_Bay",
+      "https://www.oceans-research.com/south-african-tide-pooling-guide-part-1/",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/632451"
+    ],
+    "confidence_notes": "Wikipedia plus a 2018 tide-pooling guide by Oceans Research, a marine research and training organisation, written for Mossel Bay on the south coast rather than for False Bay. The type of rock surface, pool versus open reef, and tentacle count were not given. The 20 cm figure is a maximum. The 'most toxic' claim is that guide's wording and was not checked elsewhere."
+  },
+  {
+    "slug": "black-nudibranch",
+    "common_name": "Black Nudibranch",
+    "scientific_name": "Tambja capensis",
+    "inat_taxon_id": 627338,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native and endemic to South Africa. 332 research-grade iNaturalist records within 3 km (the only site-level evidence).",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs"
+    ],
+    "habitat": "Species in general: on reef from the shallow subtidal (one source says intertidal) to at least 30 m, on and near the bushy bryozoans it eats. Mobile crawler.",
+    "elevation_or_depth_range": "Shallow subtidal (intertidal in one source) to at least 30 m depth",
+    "size": {
+      "length_cm": 8.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 80 mm long (maximum); described as large and deep-bodied."
+    },
+    "appearance": "A large, deep-bodied sea slug that is uniformly blue-black with a bright turquoise line around the margin; some animals are brownish with a purple line. The feathery gills on the back and the head tentacles (rhinophores) are black.",
+    "behaviour": [
+      "Feeds on tree-like (arborescent) bryozoans.",
+      "Lays a bright yellow egg ribbon coiled like a rose."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Underwater only. One animal, up to 8 cm, crawling slowly over reef or sitting on a tuft of bushy bryozoan, which looks like a tiny shrub. The body is too solid to wave; only the tuft of gills on its back flutters gently in the surge. The turquoise margin should catch the light against the dark body. A bright yellow rosette of eggs on nearby rock is a sourced detail.",
+    "facts": [
+      {
+        "text": "It grows to 80 mm and is blue-black with a bright turquoise marginal line; some are brownish with a purple line.",
+        "source": "https://en.wikipedia.org/wiki/Tambja_capensis"
+      },
+      {
+        "text": "Its gills and rhinophores are black.",
+        "source": "https://en.wikipedia.org/wiki/Tambja_capensis"
+      },
+      {
+        "text": "It is endemic to South Africa, from the Atlantic coast of the Cape Peninsula to Port Elizabeth, from the shallow subtidal to at least 30 m.",
+        "source": "https://en.wikipedia.org/wiki/Tambja_capensis"
+      },
+      {
+        "text": "It eats tree-like bryozoans and its egg ribbon is a bright yellow rose-like spiral.",
+        "source": "https://en.wikipedia.org/wiki/Tambja_capensis"
+      },
+      {
+        "text": "The Sea Slug Forum describes it as uniformly black with a blue-green mantle margin, living from the intertidal to 30 m and feeding on arborescent bryozoans.",
+        "source": "https://seaslugforum.net/find/tambcape"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "332 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/627338"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tambja_capensis",
+      "https://seaslugforum.net/find/tambcape",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/627338"
+    ],
+    "confidence_notes": "Upper depth limit differs slightly (shallow subtidal on Wikipedia, intertidal on the Sea Slug Forum). The bryozoan species eaten was not named. Movement is interpretation."
+  },
+  {
+    "slug": "common-octopus",
+    "common_name": "Common Octopus",
+    "scientific_name": "Octopus vulgaris",
+    "inat_taxon_id": 49315,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native. 307 research-grade iNaturalist records within 3 km. The film My Octopus Teacher followed a wild common octopus in a kelp forest in False Bay near Simon's Town, the same stretch of coast as this site.",
+    "where_seen": [
+      "Kelp forest in False Bay near Simon's Town (film location of My Octopus Teacher; exact spot not published)",
+      "Rock pools of the False Bay shore: recorded hiding under a rock at Dalebrook Marine Sanctuary, north of the site"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs",
+      "water-edge"
+    ],
+    "habitat": "Species in general: the floor of shallow, rocky coastal water, living in crevices and holes; rarely deeper than 200 m. Mobile; territorial about its shelter.",
+    "elevation_or_depth_range": "Shallow water to about 200 m depth",
+    "size": {
+      "length_cm": 25.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to 9 kg; nearly 6 kg at maturity according to the Two Oceans Aquarium",
+      "notes": "length_cm is the maximum mantle (body) length, 25 cm. Arms reach up to 1 m. These are maxima for the species; no local measurement was found."
+    },
+    "appearance": "Soft-bodied with a bag-like mantle and eight arms. Usually greyish-brown, but it changes colour and skin texture in an instant, from smooth and white to bumpy and black to red with raised horn-like points, matching its surroundings.",
+    "behaviour": [
+      "Shelters in a crevice or hole with as little of its body showing as possible, and defends that shelter.",
+      "Gets about mostly by crawling over the bottom on its arms; it can jet-swim but does so only in short bursts.",
+      "Hunts at dusk.",
+      "Eats crabs, rock lobsters and shellfish such as bivalves, breaking shells with its beak.",
+      "Changes colour and skin texture to blend in.",
+      "In False Bay, pyjama sharks hunt it, and one filmed animal escaped by clinging to a shark's back.",
+      "Short-lived: one to two years, or two to three by another source; it breeds once, and the filmed False Bay female died while tending her eggs."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, assessed 2018, as cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION: Give it a den: a hole under a boulder or a crevice in the granite, with only the eyes and a coil of arm showing by day, skin mottled to match the rock. For an active loop, mostly at dusk, it pours out of the den and flows over the reef on its arms, body low, colour and texture shifting as it crosses sand, rock and seaweed; it stops, spreads its arm web over a small rock to trap a crab, then returns. A startled animal blanches and jets backwards a metre or two with arms trailing. One animal only. Small ones can also appear in low-tide pools.",
+    "facts": [
+      {
+        "text": "The mantle reaches 25 cm, the arms up to 1 m, and weight up to 9 kg.",
+        "source": "https://en.wikipedia.org/wiki/Common_octopus"
+      },
+      {
+        "text": "It prefers the floor of shallow rocky coastal waters, seldom deeper than 200 m.",
+        "source": "https://en.wikipedia.org/wiki/Common_octopus"
+      },
+      {
+        "text": "It mostly crawls along the seabed and uses jet propulsion only occasionally, and it hunts at dusk.",
+        "source": "https://en.wikipedia.org/wiki/Common_octopus"
+      },
+      {
+        "text": "Favoured prey are crabs, lobsters and bivalves; it lives one to two years.",
+        "source": "https://en.wikipedia.org/wiki/Common_octopus"
+      },
+      {
+        "text": "The Two Oceans Aquarium describes it as typically greyish-brown but able to go from smooth white to bumpy black to red with horns.",
+        "source": "https://aquarium.co.za/animals/common-octopus"
+      },
+      {
+        "text": "It lives in crevices and holes, is fiercely territorial, and at maturity has arms approaching a metre and weighs nearly 6 kg.",
+        "source": "https://aquarium.co.za/animals/common-octopus"
+      },
+      {
+        "text": "My Octopus Teacher was filmed from 2018 in a cold kelp forest in False Bay near Simon's Town and shows a wild common octopus using a den, regrowing a lost arm and evading pyjama sharks.",
+        "source": "https://en.wikipedia.org/wiki/My_Octopus_Teacher"
+      },
+      {
+        "text": "A common octopus hiding under a rock is one of the Save Our Seas Foundation's top ten rock-pool finds at Dalebrook Marine Sanctuary in False Bay.",
+        "source": "https://saveourseas.com/sosf-shark-education-centre/top-10-rock-pool-finds/"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "307 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/49315"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Common_octopus",
+      "https://aquarium.co.za/animals/common-octopus",
+      "https://en.wikipedia.org/wiki/My_Octopus_Teacher",
+      "https://saveourseas.com/sosf-shark-education-centre/top-10-rock-pool-finds/",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/49315"
+    ],
+    "confidence_notes": "Lifespan differs between sources (1-2 years on Wikipedia, 2-3 years at the aquarium), as does weight. Size figures are world maxima; local shallow-water animals are smaller and no local measurement was found. Not checked: whether South African animals are treated as a separate lineage within the Octopus vulgaris species complex. The film location is 'near Simon's Town', not Boulders itself."
+  },
+  {
+    "slug": "crowned-nudibranch",
+    "common_name": "Crowned Nudibranch",
+    "scientific_name": "Polycera capensis",
+    "inat_taxon_id": 418370,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native to southern Africa (and introduced to eastern Australia). 273 research-grade iNaturalist records within 3 km. A Sea Slug Forum record photographed it just outside the Simon's Town harbour wall, close to this site, and a local diver called it one of the commoner species on Cape Peninsula dives.",
+    "where_seen": [
+      "Just outside the Simon's Town harbour wall, about 15 m deep (January 2003 photo record; near the site, not at Boulders itself)"
+    ],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs"
+    ],
+    "habitat": "Species in general: on reef, wrecks and other hard surfaces from the intertidal zone to 35 m, on its food, bushy Bugula bryozoans. Mobile crawler.",
+    "elevation_or_depth_range": "Intertidal to 35 m depth",
+    "size": {
+      "length_cm": 5.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "May reach 50 mm total length (maximum); many photographed animals are 25-40 mm."
+    },
+    "appearance": "A smooth-bodied sea slug with a white or grey ground colour, usually striped lengthwise in black and yellow or orange, though some are nearly plain white. Six yellow projections stand on the head, and another yellow pair flanks the gills. The gills and head tentacles are black or dark grey, the gills tipped vivid yellow.",
+    "behaviour": [
+      "Feeds on bushy bryozoans of the genus Bugula, usually Bugula dentata.",
+      "Often found in groups on a colony of its food bryozoan; a lone animal is unusual.",
+      "Lays a wavy white collar-shaped egg ribbon.",
+      "Spreads on fouled ship hulls, which is how it is thought to have reached Australia."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN assessment found in the sources fetched.",
+    "animation_notes": "INTERPRETATION: Underwater only. Show two to five animals, 3 to 5 cm long, together on one small bush of bryozoan on a rock wall or jetty pile, each creeping slowly along a branch or rasping at it. The bryozoan tuft and the slugs' gill plumes sway with the surge; the slugs themselves cling tight. Include one paler individual for the natural variation.",
+    "facts": [
+      {
+        "text": "It may reach 50 mm in length and has a white or grey ground colour, usually with black, yellow or orange stripes.",
+        "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+      },
+      {
+        "text": "It has six yellow projections on the head and a pair of yellow projections beside the gills.",
+        "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+      },
+      {
+        "text": "It lives from the intertidal zone to 35 m and feeds on Bugula bryozoans; its egg ribbon is a wavy white collar.",
+        "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+      },
+      {
+        "text": "Its native range runs from Luderitz in Namibia to Port Alfred, and it has been introduced to eastern Australia, first around Sydney in the 1920s.",
+        "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+      },
+      {
+        "text": "A DNA study found that animals identified as this species include a second species, the twin-crowned nudibranch.",
+        "source": "https://en.wikipedia.org/wiki/Polycera_capensis"
+      },
+      {
+        "text": "It was photographed just outside the Simon's Town harbour wall at about 15 m in January 2003.",
+        "source": "https://www.seaslugforum.net/showall/polycape"
+      },
+      {
+        "text": "A Cape diver reported it as one of the more common species, seen on nearly every dive on wrecks at 10-20 m.",
+        "source": "https://www.seaslugforum.net/showall/polycape"
+      },
+      {
+        "text": "It is often found in groups on its usual food, the arborescent bryozoan Bugula dentata.",
+        "source": "https://www.seaslugforum.net/showall/polycape"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "273 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/418370"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Polycera_capensis",
+      "https://www.seaslugforum.net/showall/polycape",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/418370"
+    ],
+    "confidence_notes": "Some local records may belong to the look-alike twin-crowned nudibranch, which DNA work split from this species. The Simon's Town and 'commonest' statements are individual divers' reports on the Sea Slug Forum, not surveys. The group-living note comes from Australian observations."
+  },
+  {
+    "slug": "common-featherstar",
+    "common_name": "Common Feather Star",
+    "scientific_name": "Comanthus wahlbergii",
+    "inat_taxon_id": 348191,
+    "group": "marine invertebrate",
+    "local_names": [],
+    "status_at_site": "Native; False Bay is the western end of its stated range (False Bay to Mozambique). A video survey of False Bay found it mainly on reef, where it makes up a large share of the animal cover on some reefs. 267 research-grade iNaturalist records within 3 km.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater",
+      "rocks-and-cliffs"
+    ],
+    "habitat": "A bottom-living suspension feeder attached to hard reef, from the intertidal zone to 47 m (another database gives 1-103 m). In False Bay it lives mainly on reef rather than sand, is especially abundant on complex reefs, and was commonly recorded at 16-30 m.",
+    "elevation_or_depth_range": "Intertidal to 47 m depth (SeaLifeBase gives 1-103 m)",
+    "size": {
+      "length_cm": 8.0,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is arm length: up to 8 cm (maximum), from an aquarium-trade encyclopedia. No overall diameter was given."
+    },
+    "appearance": "A feather star: a small central body bearing usually 10 to 22 feathery, blunt-tipped arms. Colour varies from animal to animal and can be mottled (variegated); one source lists white, pink, blue and orange forms.",
+    "behaviour": [
+      "A suspension feeder, catching food particles from the passing water with its arms.",
+      "Described in the False Bay survey as a sessile reef animal attached to hard bottom that competes for space with other attached animals.",
+      "Occurs in large numbers together: it dominated the animal counts at the southern ends of False Bay in a video survey.",
+      "Eaten by reef fish (feather stars in general).",
+      "Lives on the bottom as an adult; for feather stars in general the larva swims freely and then settles through a stalked stage."
+    ],
+    "seasonality": null,
+    "conservation_status": "No IUCN category shown for it on SeaLifeBase; no assessment found.",
+    "animation_notes": "INTERPRETATION: Underwater only. Perch feather stars on rock ledges, boulder tops and wall faces, arms spread upward and outward like a loose bunch of feathers. This is the most wave-driven animal on the list: every arm bends and recoils with each surge, slightly out of step with its neighbours, and arms can curl in when the water is rough. Use many together, in mixed colours, since it is recorded in large numbers on False Bay reefs: a ledge can carry a dozen or more side by side. Arms are up to 8 cm long, so a spread animal is at most roughly 15 cm across.",
+    "facts": [
+      {
+        "text": "It usually has 10 to 22 blunt-tipped arms and is variably coloured, sometimes variegated.",
+        "source": "https://en.wikipedia.org/wiki/Comanthus_wahlbergii"
+      },
+      {
+        "text": "It is known from False Bay to Mozambique and from Vema Seamount in the South Atlantic, from the intertidal zone to 47 m.",
+        "source": "https://en.wikipedia.org/wiki/Comanthus_wahlbergii"
+      },
+      {
+        "text": "SeaLifeBase lists it as a benthic suspension feeder with a depth range of 1-103 m.",
+        "source": "https://www.sealifebase.org/summary/138828"
+      },
+      {
+        "text": "Its common name in the South African echinoderm list is common feather star.",
+        "source": "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa"
+      },
+      {
+        "text": "An aquarium encyclopedia gives it 10-20 arms up to 8 cm long, and colours from white to pink, blue or orange.",
+        "source": "https://fr.reeflex.net/tiere/9378_Comanthus_wahlbergii.htm"
+      },
+      {
+        "text": "A 2014 baited-video survey of False Bay found it mainly on reef (average abundance 9.86 on reef against 1.68 on sand) and commonly at 16-30 m.",
+        "source": "https://open.uct.ac.za/bitstream/handle/11427/12728/thesis_sci_2014_carr_i.pdf?sequence=1"
+      },
+      {
+        "text": "In that survey it dominated the zones at the southern tips of the bay and made up a large proportion of the biomass on the reefs the thesis labels TMS (Table Mountain Sandstone).",
+        "source": "https://open.uct.ac.za/bitstream/handle/11427/12728/thesis_sci_2014_carr_i.pdf?sequence=1"
+      },
+      {
+        "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+        "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+      },
+      {
+        "text": "267 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+        "source": "https://www.inaturalist.org/taxa/348191"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Comanthus_wahlbergii",
+      "https://www.sealifebase.org/summary/138828",
+      "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa",
+      "https://fr.reeflex.net/tiere/9378_Comanthus_wahlbergii.htm",
+      "https://open.uct.ac.za/bitstream/handle/11427/12728/thesis_sci_2014_carr_i.pdf?sequence=1",
+      "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+      "https://www.inaturalist.org/taxa/348191"
+    ],
+    "confidence_notes": "Arm length and colours come from Reeflex, an aquarium hobbyist encyclopedia that describes the species across its Indo-Pacific range, so local False Bay animals may differ; check colour against the pack's photos. Arm count differs slightly (10-22 on Wikipedia, 10-20 on Reeflex), and depth range differs between Wikipedia (to 47 m) and SeaLifeBase (1-103 m). The False Bay abundance figures are relative counts from baited video in an honours thesis (Carr 2014), which says crinoids were underestimated. No source describes how it grips the rock or whether it crawls or swims, so the arm-swaying description is interpretation."
+  }
+]

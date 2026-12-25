@@ -1,0 +1,1017 @@
+[
+  {
+    "slug": "african-penguin",
+    "common_name": "African Penguin",
+    "scientific_name": "Spheniscus demersus",
+    "inat_taxon_id": 3813,
+    "group": "bird",
+    "local_names": [
+      {"name": "pikkewyn", "language": "Afrikaans", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"},
+      {"name": "nombombiyane", "language": "isiXhosa", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"},
+      {"name": "jackass penguin", "language": "English (older name, from the donkey-like bray)", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"name": "Cape penguin; black-footed penguin", "language": "English", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"}
+    ],
+    "status_at_site": "Native resident and the reason the site exists: a breeding colony inside the Boulders section of Table Mountain National Park, with birds ashore in every month. SANParks' June 2026 census found about 790 breeding pairs (698 in 2025), roughly 2,528 birds (https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626). By far the most recorded bird here: 3,160 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/3813).",
+    "where_seen": [
+      "Foxy Beach",
+      "boardwalks through the dunes and vegetation at Foxy Beach",
+      "main walkway beside the colony (fenced nesting area)",
+      "Boulders Beach",
+      "rock between Foxy Beach and Boulders Beach",
+      "seaward side of Willis Walk",
+      "Middle Beach (closed to visitors)",
+      "outside the park fences in Simon's Town"
+    ],
+    "habitat_zones": ["mudflat-or-beach", "rocks-and-cliffs", "water-edge", "open-water", "underwater", "shrubs-and-understorey", "ground-and-leaf-litter", "boardwalk-and-trail-edge"],
+    "habitat": "At the site: small sandy coves sheltered by big granite boulders on the False Bay shore, backed by dunes and coastal thicket where the birds nest in burrows, under bushes and in nest boxes (https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony ; https://www.capetown.travel/?p=140780 ; https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). Species in general: coastal shrubland and shore for breeding, inshore and open sea for feeding (https://www.iucnredlist.org/species/22697810/256021744).",
+    "elevation_or_depth_range": "On land from sea level to about 50 m; at sea from the surface to 130 m deep (https://www.iucnredlist.org/species/22697810/256021744). Usual dives are much shallower: typically 15-25 m (https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page).",
+    "size": {
+      "length_cm": null,
+      "height_cm": "60-70",
+      "wingspan_cm": null,
+      "weight": "2.2-3.5 kg",
+      "notes": "Standing height and weight from SANBI (https://www.sanbi.org/animal-of-the-week/african-penguin/) and Wikipedia (https://en.wikipedia.org/wiki/African_penguin). Animal Diversity Web gives a lower figure: about 45 cm tall, 3.1 kg on average (https://animaldiversity.org/accounts/Spheniscus_demersus/). Bill usually 4.8-6.5 cm; males are slightly larger with longer bills (Wikipedia). No source fetched gives a flipper span or a bill-to-tail body length."
+    },
+    "appearance": "Adult: black back, flippers and face; white underside with one narrow black band that loops across the upper chest and runs down both flanks like an upside-down horseshoe; a scatter of black chest spots that is different on every bird; a white stripe curving round the side of the head; bare pink skin above each eye; black bill, black feet, short tail. Sexes look alike, the male with a slightly bigger, broader bill. Juveniles are blue-grey to brownish above and pale below with no chest band, no spots and no white face stripe; they darken to adult black over about three years. Newly independent young have a bluish tinge and come back after 12-18 months at sea as grey-and-white juveniles. Chicks are covered in down (colour not stated in the sources fetched). Sources: https://www.sanbi.org/animal-of-the-week/african-penguin/ ; https://en.wikipedia.org/wiki/African_penguin ; https://animaldiversity.org/accounts/Spheniscus_demersus/ ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+    "behaviour": [
+      "Daily routine (species in general): most adults leave the colony at or before dawn and start feeding around sunrise; numbers on land build again through late afternoon and evening, and most birds are back before dark. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "At breeding sites they are busiest at dawn and dusk; non-breeders spend the day at sea or loafing on the beach in groups; they do not feed at night. Source: https://www.sanbi.org/animal-of-the-week/african-penguin/",
+      "At Boulders the birds are most active in the early morning and late afternoon. Source: https://www.capetown.travel/?p=140780",
+      "Chicks are fed in the late afternoon and evening when parents come ashore, and courtship calling starts at the same time. Sources: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "Swimming: paddles on the surface at about 3 km/h, 'flies' underwater with the flippers at about 8 km/h, and porpoises at 10-12 km/h, up to 19 km/h if pressed. Source: https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "Porpoising is a run of short shallow dives broken by leaps clear of the water to breathe, used for fast travel or to flee. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "Diving: typical dives are 15-25 m deep and last roughly one to four and a half minutes at most (87-275 seconds recorded); more than 40% of a feeding trip is spent diving. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "At sea they usually travel in groups of 10-50; groups of 12 or fewer dive together in synchrony. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "Breeding birds feed 20-40 km from the colony, alone or in small groups. Source: https://www.sanbi.org/animal-of-the-week/african-penguin/",
+      "Cooling and bathing: hot birds pant and go to bathe, many of them in water only 5-10 m from shore; the pink skin above the eyes turns redder as the bird heats up. Sources: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page ; https://en.wikipedia.org/wiki/African_penguin",
+      "Resting at sea, a bird may float tilted about 45 degrees with one flipper and foot held up out of the water to sun itself. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "The bray ('ecstatic display song'): one bird, usually at its nest in the breeding season, plants its feet apart, points neck and bill straight up, holds the flippers out sideways and gives about 12 syllables, short ones then a long one, over roughly 5 seconds. It is the loudest call. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+      "Pair duet ('mutual display song'): mates at the nest, often facing each other, lean forward with necks stretched and bills wide open and give a shorter bray of about 1.5 seconds; pairs also use it to threaten intruders. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+      "Contact call: a single short note (about half a second) from a bird standing alone with neck stretched up and bill half open. Fight call: a short rough note with the neck thrust at the rival, often with a peck. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+      "Most squabbles are between birds about half a metre apart. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "Small chicks beg from inside the nest with high peeps repeated for minutes; older juveniles stand beside the parent, bill at right angles to the parent's, moaning in short bursts and waggling the head quickly from side to side until fed. Source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+      "Braying is also heard from birds at sea, especially in the dark or in fog. Source: https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "Nests are placed out of the sun: in burrows, in scrapes in sand, or under rocks and bushes; eggs left in direct sun may be abandoned. Sources: https://en.wikipedia.org/wiki/African_penguin ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "At Boulders many pairs use artificial nest boxes set out by SANParks. Source: https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes",
+      "Pairs are monogamous and come back to the same nest site each year; both parents take turns incubating the two eggs and guarding small chicks; older chicks gather in creches. Source: https://en.wikipedia.org/wiki/African_penguin",
+      "Moult: each bird stays on land for about three weeks, not feeding and not entering the water, while every feather is replaced. Sources: https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/ ; https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers",
+      "Signs of unease when people are too close: the bird tilts its head to one side, stands up off its nest, or runs. Source: https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers",
+      "Birds are used to people and let them come within about a metre, but will bite with a sharp bill if touched. Sources: https://en.wikipedia.org/wiki/African_penguin ; https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+    ],
+    "seasonality": "Present all year. Breeding can happen in any month, with the South African peak in March-May (https://www.sanbi.org/animal-of-the-week/african-penguin/); nest counts at Boulders were made from March to October and nests were followed from early April to late August in 1998 (https://core.ac.uk/download/478378047.pdf); at the June census pairs are on eggs and chicks (https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626). Moult at Boulders generally runs September-January and peaks around December (https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/); another report gives November-January (https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers), and young birds are noted moulting on the beach in January (https://www.capetown.travel/?p=140780). Fewer birds are on the beach in September-October because they are at sea feeding (https://www.capetown.travel/?p=140780).",
+    "conservation_status": "Critically Endangered (IUCN Red List, assessed 2024): about 19,800 mature individuals, decreasing (https://www.iucnredlist.org/species/22697810/256021744).",
+    "animation_notes": "INTERPRETATION. Scale first: a standing adult is 60-70 cm, about knee-high to a person, so from the boardwalk the birds should look small. Placement: most birds on the sand of Foxy Beach and on the low rounded boulders at the waterline; pairs and single birds half hidden under bushes and in nest boxes behind the fence along the walkway; a few standing in the shade of boulders. Morning loop (dawn to soon after sunrise): parties walk down the sand in loose file, bunch up and hesitate at the water's edge, then wade in, tip forward onto the belly and swim out; beyond the rocks show rafts of 10-50 riding very low, only head, back and tail showing, with an occasional burst of porpoising. Midday: a quieter beach of loafing groups standing or lying on their bellies, preening, some panting with bills open and flippers held away from the body; a few bathing and rolling in the shallows 5-10 m out. Late afternoon: groups ride in on the swell, stand up in the wash, shake, preen and walk back up the beach into the vegetation; braying builds toward dusk. Walk cycle (my reading of photographs and film, not from a fetched text source): upright, short steps, body rocking from side to side with flippers held slightly out for balance; a two-footed hop up or down between rock ledges; a hurried bird may drop to its belly and push along with feet and flippers. Bray loop: feet apart, neck and bill straight up, flippers lifted out sideways, chest heaving through several short wheezes and one long bray, about 5 seconds, then the bird settles. Pair loop at the nest: two birds face to face, leaning forward, bills open for a short duet. From about September to January, and most of all in December, add moulting birds standing still and hunched above the tide line, scruffy and swollen-looking with old feathers lifting off in patches and loose feathers on the sand around them; they never enter the water. Mix in blue-grey juveniles with no chest band. From about March to August show adults lying in burrow mouths and boxes, then downy chicks at nest entrances and in small creches.",
+    "facts": [
+      {"text": "Boulders is one of two mainland African penguin colonies established near Cape Town in the 1980s; the other is Stony Point at Betty's Bay. Almost all other colonies are on offshore islands.", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"text": "Two pairs started breeding at Boulders in 1985, according to the Percy FitzPatrick Institute of African Ornithology at the University of Cape Town.", "source": "https://science.uct.ac.za/media/198290"},
+      {"text": "Crawford and colleagues (2000) also date the colony to 1985 and say the first nests were on a rock between Foxy Beach and Boulders Beach.", "source": "https://core.ac.uk/download/478378047.pdf"},
+      {"text": "SANParks' own page says the colony was established in 1983.", "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"},
+      {"text": "Wikipedia says penguins settled at Boulders in 1982, starting with two breeding pairs.", "source": "https://en.wikipedia.org/wiki/Boulders_Beach"},
+      {"text": "There were 38-54 pairs in 1989-1990, growth was rapid until 1994, and more than 900 pairs were breeding by 2000.", "source": "https://core.ac.uk/download/478378047.pdf"},
+      {"text": "BirdLife International identified Boulders Beach as an Important Bird Area in 1998 for its penguins; its record lists 700 breeding pairs in 1997 and 2,900 individuals at the 2013 assessment.", "source": "https://datazone.birdlife.org/site/factsheet/boulders-beach-iba-south-africa/details"},
+      {"text": "Around 2003 the colony held more than 1,000 pairs and had almost stopped growing.", "source": "https://science.uct.ac.za/media/198290"},
+      {"text": "Numbers at Boulders peaked at 3,900 birds in 2005 and fell to about 2,100 by 2011.", "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"},
+      {"text": "A 2021 news report put the Simon's Town colony at about 1,000 breeding pairs, said it extends beyond the park into the town, and called it the only relatively stable colony in South Africa.", "source": "https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers"},
+      {"text": "SANParks' June 2026 census found about 790 breeding pairs, up from 698 in 2025: roughly 2,528 birds, or 8-9% of South Africa's African penguins. The census is done every June.", "source": "https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626"},
+      {"text": "The Boulders section has three beaches, one penguin viewing area and three boardwalks; in the viewing area visitors must stay on the boardwalks.", "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"},
+      {"text": "Foxy Beach is the main place for close views, from three boardwalks that run through the dunes and vegetation.", "source": "https://www.capetown.travel/?p=140780"},
+      {"text": "Nesting birds are best seen from the main walkway beside the colony and from the boardwalk to the main beach; both are fenced, and penguins sometimes turn up outside the fences.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "A fence closed in December 1996 moved nesting birds to the seaward side of Willis Walk.", "source": "https://core.ac.uk/download/478378047.pdf"},
+      {"text": "A wall limits the birds' spread into neighbouring gardens; the national park has managed the site since 1998.", "source": "https://science.uct.ac.za/media/198290"},
+      {"text": "Middle Beach is closed to visitors.", "source": "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/"},
+      {"text": "Sixty-two formacrete nest boxes were installed at Boulders in 2003; 50 boxes of a newer design, made of geotextile fabric and shaped from measurements of natural guano burrows, went in at the end of January 2021.", "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"},
+      {"text": "The nest boxes shield eggs and chicks from predators, extreme heat and flooding rain.", "source": "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes"},
+      {"text": "In 1998 the average clutch at Boulders was 1.79 eggs and each breeding attempt produced 0.61 fledged chicks.", "source": "https://core.ac.uk/download/478378047.pdf"},
+      {"text": "Boulders birds travelled about 30% further and made 25% more dives than birds from Robben and Dassen islands, because a mainland colony has only half the surrounding sea to feed in.", "source": "https://science.uct.ac.za/media/198290"},
+      {"text": "Moult at Boulders generally runs from September to January and peaks around December; each bird takes about three weeks and can lose up to 40% of its body mass.", "source": "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/"},
+      {"text": "A moulting penguin is not waterproof, so it cannot swim, feed or cool off in the sea; if frightened into the water it can die of cold.", "source": "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/"},
+      {"text": "Before moulting, adults feed for about five weeks to fatten up, then fast for about 18 days while the feathers are replaced, then spend about six weeks at sea rebuilding reserves (species in general).", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"},
+      {"text": "Breeding can happen in any month, with a South African peak from March to May.", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"},
+      {"text": "The clutch is two eggs; both parents incubate for about 40 days; chicks are guarded for about a month, then form creches, and fledge at 60-130 days depending on food.", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"text": "Young birds spend 12-18 months at sea before returning to the colony as grey-and-white juveniles.", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"},
+      {"text": "The average dive is 25 m deep and lasts 69 seconds; the deepest recorded was 130 m and lasted 275 seconds.", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"text": "Top swimming speed is close to 20 km/h; normal cruising is 4-7 km/h.", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"},
+      {"text": "Older names for the three main calls are the bray (display), the yell (contact and territory defence) and the haw (between a bird on land and one in the water).", "source": "https://animaldiversity.org/accounts/Spheniscus_demersus/"},
+      {"text": "Each bird's pattern of chest spots is unique.", "source": "https://www.sanbi.org/animal-of-the-week/african-penguin/"},
+      {"text": "Food is mostly shoaling fish such as sardines and anchovies, plus squid and small crustaceans; a bird eats up to about 540 g a day, and more than 1 kg when feeding large chicks.", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"text": "On land, kelp gulls, mongooses, genets, caracals and domestic cats and dogs take eggs and chicks; at sea, sharks and Cape fur seals take penguins (species in general).", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"text": "About 150,000 breeding pairs were counted in 1956; fewer than 10,000 pairs remain.", "source": "https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626"},
+      {"text": "Commercial pelagic trawling is banned in False Bay, which is credited with helping the colony.", "source": "https://en.wikipedia.org/wiki/Boulders_Beach"},
+      {"text": "The granite boulders that shelter the coves are about 540 million years old.", "source": "https://en.wikipedia.org/wiki/Boulders_Beach"},
+      {"text": "Before Covid the Boulders section, about two hectares, drew roughly 950,000 visitors a year.", "source": "https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers"},
+      {"text": "Wild African penguins live about 10 to 25 years.", "source": "https://en.wikipedia.org/wiki/African_penguin"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/African_penguin",
+      "https://en.wikipedia.org/wiki/Boulders_Beach",
+      "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony",
+      "https://www.sanparks.org/news/media-release-boulders-african-penguin-colony-have-new-nesting-homes",
+      "https://www.timeout.com/cape-town/news/march-of-the-penguins-boulders-colony-records-its-best-numbers-in-years-062626",
+      "https://science.uct.ac.za/media/198290",
+      "https://core.ac.uk/download/478378047.pdf",
+      "https://www.iucnredlist.org/species/22697810/256021744",
+      "https://datazone.birdlife.org/site/factsheet/boulders-beach-iba-south-africa/details",
+      "https://www.sanbi.org/animal-of-the-week/african-penguin/",
+      "https://animaldiversity.org/accounts/Spheniscus_demersus/",
+      "https://ielc.libguides.com/sdzg/factsheets/africanpenguin/behavior-page",
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0103460",
+      "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "https://www.capetownetc.com/conservation/boulders-penguins-why-visitors-must-keep-their-distance/",
+      "https://www.dailymaverick.co.za/article/2021-11-15-unregulated-tourist-interaction-with-african-penguins-in-simons-town-a-concern-for-researchers",
+      "https://www.capetown.travel/?p=140780",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://www.inaturalist.org/taxa/3813"
+    ],
+    "confidence_notes": "Founding year conflicts: 1985 with two pairs (UCT FitzPatrick Institute; Crawford et al. 2000; BirdLife South Africa says first pair nested 1985), 1983 (SANParks, repeated by Time Out and capetown.travel), 1982 (Wikipedia). The 1985 date comes from the research literature and is the safest for first breeding. Colony size: sources mix breeding pairs and total birds, and the 2021 press figure of about 1,000 pairs sits oddly with 698 pairs in 2025, so quote the 2026 census. Height conflict: 60-70 cm (SANBI, Wikipedia) against about 45 cm (Animal Diversity Web). Moult months differ between sources (September-January with a December peak, or November-January); breeding months specific to Boulders come only from the survey dates in Crawford et al. 2000. Not found in any fetched page: a description of the walking gait, hopping or tobogganing (the gait in animation_notes is interpretation), chick down colour, flipper span, and how many nest boxes are in use now. The dawn-out, dusk-back routine is from a species-level fact sheet (San Diego Zoo library), supported for Boulders only by a tourism page. Source quality: Time Out, Daily Maverick and Cape Town ETC are news sites reporting SANParks and SANCCOB staff; capetown.travel is a tourism page; the Stony Point booklet (CapeNature) describes the sister colony at Betty's Bay; Wikipedia used for general biology. The SANCCOB species page and the BirdLife DataZone species page could not be read."
+  },
+  {
+    "slug": "kelp-gull",
+    "common_name": "Kelp Gull",
+    "scientific_name": "Larus dominicanus",
+    "inat_taxon_id": 4388,
+    "group": "bird",
+    "local_names": [
+      {"name": "Cape gull (the southern African subspecies, L. d. vetula)", "language": "English", "source": "https://en.wikipedia.org/wiki/Kelp_gull"}
+    ],
+    "status_at_site": "Native and common: the second most recorded bird near the site, with 384 research-grade iNaturalist records (https://www.inaturalist.org/taxa/4388), and one of the five headline birds on a birdwatching site listing for Boulders (https://birdingplaces.eu/birdingplaces/south-africa/boulders-beach-pinguin-colony). No fetched source states the months it is present; treat year-round presence as likely but unconfirmed.",
+    "where_seen": ["shoreline rocks (dropping shellfish)"],
+    "habitat_zones": ["rocks-and-cliffs", "mudflat-or-beach", "water-edge", "open-water", "air-low", "air-high"],
+    "habitat": "Coasts; a scavenger that also uses landfills (species in general, https://en.wikipedia.org/wiki/Kelp_gull). At Boulders it works the rocks and shore.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "54-65",
+      "height_cm": null,
+      "wingspan_cm": "128-142",
+      "weight": "540-1,390 g; males average about 1,000 g, females about 900 g",
+      "notes": "Species-wide figures from Wikipedia (https://en.wikipedia.org/wiki/Kelp_gull). The larger of the two gulls on this coast (https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf)."
+    },
+    "appearance": "Adult: black back and upperwings, white head, underparts and tail, small white spots ('mirrors') at the wingtips, yellow bill with a red spot, greenish-yellow legs that are brighter when breeding. The southern African form, the Cape gull, has a dark eye and a more angular head. Juvenile: mottled grey-brown with pale feather edges, black bill, dark band on the tail; head and underparts whiten and the bill base pales with age; full adult plumage takes three or four years. Source: https://en.wikipedia.org/wiki/Kelp_gull",
+    "behaviour": [
+      "At Boulders Beach, kelp gulls carry shellfish up and drop them from several metres onto the rocks to smash them open. Source: https://en.wikipedia.org/wiki/Kelp_gull",
+      "At penguin colonies it sometimes steals exposed eggs or small chicks. Source: https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "Omnivore and scavenger. Source: https://en.wikipedia.org/wiki/Kelp_gull",
+      "Call is a strident 'ki-och'. Source: https://en.wikipedia.org/wiki/Kelp_gull",
+      "Nest is a shallow hollow on the ground lined with plants and feathers, with 2 or 3 eggs; both parents feed the young. Source: https://en.wikipedia.org/wiki/Kelp_gull"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. A big, heavy gull, about the same body length as a penguin is tall but far lighter. Place single birds and pairs standing on the tops of boulders and on wet sand at the tide line, with one or two patrolling slowly in the air along the shore. Signature loop: a bird picks a mussel from the rocks, flies up several metres, drops it on a flat rock, lands and pecks at it, repeating if it does not break. Second loop: a gull walks along the edge of the penguin nesting area watching for an unguarded egg; penguins lunge at it. Add brown mottled juveniles among the adults. Flight is slow and steady with glides.",
+    "facts": [
+      {"text": "Kelp gulls at Boulders Beach break open shellfish by dropping them from several metres onto rocks.", "source": "https://en.wikipedia.org/wiki/Kelp_gull"},
+      {"text": "The southern African population, sometimes treated as a separate species called the Cape gull, is estimated at 11,000 breeding pairs and is growing.", "source": "https://en.wikipedia.org/wiki/Kelp_gull"},
+      {"text": "Kelp gulls are among the predators of African penguin eggs and chicks on land.", "source": "https://en.wikipedia.org/wiki/African_penguin"},
+      {"text": "It is the larger, black-and-white one of the two gulls on this coast and also breaks mussels by dropping them on rocks at Stony Point.", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kelp_gull",
+      "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "https://en.wikipedia.org/wiki/African_penguin",
+      "https://birdingplaces.eu/birdingplaces/south-africa/boulders-beach-pinguin-colony",
+      "https://www.inaturalist.org/taxa/4388"
+    ],
+    "confidence_notes": "Only one species account (Wikipedia) was read; the BirdLife DataZone page did not load. Months present, breeding season in South Africa, flock size and an Afrikaans name were not found. Wikipedia contradicts itself on whether the Cape gull's bill is smaller or larger than other forms, so no bill comparison is given. The egg-stealing note is from the CapeNature booklet about Stony Point, not Boulders."
+  },
+  {
+    "slug": "cape-cormorant",
+    "common_name": "Cape Cormorant",
+    "scientific_name": "Phalacrocorax capensis",
+    "inat_taxon_id": 4287,
+    "group": "bird",
+    "local_names": [
+      {"name": "Cape shag", "language": "English", "source": "https://en.wikipedia.org/wiki/Cape_cormorant"}
+    ],
+    "status_at_site": "Native and regular: roosts at Boulders in large numbers, most of all after winter storms (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). 179 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/4287). No breeding at the site is reported in the sources read.",
+    "where_seen": ["shoreline rocks (roost)", "flying past offshore"],
+    "habitat_zones": ["rocks-and-cliffs", "open-water", "underwater", "air-low"],
+    "habitat": "A marine cormorant of the south-western African coast that feeds on shoaling fish at sea and rests on rocks and wide beaches (species in general, https://en.wikipedia.org/wiki/Cape_cormorant).",
+    "elevation_or_depth_range": "Dives from the surface to 5-34 m (https://en.wikipedia.org/wiki/Cape_cormorant).",
+    "size": {
+      "length_cm": "61-64",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "1.1-1.3 kg",
+      "notes": "Length and weight from Wikipedia, same for both sexes (https://en.wikipedia.org/wiki/Cape_cormorant). That page lists 'wingspan' as about 260 mm, which is far too small for a spread wing on a bird this size and is probably the folded wing length, so no wingspan is given here. Middle-sized among the four local cormorants (https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf)."
+    },
+    "appearance": "Breeding adult: glossy blue-black all over with bottle-green wings, a deep yellow-orange patch of bare skin at the base of the bill, turquoise eye. Non-breeding adults are duller. Immatures have a brown throat; juveniles are browner still with grey eyes. Sources: https://en.wikipedia.org/wiki/Cape_cormorant ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+    "behaviour": [
+      "At Boulders it gathers to roost in large numbers on the shore rocks, especially after winter storms. Source: https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "Feeds in flocks on shoaling fish such as anchovies and pilchards. Source: https://en.wikipedia.org/wiki/Cape_cormorant",
+      "Dives from the water surface; dives last 10-70 seconds. Source: https://en.wikipedia.org/wiki/Cape_cormorant",
+      "Feeds for about five and a half hours a day, mostly within 20 km of its colony. Source: https://en.wikipedia.org/wiki/Cape_cormorant",
+      "Mostly quiet away from breeding colonies. Source: https://en.wikipedia.org/wiki/Cape_cormorant",
+      "Breeds in dense colonies on islands, cliffs and ledges, nests a pecking distance apart. Source: https://en.wikipedia.org/wiki/Cape_cormorant"
+    ],
+    "seasonality": "At Boulders the roost is largest after winter storms (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). Species in general breeds August-May with a peak in October-February (https://en.wikipedia.org/wiki/Cape_cormorant).",
+    "conservation_status": "Endangered (IUCN, 2018 assessment, as cited by Wikipedia).",
+    "animation_notes": "INTERPRETATION. Place as a packed crowd on the seaward boulders: dozens to a few hundred slim black birds standing upright shoulder to shoulder, all facing into the wind, some with wings half spread. A few arrive and leave low over the water with fast, steady wingbeats and necks stretched out; groups fly in a line just above the waves. On the water, show a loose flock swimming low and diving one after another from the surface, staying under for up to a minute. Bigger roosts in the winter months (June-August) after rough weather. The yellow-orange throat patch is the detail that separates it from the other cormorants at close range.",
+    "facts": [
+      {"text": "Cape cormorants regularly roost at Boulders in large numbers, especially after winter storms.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "Dives reach 5-34 m and last 10-70 seconds.", "source": "https://en.wikipedia.org/wiki/Cape_cormorant"},
+      {"text": "The species is listed as Endangered because of a very rapid decline over three generations.", "source": "https://en.wikipedia.org/wiki/Cape_cormorant"},
+      {"text": "Among the four cormorants of this coast it is the middle-sized one, told by the yellow patch at the base of the bill.", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_cormorant",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "https://www.inaturalist.org/taxa/4287"
+    ],
+    "confidence_notes": "No trustworthy wingspan found. Flight in long low lines over the sea and wing-spreading are in animation_notes as interpretation; no fetched page described them. Roost size at Boulders is given only as 'large numbers'. No Afrikaans name found in a fetched page."
+  },
+  {
+    "slug": "red-winged-starling",
+    "common_name": "Red-winged Starling",
+    "scientific_name": "Onychognathus morio",
+    "inat_taxon_id": 204554,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Evidence is only the iNaturalist record count: 177 research-grade records near the site, the fourth most recorded bird (https://www.inaturalist.org/taxa/204554). No site page read mentions it, so where and when it is seen at Boulders is not sourced.",
+    "where_seen": [],
+    "habitat_zones": ["rocks-and-cliffs", "buildings-and-structures", "boardwalk-and-trail-edge", "shrubs-and-understorey", "air-low"],
+    "habitat": "Nests on cliffs, rocky outcrops and gorges and, in towns, on tall buildings and houses under roofs and eaves (species in general, https://en.wikipedia.org/wiki/Red-winged_starling).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "27-30",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length is for the male, from Wikipedia (https://en.wikipedia.org/wiki/Red-winged_starling). No weight or wingspan in the page read."
+    },
+    "appearance": "Male: glossy black all over with chestnut-red flight feathers that are mostly hidden at rest and flash brightly in flight. Female: the same but with an ash-grey head and upper breast. Juvenile: like the male but duller, with brown rather than dark red eyes. Source: https://en.wikipedia.org/wiki/Red-winged_starling",
+    "behaviour": [
+      "Very sociable outside the breeding season, forming large flocks. Source: https://en.wikipedia.org/wiki/Red-winged_starling",
+      "Territorial and aggressive when nesting; will dive at other birds, pets and people. Source: https://en.wikipedia.org/wiki/Red-winged_starling",
+      "Eats fruit, seeds, nectar and invertebrates, scavenges carrion and takes human food scraps. Source: https://en.wikipedia.org/wiki/Red-winged_starling",
+      "Several whistled calls; the best known is a contact call written 'cher-leeeoo'. Source: https://en.wikipedia.org/wiki/Red-winged_starling",
+      "Nests on rock ledges and on buildings; usually three eggs and often two broods a year. Source: https://en.wikipedia.org/wiki/Red-winged_starling"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place pairs and small groups perched on top of the granite boulders, on railings, roofs and bins near the car parks and cafe areas, and hopping on the ground after dropped food. Loop: a bird sits upright on a boulder, gives a drawn-out whistle, then launches and flies fast and straight to another perch, the chestnut wing patches flashing with each beat. Show a grey-headed female beside a black-headed male. Outside the breeding season a flock of ten or more can sweep past together.",
+    "facts": [
+      {"text": "The chestnut flight feathers show mainly in flight and separate it from the similar pale-winged starling.", "source": "https://en.wikipedia.org/wiki/Red-winged_starling"},
+      {"text": "Eggs are incubated for 13-14 days and chicks fledge 22-28 days later.", "source": "https://en.wikipedia.org/wiki/Red-winged_starling"},
+      {"text": "In the countryside it perches on cattle and wild mammals and picks insects and ticks off them.", "source": "https://en.wikipedia.org/wiki/Red-winged_starling"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red-winged_starling",
+      "https://www.inaturalist.org/taxa/204554"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). No weight, wingspan, breeding months, local names or site-specific locations found. Placement around car parks and food areas is interpretation from its scavenging habit, not a sourced observation at Boulders."
+  },
+  {
+    "slug": "cape-wagtail",
+    "common_name": "Cape Wagtail",
+    "scientific_name": "Motacilla capensis",
+    "inat_taxon_id": 13699,
+    "group": "bird",
+    "local_names": [
+      {"name": "Wells's wagtail", "language": "English", "source": "https://en.wikipedia.org/wiki/Cape_wagtail"}
+    ],
+    "status_at_site": "Evidence is only the iNaturalist record count: 168 research-grade records near the site (https://www.inaturalist.org/taxa/13699). The species is mostly resident and territorial where it occurs (https://en.wikipedia.org/wiki/Cape_wagtail); no site page read mentions it.",
+    "where_seen": [],
+    "habitat_zones": ["mudflat-or-beach", "water-edge", "rocks-and-cliffs", "grass-and-low-plants", "boardwalk-and-trail-edge", "buildings-and-structures"],
+    "habitat": "Open ground near water, rocky coastline, gardens, parks and built-up areas (species in general, https://en.wikipedia.org/wiki/Cape_wagtail).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurements were given in the page read (https://en.wikipedia.org/wiki/Cape_wagtail)."
+    },
+    "appearance": "A slim, long-tailed ground bird: dull olive-grey above and on the face, a pale tan eyebrow, creamy white underparts with a dusky band across the breast, brownish-black wings with pale feather edges, blackish tail with white outer feathers. Sexes alike. Juveniles are browner above and yellower below. Source: https://en.wikipedia.org/wiki/Cape_wagtail",
+    "behaviour": [
+      "Feeds on the ground or in shallow water, mainly on small invertebrates; recorded taking sandhoppers, snails, small crabs and scraps of human food. Source: https://en.wikipedia.org/wiki/Cape_wagtail",
+      "Pairs are monogamous, hold a territory and stay together over several seasons; birds flock outside the breeding season. Source: https://en.wikipedia.org/wiki/Cape_wagtail",
+      "Males attack their own reflection in windows and mirrors. Source: https://en.wikipedia.org/wiki/Cape_wagtail",
+      "Nests alone in a hollow in a bank, a bush or a man-made nook such as a hole in a wall or a pot plant. Source: https://en.wikipedia.org/wiki/Cape_wagtail"
+    ],
+    "seasonality": "Breeds in any month, with most eggs laid July-December (species in general, https://en.wikipedia.org/wiki/Cape_wagtail).",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place one or a pair on wet sand at the tide line, on kelp wrack, on flat rocks and along the edges of paths and lawns. Loop: quick walk or short run, stop, pick at the ground, tail bobbing up and down the whole time, then a short low flight of a few metres with a dipping path and a landing followed by more tail-wagging. It weaves between resting penguins and ignores them. The tail-wagging and walking gait are the family's well-known habit but were not described in the page read.",
+    "facts": [
+      {"text": "Both parents incubate the 1-5 eggs for 13-15 days and feed the chicks for 14-18 days in the nest.", "source": "https://en.wikipedia.org/wiki/Cape_wagtail"},
+      {"text": "It takes insects drawn to lights and those stuck on car radiators.", "source": "https://en.wikipedia.org/wiki/Cape_wagtail"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_wagtail",
+      "https://www.inaturalist.org/taxa/13699"
+    ],
+    "confidence_notes": "Body length, weight and wingspan not found in a fetched page: size fields are null. Tail-wagging, gait and call were not described in the source and appear only as interpretation. No Afrikaans name or site-specific location found."
+  },
+  {
+    "slug": "african-oystercatcher",
+    "common_name": "African Oystercatcher",
+    "scientific_name": "Haematopus moquini",
+    "inat_taxon_id": 4839,
+    "group": "bird",
+    "local_names": [
+      {"name": "African black oystercatcher", "language": "English", "source": "https://en.wikipedia.org/wiki/African_oystercatcher"}
+    ],
+    "status_at_site": "Native and common at Boulders, feeding on the mussel beds exposed at low tide (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). 142 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/4839). The species is mostly sedentary, with pairs staying on their territories (https://en.wikipedia.org/wiki/African_oystercatcher).",
+    "where_seen": ["exposed mussel beds at low tide", "shoreline rocks"],
+    "habitat_zones": ["rocks-and-cliffs", "water-edge", "mudflat-or-beach", "air-low"],
+    "habitat": "Rocky and sandy shores; nests within about 30 m of the high-water mark (species in general, https://en.wikipedia.org/wiki/African_oystercatcher).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "42-45",
+      "height_cm": null,
+      "wingspan_cm": "80-88",
+      "weight": "males about 665 g, females about 730 g",
+      "notes": "From Wikipedia (https://en.wikipedia.org/wiki/African_oystercatcher). Females are the larger sex and have a slightly longer bill."
+    },
+    "appearance": "Entirely black, with a long, stout, bright red bill and red legs. Sexes look alike. Juveniles are soft grey and do not have the red bill and legs until after they fledge. Source: https://en.wikipedia.org/wiki/African_oystercatcher",
+    "behaviour": [
+      "At Boulders it feeds on mussel beds uncovered at low tide. Source: https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "Eats mainly mussels and limpets, prising mussels open and levering limpets off the rock; also picks through sand for worms and insects. Source: https://en.wikipedia.org/wiki/African_oystercatcher",
+      "Lives in pairs that rarely leave a territory holding both nest site and feeding rocks; pairs can stay together for about 25 years. Source: https://en.wikipedia.org/wiki/African_oystercatcher",
+      "Call is a loud, far-carrying piping. Source: https://en.wikipedia.org/wiki/African_oystercatcher",
+      "Nest is a bare scrape on sand, pebbles or shingle, sometimes rimmed with shells on rock; usually two eggs, both adults incubating. Source: https://en.wikipedia.org/wiki/African_oystercatcher"
+    ],
+    "seasonality": "Resident. Breeds November-April (species in general, https://en.wikipedia.org/wiki/African_oystercatcher). Feeding at the site follows the tide: birds are on the mussel beds at low water (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/).",
+    "conservation_status": "Least Concern (IUCN, 2017 assessment, as cited by Wikipedia). Population more than 6,000 adults and increasing.",
+    "animation_notes": "INTERPRETATION. Place a pair, sometimes with one grey juvenile in late summer, on the dark wet rocks and mussel beds at the lowest tide level, never up in the vegetation. Loop: deliberate walk over the rocks with head down, stop, stab and twist the red bill into a mussel, pull out the flesh, swallow, walk on. At high tide the pair stands idle on a boulder top, sometimes on one leg with the bill tucked. Alarm or greeting loop: both birds run side by side with bills pointed down, piping loudly, then fly low and fast over the water with shallow quick wingbeats, calling. The red bill and legs against all-black plumage are the key look.",
+    "facts": [
+      {"text": "African oystercatchers are common at Boulders and feed on the exposed mussel beds at low tide.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "Eggs hatch after 27-39 days and the young fledge about 38 days later.", "source": "https://en.wikipedia.org/wiki/African_oystercatcher"},
+      {"text": "It can live about 35 years; disturbance by people, vehicles and dogs and predation by kelp gulls lower its breeding success on mainland beaches.", "source": "https://en.wikipedia.org/wiki/African_oystercatcher"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/African_oystercatcher",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://birdingplaces.eu/birdingplaces/south-africa/boulders-beach-pinguin-colony",
+      "https://www.inaturalist.org/taxa/4839"
+    ],
+    "confidence_notes": "Species biology from Wikipedia only; site use from BirdLife South Africa's GoBirding page. Eye-ring colour, flock sizes at roosts and an Afrikaans name were not found in a fetched page. The piping run display in animation_notes is interpretation."
+  },
+  {
+    "slug": "greater-crested-tern",
+    "common_name": "Greater Crested Tern",
+    "scientific_name": "Thalasseus bergii",
+    "inat_taxon_id": 144540,
+    "group": "bird",
+    "local_names": [
+      {"name": "swift tern", "language": "English (South African usage)", "source": "https://en.wikipedia.org/wiki/Greater_crested_tern"}
+    ],
+    "status_at_site": "Native. In summer a large mixed roost of greater crested, common and sandwich terns forms beside the southern parking lot (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). 139 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/144540).",
+    "where_seen": ["tern roost next to the southern parking lot (about -34.1978, 18.4533)"],
+    "habitat_zones": ["rocks-and-cliffs", "mudflat-or-beach", "open-water", "air-low", "air-high"],
+    "habitat": "Coastal: rests on open shores and feeds over inshore sea (species in general, https://en.wikipedia.org/wiki/Greater_crested_tern).",
+    "elevation_or_depth_range": "Plunge-dives to about 1 m below the surface (https://en.wikipedia.org/wiki/Greater_crested_tern).",
+    "size": {
+      "length_cm": "46-49",
+      "height_cm": null,
+      "wingspan_cm": "125-130",
+      "weight": "325-397 g",
+      "notes": "Figures for the nominate subspecies T. b. bergii, the one on South African coasts, from Wikipedia (https://en.wikipedia.org/wiki/Greater_crested_tern)."
+    },
+    "appearance": "A large, long-winged tern with a long yellow bill, black legs and a shaggy black crest. Breeding adult: full black cap and crest with a white forehead, white underparts, dusky grey back and wings; the southern African subspecies is dark grey above. Non-breeding adult: the crown turns white and merges into a speckled black crest and mask. Juvenile: head like a winter adult, upperparts boldly patterned grey, brown and white with dark bars on the folded wing. Breeding plumage is worn December-April in southern Africa. Source: https://en.wikipedia.org/wiki/Greater_crested_tern",
+    "behaviour": [
+      "In summer it joins a large roost with common and sandwich terns beside the southern parking lot at Boulders. Source: https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "Feeds by plunge-diving to about 1 m or by dipping to the surface, usually swallowing the fish in the air; fish are nearly 90% of its prey. Source: https://en.wikipedia.org/wiki/Greater_crested_tern",
+      "Calls: a loud, harsh, crow-like 'kerrak' and a hard 'wep wep' in flight. Source: https://en.wikipedia.org/wiki/Greater_crested_tern",
+      "Courtship: the male carries a fish to the female and the pair raise their heads and bow. Source: https://en.wikipedia.org/wiki/Greater_crested_tern",
+      "Rests on open shores, and less often on boats, pilings and harbour buildings. Source: https://en.wikipedia.org/wiki/Greater_crested_tern",
+      "Nests in colonies; in South Africa some colonies are on building roofs. Source: https://en.wikipedia.org/wiki/Greater_crested_tern"
+    ],
+    "seasonality": "Large tern roost at the site in summer (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). Breeding plumage December-April (https://en.wikipedia.org/wiki/Greater_crested_tern). Presence in other months is not stated in the sources read.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a tight flock of tens of terns standing on flat rocks or sand near the southern parking lot in summer (roughly November-March), all facing into the wind, the larger yellow-billed crested terns mixed with smaller terns. Birds shuffle, preen and raise their crests; every so often the whole flock lifts, wheels once with harsh calls and settles again. Offshore loop: a single tern flies 5-10 m above the water with bill pointing down, steady deep wingbeats, hovers briefly, folds and plunges with a small splash, rises and swallows the fish in flight. Courtship loop on the roost: one bird walks up to another holding a small fish crosswise in the bill, both stretch their necks up, then bow.",
+    "facts": [
+      {"text": "A large summer roost of greater crested, common and sandwich terns forms next to the southern parking lot at Boulders.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "The southern African subspecies numbers about 20,000 birds, including 6,336 breeding pairs in South Africa.", "source": "https://en.wikipedia.org/wiki/Greater_crested_tern"},
+      {"text": "It feeds up to 10 km from land in the breeding season and follows fishing trawlers for discards.", "source": "https://en.wikipedia.org/wiki/Greater_crested_tern"},
+      {"text": "Usually one egg is laid; chicks fledge at 38-40 days and depend on their parents for about four months.", "source": "https://en.wikipedia.org/wiki/Greater_crested_tern"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greater_crested_tern",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://www.inaturalist.org/taxa/144540"
+    ],
+    "confidence_notes": "Roost size is given only as 'large'; the number in animation_notes is a guess. Nesting months in South Africa were not in the page read. Flight style is interpretation (the source only describes terns in general as fast and buoyant fliers). No Afrikaans name found in a fetched page."
+  },
+  {
+    "slug": "cape-robin-chat",
+    "common_name": "Cape Robin-Chat",
+    "scientific_name": "Dessonornis caffer",
+    "inat_taxon_id": 1585912,
+    "group": "bird",
+    "local_names": [
+      {"name": "Jan frederik (echoes the rhythm of its alarm call)", "language": "South African local name; language not stated by the source", "source": "https://en.wikipedia.org/wiki/Cape_robin-chat"}
+    ],
+    "status_at_site": "Evidence is only the iNaturalist record count: 99 research-grade records near the site (https://www.inaturalist.org/taxa/1585912). The species is territorial, with pairs holding a territory for years (https://en.wikipedia.org/wiki/Cape_robin-chat); no site page read mentions it.",
+    "where_seen": [],
+    "habitat_zones": ["ground-and-leaf-litter", "shrubs-and-understorey", "boardwalk-and-trail-edge", "grass-and-low-plants"],
+    "habitat": "Forages on or near the ground in scrub and leaf litter and roosts in dense cover (species in general, https://en.wikipedia.org/wiki/Cape_robin-chat).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "16-17",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 28 g",
+      "notes": "From Wikipedia; length is bill tip to tail tip (https://en.wikipedia.org/wiki/Cape_robin-chat). No wingspan given."
+    },
+    "appearance": "Grey above with an olive-brown tinge, a bold white eyebrow over a blackish face mask, orange chin, throat and upper breast, pale grey to white belly, and an orange rump and outer tail that show when the tail is spread; the central tail feathers are grey-brown and hide the orange when the tail is closed. Black bill and legs. Sexes similar. Juvenile: no eyebrow, dark brown above and buff below, heavily mottled, with an adult-like tail. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+    "behaviour": [
+      "Moves alone, hopping on the ground, and often perches in the open. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "Jerks the tail up to about 60 degrees again and again; on landing it may flick the wings and fan the tail quickly. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "Forages mostly on or near the ground for invertebrates, small frogs and lizards in scrub and leaf litter; also eats fruit. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "Song is a series of clear, ringing whistled phrases of 4-10 notes, most frequent at dawn and dusk and sometimes continuing into the dark; it also mimics other birds. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "Alarm call is a harsh, low, three-part 'WA-dur-dra'; also given when arriving at or leaving the roost. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "Bathes daily, even in tide pools. Source: https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "Roosts alone in dense cover up to 3 m above the ground. Source: https://en.wikipedia.org/wiki/Cape_robin-chat"
+    ],
+    "seasonality": "Breeds June-November in the Western Cape, though nests can be found in any month; males stop singing during the moult after breeding (https://en.wikipedia.org/wiki/Cape_robin-chat).",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a single bird on the ground at the edge of the coastal thicket beside the walkway and boardwalks, on a low branch, or on a fence post. Loop: two or three hops, stop upright, tail jerks up to about 60 degrees and lowers, a quick peck into leaf litter, hop again; when startled it flies low into the bushes with the orange rump and tail sides flashing. Song loop at dawn and dusk: bird on an exposed twig or post, bill opening with each short whistled phrase, pausing between phrases. One could bathe at the edge of a rock pool.",
+    "facts": [
+      {"text": "One individual was recorded imitating 36 other bird species.", "source": "https://en.wikipedia.org/wiki/Cape_robin-chat"},
+      {"text": "Pairs are monogamous and may hold the same territory for about five years; the oldest known bird lived more than 16 years.", "source": "https://en.wikipedia.org/wiki/Cape_robin-chat"},
+      {"text": "The female builds a cup nest low down, usually within about 60 cm of the ground and screened by plants, and lays 2-3 eggs.", "source": "https://en.wikipedia.org/wiki/Cape_robin-chat"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_robin-chat",
+      "https://www.inaturalist.org/taxa/1585912"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). Older books list this bird as Cossypha caffra; iNaturalist uses Dessonornis caffer. No wingspan or site-specific location found; placement beside the thicket is interpretation from its general habits."
+  },
+  {
+    "slug": "speckled-pigeon",
+    "common_name": "Speckled Pigeon",
+    "scientific_name": "Columba guinea",
+    "inat_taxon_id": 3036,
+    "group": "bird",
+    "local_names": [
+      {"name": "African rock pigeon; Guinea pigeon", "language": "English", "source": "https://en.wikipedia.org/wiki/Speckled_pigeon"}
+    ],
+    "status_at_site": "Evidence is only the iNaturalist record count: 90 research-grade records near the site (https://www.inaturalist.org/taxa/3036). No site page read mentions it.",
+    "where_seen": [],
+    "habitat_zones": ["rocks-and-cliffs", "buildings-and-structures", "ground-and-leaf-litter", "boardwalk-and-trail-edge", "air-low"],
+    "habitat": "Open country and around houses and farmland; nests on sheltered rocky outcrops and on buildings (species in general, https://en.wikipedia.org/wiki/Speckled_pigeon).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "32-35",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia, about the size of a town pigeon (https://en.wikipedia.org/wiki/Speckled_pigeon). No weight or wingspan in the page read."
+    },
+    "appearance": "A large pigeon with a rufous-brown back and wings, the wings thickly dotted with white spots; grey head with a patch of bare red skin around each eye; brownish neck streaked with white; the rest blue-grey; red legs. Sexes alike. Young birds are browner and lack the red eye patches. Source: https://en.wikipedia.org/wiki/Speckled_pigeon",
+    "behaviour": [
+      "Flight is quick, with regular wingbeats and now and then a sharp flick of the wings. Source: https://en.wikipedia.org/wiki/Speckled_pigeon",
+      "Call is a loud 'doo-doo-doo'. Source: https://en.wikipedia.org/wiki/Speckled_pigeon",
+      "Eats mostly plant food and gathers in large numbers where grain is available. Source: https://en.wikipedia.org/wiki/Speckled_pigeon",
+      "Builds a big stick nest on a sheltered rock ledge or, in towns, on pillars and flat roofs under deep eaves; lays two white eggs. Source: https://en.wikipedia.org/wiki/Speckled_pigeon"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place pairs and small groups on roof edges, on ledges of the larger boulders and walking on paved paths and car-park edges. Loop: steady pigeon walk with head bobbing, pecking at the ground; or a pair sitting side by side on a ledge, one bowing and cooing. Flight: fast and direct between rocks and roofs with an audible wing clap on take-off. The red eye patch and white-spotted rufous wings are the features to get right.",
+    "facts": [
+      {"text": "It is about the size of a rock dove, 32-35 cm long.", "source": "https://en.wikipedia.org/wiki/Speckled_pigeon"},
+      {"text": "It is often seen around houses and nests on buildings as well as rock outcrops.", "source": "https://en.wikipedia.org/wiki/Speckled_pigeon"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speckled_pigeon",
+      "https://www.inaturalist.org/taxa/3036"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). No weight, wingspan, breeding months or site-specific location found. Ground feeding, bowing display and wing clap in animation_notes are interpretation."
+  },
+  {
+    "slug": "great-cormorant",
+    "common_name": "Great Cormorant",
+    "scientific_name": "Phalacrocorax carbo",
+    "inat_taxon_id": 4270,
+    "group": "bird",
+    "local_names": [
+      {"name": "White-breasted cormorant (the African subspecies, P. c. lucidus)", "language": "English", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"}
+    ],
+    "status_at_site": "Evidence at the site is only the iNaturalist record count: 88 research-grade records near it (https://www.inaturalist.org/taxa/4270). Birds here belong to the white-breasted African form, the largest of the four cormorants on this coast (https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf).",
+    "where_seen": [],
+    "habitat_zones": ["rocks-and-cliffs", "open-water", "underwater", "air-low"],
+    "habitat": "Sheltered inshore waters, rivers and wetlands; nests in colonies in trees, on cliff ledges and on rocky islands (species in general, https://en.wikipedia.org/wiki/Great_cormorant).",
+    "elevation_or_depth_range": "Recorded dives reach a maximum of about 9.5 m (https://en.wikipedia.org/wiki/Great_cormorant).",
+    "size": {
+      "length_cm": "70-102",
+      "height_cm": null,
+      "wingspan_cm": "121-160",
+      "weight": "1.5-5.3 kg",
+      "notes": "Ranges cover every subspecies worldwide, from Wikipedia (https://en.wikipedia.org/wiki/Great_cormorant); males are usually larger. No measurements specific to the African white-breasted form were found."
+    },
+    "appearance": "A big, heavy cormorant with a stout hooked bill and yellow bare skin at the throat. The African form has a white neck and breast against an otherwise black body with a bronze-green sheen on wings and tail; eyes are sea-green. Breeding birds gain white patches on the thighs. Juveniles are brown with pale to whitish underparts and dull grey eyes, reaching adult plumage at 3-4 years. Sources: https://en.wikipedia.org/wiki/Great_cormorant ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+    "behaviour": [
+      "Dives from the surface and swims underwater with its feet, catching fish in the bill; dives last 1-3 minutes and about 60% go to the bottom. Source: https://en.wikipedia.org/wiki/Great_cormorant",
+      "Mostly silent, with guttural noises at breeding colonies. Source: https://en.wikipedia.org/wiki/Great_cormorant",
+      "Breeds in colonies, pairs often re-using the same stick nest. Source: https://en.wikipedia.org/wiki/Great_cormorant"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place one to a few birds on the highest offshore boulders, standing apart from the dense Cape cormorant roost and clearly bigger than them, the white throat and chest catching the light. Loop: bird stands upright with wings held half open to dry, turns its head slowly, then folds the wings. On the water it swims with the body almost submerged and the bill tilted up, then jumps slightly forward into a dive and reappears well away after a minute or more. Flight is heavy and goose-like, low over the sea with the neck stretched out. Wing-drying is the family's well-known habit but was not described in the page read.",
+    "facts": [
+      {"text": "The white-breasted cormorant of sub-Saharan Africa is a subspecies of the great cormorant and the largest of the four cormorants on the south-western Cape coast.", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"},
+      {"text": "It lays 3-5 eggs, incubated for about 28-31 days.", "source": "https://en.wikipedia.org/wiki/Great_cormorant"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Great_cormorant",
+      "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "https://www.inaturalist.org/taxa/4270"
+    ],
+    "confidence_notes": "Some lists treat the African bird as a separate species, White-breasted Cormorant (Phalacrocorax lucidus); iNaturalist files local records under Great Cormorant. Size ranges are global and wide; the Wikipedia dive depth of 9.5 m comes from one study elsewhere. No site-specific perch, months present or breeding record at Boulders found."
+  },
+  {
+    "slug": "southern-double-collared-sunbird",
+    "common_name": "Southern Double-collared Sunbird",
+    "scientific_name": "Cinnyris chalybeus",
+    "inat_taxon_id": 145157,
+    "group": "bird",
+    "local_names": [
+      {"name": "lesser double-collared sunbird", "language": "English", "source": "https://en.wikipedia.org/wiki/Southern_double-collared_sunbird"}
+    ],
+    "status_at_site": "Evidence is only the iNaturalist record count: 86 research-grade records near the site (https://www.inaturalist.org/taxa/145157). The species is mainly resident and common in gardens, fynbos and coastal scrub (https://en.wikipedia.org/wiki/Southern_double-collared_sunbird).",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "grass-and-low-plants", "air-low", "boardwalk-and-trail-edge"],
+    "habitat": "Gardens, fynbos, forest and coastal scrub (species in general, https://en.wikipedia.org/wiki/Southern_double-collared_sunbird).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 12,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia (https://en.wikipedia.org/wiki/Southern_double-collared_sunbird). No weight or wingspan in the page read."
+    },
+    "appearance": "Tiny, with a long, thin, down-curved black bill. Male: glittering metallic green head, throat, upper breast and back; a narrow metallic blue band and below it a bright red band across the chest; whitish belly; small yellow tufts at the shoulders shown only when displaying. Female and juvenile: plain brown above and yellowish-grey below. Source: https://en.wikipedia.org/wiki/Southern_double-collared_sunbird",
+    "behaviour": [
+      "Feeds mainly on flower nectar; usually perches to feed but can hover briefly like a hummingbird. Source: https://en.wikipedia.org/wiki/Southern_double-collared_sunbird",
+      "Flight is fast and direct on short wings. Source: https://en.wikipedia.org/wiki/Southern_double-collared_sunbird",
+      "Usually seen alone or in small groups. Source: https://en.wikipedia.org/wiki/Southern_double-collared_sunbird",
+      "Call is a hard 'chee-chee'; song is a high, tinkling jumble of notes lasting 3-5 seconds or more. Source: https://en.wikipedia.org/wiki/Southern_double-collared_sunbird",
+      "Also takes insects and spiders, especially when feeding young. Source: https://en.wikipedia.org/wiki/Southern_double-collared_sunbird"
+    ],
+    "seasonality": "Breeds April-December depending on region (https://en.wikipedia.org/wiki/Southern_double-collared_sunbird). Months at the site not sourced.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place on flowering shrubs in the coastal thicket and gardens beside the walkway, one male and one or two brown females. Loop: bird clings to a stem beside a flower head, leans in and pushes the curved bill into one flower after another with quick jabs, flicks its wings, then zips in a straight fast dash to the next bush. Occasional two-second hover in front of a flower it cannot reach from a perch. Song loop: male on the top twig of a bush, body upright, throat feathers glinting green as it turns, bill open through a fast tinkling phrase. Only 12 cm long: keep it small against penguins and people.",
+    "facts": [
+      {"text": "The male's red chest band is narrower and its bill shorter than in the similar greater double-collared sunbird.", "source": "https://en.wikipedia.org/wiki/Southern_double-collared_sunbird"},
+      {"text": "The nest is a closed oval of grass, lichen and plant fibres bound with spider web, with a side entrance.", "source": "https://en.wikipedia.org/wiki/Southern_double-collared_sunbird"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_double-collared_sunbird",
+      "https://www.inaturalist.org/taxa/145157"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). No weight, wingspan, local-language name or site-specific location found. Which flowers it visits at Boulders is not sourced."
+  },
+  {
+    "slug": "cape-sugarbird",
+    "common_name": "Cape Sugarbird",
+    "scientific_name": "Promerops cafer",
+    "inat_taxon_id": 13442,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Evidence is only the iNaturalist record count: 78 research-grade records within 3 km of the site (https://www.inaturalist.org/taxa/13442). The species is tied to fynbos with proteas and comes into gardens in summer when few proteas flower (https://en.wikipedia.org/wiki/Cape_sugarbird), so many of these records may be from the hillside above the beach, not the shore.",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "air-low"],
+    "habitat": "Fynbos, especially stands of mature proteas that have not burnt recently; gardens in summer (species in general, https://en.wikipedia.org/wiki/Cape_sugarbird).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "males 34-44, females 25-29",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "From Wikipedia (https://en.wikipedia.org/wiki/Cape_sugarbird); the page does not say so, but the big difference between the sexes is the male's very long tail. No weight or wingspan in the page read."
+    },
+    "appearance": "Grey-brown and streaky with a long, slightly curved bill and a spot of bright yellow under the tail. The male trails very long, flexible tail feathers; the female has a shorter tail and bill and a paler breast. Source: https://en.wikipedia.org/wiki/Cape_sugarbird",
+    "behaviour": [
+      "A nectar specialist on proteas, probing flower heads with a long bill and brush-tipped tongue; also eats insects and spiders. Source: https://en.wikipedia.org/wiki/Cape_sugarbird",
+      "Grips with sharp claws to stay on flower heads in the strong Cape wind. Source: https://en.wikipedia.org/wiki/Cape_sugarbird",
+      "Breeding males hold territories in protea stands and sing from them. Source: https://en.wikipedia.org/wiki/Cape_sugarbird",
+      "In flight the main wing feathers make a 'frrt-frrt' sound with the wingbeats, thought to attract females. Source: https://en.wikipedia.org/wiki/Cape_sugarbird"
+    ],
+    "seasonality": "Breeds in winter, when proteas are in flower; visits gardens in summer (https://en.wikipedia.org/wiki/Cape_sugarbird). Months at the site not sourced.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Use sparingly and only where proteas or other large nectar flowers appear in the scene, on the slope behind the beach or in gardens, not on the sand or rocks. Loop: male perched on top of a protea head, long tail streaming and whipping sideways in the wind, leans down to probe the flower, lifts its head, calls. Display flight: a short rise above the bushes with the tail held up and flicking, wings whirring audibly, then a drop back to the perch. Female looks like a short-tailed version of the male.",
+    "facts": [
+      {"text": "It is one of eight bird species found only in the fynbos of the Western and Eastern Cape.", "source": "https://en.wikipedia.org/wiki/Cape_sugarbird"},
+      {"text": "It is most common in fynbos that has not burnt recently and almost absent from freshly burnt areas.", "source": "https://en.wikipedia.org/wiki/Cape_sugarbird"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_sugarbird",
+      "https://www.inaturalist.org/taxa/13442"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). No weight or wingspan; no sourced location at the beach itself, and the 3 km record radius reaches the fynbos slopes above Simon's Town, so its presence in the shore scene is doubtful. Tail-flicking display flight in animation_notes is interpretation."
+  },
+  {
+    "slug": "egyptian-goose",
+    "common_name": "Egyptian Goose",
+    "scientific_name": "Alopochen aegyptiaca",
+    "inat_taxon_id": 72486,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Evidence is only the iNaturalist record count: 77 research-grade records near the site (https://www.inaturalist.org/taxa/72486). Native to sub-Saharan Africa (https://en.wikipedia.org/wiki/Egyptian_goose).",
+    "where_seen": [],
+    "habitat_zones": ["grass-and-low-plants", "water-edge", "open-water", "mudflat-or-beach", "buildings-and-structures", "air-low"],
+    "habitat": "Open or lightly wooded country near fresh water; avoids dense forest and desert (species in general, https://en.wikipedia.org/wiki/Egyptian_goose).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "63-73",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "1.5-2.35 kg",
+      "notes": "From Wikipedia; males usually somewhat larger (https://en.wikipedia.org/wiki/Egyptian_goose). No wingspan in the page read."
+    },
+    "appearance": "A long-legged, goose-like duck. Sexes look alike; individuals vary from greyer to browner. Most of the wing is white, hidden by the coverts when the bird is at rest and shown boldly in flight or when it is alarmed or threatening. Source: https://en.wikipedia.org/wiki/Egyptian_goose",
+    "behaviour": [
+      "Pairs usually stay together for life and both parents look after the goslings, which feed themselves from hatching. Source: https://en.wikipedia.org/wiki/Egyptian_goose",
+      "Strongly territorial when breeding; both sexes chase intruders, including in aerial pursuits. Source: https://en.wikipedia.org/wiki/Egyptian_goose",
+      "Swims well; looks heavy in flight, more like a goose than a duck. Source: https://en.wikipedia.org/wiki/Egyptian_goose",
+      "Voice: the male gives a hoarse, breathy call in quick series, likened to a steam engine; the female a louder, raucous quack, especially when guarding young. Source: https://en.wikipedia.org/wiki/Egyptian_goose",
+      "Courting males honk, stretch the neck and show off their feathers. Source: https://en.wikipedia.org/wiki/Egyptian_goose",
+      "Adults eat grass, leaves and grain. Source: https://en.wikipedia.org/wiki/Egyptian_goose"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a pair, in spring with a line of small goslings, on lawns and grassy verges behind the beach, standing on a roof ridge or a big boulder, or swimming close inshore. Loop: slow upright walk while grazing, heads down, one bird lifting its head to look around. Threat loop: neck stretched forward, wings half opened to flash the white patches, loud calling by both birds. Flight: heavy, direct, with slow deep wingbeats and large white forewing patches obvious, usually the pair together and calling.",
+    "facts": [
+      {"text": "It nests in many kinds of places, especially holes in big trees; the female builds the nest and both parents incubate for 28-30 days.", "source": "https://en.wikipedia.org/wiki/Egyptian_goose"},
+      {"text": "It can live up to 15 years in the wild.", "source": "https://en.wikipedia.org/wiki/Egyptian_goose"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Egyptian_goose",
+      "https://www.inaturalist.org/taxa/72486"
+    ],
+    "confidence_notes": "Single species source (Wikipedia), and the text read did not describe the brown eye patch, chest spot or juvenile plumage, so those are left out. No wingspan, local name, breeding months or site-specific location found. Perching on roofs and boulders is interpretation."
+  },
+  {
+    "slug": "karoo-prinia",
+    "common_name": "Karoo Prinia",
+    "scientific_name": "Prinia maculosa",
+    "inat_taxon_id": 7730,
+    "group": "bird",
+    "local_names": [
+      {"name": "spotted prinia", "language": "English", "source": "https://en.wikipedia.org/wiki/Karoo_prinia"}
+    ],
+    "status_at_site": "Native; named by BirdLife South Africa as one of the birds of the coastal thicket along the walkway at Boulders (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). 76 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/7730).",
+    "where_seen": ["coastal thicket along the main walkway"],
+    "habitat_zones": ["shrubs-and-understorey", "grass-and-low-plants", "boardwalk-and-trail-edge"],
+    "habitat": "Fynbos, Karoo scrub and bracken-covered slopes (species in general, https://en.wikipedia.org/wiki/Karoo_prinia); at Boulders, the coastal thicket (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "13-15",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia; a good part of it is the long tail (https://en.wikipedia.org/wiki/Karoo_prinia). No weight or wingspan in the page read."
+    },
+    "appearance": "A small, slim warbler with a long, graduated tail that it usually holds cocked upward. Brown above, with a whitish eyebrow; throat and underparts whitish to yellowish with bold black streaks; a dark spot near the tip of each tail feather; short straight black bill, pinkish-brown legs. Sexes alike. Juveniles are much yellower below and less heavily streaked. Source: https://en.wikipedia.org/wiki/Karoo_prinia",
+    "behaviour": [
+      "Usually in pairs or small groups, low down in scrub, sometimes climbing to the top of a bush. Source: https://en.wikipedia.org/wiki/Karoo_prinia",
+      "Hunts small insects actively, often swinging the cocked tail from side to side. Source: https://en.wikipedia.org/wiki/Karoo_prinia",
+      "Calls: a sharp repeated 'chleet' and a fast, buzzy 'tit-tit-tit'. Source: https://en.wikipedia.org/wiki/Karoo_prinia",
+      "Nest is a thin-walled oval of green grass with a side entrance, hidden deep in a leafy bush. Source: https://en.wikipedia.org/wiki/Karoo_prinia"
+    ],
+    "seasonality": "Breeds August-September in winter-rainfall areas such as the Cape (https://en.wikipedia.org/wiki/Karoo_prinia). Months present at the site not stated.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a pair in the bushes right beside the walkway and boardwalks, mostly inside the outer twigs within a metre of the ground. Loop: bird pops up onto the top of a bush, tail cocked high and swinging side to side, gives a run of sharp buzzy notes with the bill wide open, then drops back into cover; inside the bush it moves in short quick hops along twigs, picking at leaves. Flight is weak and low, a short flutter from one bush to the next with the long tail trailing.",
+    "facts": [
+      {"text": "Karoo prinias live in the coastal thicket along the walkway at Boulders, with southern boubous and white-backed mousebirds.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "The eastern population was split off as a separate species, the Drakensberg prinia.", "source": "https://en.wikipedia.org/wiki/Karoo_prinia"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karoo_prinia",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://www.inaturalist.org/taxa/7730"
+    ],
+    "confidence_notes": "Species biology from Wikipedia only. No weight or wingspan. Flight style in animation_notes is interpretation."
+  },
+  {
+    "slug": "hartlaubs-gull",
+    "common_name": "Hartlaub's Gull",
+    "scientific_name": "Chroicocephalus hartlaubii",
+    "inat_taxon_id": 144509,
+    "group": "bird",
+    "local_names": [
+      {"name": "king gull (older name)", "language": "English", "source": "https://en.wikipedia.org/wiki/Hartlaub%27s_gull"}
+    ],
+    "status_at_site": "Evidence at the site is only the iNaturalist record count: 60 research-grade records near it (https://www.inaturalist.org/taxa/144509). The species is a non-migratory resident found only on the Atlantic coast of South Africa and Namibia, with about half of all birds living in greater Cape Town (https://en.wikipedia.org/wiki/Hartlaub%27s_gull).",
+    "where_seen": [],
+    "habitat_zones": ["mudflat-or-beach", "water-edge", "rocks-and-cliffs", "buildings-and-structures", "air-low"],
+    "habitat": "Coasts and estuaries, rarely far out at sea; at home in towns (species in general, https://en.wikipedia.org/wiki/Hartlaub%27s_gull).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "37-39",
+      "height_cm": null,
+      "wingspan_cm": "89-92",
+      "weight": "235-340 g",
+      "notes": "From Wikipedia (https://en.wikipedia.org/wiki/Hartlaub%27s_gull). Clearly the smaller of the two local gulls (https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf)."
+    },
+    "appearance": "A small, neat gull: white head and body, pale grey back and upperwings, black wingtips with white spots, dark red bill and legs, dark eye. Breeding adults show only a very faint lavender-grey hood. Sexes alike. Juveniles have a brown band across the wing, a white head and darker legs, and no black tail band; adult plumage in two years. Source: https://en.wikipedia.org/wiki/Hartlaub%27s_gull",
+    "behaviour": [
+      "Tame around people; scavenges scraps and also wades in the shallows for small prey. Source: https://en.wikipedia.org/wiki/Hartlaub%27s_gull",
+      "At penguin colonies it picks up fish scraps spilled by penguins and otherwise eats mostly soft-bodied shore invertebrates. Source: https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "Very sociable in winter, feeding and roosting in flocks. Source: https://en.wikipedia.org/wiki/Hartlaub%27s_gull",
+      "Noisy; the call is a harsh, crow-like 'kaaarrh'. Source: https://en.wikipedia.org/wiki/Hartlaub%27s_gull",
+      "Breeds in large colonies, mostly on islands such as Robben Island, with some pairs now on coastal buildings. Source: https://en.wikipedia.org/wiki/Hartlaub%27s_gull"
+    ],
+    "seasonality": "Resident, not migratory; most sociable in winter (https://en.wikipedia.org/wiki/Hartlaub%27s_gull). Breeding months not found.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured). World population about 30,000.",
+    "animation_notes": "INTERPRETATION. Place small groups of three to ten on the wet sand, on low rocks at the water's edge and around picnic spots and car parks, much smaller and daintier than the kelp gulls and with red bill and legs. Loop: brisk walk along the tide line pecking at the sand, a short flutter to dodge a wave, then walking again; one bird hangs around feeding penguins and darts in for a dropped scrap. Around people it stands close, watching for food, and the group squabbles with harsh calls when one finds something. Flight is light and buoyant.",
+    "facts": [
+      {"text": "It is among the rarer gulls of the world, with about 30,000 birds, but is common within its small range.", "source": "https://en.wikipedia.org/wiki/Hartlaub%27s_gull"},
+      {"text": "Adults nesting on Robben Island fly round trips of about 24 km to the mainland to feed.", "source": "https://en.wikipedia.org/wiki/Hartlaub%27s_gull"},
+      {"text": "It picks up fish scraps dropped by penguins.", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlaub%27s_gull",
+      "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "https://www.inaturalist.org/taxa/144509"
+    ],
+    "confidence_notes": "Species biology from Wikipedia; the note on taking penguin scraps is from the CapeNature booklet about Stony Point, not Boulders. No site-specific location or breeding months found. Group size in animation_notes is a guess."
+  },
+  {
+    "slug": "southern-boubou",
+    "common_name": "Southern Boubou",
+    "scientific_name": "Laniarius ferrugineus",
+    "inat_taxon_id": 8224,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Native; named by BirdLife South Africa as one of the birds of the coastal thicket along the walkway at Boulders (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). 59 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/8224).",
+    "where_seen": ["coastal thicket along the main walkway"],
+    "habitat_zones": ["shrubs-and-understorey", "ground-and-leaf-litter", "boardwalk-and-trail-edge"],
+    "habitat": "Dense thickets in forest, scrub and gardens (species in general, https://en.wikipedia.org/wiki/Southern_boubou); at Boulders, the coastal thicket (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "20-22",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia (https://en.wikipedia.org/wiki/Southern_boubou). No weight or wingspan in the page read."
+    },
+    "appearance": "A thickset bush-shrike. Male: black from crown to tail above, with a bold white stripe along the wing and white outer tail feathers; white below, shading to rufous on the flanks, lower belly and under the tail; black bill, eyes and legs. Female: dark grey rather than black above, with a rufous wash on the breast. Juvenile: like the female but mottled buff-brown above and barred below. Source: https://en.wikipedia.org/wiki/Southern_boubou",
+    "behaviour": [
+      "Shy and skulking: creeps through dense bushes low down and takes prey from the ground or from plants; rarely sits out in the open. Source: https://en.wikipedia.org/wiki/Southern_boubou",
+      "Call is a duet, a liquid 'ooo-whee-ooo' followed by whistled variations; alarm is a muted cluck. Source: https://en.wikipedia.org/wiki/Southern_boubou",
+      "Eats mainly insects, also small rodents, lizards, snails and fruit. Source: https://en.wikipedia.org/wiki/Southern_boubou",
+      "The shallow cup nest is built in a creeper or dense bush; both sexes incubate the two eggs and feed the chicks. Source: https://en.wikipedia.org/wiki/Southern_boubou"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Mostly heard, seldom seen. Place a pair deep in the thicket beside the walkway, visible only as dark shapes moving behind leaves, with a brief appearance at the edge. Loop: bird hops along a low branch or over the leaf litter under the bushes with a horizontal body and slow, deliberate movements, pauses, tilts its head, grabs an insect, slips back into cover. Sound loop: one bird gives a ringing whistle and its mate answers at once from a few metres away so the two calls sound like one. Black, white and rufous male; greyer female.",
+    "facts": [
+      {"text": "Southern boubous live in the coastal thicket along the walkway at Boulders.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "Eggs are incubated for 16-17 days and chicks leave the nest after about 16 more.", "source": "https://en.wikipedia.org/wiki/Southern_boubou"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_boubou",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://www.inaturalist.org/taxa/8224"
+    ],
+    "confidence_notes": "Species biology from Wikipedia only. No weight, wingspan, breeding months or local-language name found. The page read did not state outright that the duet is between the male and female of a pair; that reading is in animation_notes as interpretation."
+  },
+  {
+    "slug": "crowned-cormorant",
+    "common_name": "Crowned Cormorant",
+    "scientific_name": "Microcarbo coronatus",
+    "inat_taxon_id": 508247,
+    "group": "bird",
+    "local_names": [
+      {"name": "kuifkopduiker", "language": "Afrikaans", "source": "https://en.wikipedia.org/wiki/Crowned_cormorant"}
+    ],
+    "status_at_site": "Native; present at Boulders in small numbers (https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/). 59 research-grade iNaturalist records near the site (https://www.inaturalist.org/taxa/508247).",
+    "where_seen": ["shoreline rocks"],
+    "habitat_zones": ["rocks-and-cliffs", "open-water", "underwater", "water-edge", "air-low"],
+    "habitat": "Strictly coastal, never more than 10 km from land, feeding in shallow water and among kelp beds in the cold Benguela Current (species in general, https://en.wikipedia.org/wiki/Crowned_cormorant).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "50-55",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia (https://en.wikipedia.org/wiki/Crowned_cormorant). The smallest of the four cormorants on this coast (https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf). No weight or wingspan in the pages read."
+    },
+    "appearance": "A small, all-black cormorant with a short crest on the forehead and a red patch of bare skin on the face. Juveniles are dark brown above and paler brown below, with no crest. Sources: https://en.wikipedia.org/wiki/Crowned_cormorant ; https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+    "behaviour": [
+      "Feeds on slow-moving fish and invertebrates in shallow coastal water and among kelp. Source: https://en.wikipedia.org/wiki/Crowned_cormorant",
+      "Breeds in small groups, usually fewer than 150 birds in a colony. Source: https://en.wikipedia.org/wiki/Crowned_cormorant",
+      "Nests are built of kelp, sticks and bones, usually raised on rocks, bushes or man-made structures. Source: https://en.wikipedia.org/wiki/Crowned_cormorant"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern on the IUCN Red List (2021 assessment, as cited by Wikipedia); regional South African lists treat it as Near Threatened because of its small range (https://en.wikipedia.org/wiki/Crowned_cormorant).",
+    "animation_notes": "INTERPRETATION. Place one to five birds on low rocks close to the water and the kelp, separate from the big Cape cormorant roost and noticeably smaller, with a longer-looking tail and a small tuft on the forehead. Loop: perched upright with wings held open to dry, shaking them now and then. Feeding loop: swims alone close to the rocks among floating kelp fronds, dives with a small forward leap, surfaces a few metres away. Flies low and fast over the water on quick wingbeats.",
+    "facts": [
+      {"text": "Crowned cormorants are present at Boulders in small numbers.", "source": "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/"},
+      {"text": "The species lives only on the Benguela coast of southern Africa, from Cape Agulhas north to Swakopmund, with an estimated 2,500-2,900 breeding pairs.", "source": "https://en.wikipedia.org/wiki/Crowned_cormorant"},
+      {"text": "It is the smallest of the four cormorants on the south-western Cape coast and has a crest.", "source": "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crowned_cormorant",
+      "https://gobirding.birdlife.org.za/cape-peninsula-boulders-beach/",
+      "https://www.capenature.co.za/uploads/files/Resources/Stony-Point_booklet.pdf",
+      "https://www.inaturalist.org/taxa/508247"
+    ],
+    "confidence_notes": "Species biology from Wikipedia only. No weight, wingspan, dive data, breeding months or eye colour found. The IUCN category is taken from Wikipedia, not read on the Red List itself. Wing-drying and flight style are interpretation."
+  },
+  {
+    "slug": "grey-heron",
+    "common_name": "Grey Heron",
+    "scientific_name": "Ardea cinerea",
+    "inat_taxon_id": 4954,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Evidence is only the iNaturalist record count: 56 research-grade records near the site (https://www.inaturalist.org/taxa/4954). No site page read mentions it.",
+    "where_seen": [],
+    "habitat_zones": ["water-edge", "rocks-and-cliffs", "mudflat-or-beach", "air-low"],
+    "habitat": "Shallow water of all kinds; hunts from the shallows or from a rock or sandbank (species in general, https://en.wikipedia.org/wiki/Grey_heron).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "84-102",
+      "height_cm": "up to 100",
+      "wingspan_cm": "155-195",
+      "weight": "1.02-2.08 kg",
+      "notes": "From Wikipedia (https://en.wikipedia.org/wiki/Grey_heron)."
+    },
+    "appearance": "A tall, long-legged, long-necked bird: ash-grey above, greyish-white below with black on the flanks; white head and neck with a broad black stripe running back from the eye into a thin drooping crest; long pinkish-yellow dagger bill, yellow eye, brown legs. Juveniles are duller and greyer on the head and neck, with a small dark crest and no bold black stripe. Source: https://en.wikipedia.org/wiki/Grey_heron",
+    "behaviour": [
+      "Hunts by standing motionless in the shallows or on a rock, or by stalking very slowly with the neck curved in an S, then striking with a lightning stab of the bill. Source: https://en.wikipedia.org/wiki/Grey_heron",
+      "Flies with slow wingbeats and the neck pulled back in an S; sometimes glides. Source: https://en.wikipedia.org/wiki/Grey_heron",
+      "Main call is a loud croak, 'fraaank'. Source: https://en.wikipedia.org/wiki/Grey_heron",
+      "Hunts mostly around dawn and dusk but can be active at any time; roosts in company in trees or on cliffs. Source: https://en.wikipedia.org/wiki/Grey_heron",
+      "Eats fish, amphibians, crustaceans and insects, and sometimes small mammals and young birds. Source: https://en.wikipedia.org/wiki/Grey_heron"
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a single bird standing in ankle-deep water in a sheltered gully between boulders or on a low rock at the water's edge, most often early or late in the day. It towers over the penguins: up to a metre tall against their 60-70 cm. Loop: long stillness with neck half folded; a slow, careful step; neck leans forward and freezes; sudden stab into the water; head lifts with a small fish, which is swallowed head first; back to stillness. Flight loop: heavy take-off with a croak, then slow deep wingbeats with neck tucked back and legs trailing behind.",
+    "facts": [
+      {"text": "It stands up to about a metre tall, with a wingspan of 155-195 cm.", "source": "https://en.wikipedia.org/wiki/Grey_heron"},
+      {"text": "It retracts its neck in flight, unlike storks and cranes, which fly with necks stretched out.", "source": "https://en.wikipedia.org/wiki/Grey_heron"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grey_heron",
+      "https://www.inaturalist.org/taxa/4954"
+    ],
+    "confidence_notes": "Single species source (Wikipedia), which is written mainly about European birds: its February-June breeding season is not used here because it does not apply to South Africa. No site-specific location, local months or local name found. Legs trailing in flight is interpretation; the source did not mention it."
+  },
+  {
+    "slug": "cape-bulbul",
+    "common_name": "Cape Bulbul",
+    "scientific_name": "Pycnonotus capensis",
+    "inat_taxon_id": 14594,
+    "group": "bird",
+    "local_names": [
+      {"name": "Cape geelgat", "language": "South African name given by Wikipedia (geelgat is Afrikaans; language not stated by the source)", "source": "https://en.wikipedia.org/wiki/Cape_bulbul"}
+    ],
+    "status_at_site": "Evidence is only the iNaturalist record count: 50 research-grade records near the site (https://www.inaturalist.org/taxa/14594). The species is a resident found only in western and southern South Africa, in coastal bush, gardens and fynbos (https://en.wikipedia.org/wiki/Cape_bulbul).",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "tree-trunks-and-branches", "boardwalk-and-trail-edge", "air-low"],
+    "habitat": "Coastal bush, open forest, gardens and fynbos (species in general, https://en.wikipedia.org/wiki/Cape_bulbul).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "19-21",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia (https://en.wikipedia.org/wiki/Cape_bulbul). No weight or wingspan in the page read."
+    },
+    "appearance": "Dull blackish-brown all over with a small peaked crest, a clear white ring around the eye and bright yellow feathers under the tail; black bill and legs. Sexes alike. Juveniles lack the white eye-ring. Source: https://en.wikipedia.org/wiki/Cape_bulbul",
+    "behaviour": [
+      "Conspicuous, active and noisy, usually in pairs or small groups. Source: https://en.wikipedia.org/wiki/Cape_bulbul",
+      "Likes to perch on the very top of a bush. Source: https://en.wikipedia.org/wiki/Cape_bulbul",
+      "Forages for fruit, nectar and insects. Source: https://en.wikipedia.org/wiki/Cape_bulbul",
+      "Call is a liquid whistle of two or more notes, written 'pit-peet-pitmajol' or 'piet-piet-patata'. Source: https://en.wikipedia.org/wiki/Cape_bulbul",
+      "Nest is a thick-walled cup hidden in the foliage of a shrub or small tree. Source: https://en.wikipedia.org/wiki/Cape_bulbul"
+    ],
+    "seasonality": "Resident. Breeds mainly in spring, September-November (https://en.wikipedia.org/wiki/Cape_bulbul).",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a pair or a group of three or four on the tops of bushes along the walkway and boardwalks. Loop: bird sits upright on the highest twig, crest raised, calls with a cheerful whistled phrase while flicking its wings and tail, then flies with a slightly bouncing, fluttery flight to the next bush where its mate lands beside it. Feeding loop: hops through a fruiting or flowering shrub, stretching to pluck berries. The white eye-ring and yellow under the tail are the marks to show.",
+    "facts": [
+      {"text": "The white eye-ring identifies adults; other South African bulbuls do not have it.", "source": "https://en.wikipedia.org/wiki/Cape_bulbul"},
+      {"text": "It breeds only in western and southern South Africa.", "source": "https://en.wikipedia.org/wiki/Cape_bulbul"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_bulbul",
+      "https://www.inaturalist.org/taxa/14594"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). No weight, wingspan or site-specific location found. Flight style and wing-flicking in animation_notes are interpretation."
+  },
+  {
+    "slug": "blacksmith-lapwing",
+    "common_name": "Blacksmith Lapwing",
+    "scientific_name": "Vanellus armatus",
+    "inat_taxon_id": 4870,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Evidence is only the iNaturalist record count: 47 research-grade records near the site (https://www.inaturalist.org/taxa/4870). No site page read mentions it.",
+    "where_seen": [],
+    "habitat_zones": ["grass-and-low-plants", "water-edge", "mudflat-or-beach", "air-low"],
+    "habitat": "Wetland edges of every size, down to small damp patches, and bare or short-grass ground near water (species in general, https://en.wikipedia.org/wiki/Blacksmith_lapwing).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurements were given in the page read (https://en.wikipedia.org/wiki/Blacksmith_lapwing). Females are larger and heavier than males."
+    },
+    "appearance": "A boldly patterned plover in black, white and grey, with red eyes, a black bill and dark legs. Sexes look alike. Source: https://en.wikipedia.org/wiki/Blacksmith_lapwing",
+    "behaviour": [
+      "Named for its alarm call, a repeated metallic 'tink, tink, tink' like a hammer on an anvil. Source: https://en.wikipedia.org/wiki/Blacksmith_lapwing",
+      "Defends its young by diving from the air at the head of an intruder; it has a sharp spur on the bend of each wing. Source: https://en.wikipedia.org/wiki/Blacksmith_lapwing",
+      "Nests in a shallow scrape on bare or short-grass ground near water, with nests at least 400 m apart. Source: https://en.wikipedia.org/wiki/Blacksmith_lapwing",
+      "Eats aquatic and land invertebrates. Source: https://en.wikipedia.org/wiki/Blacksmith_lapwing"
+    ],
+    "seasonality": "Breeds mainly in spring (species in general, https://en.wikipedia.org/wiki/Blacksmith_lapwing). Months at the site not sourced.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a pair on open short grass, a field edge or a bare car-park verge near the shore, not among the boulders. Loop: stands still and upright, runs a few quick steps, stops, tips forward to peck, runs again. Alarm loop: both birds stretch tall and call 'tink-tink-tink' faster and faster, then one takes off and swoops low over the intruder's head with slow, deep, rounded wingbeats before circling back to land. Body size is not sourced here: scale it from local photographs.",
+    "facts": [
+      {"text": "The bold black, white and grey pattern may act as warning colours.", "source": "https://en.wikipedia.org/wiki/Blacksmith_lapwing"},
+      {"text": "Young birds drift away from their parents and do not return to where they hatched.", "source": "https://en.wikipedia.org/wiki/Blacksmith_lapwing"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blacksmith_lapwing",
+      "https://www.inaturalist.org/taxa/4870"
+    ],
+    "confidence_notes": "Body length, weight and wingspan not found in a fetched page: size fields are null. The page read did not describe which parts are black, white or grey, juvenile plumage, or group size. No local name or site-specific location found. Run-stop-peck gait is interpretation."
+  },
+  {
+    "slug": "cape-white-eye",
+    "common_name": "Cape White-eye",
+    "scientific_name": "Zosterops virens",
+    "inat_taxon_id": 472770,
+    "group": "bird",
+    "local_names": [],
+    "status_at_site": "Evidence is only the iNaturalist record count: 46 research-grade records near the site (https://www.inaturalist.org/taxa/472770). No site page read mentions it.",
+    "where_seen": [],
+    "habitat_zones": ["shrubs-and-understorey", "tree-trunks-and-branches", "canopy", "air-low"],
+    "habitat": "Trees and bushes, including gardens, where it visits bird feeders (species in general, https://en.wikipedia.org/wiki/Cape_white-eye).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "about 12",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Length from Wikipedia (https://en.wikipedia.org/wiki/Cape_white-eye). No weight or wingspan in the page read."
+    },
+    "appearance": "A tiny, rounded, green bird with a bright yellow throat and vent and a crisp ring of white feathers around each eye. Wikipedia describes two forms: capensis with a grey breast and belly, and virens with a greenish-yellow breast and belly. Source: https://en.wikipedia.org/wiki/Cape_white-eye",
+    "behaviour": [
+      "Sociable, forming large flocks outside the breeding season. Source: https://en.wikipedia.org/wiki/Cape_white-eye",
+      "Very vocal, keeping up soft trilled contact calls ('pee', 'pree', 'pirreee'); the song is jerky phrases of reedy notes, sometimes with imitations of other birds. Source: https://en.wikipedia.org/wiki/Cape_white-eye",
+      "Eats mainly insects, plus soft flowers, nectar, fruit and small seeds. Source: https://en.wikipedia.org/wiki/Cape_white-eye",
+      "Builds a small cup nest in a tree and lays 2-3 plain pale blue eggs. Source: https://en.wikipedia.org/wiki/Cape_white-eye"
+    ],
+    "seasonality": "Breeding peaks September-December (https://en.wikipedia.org/wiki/Cape_white-eye). Months at the site not sourced.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place a loose party moving through the outer leaves of bushes and small trees beside the walkway: a pair in spring, a flock of ten or more in autumn and winter. Loop: birds never still for more than a second or two, hopping along twigs, hanging sideways or upside down to pick at leaf undersides and flowers, then following one another in short flits to the next bush in a steady stream, calling softly all the time. Use local photographs to decide whether the belly is grey or greenish-yellow.",
+    "facts": [
+      {"text": "Eggs hatch in 11-12 days and the chicks fledge 12-13 days later.", "source": "https://en.wikipedia.org/wiki/Cape_white-eye"},
+      {"text": "The Orange River white-eye, once included in this species, is now treated as separate.", "source": "https://en.wikipedia.org/wiki/Cape_white-eye"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_white-eye",
+      "https://www.inaturalist.org/taxa/472770"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). Taxonomy varies: some lists call Cape Town birds Zosterops capensis and others Zosterops virens capensis; the page read did not say which form lives on the Cape Peninsula, so belly colour should be checked against local photos. No weight, wingspan, flock size figure or site-specific location found. Acrobatic gleaning in animation_notes is interpretation."
+  },
+  {
+    "slug": "hadeda-ibis",
+    "common_name": "Hadeda Ibis",
+    "scientific_name": "Bostrychia hagedash",
+    "inat_taxon_id": 3743,
+    "group": "bird",
+    "local_names": [
+      {"name": "hadeda; hadada", "language": "South African English, from the call", "source": "https://en.wikipedia.org/wiki/Hadada_ibis"},
+      {"name": "ing'ang'ane", "language": "isiXhosa", "source": "https://en.wikipedia.org/wiki/Hadada_ibis"}
+    ],
+    "status_at_site": "Evidence is mainly the iNaturalist record count: 42 research-grade records near the site (https://www.inaturalist.org/taxa/3743). A birdwatching site listing names it among the five headline birds for Boulders (https://birdingplaces.eu/birdingplaces/south-africa/boulders-beach-pinguin-colony).",
+    "where_seen": [],
+    "habitat_zones": ["grass-and-low-plants", "ground-and-leaf-litter", "tree-trunks-and-branches", "buildings-and-structures", "air-low", "air-high"],
+    "habitat": "Lawns, gardens and other soft, moist ground for feeding, with trees for roosting and nesting (species in general, https://en.wikipedia.org/wiki/Hadada_ibis).",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": "about 76",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 1.2 kg",
+      "notes": "From Wikipedia (https://en.wikipedia.org/wiki/Hadada_ibis). No wingspan in the page read."
+    },
+    "appearance": "A large, stocky, grey-brown ibis with a long, down-curved, dark bill, blackish legs and a narrow white stripe across the cheek. The wing coverts shine iridescent green or purple in sunlight. In the breeding season the base of the upper bill turns red. Sexes alike. Source: https://en.wikipedia.org/wiki/Hadada_ibis",
+    "behaviour": [
+      "Call is a very loud 'haa-haa-haa-de-dah', given mostly in flight or when startled, often in the early morning. Source: https://en.wikipedia.org/wiki/Hadada_ibis",
+      "Roosts in groups in trees, flying out noisily in the morning and back in the evening. Source: https://en.wikipedia.org/wiki/Hadada_ibis",
+      "Walks over lawns and soft soil probing with the long bill for earthworms, insects, snails and spiders; sensors at the bill tip find hidden prey. Source: https://en.wikipedia.org/wiki/Hadada_ibis",
+      "Keeps contact while feeding with a low growl. Source: https://en.wikipedia.org/wiki/Hadada_ibis",
+      "Broad, powerful wings give a quick take-off. Source: https://en.wikipedia.org/wiki/Hadada_ibis",
+      "Pairs nest alone, not in colonies, on a platform of twigs in a tree fork. Source: https://en.wikipedia.org/wiki/Hadada_ibis"
+    ],
+    "seasonality": "In the Cape it breeds mainly in October-November (https://en.wikipedia.org/wiki/Hadada_ibis). Months at the site not sourced.",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION. Place two to four birds on lawns and grassy verges behind the beach or on a roof ridge, not on the sand among the penguins. Loop: slow, measured walk with the head low, the bill pushed into the turf to the hilt every step or two and worked about, an occasional worm pulled out and tossed back into the throat. Dawn and dusk loop: a pair or small group flies over with steady flaps on broad wings, necks out and legs just reaching the tail, shouting the 'haa-haa-de-dah' call. When flushed it jumps into the air with a burst of loud calls. The wing sheen flashes green-purple when the sun hits it.",
+    "facts": [
+      {"text": "Its range in southern Africa grew nearly two and a half times during the 20th century, helped by tree planting and irrigation.", "source": "https://en.wikipedia.org/wiki/Hadada_ibis"},
+      {"text": "The clutch is 3-4 eggs, incubated by both parents for about 26 days; chicks fledge at about 33 days.", "source": "https://en.wikipedia.org/wiki/Hadada_ibis"}
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hadada_ibis",
+      "https://birdingplaces.eu/birdingplaces/south-africa/boulders-beach-pinguin-colony",
+      "https://www.inaturalist.org/taxa/3743"
+    ],
+    "confidence_notes": "Single species source (Wikipedia). No wingspan, juvenile description, group size figure or site-specific location found. Flight posture in animation_notes is interpretation."
+  }
+]

@@ -1,0 +1,739 @@
+{
+ "slug": "eastern-dotted-border",
+ "common_name": "Eastern Dotted Border",
+ "scientific_name": "Mylothris agathina",
+ "inat_taxon_id": 68485,
+ "inat_url": "https://www.inaturalist.org/taxa/68485",
+ "group": "invertebrates",
+ "folder": "wildlife/invertebrates/eastern-dotted-border",
+ "research_grade_records_within_3_km": 49,
+ "openly_licensed_observations": {
+  "near": 3,
+  "region": 108
+ },
+ "photos": [
+  {
+   "file": "eastern-dotted-border-1.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Yzerfontein, 7351, South Africa",
+    "lat": -33.3573360246,
+    "lng": 18.1591132617,
+    "km_from_site": 96.68,
+    "date": "2025-05-01",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/279055386",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501085549/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 549
+  },
+  {
+   "file": "eastern-dotted-border-2.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Yzerfontein, South Africa",
+    "lat": -33.3572423927,
+    "lng": 18.1592395556,
+    "km_from_site": 96.69,
+    "date": "2026-11-01",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/412403185",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758840163/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "width": 693,
+   "height": 720
+  },
+  {
+   "file": "eastern-dotted-border-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Swartkops path above Seaforth, Swartberg section of Table Mountain National Park",
+    "lat": -34.2001121111,
+    "lng": 18.4427953056,
+    "km_from_site": 0.85,
+    "date": "2025-08-31",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/336490387",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611479168/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 720,
+   "height": 699
+  },
+  {
+   "file": "eastern-dotted-border-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "City of Cape Town, ZA-WC, ZA",
+    "lat": -34.19535,
+    "lng": 18.4487533333,
+    "km_from_site": 0.31,
+    "date": "2024-10-18",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/247934027",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442909910/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "width": 497,
+   "height": 662
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "eastern-dotted-border-cutout-wings-closed.webp",
+   "pose": "wings-closed",
+   "faces": "left",
+   "derived_from": "wildlife/invertebrates/eastern-dotted-border/eastern-dotted-border-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/279055386",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501085549/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "width": 640,
+   "height": 433
+  },
+  {
+   "file": "eastern-dotted-border-cutout-wings-closed-alt.webp",
+   "pose": "wings-closed-alt",
+   "faces": "left",
+   "derived_from": "wildlife/invertebrates/eastern-dotted-border/eastern-dotted-border-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": false,
+   "source_url": "https://www.inaturalist.org/observations/412403185",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758840163/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "width": 405,
+   "height": 640
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111837",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.13,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319397184,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319397184/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/183111837",
+   "observed_on": "2023-09-12",
+   "place": "Boulders Beach Penguins, Table Mountain National Park",
+   "km_from_site": 0.13,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 319397221,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/319397221/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247934027",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.31,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442909953,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442909953/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/336490387",
+   "observed_on": "2025-08-31",
+   "place": "Swartkops path above Seaforth, Swartberg section of Table Mountain National Park",
+   "km_from_site": 0.85,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 611479166,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611479166/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/261095549",
+   "observed_on": "2025-02-09",
+   "place": "Hilltop Street, Scarborough, Western Cape, ZA",
+   "km_from_site": 6.41,
+   "observer": "cullen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cullen Hanks, some rights reserved (CC BY)",
+   "photo_id": 469006850,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/469006850/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/261095549",
+   "observed_on": "2025-02-09",
+   "place": "Hilltop Street, Scarborough, Western Cape, ZA",
+   "km_from_site": 6.41,
+   "observer": "cullen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cullen Hanks, some rights reserved (CC BY)",
+   "photo_id": 469006864,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/469006864/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/261095539",
+   "observed_on": "2025-02-09",
+   "place": "Hilltop Street, Scarborough, Western Cape, ZA",
+   "km_from_site": 6.42,
+   "observer": "cullen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cullen Hanks, some rights reserved (CC BY)",
+   "photo_id": 469006801,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/469006801/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/261095539",
+   "observed_on": "2025-02-09",
+   "place": "Hilltop Street, Scarborough, Western Cape, ZA",
+   "km_from_site": 6.42,
+   "observer": "cullen",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cullen Hanks, some rights reserved (CC BY)",
+   "photo_id": 469006454,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/469006454/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/37677606",
+   "observed_on": "2020-01-17",
+   "place": "Hillside Road, Fish Hoek, WC, ZA",
+   "km_from_site": 6.46,
+   "observer": "cpvoget",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "photo_id": 59780347,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59780347/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/37677606",
+   "observed_on": "2020-01-17",
+   "place": "Hillside Road, Fish Hoek, WC, ZA",
+   "km_from_site": 6.46,
+   "observer": "cpvoget",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "photo_id": 59780345,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59780345/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/117443070",
+   "observed_on": "2022-05-17",
+   "place": "Cape Peninsula, Cape Town, South Africa",
+   "km_from_site": 6.78,
+   "observer": "flamelily",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 198345447,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/198345447/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/337351163",
+   "observed_on": "2026-02-03",
+   "place": "Boyse Drive M75, Kalk Bay",
+   "km_from_site": 7.95,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 613237770,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613237770/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/272477018",
+   "observed_on": "2025-04-23",
+   "place": "Clovelly, Cape Town, 7975, South Africa",
+   "km_from_site": 7.95,
+   "observer": "dianastuder",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "photo_id": 490211582,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/490211582/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/272477018",
+   "observed_on": "2025-04-23",
+   "place": "Clovelly, Cape Town, 7975, South Africa",
+   "km_from_site": 7.95,
+   "observer": "dianastuder",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Diana Studer, some rights reserved (CC BY)",
+   "photo_id": 490211584,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/490211584/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/337351141",
+   "observed_on": "2026-02-03",
+   "place": "Echo Valley trail, Spes Bona to Weary WIlly, Silvermine East section of Table Mountain National Park",
+   "km_from_site": 8.4,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 613237516,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613237516/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/333180325",
+   "observed_on": "2025-12-14",
+   "place": "track Spes Bona to Old Mule Path, Silvermine East section of Table Mountain National Park ",
+   "km_from_site": 8.57,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 604825946,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604825946/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/333180325",
+   "observed_on": "2025-12-14",
+   "place": "track Spes Bona to Old Mule Path, Silvermine East section of Table Mountain National Park ",
+   "km_from_site": 8.57,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 604825938,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604825938/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/353815758",
+   "observed_on": "2026-04-25",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 9.44,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 645513121,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/645513121/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/353815758",
+   "observed_on": "2026-04-25",
+   "place": "Silver Mine (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 9.44,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 645513280,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/645513280/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/337359679",
+   "observed_on": "2026-02-01",
+   "place": "Muizenberg plateau, marsh track s of masts, Silvermine East section of Table Mountain National Park ",
+   "km_from_site": 10.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 613255654,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613255654/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/337359679",
+   "observed_on": "2026-02-01",
+   "place": "Muizenberg plateau, marsh track s of masts, Silvermine East section of Table Mountain National Park ",
+   "km_from_site": 10.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 613255660,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613255660/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/337359677",
+   "observed_on": "2026-02-01",
+   "place": "Muizenberg plateau, marsh track s of masts, Silvermine East section of Table Mountain National Park ",
+   "km_from_site": 10.02,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 613255579,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/613255579/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/306565346",
+   "observed_on": "2025-08-12",
+   "place": "Kommetjie, Cape Town, South Africa",
+   "km_from_site": 10.16,
+   "observer": "shauns",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Swanepoel, some rights reserved (CC BY)",
+   "photo_id": 552861614,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/552861614/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/306565346",
+   "observed_on": "2025-08-12",
+   "place": "Kommetjie, Cape Town, South Africa",
+   "km_from_site": 10.16,
+   "observer": "shauns",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Swanepoel, some rights reserved (CC BY)",
+   "photo_id": 552861611,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/552861611/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/416377029",
+   "observed_on": "2026-11-22",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 11.88,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 766806696,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/766806696/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/416377029",
+   "observed_on": "2026-11-22",
+   "place": "Cape Point, Cape Town, South Africa",
+   "km_from_site": 11.88,
+   "observer": "o2k",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 766806725,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/766806725/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11000086",
+   "observed_on": "2014-05-05",
+   "place": "Dreyersdal Rd Bergvliet",
+   "km_from_site": 15.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15499584,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15499584/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/11000086",
+   "observed_on": "2014-05-05",
+   "place": "Dreyersdal Rd Bergvliet",
+   "km_from_site": 15.91,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15499586,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15499586/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/340971420",
+   "observed_on": "2026-03-02",
+   "place": "Coombe Road, Cape Town, Western Cape, ZA",
+   "km_from_site": 19.2,
+   "observer": "simontamblyn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Simon Tamblyn, some rights reserved (CC BY)",
+   "photo_id": 620607858,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/620607858/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/399992358",
+   "observed_on": "2026-09-13",
+   "place": "Kirstenbosch National Botanical Garden, Cape Town, Western Cape, ZA",
+   "km_from_site": 22.76,
+   "observer": "chrisdt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Chris D Thomas, some rights reserved (CC BY)",
+   "photo_id": 733924501,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/733924501/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/399992358",
+   "observed_on": "2026-09-13",
+   "place": "Kirstenbosch National Botanical Garden, Cape Town, Western Cape, ZA",
+   "km_from_site": 22.76,
+   "observer": "chrisdt",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Chris D Thomas, some rights reserved (CC BY)",
+   "photo_id": 733924574,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/733924574/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/259551081",
+   "observed_on": "2025-01-03",
+   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 22.99,
+   "observer": "viktor-n",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Viktor, some rights reserved (CC BY)",
+   "photo_id": 465940075,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465940075/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/208440510",
+   "observed_on": "2024-04-21",
+   "place": "Kirstenbosch National Botanical Garden, Cape Town, WC, ZA",
+   "km_from_site": 23.1,
+   "observer": "brook",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Brook, some rights reserved (CC BY)",
+   "photo_id": 368801549,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368801549/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/55709828",
+   "observed_on": "2020-08-07",
+   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 23.17,
+   "observer": "twhitehead",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+   "photo_id": 88724115,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/88724115/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/73378498",
+   "observed_on": "2021-04-09",
+   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 23.19,
+   "observer": "twhitehead",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+   "photo_id": 119790208,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/119790208/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/73378498",
+   "observed_on": "2021-04-09",
+   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 23.19,
+   "observer": "twhitehead",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+   "photo_id": 119790205,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/119790205/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/72021537",
+   "observed_on": "2021-03-25",
+   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+   "km_from_site": 23.21,
+   "observer": "twhitehead",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+   "photo_id": 117354995,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/117354995/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/25265960",
+   "observed_on": "2019-05-16",
+   "place": "Trail from Tafelberg road to Saddle, Table Mountain (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 26.61,
+   "observer": "sethmusker",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Seth Musker, some rights reserved (CC BY)",
+   "photo_id": 39111472,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/39111472/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/25265960",
+   "observed_on": "2019-05-16",
+   "place": "Trail from Tafelberg road to Saddle, Table Mountain (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 26.61,
+   "observer": "sethmusker",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Seth Musker, some rights reserved (CC BY)",
+   "photo_id": 39111461,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/39111461/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/12375652",
+   "observed_on": "2018-04-28",
+   "place": "Table Mountain (Nature Reserve), Cape Town, South Africa",
+   "km_from_site": 27.89,
+   "observer": "leandra-k_89",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) leandra-k_89, some rights reserved (CC BY-SA)",
+   "photo_id": 17830503,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17830503/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "eastern-dotted-border",
+  "common_name": "Eastern Dotted Border",
+  "scientific_name": "Mylothris agathina",
+  "inat_taxon_id": 68485,
+  "group": "insect",
+  "local_names": [
+   {
+    "name": "common dotted border",
+    "language": "English",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "name": "Gewone voelent-witjie",
+    "language": "Afrikaans",
+    "source": "https://dewetswild.com/2020/11/07/common-dotted-border/"
+   }
+  ],
+  "status_at_site": "Native to sub-Saharan Africa, but a recent arrival in the south-western Cape: its South African range spread westward along the coast in the late 20th century. Site-level evidence is the iNaturalist count only: 49 research-grade records within 3 km.",
+  "where_seen": [],
+  "habitat_zones": [
+   "air-low",
+   "shrubs-and-understorey",
+   "canopy",
+   "grass-and-low-plants"
+  ],
+  "habitat": "Species in general: anything from fynbos to wooded grassland, savanna and forest, and often parks and suburban gardens, especially around the tops of trees and where many plants are in flower.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": 5.7,
+   "weight": null,
+   "notes": "Wingspan 50-60 mm in males and 52-65 mm in females (Wikipedia); a wildlife blog gives 5 to 7.5 cm. 5.7 cm is the middle of the Wikipedia range."
+  },
+  "appearance": "A white butterfly with a yellow flush on the wings and a neat row of black dots along the wing margins, which gives the 'dotted border'. Females average slightly larger than males.",
+  "behaviour": [
+   "Adults fly slowly and high.",
+   "Often seen in parks and gardens, particularly near the tops of trees.",
+   "Females lay their eggs in clusters of 40 to 70.",
+   "Males gather at damp ground to drink (mud-puddling).",
+   "Adults favour places with many flowering plants.",
+   "Larvae feed on mistletoes and on sandalwood relatives such as Osyris."
+  ],
+  "seasonality": "Adults fly all year, with peaks in October and from late February to April (species in general).",
+  "conservation_status": "No IUCN assessment found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: One or two white butterflies with dotted wing edges drifting slowly and steadily, high for a butterfly, at shrub-top to tree-top height along the coastal thicket beside the boardwalks, circling the crown of a bush or small tree and settling briefly on flowers with wings closed. Keep the flight leisurely, not darting. Can appear in any month; make it commonest in spring (October) and late summer to autumn (late February to April).",
+  "facts": [
+   {
+    "text": "Wingspan is 50-60 mm in males and 52-65 mm in females.",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "text": "The wings are bright white with yellow shading and black dots along the margins.",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "text": "It is a slow-flying butterfly that often visits suburban gardens, especially near treetops.",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "text": "Adults are on the wing all year, peaking in October and from late February to April.",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "text": "In the late 20th century its range expanded westward along the South African coast, and it now occurs north of Cape Town to beyond Saldanha.",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "text": "Larval food plants include hairy mistletoe (Erianthemum dregei) and Osyris species.",
+    "source": "https://en.wikipedia.org/wiki/Mylothris_agathina"
+   },
+   {
+    "text": "A South African wildlife blog describes it as flying slow and high, laying clusters of 40 to 70 eggs, and being commonly seen along the southern coast from the Cape Peninsula to KwaZulu-Natal.",
+    "source": "https://dewetswild.com/2020/11/07/common-dotted-border/"
+   },
+   {
+    "text": "Its habitats range from fynbos to wooded grassland, savanna and forest, and it is often found in parks and gardens all year round.",
+    "source": "https://dewetswild.com/2020/11/07/common-dotted-border/"
+   },
+   {
+    "text": "49 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/68485"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mylothris_agathina",
+   "https://dewetswild.com/2020/11/07/common-dotted-border/",
+   "https://www.inaturalist.org/taxa/68485"
+  ],
+  "confidence_notes": "Two sources: Wikipedia and the DeWetsWild wildlife blog (a family nature blog, not a scientific source). The Afrikaans name is given as it appeared in the fetched blog text and may have lost an accent. Wikipedia's text on larval food is internally inconsistent: it says legumes, yet lists mistletoes and sandalwood relatives. The description does not separate male and female colour. The range-expansion statement is about the species, not about Boulders."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

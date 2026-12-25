@@ -1,0 +1,707 @@
+{
+ "slug": "cape-honeysuckle",
+ "common_name": "Cape Honeysuckle",
+ "scientific_name": "Tecomaria capensis",
+ "inat_taxon_id": 286772,
+ "inat_url": "https://www.inaturalist.org/taxa/286772",
+ "group": "plants",
+ "folder": "vegetation/plants/cape-honeysuckle",
+ "research_grade_records_within_3_km": 62,
+ "openly_licensed_observations": {
+  "near": 12,
+  "region": 234
+ },
+ "photos": [
+  {
+   "file": "cape-honeysuckle-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.197967,
+    "lng": 18.45132,
+    "km_from_site": 0.08,
+    "date": "2015-08-24",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/139604158",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238810505/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+   "width": 680,
+   "height": 662
+  },
+  {
+   "file": "cape-honeysuckle-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.1961416667,
+    "lng": 18.4497666667,
+    "km_from_site": 0.18,
+    "date": "2026-09-13",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/400004509",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733948061/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jessica Utrup, some rights reserved (CC BY)",
+   "width": 680,
+   "height": 673
+  },
+  {
+   "file": "cape-honeysuckle-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Cape Town",
+    "lat": -34.1967811584,
+    "lng": 18.4502887726,
+    "km_from_site": 0.1,
+    "date": "2026-06-05",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/368582490",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673215347/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Mark Costello, some rights reserved (CC BY)",
+   "width": 397,
+   "height": 530
+  },
+  {
+   "file": "cape-honeysuckle-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Le Cap, 7975, Afrique du Sud",
+    "lat": -34.196167,
+    "lng": 18.449556,
+    "km_from_site": 0.2,
+    "date": "2024-08-22",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/237316541",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422330909/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Jean Jacques Godon, some rights reserved (CC BY)",
+   "width": 306,
+   "height": 680
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/188835864",
+   "observed_on": "2023-10-01",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.08,
+   "observer": "ingolfaskevold",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 330624737,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/330624737/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/188835864",
+   "observed_on": "2023-10-01",
+   "place": "Table Mountain National Park, Simon's Town, WC, ZA",
+   "km_from_site": 0.08,
+   "observer": "ingolfaskevold",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 330624757,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/330624757/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/392587540",
+   "observed_on": "2026-07-28",
+   "place": "Boulders Beach, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.11,
+   "observer": "hatwise",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Mark Clarke, some rights reserved (CC BY)",
+   "photo_id": 719486400,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/719486400/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/392587540",
+   "observed_on": "2026-07-28",
+   "place": "Boulders Beach, Simon's Town, Cape Town, 7995, South Africa",
+   "km_from_site": 0.11,
+   "observer": "hatwise",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Mark Clarke, some rights reserved (CC BY)",
+   "photo_id": 719489633,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/719489633/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/391847746",
+   "observed_on": "2026-08-16",
+   "place": "Willis Walk, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.12,
+   "observer": "gilawild",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christine Laney, some rights reserved (CC BY)",
+   "photo_id": 718041636,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/718041636/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/391847746",
+   "observed_on": "2026-08-16",
+   "place": "Willis Walk, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.12,
+   "observer": "gilawild",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Christine Laney, some rights reserved (CC BY)",
+   "photo_id": 718041643,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/718041643/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/400004509",
+   "observed_on": "2026-09-13",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.18,
+   "observer": "jessbu",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jessica Utrup, some rights reserved (CC BY)",
+   "photo_id": 733948128,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/733948128/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/418092839",
+   "observed_on": "2026-08-17",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.23,
+   "observer": "lallen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 770238705,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770238705/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/418092842",
+   "observed_on": "2026-08-17",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.24,
+   "observer": "lallen",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 770238712,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770238712/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/394171656",
+   "observed_on": "2026-08-22",
+   "place": "Kleintuin Road, Simon's Town, Western Cape, ZA",
+   "km_from_site": 0.25,
+   "observer": "anneleen_kool",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 722586767,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/722586767/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/402914003",
+   "observed_on": "2026-09-13",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.28,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 739710646,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/739710646/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/97974594",
+   "observed_on": "2021-09-27",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.3,
+   "observer": "sheriff_woody_pct",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Matt Berger, some rights reserved (CC BY)",
+   "photo_id": 163021844,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/163021844/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/24041028",
+   "observed_on": "2019-04-26",
+   "place": "Road to Kleinplaasie dam Red Hill, Table Mountain National Park",
+   "km_from_site": 5.15,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 37163423,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37163423/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/24041028",
+   "observed_on": "2019-04-26",
+   "place": "Road to Kleinplaasie dam Red Hill, Table Mountain National Park",
+   "km_from_site": 5.15,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 37163570,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37163570/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/287517448",
+   "observed_on": "2025-06-01",
+   "place": "Elses Peak - trail from Cockburn Str to Berg Rd over saddle, Table Mountain National Park",
+   "km_from_site": 6.35,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 516979929,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/516979929/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/287517448",
+   "observed_on": "2025-06-01",
+   "place": "Elses Peak - trail from Cockburn Str to Berg Rd over saddle, Table Mountain National Park",
+   "km_from_site": 6.35,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 516979928,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/516979928/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/212654613",
+   "observed_on": "2024-04-29",
+   "place": "Fire belt above Scarborough, north end east side",
+   "km_from_site": 6.89,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 375764999,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/375764999/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/212654613",
+   "observed_on": "2024-04-29",
+   "place": "Fire belt above Scarborough, north end east side",
+   "km_from_site": 6.89,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 375765266,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/375765266/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/51268229",
+   "observed_on": "2020-06-28",
+   "place": "Ponder Road below Boyes Drive, Kalk Bay",
+   "km_from_site": 7.96,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 81440670,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/81440670/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/306565321",
+   "observed_on": "2025-08-12",
+   "place": "Kommetjie, Cape Town, South Africa",
+   "km_from_site": 10.12,
+   "observer": "shauns",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Shaun Swanepoel, some rights reserved (CC BY)",
+   "photo_id": 552860941,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/552860941/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/129192825",
+   "observed_on": "2022-06-16",
+   "place": "old fields, tracks around Sunbird Centre, Silvermine east section of Table Mountain National Park",
+   "km_from_site": 10.29,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 219509607,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/219509607/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/290109470",
+   "observed_on": "2025-05-18",
+   "place": "Dassenberg Koppies Trail, above Silvermine Village, Table Mountain National Park",
+   "km_from_site": 11.44,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 521836472,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/521836472/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/237667613",
+   "observed_on": "2024-08-24",
+   "place": "Lakeside, Cape Town, 7945, South Africa",
+   "km_from_site": 12.72,
+   "observer": "bogsuckers",
+   "license": "CC BY 4.0",
+   "attribution": "(c) bogsuckers, some rights reserved (CC BY)",
+   "photo_id": 423007495,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/423007495/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113938610",
+   "observed_on": "2022-04-30",
+   "place": "Kirstenhof, Cape Town, 7945, South Africa",
+   "km_from_site": 13.31,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 192436242,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192436242/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/113938610",
+   "observed_on": "2022-04-30",
+   "place": "Kirstenhof, Cape Town, 7945, South Africa",
+   "km_from_site": 13.31,
+   "observer": "tim_kirsten",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 192436067,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192436067/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/160428223",
+   "observed_on": "2023-04-30",
+   "place": "6 Afrikaner Avenue",
+   "km_from_site": 13.41,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 277218961,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/277218961/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/76239481",
+   "observed_on": "2021-04-30",
+   "place": "Kommetjie, Cape Town, South Africa",
+   "km_from_site": 13.42,
+   "observer": "michdagforcioli",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Dagmar Gleiss, some rights reserved (CC BY-SA)",
+   "photo_id": 124718173,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/124718173/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/303540534",
+   "observed_on": "2025-07-23",
+   "place": "Above Prinskasteel River opposite Arboretum, Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.28,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 547076081,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547076081/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/303540518",
+   "observed_on": "2025-07-23",
+   "place": "Above Prinskasteel River opposite Arboretum, Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.28,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 547076014,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/547076014/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/99265825",
+   "observed_on": "2021-10-22",
+   "place": " Middle Tokai Park, Block B32 Prinskasteel River, Table Mountain National Park",
+   "km_from_site": 15.29,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 165440151,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165440151/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/230968981",
+   "observed_on": "2024-07-15",
+   "place": "Faerie Wetland Block n of up road, Mid Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.67,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 410157600,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/410157600/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/30557674",
+   "observed_on": "2019-08-10",
+   "place": "Cape Town, South Africa",
+   "km_from_site": 15.68,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 47743941,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/47743941/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/30557674",
+   "observed_on": "2019-08-10",
+   "place": "Cape Town, South Africa",
+   "km_from_site": 15.68,
+   "observer": "jeremygilmore",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jeremy Gilmore, some rights reserved (CC BY)",
+   "photo_id": 47743895,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/47743895/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/289620450",
+   "observed_on": "2025-06-10",
+   "place": "Above the Owl House, Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.69,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 520897454,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520897454/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/289620450",
+   "observed_on": "2025-06-10",
+   "place": "Above the Owl House, Upper Tokai Park section of Table Mountain National Park",
+   "km_from_site": 15.69,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 520897470,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520897470/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/24404476",
+   "observed_on": "2019-04-29",
+   "place": "Temporary down track, Upper Tokai section of Table Mountain National park",
+   "km_from_site": 15.69,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 37735473,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37735473/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/24404476",
+   "observed_on": "2019-04-29",
+   "place": "Temporary down track, Upper Tokai section of Table Mountain National park",
+   "km_from_site": 15.69,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 37735599,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/37735599/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/162623492",
+   "observed_on": "2023-05-20",
+   "place": "Midwood Avenue, Cape Town, WC, ZA",
+   "km_from_site": 16.46,
+   "observer": "simontamblyn",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Simon Tamblyn, some rights reserved (CC BY)",
+   "photo_id": 281207960,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/281207960/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/156613281",
+   "observed_on": "2023-04-07",
+   "place": "Strawberry Lane section of Constantia Greenbelt",
+   "km_from_site": 17.13,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 270830470,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/270830470/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10867602",
+   "observed_on": "2013-07-07",
+   "place": "Grootboskloof Trail Constantia Valley Greenbelt",
+   "km_from_site": 17.16,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15252908,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15252908/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "cape-honeysuckle",
+  "common_name": "Cape Honeysuckle",
+  "scientific_name": "Tecomaria capensis",
+  "inat_taxon_id": 286772,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "Kaapse kanferfoelie",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "name": "trompetters",
+    "language": "Afrikaans",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "name": "umsilingi",
+    "language": "Xhosa",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "name": "icakatha",
+    "language": "Xhosa",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "name": "lungana",
+    "language": "Zulu",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "name": "incwincwi",
+    "language": "Zulu",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   }
+  ],
+  "status_at_site": "A South African shrub, but PlantZAfrica gives its wild range as Limpopo, Mpumalanga and the KwaZulu-Natal and Eastern Cape coasts, which does not include the Cape Peninsula. The 62 research-grade iNaturalist records within 3 km are the only evidence for the site; in this residential area the plants may well be planted or escaped, but no fetched source settles that.",
+  "where_seen": [],
+  "habitat_zones": [
+   "shrubs-and-understorey",
+   "boardwalk-and-trail-edge",
+   "buildings-and-structures"
+  ],
+  "habitat": "Bush and scrub, sometimes forest margins, in its wild range.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 300,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to 2-3 m high with a spread of more than 2.5 m (PlantZAfrica). Leaf and flower sizes not given on the page fetched."
+  },
+  "appearance": "A fast-growing, many-stemmed, scrambling shrub with glossy leaves made up of several oval, bluntly toothed leaflets. Flowers are narrow tubes in showy, many-flowered bunches, orange to red, sometimes yellow or salmon.",
+  "behaviour": [
+   "Nectar-feeding birds, especially sunbirds, visit the tubular flowers; honeybees and butterflies do too. [source: https://pza.sanbi.org/tecomaria-capensis]",
+   "Flowering is erratic and often goes on all year. [source: https://pza.sanbi.org/tecomaria-capensis]",
+   "Evergreen in warm areas; seeds have two papery wings and are spread by wind. [source: https://pza.sanbi.org/tecomaria-capensis]"
+  ],
+  "seasonality": "Flowers erratically, often all year (PlantZAfrica).",
+  "conservation_status": "Least Concern, according to PlantZAfrica; year not given.",
+  "animation_notes": "INTERPRETATION: A hedge and garden-boundary plant for the built edges of the site: arching, leafy stems 2-3 m high that sway loosely, tipped with bunches of orange tubes that stand out from the foliage. The useful animation is a sunbird clinging to a flowering shoot, probing several flowers in a few seconds and moving on; add the odd honeybee. Flowers can be shown in any month.",
+  "facts": [
+   {
+    "text": "General: a fast-growing, scrambling, multi-stemmed shrub up to 2-3 m high and more than 2.5 m across, evergreen in warm regions.",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "text": "General: leaves are pinnately compound and glossy with oval, bluntly toothed leaflets; flowers are tubular in many-flowered heads and red, deep orange, yellow or salmon.",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "text": "General: flowering is very erratic and often year-round; sunbirds and other nectar-feeding birds, honeybees and butterflies visit.",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "text": "General: occurs naturally in Limpopo, Mpumalanga and along the KwaZulu-Natal and Eastern Cape coasts, as well as in Swaziland and Mozambique.",
+    "source": "https://pza.sanbi.org/tecomaria-capensis"
+   },
+   {
+    "text": "Site: 62 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/286772"
+   }
+  ],
+  "sources": [
+   "https://pza.sanbi.org/tecomaria-capensis",
+   "https://www.inaturalist.org/taxa/286772"
+  ],
+  "confidence_notes": "Native-or-planted status at this site is unresolved, as for blue plumbago. Single descriptive source; no flower or leaf measurements. Record counts are research-grade iNaturalist observations within 3 km of the site centre (-34.1972, 18.4513); that circle takes in the town and the mountain slopes above Simon's Town as well as the beach, so a high count does not by itself mean the species grows in the penguin colony."
+ },
+ "research_file": "references/research/plants.json"
+}

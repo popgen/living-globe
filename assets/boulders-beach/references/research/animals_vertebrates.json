@@ -1,0 +1,1371 @@
+[
+  {
+    "slug": "rock-hyrax",
+    "common_name": "Rock Hyrax",
+    "scientific_name": "Procavia capensis",
+    "inat_taxon_id": 43086,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "dassie",
+        "language": "English (South Africa)",
+        "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+      },
+      {
+        "name": "klipdassie (also klipdas)",
+        "language": "Afrikaans",
+        "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+      }
+    ],
+    "status_at_site": "Native resident and by far the most recorded mammal here: 953 research-grade iNaturalist records near the site. A visitor nature guide to Boulders calls hyraxes common in the area, using the dune vegetation and the boardwalks. No official count for the site was found.",
+    "where_seen": [
+      "On the boardwalks at Boulders, where they scavenge (visitor nature guide)",
+      "In the vegetation around the sand dunes, where they run for cover (visitor nature guide)",
+      "Sometimes up in trees, eating leaves (visitor nature guide)"
+    ],
+    "habitat_zones": [
+      "rocks-and-cliffs",
+      "boardwalk-and-trail-edge",
+      "shrubs-and-understorey",
+      "grass-and-low-plants",
+      "tree-trunks-and-branches"
+    ],
+    "habitat": "Species in general: rocky places with crevices for shelter, from deserts and savanna to scrub; it does not dig its own burrow and normally stays close to cover. At Boulders the described cover is dune vegetation, boardwalks and trees.",
+    "elevation_or_depth_range": "Species in general: up to 4,200 m above sea level; at this site it lives at sea level.",
+    "size": {
+      "length_cm": 50,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 4 kg (males average 4 kg, females 3.6 kg; maximum 4.3 kg)",
+      "notes": "length_cm is the adult length given by Wikipedia (up to 50 cm). Animal Diversity Web gives total length 30.5 to 55 cm and a tail of only 1.1 to 2.4 cm, so the animal looks tailless. Wikipedia gives a weight range of 4 to 5 kg and says males are about 10% heavier. No shoulder height was found in the fetched sources."
+    },
+    "appearance": "A squat, heavily built animal with no visible tail. Thick grey-brown fur, darker on the back than on the flanks, with a pale cream belly. Pointed head, short neck, small rounded ears and long black whiskers. A patch of longer black, yellow or orange hair on the middle of the back covers a scent gland and is most obvious in dominant males. The upper incisors are long and pointed like small tusks.",
+    "behaviour": [
+      "Active by day. It comes out in the morning and sunbathes for about an hour before feeding (Animal Diversity Web).",
+      "Spends about 95% of its time resting, often basking; animals may pile on top of each other ('heaping'), huddle side by side, or lie apart as the day warms (Animal Diversity Web, Wikipedia).",
+      "Feeding is concentrated in two short bouts of about twenty minutes, roughly three hours after sunrise and two hours before sunset (Animal Diversity Web).",
+      "Lives in groups of 10 to 80 that forage together, usually a territorial male with several related females and young (Wikipedia, Animal Diversity Web).",
+      "A sentry watches from a prominent lookout and gives an alarm call, a high trill, and the group bolts for its refuge (Wikipedia).",
+      "Feeds mostly within about 50 to 60 m of its shelter; mainly eats grass and leaves (Wikipedia, Animal Diversity Web).",
+      "Uses communal latrines; urine leaves white calcium carbonate streaks on the rocks (Animal Diversity Web).",
+      "At Boulders: scurries into the vegetation around the dunes, scavenges on the boardwalks and sometimes climbs trees to eat leaves (visitor nature guide)."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, 2015 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. This is the mammal a daytime visitor is most likely to see. Place small groups of 3 to 8 on sun-facing granite boulders and on or beside the boardwalk, with one animal sitting higher than the rest as a lookout. The idle loop is mostly stillness: lying flat or sitting hunched in the sun, an occasional head turn, a scratch, a slow shuffle to a new spot, two animals pressed together. In the morning and late afternoon let a few walk out in a low, quick, rabbit-like scurry to nibble low plants within a few tens of metres of the rocks, or stand on hind legs against a shrub. Trigger: a short high trill from the lookout, then all of them dash into a crevice or under bushes. Scale check: body up to about 50 cm, with almost no tail.",
+    "facts": [
+      {
+        "text": "Adults are up to about 50 cm long and weigh around 4 kg; the tail is only 1 to 2.5 cm long.",
+        "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+      },
+      {
+        "text": "Males average 4 kg and females 3.6 kg, with a maximum of about 4.3 kg.",
+        "source": "https://animaldiversity.org/accounts/Procavia_capensis/"
+      },
+      {
+        "text": "Hyraxes rest for roughly 95% of the time and bask for about an hour after emerging in the morning.",
+        "source": "https://animaldiversity.org/accounts/Procavia_capensis/"
+      },
+      {
+        "text": "Groups number 10 to 80 and post a sentry that gives a high trilling alarm call.",
+        "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+      },
+      {
+        "text": "It forages up to about 50 m from its refuge (Wikipedia); Animal Diversity Web gives up to 60 m.",
+        "source": "https://en.wikipedia.org/wiki/Rock_hyrax"
+      },
+      {
+        "text": "At Boulders hyraxes are described as common, running into the dune vegetation, scavenging on the boardwalks and sometimes climbing trees to eat leaves.",
+        "source": "https://www.ecosystem-guides.com/the-boulders-South-Africa.html"
+      },
+      {
+        "text": "953 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/43086"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Procavia_capensis/",
+      "https://en.wikipedia.org/wiki/Rock_hyrax",
+      "https://www.ecosystem-guides.com/the-boulders-South-Africa.html",
+      "https://www.inaturalist.org/taxa/43086"
+    ],
+    "confidence_notes": "Shoulder height not found in the fetched sources, so height_cm is null. Size and behaviour figures are for the species in general (Animal Diversity Web and Wikipedia), not measured at Boulders. The only site-specific behaviour source is a visitor-style nature guide (Ecosystem Guides, single author), not a park authority; the SANParks Boulders page does not mention hyraxes. Breeding season for the Cape Peninsula was not found (Animal Diversity Web only gives months for Kenya), so seasonality is null."
+  },
+  {
+    "slug": "brown-fur-seal",
+    "common_name": "Brown Fur Seal",
+    "scientific_name": "Arctocephalus pusillus",
+    "inat_taxon_id": 41742,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Cape fur seal",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Brown_fur_seal"
+      },
+      {
+        "name": "South African fur seal",
+        "language": "English",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_pusillus/"
+      }
+    ],
+    "status_at_site": "Native. The African subspecies (A. p. pusillus) breeds on Seal Island in False Bay, a colony of about 64,000 animals. For Boulders itself the evidence is the iNaturalist record count: 132 research-grade records near the site. No fetched source describes a haul-out at Boulders.",
+    "where_seen": [
+      "Seal Island, False Bay: the nearest breeding colony, 5.7 km off the bay's northern beaches (not at Boulders itself)"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater",
+      "rocks-and-cliffs",
+      "water-edge"
+    ],
+    "habitat": "Species in general: spends most of the year at sea but close to land. Hauls out and breeds on rocky outcrops, small islands, rock ledges, exposed reefs and rocky, pebble or boulder beaches; some large South African colonies are on sand.",
+    "elevation_or_depth_range": "Dives average about 45 m and 2.1 minutes; deepest recorded 204 m for 7.5 minutes (species in general).",
+    "size": {
+      "length_cm": 230,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males 200 to 350 kg; females about 120 kg",
+      "notes": "length_cm is the average adult male (2.3 m). Adult females average 1.8 m. Pups are 60 to 70 cm and 4.5 to 7 kg at birth. Wikipedia gives male weight as 200 to 300 kg."
+    },
+    "appearance": "A large eared seal: small external ear flaps, long whiskers, and long dark brown to black fore-flippers. Adult males are dark grey to brown with a darker mane of short coarse hair and a paler belly. Females are much smaller, light brown to grey with a pale throat. Pups are born black and moult to grey with a pale throat within three to five months.",
+    "behaviour": [
+      "Spends most of the year at sea but stays near land (Wikipedia, Animal Diversity Web).",
+      "In False Bay, seals travel with low porpoising leaps, which is thought to help them watch for predators below (Wikipedia).",
+      "Curious and approachable underwater, often circling divers for several minutes; on land it tends to panic and flee when people come close (Wikipedia).",
+      "A surface diver: typical dives are about 45 m and 2 minutes (Animal Diversity Web).",
+      "Eats mostly fish (about 70%), squid (about 20%) and some crab (Animal Diversity Web, Wikipedia).",
+      "Breeding colonies are dense: bulls haul out from mid-October to hold territories, with harems averaging 28 cows (Animal Diversity Web).",
+      "A returning mother calls loudly and pups gather; she accepts only her own pup (Animal Diversity Web).",
+      "Predators include great white sharks and orcas (Wikipedia, Animal Diversity Web)."
+    ],
+    "seasonality": "Species in general: bulls haul out from mid-October, mating is in November or December, and pups are born in late November or early December. Seals are at sea near the coast all year.",
+    "conservation_status": "Least Concern (IUCN, 2015 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. Do not build a seal colony at Boulders: no source places one there. Show one seal, or two or three together, in the bay beyond the boulders and in the kelp: a dark head and shoulders surfacing, a slow roll, then a dive; now and then a short series of low arcing leaps when travelling. For a snorkeller's view, one seal can loop past in fast, agile turns, look at the camera and leave. If a hauled-out animal is wanted, a single seal lying on a low wave-washed rock away from people is the safest reading of the sources; it should lift its head and slide into the water if approached. Scale check: an adult female averages 1.8 m and a bull 2.3 m.",
+    "facts": [
+      {
+        "text": "Males of the African subspecies average 2.3 m and 200 to 350 kg; females average 1.8 m and 120 kg.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_pusillus/"
+      },
+      {
+        "text": "Pups are 60 to 70 cm long and 4.5 to 7 kg at birth, born in late November or early December.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_pusillus/"
+      },
+      {
+        "text": "Average dives are about 45 m deep and 2.1 minutes long; the record is 204 m and 7.5 minutes.",
+        "source": "https://animaldiversity.org/accounts/Arctocephalus_pusillus/"
+      },
+      {
+        "text": "In False Bay the seals use low porpoising, and underwater they are inquisitive and often swim around divers for minutes at a time.",
+        "source": "https://en.wikipedia.org/wiki/Brown_fur_seal"
+      },
+      {
+        "text": "Seal Island in False Bay is about 2 hectares, lies 5.7 km off the bay's northern beaches and holds about 64,000 Cape fur seals.",
+        "source": "https://en.wikipedia.org/wiki/Seal_Island,_South_Africa"
+      },
+      {
+        "text": "Great white sharks that once hunted the Seal Island seals began declining in 2010 and were gone by 2018.",
+        "source": "https://en.wikipedia.org/wiki/Seal_Island,_South_Africa"
+      },
+      {
+        "text": "132 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/41742"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Arctocephalus_pusillus/",
+      "https://en.wikipedia.org/wiki/Brown_fur_seal",
+      "https://en.wikipedia.org/wiki/Seal_Island,_South_Africa",
+      "https://www.inaturalist.org/taxa/41742"
+    ],
+    "confidence_notes": "No fetched source describes seals at Boulders specifically; presence there rests on the iNaturalist record count, and the 3 km radius includes Simon's Town harbour and open bay. Where at the site they are seen (water versus rocks) is therefore not sourced. Rafting and flipper-raising at the surface are not described in the fetched sources, so they are left out. Male weight differs between sources (200 to 350 kg in Animal Diversity Web, 200 to 300 kg in Wikipedia). The Seal Island distance is from the northern False Bay beaches, not from Simon's Town."
+  },
+  {
+    "slug": "chacma-baboon",
+    "common_name": "Chacma Baboon",
+    "scientific_name": "Papio ursinus",
+    "inat_taxon_id": 57556,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Cape chacma (the large, dark southern form)",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Chacma_baboon"
+      }
+    ],
+    "status_at_site": "Native, but now much less likely than the record count suggests. The 132 research-grade iNaturalist records near the site are historical. Two troops used Simon's Town: Waterfall (44 baboons) and Seaforth (16). Both were scheduled for capture and permanent removal to enclosures at Kogelfontein, and SANParks reported on 16 November 2026 that the Waterfall troop had been captured and moved. The fetched sources do not confirm whether the Seaforth troop has been moved yet. The Smitswinkel troop, which was not scheduled for removal, still ranges near Simon's Town and False Bay.",
+    "where_seen": [
+      "Simon's Town streets and houses (Waterfall and Seaforth troops, before removal)",
+      "The mountain above Simon's Town, including Admirals Kloof and Klawer Valley (Waterfall troop when kept out of town)",
+      "Boulders: warning signs about baboons are posted, though the visitor guide's author saw none"
+    ],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "rocks-and-cliffs",
+      "shrubs-and-understorey",
+      "buildings-and-structures",
+      "water-edge"
+    ],
+    "habitat": "Species in general: woodland, grassland steppe and savanna across southern Africa, limited mainly by water. On the Cape Peninsula troops use mountain fynbos, the shoreline and the edges of towns.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 83,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "males 21 to 45 kg (average 31.8 kg); females 12 to 25 kg (average 15.4 kg)",
+      "notes": "length_cm is the midpoint of the sourced head-and-body range, 50 to 115 cm; the tail adds 45 to 84 cm. Adult males are about twice the weight of females. No shoulder height was found in the fetched sources."
+    },
+    "appearance": "A large monkey that walks on all fours. Coat dark brown to grey; the Cape form is large and dark brown with black feet. Long, downward-sloping face with dark purple-black skin; males have no mane but carry a patch of rough hair on the nape. The tail is held with a bend in it. Males are much larger than females and have long canines.",
+    "behaviour": [
+      "Active by day; the troop beds down at night on high rocks, cliffs or tall trees (Animal Diversity Web, Wikipedia).",
+      "Walks and runs on all fours and is mainly ground-living; a troop covers about 1.6 to 14.5 km in a day (Animal Diversity Web).",
+      "Troops typically hold 20 to 80 animals, with several adult males, females and young (Animal Diversity Web). The two Simon's Town troops numbered 44 and 16 (Mongabay).",
+      "Omnivorous: fruit, leaves, grass, roots, bulbs, insects, eggs and small animals (Animal Diversity Web).",
+      "Baboons at the Cape of Good Hope forage on the shore for shellfish and other small marine invertebrates (Wikipedia).",
+      "In town they open doors, enter kitchens, raid houses and feed from bins and waste (opinion piece by a baboon researcher, Daily Maverick).",
+      "Adult males give a loud two-part 'wahoo' bark at predators or rival males (Animal Diversity Web).",
+      "The morning move-off is usually started by one animal and the others decide whether to follow (Wikipedia)."
+    ],
+    "seasonality": "Species in general: mating can occur all year. At this site presence depended on which troops ranged into Simon's Town; see status.",
+    "conservation_status": "Least Concern (IUCN, 2019 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. Treat baboons as optional and off by default for a present-day Boulders scene: the main Simon's Town troop was removed in November 2026 and the second was scheduled to follow. If a historical or 'rare event' mode is wanted, show a loose party of 5 to 15 moving through in single file or spread out along the road, car park edge or shoreline rocks, not on the penguin beach. Movement is a steady four-legged walk with the tail arched up and then hanging; juveniles run and tumble; a big male sits upright on a wall or boulder and scans. Feeding loop: sitting, picking at the ground or at rocks at the water's edge with one hand. Never show them being fed. Scale check: a large male's body is around a metre long, far bigger than a hyrax.",
+    "facts": [
+      {
+        "text": "Head and body measure 50 to 115 cm and the tail 45 to 84 cm; males average 31.8 kg and females 15.4 kg.",
+        "source": "https://en.wikipedia.org/wiki/Chacma_baboon"
+      },
+      {
+        "text": "Troops average 20 to 80 animals and travel about 1.6 to 14.5 km a day.",
+        "source": "https://animaldiversity.org/accounts/Papio_ursinus/"
+      },
+      {
+        "text": "Baboons at the Cape of Good Hope are known for eating shellfish and other small marine invertebrates.",
+        "source": "https://en.wikipedia.org/wiki/Chacma_baboon"
+      },
+      {
+        "text": "The Waterfall troop (44 baboons) and the Seaforth troop (16), both near Simon's Town, were scheduled for capture and lifelong removal to enclosures; about 600 baboons lived across Table Mountain National Park in 2025.",
+        "source": "https://news.mongabay.com/2026/10/a-hard-reset-cape-town-to-capture-and-relocate-baboon-troops/"
+      },
+      {
+        "text": "SANParks reported on 16 November 2026 that the 44 baboons of the Waterfall troop had been captured in Simon's Town and released into an enclosure of about 2.31 hectares at the Urban Wildlife Centre in Kogelfontein.",
+        "source": "https://www.sanparks.org/news/waterfall-baboon-troop-adjusting-well"
+      },
+      {
+        "text": "When kept out of town the Waterfall troop used the mountain above Simon's Town, including Admirals Kloof and Klawer Valley, and the Seaforth troop tended to move upslope and southwards.",
+        "source": "https://www.dailymaverick.co.za/article/2026-07-01-baboon-proof-logic-why-a-simons-town-fence-is-better-than-removing-the-waterfall-seaforth-troops.md"
+      },
+      {
+        "text": "Signs at Boulders warn about baboons, but the visiting author of a nature guide saw none.",
+        "source": "https://www.ecosystem-guides.com/the-boulders-South-Africa.html"
+      },
+      {
+        "text": "132 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/57556"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Papio_ursinus/",
+      "https://en.wikipedia.org/wiki/Chacma_baboon",
+      "https://news.mongabay.com/2026/10/a-hard-reset-cape-town-to-capture-and-relocate-baboon-troops/",
+      "https://www.sanparks.org/news/waterfall-baboon-troop-adjusting-well",
+      "https://www.dailymaverick.co.za/article/2026-07-01-baboon-proof-logic-why-a-simons-town-fence-is-better-than-removing-the-waterfall-seaforth-troops.md",
+      "https://www.ecosystem-guides.com/the-boulders-South-Africa.html",
+      "https://www.inaturalist.org/taxa/57556"
+    ],
+    "confidence_notes": "Status changed during 2026 and may change again: check whether the Seaforth troop has been moved before showing baboons at all. No fetched source says where the Seaforth troop ranged relative to the penguin colony, and none describes baboons on the penguin beaches. Town-raiding behaviour comes from an opinion article (David Gaynor, Daily Maverick), not a management report. Southern Peninsula population figures conflict between sources (222 in December 2025 excluding about 100 at Cape Point, per Mongabay; 334 per the opinion piece), so no total is given here. Shoulder height not found; height_cm is null. No Afrikaans or isiXhosa name was found in the fetched sources."
+  },
+  {
+    "slug": "humpback-whale",
+    "common_name": "Humpback Whale",
+    "scientific_name": "Megaptera novaeangliae",
+    "inat_taxon_id": 41566,
+    "group": "mammal",
+    "local_names": [],
+    "status_at_site": "Native seasonal visitor to the bay, not to the beach. Cape Town's tourism board gives May to November for humpbacks passing on migration. Evidence near Boulders is the iNaturalist count: 30 research-grade records near the site, which must be animals offshore in False Bay. A visitor on the beach would see one only occasionally and at a distance.",
+    "where_seen": [
+      "False Bay off the Simon's Town coast; whales can be seen from the Muizenberg to Simon's Town train (tourism board page, which does not name the species for this spot)",
+      "Cape Point is named as a high vantage point for whale watching"
+    ],
+    "habitat_zones": [
+      "open-water",
+      "underwater"
+    ],
+    "habitat": "Open sea and coastal waters. Two Southern Hemisphere stocks use South African waters: one that breeds off western Africa, with a subpopulation ranging from Angola to western South Africa, and one that winters off south-eastern Africa.",
+    "elevation_or_depth_range": "Dives are commonly to about 80 m, occasionally much deeper (616 m recorded).",
+    "size": {
+      "length_cm": 1450,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "up to about 40 metric tons",
+      "notes": "length_cm is the midpoint of the usual adult range, 14 to 15 m; individuals of 16 to 17 m are recorded and females are 1 to 1.5 m longer than males. Each pectoral fin is about one third of body length, and the tail flukes can be about 5.5 m (18 ft) across. Calves are about 4.3 m and 680 kg at birth."
+    },
+    "appearance": "A huge, stocky whale, black above with variable white below; Southern Hemisphere animals tend to show more white. Very long pectoral fins, about a third of the body length, white underneath or all white. Knobbly bumps (tubercles) on the head and along the leading edge of the flippers. A small, variable dorsal fin sits on a hump on the back. The tail flukes have a jagged trailing edge and a black-and-white underside pattern that is unique to each animal.",
+    "behaviour": [
+      "Surface displays include breaching (leaping clear), lobtailing (slapping the tail), slapping the long flippers and throwing the tail stock sideways (Wikipedia, NOAA).",
+      "Dives usually last no more than about 5 minutes in summer and 15 to 20 minutes in winter (Wikipedia).",
+      "Cruises at about 8 to 15 km/h (Wikipedia).",
+      "Normally seen in small, short-lived groups or as mother and calf pairs; feeding gatherings of up to 200 have been recorded in the Southern Hemisphere, including in the Benguela upwelling off western southern Africa (Wikipedia).",
+      "Filter-feeds on krill and small fish; some groups herd prey with curtains of bubbles (NOAA).",
+      "Males sing long, complex songs on the winter breeding grounds (Wikipedia)."
+    ],
+    "seasonality": "Around Cape Town humpbacks can be seen from May to November while migrating (Cape Town Tourism). Southern right whales, the most common whales around Cape Town, are present from about June to November.",
+    "conservation_status": "Least Concern (IUCN, 2018)",
+    "animation_notes": "INTERPRETATION. Keep this one far out: a daytime visitor at Boulders would rarely see a humpback, and never near the beach. Use it as an occasional distant event on the open bay between May and November. A sensible loop: a low bushy blow, the dark back rolling with the small fin on its hump, another blow or two, then the tail flukes lifting clear as it dives, followed by several minutes of empty water. Rarely add a breach, with a large white splash that is visible before any detail of the animal, or a long white-edged flipper waving and slapping. One or two animals together, or a mother and calf. At the distance involved it should read as a blow and a splash on the horizon, not a close-up.",
+    "facts": [
+      {
+        "text": "Adults are generally 14 to 15 m long and weigh up to about 40 metric tons; females are 1 to 1.5 m longer than males.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "Each pectoral fin is about one third of the body length, and the head and flippers carry knobbly tubercles.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "The tail flukes can be up to about 18 feet (5.5 m) wide with a serrated trailing edge.",
+        "source": "https://www.fisheries.noaa.gov/species/humpback-whale"
+      },
+      {
+        "text": "Dives usually last under 5 minutes in summer and 15 to 20 minutes in winter; cruising speed is 7.9 to 15.1 km/h.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "Humpbacks can be seen around Cape Town from May to November during their migration towards Mozambique and Madagascar.",
+        "source": "https://www.capetown.travel/whale-watching-in-cape-town-all-you-need-to-know/"
+      },
+      {
+        "text": "Feeding 'super-groups' of up to 200 humpbacks have been recorded in the Southern Hemisphere, studied in the Benguela upwelling system.",
+        "source": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      {
+        "text": "30 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/41566"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Humpback_whale",
+      "https://www.fisheries.noaa.gov/species/humpback-whale",
+      "https://www.capetown.travel/whale-watching-in-cape-town-all-you-need-to-know/",
+      "https://www.inaturalist.org/taxa/41566"
+    ],
+    "confidence_notes": "Season months come from a tourism board page (Cape Town Tourism), not a scientific source. No fetched source gives distances from shore or sighting frequency for False Bay or Simon's Town. The tourism page lists breaching, fluking, spouting and spyhopping as visible for whales in general, without saying which species or whether from shore. Blow height and shape were not in the fetched sources; the 'low bushy blow' in the animation notes is interpretation. No local-language name was found."
+  },
+  {
+    "slug": "cape-grey-mongoose",
+    "common_name": "Cape Grey Mongoose",
+    "scientific_name": "Herpestes pulverulentus",
+    "inat_taxon_id": 74413,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "small grey mongoose",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Cape_gray_mongoose"
+      }
+    ],
+    "status_at_site": "Native resident. Evidence at this site is the iNaturalist record count only: 26 research-grade records near the site. The species in general is common around the edges of suburbs and near settlements.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "shrubs-and-understorey",
+      "rocks-and-cliffs",
+      "boardwalk-and-trail-edge"
+    ],
+    "habitat": "Species in general: fynbos, Karoo scrub, thicket and forest, but not open grassland. Favours dense bushes, rocky outcrops and boulders with plant cover, avoids short open vegetation, and is common near human settlements.",
+    "elevation_or_depth_range": "Sea level to 1,900 m (species in general).",
+    "size": {
+      "length_cm": 36,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "490 to 1,250 g",
+      "notes": "length_cm is the midpoint of the sourced head-and-body range, 29.6 to 42.5 cm. The bushy tail adds 20.5 to 34 cm, so the whole animal is roughly 50 to 76 cm long. Males are about 1.24 times heavier than females. No shoulder height was found."
+    },
+    "appearance": "A small, slender, short-legged carnivore with a pointed muzzle and small rounded ears set on the sides of the head. The coat is grizzled, speckled grey all over, with darker legs and feet. The tail is long and bushy, nearly as long as the body, with a darker tip.",
+    "behaviour": [
+      "Active by day, from shortly after sunrise until around sunset, with a rest around midday (Animal Diversity Web).",
+      "Usually alone; a mother with one to three young may travel as a family party (Wikipedia, Animal Diversity Web).",
+      "Mainly on the ground but able to climb trees; moves quickly between feeding spots and scratches at soil for prey (Animal Diversity Web).",
+      "Eats mostly small rodents, including the four-striped grass mouse, plus insects, birds, reptiles, eggs, carrion and garbage (Wikipedia, Animal Diversity Web).",
+      "Cracks eggs by throwing them backwards between its hind legs against something hard (Animal Diversity Web).",
+      "A poor digger: shelters in rock piles, crevices, old burrows and hollows, and often lives under outbuildings at the edge of suburbs (Wikipedia).",
+      "Often seen crossing roads; animals used to people may tolerate close approach. When threatened it runs into thick bushes or climbs a tree (Wikipedia, Animal Diversity Web)."
+    ],
+    "seasonality": "Species in general: young are born from August to December, in litters of one to three.",
+    "conservation_status": "Least Concern (IUCN, 2015 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. An occasional daytime walk-on, not a fixture. One animal at a time. It appears at the edge of the scrub, trots low and fast across open sand, a path or the boardwalk with its long bushy tail held out straight behind, pauses with head up to look, then slips under bushes or between boulders. Best in the morning and late afternoon, not at midday. Optional detail: nosing along the base of rocks and scratching at the ground. Scale check: body about 36 cm with a tail almost as long, noticeably smaller and much slimmer than a hyrax.",
+    "facts": [
+      {
+        "text": "Head and body are 29.6 to 42.5 cm, the tail 20.5 to 34 cm, and weight 490 to 1,250 g.",
+        "source": "https://animaldiversity.org/accounts/Galerella_pulverulenta/"
+      },
+      {
+        "text": "It is active from shortly after sunrise until around sunset with a rest around midday, and is generally solitary.",
+        "source": "https://animaldiversity.org/accounts/Galerella_pulverulenta/"
+      },
+      {
+        "text": "It often lives under outbuilding floors and on the edge of suburbs, is often seen crossing roads, and habituated animals may allow close approach.",
+        "source": "https://en.wikipedia.org/wiki/Cape_gray_mongoose"
+      },
+      {
+        "text": "Young are born from August to December in litters of one to three.",
+        "source": "https://en.wikipedia.org/wiki/Cape_gray_mongoose"
+      },
+      {
+        "text": "It breaks eggs by throwing them backward between its hind legs against a hard surface.",
+        "source": "https://animaldiversity.org/accounts/Galerella_pulverulenta/"
+      },
+      {
+        "text": "26 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/74413"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_gray_mongoose",
+      "https://animaldiversity.org/accounts/Galerella_pulverulenta/",
+      "https://www.inaturalist.org/taxa/74413"
+    ],
+    "confidence_notes": "No site-specific source was found; behaviour and size are for the species in general. Taxonomy: iNaturalist and Wikipedia use Herpestes pulverulentus, Animal Diversity Web uses Galerella pulverulenta for the same animal. Wikipedia's length figure ('5 to 69 cm') is clearly garbled, so the Animal Diversity Web measurements are used. Wikipedia describes the diet as mostly insects and small rodents, while Animal Diversity Web says rodents dominate and insects are under 5% in one West Coast study. Shoulder height not found. No Afrikaans name was found in the fetched sources."
+  },
+  {
+    "slug": "cape-four-striped-grass-mouse",
+    "common_name": "Cape Four-striped Grass Mouse",
+    "scientific_name": "Rhabdomys pumilio",
+    "inat_taxon_id": 45723,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "four-striped grass mouse",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Four-striped_grass_mouse"
+      }
+    ],
+    "status_at_site": "Native resident. Evidence at this site is the iNaturalist record count only: 25 research-grade records near the site. Rhabdomys pumilio in the strict sense is the species of the south-western coastal part of South Africa.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "shrubs-and-understorey"
+    ],
+    "habitat": "Species in general: shrubland including Mediterranean-type scrub, savanna, gardens and urban edges; some grass cover is the one thing it needs. It nests in burrows it digs itself.",
+    "elevation_or_depth_range": "Up to 2,300 m above sea level (species in the broad sense).",
+    "size": {
+      "length_cm": 10.5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "a large male reaches about 55 g",
+      "notes": "length_cm is head and body, about 10.5 cm, with a tail about the same length again. These figures are given by Wikipedia for the genus Rhabdomys as a whole, not specifically for the Cape species."
+    },
+    "appearance": "A small mouse with four black stripes running lengthwise down a paler back, and reddish-brown ears. The tail is about as long as the body.",
+    "behaviour": [
+      "Unusually for a small rodent it is active by day, with peaks around dawn and dusk and a lull at midday (Wikipedia, Rhabdomys).",
+      "Eats mainly seeds and other plant material, with some insects, and digs up bulbs and corms (Wikipedia, Rhabdomys).",
+      "Nests in burrows that it digs itself (Wikipedia, four-striped grass mouse).",
+      "Social life varies with habitat: in dry areas striped mice live in territorial groups but forage alone; in wetter grassland and scrub they live alone (Wikipedia, Rhabdomys).",
+      "Breeds from spring to autumn; litters in the wild average about five (Wikipedia, Rhabdomys).",
+      "It is a main prey of the Cape grey mongoose (Animal Diversity Web, Cape grey mongoose account)."
+    ],
+    "seasonality": "Species group in general: breeding from spring to autumn.",
+    "conservation_status": "Least Concern (IUCN, 2019 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. A small background detail for the scrub edge, early morning or late afternoon. One mouse at a time: it darts out from under a bush in short quick runs with frozen pauses, sits up to handle a seed in its forepaws, and dashes back to cover at any movement. Keep it within a metre or so of low plants; it should not cross open beach. The four dark back stripes are the feature to get right. Scale check: body about 10 cm plus an equal tail, so it is tiny beside a hyrax or penguin and will only read in close views.",
+    "facts": [
+      {
+        "text": "Head and body are about 105 mm with a tail of about the same length, and a large male may weigh 55 g (genus-level figures).",
+        "source": "https://en.wikipedia.org/wiki/Rhabdomys"
+      },
+      {
+        "text": "Striped mice are diurnal with activity peaks around dawn and dusk.",
+        "source": "https://en.wikipedia.org/wiki/Rhabdomys"
+      },
+      {
+        "text": "Rhabdomys pumilio in the strict sense is confined to the south-western coastal parts of South Africa after the group was split into at least four species.",
+        "source": "https://en.wikipedia.org/wiki/Rhabdomys"
+      },
+      {
+        "text": "It has four stripes down the back and red-brown ears, eats mostly seeds and plants, and lives in burrows it builds.",
+        "source": "https://en.wikipedia.org/wiki/Four-striped_grass_mouse"
+      },
+      {
+        "text": "25 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/45723"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Four-striped_grass_mouse",
+      "https://en.wikipedia.org/wiki/Rhabdomys",
+      "https://animaldiversity.org/accounts/Galerella_pulverulenta/",
+      "https://www.inaturalist.org/taxa/45723"
+    ],
+    "confidence_notes": "Thinly sourced: both main sources are Wikipedia, and the size figures are for the genus, not measured for the Cape coastal species. The Animal Diversity Web page for this species returned only its classification. No site-specific information was found. Whether the Cape Peninsula population is group-living or solitary is not stated in the fetched sources. No Afrikaans name was found in the fetched sources."
+  },
+  {
+    "slug": "african-clawless-otter",
+    "common_name": "African Clawless Otter",
+    "scientific_name": "Lutra capensis",
+    "inat_taxon_id": 1638841,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "Cape clawless otter",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/African_clawless_otter"
+      },
+      {
+        "name": "groot otter",
+        "language": "Afrikaans (listed by Wikipedia without a language label)",
+        "source": "https://en.wikipedia.org/wiki/African_clawless_otter"
+      }
+    ],
+    "status_at_site": "Native and present on this coast, but a daytime visitor would rarely see one. 22 research-grade iNaturalist records near the site. Otters were first seen near the Simon's Town penguin colony in September 2022; in March 2023 authorities watched a female otter attacking penguins and rangers moved her elsewhere in Table Mountain National Park; more penguin carcasses with otter injuries were found from July to September 2024.",
+    "where_seen": [
+      "Near the Simon's Town penguin colony (otters first seen September 2022; attack on penguins observed March 2023)",
+      "False Bay beaches, rocks and shallow surf in general"
+    ],
+    "habitat_zones": [
+      "water-edge",
+      "open-water",
+      "underwater",
+      "rocks-and-cliffs",
+      "mudflat-or-beach"
+    ],
+    "habitat": "Species in general: rivers, lakes and coasts. It uses the sea only where fresh water is close by for drinking; dens are never more than about 50 m from the shore or 15 m from fresh water. In False Bay it scavenges along beaches and rocks and hunts in shallow surf.",
+    "elevation_or_depth_range": "Hunts in shallow water, about 1.5 m deep; dives rarely go deeper (species in general).",
+    "size": {
+      "length_cm": 138,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "10 to 22 kg (most animals 12 to 21 kg)",
+      "notes": "length_cm is the midpoint of the total length range including tail, 113 to 163 cm (Wikipedia). Animal Diversity Web gives head and body 76 to 88 cm plus a stout tapering tail of 46.5 to 51.5 cm. Males are slightly larger than females. Wikipedia gives weights up to 36 kg as the extreme."
+    },
+    "appearance": "A large, heavy otter with thick, glossy dark brown to chestnut fur. White on the upper lips, sides of the face, throat and chest, which shows clearly when the head is raised. Long white whiskers. The front feet look like hands, with no claws and little webbing. The tail is thick at the base and tapers.",
+    "behaviour": [
+      "Most active at dawn and dusk and spends the day lying up in a den or dense cover; in urban areas it is mainly nocturnal (Animal Diversity Web, Wikipedia).",
+      "On land it walks slowly or trots with a gait likened to a seal's; in water it swims with the hind legs and tail, the tail acting as a rudder (Animal Diversity Web).",
+      "Hunts by feeling under rocks with its front feet, head underwater, then carries prey to the surface or the shore to eat (Animal Diversity Web, Wikipedia).",
+      "Dives last 6 to 49 seconds, 18 seconds on average (Animal Diversity Web).",
+      "In the sea it eats mainly fish, with crabs, rock lobster and abalone (Animal Diversity Web). Cape Town otters are also recorded eating shysharks and klipfish (Two Oceans Aquarium Foundation).",
+      "Mostly solitary; family groups of four to six are occasionally seen (Animal Diversity Web).",
+      "Rolls in sand and uses shrubs for shade and shelter; marks its range with droppings (spraints) near dens (Two Oceans Aquarium Foundation, Animal Diversity Web).",
+      "Near Simon's Town a female otter was watched and photographed attacking African penguins in March 2023, the first confirmed case (Mongabay)."
+    ],
+    "seasonality": null,
+    "conservation_status": "Near Threatened (IUCN, 2021 assessment as cited by Wikipedia). Animal Diversity Web still lists it as Least Concern.",
+    "animation_notes": "INTERPRETATION. Rare, and off by default in daytime scenes. If used, set it at first light or dusk with nobody on the beach: one otter swimming low along the rocky edge with only the head and a line of back showing, diving every 20 seconds or so, surfacing with something in its forepaws and eating it floating or hauled out on a wet rock. On land it lopes with an arched back across sand or between boulders, stops to roll and rub in dry sand, and returns to the water. One animal, or at most a mother with one or two smaller young. Do not animate predation on penguins. Scale check: over a metre long including tail, roughly twice the length of a penguin.",
+    "facts": [
+      {
+        "text": "Total length is 113 to 163 cm including the tail, and most animals weigh 12 to 21 kg.",
+        "source": "https://en.wikipedia.org/wiki/African_clawless_otter"
+      },
+      {
+        "text": "Head and body are about 76 to 88 cm and the tail 46.5 to 51.5 cm; dives last 6 to 49 seconds and hunting is in water about 1.5 m deep.",
+        "source": "https://animaldiversity.org/accounts/Aonyx_capensis/"
+      },
+      {
+        "text": "Marine populations occur only where fresh water is nearby, and dens are within about 50 m of the shore.",
+        "source": "https://animaldiversity.org/accounts/Aonyx_capensis/"
+      },
+      {
+        "text": "In False Bay otters scavenge beaches and rocks and hunt in the shallow surf; in urban areas they are mainly nocturnal.",
+        "source": "https://en.wikipedia.org/wiki/African_clawless_otter"
+      },
+      {
+        "text": "Otters were first seen near the Simon's Town penguin colony in September 2022; a female was observed attacking penguins in March 2023 and was relocated within Table Mountain National Park; five more carcasses with otter-attack injuries were found in July to September 2024.",
+        "source": "https://news.mongabay.com/short-article/2025/07/first-record-of-cape-clawless-otter-preying-on-african-penguins-study/"
+      },
+      {
+        "text": "Cape Town's waterfront otters are most active at dawn and dusk, roll in sand, need fresh water, and eat crabs, fish, frogs, shysharks, waterfowl and klipfish.",
+        "source": "https://aquarium.co.za/foundation/conservation/marine-wildlife-management-programme/urban-otters"
+      },
+      {
+        "text": "22 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/1638841"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Aonyx_capensis/",
+      "https://en.wikipedia.org/wiki/African_clawless_otter",
+      "https://news.mongabay.com/short-article/2025/07/first-record-of-cape-clawless-otter-preying-on-african-penguins-study/",
+      "https://aquarium.co.za/foundation/conservation/marine-wildlife-management-programme/urban-otters",
+      "https://www.inaturalist.org/taxa/1638841"
+    ],
+    "confidence_notes": "Taxonomy: the species file and iNaturalist list this animal as Lutra capensis; Animal Diversity Web, the Two Oceans Aquarium and most literature call it Aonyx capensis (Wikipedia's infobox uses Lutra, its text Aonyx). Conservation status differs between sources (Near Threatened per the 2021 IUCN assessment cited by Wikipedia; Least Concern on the older Animal Diversity Web page). The Mongabay report names Simon's Town, not Boulders, and gives no time of day for the attacks. The Aquarium page is about otters at the V&A Waterfront, about 30 km from this site. No shoulder height found. Number of otters using this coast was not found."
+  },
+  {
+    "slug": "cape-porcupine",
+    "common_name": "Cape Porcupine",
+    "scientific_name": "Hystrix africaeaustralis",
+    "inat_taxon_id": 44173,
+    "group": "mammal",
+    "local_names": [
+      {
+        "name": "South African porcupine; Cape crested porcupine",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Cape_porcupine"
+      }
+    ],
+    "status_at_site": "Native resident, but nocturnal: a daytime visitor would very rarely see one. Evidence at this site is the iNaturalist record count only: 16 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "shrubs-and-understorey",
+      "grass-and-low-plants"
+    ],
+    "habitat": "Species in general: most vegetated country from sea level to 2,000 m, especially rocky hills and outcrops; scarce in dense forest and the driest desert. Shelters by day in caves, holes dug by other animals, or its own burrows.",
+    "elevation_or_depth_range": "Sea level to 2,000 m (species in general).",
+    "size": {
+      "length_cm": 72,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "10 to 24 kg; exceptionally 30 kg",
+      "notes": "length_cm is the midpoint of the sourced head-and-body range, 63 to 81 cm; the tail adds 11 to 20 cm. Spines reach 50 cm and the stouter defensive quills 30 cm, so a bristling animal looks far larger than its body. Animal Diversity Web gives 18 to 30 kg. No shoulder height was found."
+    },
+    "appearance": "A stocky, short-legged body covered in coarse blackish bristles, with long black-and-white banded quills over the back and flanks and a crest of long hairs from the head to the shoulders that can be raised. A line of short white spines runs down the rump. The short tail ends in hollow quills that rattle.",
+    "behaviour": [
+      "Nocturnal, though sometimes seen by day (Wikipedia, Animal Diversity Web).",
+      "Rests by day in a burrow, cave or hole; a pair may use up to six burrows (Wikipedia, Animal Diversity Web).",
+      "Lives as a mated pair with young, sharing and defending a territory, but usually forages alone (Wikipedia).",
+      "Eats mostly roots, tubers, bulbs, fallen fruit and bark, digging with strong claws; also gnaws bones (Animal Diversity Web, Wikipedia).",
+      "When approached it freezes. If cornered it raises its crest and quills, rattles the hollow tail quills, and runs sideways or backwards into the attacker (Animal Diversity Web, Wikipedia).",
+      "Quills are not thrown, but loose ones can fall out when it shakes (Animal Diversity Web)."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN, 2016 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. Leave it out of daytime scenes. Its realistic daytime trace is indirect: a dropped black-and-white quill on a path, or fresh digging at the base of plants. If a night or late-dusk mode exists, show one animal shuffling slowly along the scrub edge with its nose down and its quills laid flat and trailing, stopping to dig with the forefeet and chew. If startled it freezes, then the crest and quills fan up and the tail rattles. One animal, occasionally a pair or an adult with a half-grown young. Scale check: body 63 to 81 cm, but quills up to 30 to 50 cm long make the raised outline much bigger.",
+    "facts": [
+      {
+        "text": "Head and body are 63 to 81 cm, tail 11 to 20 cm, and weight 10 to 24 kg, exceptionally 30 kg.",
+        "source": "https://en.wikipedia.org/wiki/Cape_porcupine"
+      },
+      {
+        "text": "Spines grow to 50 cm and defensive quills to 30 cm; hollow tail quills rattle when shaken.",
+        "source": "https://animaldiversity.org/accounts/Hystrix_africaeaustralis/"
+      },
+      {
+        "text": "It is nocturnal, lives in mated pairs that share a territory, and usually forages alone.",
+        "source": "https://en.wikipedia.org/wiki/Cape_porcupine"
+      },
+      {
+        "text": "It is mostly vegetarian, digging for roots, tubers and bulbs and gnawing bark, and is sometimes seen by day.",
+        "source": "https://animaldiversity.org/accounts/Hystrix_africaeaustralis/"
+      },
+      {
+        "text": "16 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/44173"
+      }
+    ],
+    "sources": [
+      "https://animaldiversity.org/accounts/Hystrix_africaeaustralis/",
+      "https://en.wikipedia.org/wiki/Cape_porcupine",
+      "https://www.inaturalist.org/taxa/44173"
+    ],
+    "confidence_notes": "No site-specific source was found; presence rests on the iNaturalist count, and some of those records may be quills, tracks or camera-trap images, not daytime sightings (not checked). Weight ranges differ between sources. Nightly travel distance and shoulder height were not found. No Afrikaans name was found in the fetched sources."
+  },
+  {
+    "slug": "southern-rock-agama",
+    "common_name": "Southern Rock Agama",
+    "scientific_name": "Agama atra",
+    "inat_taxon_id": 31150,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Suidelike Rotskoggelmander",
+        "language": "Afrikaans",
+        "source": "https://biodiversityadvisor.sanbi.org/search/detail/80828"
+      },
+      {
+        "name": "Southern African Rock Agama",
+        "language": "English",
+        "source": "https://biodiversityadvisor.sanbi.org/search/detail/80828"
+      }
+    ],
+    "status_at_site": "Native resident and the most recorded reptile here: 105 research-grade iNaturalist records near the site. No site-specific account was found, so abundance at Boulders rests on that count.",
+    "where_seen": [],
+    "habitat_zones": [
+      "rocks-and-cliffs"
+    ],
+    "habitat": "Species in general: rocky outcrops in fynbos and many other vegetation types across most of South Africa; it also lives near towns and in rocky gardens. Coastal populations may feed on small animals of the tide zone.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 25,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is the maximum given by Wikipedia ('up to about 25 cm'), which appears to be total length including the tail. SANBI says the tail is nearly twice as long as the body from throat fold to vent. No snout-to-vent figure or weight was found."
+    },
+    "appearance": "A strongly flattened lizard covered in small keeled scales, with a long tail. Olive-brown above, speckled with black, sometimes nearly black, with a paler yellowish band down the spine. Breeding males are unmistakable: the head turns bright blue, the underside is blackish-blue, and there is a white stripe down the back and a short crest on the neck. Females and young are plain greyish-brown and much shyer.",
+    "behaviour": [
+      "Active by day; sleeps in a rock crack at night (SANBI).",
+      "Lives in colonies on rock outcrops, as dense as 165 animals per hectare, with dominance ranks and territories among both males and females (SANBI, Wikipedia).",
+      "The dominant male sits on the highest rock and does push-ups and head nods, showing his blue head to warn off rivals (Wikipedia, SANBI).",
+      "When a predator comes close, a displaying male flattens against the rock and his bright colour fades; otherwise agamas dash between boulders into cracks (SANBI, Wikipedia).",
+      "A sit-and-wait hunter of ants and termites, with some beetles and grasshoppers; coastal animals may also take small creatures from the tide zone (SANBI).",
+      "Predators include fiscal shrikes, snakes and birds of prey; pet cats are blamed for declines in suburbs (Wikipedia)."
+    ],
+    "seasonality": "Species in general: eggs develop from August to September; a first clutch of 7 to 18 eggs is laid in October to November and usually a second in January to February. Males show the blue breeding head in the breeding season.",
+    "conservation_status": "Least Concern (South African Red List as shown by SANBI; IUCN Least Concern as shown by Wikipedia; no assessment year given)",
+    "animation_notes": "INTERPRETATION. A good daytime detail for sunny granite. Put one blue-headed male on the top of a prominent boulder: he stands high on his front legs, bobs his head and does a burst of three or four push-ups, pauses, turns and repeats. Scatter two to five duller grey-brown females and young lower down on the same rock face, flat and still, moving in short fast sprints with sudden stops. If the viewer comes close, the male drops flat, dulls, and then all of them shoot into cracks. Show them only in sun and warm weather; blue heads belong to spring and summer. Scale check: about 25 cm including a tail that is more than half the length.",
+    "facts": [
+      {
+        "text": "It grows to about 25 cm; breeding males have a bright blue head, and dominant males do push-ups and head nods from high rocks.",
+        "source": "https://en.wikipedia.org/wiki/Agama_atra"
+      },
+      {
+        "text": "Colonies reach densities of up to 165 individuals per hectare, and both sexes form hierarchies and hold territories.",
+        "source": "https://biodiversityadvisor.sanbi.org/search/detail/80828"
+      },
+      {
+        "text": "The first clutch of 7 to 18 eggs is laid in October to November and a second usually in January to February.",
+        "source": "https://biodiversityadvisor.sanbi.org/search/detail/80828"
+      },
+      {
+        "text": "It mainly eats ants and termites, and coastal populations may also eat intertidal arthropods.",
+        "source": "https://biodiversityadvisor.sanbi.org/search/detail/80828"
+      },
+      {
+        "text": "When threatened it hugs the rock and its head colour fades, or it flees between boulders into cracks.",
+        "source": "https://biodiversityadvisor.sanbi.org/search/detail/80828"
+      },
+      {
+        "text": "105 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/31150"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Agama_atra",
+      "https://biodiversityadvisor.sanbi.org/search/detail/80828",
+      "https://www.inaturalist.org/taxa/31150"
+    ],
+    "confidence_notes": "No site-specific source; behaviour is for the species in general. Size is weakly sourced: only Wikipedia's 'up to about 25 cm' with no statement of whether the tail is included. No weight found. Exact months when males show blue heads were not stated; the egg-laying months suggest spring and summer."
+  },
+  {
+    "slug": "marbled-leaf-toed-gecko",
+    "common_name": "Marbled Leaf-toed Gecko",
+    "scientific_name": "Afrogecko porphyreus",
+    "inat_taxon_id": 93486,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Native resident; 38 research-grade iNaturalist records near the site. It is nocturnal and hides by day, so a daytime visitor would rarely see one unless it is found under bark or debris. No site-specific account was found.",
+    "where_seen": [],
+    "habitat_zones": [
+      "rocks-and-cliffs",
+      "tree-trunks-and-branches",
+      "buildings-and-structures",
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "Species in general: rocky areas, under bark and fallen trees, under debris, and in and around houses within the fynbos region; common in Cape Town gardens. It also lives on many islands off the west coast.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 5,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is body length without the tail, about 5 cm, from a wildlife blog (DeWetsWild); the tail is described as long. No measurement from a formal source was found."
+    },
+    "appearance": "A small, flat gecko with a long tail. Mottled grey, varying from near black-and-buff marbling to smudged buff shades; some have a pale stripe down the back. Many adults carry a regrown tail.",
+    "behaviour": [
+      "Nocturnal (DeWetsWild blog).",
+      "By day it hides under debris, beneath bark, among rocks and in houses (Wikipedia).",
+      "Not aggressive or territorial: several often share one hiding place, and they gather where food is plentiful (Wikipedia, DeWetsWild blog).",
+      "Eats large numbers of small insects and other invertebrates (Wikipedia).",
+      "Drops its tail to escape; in some populations nearly all adults have regrown tails (Wikipedia).",
+      "Females lay two small eggs under bark or in a rock crack, and several females may use the same spot (DeWetsWild blog, Wikipedia).",
+      "Domestic cats kill many of them (Wikipedia)."
+    ],
+    "seasonality": null,
+    "conservation_status": "Least Concern (IUCN category as shown by the Reptile Database; Wikipedia cites a 2018 assessment)",
+    "animation_notes": "INTERPRETATION. Not a daytime animal: leave it out of normal daytime views. For a dusk or night mode, place two or three on a granite face near a crack, on a tree trunk, or on a wall or the underside of a boardwalk rail. They cling flat and motionless, then make a short quick run of a few body lengths and stop; a slow stalk and a sudden lunge at a small insect makes a good loop. Several can sit close together without fighting. Scale check: body about 5 cm plus a long tail, so it only reads in close-up.",
+    "facts": [
+      {
+        "text": "It is a flat, medium-sized gecko with a mottled greyish body, a long tail and sometimes a pale stripe along the back.",
+        "source": "https://en.wikipedia.org/wiki/Afrogecko_porphyreus"
+      },
+      {
+        "text": "Adults are about 5 cm long excluding the tail, and the species is nocturnal.",
+        "source": "https://dewetswild.com/2024/03/24/marbled-leaf-toed-gecko/"
+      },
+      {
+        "text": "Several individuals often share a retreat and several females lay their eggs in shared nests.",
+        "source": "https://en.wikipedia.org/wiki/Afrogecko_porphyreus"
+      },
+      {
+        "text": "Its range covers the southern and south-western Cape and west-coast islands including Robben, Dassen and Jutten.",
+        "source": "https://reptile-database.reptarium.cz/species?genus=Afrogecko&species=porphyreus"
+      },
+      {
+        "text": "38 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/93486"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Afrogecko_porphyreus",
+      "https://dewetswild.com/2024/03/24/marbled-leaf-toed-gecko/",
+      "https://reptile-database.reptarium.cz/species?genus=Afrogecko&species=porphyreus",
+      "https://www.inaturalist.org/taxa/93486"
+    ],
+    "confidence_notes": "Size and the nocturnal habit come from a wildlife blog (DeWetsWild), not a formal source; the Reptile Database page has had its descriptions removed and Wikipedia gives no measurements. No site-specific information found. No weight found. No local-language name was found in the fetched sources."
+  },
+  {
+    "slug": "black-girdled-lizard",
+    "common_name": "Black Girdled Lizard",
+    "scientific_name": "Cordylus niger",
+    "inat_taxon_id": 33062,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "swart-skurwejantjie",
+        "language": "Afrikaans",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      },
+      {
+        "name": "sonkyker ('sun gazer')",
+        "language": "Afrikaans",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      },
+      {
+        "name": "ouvolk ('old folk')",
+        "language": "Afrikaans",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      }
+    ],
+    "status_at_site": "Native resident and a local speciality: the species lives only on the Cape Peninsula and around Saldanha and Langebaan. 37 research-grade iNaturalist records near the site. No site-specific account was found.",
+    "where_seen": [],
+    "habitat_zones": [
+      "rocks-and-cliffs"
+    ],
+    "habitat": "Rock outcrops from sea level to mountain tops on the Cape Peninsula, mostly on sandstone, and on granite at Saldanha; also in Cape Town gardens with enough shelter. It lives in narrow rock crevices.",
+    "elevation_or_depth_range": "Sea level to mountain tops (species in general).",
+    "size": {
+      "length_cm": 7,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is SANBI's 'about 7 cm long'; the page does not say whether this is body length or total length (it reads like body length without the tail). No weight found."
+    },
+    "appearance": "A flat, spiny, jet-black lizard. The back is covered in rows of large keeled, spiny scales, the head is flattened with smooth shields, and the legs carry saw-edged scales. SANBI describes its look as ancient and crocodile-like.",
+    "behaviour": [
+      "Active by day; basks in sunny weather close to its crevice and ambushes passing insects (SANBI).",
+      "Solitary and territorial; usually seen alone and seeks a mate only in the breeding season (SANBI, Wikipedia).",
+      "When alarmed it darts back into its crack head-first, covers itself with its spiny tail and can puff up to wedge itself in (SANBI).",
+      "Faces the sun while basking, which gave it the Afrikaans name 'sonkyker' (SANBI).",
+      "Active all year with no hibernation, but stays in its crevice in cold, wet weather (SANBI).",
+      "The black colour helps it warm up in one of the less sunny parts of South Africa (Wikipedia, SANBI).",
+      "Gives birth to one to three live young in autumn (SANBI)."
+    ],
+    "seasonality": "Active all year; young are born in autumn.",
+    "conservation_status": "Near Threatened in the South African reptile Red List (Mouton et al. 2014, as cited by SANBI); Wikipedia cites a 2018 IUCN assessment without stating the category.",
+    "animation_notes": "INTERPRETATION. One animal per crevice, never a group. Place it flat on dark or lichen-covered rock within a hand's length of a horizontal crack, head raised and angled towards the sun, completely still for long periods. Small actions: a head tilt, a slow shuffle to follow the sun, a quick snap at an insect. On approach it whips backwards into the crack and only the spiny tail shows. Sunny conditions only. Scale check: body about 7 cm, so it is a close-up detail and easy to miss against dark rock.",
+    "facts": [
+      {
+        "text": "It is about 7 cm long, jet black, with large keeled scales.",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      },
+      {
+        "text": "It occurs only on the Cape Peninsula and around Saldanha, Langebaan and Jutten Island, from sea level to mountain tops.",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      },
+      {
+        "text": "It is solitary and territorial, basks in sunny weather near its crevice, and stays active all year.",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      },
+      {
+        "text": "One to three live young are born in autumn.",
+        "source": "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/"
+      },
+      {
+        "text": "The dark colour is thought to help it absorb heat in one of the least sunny parts of South Africa.",
+        "source": "https://en.wikipedia.org/wiki/Black_girdled_lizard"
+      },
+      {
+        "text": "37 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/33062"
+      }
+    ],
+    "sources": [
+      "https://www.sanbi.org/animal-of-the-week/black-girdled-lizard/",
+      "https://en.wikipedia.org/wiki/Black_girdled_lizard",
+      "https://www.inaturalist.org/taxa/33062"
+    ],
+    "confidence_notes": "The size figure (about 7 cm) is vague in the source and no total length was found. Conservation category: SANBI's article quotes Near Threatened from the 2014 South African reptile atlas; the current IUCN category was not confirmed. No site-specific source; which rocks at Boulders it uses is not known. SANBI names Cape Point (near the lighthouse) as a place it lives, not Simon's Town."
+  },
+  {
+    "slug": "angulate-tortoise",
+    "common_name": "Angulate Tortoise",
+    "scientific_name": "Chersina angulata",
+    "inat_taxon_id": 40021,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "rooipens ('red belly')",
+        "language": "Afrikaans",
+        "source": "https://www.sanbi.org/animal-of-the-week/angulate-tortoise/"
+      },
+      {
+        "name": "bowsprit tortoise",
+        "language": "English",
+        "source": "https://animaldiversity.org/accounts/Chersina_angulata/"
+      }
+    ],
+    "status_at_site": "Native resident; 34 research-grade iNaturalist records near the site. No site-specific account was found. The species in general is common in sandy coastal fynbos.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter",
+      "grass-and-low-plants",
+      "shrubs-and-understorey"
+    ],
+    "habitat": "Species in general: sandy coastal areas and coastal fynbos in the west of its range, thicket in the east; dry to semi-arid country with a Mediterranean climate.",
+    "elevation_or_depth_range": "Up to about 1,200 m (species in general).",
+    "size": {
+      "length_cm": 19,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": "about 0.8 to 0.9 kg (mean 813 g for females, 916 g for males)",
+      "notes": "length_cm is the mean shell length of males, 18.7 cm rounded. Males measure 18 to 25.4 cm and females 16.8 to 20 cm; unusually for a tortoise the male is the larger sex. Hatchlings are 3 to 3.9 cm and 8 to 12 g."
+    },
+    "appearance": "A small, domed tortoise with a boldly patterned shell: dark grey or black shields with yellow centres, and alternating black and yellow triangles around the rim. The underside is red-brown with a dark centre in Western Cape animals. A single shield projects forward under the chin like a short ram, longest in males. Males are longer and flatter with a flared shell; females are rounder and higher-domed.",
+    "behaviour": [
+      "Active by day. In late spring and summer it moves in the morning and evening and shelters at midday; at cooler times of year it is active all day (SANBI).",
+      "Solitary except in the mating season, when males follow females (SANBI).",
+      "Rival males ram each other and try to flip the opponent with the chin shield; an overturned male that cannot right itself may die (SANBI, Animal Diversity Web).",
+      "Grazes on grasses, annual plants and succulents with its beak; also takes snails, insects and droppings (SANBI).",
+      "Collects dew on its shell, channels it towards its head and sucks the water in through its nostrils (SANBI).",
+      "Pulls head, feet and tail into the shell when threatened (SANBI).",
+      "Females lay one hard-shelled egg at a time, after rain, up to six times a year (SANBI, Animal Diversity Web).",
+      "Enemies include small carnivores, baboons, gulls, crows and dogs; many are killed on roads (SANBI)."
+    ],
+    "seasonality": "Active all year, depending on temperature and rain. Mating season September to April; hatchlings emerge after the first autumn rains.",
+    "conservation_status": "Least Concern (IUCN category as shown by Animal Diversity Web; year not given). Listed on CITES Appendix II.",
+    "animation_notes": "INTERPRETATION. A slow daytime ground animal for the sandy scrub edge and path margins, not the wet beach. One animal: it walks with a steady, deliberate plod, shell rocking slightly, stops to bite at low plants, and pushes under a bush to rest. In summer show it in the morning or late afternoon, parked in shade at midday. If the viewer comes very close it stops and draws in its head and legs. Optional spring to autumn event: two males shoving and ramming shell to shell. Scale check: shell about 17 to 25 cm long.",
+    "facts": [
+      {
+        "text": "Males are 18 to 25.4 cm long and females 16.8 to 20 cm; mean weights are 916 g and 813 g.",
+        "source": "https://animaldiversity.org/accounts/Chersina_angulata/"
+      },
+      {
+        "text": "It is the only African tortoise with a single throat shield, which males use to ram and overturn rivals.",
+        "source": "https://www.sanbi.org/animal-of-the-week/angulate-tortoise/"
+      },
+      {
+        "text": "In late spring and summer it is active in the morning and evening and shelters at midday; at other times it is active all day.",
+        "source": "https://www.sanbi.org/animal-of-the-week/angulate-tortoise/"
+      },
+      {
+        "text": "The shell has dark shields with yellow centres and black and yellow triangles on the margins; the underside is red-brown in Western Cape animals.",
+        "source": "https://www.sanbi.org/animal-of-the-week/angulate-tortoise/"
+      },
+      {
+        "text": "The mating season runs from September to April and females lay one egg per clutch.",
+        "source": "https://www.sanbi.org/animal-of-the-week/angulate-tortoise/"
+      },
+      {
+        "text": "34 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/40021"
+      }
+    ],
+    "sources": [
+      "https://www.sanbi.org/animal-of-the-week/angulate-tortoise/",
+      "https://animaldiversity.org/accounts/Chersina_angulata/",
+      "https://www.inaturalist.org/taxa/40021"
+    ],
+    "confidence_notes": "No site-specific source. The two sources disagree on social behaviour: SANBI says males do not defend territories, Animal Diversity Web calls the species solitary and territorial. Animal Diversity Web gives 'length' without saying it is shell length, which it almost certainly is. Walking speed was not found. IUCN assessment year not found."
+  },
+  {
+    "slug": "common-slug-eater",
+    "common_name": "Common Slug-eater",
+    "scientific_name": "Duberria lutrix",
+    "inat_taxon_id": 30326,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 27 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "27 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/30326"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/30326"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "common-dwarf-gecko",
+    "common_name": "Common Dwarf Gecko",
+    "scientific_name": "Lygodactylus capensis",
+    "inat_taxon_id": 34303,
+    "group": "reptile",
+    "local_names": [
+      {
+        "name": "Cape dwarf gecko",
+        "language": "English",
+        "source": "https://en.wikipedia.org/wiki/Cape_dwarf_gecko"
+      }
+    ],
+    "status_at_site": "Introduced here, not native to the Western Cape. Its natural range is the savanna of northern and eastern South Africa and beyond; small populations became established in Cape Town from the early 1980s, probably carried with garden plants and vehicles, and it has since spread along most of the coast. 23 research-grade iNaturalist records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "buildings-and-structures",
+      "tree-trunks-and-branches",
+      "rocks-and-cliffs"
+    ],
+    "habitat": "In its introduced range it lives mostly on walls with plants growing on or against them, and on rockeries, window sills and tree trunks in gardens. Its native range is woodland and savanna, where it uses tree trunks and rocks.",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": 4.1,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "length_cm is snout-to-vent length, the midpoint of 3.9 cm for males and 4.3 cm for females (Wikipedia). The tail is about as long again, so total length is roughly 8 to 10 cm (National Museum article: body about 4 to 5 cm with a tail of similar length). No weight found."
+    },
+    "appearance": "A very small grey-brown gecko with a dark streak running from the snout to the shoulder or beyond. Throat stippled grey or brown, belly cream. The tail is about as long as the body and has a sticky pad under the tip that works like a fifth foot.",
+    "behaviour": [
+      "Unlike most geckos it is active in daylight; on very warm summer nights it may stay out on walls after dark (National Museum, Bloemfontein).",
+      "Active all year, but in winter it comes out later and retires earlier (National Museum, Bloemfontein).",
+      "Lives on vertical surfaces: garden walls, rockeries, window sills and tree trunks, gripping with specialised toes and the pad under the tail tip (National Museum; Wikipedia).",
+      "Sheds its tail to escape and regrows it (Wikipedia).",
+      "Females lay clutches of two eggs, sometimes in potted plants, which is one way the species gets moved around (National Museum, Bloemfontein)."
+    ],
+    "seasonality": "Active all year, with shorter daily activity in winter.",
+    "conservation_status": "Least Concern (IUCN, 2021 assessment as cited by Wikipedia)",
+    "animation_notes": "INTERPRETATION. A tiny daytime detail for built surfaces: place one or two on a sunlit wall, fence post, boardwalk post or tree trunk near the car park and houses, not out on the beach boulders. It sits head-down or sideways, then moves in quick jerky runs of a few centimetres with the tail tip pressed to the surface, and may wave or curl the tail. It dodges round to the far side of a post when approached. Because it is not native here, it could reasonably be left out of a 'natural' scene. Scale check: 8 to 10 cm including tail.",
+    "facts": [
+      {
+        "text": "Snout-to-vent length is 39 mm in males and 43 mm in females; the tail tip carries an adhesive pad.",
+        "source": "https://en.wikipedia.org/wiki/Cape_dwarf_gecko"
+      },
+      {
+        "text": "It was not recorded outside its native range until the early 1980s, when small populations became established in Cape Town and other cities; by the mid-2010s it had spread along most of South Africa's coastline.",
+        "source": "https://nationalmuseumpublications.co.za/common-dwarf-geckos-south-africas-most-successful-reptile-invader/"
+      },
+      {
+        "text": "It is active during the day and all year round, mostly on walls with plants growing on or against them.",
+        "source": "https://nationalmuseumpublications.co.za/common-dwarf-geckos-south-africas-most-successful-reptile-invader/"
+      },
+      {
+        "text": "People move it accidentally in garden plants, potted plants containing eggs, vehicles and caravans.",
+        "source": "https://nationalmuseumpublications.co.za/common-dwarf-geckos-south-africas-most-successful-reptile-invader/"
+      },
+      {
+        "text": "23 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/34303"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_dwarf_gecko",
+      "https://nationalmuseumpublications.co.za/common-dwarf-geckos-south-africas-most-successful-reptile-invader/",
+      "https://www.inaturalist.org/taxa/34303"
+    ],
+    "confidence_notes": "No site-specific source: the 23 records may be from gardens and buildings in Simon's Town, not the beach. Diet was not in the fetched sources. No weight found. Total length is inferred from 'body 4 to 5 cm, tail about the same'. No local-language name was found."
+  },
+  {
+    "slug": "cape-skink",
+    "common_name": "Cape Skink",
+    "scientific_name": "Trachylepis capensis",
+    "inat_taxon_id": 37436,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 20 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "20 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/37436"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/37436"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "red-sided-skink",
+    "common_name": "Red-sided Skink",
+    "scientific_name": "Trachylepis homalocephala",
+    "inat_taxon_id": 37431,
+    "group": "reptile",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 17 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "ground-and-leaf-litter"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "17 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/37431"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/37431"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "hottentot-seabream",
+    "common_name": "Hottentot Seabream",
+    "scientific_name": "Pachymetopon blochii",
+    "inat_taxon_id": 446325,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 413 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "413 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/446325"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/446325"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "super-klipfish",
+    "common_name": "Super Klipfish",
+    "scientific_name": "Clinus superciliosus",
+    "inat_taxon_id": 445808,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 375 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "375 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/445808"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/445808"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "roman-seabream",
+    "common_name": "Roman Seabream",
+    "scientific_name": "Chrysoblephus laticeps",
+    "inat_taxon_id": 445777,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 282 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "282 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/445777"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/445777"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "speckled-klipfish",
+    "common_name": "Speckled Klipfish",
+    "scientific_name": "Clinus venustris",
+    "inat_taxon_id": 445810,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 215 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "215 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/445810"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/445810"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "commafin-goby",
+    "common_name": "Commafin Goby",
+    "scientific_name": "Caffrogobius saldanha",
+    "inat_taxon_id": 614378,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 191 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "191 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/614378"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/614378"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  },
+  {
+    "slug": "autumn-klipfish",
+    "common_name": "Autumn Klipfish",
+    "scientific_name": "Clinus arborescens",
+    "inat_taxon_id": 445797,
+    "group": "fish",
+    "local_names": [],
+    "status_at_site": "Evidence is the iNaturalist record count only: 159 research-grade records near the site.",
+    "where_seen": [],
+    "habitat_zones": [
+      "underwater"
+    ],
+    "habitat": "",
+    "elevation_or_depth_range": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": ""
+    },
+    "appearance": "",
+    "behaviour": [],
+    "seasonality": null,
+    "conservation_status": "",
+    "animation_notes": "INTERPRETATION. Not written: no sourced behaviour was available.",
+    "facts": [
+      {
+        "text": "159 research-grade iNaturalist records near the site (within 3 km).",
+        "source": "https://www.inaturalist.org/taxa/445797"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/445797"
+    ],
+    "confidence_notes": "STUB: the shared hourly limit on web fetches ran out before sources for this species could be read. Nothing but the record count is sourced."
+  }
+]

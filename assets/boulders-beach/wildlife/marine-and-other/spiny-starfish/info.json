@@ -1,0 +1,740 @@
+{
+ "slug": "spiny-starfish",
+ "common_name": "Spiny Starfish",
+ "scientific_name": "Marthasterias africana",
+ "inat_taxon_id": 700203,
+ "inat_url": "https://www.inaturalist.org/taxa/700203",
+ "group": "marine-and-other",
+ "folder": "wildlife/marine-and-other/spiny-starfish",
+ "research_grade_records_within_3_km": 644,
+ "openly_licensed_observations": {
+  "near": 184
+ },
+ "photos": [
+  {
+   "file": "spiny-starfish-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "South Africa",
+    "lat": -34.1869444444,
+    "lng": 18.4261111111,
+    "km_from_site": 2.58,
+    "date": "2024-08-29",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/238620289",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424847302/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) bogsuckers, some rights reserved (CC BY)",
+   "width": 515,
+   "height": 515
+  },
+  {
+   "file": "spiny-starfish-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.1940883333,
+    "lng": 18.4483283333,
+    "km_from_site": 0.44,
+    "date": "2025-01-08",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/257838568",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462563098/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Muhammad Uzair Davids, some rights reserved (CC BY)",
+   "width": 560,
+   "height": 420
+  },
+  {
+   "file": "spiny-starfish-3.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "long beach, Simon's Town, Cape Town, 7975, South Africa",
+    "lat": -34.187,
+    "lng": 18.427,
+    "km_from_site": 2.51,
+    "date": "2023-11-04",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/191239329",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335441902/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "file": "spiny-starfish-4.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "City of Cape Town Metropolitan Municipality, South Africa",
+    "lat": -34.2077970565,
+    "lng": 18.4620147942,
+    "km_from_site": 1.53,
+    "date": "2026-12-05",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/421244037",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776664854/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "width": 720,
+   "height": 540
+  }
+ ],
+ "cutouts": [
+  {
+   "file": "spiny-starfish-cutout-from-above.webp",
+   "pose": "from-above",
+   "faces": "top",
+   "derived_from": "wildlife/marine-and-other/spiny-starfish/spiny-starfish-1.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/238620289",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424847302/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) bogsuckers, some rights reserved (CC BY)",
+   "width": 640,
+   "height": 636
+  },
+  {
+   "file": "spiny-starfish-cutout-from-above-alt.webp",
+   "pose": "from-above-alt",
+   "faces": "top",
+   "derived_from": "wildlife/marine-and-other/spiny-starfish/spiny-starfish-2.jpg",
+   "derived_from_in_pack": true,
+   "taken_near_site": true,
+   "source_url": "https://www.inaturalist.org/observations/257838568",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462563098/original.jpeg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Muhammad Uzair Davids, some rights reserved (CC BY)",
+   "width": 640,
+   "height": 472,
+   "note": "Pink individual."
+  }
+ ],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/258830534",
+   "observed_on": "2025-01-13",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.1,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 464484087,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/464484087/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/258830534",
+   "observed_on": "2025-01-13",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.1,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 464484101,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/464484101/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/318409500",
+   "observed_on": "2024-09-03",
+   "place": "City of Cape Town, Western Cape, South Africa",
+   "km_from_site": 0.12,
+   "observer": "ribes2018",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Gail A Baker, some rights reserved (CC BY)",
+   "photo_id": 575462623,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/575462623/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/257836543",
+   "observed_on": "2025-01-08",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.37,
+   "observer": "sisyphus_happy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Muhammad Uzair Davids, some rights reserved (CC BY)",
+   "photo_id": 462561630,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462561630/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/257836543",
+   "observed_on": "2025-01-08",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.37,
+   "observer": "sisyphus_happy",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Muhammad Uzair Davids, some rights reserved (CC BY)",
+   "photo_id": 462561660,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/462561660/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/419179048",
+   "observed_on": "2026-09-13",
+   "place": "South Atlantic Ocean, Western Cape, ZA",
+   "km_from_site": 0.47,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 772479070,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/772479070/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/419186192",
+   "observed_on": "2026-09-12",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.48,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 772466116,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/772466116/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/239657510",
+   "observed_on": "2024-09-02",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.51,
+   "observer": "kristopher48468",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 426921620,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426921620/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/239657523",
+   "observed_on": "2024-09-02",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.51,
+   "observer": "kristopher48468",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 426921738,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426921738/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/402913987",
+   "observed_on": "2026-09-12",
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.52,
+   "observer": "chilipossum",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "photo_id": 739662518,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/739662518/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/12698274",
+   "observed_on": "2018-05-20",
+   "place": "photographers reef, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 18384141,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/18384141/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115497637",
+   "observed_on": "2022-04-30",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 194924696,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/194924696/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115690840",
+   "observed_on": "2022-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 195258499,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195258499/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/77321952",
+   "observed_on": "2021-05-01",
+   "place": "photographers reef Simon's Town, Cape Town, 7975, South Africa",
+   "km_from_site": 0.54,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 126435241,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126435241/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11071222",
+   "observed_on": "2013-10-26",
+   "place": "Photographers Reef",
+   "km_from_site": 0.54,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15624879,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15624879/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/247932548",
+   "observed_on": "2024-10-18",
+   "place": "City of Cape Town, ZA-WC, ZA",
+   "km_from_site": 0.56,
+   "observer": "elliotgreiner",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+   "photo_id": 442907083,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/442907083/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/140138080",
+   "observed_on": "2022-09-21",
+   "place": "ark rock false bay Cape Point, Cape Town, South Africa",
+   "km_from_site": 0.6,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 239833960,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239833960/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/140138080",
+   "observed_on": "2022-09-21",
+   "place": "ark rock false bay Cape Point, Cape Town, South Africa",
+   "km_from_site": 0.6,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 239833826,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239833826/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116398576",
+   "observed_on": "2022-04-26",
+   "place": "South Atlantic Ocean, Cape Town, WC, ZA",
+   "km_from_site": 0.63,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196482756,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196482756/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/116398576",
+   "observed_on": "2022-04-26",
+   "place": "South Atlantic Ocean, Cape Town, WC, ZA",
+   "km_from_site": 0.63,
+   "observer": "jeanpaulboerekamps",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 196482709,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196482709/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/282098624",
+   "observed_on": "2025-05-18",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.65,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 506794760,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/506794760/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/252032966",
+   "observed_on": "2024-11-17",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.67,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 451085894,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451085894/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11059194",
+   "observed_on": "2014-08-17",
+   "place": "Nimrod Rock",
+   "km_from_site": 0.69,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15601451,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15601451/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/54306782",
+   "observed_on": "2020-07-25",
+   "place": "Windmill Beach, Simons Town",
+   "km_from_site": 0.7,
+   "observer": "jessetownsend",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Jesse Townsend, some rights reserved (CC BY)",
+   "photo_id": 86403959,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/86403959/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215895988",
+   "observed_on": "2024-05-15",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.7,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 381758446,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/381758446/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215896031",
+   "observed_on": "2024-05-15",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.7,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 381758602,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/381758602/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215896031",
+   "observed_on": "2024-05-15",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.7,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 381758620,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/381758620/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/215896018",
+   "observed_on": "2024-05-15",
+   "place": "Windmill Beach, South Africa",
+   "km_from_site": 0.7,
+   "observer": "bdhimes",
+   "license": "CC0 1.0",
+   "attribution": "no rights reserved",
+   "photo_id": 381758567,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/381758567/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/420599177",
+   "observed_on": "2026-12-05",
+   "place": "City of Cape Town Metropolitan Municipality, South Africa",
+   "km_from_site": 0.71,
+   "observer": "donalddavesne",
+   "license": "CC BY 4.0",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "photo_id": 775332024,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775332024/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11019992",
+   "observed_on": "2015-06-27",
+   "place": "Windmill Beach: Nominal position for dive site extending about 100m radius from this point and some small reefs further offshore",
+   "km_from_site": 0.71,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15538811,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15538811/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/32747078",
+   "observed_on": "2019-08-31",
+   "place": "maidstone reef, Cape Point, Cape Town, South Africa",
+   "km_from_site": 0.79,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 51383635,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/51383635/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/32747078",
+   "observed_on": "2019-08-31",
+   "place": "maidstone reef, Cape Point, Cape Town, South Africa",
+   "km_from_site": 0.79,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 51383625,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/51383625/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11048364",
+   "observed_on": "2007-08-04",
+   "place": "Maidstone Rock: Nominal position of pinnacle.",
+   "km_from_site": 0.79,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15593115,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15593115/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11069921",
+   "observed_on": "2014-07-27",
+   "place": "Phoenix Shoal",
+   "km_from_site": 0.86,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15621997,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15621997/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11069921",
+   "observed_on": "2014-07-27",
+   "place": "Phoenix Shoal",
+   "km_from_site": 0.86,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15622000,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15622000/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11023322",
+   "observed_on": "2012-05-12",
+   "place": "Ammo Reef",
+   "km_from_site": 1.14,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 15545263,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15545263/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/158820122",
+   "observed_on": "2023-04-30",
+   "place": "Outer Photographers reef",
+   "km_from_site": 1.27,
+   "observer": "wilhelm5",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Wilhelm van Zyl, some rights reserved (CC BY-SA)",
+   "photo_id": 274380152,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/274380152/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/159399332",
+   "observed_on": "2023-04-30",
+   "place": "Outer Photographer's Reef",
+   "km_from_site": 1.27,
+   "observer": "pbsouthwood",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Peter Southwood, some rights reserved (CC BY-SA)",
+   "photo_id": 275398138,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/275398138/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/26254425",
+   "observed_on": "2019-06-01",
+   "place": "outer photograqphers reef Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 40750386,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/40750386/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/115701214",
+   "observed_on": "2022-05-02",
+   "place": "outer photographers, Cape Point, Cape Town, South Africa",
+   "km_from_site": 1.27,
+   "observer": "seastung",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+   "photo_id": 195275763,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/195275763/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "spiny-starfish",
+  "common_name": "Spiny Starfish",
+  "scientific_name": "Marthasterias africana",
+  "inat_taxon_id": 700203,
+  "group": "marine invertebrate",
+  "local_names": [
+   {
+    "name": "spiny sea star",
+    "language": "English",
+    "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+   }
+  ],
+  "status_at_site": "Native. Very frequently recorded near the site on iNaturalist: 644 research-grade records within 3 km (the evidence for abundance here is that count only).",
+  "where_seen": [],
+  "habitat_zones": [
+   "underwater",
+   "rocks-and-cliffs",
+   "water-edge"
+  ],
+  "habitat": "From the lower limit of the intertidal zone down to the shelf edge at about 200 m; for the genus, on rock and on sheltered soft bottoms. Mobile, creeping over the bottom.",
+  "elevation_or_depth_range": "Lower limit of the intertidal zone to about 200 m depth",
+  "size": {
+   "length_cm": 25.0,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Diameter across the arms. An aquarium-trade encyclopedia gives 20-25 cm for M. africana. Cape Town's Two Oceans Aquarium gives a usual 25-30 cm and a maximum of 70 cm, but under the name M. glacialis, so those may be European figures. 25 cm is where the two usual ranges meet."
+  },
+  "appearance": "A large starfish with a small central disc and five long, slender, tapering, spiny arms. The Cape Town aquarium describes it as usually brownish-orange or greenish-grey with yellow, red or purple arm tips. South African animals carry either many irregularly placed spines or only two rows of spines along each arm, unlike the three regular rows of the European species.",
+  "behaviour": [
+   "A predator that feeds mostly on molluscs such as snails, oysters and clams.",
+   "Feeds by clamping onto prey and pushing its stomach out through its mouth to digest the prey outside its body.",
+   "Mostly solitary, but gathers in groups at certain times of year to feed.",
+   "Can shed an arm under stress and regrow it.",
+   "Its colouring blends into sand and rock."
+  ],
+  "seasonality": null,
+  "conservation_status": "No IUCN assessment found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: The big, obvious starfish of the scene. Place animals 20 to 30 cm across flat on rock faces, in gullies between the granite boulders and on sand at the foot of the reef, mostly underwater, with an occasional one in a deep low-tide pool. Movement is a barely visible creep on tube feet; the arm tips curl and feel ahead, and the body does not sway in the surge. A feeding pose is the animal humped up over a shellfish. Usually one or two in view; a loose group of several on a shellfish patch is also realistic.",
+  "facts": [
+   {
+    "text": "The spiny sea star has five slender arms on a small central disc and is usually about 25-30 cm across, though it can reach 70 cm (figures given under the name Marthasterias glacialis).",
+    "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+   },
+   {
+    "text": "It is usually brownish-orange or greenish-grey with yellow, red or purple arm tips.",
+    "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+   },
+   {
+    "text": "It eats mostly molluscs and digests them by pushing its stomach out over the prey.",
+    "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+   },
+   {
+    "text": "It is mostly solitary but forms feeding groups at certain times of year, and it can drop and regrow arms.",
+    "source": "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know"
+   },
+   {
+    "text": "A University of Cape Town study of 78 Cape Peninsula animals found South African Marthasterias genetically distinct from European M. glacialis (about 4% in COI) and proposed the name Marthasterias africana for it.",
+    "source": "https://open.uct.ac.za/items/74a1bd4d-2c58-4c80-91a8-1bbb58dfb8ca"
+   },
+   {
+    "text": "European M. glacialis has three regular rows of spines per arm, whereas the South African form has many irregular spines or only two rows per arm.",
+    "source": "https://open.uct.ac.za/items/74a1bd4d-2c58-4c80-91a8-1bbb58dfb8ca"
+   },
+   {
+    "text": "The genus lives on both rock and sheltered muddy bottoms down to about 200 m (stated for M. glacialis).",
+    "source": "https://en.wikipedia.org/wiki/Marthasterias_africana"
+   },
+   {
+    "text": "A marine-aquarium encyclopedia lists Marthasterias africana (Mueller and Troschel, 1842) as endemic to South Africa, 20-25 cm across, living from the lower limit of the intertidal zone to about 200 m and eating clams and carrion.",
+    "source": "https://en.reeflex.net/tiere/17283_Marthasterias_africana.htm"
+   },
+   {
+    "text": "Site context, not species-specific: Windmill Beach, the inshore reef about halfway between the point at Boulders and Oatlands Point and inside the Boulders Restricted Zone of the marine protected area, has a sand bottom with granite outcrops and boulders rising to the surface, some kelp, and a maximum depth of about 8 m near the inshore reefs.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "644 research-grade iNaturalist records lie within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/700203"
+   }
+  ],
+  "sources": [
+   "https://www.aquarium.co.za/news/spiny-sea-star-all-you-need-to-know",
+   "https://open.uct.ac.za/items/74a1bd4d-2c58-4c80-91a8-1bbb58dfb8ca",
+   "https://en.wikipedia.org/wiki/Marthasterias_africana",
+   "https://en.wikipedia.org/wiki/List_of_echinoderms_of_South_Africa",
+   "https://en.reeflex.net/tiere/17283_Marthasterias_africana.htm",
+   "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach",
+   "https://www.inaturalist.org/taxa/700203"
+  ],
+  "confidence_notes": "Taxonomy is unsettled between sources. iNaturalist and the UCT thesis (Wright 2013) use Marthasterias africana; Wikipedia's list of South African echinoderms and the Two Oceans Aquarium still call it M. glacialis; the Wikipedia genus page reached from 'Marthasterias africana' names the South Atlantic species M. capensis. The only size and depth figures given under the name M. africana come from Reeflex, an aquarium hobbyist encyclopedia (20-25 cm, lower intertidal to about 200 m); the aquarium and Wikipedia figures were published for M. glacialis and may describe European animals, so check scale against the pack's photos. Kelp-forest occurrence at this site is assumed from the record count, not sourced. No fetched source describes its speed or how it behaves in surge."
+ },
+ "research_file": "references/research/animals_invertebrates.json"
+}

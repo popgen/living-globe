@@ -1,0 +1,545 @@
+{
+ "climate": {
+  "summary": "Warm-summer Mediterranean climate (Koppen Csb): mild, dry, windy summers and cool, wet winters, with the sea keeping temperatures in a narrow band. Modelled monthly means for Simon's Town run from about 14 C in July and August to about 20 C in January and February, and about 668 mm of rain falls in a year, most of it from May to September (June is wettest at about 118 mm; February driest at about 19 mm). No snow or ice at sea level.",
+  "monthly_table": {
+   "station": "Simon's Town (-34.1932, 18.4333): modelled climate grid data from climate-data.org, not a weather station record",
+   "source": "https://en.climate-data.org/africa/south-africa/western-cape/simon-s-town-26028/",
+   "period": "1991 to 2021 for temperature, rain, humidity and rain days; 1999 to 2019 for sunshine hours",
+   "units": {
+    "temperature": "deg C",
+    "rain": "mm",
+    "humidity": "%",
+    "sun_hours": "hours per day"
+   },
+   "months": [
+    {
+     "month": "Jan",
+     "mean_c": 19.6,
+     "mean_min_c": 18.2,
+     "mean_max_c": 21.2,
+     "rain_mm": 20,
+     "humidity_pct": 77,
+     "rain_days": 2,
+     "sun_hours_per_day": 10.0
+    },
+    {
+     "month": "Feb",
+     "mean_c": 19.8,
+     "mean_min_c": 18.3,
+     "mean_max_c": 21.3,
+     "rain_mm": 19,
+     "humidity_pct": 78,
+     "rain_days": 2,
+     "sun_hours_per_day": 10.0
+    },
+    {
+     "month": "Mar",
+     "mean_c": 18.8,
+     "mean_min_c": 17.4,
+     "mean_max_c": 20.3,
+     "rain_mm": 22,
+     "humidity_pct": 79,
+     "rain_days": 3,
+     "sun_hours_per_day": 9.0
+    },
+    {
+     "month": "Apr",
+     "mean_c": 17.0,
+     "mean_min_c": 15.5,
+     "mean_max_c": 18.5,
+     "rain_mm": 53,
+     "humidity_pct": 80,
+     "rain_days": 4,
+     "sun_hours_per_day": 8.0
+    },
+    {
+     "month": "May",
+     "mean_c": 15.6,
+     "mean_min_c": 14.1,
+     "mean_max_c": 17.0,
+     "rain_mm": 77,
+     "humidity_pct": 80,
+     "rain_days": 7,
+     "sun_hours_per_day": 7.0
+    },
+    {
+     "month": "Jun",
+     "mean_c": 14.4,
+     "mean_min_c": 12.8,
+     "mean_max_c": 15.8,
+     "rain_mm": 118,
+     "humidity_pct": 77,
+     "rain_days": 8,
+     "sun_hours_per_day": 7.0
+    },
+    {
+     "month": "Jul",
+     "mean_c": 13.9,
+     "mean_min_c": 12.3,
+     "mean_max_c": 15.3,
+     "rain_mm": 108,
+     "humidity_pct": 76,
+     "rain_days": 8,
+     "sun_hours_per_day": 7.0
+    },
+    {
+     "month": "Aug",
+     "mean_c": 13.8,
+     "mean_min_c": 12.2,
+     "mean_max_c": 15.2,
+     "rain_mm": 96,
+     "humidity_pct": 76,
+     "rain_days": 8,
+     "sun_hours_per_day": 7.0
+    },
+    {
+     "month": "Sep",
+     "mean_c": 14.4,
+     "mean_min_c": 12.9,
+     "mean_max_c": 15.9,
+     "rain_mm": 58,
+     "humidity_pct": 74,
+     "rain_days": 7,
+     "sun_hours_per_day": 8.0
+    },
+    {
+     "month": "Oct",
+     "mean_c": 15.8,
+     "mean_min_c": 14.2,
+     "mean_max_c": 17.3,
+     "rain_mm": 39,
+     "humidity_pct": 75,
+     "rain_days": 4,
+     "sun_hours_per_day": 9.0
+    },
+    {
+     "month": "Nov",
+     "mean_c": 17.0,
+     "mean_min_c": 15.5,
+     "mean_max_c": 18.5,
+     "rain_mm": 35,
+     "humidity_pct": 75,
+     "rain_days": 4,
+     "sun_hours_per_day": 10.0
+    },
+    {
+     "month": "Dec",
+     "mean_c": 18.8,
+     "mean_min_c": 17.3,
+     "mean_max_c": 20.3,
+     "rain_mm": 23,
+     "humidity_pct": 75,
+     "rain_days": 4,
+     "sun_hours_per_day": 11.0
+    }
+   ]
+  },
+  "facts": [
+   {
+    "text": "climate-data.org classes Simon's Town as Csb (warm-summer Mediterranean), with an annual mean of 16.6 C and 668 mm of rain a year.",
+    "source": "https://en.climate-data.org/africa/south-africa/western-cape/simon-s-town-26028/"
+   },
+   {
+    "text": "June is the wettest month (about 118 mm) and February the driest (about 19 mm); June to August have about 8 rain days each, January and February about 2.",
+    "source": "https://en.climate-data.org/africa/south-africa/western-cape/simon-s-town-26028/"
+   },
+   {
+    "text": "Mean daily maxima are about 21 C in January and February and about 15 C in July and August; mean minima about 18 C and 12 C respectively.",
+    "source": "https://en.climate-data.org/africa/south-africa/western-cape/simon-s-town-26028/"
+   },
+   {
+    "text": "Relative humidity stays between about 74% and 80% all year.",
+    "source": "https://en.climate-data.org/africa/south-africa/western-cape/simon-s-town-26028/"
+   },
+   {
+    "text": "The Cape Peninsula has a Mediterranean climate with most rain falling from June to September.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "December to February at Boulders is described as very hot and windy.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Treat the site as never cold and rarely hot by the numbers, but strongly seasonal in feel. Summer scenes (November to March): hard clear light, dry sand, wind-ruffled bush, penguins panting or standing in shade. Winter scenes (May to September): green, damp vegetation, wet dark granite, passing showers and grey fronts with bright breaks between them. The table is a modelled product with a small daily range (maxima look low for a sheltered, sun-facing beach), so do not use it to rule out hot days."
+ },
+ "water": {
+  "summary": "Tides are regular and semi-diurnal with a small range: about 2 m at the very largest spring tides, roughly half a metre at neaps. Tidal currents are negligible. Because the beaches are small and flat, the tide decides how much sand is exposed. The sea is cool all year: monthly average surface temperature at Simon's Town runs from about 14.5 C in August to about 18.8 C in February, and summer south-easters can chill it by several degrees within hours through upwelling. This shore is sheltered from the big south-westerly ocean swell, so surf is usually slight; the coves behind the boulders are calm.",
+  "monthly_sea_temperature": {
+   "place": "Simon's Town",
+   "source": "https://seatemperature.info/simons-town-water-temperature.html",
+   "method": "ten-year averages from satellite data with in-situ observations, as described by the page",
+   "units": "deg C",
+   "months": [
+    {
+     "month": "Jan",
+     "average_c": 18.7,
+     "min_c": 13.7,
+     "max_c": 21.6
+    },
+    {
+     "month": "Feb",
+     "average_c": 18.8,
+     "min_c": 12.6,
+     "max_c": 22.0
+    },
+    {
+     "month": "Mar",
+     "average_c": 17.5,
+     "min_c": 13.2,
+     "max_c": 20.5
+    },
+    {
+     "month": "Apr",
+     "average_c": 16.2,
+     "min_c": 11.6,
+     "max_c": 19.7
+    },
+    {
+     "month": "May",
+     "average_c": 15.8,
+     "min_c": 12.0,
+     "max_c": 17.9
+    },
+    {
+     "month": "Jun",
+     "average_c": 15.2,
+     "min_c": 13.6,
+     "max_c": 17.8
+    },
+    {
+     "month": "Jul",
+     "average_c": 14.7,
+     "min_c": 12.9,
+     "max_c": 17.5
+    },
+    {
+     "month": "Aug",
+     "average_c": 14.5,
+     "min_c": 12.6,
+     "max_c": 16.1
+    },
+    {
+     "month": "Sep",
+     "average_c": 14.9,
+     "min_c": 12.5,
+     "max_c": 16.7
+    },
+    {
+     "month": "Oct",
+     "average_c": 15.6,
+     "min_c": 13.4,
+     "max_c": 17.5
+    },
+    {
+     "month": "Nov",
+     "average_c": 16.6,
+     "min_c": 13.1,
+     "max_c": 19.0
+    },
+    {
+     "month": "Dec",
+     "average_c": 17.9,
+     "min_c": 13.3,
+     "max_c": 21.0
+    }
+   ]
+  },
+  "facts": [
+   {
+    "text": "Tides in False Bay are regular, semi-diurnal and fairly weak, with no strong tidal currents.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "At Simon's Town the range is about 2 m at the highest astronomical tide and about 0.56 m at mean neap tides.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Wikipedia's MPA article gives a maximum spring range at Simon's Town of about 1.91 m and a neap range of about 0.26 m, and calls tidal currents negligible.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "A sample prediction for Simon's Town (23 December 2025): highs of 1.74 m at 05:05 and 1.64 m at 17:09, lows of 0.60 m at 11:08 and 0.49 m at 23:18; the page says its figures are estimates derived from Cape Town data.",
+    "source": "https://www.tidetime.org/africa/south-africa/simons-town.htm"
+   },
+   {
+    "text": "Beach space at Boulders depends on the tide, and SANParks recommends visiting at low tide.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Average sea surface temperature at Simon's Town is highest in February (18.8 C) and lowest in August (14.5 C); extremes over ten years range from 11.6 C to 22.0 C.",
+    "source": "https://seatemperature.info/simons-town-water-temperature.html"
+   },
+   {
+    "text": "False Bay's surface averages about 19 C in summer and 15 C in winter; in summer the water is stratified, with the thermocline strongest around late December, and in winter it is nearly uniform with depth.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Across the year False Bay surface temperatures span 13 to 22 C in the north and 14 to 20 C in the south, and the bay is about 6 C warmer than Table Bay.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Summer south-easters cause upwelling that can cool the surface by a few degrees within hours; algal blooms follow and underwater visibility can fall from tens of metres to under 5 m. Upwelling in False Bay is usually less cold and more turbid than on the Atlantic side and causes persistent red tides.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "The prevailing swell comes from the south-west at 12 to 25 second periods, averaging about 3 m in the open, but is much reduced by the time it reaches the western shore of the bay.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "At Windmill Beach long-period swell still causes strong surge between the rocks, and surge stirs up fine sand that reduces visibility in the shallows.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "Large boulders shelter the Boulders cove from currents, wind and big waves.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Dinoflagellate blooms (red tides) are common in False Bay, especially in late summer and autumn.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Animate water as gentle: small waves lapping and wrapping around boulders, light surge between rocks, and glassy shallows inside the coves, not breaking surf. Show two tide states for each beach: at high water the sea reaches the boulders and bush edge and only narrow strips of sand remain; at low water wide wet sand and exposed rock bases. The vertical difference is modest (under 2 m, often about 1 m), so the change is mostly horizontal across flat sand. Water colour: clear blue-green over white sand on calm days; greener, murkier or reddish-brown during late-summer blooms; choppy and whitecapped outside the coves in a south-easter. The two sources disagree on the neap range (0.26 m versus 0.56 m)."
+ },
+ "sky_and_weather": {
+  "summary": "Two wind regimes set the weather. From about September to March the south-easter (the 'Cape Doctor') blows: a strong, dry, often persistent wind that can last several days under clear skies and is strongest in January and February. This shore faces it across False Bay. From about May to September cold fronts arrive roughly weekly with north-westerly winds, cloud and rain, swinging south-westerly and then south-easterly as pressure rises behind them; winter gales are often stronger than the summer wind. April and September are transition months.",
+  "facts": [
+   {
+    "text": "The Cape Doctor is a strong, often persistent, dry south-easterly wind that blows from spring to late summer (September to March) and is especially notorious around the Cape Peninsula.",
+    "source": "https://en.wikipedia.org/wiki/Cape_Doctor"
+   },
+   {
+    "text": "It is credited with clearing pollution from Cape Town and lays the 'table cloth' of cloud on Table Mountain.",
+    "source": "https://en.wikipedia.org/wiki/Cape_Doctor"
+   },
+   {
+    "text": "When a cut-off low accompanies it, usually in spring or autumn, a 'black south-easter' brings heavy rain.",
+    "source": "https://en.wikipedia.org/wiki/Cape_Doctor"
+   },
+   {
+    "text": "Records show the winter north-westerly winds can be far stronger than the south-easter.",
+    "source": "https://en.wikipedia.org/wiki/Cape_Doctor"
+   },
+   {
+    "text": "In False Bay south-easterly winds dominate in summer and are strongest in January and February; north-westerly winds prevail in winter and are strongest in June; April and September are transition months.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Summer south-easters often blow for several days with clear skies.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Winter cold fronts arrive about once a week with north-westerly wind that shifts south-westerly and then south-easterly as pressure rises.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Frontal systems mostly pass between May and September at intervals of 3 to 20 days.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Simon's Bay is well protected from south-westerly swell but fairly exposed to south-easterly wind and waves.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "Windmill Beach is exposed to south-easterly wind and waves outside its coves, while westerly winds raise little wave action because of the short fetch.",
+    "source": "https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Windmill_Beach"
+   },
+   {
+    "text": "The mountains of the peninsula shelter the False Bay side from south-westerly wind and swell.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Default summer sky is clear deep blue with wind from over the water (from the viewer's front or front-right when facing the sea), bushes leaning inland, sand grains moving, whitecaps beyond the boulders and calm water only in their lee. Default winter sequence: grey overcast and rain squalls arriving from behind the viewer (off the land, from the north-west), a flat sheltered sea, then clearing to cold bright air. Calm, windless mornings are most plausible in autumn (April and May) and in winter between fronts. No wind speeds or fog statistics were found in the sources fetched, so treat strength as qualitative."
+ },
+ "sun_and_light": {
+  "summary": "At latitude 34.2 S the day runs from about 14 hours 25 minutes at the December solstice to about 12 hours at the equinoxes. Sun tables are for Cape Town, the nearest listed city (about 30 km north). The site faces east over False Bay, so sunrise is over the water and the sun sets behind the land.",
+  "sun_table": {
+   "place": "Cape Town (nearest listed place; times in SAST, UTC+2)",
+   "rows": [
+    {
+     "date": "2025-12-21 (December solstice)",
+     "sunrise": "05:31",
+     "sunrise_azimuth_deg": 119,
+     "sunset": "19:57",
+     "sunset_azimuth_deg": 241,
+     "day_length": "14:25:06",
+     "civil_twilight": "05:02 to 20:26",
+     "solar_noon": "12:44",
+     "noon_altitude_deg": 79.5,
+     "source": "https://timeanddate.com/sun/south-africa/cape-town?month=12"
+    },
+    {
+     "date": "2025-09-22 (September equinox)",
+     "sunrise": "06:35",
+     "sunrise_azimuth_deg": 90,
+     "sunset": "18:42",
+     "sunset_azimuth_deg": 269,
+     "day_length": "12:07:08",
+     "civil_twilight": "06:10 to 19:07",
+     "solar_noon": "12:38",
+     "noon_altitude_deg": 56.0,
+     "source": "https://timeanddate.com/sun/south-africa/cape-town?month=9"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "text": "On 21 December 2025 in Cape Town the sun rose at 05:31 at azimuth 119 degrees and set at 19:57 at 241 degrees, a day of 14 h 25 min, with civil twilight from 05:02 to 20:26 and a noon sun 79.5 degrees high.",
+    "source": "https://timeanddate.com/sun/south-africa/cape-town?month=12"
+   },
+   {
+    "text": "On 22 September 2025 in Cape Town the sun rose at 06:35 at azimuth 90 degrees and set at 18:42 at 269 degrees, a day of 12 h 07 min, with the noon sun 56.0 degrees high.",
+    "source": "https://timeanddate.com/sun/south-africa/cape-town?month=9"
+   },
+   {
+    "text": "A Simon's Town tide page lists sunrise at 05:32 and sunset at 19:58 for 23 December 2025.",
+    "source": "https://www.tidetime.org/africa/south-africa/simons-town.htm"
+   },
+   {
+    "text": "Early morning and late afternoon are recommended as the best times to photograph the penguins.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "Simonsberg rises to 548 m directly above Simon's Town.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   }
+  ],
+  "computed_not_sourced": [
+   "Azimuth 119 degrees is east-south-east and 241 degrees is west-south-west; 90 and 269 degrees are due east and due west.",
+   "The site looks east and south-east across False Bay, so first light comes from over the water at every season, and in midsummer the sun rises well to the right (south) of due east as seen from the beach.",
+   "With mountains immediately west of the shore, direct sun probably leaves the beaches some time before the tabulated sunset; the size of this effect was not computed."
+  ],
+  "scene_notes": "INTERPRETATION: Dawn is the signature light: low sun over the bay lighting the seaward faces of the boulders and the penguins as they walk down to the water, long shadows pointing inland. Midsummer noon sun is nearly overhead (about 80 degrees), giving short hard shadows and glare off white sand. Late afternoon the shore falls into shade from the land behind while the bay and far shore stay lit, which suits scenes of penguins returning to a shaded beach against bright water."
+ },
+ "seasonal_calendar": {
+  "summary": "Penguins are present all year and some pairs breed in any month, but the year has a clear rhythm: birds come back ashore to pair up in January, nesting builds from February and peaks in autumn (March to May), chicks are raised through winter, and adults moult ashore in late spring and early summer (peak October to December), when fewer birds are on the open beach. The annual census is in June. Summer is the windy, crowded season; winter is wet and quiet.",
+  "months": {
+   "January": "Penguins return to land to mate. South-easter at its strongest; warmest sea (average 18.7 C). Peak crowds and longest opening hours.",
+   "February": "Main breeding season begins; nesting from now to about August. Driest month. Sea at its warmest average (18.8 C).",
+   "March": "Start of the March to May nesting peak for South African colonies. South-easter season ends.",
+   "April": "Nesting peak. Transition month for wind. Rain begins to increase.",
+   "May": "Nesting peak continues; first regular cold fronts.",
+   "June": "Wettest month; north-westerly winds strongest. Annual penguin census takes place. Shortest opening hours (to 17:00).",
+   "July": "Coolest air temperatures; chick rearing; frontal weather.",
+   "August": "Coldest sea (average 14.5 C); end of the main nesting period.",
+   "September": "Transition month; south-easter season starts again.",
+   "October": "Peak moulting period begins (October to December).",
+   "November": "Moult continues. Visitor numbers climb (busiest November to January).",
+   "December": "Moult peak according to one source; birds fast ashore for about three weeks. Longest days; summer thermocline in the bay at its strongest."
+  },
+  "facts": [
+   {
+    "text": "The Boulders colony breeds all year, with the main season starting in February and nesting from about February to August; penguins return in January to mate.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "Peak moulting at Boulders is October to December; moulting birds do not feed and are scarce on the beach.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "A 2016 visitor account puts the moult peak in December, with birds fasting on land for three to four weeks, a return to land in January to mate, and nesting from February to August.",
+    "source": "https://www.roxannereid.co.za/blog/visit-african-penguins-at-boulders-beach-simons-town"
+   },
+   {
+    "text": "For the species in South Africa, nesting usually peaks from March to May.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "Incubation takes about 40 days; at least one parent guards the chicks for about a month, after which chicks gather in creches; fledging takes 60 to 130 days.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "The moult lasts about three weeks, during which birds fast and lose about half their body weight.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "The colony census is done each June.",
+    "source": "https://www.sanparks.org/news/african-penguin-population-grows-at-boulders-colony"
+   },
+   {
+    "text": "The busiest visitor months are November to January.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "South-easterly winds are strongest in January and February, north-westerlies in June; April and September are transition months.",
+    "source": "https://en.wikipedia.org/wiki/False_Bay"
+   },
+   {
+    "text": "The thermocline in False Bay usually forms from December to about May and is strongest in late December.",
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain_National_Park_Marine_Protected_Area"
+   },
+   {
+    "text": "Mating season, given as December to February, is called the best time to watch natural behaviour.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: For any month, show penguins: the colony never empties. Vary the mix. January to February: pairs displaying, braying and nest prospecting, many birds commuting. March to August: adults sitting tight on nests under bushes and in boxes, changeovers at dawn and dusk, then downy grey-brown chicks at nest entrances and in groups. October to December: scruffy moulting adults standing still in the bush and on the upper beach with shed feathers on the ground, fewer birds in the water. Sources differ on details (mating 'December to February' versus return 'in January'; moult peak 'October to December' versus 'December'), so keep transitions gradual."
+ },
+ "sound": {
+  "summary": "Thinly sourced. The dominant sound is the penguins themselves: a loud, donkey-like bray that gave the species its old name, jackass penguin. Behind it are small waves on a sheltered shore, wind in the bush on south-easter days, and, in season, the voices of several thousand visitors a day on the boardwalks.",
+  "facts": [
+   {
+    "text": "African penguins make a loud, donkey-like braying call, the origin of the name jackass penguin.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   },
+   {
+    "text": "The species was formerly called the jackass penguin for its braying call.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "Boulders shelter the cove from wind and large waves, so surf noise there is slight.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "November to January brings about 2,000 to 5,000 visitors a day.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Parents usually feed hatchlings at dusk or dawn.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: Build the bed from quiet lapping water and light wind, then layer penguin calls on top: single brays that set off neighbours, most active around dawn and dusk and in the January to May pairing and nesting period. Add chick begging peeps at nests in autumn and winter. Add crowd murmur, footsteps on timber and camera sounds on the boardwalk in summer daytime; drop them at the edges of the day. In a south-easter add steady wind hiss in the bushes and slap of chop outside the coves."
+ },
+ "visitor_conditions": {
+  "summary": "Boulders is a fee-paying section of Table Mountain National Park, open daily with longer hours in summer. It is one of Cape Town's busiest attractions (hundreds of thousands of visitors a year), so the boardwalks are crowded from November to January. People must stay on the boardwalks in the viewing area and may not touch or feed penguins anywhere; on Boulders Beach people and penguins mix on the sand.",
+  "facts": [
+   {
+    "text": "Opening hours (page undated, fetched December 2026): December to January 07:00 to 19:30; February to March 08:00 to 18:30; April to September 08:00 to 17:00; October to November 08:00 to 18:30.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "Entrance fees quoted by Cape Town Tourism (article dated 21 October 2022, no fee year stated): South African residents R55 adult and R26 child; SADC nationals R85 and R42; international visitors R246 and R120.",
+    "source": "https://capetown.travel/your-guide-to-boulders-beach/"
+   },
+   {
+    "text": "Fee history: R35 for everyone in 2010; differential pricing from April 2019 (domestic R40, SADC R80, international R160); 2024 prices international R190, SADC R95, domestic R45.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Visitor numbers peaked at about 924,000 in 2017; about 2,000 to 5,000 people a day come in the busiest months, November to January.",
+    "source": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/An%20assessment%20of%20the%20value%20of%20African%20Penguins.pdf"
+   },
+   {
+    "text": "Visitors must stay on the boardwalks in the viewing area and must not touch or feed penguins, whose beaks are very sharp.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "At Boulders Beach alcohol, smoking and all vessels including canoes and kayaks are prohibited; rangers patrol daily; parking is limited in peak summer.",
+    "source": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions/boulders-penguin-colony"
+   },
+   {
+    "text": "Wild Card holders enter free.",
+    "source": "https://www.capetownmagazine.com/boulders"
+   },
+   {
+    "text": "Burgher's Walk is free; dogs must be on a lead, visitors must stay on the path and organised tour groups are asked to stay away (release dated 15 December 2011).",
+    "source": "https://www.sanparks.org/news/tmnp-city-re-opens-burghers-walk-in-simons-town"
+   },
+   {
+    "text": "At Boulders the penguins tolerate people to within about a metre.",
+    "source": "https://en.wikipedia.org/wiki/African_penguin"
+   }
+  ],
+  "scene_notes": "INTERPRETATION: A realistic summer daytime scene on the Foxy Beach boardwalk has people shoulder to shoulder along the railings; an uncrowded scene is truthful at opening time, late afternoon, or in winter. No source fetched gives a legal minimum distance from penguins; the practical rule is the boardwalk railing in the viewing area and 'do not touch, do not feed' elsewhere. Fee figures change every November, so do not display a price."
+ }
+}

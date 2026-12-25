@@ -1,0 +1,385 @@
+{
+ "slug": "cape-viooltjie",
+ "common_name": "Cape Viooltjie",
+ "scientific_name": "Lachenalia capensis",
+ "inat_taxon_id": 588354,
+ "inat_url": "https://www.inaturalist.org/taxa/588354",
+ "group": "plants",
+ "folder": "vegetation/plants/cape-viooltjie",
+ "research_grade_records_within_3_km": 63,
+ "openly_licensed_observations": {
+  "near": 3,
+  "region": 14,
+  "world": 14
+ },
+ "photos": [
+  {
+   "file": "cape-viooltjie-1.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Above Dorries Drive Froggy Pond",
+    "lat": -34.20602161,
+    "lng": 18.45159173,
+    "km_from_site": 0.98,
+    "date": "2016-09-21",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/11208107",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15893113/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 454,
+   "height": 680
+  },
+  {
+   "file": "cape-viooltjie-2.jpg",
+   "taken_near_site": true,
+   "taken_at": {
+    "place": "Africander Road Froggy Pond",
+    "lat": -34.21006868,
+    "lng": 18.45879769,
+    "km_from_site": 1.58,
+    "date": "2016-09-21",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/11208147",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15893177/original.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "width": 576,
+   "height": 385
+  },
+  {
+   "file": "cape-viooltjie-3.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Glencairn Stables Pathway, Cape Point, Western Cape, ZA",
+    "lat": -34.1461666667,
+    "lng": 18.4022666667,
+    "km_from_site": 7.23,
+    "date": "2026-09-19",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/401842744",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737605172/original.jpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "(c) Caroline Voget, some rights reserved (CC BY)",
+   "width": 397,
+   "height": 530
+  },
+  {
+   "file": "cape-viooltjie-4.jpg",
+   "taken_near_site": false,
+   "taken_at": {
+    "place": "Glencairn Track ",
+    "lat": -34.147864,
+    "lng": 18.381779,
+    "km_from_site": 8.41,
+    "date": "1985-10-05",
+    "coordinates_obscured": false
+   },
+   "source_url": "https://www.inaturalist.org/observations/65889239",
+   "original_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106126140/original.jpeg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution": "(c) Tom Lloyd Evans, some rights reserved (CC BY-SA)",
+   "width": 443,
+   "height": 680
+  }
+ ],
+ "cutouts": [],
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11207477",
+   "observed_on": "2016-09-21",
+   "place": "Above Dorries Drive Froggy Pond",
+   "km_from_site": 0.94,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15891614,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15891614/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11208107",
+   "observed_on": "2016-09-21",
+   "place": "Above Dorries Drive Froggy Pond",
+   "km_from_site": 0.98,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15893117,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15893117/original.jpg"
+  },
+  {
+   "scope": "near",
+   "near_site": true,
+   "obs": "https://www.inaturalist.org/observations/11208147",
+   "observed_on": "2016-09-21",
+   "place": "Africander Road Froggy Pond",
+   "km_from_site": 1.58,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 15893181,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15893181/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/99445126",
+   "observed_on": "2021-10-23",
+   "place": "Good Hope Nursery",
+   "km_from_site": 4.67,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 165772372,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165772372/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/99445126",
+   "observed_on": "2021-10-23",
+   "place": "Good Hope Nursery",
+   "km_from_site": 4.67,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 165772426,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165772426/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/99445130",
+   "observed_on": "2021-10-23",
+   "place": "Good Hope Nursery",
+   "km_from_site": 4.68,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 165772502,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165772502/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/99445130",
+   "observed_on": "2021-10-23",
+   "place": "Good Hope Nursery",
+   "km_from_site": 4.68,
+   "observer": "sharndreheuvel",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) sharndreheuvel, some rights reserved (CC BY-SA)",
+   "photo_id": 165772510,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165772510/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62930796",
+   "observed_on": "2020-10-18",
+   "place": "Route up from Mountain Road, Brakkloofrant, Table Mountain National Park",
+   "km_from_site": 6.44,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 100911034,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/100911034/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/40123029",
+   "observed_on": "1986-08-27",
+   "place": "Glencairn",
+   "km_from_site": 7.56,
+   "observer": "tomlloydevans",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tom Lloyd Evans, some rights reserved (CC BY-SA)",
+   "photo_id": 63729547,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63729547/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/40123029",
+   "observed_on": "1986-08-27",
+   "place": "Glencairn",
+   "km_from_site": 7.56,
+   "observer": "tomlloydevans",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tom Lloyd Evans, some rights reserved (CC BY-SA)",
+   "photo_id": 63729556,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63729556/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/243570632",
+   "observed_on": "2024-09-22",
+   "place": "Red Hill trail (east start), Cape of Good Hope section, Table Mountain National Park",
+   "km_from_site": 7.6,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 434337973,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/434337973/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/68679705",
+   "observed_on": "1985-10-05",
+   "place": "Glencairn Track",
+   "km_from_site": 8.02,
+   "observer": "tomlloydevans",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tom Lloyd Evans, some rights reserved (CC BY-SA)",
+   "photo_id": 111271684,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/111271684/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10892970",
+   "observed_on": "2013-09-24",
+   "place": "Silvermine, TMNP",
+   "km_from_site": 11.96,
+   "observer": "mr_fab",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Brian du Preez, some rights reserved (CC BY-SA)",
+   "photo_id": 15305003,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15305003/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/10892970",
+   "observed_on": "2013-09-24",
+   "place": "Silvermine, TMNP",
+   "km_from_site": 11.96,
+   "observer": "mr_fab",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Brian du Preez, some rights reserved (CC BY-SA)",
+   "photo_id": 15305005,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15305005/original.jpg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62343130",
+   "observed_on": "2020-10-10",
+   "place": "A1 Corridor Tokai Park section Table Mountain Park",
+   "km_from_site": 15.14,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 99868509,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99868509/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62343130",
+   "observed_on": "2020-10-10",
+   "place": "A1 Corridor Tokai Park section Table Mountain Park",
+   "km_from_site": 15.14,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 99868594,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99868594/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62343146",
+   "observed_on": "2020-10-10",
+   "place": "A1 Corridor Tokai Park section Table Mountain Park",
+   "km_from_site": 15.15,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 99869118,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99869118/original.jpeg"
+  },
+  {
+   "scope": "region",
+   "near_site": false,
+   "obs": "https://www.inaturalist.org/observations/62343146",
+   "observed_on": "2020-10-10",
+   "place": "A1 Corridor Tokai Park section Table Mountain Park",
+   "km_from_site": 15.15,
+   "observer": "tonyrebelo",
+   "license": "CC BY-SA 4.0",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 99869165,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99869165/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "cape-viooltjie",
+  "common_name": "Cape Viooltjie",
+  "scientific_name": "Lachenalia capensis",
+  "inat_taxon_id": 588354,
+  "group": "plant",
+  "local_names": [],
+  "status_at_site": "Native bulb of the south-western Cape. Evidence for the site is the iNaturalist count only (63 research-grade records within 3 km). The one descriptive source fetched gives its habitat as sandstone slopes. The sourced habitat is mountain fynbos, so the records near the site are taken to come from the slopes above Simon's Town and not from the beach or the penguin colony (interpretation from the habitat data).",
+  "where_seen": [],
+  "habitat_zones": [
+   "grass-and-low-plants",
+   "ground-and-leaf-litter"
+  ],
+  "habitat": "Sandstone slopes in the south-western Cape.",
+  "elevation_or_depth_range": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": 25,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "15-25 cm tall when in flower (Pacific Bulb Society). Leaf and flower sizes not found."
+  },
+  "appearance": "A small bulb plant with one or two lance- or strap-shaped leaves and a short upright spike of stalkless or very short-stalked flowers. The flowers look almost white and are scented; young flowers have pale purple tips, the outer segments are very pale blue at the base, and they turn pale yellow and then brown with age.",
+  "behaviour": [
+   "Flowers sit directly on the spike (stalkless or nearly so) and the anthers stay inside the flower. [source: https://www.pacificbulbsociety.org/pbswiki/index.php/LachenaliaSpeciesTwo]",
+   "Flowers are scented. [source: https://www.pacificbulbsociety.org/pbswiki/index.php/LachenaliaSpeciesTwo]"
+  ],
+  "seasonality": "Flowers September to October (Pacific Bulb Society).",
+  "conservation_status": "Not found in the sources fetched.",
+  "animation_notes": "INTERPRETATION: A spring detail for a mountain-slope scene only. In September and October place small groups of 15-25 cm spikes of whitish flowers between rocks and low fynbos, each with one or two leaves at ground level; they are short and stiff, so they only quiver in wind. Outside spring leave them out entirely, since no above-ground detail for other seasons was sourced.",
+  "facts": [
+   {
+    "text": "General: 15-25 cm tall with one or two lanceolate or strap-shaped leaves; flowers are stalkless or short-stalked with the anthers held inside.",
+    "source": "https://www.pacificbulbsociety.org/pbswiki/index.php/LachenaliaSpeciesTwo"
+   },
+   {
+    "text": "General: flowers are almost white and scented, with pale purple tips when young, very pale blue bases on the outer segments, turning pale yellow and then brown with age.",
+    "source": "https://www.pacificbulbsociety.org/pbswiki/index.php/LachenaliaSpeciesTwo"
+   },
+   {
+    "text": "General: flowers in September and October on sandstone slopes in the south-western Cape.",
+    "source": "https://www.pacificbulbsociety.org/pbswiki/index.php/LachenaliaSpeciesTwo"
+   },
+   {
+    "text": "Site: 63 research-grade iNaturalist records within 3 km of the site centre (iNaturalist records near the site).",
+    "source": "https://www.inaturalist.org/taxa/588354"
+   }
+  ],
+  "sources": [
+   "https://www.pacificbulbsociety.org/pbswiki/index.php/LachenaliaSpeciesTwo",
+   "https://www.inaturalist.org/taxa/588354"
+  ],
+  "confidence_notes": "Thinly sourced: the PlantZAfrica page for this species returned an error and Wikipedia has no article, so the only description is the Pacific Bulb Society wiki (a specialist hobby society). No source was found for the local name 'viooltjie', for leaf markings, pollinators, dormancy or conservation status. Record counts are research-grade iNaturalist observations within 3 km of the site centre (-34.1972, 18.4513); that circle takes in the town and the mountain slopes above Simon's Town as well as the beach, so a high count does not by itself mean the species grows in the penguin colony."
+ },
+ "research_file": "references/research/plants.json"
+}
