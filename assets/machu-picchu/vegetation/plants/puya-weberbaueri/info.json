@@ -1,0 +1,313 @@
+{
+ "slug": "puya-weberbaueri",
+ "common_name": "Puya weberbaueri",
+ "scientific_name": "Puya weberbaueri",
+ "inat_taxon_id": 847365,
+ "inat_url": "https://www.inaturalist.org/taxa/847365",
+ "folder": "vegetation/plants/puya-weberbaueri",
+ "photos": [
+  "puya-weberbaueri-1.jpg",
+  "puya-weberbaueri-2.jpg",
+  "puya-weberbaueri-3.jpg",
+  "puya-weberbaueri-4.jpg",
+  "puya-weberbaueri-5.jpg",
+  "puya-weberbaueri-6.jpg",
+  "puya-weberbaueri-7.jpg",
+  "puya-weberbaueri-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 8,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153373",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu",
+   "km_from_citadel": 0.2,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087114,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087114/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195495639",
+   "observed_on": "2024-01-01",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 0.1,
+   "observer": "eduardo_chacon",
+   "license": "cc-by",
+   "attribution": "(c) Eduardo Chacón Madrigal, some rights reserved (CC BY)",
+   "photo_id": 343941913,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343941913/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195495639",
+   "observed_on": "2024-01-01",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 0.1,
+   "observer": "eduardo_chacon",
+   "license": "cc-by",
+   "attribution": "(c) Eduardo Chacón Madrigal, some rights reserved (CC BY)",
+   "photo_id": 343941926,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343941926/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/195495639",
+   "observed_on": "2024-01-01",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 0.1,
+   "observer": "eduardo_chacon",
+   "license": "cc-by",
+   "attribution": "(c) Eduardo Chacón Madrigal, some rights reserved (CC BY)",
+   "photo_id": 343941945,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343941945/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/418002137",
+   "observed_on": "2026-11-30",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 3.6,
+   "observer": "alan_rockefeller",
+   "license": "cc-by",
+   "attribution": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "photo_id": 770065301,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770065301/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/418002137",
+   "observed_on": "2026-11-30",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 3.6,
+   "observer": "alan_rockefeller",
+   "license": "cc-by",
+   "attribution": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "photo_id": 770065342,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770065342/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/418002137",
+   "observed_on": "2026-11-30",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 3.6,
+   "observer": "alan_rockefeller",
+   "license": "cc-by",
+   "attribution": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "photo_id": 770065389,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770065389/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/417997010",
+   "observed_on": "2026-11-30",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 2.3,
+   "observer": "alan_rockefeller",
+   "license": "cc-by",
+   "attribution": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "photo_id": 770055048,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770055048/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/417997010",
+   "observed_on": "2026-11-30",
+   "place": "Urubamba, PE-CS, PE",
+   "km_from_citadel": 2.3,
+   "observer": "alan_rockefeller",
+   "license": "cc-by",
+   "attribution": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "photo_id": 770055076,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/770055076/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/289281234",
+   "observed_on": "2022-03-05",
+   "place": "Calca, Perú",
+   "km_from_citadel": 68.5,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 520279492,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520279492/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/289281234",
+   "observed_on": "2022-03-05",
+   "place": "Calca, Perú",
+   "km_from_citadel": 68.5,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 520279659,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520279659/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/289281234",
+   "observed_on": "2022-03-05",
+   "place": "Calca, Perú",
+   "km_from_citadel": 68.5,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 520279610,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520279610/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/22517403",
+   "observed_on": "2019-03-15",
+   "place": "Canchis, Perú",
+   "km_from_citadel": 164.9,
+   "observer": "cstobie",
+   "license": "cc-by",
+   "attribution": "(c) cstobie, some rights reserved (CC BY)",
+   "photo_id": 34884487,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/34884487/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/139279546",
+   "observed_on": "2022-09-24",
+   "place": "Soraypampa, Anta Province, Peru",
+   "km_from_citadel": 32.1,
+   "observer": "desertnaturalist",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "photo_id": 238192276,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/238192276/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/143619825",
+   "observed_on": "2022-11-26",
+   "place": "Parque Arqueologico de Tipon, Quispicanchi, Perú",
+   "km_from_citadel": 93.9,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 246337916,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/246337916/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/143619825",
+   "observed_on": "2022-11-26",
+   "place": "Parque Arqueologico de Tipon, Quispicanchi, Perú",
+   "km_from_citadel": 93.9,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 246337930,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/246337930/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/199145300",
+   "observed_on": "2023-09-27",
+   "place": "Chillacori, 5 km arriba de ollachea, en ruta a Macusani",
+   "km_from_citadel": 235.3,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 351144439,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/351144439/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/199145300",
+   "observed_on": "2023-09-27",
+   "place": "Chillacori, 5 km arriba de ollachea, en ruta a Macusani",
+   "km_from_citadel": 235.3,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 351144454,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/351144454/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/199145300",
+   "observed_on": "2023-09-27",
+   "place": "Chillacori, 5 km arriba de ollachea, en ruta a Macusani",
+   "km_from_citadel": 235.3,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 351144470,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/351144470/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "weberbauers-puya",
+  "common_name": "Weberbauer's puya",
+  "scientific_name": "Puya weberbaueri",
+  "inat_taxon_id": 847365,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "33 research-grade iNaturalist records within 8 km, 19 of them within about 450 m of the citadel centre and 5 on Huayna Picchu, which fits a plant of the rock outcrops and cliffs around the ruins. The 2022 synopsis of Puya in Cusco lists it for Urubamba province. Evidence at the site is record counts only.",
+  "where_seen": [
+   "agricultural-terraces",
+   "huayna-picchu",
+   "inti-punku-sun-gate"
+  ],
+  "habitat": "Terrestrial bromeliad (genus-level statement); at Machu Picchu recorded on the rocky ground around the citadel and Huayna Picchu. No habitat statement specific to the species was found.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No measurements for this species were found. For scale only: Wikipedia says most Puya species have flower spikes 1-4 m tall."
+  },
+  "appearance": "A robust ground-growing rosette. The flowering stem carries a branched inflorescence that is loose at the base, with cone-like (strobiliform) spikes covered in white woolly hair, from which greenish to blue-green flowers emerge.",
+  "behaviour": [
+   "Polycarpic: the rosette flowers repeatedly rather than dying after one flowering, unlike many puyas.",
+   "The spikes are densely white-woolly, so the inflorescence reads as pale and felted with small green-blue flowers.",
+   "Half of the iNaturalist records near the citadel are from October-December (Nov 12 of 33) (observation dates reflect when visitors photograph the plant, not a phenology study)."
+  ],
+  "seasonality": "Flowering season not stated in the fetched synopsis. iNaturalist records peak in November (12 of 33), with 4 each in September, October and December.",
+  "conservation_status": "No status listed in the 2022 Cusco synopsis; not found elsewhere.",
+  "animation_notes": "INTERPRETATION: place single rosettes or small groups on rocky outcrops, cliff tops and steep unmown banks around the citadel and on Huayna Picchu, not on walls and not in forest shade. Rosettes are stiff and static. In the wet-season scene add a thick woolly-white branched flower stalk above some rosettes with small blue-green flowers; it should move only as a rigid mast in strong gusts. Puyas are often visited by hummingbirds, but that was not sourced for this species. Height is unsourced, so scale from the photographs.",
+  "facts": [
+   {
+    "text": "Hinojosa-Talavera & Ochoa-Estrada (2022) describe it as a robust polycarpic rosette with a compound inflorescence loose at the base, cone-like spikes with white woolly indumentum and greenish to blue-green flowers.",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/214/475/1482"
+   },
+   {
+    "text": "The same synopsis gives its range as Bolivia and Peru (not endemic) and lists Urubamba among the Cusco provinces where it occurs; the type is from Sandia, Puno.",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/214/475/1482"
+   },
+   {
+    "text": "Wikipedia places it in Puya subgenus Puyopsis, native to Bolivia and Peru.",
+    "source": "https://en.wikipedia.org/wiki/Puya_weberbaueri"
+   },
+   {
+    "text": "Puya species are terrestrial; many are monocarpic, and most have flower spikes 1-4 m tall.",
+    "source": "https://en.wikipedia.org/wiki/Puya_(plant)"
+   },
+   {
+    "text": "33 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/847365"
+   }
+  ],
+  "sources": [
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/214/475/1482",
+   "https://en.wikipedia.org/wiki/Puya_weberbaueri",
+   "https://en.wikipedia.org/wiki/Puya_(plant)",
+   "https://www.inaturalist.org/taxa/847365",
+   "https://api.inaturalist.org/v1/observations?taxon_id=847365&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "No height, leaf size, elevation range or pollinator found for the species. The Cusco synopsis notes an unresolved woolly Puya morphotype that resembles P. weberbaueri, so some iNaturalist identifications may be uncertain. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

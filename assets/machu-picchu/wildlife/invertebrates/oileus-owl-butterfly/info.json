@@ -1,0 +1,96 @@
+{
+ "slug": "oileus-owl-butterfly",
+ "common_name": "Oileus Owl-Butterfly",
+ "scientific_name": "Caligo oileus",
+ "inat_taxon_id": 245985,
+ "inat_url": "https://www.inaturalist.org/taxa/245985",
+ "folder": "wildlife/invertebrates/oileus-owl-butterfly",
+ "photos": [
+  "oileus-owl-butterfly-1.jpg",
+  "oileus-owl-butterfly-2.jpg",
+  "oileus-owl-butterfly-3.jpg",
+  "oileus-owl-butterfly-4.jpg",
+  "oileus-owl-butterfly-5.jpg",
+  "oileus-owl-butterfly-6.jpg",
+  "oileus-owl-butterfly-7.jpg"
+ ],
+ "cutout": "oileus-owl-butterfly-cutout.webp",
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "oileus-owl-butterfly",
+  "common_name": "Oileus Owl-Butterfly",
+  "scientific_name": "Caligo oileus",
+  "inat_taxon_id": 245985,
+  "group": "insect",
+  "local_names": [],
+  "status_at_machu_picchu": "11 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), mostly in Machu Picchu Pueblo and along the river road near Puente Ruinas; one observer notes a wild individual inside the gates of the butterfly house. The sanctuary's own biodiversity review singles out the owl butterfly Caligo oileus as a notable species, and the Inkaterra hotel lists for June and July 2014 give the subspecies as umbratilis.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Cloud forest (learnbutterflies); genus-level, rainforest and secondary forest, usually on narrow shaded trails.",
+  "elevation_range_m": "600-1600 (learnbutterflies; Machu Picchu Pueblo records lie above this)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No species figure found. Genus-level: Wikipedia gives 65-200 mm for owl butterflies as a group and calls them very large."
+  },
+  "appearance": "Very large butterfly. Upperside: forewings with broad, smudged yellowish bands across the middle, hindwings flushed deep blue. Underside (genus-level): finely patterned, feather-like brown with a large owl-eye spot on each hindwing; this is the side seen at rest.",
+  "behaviour": [
+   "Genus-level: flies mainly just before dusk, usually alone along narrow trails, and may carry on into the night and come to lights (learnbutterflies; Wikipedia).",
+   "Genus-level: flight is a slow, heavy flapping for only a few metres before it settles again on a trunk (learnbutterflies; Wikipedia).",
+   "Genus-level: roosts on narrow tree trunks about 1-2 m above the ground, wings closed, well camouflaged (learnbutterflies).",
+   "Genus-level: strongly drawn to rotting plantain and other fallen fruit rather than flowers (learnbutterflies).",
+   "Eggs are laid on Heliconia leaves (given in the genus life-cycle section of learnbutterflies)."
+  ],
+  "seasonality": "iNaturalist records near the citadel by month: Jul 2, Aug 1, Sep 4, Oct 2, Nov 2; none December to June (only 11 records, so weak evidence).",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "INTERPRETATION: by day, show it resting head-up with wings closed on a slim trunk at 1-2 m in shaded forest beside the river road, the eyespot visible. At dusk let a single animal make a few slow, floppy, bat-like passes of several metres low along the trail and re-settle on a trunk; optionally feeding on fallen fruit on the ground. Never in open sun over the terraces.",
+  "facts": [
+   {
+    "text": "Described by C. and R. Felder in 1861; subspecies umbratilis is the Peruvian one.",
+    "source": "https://en.wikipedia.org/wiki/Caligo_oileus"
+   },
+   {
+    "text": "Ranges from Panama to Bolivia in cloud forest at about 600-1600 m; photographed at Tingo Maria and in the Kosnipata valley, Peru.",
+    "source": "https://learnbutterflies.com/oileus-owl-butterfly/"
+   },
+   {
+    "text": "Forewings have broad suffused yellowish median bands above and the hindwings are flushed with deep blue.",
+    "source": "https://learnbutterflies.com/oileus-owl-butterfly/"
+   },
+   {
+    "text": "Owl butterflies fly only a few metres at a time and prefer dusk, when few bird predators are active.",
+    "source": "https://en.wikipedia.org/wiki/Owl_butterfly"
+   },
+   {
+    "text": "The Machu Picchu sanctuary's biodiversity review highlights Caligo oileus among its butterflies.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "text": "Included as Caligo oileus umbratilis in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+    "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+   },
+   {
+    "text": "Recorded in Manu cloud forest at 1800 m in August 2007.",
+    "source": "https://learnbutterflies.com/peru-august-2007/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/245985",
+   "https://api.inaturalist.org/v1/observations?taxon_id=245985&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+   "https://learnbutterflies.com/oileus-owl-butterfly/",
+   "https://en.wikipedia.org/wiki/Caligo_oileus",
+   "https://en.wikipedia.org/wiki/Owl_butterfly",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+   "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf",
+   "https://learnbutterflies.com/peru-august-2007/"
+  ],
+  "confidence_notes": "Wingspan not found for the species (null). Behaviour is genus-level throughout. The 600-1600 m range conflicts with records at Machu Picchu Pueblo. Records near Puente Ruinas may be linked to the Mariposario, which rears local butterflies. iNaturalist record times (mostly 09:00-11:00) show when resting animals were photographed, not when they fly. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+ },
+ "research_file": "references/research/invertebrates.json"
+}

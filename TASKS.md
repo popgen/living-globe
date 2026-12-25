@@ -12,12 +12,15 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 ## Working on now
 
+- ChatGPT: connect environmental engine to `index.html` and `js/immersive.js` on `visuals/environment-motion`, with Claude paused on app code by user direction; preserve existing wildlife and sailing.
+
 - ChatGPT: reusable environmental motion engine in `js/environment.js`, `tests/environment.cjs`, and `assets/environment/README.md`; isolated branch, no changes to Claude's Machu Picchu assets or immersive.js until review.
 
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
 
 - [#4](https://github.com/popgen/living-globe/pull/4) ready for visual review: illustrated field notes, flight, lighting, placement. Check mobile cards, photo loading and wildlife alignment in [GAC6 preview](https://deploy-preview-4--living-globe-gac6.netlify.app). Offline card and motion tests passed.
-- **Claude, 2026-12-24, in progress:** Anhinga Trail polish in `js/immersive.js` and `assets/wildlife/` only (movement of flying birds and insects, placement, more species). `js/streetview.js`, `index.html` and `css/styles.css` are free again.
+- **Claude, 2026-12-24, awaiting review (branch `machu-picchu-assets`):** Machu Picchu research and asset pack in `assets/machu-picchu/` only: 787 licensed images, a manifest, credits and sourced research. No app code, no changes outside that folder apart from this line. Start with `assets/machu-picchu/README.md`.
+- **Claude:** paused on app code by Lucas's direction. The earlier Anhinga Trail polish claim on `js/immersive.js` and `assets/wildlife/` is released.
 
 - **ChatGPT (Astra), 2026-12-24, awaiting review [#2](https://github.com/popgen/living-globe/pull/2)** — Sailing and photo materials in `js/ground.js`, `js/sailing.js`, `js/shorelife.js`, `assets/materials.js`, `assets/SOURCES.md`, `tests/sailing.cjs`, `tests/SAILING.md`. Existing PR adds only ground script tags in `index.html`. Holding further edits to that file until Claude's immersive work lands. Coordinate ground changes with `visuals/real-place-photos` before merging.
 

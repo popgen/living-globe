@@ -1,0 +1,229 @@
+{
+ "slug": "phragmipedium-caudatum",
+ "common_name": "Phragmipedium caudatum",
+ "scientific_name": "Phragmipedium caudatum",
+ "inat_taxon_id": 205994,
+ "inat_url": "https://www.inaturalist.org/taxa/205994",
+ "folder": "vegetation/orchids/phragmipedium-caudatum",
+ "photos": [
+  "phragmipedium-caudatum-1.jpg",
+  "phragmipedium-caudatum-2.jpg",
+  "phragmipedium-caudatum-3.jpg",
+  "phragmipedium-caudatum-4.jpg",
+  "phragmipedium-caudatum-5.jpg",
+  "phragmipedium-caudatum-6.jpg",
+  "phragmipedium-caudatum-7.jpg",
+  "phragmipedium-caudatum-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 2,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/175284721",
+   "observed_on": "2023-07-27",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": null,
+   "observer": "prins6mend",
+   "license": "cc-by",
+   "attribution": "(c) Principe Mendoza Babilon, some rights reserved (CC BY)",
+   "photo_id": 304610702,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/304610702/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312681076",
+   "observed_on": "2022-05-22",
+   "place": "Calca, PE-CS, PE",
+   "km_from_citadel": null,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 564575146,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564575146/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312681076",
+   "observed_on": "2022-05-22",
+   "place": "Calca, PE-CS, PE",
+   "km_from_citadel": null,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 564575197,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564575197/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/116858200",
+   "observed_on": "2022-04-23",
+   "place": "Pasco, PE",
+   "km_from_citadel": null,
+   "observer": "jonathan_chancasana",
+   "license": "cc-by",
+   "attribution": "(c) Jonathan Juan Chancasana Villacorta, some rights reserved (CC BY)",
+   "photo_id": 197290848,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/197290848/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/254768299",
+   "observed_on": "2024-12-10",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": null,
+   "observer": "ericksuarezg20",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 456414229,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456414229/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/254768299",
+   "observed_on": "2024-12-10",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": null,
+   "observer": "ericksuarezg20",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 456414252,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456414252/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/254768299",
+   "observed_on": "2024-12-10",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": null,
+   "observer": "ericksuarezg20",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 456414278,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456414278/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/360076588",
+   "observed_on": "2026-05-07",
+   "place": "Junín, PE",
+   "km_from_citadel": null,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 657023426,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/657023426/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/363433028",
+   "observed_on": "2026-05-09",
+   "place": "Junín, PE",
+   "km_from_citadel": null,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 663405771,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/663405771/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/174361521",
+   "observed_on": "2023-07-18",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": null,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 302902471,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/302902471/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/174361521",
+   "observed_on": "2023-07-18",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": null,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 302902503,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/302902503/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "long-tailed-slipper-orchid",
+  "common_name": "Long-tailed slipper orchid (mandarin orchid)",
+  "scientific_name": "Phragmipedium caudatum",
+  "inat_taxon_id": 205994,
+  "group": "orchid",
+  "local_names": [],
+  "status_at_machu_picchu": "Scarce. Five research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), all with coordinates obscured because the species is threatened, so they cannot be placed. The 2024 route survey found 2 plants, only at Wiñaywayna. It is in Inkaterra's field guide for its Machu Picchu Pueblo grounds, described there as the largest orchid.",
+  "where_seen": [
+   "winay-wayna",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Grows on rock, in the ground or on trees: open, exposed grassy slopes and cliff faces in humus-rich soil (orchidspecies.com); forests and mossy rocky slopes (Monaco Nature Encyclopedia). Species in general.",
+  "elevation_range_m": "800-2500 (orchidspecies.com); 1000-2000 (Monaco Nature Encyclopedia)",
+  "size": {
+   "length_cm": "petals up to about 70-80",
+   "height_cm": "up to 80",
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Plant up to 80 cm tall (Inkaterra guide). Leaves 15-50 cm long, 4-5 cm wide, 5-7 per fan (Monaco). Flower stalk up to about 60 cm with 2-4 (Monaco) or 3-6 (orchidspecies.com) flowers. Ribbon petals up to about 70 cm (Monaco) or 80 cm (Soto Vargas); 30 cm in one exhibition handout; overall flower about 75 cm (orchidspecies.com). Dorsal sepal 10-15 cm; pouch 4-6 cm long."
+  },
+  "appearance": "Fan of leathery, strap-shaped, dark green leaves with a hairy flower stalk carrying several large slipper flowers that open together. Each has a slipper-shaped pouch and two very long, narrow, twisted, ribbon-like petals that hang straight down. Sepals greenish-white with dark green veins; petals pale green with pink edges and tips; pouch white shading to pink with green veins.",
+  "behaviour": [
+   "Flowers on a stalk open at about the same time and are long-lasting, each for about two months (Monaco Nature Encyclopedia, orchidspecies.com).",
+   "The ribbon petals hang down, twisted, far below the flower (Monaco Nature Encyclopedia)."
+  ],
+  "seasonality": "Machu Picchu Pueblo: January-August and October-November (Inkaterra guide). iNaturalist research-grade records within 8 km by month: May 1, June 1, July 3. orchidspecies.com: winter through summer.",
+  "conservation_status": "Endangered on the IUCN Red List (2016 assessment by H. Rankou, as cited by Wikipedia; iNaturalist also shows EN). Listed in CITES Appendix I according to the Monaco Nature Encyclopedia.",
+  "animation_notes": "Interpretation: a rare showpiece, at most one plant in a scene, on a mossy rock face or steep bank near Wiñay Wayna or the riverside forest. The 70 cm petal ribbons should hang like streamers and swing slowly as pendulums in moving air, brushing the rock or leaves below. Do not scatter it widely; sources agree it is scarce and over-collected.",
+  "facts": [
+   {
+    "text": "At Machu Picchu Pueblo: up to 80 cm tall; terrestrial, lithophytic or epiphytic; described as the largest orchid, with very long hanging petals and a pouch-shaped lip that gives it the name 'queen's shoes'; blooms January-August and October-November.",
+    "source": "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf"
+   },
+   {
+    "text": "Tufted plant with 5-7 leathery leaves 15-50 cm long; hairy scape up to 60 cm with 2-4 flowers opening together and lasting about two months; band-shaped twisted petals up to about 70 cm; CITES Appendix I.",
+    "source": "https://www.monaconatureencyclopedia.com/phragmipedium-caudatum/?lang=en"
+   },
+   {
+    "text": "Large robust fan-shaped plant growing as lithophyte, terrestrial or epiphyte on open grassy slopes and cliff faces at 800-2500 m; flower about 75 cm including the petals; 3-6 flowers per stalk.",
+    "source": "https://orchidspecies.com/phragcaudatum.htm"
+   },
+   {
+    "text": "Accepted species with native range Peru to Bolivia.",
+    "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194355-2"
+   },
+   {
+    "text": "Assessed as Endangered (IUCN 3.1) in 2016; it is the type species of Phragmipedium and is also called the mandarin orchid.",
+    "source": "https://en.wikipedia.org/wiki/Phragmipedium_caudatum"
+   },
+   {
+    "text": "One of the largest orchid flowers of the sanctuary, with ribbon-like petals up to 80 cm.",
+    "source": "https://www.inkaterra.com/newsletters/2021/enero/publicacion_orquidea.pdf"
+   },
+   {
+    "text": "Two plants found, only at Wiñaywayna, in the 2024 route survey.",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/205994",
+   "https://orchidspecies.com/phragcaudatum.htm",
+   "https://en.wikipedia.org/wiki/Phragmipedium_caudatum",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194355-2",
+   "https://www.monaconatureencyclopedia.com/phragmipedium-caudatum/?lang=en",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://www.inkaterra.com/newsletters/2021/enero/publicacion_orquidea.pdf",
+   "https://www.gardensbythebay.com.sg/content/dam/gbb-2021/image/about-us/media-room/2023/orchids-of-machu-picchu/Annex.pdf",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=205994&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=205994&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Conflicts: petal length 30 cm (Gardens by the Bay handout) vs about 70 cm (Monaco) vs 80 cm (Soto Vargas); range Peru-Bolivia (Kew, Monaco) vs Mexico to Peru (orchidspecies.com, an older broad species concept); status Endangered (IUCN via Wikipedia and iNaturalist) vs 'critically endangered' in the Gardens by the Bay handout; the IUCN page itself could not be fetched. The handout also describes the flowers as pink to purple, unlike the green-white-pink description used here. Pollinator not found. iNaturalist positions are obscured, so where_seen rests on the route survey and the Inkaterra guide. orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study."
+ },
+ "research_file": "references/research/orchids.json"
+}

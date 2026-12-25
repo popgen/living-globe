@@ -1,0 +1,81 @@
+{
+ "slug": "inca-toad",
+ "common_name": "Inca Toad",
+ "scientific_name": "Rhinella inca",
+ "inat_taxon_id": 67118,
+ "inat_url": "https://www.inaturalist.org/taxa/67118",
+ "folder": "wildlife/reptiles-amphibians/inca-toad",
+ "photos": [
+  "inca-toad-1.jpg",
+  "inca-toad-2.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "inca-toad",
+  "common_name": "Inca Toad",
+  "scientific_name": "Rhinella inca",
+  "inat_taxon_id": 67118,
+  "group": "amphibian",
+  "local_names": [
+   {
+    "name": "sapo inca",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "The sanctuary's biodiversity chapter calls it endemic and abundant, but only two research-grade iNaturalist records exist within 8 km, both at Mandor on the valley floor (October and November 2021, one at 19:56). Its published elevation range tops out below the citadel, so it belongs to the river-level forest, not the ruins. A daytime visitor to the citadel would not see one.",
+  "where_seen": [
+   "mandor-gardens"
+  ],
+  "habitat": "Moist montane forest, rivers, and canals and ditches.",
+  "elevation_range_m": "900-1900",
+  "size": {
+   "length_cm": "3.9 snout-vent (type specimen)",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Only one measured specimen was found (the 1913 type, sex not stated); adults may be larger."
+  },
+  "appearance": "Small toad whose upper surfaces, including the top of the head, are evenly covered with small spiny warts; underside densely covered with small raised tubercles. No colour description was found in the sources read.",
+  "behaviour": [
+   "No behaviour, call or breeding information was found in any fetched source.",
+   "One of the two local records was made at 19:56, after dark."
+  ],
+  "seasonality": "Both local records are from October-November.",
+  "conservation_status": "Least Concern (IUCN, 2018 assessment); endemic to Peru.",
+  "animation_notes": "INTERPRETATION: Night or wet-dusk scenes at Mandor or along the riverside path only. One small toad sitting still on damp leaf litter, a wet stone or a ditch edge, moving in a few short hops or a slow walk rather than long leaps. About 4 cm long, so it needs a close-up to be visible. Colour should come from the photo references.",
+  "facts": [
+   {
+    "text": "Two research-grade iNaturalist records within 8 km of the citadel, both at Mandor.",
+    "source": "https://www.inaturalist.org/taxa/67118"
+   },
+   {
+    "text": "Described as Bufo inca by Stejneger in 1913 from one specimen 39 mm snout to vent, collected at Huadquiña at about 5,000 ft in August 1911, with small spiny warts over the upper surfaces.",
+    "source": "https://dn790001.ca.archive.org/0/items/biostor-14738/biostor-14738.pdf"
+   },
+   {
+    "text": "Occurs at 900-1,900 m in the departments of Ayacucho and Cusco; long confused with R. veraguensis and restored as a species in 1992.",
+    "source": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Rhinella/Rhinella-inca"
+   },
+   {
+    "text": "Listed for the sanctuary as 'sapo inca', endemic and abundant.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "text": "Habitats are moist montane forest, rivers, and canals and ditches; Least Concern on the 2018 assessment.",
+    "source": "https://en.wikipedia.org/wiki/Rhinella_inca"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/67118",
+   "https://dn790001.ca.archive.org/0/items/biostor-14738/biostor-14738.pdf",
+   "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Bufonidae/Rhinella/Rhinella-inca",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://en.wikipedia.org/wiki/Rhinella_inca"
+  ],
+  "confidence_notes": "Thinly documented: size is one specimen, and no colour, call, diet or breeding data were found (AmphibiaWeb blocked automated access). The 'abundant' statement in the sanctuary chapter contrasts with just two local iNaturalist records. Other Rhinella toads occur in the region and have been confused with it. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

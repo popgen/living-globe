@@ -1,0 +1,323 @@
+{
+ "slug": "handlirschs-bumble-bee",
+ "common_name": "Handlirsch's Bumble Bee",
+ "scientific_name": "Bombus handlirschi",
+ "inat_taxon_id": 1268375,
+ "inat_url": "https://www.inaturalist.org/taxa/1268375",
+ "folder": "wildlife/invertebrates/handlirschs-bumble-bee",
+ "photos": [
+  "handlirschs-bumble-bee-1.jpg",
+  "handlirschs-bumble-bee-2.jpg",
+  "handlirschs-bumble-bee-3.jpg",
+  "handlirschs-bumble-bee-4.jpg",
+  "handlirschs-bumble-bee-5.jpg",
+  "handlirschs-bumble-bee-6.jpg",
+  "handlirschs-bumble-bee-7.jpg",
+  "handlirschs-bumble-bee-8.jpg"
+ ],
+ "cutout": "handlirschs-bumble-bee-cutout.webp",
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/354897462",
+   "observed_on": "2026-03-06",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 20.0,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 647355785,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647355785/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/354897462",
+   "observed_on": "2026-03-06",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 20.0,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 647355883,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647355883/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312247918",
+   "observed_on": "2025-08-29",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.6,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 563734351,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/563734351/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312247918",
+   "observed_on": "2025-08-29",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.6,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 563734359,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/563734359/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146254820",
+   "observed_on": "2020-01-08",
+   "place": "CU-113, Cuzco, PE",
+   "km_from_citadel": 100.5,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 251407995,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251407995/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146254820",
+   "observed_on": "2020-01-08",
+   "place": "CU-113, Cuzco, PE",
+   "km_from_citadel": 100.5,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 251408007,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251408007/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/186872200",
+   "observed_on": "2023-09-05",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 105.4,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 326659536,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/326659536/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/354897461",
+   "observed_on": "2026-03-06",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 20.0,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 647355589,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647355589/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/354897461",
+   "observed_on": "2026-03-06",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 20.0,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 647355588,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/647355588/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312247919",
+   "observed_on": "2025-08-29",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.6,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 563734400,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/563734400/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312247919",
+   "observed_on": "2025-08-29",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.6,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 563734405,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/563734405/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265329553",
+   "observed_on": "2024-06-17",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 103.9,
+   "observer": "isaac_krone",
+   "license": "cc-by",
+   "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+   "photo_id": 476559739,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476559739/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/178871907",
+   "observed_on": "2023-08-17",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": 121.9,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 311327801,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/311327801/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/178871907",
+   "observed_on": "2023-08-17",
+   "place": "La Mar, PE-AY, PE",
+   "km_from_citadel": 121.9,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 311327837,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/311327837/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/191945055",
+   "observed_on": "2023-09-17",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 102.6,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 336849944,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336849944/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/191945055",
+   "observed_on": "2023-09-17",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 102.6,
+   "observer": "christoph_moning",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "photo_id": 336849964,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336849964/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/355821885",
+   "observed_on": "2026-03-06",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 21.6,
+   "observer": "cobrien207",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 648877337,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/648877337/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/116684514",
+   "observed_on": "2022-05-07",
+   "place": "Huanta, PE-AY, PE",
+   "km_from_citadel": 172.4,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 196989333,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196989333/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312247908",
+   "observed_on": "2025-08-29",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.6,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 563734331,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/563734331/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312247908",
+   "observed_on": "2025-08-29",
+   "place": "La Convención Province, Peru",
+   "km_from_citadel": 19.6,
+   "observer": "russnamitz",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 563734326,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/563734326/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "handlirschs-bumble-bee",
+  "common_name": "Handlirsch's Bumble Bee",
+  "scientific_name": "Bombus handlirschi",
+  "inat_taxon_id": 1268375,
+  "group": "insect",
+  "local_names": [],
+  "status_at_machu_picchu": "10 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), out of 61 observations on all of iNaturalist; scattered from Machu Picchu Pueblo to the citadel entrance and the trails, 7 annotated as females. The species was described from Marcapata in Cusco department.",
+  "where_seen": [
+   "sanctuary-wide"
+  ],
+  "habitat": "High Andes; in Peru chiefly a bee of montane cloud forest (Padron and Rasmussen 2025).",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": "about 2.7 (queen)",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Queen length about 27 mm, cited from Milliron (1973) by Padron and Rasmussen (2025). Worker length not given; workers are smaller."
+  },
+  "appearance": "A largely reddish-orange bumble bee. Worker: brownish-black head with orange-yellow hair on the face; thorax reddish orange with a mostly black patch between the wings; legs mostly pale reddish orange; abdomen reddish orange, a little browner on the second and third segments; wings evenly brown with a violet sheen in some light. Queen: bigger, with larger uniformly dark wings and dense red hair on the hind legs.",
+  "behaviour": [
+   "No sourced account of flower visits, nesting or flight for this species was found; a 2025 review excluded it from flower-visit comparisons for lack of host-plant data.",
+   "Described as uncommon in southern Ecuador (Padron and Rasmussen 2025).",
+   "iNaturalist records near the citadel were made between 07:00 and 16:00."
+  ],
+  "seasonality": "iNaturalist records near the citadel by month: Feb 1, Apr 1, May 1, Jun 1, Sep 2, Oct 1, Nov 1, Dec 2 (10 records; no season can be inferred).",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "INTERPRETATION (behaviour not sourced for this species; general bumble bee habits assumed): a single big, furry, orange-red bee working flowers at the forest edge and trail sides at 0.3-2 m, with slow hovering approaches, brief clambering over each flower and a straight, humming flight to the next plant. One at a time, in any month, more likely in sun or bright overcast.",
+  "facts": [
+   {
+    "text": "Described by Friese in 1903 with Marcapata, Peru as type locality; recorded from Bolivia, Ecuador, Peru and Venezuela, and in Peru from Ayacucho, Cuzco, Junin, Piura and Puno.",
+    "source": "https://moure.cria.org.br/catalogue?id=111975"
+   },
+   {
+    "text": "The Natural History Museum bumblebee checklist places it in subgenus Cullumanobombus, rubicundus group, with a western Neotropical distribution.",
+    "source": "https://wifi.nhm.ac.uk/research-curation/research/projects/bombus/cu.html"
+   },
+   {
+    "text": "Recorded from Venezuela to Bolivia in high Andean zones; newly confirmed specimens from southern Ecuador came from about 3300 m.",
+    "source": "https://journals.ku.edu/melittology/article/download/24640/22196/95267"
+   },
+   {
+    "text": "Queens resemble Bombus rubicundus but have red rather than black hair on the hind tibiae.",
+    "source": "https://journals.ku.edu/melittology/article/download/24640/22196/95267"
+   },
+   {
+    "text": "iNaturalist has 61 observations of the species in total.",
+    "source": "https://www.inaturalist.org/taxa/1268375"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/1268375",
+   "https://api.inaturalist.org/v1/observations?taxon_id=1268375&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+   "https://moure.cria.org.br/catalogue?id=111975",
+   "https://wifi.nhm.ac.uk/research-curation/research/projects/bombus/cu.html",
+   "https://journals.ku.edu/melittology/article/download/24640/22196/95267"
+  ],
+  "confidence_notes": "Subgenus differs between sources (Dasybombus in the Moure catalogue, Cullumanobombus on the NHM list; the Ecuador paper's placement was unclear in the fetched summary). No elevation range, flower records, nesting or behaviour data were found, so behaviour and animation are generic bumble bee assumptions. Colour description is from Ecuadorian specimens. Location could not be narrowed, hence sanctuary-wide."
+ },
+ "research_file": "references/research/invertebrates.json"
+}

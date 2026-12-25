@@ -1,0 +1,119 @@
+{
+ "slug": "pleurothallis-cordata",
+ "common_name": "Pleurothallis cordata",
+ "scientific_name": "Pleurothallis cordata",
+ "inat_taxon_id": 703051,
+ "inat_url": "https://www.inaturalist.org/taxa/703051",
+ "folder": "vegetation/orchids/pleurothallis-cordata",
+ "photos": [
+  "pleurothallis-cordata-1.jpg",
+  "pleurothallis-cordata-2.jpg",
+  "pleurothallis-cordata-3.jpg",
+  "pleurothallis-cordata-4.jpg",
+  "pleurothallis-cordata-5.jpg",
+  "pleurothallis-cordata-6.jpg",
+  "pleurothallis-cordata-7.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 2,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312801860",
+   "observed_on": "2025-09-09",
+   "place": "Ulcumano Ecolodge, Pasco",
+   "km_from_citadel": 419.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 564806465,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564806465/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312801860",
+   "observed_on": "2025-09-09",
+   "place": "Ulcumano Ecolodge, Pasco",
+   "km_from_citadel": 419.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 564806510,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564806510/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/312801860",
+   "observed_on": "2025-09-09",
+   "place": "Ulcumano Ecolodge, Pasco",
+   "km_from_citadel": 419.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 564806551,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/564806551/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "heart-shaped-pleurothallis",
+  "common_name": "Heart-shaped pleurothallis",
+  "scientific_name": "Pleurothallis cordata",
+  "inat_taxon_id": 703051,
+  "group": "orchid",
+  "local_names": [],
+  "status_at_machu_picchu": "23 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), spread between Mandor, Machu Picchu Pueblo, the citadel area and the Huayna Picchu and Machu Picchu Mountain sides. The 2024 route survey of the Wiñaywayna sector counted 56 plants on 4 routes, mainly Torrepata (24) and Montaña Machupicchu (15), making it one of the more abundant Pleurothallis there.",
+  "where_seen": [
+   "mandor-gardens",
+   "aguas-calientes-urubamba-river",
+   "machu-picchu-mountain",
+   "huayna-picchu",
+   "winay-wayna"
+  ],
+  "habitat": "Wet montane cloud forest; a clump-forming plant that grows in the ground on steep embankments and also on rock or on trees (species in general).",
+  "elevation_range_m": "500-3100",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Medium-sized plant, no height given. Flower about 0.5 cm (dorsal sepal 4-8 mm). Leaf described as large, but no length found."
+  },
+  "appearance": "A tuft of slender upright stems, each topped by a single leathery, broadly heart-shaped leaf held more or less horizontally; one to several tiny flowers sit in a cluster at the base of the leaf blade, as if resting on it. Flower colour is variable and was not specified.",
+  "behaviour": [
+   "Each stem carries one leaf, and the tiny flowers appear singly or a few together at the leaf base (orchidspecies.com).",
+   "Grows on steep earth banks as well as on rocks and trees (orchidspecies.com)."
+  ],
+  "seasonality": "Marked as flowering in all 12 months in Inkaterra's Machu Picchu Pueblo flowering calendar. iNaturalist research-grade records within 8 km by month, Jan-Dec: 4, 0, 3, 2, 2, 1, 0, 1, 2, 0, 4, 4. orchidspecies.com: fall and winter.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "Interpretation: small clumps on mossy trail banks, boulders and tree bases in shade; the key visual is the single heart-shaped leaf on each thin stem, with a 5 mm flower at its centre visible only close up. Leaves quiver slightly; no showy movement.",
+  "facts": [
+   {
+    "text": "Clump-forming orchid of wet montane cloud forest in Colombia, Venezuela, Ecuador, Peru and Bolivia at 500-3100 m; each slender stem bears one heart-shaped leathery leaf, with tiny (about 5 mm) flowers clustered at the leaf base.",
+    "source": "https://orchidspecies.com/pleurcordata.htm"
+   },
+   {
+    "text": "56 plants on 4 routes in the 2024 Wiñaywayna-sector survey, mainly Torrepata (24) and Montaña Machupicchu (15).",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026"
+   },
+   {
+    "text": "Shown flowering in every month in Inkaterra's flowering calendar for its Machu Picchu Pueblo grounds.",
+    "source": "https://inkaterra.com/newsletters/2014/Mayo/ING/MP_ORQUIDEAS_calendarioe.pdf"
+   },
+   {
+    "text": "Native range given as western South America to Venezuela.",
+    "source": "https://en.wikipedia.org/wiki/Pleurothallis_cordata"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/703051",
+   "https://orchidspecies.com/pleurcordata.htm",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://inkaterra.com/newsletters/2014/Mayo/ING/MP_ORQUIDEAS_calendarioe.pdf",
+   "https://en.wikipedia.org/wiki/Pleurothallis_cordata",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=703051&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=703051&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "orchidspecies.com contradicts itself on flower number (single-flowered vs one to several). No colour, plant height, leaf length or pollinator found. Heart-leaved Pleurothallis are easily confused with each other (the newly described P. machupicchuensis had been misidentified for years), so some records may be other species. orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}

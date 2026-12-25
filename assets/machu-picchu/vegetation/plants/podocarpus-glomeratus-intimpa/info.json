@@ -1,0 +1,251 @@
+{
+ "slug": "podocarpus-glomeratus-intimpa",
+ "common_name": "Intimpa",
+ "scientific_name": "Podocarpus glomeratus",
+ "inat_taxon_id": 135622,
+ "inat_url": "https://www.inaturalist.org/taxa/135622",
+ "folder": "vegetation/plants/podocarpus-glomeratus-intimpa",
+ "photos": [
+  "podocarpus-glomeratus-intimpa-1.jpg",
+  "podocarpus-glomeratus-intimpa-2.jpg",
+  "podocarpus-glomeratus-intimpa-3.jpg",
+  "podocarpus-glomeratus-intimpa-4.jpg",
+  "podocarpus-glomeratus-intimpa-5.jpg",
+  "podocarpus-glomeratus-intimpa-6.jpg",
+  "podocarpus-glomeratus-intimpa-7.jpg",
+  "podocarpus-glomeratus-intimpa-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 3,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/95208588",
+   "observed_on": "2021-09-17",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 158041318,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158041318/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/140013220",
+   "observed_on": "2022-10-11",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "h_rogers",
+   "license": "cc-by",
+   "attribution": "(c) Hannah Rogers, some rights reserved (CC BY)",
+   "photo_id": 239594848,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239594848/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20153476",
+   "observed_on": "2014-09-28",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087312,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087312/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20153476",
+   "observed_on": "2014-09-28",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087314,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087314/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20153476",
+   "observed_on": "2014-09-28",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087315,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087315/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20153387",
+   "observed_on": "2014-09-28",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087147,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087147/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/20153387",
+   "observed_on": "2014-09-28",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087148,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087148/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/240378768",
+   "observed_on": "2024-08-24",
+   "place": "Apurímac, PE",
+   "km_from_citadel": null,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 428244141,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428244141/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/240378768",
+   "observed_on": "2024-08-24",
+   "place": "Apurímac, PE",
+   "km_from_citadel": null,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 428244117,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428244117/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/240378768",
+   "observed_on": "2024-08-24",
+   "place": "Apurímac, PE",
+   "km_from_citadel": null,
+   "observer": "capacoscar",
+   "license": "cc-by",
+   "attribution": "(c) capacoscar, some rights reserved (CC BY)",
+   "photo_id": 428244140,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/428244140/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/69738045",
+   "observed_on": "2015-08-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "zacpeterson",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+   "photo_id": 113227227,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113227227/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/69738045",
+   "observed_on": "2015-08-16",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "zacpeterson",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+   "photo_id": 113227231,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113227231/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "intimpa-podocarpus",
+  "common_name": "Intimpa (Andean podocarp)",
+  "scientific_name": "Podocarpus glomeratus",
+  "inat_taxon_id": 135622,
+  "group": "plant",
+  "local_names": [
+   {
+    "name": "intimpa",
+    "language": "Quechua",
+    "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+   },
+   {
+    "name": "pino de monte",
+    "language": "Spanish",
+    "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+   },
+   {
+    "name": "huampo",
+    "language": "Quechua",
+    "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+   }
+  ],
+  "status_at_machu_picchu": "CONFIRMED in the sanctuary. The 2021 tree catalogue lists Podocarpus glomeratus (voucher at 2,100 m) together with P. oleifolius (2,200 m), Prumnopitys harmsiana (1,800-2,300 m) and Prumnopitys montana (2,380 m). The Plan Maestro says the canopy of the humid montane forest at 1,900-2,900 m is dominated by Podocarpus, Prumnopitys and Weinmannia. Wikipedia's sanctuary article names intimpa among its trees. iNaturalist has 12 research-grade records within 8 km, all with coordinates obscured.",
+  "where_seen": [
+   "sanctuary-wide"
+  ],
+  "habitat": "Cloud forest and montane rainforest, mostly as single trees or small groves; described as an indicator of primary forest.",
+  "elevation_range_m": "1800-3600 (occasionally to 4000); mostly 2500-3600; sanctuary voucher at 2100",
+  "size": {
+   "length_cm": null,
+   "height_cm": 1200,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Up to 12 m tall and 35 cm trunk diameter according to the Gymnosperm Database (Wikipedia says up to 20 m). Leaves 2-3.5 cm long (range 1.5-5) and 2-4 mm wide; seed cones with a red fleshy base 5-6 mm long."
+  },
+  "appearance": "A dense, often shrubby, much-branched conifer that looks nothing like a pine: stiff, leathery, narrow lance-shaped leaves 2-3.5 cm long, grey-green above and bluish-white beneath, each ending in a sharp point. Bark is smooth and dark brown at first, later flaking in small scales and weathering dark grey. Female trees bear single seeds seated on a small fleshy base that ripens red.",
+  "behaviour": [
+   "Usually occurs as scattered single trees or small groves rather than pure forest.",
+   "Leaves are stiff and spine-tipped, so the foliage moves as rigid sprays rather than fluttering.",
+   "Seed cones are solitary on short stalks with a receptacle that ripens red; pollen cones are in clusters of 4-6."
+  ],
+  "seasonality": "Evergreen; cone season not found.",
+  "conservation_status": "Near Threatened (IUCN, assessment 2013, as cited on Wikipedia).",
+  "animation_notes": "INTERPRETATION: place as occasional dark, dense, fine-leaved crowns 6-12 m tall within the broadleaf cloud forest on the slopes below and around the citadel and along the Inca Trail, one tree or a group of two or three per scene. Against the big soft leaves around it, it should read as a darker, tighter, blue-grey texture. Branches move stiffly; heavy moss and lichen loads on the limbs are appropriate for an old primary-forest tree. Small red 'berries' can be dotted on female trees for close-ups.",
+  "facts": [
+   {
+    "text": "The Gymnosperm Database describes trees to 12 m and 35 cm dbh, often shrubby and densely branched, with stiff leathery linear-lanceolate leaves 2-3.5 cm long that are grey-green above and glaucous below with a spine-like tip.",
+    "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+   },
+   {
+    "text": "It gives the range as Ecuador, Peru and Bolivia at (1,800-)2,500-3,600(-4,000) m in cloud forest and montane rainforest, and the local names intimpa, huampo and pino de monte.",
+    "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+   },
+   {
+    "text": "Wikipedia gives a height up to 20 m, calls it an indicator species of primary forest and reports an IUCN status of Near Threatened (2013).",
+    "source": "https://en.wikipedia.org/wiki/Podocarpus_glomeratus"
+   },
+   {
+    "text": "Monteagudo et al. (2021) catalogue four Podocarpaceae for the sanctuary and note that Retrophyllum was not recorded there.",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "The Plan Maestro diagnostic says the 15-25 m canopy of the humid montane forest at 1,900-2,900 m is dominated by Podocarpus, Prumnopitys ('pino de monte') and Weinmannia.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+   },
+   {
+    "text": "12 research-grade iNaturalist records lie within 8 km of the citadel, all with obscured coordinates (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/135622"
+   }
+  ],
+  "sources": [
+   "https://conifers.org/po/Podocarpus_glomeratus.php",
+   "https://en.wikipedia.org/wiki/Podocarpus_glomeratus",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+   "https://journals.rbge.org.uk/ejb/article/download/1753/1644",
+   "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+   "https://www.inaturalist.org/taxa/135622",
+   "https://api.inaturalist.org/v1/observations?taxon_id=135622&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Height differs between sources (12 m vs 20 m). The Plan Maestro uses 'pino de monte' for Prumnopitys and 'ulcumano' for Podocarpus sp., so vernacular names overlap between genera. Language labels for 'intimpa' and 'huampo' are my assumption; the sources give no language. Because iNaturalist coordinates are obscured, no named location can be assigned. Native. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

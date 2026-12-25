@@ -1,0 +1,151 @@
+{
+ "slug": "chorinea-sylphina",
+ "common_name": "Chorinea sylphina",
+ "scientific_name": "Chorinea sylphina",
+ "inat_taxon_id": 424396,
+ "inat_url": "https://www.inaturalist.org/taxa/424396",
+ "folder": "wildlife/invertebrates/chorinea-sylphina",
+ "photos": [
+  "chorinea-sylphina-1.jpg",
+  "chorinea-sylphina-2.jpg",
+  "chorinea-sylphina-3.jpg",
+  "chorinea-sylphina-4.jpg",
+  "chorinea-sylphina-5.jpg",
+  "chorinea-sylphina-6.jpg",
+  "chorinea-sylphina-7.jpg",
+  "chorinea-sylphina-8.jpg"
+ ],
+ "cutout": "chorinea-sylphina-cutout.webp",
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/77184509",
+   "observed_on": "2020-03-05",
+   "place": "La Mar, Perú",
+   "km_from_citadel": 105.4,
+   "observer": "floroortizcontreras",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "photo_id": 126217875,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126217875/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/330105019",
+   "observed_on": "2025-12-09",
+   "place": "Andahuaylas, PE-AP, PE",
+   "km_from_citadel": 113.3,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 601760205,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601760205/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/330105019",
+   "observed_on": "2025-12-09",
+   "place": "Andahuaylas, PE-AP, PE",
+   "km_from_citadel": 113.3,
+   "observer": "maria_luisa_gma",
+   "license": "cc-by",
+   "attribution": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+   "photo_id": 598516693,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/598516693/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/144320252",
+   "observed_on": "2022-12-05",
+   "place": "Bosque nublado de Roble, Huancavelica, Perú",
+   "km_from_citadel": 232.0,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 247674040,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247674040/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/325125118",
+   "observed_on": "2025-11-05",
+   "place": "Montecatini Ecolodge, Pasco",
+   "km_from_citadel": 409.8,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 588603754,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588603754/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "sylphina-angel",
+  "common_name": "Sylphina Angel (a clearwing metalmark)",
+  "scientific_name": "Chorinea sylphina",
+  "inat_taxon_id": 424396,
+  "group": "insect",
+  "local_names": [],
+  "status_at_machu_picchu": "40 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24). learnbutterflies illustrates the species with an individual settled under a leaf beside the Sun Gate trail at about 2700 m, and the Inkaterra Machu Picchu Pueblo Hotel reports for June and July 2014 list it. Records are spread between the town, the Mandor side and the citadel slopes.",
+  "where_seen": [
+   "inti-punku-sun-gate",
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Cloud forest; mostly in the canopy, coming to bushes, shrubs and stream edges (learnbutterflies).",
+  "elevation_range_m": "2000-3000 (learnbutterflies)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No wingspan found on any page fetched."
+  },
+  "appearance": "Mostly glass-clear wings with dark brown and red pigmented areas; the red is on the hindwing (the eight species of the genus share one wing plan and differ in the extent of the red hindwing marks). The clear areas flash iridescent green, blue and pink, and a blue shimmer shows at wide viewing angles. In flight it can be taken for a damselfly. Wing outline (tails) is not described in the sources fetched; take it from photos.",
+  "behaviour": [
+   "Flies in full sunshine, fluttering rapidly around bushes and shrubs (learnbutterflies; Wikipedia).",
+   "Periodically stops and rests on the underside of a leaf, where it sits still (learnbutterflies; Wikipedia).",
+   "Spends most of its time in the canopy; groups of 5-12 sometimes gather under leaves about 5 m up, but at ground level it is nearly always alone (learnbutterflies).",
+   "Occasionally mud-puddles at stream edges (learnbutterflies).",
+   "When disturbed it gives off a yellow fluid from a gland on the thorax (learnbutterflies).",
+   "An iNaturalist observer near the citadel apologised for a blurred photo because 'it moved quick'; records peak at 10:00 and again 14:00-15:00."
+  ],
+  "seasonality": "iNaturalist records near the citadel by month: Jan 3, Feb 7, Mar 6, Apr 2, May 0, Jun 0, Jul 0, Aug 2, Sep 6, Oct 7, Nov 4, Dec 3. No records May to July, most in September-October and February-March, although the hotel lists include it in June and July 2014.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "INTERPRETATION: a small, fast, whirring flier that reads as a dragonfly-like glint in strong sun around a shrub at 1-3 m; every so often it ducks under a broad leaf and hangs motionless on the underside, so place the resting pose beneath leaves at the trail edge (Sun Gate trail is a documented spot). Single individuals at eye level; an optional cluster of 5-12 under leaves about 5 m up. Wings need real transparency with a thin iridescent sheen, not a painted texture.",
+  "facts": [
+   {
+    "text": "Found in Ecuador, Peru and Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/Chorinea_sylphina"
+   },
+   {
+    "text": "Occurs in cloud forest at about 2000-3000 m; the site's photo was taken at about 2700 m on the Sun Gate trail at Machu Picchu.",
+    "source": "https://learnbutterflies.com/sylphina-angel/"
+   },
+   {
+    "text": "The clear wing areas let most visible light through because the scales are sparse, semi-transparent and stand upright; red and dark brown areas are pigment, and the blue iridescence is structural.",
+    "source": "https://pure.psu.edu/en/publications/coloration-and-structure-of-the-wings-of-chorinea-sylphina-bates/"
+   },
+   {
+    "text": "Eggs are laid in batches of up to about 160 under leaves of Prionostemma and Maytenus; young larvae feed together and older ones live singly in leaf shelters.",
+    "source": "https://learnbutterflies.com/sylphina-angel/"
+   },
+   {
+    "text": "Included in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+    "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/424396",
+   "https://api.inaturalist.org/v1/observations?taxon_id=424396&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+   "https://learnbutterflies.com/sylphina-angel/",
+   "https://en.wikipedia.org/wiki/Chorinea_sylphina",
+   "https://pure.psu.edu/en/publications/coloration-and-structure-of-the-wings-of-chorinea-sylphina-bates/",
+   "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+   "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+  ],
+  "confidence_notes": "Wingspan not found (the journal article on its wings was behind bot protection; only the abstract page was read). Wing shape, tails and the exact layout of dark borders are not described in the fetched sources; take them from photos. Behaviour is from learnbutterflies, partly observed at Machu Picchu itself. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+ },
+ "research_file": "references/research/invertebrates.json"
+}

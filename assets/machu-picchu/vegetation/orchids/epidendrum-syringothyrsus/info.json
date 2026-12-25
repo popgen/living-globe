@@ -1,0 +1,347 @@
+{
+ "slug": "epidendrum-syringothyrsus",
+ "common_name": "Epidendrum syringothyrsus",
+ "scientific_name": "Epidendrum syringothyrsus",
+ "inat_taxon_id": 900216,
+ "inat_url": "https://www.inaturalist.org/taxa/900216",
+ "folder": "vegetation/orchids/epidendrum-syringothyrsus",
+ "photos": [
+  "epidendrum-syringothyrsus-1.jpg",
+  "epidendrum-syringothyrsus-2.jpg",
+  "epidendrum-syringothyrsus-3.jpg",
+  "epidendrum-syringothyrsus-4.jpg",
+  "epidendrum-syringothyrsus-5.jpg",
+  "epidendrum-syringothyrsus-6.jpg",
+  "epidendrum-syringothyrsus-7.jpg",
+  "epidendrum-syringothyrsus-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 10,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/328057074",
+   "observed_on": "2023-11-30",
+   "place": "Urb. Las Orquideas, Aguas Calientes 08681, Perú",
+   "km_from_citadel": 2.6,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 594387701,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/594387701/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/414459398",
+   "observed_on": "2026-11-12",
+   "place": "Cuzco, PE",
+   "km_from_citadel": 2.5,
+   "observer": "danielkennedy",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Kennedy, some rights reserved (CC BY)",
+   "photo_id": 762990932,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/762990932/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/99390085",
+   "observed_on": "2021-10-23",
+   "place": "Departamento de Cusco, PE",
+   "km_from_citadel": 7.0,
+   "observer": "skjoldalsted",
+   "license": "cc-by",
+   "attribution": "(c) Skjold Søndergaard, some rights reserved (CC BY)",
+   "photo_id": 165671270,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/165671270/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/306856551",
+   "observed_on": "2024-11-11",
+   "place": "Circuit 2, Cusco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "andreas_n",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 553414625,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/553414625/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/250078891",
+   "observed_on": "2024-10-31",
+   "place": "Circuit 2, Cuzco, PE",
+   "km_from_citadel": 0.3,
+   "observer": "payalm",
+   "license": "cc-by",
+   "attribution": "(c) payalm, some rights reserved (CC BY)",
+   "photo_id": 447170526,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/447170526/original.jpeg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/325085310",
+   "observed_on": "2025-10-26",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "jolinarm",
+   "license": "cc-by",
+   "attribution": "(c) Michal Honskus, some rights reserved (CC BY)",
+   "photo_id": 588523592,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588523592/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/325085310",
+   "observed_on": "2025-10-26",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "jolinarm",
+   "license": "cc-by",
+   "attribution": "(c) Michal Honskus, some rights reserved (CC BY)",
+   "photo_id": 588523639,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588523639/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/325085310",
+   "observed_on": "2025-10-26",
+   "place": "RFM4+QP3, 08680, Peru",
+   "km_from_citadel": 0.3,
+   "observer": "jolinarm",
+   "license": "cc-by",
+   "attribution": "(c) Michal Honskus, some rights reserved (CC BY)",
+   "photo_id": 588523667,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588523667/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153052",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Llactapata to Hydroelectrica",
+   "km_from_citadel": 4.8,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086483,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086483/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153052",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Llactapata to Hydroelectrica",
+   "km_from_citadel": 4.8,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086484,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086484/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153052",
+   "observed_on": "2014-09-27",
+   "place": "Salkantay Trail Llactapata to Hydroelectrica",
+   "km_from_citadel": 4.8,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31086485,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086485/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/66423064",
+   "observed_on": "2020-11-27",
+   "place": "Satipo Road, Junín",
+   "km_from_citadel": 307.7,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 107076529,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107076529/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146486584",
+   "observed_on": "2021-12-18",
+   "place": "Colasay District, Jaén Province, Peru",
+   "km_from_citadel": 1064.4,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 251856726,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251856726/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146486584",
+   "observed_on": "2021-12-18",
+   "place": "Colasay District, Jaén Province, Peru",
+   "km_from_citadel": 1064.4,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 251856731,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251856731/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146486584",
+   "observed_on": "2021-12-18",
+   "place": "Colasay District, Jaén Province, Peru",
+   "km_from_citadel": 1064.4,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 251856681,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251856681/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/257203390",
+   "observed_on": "2023-11-17",
+   "place": "Satipo Province, Peru",
+   "km_from_citadel": 308.6,
+   "observer": "rjbaltierra",
+   "license": "cc-by",
+   "attribution": "(c) RJ Baltierra, some rights reserved (CC BY)",
+   "photo_id": 461342410,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/461342410/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/257203390",
+   "observed_on": "2023-11-17",
+   "place": "Satipo Province, Peru",
+   "km_from_citadel": 308.6,
+   "observer": "rjbaltierra",
+   "license": "cc-by",
+   "attribution": "(c) RJ Baltierra, some rights reserved (CC BY)",
+   "photo_id": 461342415,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/461342415/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194298292",
+   "observed_on": "2023-12-09",
+   "place": "Colasay, Jaén, Perú",
+   "km_from_citadel": 1064.4,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 341419581,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341419581/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194298292",
+   "observed_on": "2023-12-09",
+   "place": "Colasay, Jaén, Perú",
+   "km_from_citadel": 1064.4,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 341815426,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341815426/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/194298292",
+   "observed_on": "2023-12-09",
+   "place": "Colasay, Jaén, Perú",
+   "km_from_citadel": 1064.4,
+   "observer": "biped_cub",
+   "license": "cc-by",
+   "attribution": "(c) biped_cub, some rights reserved (CC BY)",
+   "photo_id": 341816468,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341816468/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/141009459",
+   "observed_on": "2022-10-09",
+   "place": "Amazilia Bioreserva, Amazonas",
+   "km_from_citadel": 942.4,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 241464633,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/241464633/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/191855261",
+   "observed_on": "2023-11-18",
+   "place": "Rumichaca, Chungui, Ayacucho, Perú",
+   "km_from_citadel": 113.9,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 336675128,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336675128/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "epidendrum-syringothyrsus",
+  "common_name": "Bouquet-of-elder epidendrum",
+  "scientific_name": "Epidendrum syringothyrsus",
+  "inat_taxon_id": 900216,
+  "group": "orchid",
+  "local_names": [],
+  "status_at_machu_picchu": "49 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), about 20 of them within roughly 0.45 km of the citadel centre and others towards Wiñay Wayna, Machu Picchu Pueblo and Mandor. The 2024 route survey of the Wiñaywayna sector found it the second most frequent orchid, on 6 of 11 routes (spelt 'syringothirsus' there).",
+  "where_seen": [
+   "citadel-guardhouse-viewpoint",
+   "agricultural-terraces",
+   "winay-wayna",
+   "inti-punku-sun-gate",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Terrestrial cane-stemmed orchid growing on rock outcroppings; cool to cold conditions, part shade (species in general).",
+  "elevation_range_m": "1600-3250",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Described only as a medium to large plant; no height found. Flower about 2.5 cm; inflorescence 15-25 cm, many-flowered. Leaf length not found."
+  },
+  "appearance": "Erect, stout, cane-like stems fully wrapped in leaf sheaths, with many narrowly elliptic, pointed leaves clasping the stem; a dense many-flowered cluster emerges from a large folded sheath at the stem tip, upright at first and then hanging. Flower colour was not stated on any page fetched.",
+  "behaviour": [
+   "Inflorescence starts erect and becomes pendant as it develops (orchidspecies.com).",
+   "Grows rooted on rock outcrops rather than on trees (orchidspecies.com, jungledragon)."
+  ],
+  "seasonality": "iNaturalist research-grade records within 8 km of the citadel by month, Jan-Dec: 1, 0, 0, 0, 0, 0, 0, 1, 6, 20, 17, 4 (September-December, peak October-November). orchidspecies.com: spring.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "Interpretation: leafy canes rooted in rock crevices, wall bases and rocky banks, in loose clumps; show the flower heads drooping from the cane tips only from about September to December. Check photos for colour before modelling, since no text source gave it.",
+  "facts": [
+   {
+    "text": "Medium to large terrestrial orchid of rock outcrops in southern Peru and Bolivia at about 1600-3250 m, with cane-like stems and a 15-25 cm many-flowered inflorescence that is erect and then pendant; flower about 2.5 cm.",
+    "source": "https://orchidspecies.com/episyringothrysis.htm"
+   },
+   {
+    "text": "Found in the Andes of Peru and Bolivia on rock outcroppings at about 1600-3250 m.",
+    "source": "https://www.jungledragon.com/specie/26874/epidendrum-syringothyrsus.html"
+   },
+   {
+    "text": "Second most frequent orchid on access routes in the Wiñaywayna sector in a 2024 survey (6 of 11 routes).",
+    "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026"
+   },
+   {
+    "text": "Of 49 research-grade iNaturalist records within 8 km of the citadel, 43 fall between September and November.",
+    "source": "https://api.inaturalist.org/v1/observations/histogram?taxon_id=900216&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/900216",
+   "https://orchidspecies.com/episyringothrysis.htm",
+   "https://www.jungledragon.com/specie/26874/epidendrum-syringothyrsus.html",
+   "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/311/709/2026",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=900216&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=900216&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "Thinly documented online: no plant height, leaf length, flower colour or pollinator found. The common name is orchidspecies.com's coinage. Machu Picchu plants in the Epidendrum secundum alliance are hard to tell apart and identifications on iNaturalist may mix this species with E. secundum (see that entry). orchidspecies.com gives seasons as words (spring, summer, etc.) without saying which hemisphere, so they are not converted to months here. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}

@@ -1,0 +1,106 @@
+{
+ "slug": "neotropical-river-otter",
+ "common_name": "Neotropical River Otter",
+ "scientific_name": "Lontra longicaudis",
+ "inat_taxon_id": 41778,
+ "inat_url": "https://www.inaturalist.org/taxa/41778",
+ "folder": "wildlife/mammals/neotropical-river-otter",
+ "photos": [
+  "neotropical-river-otter-1.jpg",
+  "neotropical-river-otter-2.jpg",
+  "neotropical-river-otter-3.jpg",
+  "neotropical-river-otter-4.jpg",
+  "neotropical-river-otter-5.jpg"
+ ],
+ "cutout": "neotropical-river-otter-cutout.webp",
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "neotropical-river-otter",
+  "common_name": "Neotropical River Otter",
+  "scientific_name": "Lontra longicaudis",
+  "inat_taxon_id": 41778,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "nutria de río",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "name": "lobito de río",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "name": "mayupuma",
+    "language": "Quechua",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Scarce on the Urubamba (Vilcanota). The Ministry of Culture's chapters describe it as declining locally and the master-plan diagnosis lists it among mammals at critically low numbers. One research-grade iNaturalist record within 8 km (May 2021, 09:11, position obscured). A riverside hotel logged one otter on river rocks at about 07:00 (2012) and a mother with two cubs at 07:20 at km 108 (2014 newsletter). Seeing one takes luck, early in the morning.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Clear, fast-flowing rivers and streams with bankside vegetation; shelters in cavities among stones and tree roots.",
+  "elevation_range_m": "mostly 300-1500; recorded up to 3000",
+  "size": {
+   "length_cm": "head-body 36-66; tail 37-84 (total about 90-150)",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "5-15 kg",
+   "notes": "Males about 20-25% larger than females. Wikipedia's lead gives total length 90-150 cm with the tail about a third, which does not match its own head-body and tail ranges exactly."
+  },
+  "appearance": "Sleek, short-legged otter with dense glossy grey-brown fur, paler throat and belly, whitish to yellowish lips and muzzle tip, fully webbed feet and a long thick tapering tail.",
+  "behaviour": [
+   "Forages by day, most often in mid to late afternoon; can turn fully nocturnal where people disturb it.",
+   "Swims and dives well; foraging dives last about 20-30 seconds. On land it moves in a humped gallop with head and tail low.",
+   "Mostly solitary; a female with cubs is the usual group.",
+   "Eats mainly fish, then crustaceans.",
+   "Leaves droppings as scent marks on prominent rocks, logs and under bridges, favouring high dry spots near deep water.",
+   "On the Urubamba at Aguas Calientes one was watched resting on rocks, swimming and holding itself in turbulent water before going into the forest."
+  ],
+  "seasonality": null,
+  "conservation_status": "Near Threatened (IUCN, 2021 assessment, amended 2022); CITES Appendix I.",
+  "animation_notes": "INTERPRETATION: A rare early-morning river event. One otter (or a mother with two cubs) surfacing in the eddies behind boulders in the fast brown-white water, head low and flat, diving for 20-30 seconds and reappearing downstream; hauls out onto a mid-river rock to shake, groom and eat a fish held in the forepaws, then slips into bankside vegetation. Keep it small against the big boulders: body and tail together about 1-1.5 m.",
+  "facts": [
+   {
+    "text": "One research-grade iNaturalist record within 8 km of the citadel, position obscured.",
+    "source": "https://www.inaturalist.org/taxa/41778"
+   },
+   {
+    "text": "Listed for the sanctuary as nutria de río, lobo pequeño de río or mayupuma; locally threatened by fishing, hunting and habitat loss.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "A hotel guide reported one otter at about 7:00 a.m. on rocks in the Urubamba in front of the hotel in Aguas Calientes, resting, swimming and then entering the forest (post dated August 2012).",
+    "source": "https://www.inkaterra.com/es/nature_conservations/avistamientos/inkaterra-machu-picchu-pueblo-hotel/2012-2/river-otter-sighting-in-front-of-the-hotel/"
+   },
+   {
+    "text": "A hotel biologist's report logs a mother and two cubs at 7:20 a.m. on 19 July in the Vilcanota near km 108.",
+    "source": "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf"
+   },
+   {
+    "text": "Head-body 36-66 cm, tail 37-84 cm, weight 5-15 kg; mostly at 300-1,500 m with a maximum record of 3,000 m; fish 67% and crustaceans 28% of diet.",
+    "source": "https://en.wikipedia.org/wiki/Neotropical_otter"
+   },
+   {
+    "text": "Forages through the day, peaking mid to late afternoon; dives of 20-30 seconds; solitary; scent-marks rocks, logs and bridge planks.",
+    "source": "https://animaldiversity.org/accounts/Lontra_longicaudis/"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/41778",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "https://www.inkaterra.com/es/nature_conservations/avistamientos/inkaterra-machu-picchu-pueblo-hotel/2012-2/river-otter-sighting-in-front-of-the-hotel/",
+   "https://www.inkaterra.com/newsletters/2014/julio/Mamiferos_Reporte.pdf",
+   "https://en.wikipedia.org/wiki/Neotropical_otter",
+   "https://animaldiversity.org/accounts/Lontra_longicaudis/",
+   "https://www.actualidadambiental.pe/registran-tres-nuevas-especies-de-mamiferos-en-el-santuario-historico-de-machupicchu/"
+  ],
+  "confidence_notes": "Local sightings come from a hotel's own website and newsletter (low confidence, though specific). The river here (roughly 450 m below the 2,430 m citadel, going by Wikipedia's figures) lies above the species' usual 300-1,500 m band, which fits its scarcity. ADW shows an outdated Data Deficient status. Shoulder height not found."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

@@ -1,0 +1,100 @@
+{
+ "slug": "llama",
+ "common_name": "Llama",
+ "scientific_name": "Lama glama",
+ "inat_taxon_id": 121026,
+ "inat_url": "https://www.inaturalist.org/taxa/121026",
+ "folder": "wildlife/mammals/llama",
+ "photos": [
+  "llama-1.jpg",
+  "llama-2.jpg",
+  "llama-3.jpg",
+  "llama-4.jpg",
+  "llama-5.jpg"
+ ],
+ "cutout": "llama-cutout.webp",
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "llama",
+  "common_name": "Llama",
+  "scientific_name": "Lama glama",
+  "inat_taxon_id": 121026,
+  "group": "mammal",
+  "local_names": [
+   {
+    "name": "llama",
+    "language": "Quechua",
+    "source": "https://en.wikipedia.org/wiki/Llama"
+   },
+   {
+    "name": "llama",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "Domestic animals kept on the citadel, not wildlife. The Ministry of Culture's mammal chapter says llamas and alpacas are domesticated, appear as attractions in the Machupicchu llaqta, and are left out of wild-mammal lists. All 9 research-grade iNaturalist records plot within about 0.5 km of the centre of the ruins, between 08:00 and 17:30. No official herd count, origin date or managing office was found in any fetched source.",
+  "where_seen": [
+   "agricultural-terraces",
+   "main-plaza"
+  ],
+  "habitat": "Grazed lawns and terraces inside the ruins; as a species, a domestic camelid of the high Andes.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": "92-160 (about 120 typical), head to tail",
+   "height_cm": "about 121 at the shoulder; 170-180 to the top of the head",
+   "wingspan_cm": null,
+   "weight": "130-155 kg (ADW); 130-272 kg (Wikipedia)",
+   "notes": "Newborn cria about 9-14 kg. Wikipedia's page also quotes lower mature averages (about 95-102 kg), so its weight figures are internally inconsistent."
+  },
+  "appearance": "Tall, long-necked camelid with no hump, long inward-curving 'banana' ears, short tail, cleft upper lip and two-toed padded feet. Shaggy coat in white, brown, grey, black or piebald; reddish brown with white or yellowish patches is common.",
+  "behaviour": [
+   "Active by day; a grazer and browser of grasses, low shrubs and lichens (species in general).",
+   "Social herd animal: groups of up to about 20, typically around six females with their young led by one dominant male.",
+   "Uses shared dung piles: the herd defecates in one or a few fixed spots.",
+   "Vocal: hums to herd-mates and young, and gives a distinct alarm call when a predator is noticed.",
+   "Spitting is aimed mainly at other llamas to settle rank; spitting at people is uncommon in well-reared animals.",
+   "A tour-operator page says the Machu Picchu animals graze the terraces, wander among visitors, and are stopped by the steep Inca stairways (low-confidence source)."
+  ],
+  "seasonality": "Present all year (kept animals). Breeding season November-May, one cria after about 11.5 months' gestation; births mostly in the morning (species in general).",
+  "conservation_status": "Domestic species; not assessed by IUCN.",
+  "animation_notes": "INTERPRETATION: A loose group of roughly 3-8 animals (the real herd size is unsourced) on the grass of the terraces and plaza lawn. Mostly head-down grazing with slow steps, tail hanging; some lying 'kushed' with legs folded under, chewing cud; ears swivel and the head lifts when people approach. Crias stay within a few metres of the mother and trot in short bursts. Keep them on grass and broad terrace steps, not on wall tops or narrow stairways. Scale: shoulder at about 1.2 m, head at about 1.7-1.8 m, so the head is at an adult visitor's eye level.",
+  "facts": [
+   {
+    "text": "Llamas and alpacas are domesticated animals that appear as attractions in the Machupicchu llaqta and are excluded from the sanctuary's wild-mammal records.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf"
+   },
+   {
+    "text": "Most animal bones excavated at Machu Picchu were llama and alpaca, animals of the roughly 4,000 m puna thought to have been brought to the 2,400 m site for meat and pelts.",
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+   },
+   {
+    "text": "Full-grown height 1.7-1.8 m at the top of the head; weight 130-272 kg; cria birth weight 9-14 kg; gestation about 350 days.",
+    "source": "https://en.wikipedia.org/wiki/Llama"
+   },
+   {
+    "text": "Shoulder height about 1.21 m; mass 130-155 kg; groups of up to 20 led by a dominant male; uses communal dung piles.",
+    "source": "https://animaldiversity.org/accounts/Lama_glama/"
+   },
+   {
+    "text": "All nine research-grade iNaturalist llama records near Machu Picchu fall within the ruins, timed between 08:00 and 17:30.",
+    "source": "https://www.inaturalist.org/taxa/121026"
+   },
+   {
+    "text": "A tour operator states the llamas are government-owned, tended by caretakers with veterinary checks, were reintroduced for visitors and are not descended from Inca-era animals, and that no alpacas are present; it gives no sources.",
+    "source": "https://trexperienceperu.com/blog/machu-picchu-llamas"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/121026",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/35-Art.-Reportes-anotados-de-mamíferos-silvestres-del-Santuario-Histórico-de-Machupicchu.pdf",
+   "https://en.wikipedia.org/wiki/Machu_Picchu",
+   "https://en.wikipedia.org/wiki/Llama",
+   "https://animaldiversity.org/accounts/Lama_glama/",
+   "https://trexperienceperu.com/blog/machu-picchu-llamas",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+  ],
+  "confidence_notes": "GAP: no authoritative source for the herd's size, history or keeper was found (searched Ministry of Culture and Andina material; the master-plan diagnosis copy fetched was truncated before its livestock table). The only detailed claims come from a tour-operator blog that contradicts the Ministry chapter on alpacas, so treat herd details as unverified. One iNaturalist observer calls them feral descendants of Inca animals; nothing fetched supports that. where_seen slugs are inferred from records plotting inside the ruins and from the tour-operator page. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

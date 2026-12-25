@@ -1,0 +1,1759 @@
+[
+  {
+    "slug": "begonia-bracteosa",
+    "common_name": "Shrub begonia (Begonia bracteosa; no established English name)",
+    "scientific_name": "Begonia bracteosa",
+    "inat_taxon_id": 342431,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "The most-recorded plant on this list: 398 research-grade iNaturalist records within 8 km of the citadel (iNaturalist API, read 2026-12-24), spread from the river at Machu Picchu Pueblo up to the citadel and the Sun Gate trail. Independently, Macbride's Flora of Peru (as reproduced by Begonia Base) cites a collection from Machu Picchu at 2,400 m. Evidence for abundance is record counts only.",
+    "where_seen": [
+      "sanctuary-wide",
+      "agricultural-terraces",
+      "aguas-calientes-urubamba-river",
+      "inti-punku-sun-gate",
+      "mandor-gardens",
+      "hiram-bingham-road-forest",
+      "huayna-picchu",
+      "machu-picchu-mountain",
+      "winay-wayna"
+    ],
+    "habitat": "Mountain forests (Flora of Peru via Begonia Base). At Machu Picchu the iNaturalist records sit along forest edges, trail sides and the river corridor.",
+    "elevation_range_m": "1800-2400 (elevations of the Peruvian collections cited in Flora of Peru; not a full range)",
+    "size": {
+      "length_cm": null,
+      "height_cm": 250,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Stems 30-250 cm tall (3-25 dm); leaves 7-13 cm; leaf stalks 3-9 cm; seed capsule 7-14 mm."
+    },
+    "appearance": "An erect, hairless, cane-stemmed begonia that reads as a small shrub. Leaves are broadly ovate and strongly lopsided (set crosswise on the stalk), with a heart-shaped base, an abruptly pointed tip and wavy, finely toothed edges. Flowers are rose-pink with only two tepals in both male and female flowers; the fruit is an unequally three-winged capsule.",
+    "behaviour": [
+      "Non-tuberous species with upright leafy stems, unlike the low tuberous Begonia veitchii that shares the site.",
+      "Leaves are held crosswise on the stem (transversely ovate), which gives the plant a layered, shingled look.",
+      "iNaturalist records near the citadel exist for every month, with the most in May (74) and July (76) and the fewest in February (5) (observation dates reflect when visitors photograph the plant, not a phenology study)."
+    ],
+    "seasonality": "Flowering months were not found in the fetched sources. iNaturalist records near the citadel occur in all 12 months, peaking April-September (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: place as loose clumps 0.5-2 m tall at shaded trail edges, on banks beside the Hiram Bingham footpath and at the forest margin around the terraces, never out on the mown lawns. Cane stems should nod slowly and the big lopsided leaves flutter individually in gusts; small pink flower clusters hang slightly outward from the upper stems. In mist, let water bead and drip from the pointed leaf tips. Present year-round with no dormant season.",
+    "facts": [
+      {
+        "text": "Begonia Base, quoting Macbride's Flora of Peru (1941), describes it as an erect, glabrous, very variable stemmed herb 3-25 dm tall with rose flowers and leaves 7-13 cm long.",
+        "source": "https://www.begoniabase.com/begonia/739"
+      },
+      {
+        "text": "The same record lists Peruvian collections from Cuzco including Machu Picchu at 2,400 m, in mountain forests.",
+        "source": "https://www.begoniabase.com/begonia/739"
+      },
+      {
+        "text": "Moonlight & Fuentes (2022) call it widespread in Peru and rarely collected in northern Bolivia, and note it is the only Bolivian begonia combining two tepals on female flowers with transversely ovate leaves.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/407/1836/6936"
+      },
+      {
+        "text": "398 research-grade iNaturalist records fall within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/342431"
+      }
+    ],
+    "sources": [
+      "https://www.begoniabase.com/begonia/739",
+      "https://journals.rbge.org.uk/ejb/article/download/407/1836/6936",
+      "https://www.inaturalist.org/taxa/342431",
+      "https://api.inaturalist.org/v1/observations?taxon_id=342431&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Description comes from a 1941 flora relayed by a hobbyist database (Begonia Base); no modern monograph page could be fetched (Plazi treatment pages returned only a redirect notice). No flowering season, pollinator or conservation status found. Native (Peru and Bolivia). Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "veitchs-begonia",
+    "common_name": "Veitch's begonia",
+    "scientific_name": "Begonia veitchii (at Machu Picchu chiefly var. machupicchuensis)",
+    "inat_taxon_id": 793871,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "Conspicuous on rock and stonework in the citadel during the rains: 303 research-grade iNaturalist records within 8 km, of which 186 fall within about 450 m of the citadel centre. Tebbitt et al. (2020) describe var. machupicchuensis as a narrow endemic of the Machu Picchu area, with herbarium specimens from the ruins and surrounding slopes at 1,970-2,300 m; they also cite var. veitchii from near Aguas Calientes.",
+    "where_seen": [
+      "agricultural-terraces",
+      "inti-punku-sun-gate",
+      "winay-wayna",
+      "hiram-bingham-road-forest",
+      "mandor-gardens",
+      "machu-picchu-mountain",
+      "huayna-picchu"
+    ],
+    "habitat": "Var. machupicchuensis: open rocky banks, rock fissures, ancient stonework, grassy slopes and primary or secondary forest with Alnus acuminata, Clethra and Podocarpus. Var. veitchii: open, sunny, seasonally dry rocky slopes and cliffs, artificial stonework and rocky stream margins.",
+    "elevation_range_m": "1445-3400 (var. machupicchuensis); 1445-4065 for the species as a whole",
+    "size": {
+      "length_cm": null,
+      "height_cm": 35,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Aerial stem up to 35 cm in var. machupicchuensis (30-40 cm for the species), often nearly stemless; leaf blades 6-10.5 x 11-19 cm; male tepals 1.7-3.1 cm long and 1.5-2 cm wide; fruiting stalk up to 56 cm."
+    },
+    "appearance": "A low tuberous begonia with a few (usually 3-6) round to kidney-shaped leaves, toothed into shallow triangular lobes, the undersides whitish green, green or burgundy. Flowers are held above the leaves on stout stalks. In var. machupicchuensis the flowers are scarlet with tepals that project forward so the flower looks somewhat tubular; in var. veitchii they open flat like a saucer and range from white and pink to orange and scarlet.",
+    "behaviour": [
+      "Grows from fissures in rock faces and old stonework rather than from deep soil; often has no visible stem, just leaves and flower stalks emerging from the crack.",
+      "Flowers are carried on strong erect stalks well clear of the foliage.",
+      "Var. machupicchuensis flowers from September to early March, peaking November to January.",
+      "Near the citadel iNaturalist records collapse to zero in June and July and peak in October (84) and November (83), matching a plant that is above ground and flowering in the wet season (observation dates reflect when visitors photograph the plant, not a phenology study)."
+    ],
+    "seasonality": "Var. machupicchuensis flowers September to early March with a peak November-January; the species as a whole flowers November to early April (Tebbitt et al. 2020). iNaturalist records near the citadel: Sep 49, Oct 84, Nov 83, Dec 40, Jan 20, then single figures to May and none in June-July.",
+    "conservation_status": "No assessment found in the fetched revision; not found on a Red List page.",
+    "animation_notes": "INTERPRETATION: this is the scarlet flower on the Inca walls. Place single plants or groups of 2-5 in joints between stones on shaded or north-facing terrace walls, on boulders and on wet cliff ledges, 10-35 cm tall. Show them only from about September to March; in the dry-season scene (June-July) leave the cracks empty or with a few withered leaves, since the tuber rests. Flowers stand upright on stiff stalks and barely move; the round leaves tremble on their stalks and shed drips after rain. Being scarlet and tubular it would suit a hovering hummingbird visit, but no pollinator was found in the fetched sources, so treat that as unverified.",
+    "facts": [
+      {
+        "text": "Tebbitt et al. (2020) record the species from 1,445 to 4,065 m, which they call the upper altitude limit for the genus Begonia.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/1753/1644"
+      },
+      {
+        "text": "Var. machupicchuensis is described as a narrow endemic near Machu Picchu (La Convención and Urubamba provinces) with scarlet, forward-projecting tepals, flowering September to early March.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/1753/1644"
+      },
+      {
+        "text": "Its habitats include open rocky banks, rock fissures and ancient stonework, and specimens come from the ruins and nearby slopes at about 1,970-2,300 m.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/1753/1644"
+      },
+      {
+        "text": "The species is tuberous and frequently stemless, with bright red tepals and symmetrical leaf blades lacking a distinct tip.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/407/1836/6936"
+      },
+      {
+        "text": "Richard Pearce introduced it to Europe in 1866 from the Andes near Cusco; with B. boliviensis and B. pearcei it was a parent of the garden Begonia x tuberhybrida hybrids.",
+        "source": "https://en.wikipedia.org/wiki/Begonia_veitchii"
+      },
+      {
+        "text": "303 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/793871"
+      }
+    ],
+    "sources": [
+      "https://journals.rbge.org.uk/ejb/article/download/1753/1644",
+      "https://journals.rbge.org.uk/ejb/article/download/407/1836/6936",
+      "https://en.wikipedia.org/wiki/Begonia_veitchii",
+      "https://www.inaturalist.org/taxa/793871",
+      "https://api.inaturalist.org/v1/observations?taxon_id=793871&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Wikipedia gives Pearce's collecting elevation as 3,000-3,700 m, which is narrower than the 1,445-4,065 m in the 2020 taxonomic revision; the revision is preferred. iNaturalist does not separate the two varieties, so the split at the site is inferred from the revision's specimen list. Winter dormancy of the tuber is my inference from the absence of June-July records, not a statement in the sources. No pollinator found. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "fendlers-tillandsia",
+    "common_name": "Fendler's tillandsia",
+    "scientific_name": "Tillandsia fendleri",
+    "inat_taxon_id": 505485,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "Common large bromeliad: 226 research-grade iNaturalist records within 8 km, clustered around the citadel (58), Machu Picchu Pueblo (56) and the forested slope between them (42). Gouda (2012) also lists T. fendleri among the bromeliads growing alongside T. machupicchuensis near Aguas Calientes.",
+    "where_seen": [
+      "agricultural-terraces",
+      "aguas-calientes-urubamba-river",
+      "hiram-bingham-road-forest",
+      "machu-picchu-mountain",
+      "mandor-gardens",
+      "inti-punku-sun-gate"
+    ],
+    "habitat": "Epiphyte (Wikipedia); at Machu Picchu also recorded with rock-dwelling bromeliads on cliffs above the Urubamba (Gouda 2012).",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": 100,
+      "height_cm": 200,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Rosette about 25-60 cm tall with leaves 40-100 cm long and blades 3.5-10 cm wide; flowering stem (scape 30-60 cm plus inflorescence) reaches 0.5 to about 2 m; spikes 10-20 cm long and 2.5-4 cm wide; petals about 4.5 cm."
+    },
+    "appearance": "A big, dense, funnel- or crater-shaped rosette of many pale green strap leaves. From the centre rises an erect stem carrying a loose, twice-branched spray of 10-15 spikes; the bracts are yellowish to orange-red and the petals violet.",
+    "behaviour": [
+      "The many leaves form a dense crater- or funnel-shaped rosette.",
+      "The inflorescence is erect, loosely bipinnate and can be up to about 2 m long, far taller than the rosette.",
+      "Each spike carries 4-17 flowers with violet petals that protrude from yellowish to orange-red floral bracts."
+    ],
+    "seasonality": "Flowering season not found. iNaturalist records near the citadel in all months, most in July (37) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION: seat rosettes 0.5-1 m across in tree forks, on thick mossy branches and on cliff ledges, singly or two or three to a tree. The rosette itself is rigid; only the leaf tips flex in wind. Flowering plants carry a tall, stiff, orange-red branched spike that sways slowly as a whole. In rain and mist the funnel fills, so show water beading in the leaf bases and an occasional overflow drip. A hummingbird probing the violet flowers is plausible but was not found in the fetched sources.",
+    "facts": [
+      {
+        "text": "The Flora of the Guianas treatment gives a dense funnel-shaped rosette of pale green leaves 40-100 cm long and an inflorescence 0.5 to about 2 m long with 10-15 spikes.",
+        "source": "https://portal.cybertaxonomy.org/flora-guianas/cdm_dataportal/taxon/815bc1f3-7494-42ee-80ef-d284612ce275"
+      },
+      {
+        "text": "Floral bracts are yellowish to orange-red and the petals violet, about 4.5 cm long.",
+        "source": "https://portal.cybertaxonomy.org/flora-guianas/cdm_dataportal/taxon/815bc1f3-7494-42ee-80ef-d284612ce275"
+      },
+      {
+        "text": "It is an epiphyte native to the West Indies and South America including Peru and Bolivia, with two recognised varieties.",
+        "source": "https://en.wikipedia.org/wiki/Tillandsia_fendleri"
+      },
+      {
+        "text": "T. fendleri is named among the species growing near T. machupicchuensis on the rock faces by Aguas Calientes.",
+        "source": "https://www.mapress.com/phytotaxa/content/2012/f/p00046p018f.pdf"
+      },
+      {
+        "text": "226 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/505485"
+      }
+    ],
+    "sources": [
+      "https://portal.cybertaxonomy.org/flora-guianas/cdm_dataportal/taxon/815bc1f3-7494-42ee-80ef-d284612ce275",
+      "https://en.wikipedia.org/wiki/Tillandsia_fendleri",
+      "https://www.mapress.com/phytotaxa/content/2012/f/p00046p018f.pdf",
+      "https://www.inaturalist.org/taxa/505485",
+      "https://api.inaturalist.org/v1/observations?taxon_id=505485&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Measurements are from a Guianas flora and describe the species in general, not Machu Picchu plants. No elevation range, flowering season or pollinator was found. The English common name is descriptive, not established. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "machu-picchu-tillandsia",
+    "common_name": "Machu Picchu tillandsia",
+    "scientific_name": "Tillandsia machupicchuensis",
+    "inat_taxon_id": 860953,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "Described from the site in 2012 and reported by its authors as very abundant, growing 'by the thousands' on a steep rock face along the Río Urubamba near Aguas Calientes. 132 research-grade iNaturalist records within 8 km: 65 within about 450 m of the citadel centre and 28 around Machu Picchu Pueblo.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "agricultural-terraces",
+      "hiram-bingham-road-forest",
+      "inti-punku-sun-gate",
+      "machu-picchu-mountain",
+      "huayna-picchu"
+    ],
+    "habitat": "Saxicolous: large rosettes rooted directly on steep granite rock faces above the Urubamba.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "The original description calls the rosettes 'large' but the measurements were not captured in the fetched reading."
+    },
+    "appearance": "Large green rosettes (some plants have red rosettes, and the two colour forms can be mixed on one cliff). A very thick, curved stalk carries the inflorescence out more or less horizontally: a bright red cylinder made of about 20 short spreading branches.",
+    "behaviour": [
+      "Grows on bare rock, not on trees, forming dense colonies of thousands of rosettes on a single cliff.",
+      "The flower spike does not stand upright: a thick curved peduncle holds the bright red cylindrical inflorescence roughly horizontal, away from the rock.",
+      "Green-leaved and red-leaved forms occur together on the same rock face."
+    ],
+    "seasonality": "Flowering season not found. iNaturalist records near the citadel in all months, fairly even (4-18 per month) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: this is a cliff texture more than a single prop. Stud vertical granite faces (river gorge walls, the cliffs below the terraces and on Huayna Picchu) with hundreds of rosettes, mixing green and wine-red individuals, and give a scattering of them a horizontal bright red 'bottle-brush' on a curved stalk. Rosettes are stiff and motionless; only the red spikes should bob slightly. After rain, show water sheeting down the rock between them. Do not hang it from tree branches.",
+    "facts": [
+      {
+        "text": "Gouda (2012, Phytotaxa 46: 10-18) describes large green saxicolous rosettes with a very thick curved peduncle and a more or less horizontal, bright red, cylindrical, twice-branched inflorescence of about 20 short spreading branches.",
+        "source": "https://www.mapress.com/phytotaxa/content/2012/f/p00046p018f.pdf"
+      },
+      {
+        "text": "The paper says it grows by the thousands on a steep rocky face along the Río Urubamba near Aguas Calientes, with green- and red-rosetted forms sometimes mixed.",
+        "source": "https://www.mapress.com/phytotaxa/content/2012/f/p00046p018f.pdf"
+      },
+      {
+        "text": "The abstract places it close to Tillandsia tovarensis and says it is abundant in the area.",
+        "source": "https://research-portal.uu.nl/en/publications/two-new-species-in-tillandsioideae-bromeliaceae-of-machu-picchu-p/"
+      },
+      {
+        "text": "Ochoa (2012) notes that this species and Guzmania inkaterrae were described from the sanctuary in 2012 and that the sanctuary has 45 bromeliad species.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "132 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/860953"
+      }
+    ],
+    "sources": [
+      "https://www.mapress.com/phytotaxa/content/2012/f/p00046p018f.pdf",
+      "https://research-portal.uu.nl/en/publications/two-new-species-in-tillandsioideae-bromeliaceae-of-machu-picchu-p/",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.inaturalist.org/taxa/860953",
+      "https://api.inaturalist.org/v1/observations?taxon_id=860953&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Rosette and leaf measurements, petal colour, type elevation and flowering time were not captured from the description PDF and are left null. The Plazi copy of the treatment returned only a redirect notice. Native; described from this site. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "bolivian-fuchsia",
+    "common_name": "Bolivian fuchsia",
+    "scientific_name": "Fuchsia boliviana",
+    "inat_taxon_id": 54712,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "Frequent shrub of moist edges: 133 research-grade iNaturalist records within 8 km, mainly near the citadel (50) and around Machu Picchu Pueblo (39). Evidence is record counts only; the species is not in the 2021 tree catalogue because it is a shrub.",
+    "where_seen": [
+      "agricultural-terraces",
+      "aguas-calientes-urubamba-river",
+      "hiram-bingham-road-forest",
+      "mandor-gardens",
+      "winay-wayna",
+      "inti-punku-sun-gate",
+      "machu-picchu-mountain"
+    ],
+    "habitat": "Cool mossy Andean forest and moist cloud-forest thickets.",
+    "elevation_range_m": "1800-3000 (one cited source); 600-3000 in another",
+    "size": {
+      "length_cm": null,
+      "height_cm": 400,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub 2-4 m, rarely 6 m (Wikipedia); 3.5-6 m with a stem to 5 cm thick in another source. Flowers 3-7 cm long in drooping clusters up to 20 cm long; berries 10-26 mm."
+    },
+    "appearance": "An open, spreading evergreen shrub with arching branches, large soft-hairy mid-green leaves on red stalks, and long hanging bunches of slender scarlet tubular flowers, followed by small red-purple berries.",
+    "behaviour": [
+      "Flowers hang: they are borne in large drooping clusters (corymbs) up to 20 cm long at the ends of arching, pendulous branches.",
+      "The long tubular flowers are pollinated by hummingbirds in the wild; bees also visit and the plant can self-pollinate.",
+      "Reported to flower through most of the year; flowers and fruit form mainly on the current season's growth.",
+      "The berries are edible and sweetish."
+    ],
+    "seasonality": "Flowers through most of the year according to a horticultural source; Wikipedia's 'late summer and autumn' refers to cultivation. iNaturalist records near the citadel in every month (6-20 per month) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Least Concern (IUCN, as shown on Wikipedia; assessment year not captured).",
+    "animation_notes": "INTERPRETATION: place as a 2-4 m arching shrub at stream gullies, damp trail edges and the forest margin near Machu Picchu Pueblo and below the terraces. The flower bunches should swing like pendulums on thin stalks, with more movement than the leaves. This is a good anchor for a hummingbird animation: a bird hovering below a hanging cluster and probing upward into the tubes, moving flower to flower. Which hummingbird species uses it at Machu Picchu was not sourced. Flowers can be shown in any month.",
+    "facts": [
+      {
+        "text": "Wikipedia describes a medium evergreen shrub 2-4 m (rarely 6 m) tall with scarlet flowers 3-7 cm long in drooping corymbs up to 20 cm long and red petioles; native to southern Peru, Bolivia and northern Argentina.",
+        "source": "https://en.wikipedia.org/wiki/Fuchsia_boliviana"
+      },
+      {
+        "text": "Useful Tropical Plants cites cool mossy Andean forests at 1,800-3,000 m and cloud-forest thickets at 600-3,000 m, and says the tubular flowers are hummingbird-pollinated in the wild.",
+        "source": "https://tropical.theferns.info/viewtropical.php?id=Fuchsia+boliviana"
+      },
+      {
+        "text": "The same source reports it was a traditional fruit plant of the Andes and that the juicy berry is up to 25 mm long.",
+        "source": "https://tropical.theferns.info/viewtropical.php?id=Fuchsia+boliviana"
+      },
+      {
+        "text": "133 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/54712"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fuchsia_boliviana",
+      "https://tropical.theferns.info/viewtropical.php?id=Fuchsia+boliviana",
+      "https://www.inaturalist.org/taxa/54712",
+      "https://api.inaturalist.org/v1/observations?taxon_id=54712&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Sources are Wikipedia and a horticultural compilation; no monograph page was fetched (the Smithsonian Onagraceae page returned a different species). The two elevation ranges differ. Hummingbird pollination is stated generally, with no species named and nothing specific to Machu Picchu. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "andean-firebush",
+    "common_name": "Andean firebush",
+    "scientific_name": "Oreocallis grandiflora",
+    "inat_taxon_id": 858314,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "66 research-grade iNaturalist records within 8 km; the largest cluster (26) lies on the upper slopes south-east of the citadel around the Sun Gate trail, with 14 near the citadel. The 2021 tree catalogue of the sanctuary lists a voucher at 3,000-3,400 m.",
+    "where_seen": [
+      "inti-punku-sun-gate",
+      "agricultural-terraces",
+      "mandor-gardens",
+      "machu-picchu-mountain"
+    ],
+    "habitat": "Semi-deciduous valley forest, evergreen upper montane forest and sclerophyllous forest; tolerant of disturbance (species in general, Ecuador and Peru).",
+    "elevation_range_m": "1200-3800 (species); 3000-3400 for the sanctuary voucher",
+    "size": {
+      "length_cm": null,
+      "height_cm": 600,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub or tree to about 6 m. Leaves usually 4.8-12.7 cm long (rarely to 21.5 cm) and 1.6-3.4 cm wide. Flower heads usually 7-17.5 cm long (rarely to 38 cm)."
+    },
+    "appearance": "A shrub or small tree with simple, untoothed leaves spiralling round the twigs; young leaves are densely rusty-hairy, older ones smooth. At the branch tips it carries dense heads of narrow flowers whose segments are fused into a tube for most of their length; flowers may be white, pink, yellow or red.",
+    "behaviour": [
+      "Flower heads are terminal, borne at the ends of the branches.",
+      "Flowering is apparently continuous through the year.",
+      "By day the flowers are visited by hummingbirds: at least 14 species are reported, including tyrian metaltail (Metallura tyrianthina), shining sunbeam (Aglaeactis cupripennis) and rainbow starfrontlet (Coeligena iris); these observations are from Ecuador.",
+      "At night in southern Ecuador the flowers are visited by Geoffroy's tailless bat (Anoura geoffroyi) and an Andean mouse (Microryzomys altissimus)."
+    ],
+    "seasonality": "Flowering apparently year-round (Wikipedia). iNaturalist records near the citadel in every month, most in September (15) and July (10) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: place as a 2-5 m open shrub on sunny, scrubby slopes along the Sun Gate trail and the upper path to Machu Picchu Mountain, not in deep forest. The dense flower heads at the branch tips should move little; leaves flicker. Use it as a hummingbird station: one bird at a time hovering at the brush, darting off and returning, with a second bird occasionally chasing it away. The species list above is from Ecuador, so pick a hummingbird that the wildlife pack confirms for Machu Picchu. A dusk scene could show a small nectar bat making a brief hovering visit.",
+    "facts": [
+      {
+        "text": "Oreocallis has a single species, O. grandiflora, native to the mountains of Peru and Ecuador, reaching about 6 m with flower heads usually 7-17.5 cm long in white, pink, yellow or red.",
+        "source": "https://en.wikipedia.org/wiki/Oreocallis"
+      },
+      {
+        "text": "It grows from 1,200 to 3,800 m, tolerates disturbance and appears to flower all year.",
+        "source": "https://en.wikipedia.org/wiki/Oreocallis"
+      },
+      {
+        "text": "At least 14 hummingbird species visit by day, and a nectar bat and an Andean mouse visit at night in southern Ecuador.",
+        "source": "https://en.wikipedia.org/wiki/Oreocallis"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue it for the Machu Picchu sanctuary with a voucher at 3,000-3,400 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "66 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/858314"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oreocallis",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.inaturalist.org/taxa/858314",
+      "https://api.inaturalist.org/v1/observations?taxon_id=858314&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Morphology and pollinators come from Wikipedia and from studies in Ecuador, not Machu Picchu. Flower colour at Machu Picchu was not sourced. The catalogue voucher (3,000-3,400 m) is higher than the Sun Gate trail (about 2,650-2,750 m) where the iNaturalist cluster lies; both are within the species' range. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "urubamba-centropogon",
+    "common_name": "Urubamba centropogon",
+    "scientific_name": "Centropogon urubambae",
+    "inat_taxon_id": 857404,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "62 research-grade iNaturalist records within 8 km, mostly on the forested slope between the river and the citadel (18), near the citadel (11) and along the railway downstream (10). A photo set on Plantarium shows it beside the railway trail in Urubamba province and at the Jardines de Mandor in October 2019. Evidence is photographs and record counts only.",
+    "where_seen": [
+      "hiram-bingham-road-forest",
+      "mandor-gardens",
+      "agricultural-terraces",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Humid montane forest edge along trails and the railway (from photo localities); no published habitat statement was found.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurements found in fetched sources."
+    },
+    "appearance": "A member of the bellflower family, subfamily Lobelioideae. No description of the flower colour, shape or plant size could be fetched for this species; see confidence notes.",
+    "behaviour": [
+      "Photographed growing at trail edges and on tree branches beside the railway line near Machu Picchu.",
+      "A Centropogon not identified to species was recorded on the Huayna Picchu trail at 2,300-2,490 m as an epiphytic, scrambling herb (specimen record from photographs only); it may or may not be this species."
+    ],
+    "seasonality": "Not found. iNaturalist records near the citadel in every month (2-9 per month) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION, LOW CONFIDENCE: no sourced description was obtained, so model this plant directly from the licensed photographs in the image pack rather than from these notes. Based on placement of records, put it scrambling through shrubs and over low branches at the forest edge beside the Hiram Bingham footpath and the railway. Centropogon flowers are generally tubular and bird-visited, but that is a genus-level expectation I could not source for this species.",
+    "facts": [
+      {
+        "text": "Plantarium lists it in Lobeliaceae (Campanulaceae), states that it is endemic to Peru, and hosts photographs taken in Urubamba province on 19-20 October 2019 beside a railway trail and at the Jardines de Mandor near Machu Picchu.",
+        "source": "https://www.plantarium.ru/lang/en/page/view/item/114321.html"
+      },
+      {
+        "text": "Wikipedia's genus page lists Centropogon urubambae E.Wimm. among 212 accepted species ranging from central Mexico to Bolivia and south-east Brazil.",
+        "source": "https://en.wikipedia.org/wiki/Centropogon"
+      },
+      {
+        "text": "A Centropogon sp. (not determined to species) is recorded from the trail to Huayna Picchu and the Gran Caverna at 2,300-2,490 m as an epiphytic scandent herb.",
+        "source": "https://atrium.andesamazon.org/collection_display_info.php?id=36691"
+      },
+      {
+        "text": "Ochoa (2012) counts 30 species of Campanulaceae in the sanctuary.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "62 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/857404"
+      }
+    ],
+    "sources": [
+      "https://www.plantarium.ru/lang/en/page/view/item/114321.html",
+      "https://en.wikipedia.org/wiki/Centropogon",
+      "https://atrium.andesamazon.org/collection_display_info.php?id=36691",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.inaturalist.org/taxa/857404",
+      "https://api.inaturalist.org/v1/observations?taxon_id=857404&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "MAJOR GAP: no botanical description (height, leaves, flower colour and size, season, pollinator) could be fetched. The Peruvian red-list chapter on endemic Campanulaceae that I fetched does not include this species, which sits awkwardly with Plantarium's 'endemic to Peru' statement; endemism is therefore unconfirmed. The task brief suggests a hummingbird link, but I found no source for it. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "andean-azalea-bejaria",
+    "common_name": "Andean azalea (Bejaria)",
+    "scientific_name": "Bejaria aestuans",
+    "inat_taxon_id": 284971,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "pegajosa",
+        "language": "Spanish",
+        "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+      },
+      {
+        "name": "pegamoscos",
+        "language": "Spanish",
+        "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+      },
+      {
+        "name": "flor de mayo",
+        "language": "Spanish",
+        "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+      }
+    ],
+    "status_at_machu_picchu": "38 research-grade iNaturalist records within 8 km, concentrated on the upper slopes: about 13 around the Sun Gate trail, 5 on Huayna Picchu and 4 on the Machu Picchu Mountain side. The 2021 tree catalogue lists a sanctuary voucher at 2,500-2,840 m.",
+    "where_seen": [
+      "inti-punku-sun-gate",
+      "huayna-picchu",
+      "machu-picchu-mountain",
+      "agricultural-terraces"
+    ],
+    "habitat": "Montane scrub and forest edge on exposed slopes (from where records fall); the monograph page gives no general habitat statement.",
+    "elevation_range_m": "2500-2840 for the sanctuary voucher; full range not captured",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub or tree 1-15 m tall across its range. Leaves 1.5-8 cm long and 0.7-2.5 cm wide; petals mostly 12-27.5 mm long; flower clusters of 5-14 flowers."
+    },
+    "appearance": "A shrub (sometimes a small tree) with grey or dark brown bark and leathery, elliptic leaves. Clusters of 5-14 open bell-shaped to spreading flowers, usually with seven petals, pink to white or sometimes red, stand at the branch ends; several parts of the plant carry bristly gland-tipped hairs.",
+    "behaviour": [
+      "Flowers are borne in racemes at the branch tips or in upper leaf axils, with stamens about as long as the petals.",
+      "Bees are the recorded visitors: the monograph author saw honey bees and another bee at the flowers in Ecuador and Venezuela.",
+      "The plant bears gland-tipped hairs; in Venezuela the flowers are reportedly used to catch flies, and two of its Spanish names translate roughly as 'sticky' and 'fly-catcher'."
+    ],
+    "seasonality": "Not stated in the monograph. iNaturalist records near the citadel cluster in November-February (Nov 8, Dec 5, Jan 4, Feb 7) with none in June or August (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: place as a 1-3 m twiggy shrub on open, rocky upper slopes and ridge-top scrub (Sun Gate trail, Huayna Picchu, upper Machu Picchu Mountain trail). Flowers face outward and upward in loose bunches and quiver in wind. Animate bees, not hummingbirds, working the open flowers. A small insect stuck to the gummy flower stalks would be a true-to-life close-up detail. Best shown in flower in the wet-season scenes (Nov-Feb), though that timing rests only on iNaturalist dates.",
+    "facts": [
+      {
+        "text": "Flora Neotropica (Luteyn et al. 1995) describes a shrub or tree 1-15 m tall with leathery elliptic leaves, 5-14-flowered racemes and pink to white, sometimes red, corollas with petals mostly 12-27.5 mm long.",
+        "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+      },
+      {
+        "text": "The same treatment reports bees as flower visitors and a range from Mexico to Bolivia including Peru.",
+        "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+      },
+      {
+        "text": "It records the wood being used as fuel in Peru and the species being reported as toxic to cattle there.",
+        "source": "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue it for the sanctuary with a voucher at 2,500-2,840 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "38 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/284971"
+      }
+    ],
+    "sources": [
+      "https://sweetgum.nybg.org/science/world-flora/monographs-details/?irn=13920",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.inaturalist.org/taxa/284971",
+      "https://api.inaturalist.org/v1/observations?taxon_id=284971&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "The local names are from a range-wide list in the monograph and are not confirmed as the names used around Machu Picchu. No overall elevation range or flowering season was captured. The task brief groups this with hummingbird flowers, but the only sourced visitors are bees. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "weberbauers-puya",
+    "common_name": "Weberbauer's puya",
+    "scientific_name": "Puya weberbaueri",
+    "inat_taxon_id": 847365,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "33 research-grade iNaturalist records within 8 km, 19 of them within about 450 m of the citadel centre and 5 on Huayna Picchu, which fits a plant of the rock outcrops and cliffs around the ruins. The 2022 synopsis of Puya in Cusco lists it for Urubamba province. Evidence at the site is record counts only.",
+    "where_seen": [
+      "agricultural-terraces",
+      "huayna-picchu",
+      "inti-punku-sun-gate"
+    ],
+    "habitat": "Terrestrial bromeliad (genus-level statement); at Machu Picchu recorded on the rocky ground around the citadel and Huayna Picchu. No habitat statement specific to the species was found.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurements for this species were found. For scale only: Wikipedia says most Puya species have flower spikes 1-4 m tall."
+    },
+    "appearance": "A robust ground-growing rosette. The flowering stem carries a branched inflorescence that is loose at the base, with cone-like (strobiliform) spikes covered in white woolly hair, from which greenish to blue-green flowers emerge.",
+    "behaviour": [
+      "Polycarpic: the rosette flowers repeatedly rather than dying after one flowering, unlike many puyas.",
+      "The spikes are densely white-woolly, so the inflorescence reads as pale and felted with small green-blue flowers.",
+      "Half of the iNaturalist records near the citadel are from October-December (Nov 12 of 33) (observation dates reflect when visitors photograph the plant, not a phenology study)."
+    ],
+    "seasonality": "Flowering season not stated in the fetched synopsis. iNaturalist records peak in November (12 of 33), with 4 each in September, October and December.",
+    "conservation_status": "No status listed in the 2022 Cusco synopsis; not found elsewhere.",
+    "animation_notes": "INTERPRETATION: place single rosettes or small groups on rocky outcrops, cliff tops and steep unmown banks around the citadel and on Huayna Picchu, not on walls and not in forest shade. Rosettes are stiff and static. In the wet-season scene add a thick woolly-white branched flower stalk above some rosettes with small blue-green flowers; it should move only as a rigid mast in strong gusts. Puyas are often visited by hummingbirds, but that was not sourced for this species. Height is unsourced, so scale from the photographs.",
+    "facts": [
+      {
+        "text": "Hinojosa-Talavera & Ochoa-Estrada (2022) describe it as a robust polycarpic rosette with a compound inflorescence loose at the base, cone-like spikes with white woolly indumentum and greenish to blue-green flowers.",
+        "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/214/475/1482"
+      },
+      {
+        "text": "The same synopsis gives its range as Bolivia and Peru (not endemic) and lists Urubamba among the Cusco provinces where it occurs; the type is from Sandia, Puno.",
+        "source": "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/214/475/1482"
+      },
+      {
+        "text": "Wikipedia places it in Puya subgenus Puyopsis, native to Bolivia and Peru.",
+        "source": "https://en.wikipedia.org/wiki/Puya_weberbaueri"
+      },
+      {
+        "text": "Puya species are terrestrial; many are monocarpic, and most have flower spikes 1-4 m tall.",
+        "source": "https://en.wikipedia.org/wiki/Puya_(plant)"
+      },
+      {
+        "text": "33 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/847365"
+      }
+    ],
+    "sources": [
+      "https://revistas.unamad.edu.pe/index.php/gentryana/article/download/214/475/1482",
+      "https://en.wikipedia.org/wiki/Puya_weberbaueri",
+      "https://en.wikipedia.org/wiki/Puya_(plant)",
+      "https://www.inaturalist.org/taxa/847365",
+      "https://api.inaturalist.org/v1/observations?taxon_id=847365&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "No height, leaf size, elevation range or pollinator found for the species. The Cusco synopsis notes an unresolved woolly Puya morphotype that resembles P. weberbaueri, so some iNaturalist identifications may be uncertain. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "pisonay-coral-tree",
+    "common_name": "Pisonay (Brazilian coral tree)",
+    "scientific_name": "Erythrina falcata",
+    "inat_taxon_id": 479632,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "pisonay",
+        "language": "Quechua",
+        "source": "https://es.wikipedia.org/wiki/Erythrina_falcata"
+      },
+      {
+        "name": "ceibo de monte",
+        "language": "Spanish",
+        "source": "https://es.wikipedia.org/wiki/Erythrina_falcata"
+      }
+    ],
+    "status_at_machu_picchu": "A large tree of the valley floor and lower slopes: 19 research-grade iNaturalist records within 8 km, scattered between the river, Machu Picchu Pueblo and the citadel margins. Wikipedia's sanctuary article names pisonay among the characteristic trees, and the 2021 tree catalogue lists a voucher at 2,000 m.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens",
+      "hiram-bingham-road-forest",
+      "agricultural-terraces"
+    ],
+    "habitat": "Semi-deciduous forest on very moist to seasonally flooded alluvial soils at the foot of slopes; both primary forest and second growth (species in general).",
+    "elevation_range_m": "1000-3000 (species, 'commonly'); 2000 for the sanctuary voucher",
+    "size": {
+      "length_cm": null,
+      "height_cm": 3000,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "10-30 m tall (Spanish Wikipedia) or 20-30 m (Useful Tropical Plants), trunk 35-90 cm thick. Leaflets 3-15 cm long and 2-10 cm wide on a 7-15 cm stalk; flower clusters 10-30 cm long; pods 10-25 cm."
+    },
+    "appearance": "A tall, spiny, deciduous tree with a cylindrical grey-barked trunk and an open rounded crown. Leaves are three-parted (trifoliate). Flowers are in racemes 10-30 cm long of about ten flowers, each 2-3.5 cm wide with one large petal and four narrow ones; dark brown pods follow.",
+    "behaviour": [
+      "Deciduous, with an open, globose crown; fast-growing.",
+      "Flowers are adapted to birds; the nectar is reported to attract parrots and parakeets, and insects also visit.",
+      "Favours very moist to seasonally flooded alluvial soils at the base of hillsides."
+    ],
+    "seasonality": "Flowering months were not stated in the fetched pages. The 19 iNaturalist records near the citadel fall between June and December (Jul 5, Sep 6, Nov 4), with none January-May (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: use as an emergent landmark tree 15-25 m tall on the river terraces at Machu Picchu Pueblo and Mandor and on the lowest part of the Hiram Bingham slope. In the dry-season scene (Jul-Sep) show it partly leafless with flower clusters and noisy bird traffic, such as a small flock of parakeets clambering among the flowers, which the image pack should confirm; in the wet season show it in full leaf. The whole crown sways slowly; trifoliate leaves flutter. Flower colour is not sourced here (the genus name means red), so take it from photographs.",
+    "facts": [
+      {
+        "text": "Spanish Wikipedia gives a tree 10-30 m tall with a cylindrical trunk 35-80 cm across, trifoliate leaves and racemes 10-30 cm long of flowers 2-3.5 cm wide, and lists pisonay and ceibo de monte among its names.",
+        "source": "https://es.wikipedia.org/wiki/Erythrina_falcata"
+      },
+      {
+        "text": "Useful Tropical Plants describes a spiny deciduous tree 20-30 m tall with an open globose crown, commonly at 1,000-3,000 m, whose bird-adapted flowers attract parrots and parakeets.",
+        "source": "https://tropical.theferns.info/viewtropical.php?id=Erythrina+falcata"
+      },
+      {
+        "text": "English Wikipedia gives its native range as Argentina, Bolivia, Brazil, Paraguay and Peru and calls it attractive to birds.",
+        "source": "https://en.wikipedia.org/wiki/Erythrina_falcata"
+      },
+      {
+        "text": "The sanctuary article names pisonay (Erythrina falcata) among the area's trees.",
+        "source": "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue it for the sanctuary at 2,000 m, alongside Erythrina edulis at 2,200 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "19 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/479632"
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Erythrina_falcata",
+      "https://tropical.theferns.info/viewtropical.php?id=Erythrina+falcata",
+      "https://en.wikipedia.org/wiki/Erythrina_falcata",
+      "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.inaturalist.org/taxa/479632",
+      "https://api.inaturalist.org/v1/observations?taxon_id=479632&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Flower colour and flowering season are not stated in the fetched pages. Height and trunk figures differ slightly between the two compilations. 'Pisonay' is given as a common name without a language; I have labelled it Quechua by assumption. Erythrina edulis also occurs in the sanctuary and could be confused with it. Native to Peru. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "tacuna-cecropia",
+    "common_name": "Tacuna cecropia",
+    "scientific_name": "Cecropia tacuna",
+    "inat_taxon_id": 533807,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "A montane cecropia that the genus specialist C.C. Berg records specifically from Machu Picchu. 24 research-grade iNaturalist records within 8 km, most around Machu Picchu Pueblo and the river (7) and the citadel margins (4). The 2021 tree catalogue lists a sanctuary voucher at 1,679 m.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "agricultural-terraces",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "Montane forest; like other cecropias, a tree of gaps, landslides and edges (the gap-pioneer role is a general genus trait, not stated in the fetched pages).",
+    "elevation_range_m": "1800-2800 (Berg 2002); sanctuary voucher at 1679",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Tree height and leaf diameter for this species were not in the fetched pages. The leaf blade has 10-18 segments, each mid-segment with 15-35 pairs of side veins."
+    },
+    "appearance": "A cecropia: a sparsely branched tree with hollow, ringed stems, usually stilt roots, and big umbrella-like leaves attached to the stalk at the centre and divided into 10-18 radiating segments, rough to the touch above. Flowers are in finger-like clusters of spikes that emerge from a sheathing bract.",
+    "behaviour": [
+      "Unlike most lowland cecropias, this species is not ant-inhabited (non-myrmecophytic).",
+      "Leaves are arranged in spirals at the branch ends, each leaving a ring scar when its large stipule falls.",
+      "Trees are either male or female (dioecious), with spikes held in finger-like bunches."
+    ],
+    "seasonality": "Not found. iNaturalist records near the citadel from February to November, none in December-January or May (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: place as scattered slender trees breaking the canopy line on landslide scars, road cuts and the riverbank near Machu Picchu Pueblo and on the lower Hiram Bingham slope. The giant palmate leaves are the signature movement: in wind each leaf flips to show a paler underside and the whole umbrella rocks on its long stalk; in still mist they hang flat and drip from the segment tips. Do not add ant trails on the trunk for this species. Size is unsourced, so scale from photographs.",
+    "facts": [
+      {
+        "text": "Berg (2002, Caldasia 24: 229-238) treats C. tacuna as an Andean endemic of Peru from San Martín to Cuzco, montane at 1,800-2,800 m, non-myrmecophytic, and notes that it occurs at Machu Picchu.",
+        "source": "https://revistas.unal.edu.co/index.php/cal/article/download/39411/41302/175380"
+      },
+      {
+        "text": "His key places it among species with 10-18 leaf segments and a more or less rough upper leaf surface.",
+        "source": "https://revistas.unal.edu.co/index.php/cal/article/download/39411/41302/175380"
+      },
+      {
+        "text": "Cecropia as a genus comprises dioecious trees, usually stilt-rooted, with hollow internodes, spirally arranged peltate leaves with radiating veins and finger-like clusters of spikes.",
+        "source": "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=19169"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue three cecropias for the sanctuary: C. polystachya (2,500 m), C. strigosa (2,358 m) and C. tacuna (1,679 m).",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "24 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/533807"
+      }
+    ],
+    "sources": [
+      "https://revistas.unal.edu.co/index.php/cal/article/download/39411/41302/175380",
+      "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=19169",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.inaturalist.org/taxa/533807",
+      "https://api.inaturalist.org/v1/observations?taxon_id=533807&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "No species-level height or leaf size was obtained (the Flora Neotropica species page could not be located). Two other cecropias occur in the sanctuary and are easily confused in photographs. The catalogue voucher at 1,679 m is slightly below Berg's 1,800 m lower limit. No English common name is established. Native and endemic to Peru according to Berg. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "angels-trumpet",
+    "common_name": "Angel's trumpet",
+    "scientific_name": "Brugmansia arborea",
+    "inat_taxon_id": 126914,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "21 research-grade iNaturalist records within 8 km, around the citadel margins (8) and Machu Picchu Pueblo (4). The 2021 tree catalogue lists it for the sanctuary at 2,200 m, together with Brugmansia sanguinea. Because the IUCN classes the species as Extinct in the Wild, plants here are best treated as cultivated or persisting from cultivation rather than truly wild.",
+    "where_seen": [
+      "agricultural-terraces",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Andean slopes at 2,000-3,000 m with 400-1,400 mm of rain a year; the hardiest angel's trumpet for cold and drought. Around settlements and paths at Machu Picchu.",
+    "elevation_range_m": "2000-3000",
+    "size": {
+      "length_cm": 17,
+      "height_cm": 700,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Shrub or small tree to 7 m. Flowers 12-17 cm long, the shortest in the genus. Fruit egg-shaped, about 6 cm long and 4.5 cm wide."
+    },
+    "appearance": "An evergreen shrub or small tree with ovate, coarsely toothed leaves; leaves, young shoots and flower stalks are covered in fine white down. The trumpet flowers are white to ivory or cream, 12-17 cm long, and held nodding to almost horizontal rather than hanging straight down. The calyx is very long, slit down one side and reaches nearly to the mouth of the trumpet.",
+    "behaviour": [
+      "Flowers nod or sit nearly horizontal; they are not fully pendulous like most other angel's trumpets.",
+      "Flowers are produced almost continuously in small numbers instead of in big flushes.",
+      "The scent strengthens in the evening and the flowers are usually pollinated by moths."
+    ],
+    "seasonality": "Flowers almost continuously through the year (Wikipedia). iNaturalist records near the citadel are spread thinly across almost every month.",
+    "conservation_status": "Extinct in the Wild (IUCN 2014, as cited on Wikipedia; the iNaturalist taxon record also shows EW).",
+    "animation_notes": "INTERPRETATION: place one or two shrubs 2-4 m tall beside buildings, garden edges and path sides at Machu Picchu Pueblo and along the lower trails, not in closed forest. A few white trumpets at a time, held outward and slightly down, swinging gently from the stalk. A dusk scene could show a large hawkmoth hovering at a trumpet, since moth pollination and evening scent are sourced, though no moth species is. Label it as a cultivated or persisting plant.",
+    "facts": [
+      {
+        "text": "Wikipedia describes an evergreen shrub or small tree to 7 m with white to cream, strongly fragrant trumpet flowers 12-17 cm long that are nodding to sub-horizontal.",
+        "source": "https://en.wikipedia.org/wiki/Brugmansia_arborea"
+      },
+      {
+        "text": "It flowers almost continuously in small numbers, its fragrance is strongest in the evening and it is usually moth-pollinated.",
+        "source": "https://en.wikipedia.org/wiki/Brugmansia_arborea"
+      },
+      {
+        "text": "The IUCN lists it as Extinct in the Wild (assessment cited as 2014); the Wikipedia article is flagged for contradicting itself on this, since it also gives a native range in the Andes from southern Colombia to northern Chile at 2,000-3,000 m.",
+        "source": "https://en.wikipedia.org/wiki/Brugmansia_arborea"
+      },
+      {
+        "text": "Monteagudo et al. (2021) list Brugmansia arborea and B. sanguinea for the sanctuary, both at 2,200 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "21 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/126914"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brugmansia_arborea",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.inaturalist.org/taxa/126914",
+      "https://api.inaturalist.org/v1/observations?taxon_id=126914&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Native-or-introduced is genuinely unclear: Andean in origin, but assessed as no longer existing in the wild, so the Machu Picchu plants are probably cultivated or escaped. No source was found on whether site managers regard it as planted. Photographs labelled B. arborea are often other white Brugmansia species or hybrids. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "banana-passionflower-mixta",
+    "common_name": "Banana passionflower (Passiflora mixta)",
+    "scientific_name": "Passiflora mixta",
+    "inat_taxon_id": 51449,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "curuba de monte",
+        "language": "Spanish",
+        "source": "https://en.wikipedia.org/wiki/Passiflora_mixta"
+      },
+      {
+        "name": "taxo",
+        "language": "Spanish",
+        "source": "https://en.wikipedia.org/wiki/Passiflora_mixta"
+      }
+    ],
+    "status_at_machu_picchu": "44 research-grade iNaturalist records within 8 km; the main cluster (18) is on the slopes around the Sun Gate trail, with others near the citadel (6) and Wiñay Wayna (5). Evidence is record counts only.",
+    "where_seen": [
+      "inti-punku-sun-gate",
+      "agricultural-terraces",
+      "winay-wayna"
+    ],
+    "habitat": "Forest edges and margins; tolerant of disturbance and commoner in drier, lower sites than related passionflowers.",
+    "elevation_range_m": "1700-3700",
+    "size": {
+      "length_cm": 15,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "A climbing vine; stem length not given. The floral tube is 7-15 cm long. Stipules 6-20 mm long."
+    },
+    "appearance": "A perennial climbing vine with five-angled stems and three-lobed leaves. The flower is a long, narrow tube 7-15 cm long ending in a bell of pink to orange-red petals.",
+    "behaviour": [
+      "Flowers are held half-hanging, horizontal or upright depending on the length of the flower stalk.",
+      "Each flower stays open for 3 to 5 days.",
+      "The very long floral tube is associated with the sword-billed hummingbird (Ensifera ensifera), whose bill is longer than its body; Wikipedia marks this claim as needing a better citation.",
+      "Fruits usually stay green when ripe, occasionally turning yellow."
+    ],
+    "seasonality": "Not stated. iNaturalist records near the citadel fall mainly from March to August, peaking in June (9) and July (11), with none in December-January (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: drape it over shrubs and small trees at sunny forest edges along the Sun Gate trail and the last stretch of the Inca Trail, with tendrils and three-lobed leaves and a few long pink tubes sticking out sideways or dangling. The tubes swing as rigid rods from their stalks. The showpiece animation is a sword-billed hummingbird hovering well back from the flower and sliding its bill up the tube, but only use it if the wildlife pack confirms that bird for these trails.",
+    "facts": [
+      {
+        "text": "Wikipedia describes a perennial vine with three-lobed leaves and pink to orange-red flowers whose floral tube is 7-15 cm long, growing at forest edges from 1,700 to 3,700 m from Venezuela to Bolivia.",
+        "source": "https://en.wikipedia.org/wiki/Passiflora_mixta"
+      },
+      {
+        "text": "The flowers may be half-pendent, horizontal or erect and stay open 3-5 days; the sword-billed hummingbird is named as pollinator, with a citation-quality flag.",
+        "source": "https://en.wikipedia.org/wiki/Passiflora_mixta"
+      },
+      {
+        "text": "44 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/51449"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Passiflora_mixta",
+      "https://www.inaturalist.org/taxa/51449",
+      "https://api.inaturalist.org/v1/observations?taxon_id=51449&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Single descriptive source (Wikipedia), which itself flags the pollinator citation. The Spanish names are from Colombia and Ecuador and may not be the ones used in Cusco. Other long-tubed passionflowers of the same group grow in the region and are confusable in photographs. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "chamaedorea-understorey-palm",
+    "common_name": "Understorey chamaedorea palm",
+    "scientific_name": "Chamaedorea pinnatifrons",
+    "inat_taxon_id": 206288,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "27 research-grade iNaturalist records within 8 km, almost all low down: on the forested slope between the river and the citadel (10), around Machu Picchu Pueblo (9) and along the railway downstream (3), with a single record near the citadel. It is not in the 2021 tree catalogue, which lists the palms Ceroxylon pityrophyllum and Geonoma undata instead; Ochoa (2012) counts four palm species in the sanctuary.",
+    "where_seen": [
+      "hiram-bingham-road-forest",
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens"
+    ],
+    "habitat": "Shaded understorey of wet forest (Kew: grows primarily in the wet tropical biome).",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": 450,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to about 4-4.5 m tall with a single cane-like stem 0.5-3 cm thick; 4-10 leaves each 0.8-1.5 m long; leaflets 15-40 cm long and 2.5-12 cm wide; fruit up to about 2 cm. Stem and leaf figures are from a low-quality compilation."
+    },
+    "appearance": "A small, slender, single-stemmed palm with a thin cane-like stem, sometimes leaning and often propped on stilt roots, topped by a few feather-shaped leaves with broad lance-shaped leaflets. The flower stalks are described as bright orange to cream and hang under the weight of small berries that ripen yellow, orange or red and finally black.",
+    "behaviour": [
+      "Solitary and slender, growing in the shade beneath the canopy rather than reaching it.",
+      "Stems are erect but sometimes lean or lie along the ground; stilt roots are frequent.",
+      "The fruiting stalk becomes pendulous when heavy with fruit."
+    ],
+    "seasonality": "Not found. iNaturalist records near the citadel are few and peak in October (7) and November (6) (observation dates reflect when visitors photograph the plant, not a phenology study).",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: use as understorey dressing in the dark forest along the Hiram Bingham footpath and the river trails: single thin-stemmed palms 1.5-4 m tall, a few per scene, under taller trees. Fronds lift and fall slowly as whole units in light air and drip steadily in mist; individual leaflets twist. Add a hanging orange fruit stalk with dark berries to one plant in ten. Keep it out of the open citadel and the high trails, where records are lacking.",
+    "facts": [
+      {
+        "text": "Kew's Plants of the World Online gives a native range from central Mexico to southern tropical America, including Peru, and calls it a shrub or tree of the wet tropical biome.",
+        "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665826-1"
+      },
+      {
+        "text": "Encyclopedia of Life states that individuals can grow to 4.5 m.",
+        "source": "https://eol.org/pages/1091015"
+      },
+      {
+        "text": "An unattributed compilation describes a solitary stem to 4 m tall and 0.5-3 cm thick, often with stilt roots, 4-10 leaves 0.8-1.5 m long and fruit ripening yellow, orange or red and then black.",
+        "source": "https://www.earth.com/plant-encyclopedia/Angiosperms/Arecaceae/chamaedorea-pinnatifrons/en/"
+      },
+      {
+        "text": "Monteagudo et al. (2021) do not list Chamaedorea among the sanctuary's trees; their palms are Ceroxylon pityrophyllum (2,653 m) and Geonoma undata (2,200 m).",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "27 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/206288"
+      }
+    ],
+    "sources": [
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665826-1",
+      "https://eol.org/pages/1091015",
+      "https://www.earth.com/plant-encyclopedia/Angiosperms/Arecaceae/chamaedorea-pinnatifrons/en/",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.inaturalist.org/taxa/206288",
+      "https://api.inaturalist.org/v1/observations?taxon_id=206288&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Weakest-sourced entry for morphology: the detailed measurements come from an unattributed, partly garbled web compilation and should be replaced by a palm monograph (Palmweb, Henderson or Hodel) if one can be accessed; Palmpedia was behind a sign-in. No elevation range found. Presence at Machu Picchu rests on iNaturalist identifications only. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "graceful-fern-niphidium",
+    "common_name": "Graceful fern (strap fern)",
+    "scientific_name": "Niphidium crassifolium",
+    "inat_taxon_id": 132176,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "20 research-grade iNaturalist records within 8 km, thinly spread from the railway downstream to the Sun Gate and Machu Picchu Mountain trails and the citadel area. Evidence is record counts only.",
+    "where_seen": [
+      "mandor-gardens",
+      "machu-picchu-mountain",
+      "inti-punku-sun-gate",
+      "agricultural-terraces",
+      "sanctuary-wide"
+    ],
+    "habitat": "Mostly an epiphyte on tree trunks and in canopies; occasionally on rocks or on the ground, particularly at higher altitude.",
+    "elevation_range_m": "Wikipedia says up to 1100, which conflicts with its presence at Machu Picchu (about 2,000 m and above); treat as unknown",
+    "size": {
+      "length_cm": 85,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Fronds 13-85 cm long and 3-5 cm wide (width measured dry)."
+    },
+    "appearance": "A tuft of undivided (simple) fronds rising from a rhizome wrapped in a basket of fine rootlets covered with dark reddish-brown scales. The underside of the outer half of each frond carries large round spore dots in single rows between the veins. Dry fronds have a waxy film.",
+    "behaviour": [
+      "The mass of scaly rootlets forms a 'root basket' on the host tree that traps leaf litter and dust and holds water.",
+      "Tolerates a wide range of humidity and switches partly to water-saving night-time carbon uptake (CAM) under drought.",
+      "Fronds are simple (undivided), 13-85 cm long."
+    ],
+    "seasonality": "Evergreen; no seasonal change sourced.",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: plant clumps of 5-15 simple strap-shaped fronds, 30-80 cm long, on mossy trunks, in branch forks and on boulders and rock ledges, usually with a wad of dark litter at the base. Fronds bounce slightly as rigid blades and shed a single drip from the tip in mist; they do not flutter. Because some records are near the citadel, a clump on a shaded rock or at a wall foot is defensible, but growth on Inca walls is not sourced.",
+    "facts": [
+      {
+        "text": "Wikipedia describes a mainly epiphytic fern, occasionally on rocks or the ground at higher altitude, with simple fronds 13-85 cm long and 3-5 cm wide and a litter-trapping root basket.",
+        "source": "https://en.wikipedia.org/wiki/Niphidium_crassifolium"
+      },
+      {
+        "text": "Under drought stress its share of CAM carbon fixation rises from 2.7% to 10%.",
+        "source": "https://en.wikipedia.org/wiki/Niphidium_crassifolium"
+      },
+      {
+        "text": "Kew lists it as an epiphyte native to tropical and subtropical America.",
+        "source": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170054-2"
+      },
+      {
+        "text": "20 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/132176"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niphidium_crassifolium",
+      "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170054-2",
+      "https://www.inaturalist.org/taxa/132176",
+      "https://api.inaturalist.org/v1/observations?taxon_id=132176&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Wikipedia's 'up to 1,100 m' cannot be right for the whole range given the Machu Picchu records, or the Andean plants may belong to a look-alike such as Niphidium albopunctatissimum, which Wikipedia says is narrower-leaved and grows mostly on rock or ground. Identification at the site therefore carries some doubt. 'Strap fern' is my descriptive addition; Wikipedia does not use the term. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "andean-alder",
+    "common_name": "Andean alder",
+    "scientific_name": "Alnus acuminata",
+    "inat_taxon_id": 189148,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "CONFIRMED in the sanctuary. The 2021 tree catalogue lists a voucher at 2,485 m; the 2020 Begonia veitchii revision describes forest with Alnus acuminata around Machu Picchu; the UNEP-WCMC datasheet lists alder (Alnus spp.) in the lower riverine forest; and there are 18 research-grade iNaturalist records within 8 km (5 of them around Huayna Picchu).",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "huayna-picchu",
+      "sanctuary-wide"
+    ],
+    "habitat": "Montane forest on slopes and in valleys; a pioneer of disturbed ground, used for watershed protection. In the sanctuary it is listed with willows and reeds in the lower, riverside forest.",
+    "elevation_range_m": "1500-3200 (species); 2485 for the sanctuary voucher",
+    "size": {
+      "length_cm": null,
+      "height_cm": 2500,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 25 m tall with a straight trunk up to 150 cm thick. Male catkins up to 12 cm long; woody cone-like fruits about 2 cm long."
+    },
+    "appearance": "A straight-trunked tree with bark dotted with yellowish lenticels and simple, oval, toothed leaves. Male catkins up to 12 cm long hang from the twigs; female catkins are small, green and upright and mature into brown woody 'cones' about 2 cm long that stay on the tree after shedding their winged seeds.",
+    "behaviour": [
+      "Male catkins are pendulous; the small female catkins stand erect and become persistent woody cones.",
+      "Described as deciduous.",
+      "A pioneer of disturbed or difficult ground with nitrogen-fixing root nodules, so it colonises landslides and fresh river deposits.",
+      "Each cone holds 80-100 winged seeds."
+    ],
+    "seasonality": "Flowering season not found. Described as deciduous, but the timing of leaf fall at Machu Picchu was not sourced.",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: use as the main riverbank and landslide tree: lines and groves of straight, pale-barked trees 10-20 m tall along the Urubamba at Machu Picchu Pueblo, in stream gullies and on old slips on Huayna Picchu. The crown is light and airy, so the whole canopy should shimmer in wind, with long catkins swinging from bare twig ends and clusters of small dark cones visible against the sky. In mist the toothed leaves drip from their tips. Good perch tree for flycatchers and tanagers along the river.",
+    "facts": [
+      {
+        "text": "Wikipedia describes a tree to 25 m with a straight trunk to 150 cm thick, bark with yellowish lenticels, oval toothed leaves, pendulous male catkins to 12 cm and woody 2 cm fruits holding 80-100 winged seeds.",
+        "source": "https://en.wikipedia.org/wiki/Alnus_acuminata"
+      },
+      {
+        "text": "It grows from 1,500 to 3,200 m from central Mexico to northern Argentina, is a pioneer of disturbed sites and fixes nitrogen in root nodules.",
+        "source": "https://en.wikipedia.org/wiki/Alnus_acuminata"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue Alnus acuminata for the sanctuary with a voucher at 2,485 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "Tebbitt et al. (2020) describe Begonia veitchii var. machupicchuensis growing in forest with Alnus acuminata, Clethra and Podocarpus near Machu Picchu.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/1753/1644"
+      },
+      {
+        "text": "The UNEP-WCMC datasheet lists Alnus spp. with Salix and Phragmites reeds in the lower forest of the site.",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "18 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/189148"
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alnus_acuminata",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://journals.rbge.org.uk/ejb/article/download/1753/1644",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+      "https://www.inaturalist.org/taxa/189148",
+      "https://api.inaturalist.org/v1/observations?taxon_id=189148&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "The Spanish name 'aliso' (given in the task brief) did not appear in any page I fetched, so local_names is left empty; Wikipedia's sanctuary article just says 'alder'. Leaf size and flowering season not found. Riverbank placement follows the UNEP-WCMC datasheet's 'lower forest' grouping and the species' pioneer ecology rather than a site-specific study. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "tree-ferns",
+    "common_name": "Tree ferns of Machu Picchu",
+    "scientific_name": "Dicksonia sellowiana, Lophosoria quadripinnata, Cyathea spp. and Alsophila erinacea (order Cyatheales)",
+    "inat_taxon_id": 332906,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "CONFIRMED in the sanctuary by a dedicated study. A 500 x 5 m transect at Wiñaywayna-Intipunku (2,653 m) found 65 tree ferns of 11-12 species in Cyathea, Dicksonia and Lophosoria, dominated by Dicksonia sellowiana (33 plants) and Lophosoria quadripinnata (15). The 2021 tree catalogue lists six Cyathea species, Alsophila erinacea and Dicksonia sellowiana at 2,581-3,500 m. iNaturalist has 93 tree-fern observations (order Cyatheales) within 8 km but only 2 are research grade (Cyathea conjugata), because tree ferns are rarely identified to species from photographs; by my approximate geofencing 22 are around Machu Picchu Pueblo, 10 on Huayna Picchu, 9 on the Machu Picchu Mountain side, 9 along the railway downstream, 8 around the Sun Gate trail, 6 on the Hiram Bingham slope and only 2 near the citadel centre.",
+    "where_seen": [
+      "winay-wayna",
+      "inti-punku-sun-gate",
+      "aguas-calientes-urubamba-river",
+      "huayna-picchu",
+      "machu-picchu-mountain",
+      "mandor-gardens",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "Cloud forest on steep slopes, in ravines and along the Inca Trail; a 2009-2010 study describes tree ferns, mosses and orchids as the dense natural cover at Kantupata (3,380-3,478 m) before the ruin was cleared.",
+    "elevation_range_m": "2581-3500 for catalogued sanctuary vouchers; Dicksonia sellowiana 1700-3200 and Lophosoria quadripinnata 400-3600 in general",
+    "size": {
+      "length_cm": 200,
+      "height_cm": 900,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Dicksonia sellowiana at Wiñaywayna-Intipunku reached 9 m tall (the study also reports '120 cm DAP', which probably includes the root mantle); its fronds are about 2 m long. Lophosoria quadripinnata has no trunk and stands about 1.2-1.5 m tall with large, 2-3 times divided fronds."
+    },
+    "appearance": "Two shapes matter. Dicksonia and Cyathea are true tree ferns: a single upright fibrous trunk topped by a crown of large, finely divided fronds, often with a mass of roots thickening the base. Lophosoria is a trunkless giant fern: a shuttlecock of big, repeatedly divided fronds arising from a massive hairy rhizome at ground level.",
+    "behaviour": [
+      "Dicksonia sellowiana has an erect, cylindrical trunk that can exceed 10 m, crowned by bipinnate fronds about 2 m long.",
+      "Cyathea species usually have a single tall stem and many build a fibrous mass of roots around the trunk base.",
+      "Lophosoria quadripinnata does not form a trunk; its fronds rise directly from a massive rhizome clothed in hairs.",
+      "At Wiñaywayna-Intipunku tree ferns occurred at roughly 65 individuals in a 2,500 square metre strip, i.e. scattered through the forest rather than in pure stands."
+    ],
+    "seasonality": "Evergreen; no seasonal change sourced.",
+    "conservation_status": "Dicksonia sellowiana is described on Wikipedia as at risk of extinction from illegal extraction; no IUCN category was captured. Others not found.",
+    "animation_notes": "INTERPRETATION: tree ferns are what make the last stretch of the Inca Trail look like cloud forest. Around Wiñay Wayna and on the way to the Sun Gate, place a tree fern every 10-20 m among the trees: mostly 2-6 m trunks with a few up to 9 m, plus knee-to-chest-high trunkless Lophosoria clumps on banks. Fronds move as big slow fans, the whole crown rocking in gusts with the tips trailing; in still mist they hang motionless and drip continuously from the pinna tips. New fronds unroll as upright fiddleheads in the crown centre. They also belong in the river forest at Machu Picchu Pueblo and on Huayna Picchu, where unverified iNaturalist observations cluster. Keep them off the open citadel terraces.",
+    "facts": [
+      {
+        "text": "Holgado-Rojas et al. (2019) recorded 65 tree ferns of 12 species (11 in their conclusions) in a 500 x 5 m transect at Wiñaywayna-Intipunku, 2,653 m.",
+        "source": "https://core.ac.uk/download/490633731.pdf"
+      },
+      {
+        "text": "Dicksonia sellowiana made up 33 individuals (about 51%) and Lophosoria quadripinnata 15 (about 23%); D. sellowiana reached 9 m in height.",
+        "source": "https://core.ac.uk/download/490633731.pdf"
+      },
+      {
+        "text": "The same paper cites 15 tree-fern species for the sanctuary (Galiano & Núñez 2011).",
+        "source": "https://core.ac.uk/download/490633731.pdf"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue Alsophila erinacea (2,800-2,900 m), Cyathea carolihenrici, C. catacampta, C. ruiziana (2,700 m), C. delgadoi (2,800 m), C. squamipes (2,581-2,800 m), C. conjugata (3,000-3,500 m) and Dicksonia sellowiana (2,700 m).",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "Dicksonia sellowiana has a trunk that sometimes exceeds 10 m and bipinnate fronds about 2 m long.",
+        "source": "https://en.wikipedia.org/wiki/Dicksonia_sellowiana"
+      },
+      {
+        "text": "Lophosoria quadripinnata grows about 1.2-1.5 m tall without a trunk, at 1,000-3,000 m, from Mexico and Cuba to Chile.",
+        "source": "https://en.wikipedia.org/wiki/Lophosoria_quadripinnata"
+      },
+      {
+        "text": "Before the Kantupata ruin (3,380-3,478 m) was cleared it was covered by dense vegetation of tree ferns, mosses and orchids; Cyathea sp. is in the study's species tables.",
+        "source": "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+      },
+      {
+        "text": "The site museum's botanical garden names tree ferns and palms as its most striking forest plants.",
+        "source": "https://www.culturacusco.gob.pe/dmdocuments/publicaciones/museo_sitio_mapi/jardin-botanico.pdf"
+      }
+    ],
+    "sources": [
+      "https://core.ac.uk/download/490633731.pdf",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://en.wikipedia.org/wiki/Dicksonia_sellowiana",
+      "https://en.wikipedia.org/wiki/Lophosoria_quadripinnata",
+      "https://en.wikipedia.org/wiki/Cyathea",
+      "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+      "https://www.culturacusco.gob.pe/dmdocuments/publicaciones/museo_sitio_mapi/jardin-botanico.pdf",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://www.inaturalist.org/taxa/332906",
+      "https://api.inaturalist.org/v1/observations?taxon_id=332906&lat=-13.1631&lng=-72.5450&radius=8"
+    ],
+    "confidence_notes": "The transect paper is internally inconsistent on species number (12 in the abstract, 11 in the conclusions) and its '120 cm DAP' for a tree fern is implausible as a stem diameter. Frond lengths for the Cyathea species were not found. Published stands are at about 2,580 m and above; the lower-elevation placements (Machu Picchu Pueblo, Huayna Picchu, railway) rest only on unverified iNaturalist observations of the order, and almost none are recorded beside the citadel itself. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "chusquea-bamboo",
+    "common_name": "Chusquea mountain bamboo",
+    "scientific_name": "Chusquea spp. (C. delicatula, C. scandens and C. dombeyana are the names sources give)",
+    "inat_taxon_id": 142521,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "kur-kur",
+        "language": "Quechua",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "CONFIRMED at genus level; the species is not settled. A UNSAAC study lists Chusquea scandens at Kantupata (3,380-3,478 m) and C. dombeyana at Wiñayhuayna; Wikipedia and a bamboo nursery say C. delicatula grows or was collected near Machu Picchu; the UNEP-WCMC datasheet puts Chusquea on ridge tops above the ruins; Ochoa (2012) names Chusquea ('kur-kur') secondary forest as bird habitat. iNaturalist has 106 Chusquea observations within 8 km but none is research grade; most are labelled C. scandens (76), with 2 each as C. delicatula and C. bambusoides and 1 as C. intipaqariy. By my approximate geofencing 43 lie within about 450 m of the citadel centre, 10 around the Sun Gate trail, 7 on the Machu Picchu Mountain side, 5 on the Hiram Bingham slope and 4 at Wiñay Wayna.",
+    "where_seen": [
+      "agricultural-terraces",
+      "inti-punku-sun-gate",
+      "machu-picchu-mountain",
+      "winay-wayna",
+      "hiram-bingham-road-forest",
+      "sanctuary-wide"
+    ],
+    "habitat": "Humid montane forest edges, trail sides, ridge tops and secondary forest.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": 600,
+      "height_cm": 300,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "For C. delicatula: stands about 3 m tall, but the thin culms are given as 10-20 ft (roughly 3-6 m) long and about 0.25 inch (about 6 mm) thick by a nursery, with very small leaves. No measurements found for the other named species."
+    },
+    "appearance": "A fine-textured, vine-like bamboo. Long thin canes arch right over until the tips touch the ground or drape across paths and down banks. At each node a ring of short leafy branches radiates in all directions, giving a starburst look along the cane. Leaves are small, slender and dark green.",
+    "behaviour": [
+      "Culms are strongly arching and viney, with tips that often reach the ground.",
+      "Branches spring from every node and spread in all directions in a star-like whorl.",
+      "Chusquea canes are solid, not hollow like most bamboos.",
+      "The Inca wren, a bird regularly met at Machu Picchu, especially favours dense Chusquea stands and forages near the ground in bamboo in pairs or groups of up to six.",
+      "A visiting grass specialist's blog describes the bamboo lining the sides of the paths and draping over passers-by at Machu Picchu."
+    ],
+    "seasonality": "Evergreen. Nothing on flowering cycles was found for the Machu Picchu species.",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: this is the plant that brushes the walker's shoulder on the upper trails. Hang curtains of thin arching canes over the path edges around the citadel margins, the Inca Trail near Wiñay Wayna, the Sun Gate path and the Machu Picchu Mountain staircase, and fill ridge-top gaps with tangles 2-4 m deep. Motion is the key: each cane is a long whip that bows and springs back with a lag behind the wind, tips tracing slow arcs, and the starburst leaf whorls shiver. In mist every leaf whorl holds droplets that fall together when the cane is knocked. Put Inca wrens in pairs low inside the tangle, heard more than seen (confirm with the bird pack).",
+    "facts": [
+      {
+        "text": "Rodríguez et al. (study period 2009-2010) list Chusquea scandens at Kantupata (3,380-3,478 m) and Chusquea dombeyana at Wiñayhuayna within the sanctuary.",
+        "source": "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+      },
+      {
+        "text": "Wikipedia describes Chusquea delicatula as a highly arching bamboo of the Peruvian Andes including the Machu Picchu area, about 3 m tall, with thin viney culms whose tips often touch the ground and star-like whorls of branches.",
+        "source": "https://en.wikipedia.org/wiki/Chusquea_delicatula"
+      },
+      {
+        "text": "A specialist bamboo nursery states that C. delicatula was collected near Machu Picchu and gives culms 10-20 ft long and 0.25 inch thick with very small delicate leaves.",
+        "source": "https://bamboogarden.com/bamboo/chusquea-delicatula"
+      },
+      {
+        "text": "The UNEP-WCMC datasheet mentions bamboo above the ruins and Chusquea spp. on ridge tops.",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "Ochoa (2012) refers to Chusquea ('kur-kur') secondary forest as the habitat of two bird species in the sanctuary.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "The Inca wren especially favours dense stands of Chusquea bamboo, is regularly encountered at Machu Picchu and ranges from 1,700 to 3,350 m.",
+        "source": "https://en.wikipedia.org/wiki/Inca_wren"
+      },
+      {
+        "text": "Chusquea stems are solid rather than hollow; the genus has 193 accepted species from Mexico to Chile and Argentina.",
+        "source": "https://en.wikipedia.org/wiki/Chusquea"
+      },
+      {
+        "text": "iNaturalist holds 106 Chusquea observations within 8 km of the citadel, none research grade (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/142521"
+      }
+    ],
+    "sources": [
+      "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+      "https://en.wikipedia.org/wiki/Chusquea_delicatula",
+      "https://bamboogarden.com/bamboo/chusquea-delicatula",
+      "https://poasession.blogspot.com/2023/04/a-mountain-bamboo-in-machu-picchu.html",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://en.wikipedia.org/wiki/Inca_wren",
+      "https://en.wikipedia.org/wiki/Chusquea",
+      "https://www.inaturalist.org/taxa/142521",
+      "https://api.inaturalist.org/v1/observations?taxon_id=142521&lat=-13.1631&lng=-72.5450&radius=8"
+    ],
+    "confidence_notes": "SPECIES IDENTITY UNRESOLVED: three different species names are attached to Machu Picchu bamboo by different sources, none of them a taxonomic revision I could fetch, and no iNaturalist record is research grade. The bamboo along the citadel-area paths is most often called C. delicatula in English-language sources, but that rests on Wikipedia, a nursery page and a blog whose author marked the identification with a question mark. Two Chusquea taxonomy papers I fetched did not cover Machu Picchu. 'Kur-kur' is given by Ochoa without a language; Quechua is my assumption. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "intimpa-podocarpus",
+    "common_name": "Intimpa (Andean podocarp)",
+    "scientific_name": "Podocarpus glomeratus",
+    "inat_taxon_id": 135622,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "intimpa",
+        "language": "Quechua",
+        "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+      },
+      {
+        "name": "pino de monte",
+        "language": "Spanish",
+        "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+      },
+      {
+        "name": "huampo",
+        "language": "Quechua",
+        "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+      }
+    ],
+    "status_at_machu_picchu": "CONFIRMED in the sanctuary. The 2021 tree catalogue lists Podocarpus glomeratus (voucher at 2,100 m) together with P. oleifolius (2,200 m), Prumnopitys harmsiana (1,800-2,300 m) and Prumnopitys montana (2,380 m). The Plan Maestro says the canopy of the humid montane forest at 1,900-2,900 m is dominated by Podocarpus, Prumnopitys and Weinmannia. Wikipedia's sanctuary article names intimpa among its trees. iNaturalist has 12 research-grade records within 8 km, all with coordinates obscured.",
+    "where_seen": [
+      "sanctuary-wide"
+    ],
+    "habitat": "Cloud forest and montane rainforest, mostly as single trees or small groves; described as an indicator of primary forest.",
+    "elevation_range_m": "1800-3600 (occasionally to 4000); mostly 2500-3600; sanctuary voucher at 2100",
+    "size": {
+      "length_cm": null,
+      "height_cm": 1200,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Up to 12 m tall and 35 cm trunk diameter according to the Gymnosperm Database (Wikipedia says up to 20 m). Leaves 2-3.5 cm long (range 1.5-5) and 2-4 mm wide; seed cones with a red fleshy base 5-6 mm long."
+    },
+    "appearance": "A dense, often shrubby, much-branched conifer that looks nothing like a pine: stiff, leathery, narrow lance-shaped leaves 2-3.5 cm long, grey-green above and bluish-white beneath, each ending in a sharp point. Bark is smooth and dark brown at first, later flaking in small scales and weathering dark grey. Female trees bear single seeds seated on a small fleshy base that ripens red.",
+    "behaviour": [
+      "Usually occurs as scattered single trees or small groves rather than pure forest.",
+      "Leaves are stiff and spine-tipped, so the foliage moves as rigid sprays rather than fluttering.",
+      "Seed cones are solitary on short stalks with a receptacle that ripens red; pollen cones are in clusters of 4-6."
+    ],
+    "seasonality": "Evergreen; cone season not found.",
+    "conservation_status": "Near Threatened (IUCN, assessment 2013, as cited on Wikipedia).",
+    "animation_notes": "INTERPRETATION: place as occasional dark, dense, fine-leaved crowns 6-12 m tall within the broadleaf cloud forest on the slopes below and around the citadel and along the Inca Trail, one tree or a group of two or three per scene. Against the big soft leaves around it, it should read as a darker, tighter, blue-grey texture. Branches move stiffly; heavy moss and lichen loads on the limbs are appropriate for an old primary-forest tree. Small red 'berries' can be dotted on female trees for close-ups.",
+    "facts": [
+      {
+        "text": "The Gymnosperm Database describes trees to 12 m and 35 cm dbh, often shrubby and densely branched, with stiff leathery linear-lanceolate leaves 2-3.5 cm long that are grey-green above and glaucous below with a spine-like tip.",
+        "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+      },
+      {
+        "text": "It gives the range as Ecuador, Peru and Bolivia at (1,800-)2,500-3,600(-4,000) m in cloud forest and montane rainforest, and the local names intimpa, huampo and pino de monte.",
+        "source": "https://conifers.org/po/Podocarpus_glomeratus.php"
+      },
+      {
+        "text": "Wikipedia gives a height up to 20 m, calls it an indicator species of primary forest and reports an IUCN status of Near Threatened (2013).",
+        "source": "https://en.wikipedia.org/wiki/Podocarpus_glomeratus"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue four Podocarpaceae for the sanctuary and note that Retrophyllum was not recorded there.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "The Plan Maestro diagnostic says the 15-25 m canopy of the humid montane forest at 1,900-2,900 m is dominated by Podocarpus, Prumnopitys ('pino de monte') and Weinmannia.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "12 research-grade iNaturalist records lie within 8 km of the citadel, all with obscured coordinates (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/135622"
+      }
+    ],
+    "sources": [
+      "https://conifers.org/po/Podocarpus_glomeratus.php",
+      "https://en.wikipedia.org/wiki/Podocarpus_glomeratus",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+      "https://journals.rbge.org.uk/ejb/article/download/1753/1644",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://www.inaturalist.org/taxa/135622",
+      "https://api.inaturalist.org/v1/observations?taxon_id=135622&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "Height differs between sources (12 m vs 20 m). The Plan Maestro uses 'pino de monte' for Prumnopitys and 'ulcumano' for Podocarpus sp., so vernacular names overlap between genera. Language labels for 'intimpa' and 'huampo' are my assumption; the sources give no language. Because iNaturalist coordinates are obscured, no named location can be assigned. Native. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "polylepis-queuna",
+    "common_name": "Queuña (Polylepis)",
+    "scientific_name": "Polylepis spp. (sanctuary catalogue: P. besseri, P. lanata, P. pauta, P. pepei, P. racemosa, P. sericea, P. subsericans)",
+    "inat_taxon_id": 184934,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "queuña",
+        "language": "Quechua",
+        "source": "https://en.wikipedia.org/wiki/Polylepis"
+      },
+      {
+        "name": "queñual",
+        "language": "Spanish",
+        "source": "https://en.wikipedia.org/wiki/Polylepis"
+      }
+    ],
+    "status_at_machu_picchu": "CONFIRMED within the sanctuary, but as a high-elevation tree well above the citadel. The Plan Maestro maps 510 ha of Polylepis forest as an ecological system with a potential band of about 3,100-3,900 m, now largely replaced by secondary grassland; the UNEP-WCMC datasheet places wet rocky Polylepis thickets above about 3,700 m; the 2021 tree catalogue lists seven species with vouchers mostly at 3,350-4,600 m. Only 1 research-grade iNaturalist record (Polylepis serrata) lies within 8 km of the citadel. It should not be shown at the citadel, Huayna Picchu or Machu Picchu Pueblo.",
+    "where_seen": [],
+    "habitat": "Small, isolated high-Andean woodlands and thickets on wet rocky slopes at and above the upper limit of cloud forest, grading into shrubby grassland.",
+    "elevation_range_m": "about 3100-3900 for the sanctuary's Polylepis forest system; catalogue vouchers 2000-4600 depending on species; thickets above about 3700",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Genus in general: usually gnarled shrubs or trees; some reach 15-20 m. No height was sourced for the sanctuary's stands, which the Plan Maestro describes as low forest."
+    },
+    "appearance": "Gnarled evergreen trees with twisted, crooked trunks and thick bark made of many thin, dark red, papery layers that peel away. Leaves are compound with small leaflets and crowd at the branch tips. Flowers are small, green and petal-less.",
+    "behaviour": [
+      "Bark is built of many thin dark-red sheets that peel off in layers.",
+      "Flowers are mostly wind-pollinated, without petals, scent or nectar.",
+      "Stands are now mainly small, widely separated fragments, depleted for firewood and building material.",
+      "Many birds forage or live in Polylepis woodland."
+    ],
+    "seasonality": "Evergreen; nothing seasonal sourced.",
+    "conservation_status": "The UNEP-WCMC datasheet marks Polylepis pepei and P. subsericans as Vulnerable; no single status applies to the genus.",
+    "animation_notes": "INTERPRETATION: do not place queuña in any of the citadel-level scenes. It belongs only in a high-pass scene of the Inca Trail (for example around 3,600-4,000 m) or as distant dark, low woodland patches on high slopes seen from the summit of Machu Picchu Mountain. There, show knee-twisted trunks 3-6 m tall with shaggy red peeling bark, small grey-green leaves that tremble rather than sway, and thick cushions of moss. Wind at that height is constant, so bark strips should flutter.",
+    "facts": [
+      {
+        "text": "The Plan Maestro diagnostic lists 'Bosque de Polylepis altimontano pluviestacional de yungas' at 510.10 ha, with a potential elevation band of about 3,100-3,900 m, and describes it as low forest now largely replaced by secondary grassland; it names Polylepis racemosa.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "The UNEP-WCMC datasheet describes wet rocky Polylepis thickets above about 3,700 m, naming P. pepei and P. subsericans (both Vulnerable).",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue P. besseri (3,400 m), P. lanata (3,350-3,800 m), P. pauta (3,645 m), P. pepei (4,100 m), P. racemosa (2,900-4,600 m), P. sericea (2,000-4,100 m) and P. subsericans (3,800-4,200 m).",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "Ochoa (2012) counts six Polylepis species ('queuñas') in the sanctuary.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "UNESCO's statement of Outstanding Universal Value describes the slopes as running from puna grassland and Polylepis thickets down to montane cloud forest.",
+        "source": "https://whc.unesco.org/document/216451"
+      },
+      {
+        "text": "Polylepis trees are usually gnarled with multi-layered, peeling dark red bark and small-leafleted compound leaves; most species grow at 3,500-5,000 m and the flowers are wind-pollinated.",
+        "source": "https://en.wikipedia.org/wiki/Polylepis"
+      },
+      {
+        "text": "One research-grade iNaturalist record of Polylepis (P. serrata) lies within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/184934"
+      }
+    ],
+    "sources": [
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://whc.unesco.org/document/216451",
+      "https://en.wikipedia.org/wiki/Polylepis",
+      "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+      "https://www.inaturalist.org/taxa/184934"
+    ],
+    "confidence_notes": "Species lists differ: the catalogue has seven, Ochoa six, and the single iNaturalist record is a species (P. serrata) not in the catalogue. The catalogue's low figure of 2,000 m for P. sericea is the voucher range as printed and is far below the usual band. The WCMC datasheet also mentions scattered Polylepis thickets 'around the ruins', which I read as the wider ruins of the sanctuary rather than the citadel; no source places Polylepis at 2,430 m. Language labels for the local names are my assumption. Native. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "weinmannia",
+    "common_name": "Weinmannia (cloud-forest canopy tree)",
+    "scientific_name": "Weinmannia spp. (12 species catalogued for the sanctuary)",
+    "inat_taxon_id": 132480,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "CONFIRMED, and dominance is supported at genus level: the Plan Maestro names Weinmannia with Podocarpus and Prumnopitys as the dominant canopy of the humid montane forest at 1,900-2,900 m, the band that contains the citadel. The 2021 tree catalogue lists 12 Weinmannia species at 2,300-4,150 m, the UNEP-WCMC datasheet lists the genus among the main trees, and it is in the Kantupata species tables. iNaturalist has four species with one research-grade record each within 8 km.",
+    "where_seen": [
+      "sanctuary-wide"
+    ],
+    "habitat": "Canopy and subcanopy of humid montane and upper montane cloud forest.",
+    "elevation_range_m": "2300-4150 (range of sanctuary catalogue vouchers across 12 species)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No species heights sourced. Context: the forest type they dominate has a 15-25 m canopy at 1,900-2,900 m and 10-15 m at 2,900-3,600 m; the tallest trees in the one-hectare plots were 20 m at 2,653 m and 15 m at 3,200 m."
+    },
+    "appearance": "Trees and shrubs with simple or pinnate leaves that usually have toothed edges, and small white flowers packed into narrow racemes. Fruits are small capsules that split from the top.",
+    "behaviour": [
+      "Flowers are small, white and bisexual, carried in racemes.",
+      "The fruit is a capsule that splits from top to base, releasing hairy, wingless seeds.",
+      "Forms part of the dominant canopy with the conifers Podocarpus and Prumnopitys in the humid montane forest."
+    ],
+    "seasonality": "Not found.",
+    "conservation_status": "Not found in fetched sources (varies by species).",
+    "animation_notes": "INTERPRETATION: treat Weinmannia as the default mid-sized canopy tree of the forest background from the citadel upward: rounded, dense, small-leaved crowns 10-20 m tall, heavily loaded with moss, bromeliads and ferns on the limbs. Small-leaved crowns should shimmer in wind rather than heave. Add pale candle-like flower spikes standing above the foliage on some crowns for variety. Crown and leaf shapes should be taken from the photographs, since species-level detail was not sourced.",
+    "facts": [
+      {
+        "text": "The Plan Maestro diagnostic describes 'bosque montano pluviestacional húmedo de yungas' (1,900-2,900 m, 15-25 m tall) with a canopy dominated by Podocarpus, Prumnopitys and Weinmannia.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue 12 species: W. auriculata, W. bangii, W. cochensis, W. crassifolia, W. glomerata, W. heterophylla, W. microphylla, W. ovata, W. pentaphylla, W. producta, W. pubescens and W. sorbifolia, with vouchers from 2,300 to 4,150 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "The UNEP-WCMC datasheet lists Weinmannia, Nectandra, Cedrela and Cyathea tree ferns among the characteristic trees.",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "Weinmannia are trees and shrubs with simple or pinnate, usually toothed leaves and white flowers in racemes; about 90 species are accepted.",
+        "source": "https://en.wikipedia.org/wiki/Weinmannia"
+      },
+      {
+        "text": "Weinmannia sp. appears in the species tables for Kantupata at 3,380-3,478 m.",
+        "source": "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+      },
+      {
+        "text": "iNaturalist has single research-grade records of W. pubescens, W. pentaphylla, W. bangii and W. crassifolia within 8 km of the citadel (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/132480"
+      }
+    ],
+    "sources": [
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://en.wikipedia.org/wiki/Weinmannia",
+      "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+      "https://www.inaturalist.org/taxa/132480"
+    ],
+    "confidence_notes": "Dominance is stated by the management plan for the forest type, not measured in the plots: the 2021 plot paper gives no per-species abundances. No heights, leaf sizes or flowering seasons were found for individual species. Native. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "clusia",
+    "common_name": "Clusia (leathery-leaved cloud-forest tree)",
+    "scientific_name": "Clusia spp. (catalogued: C. loretensis, C. pavonii, C. sphaerocarpa, C. trochiformis)",
+    "inat_taxon_id": 157138,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "CONFIRMED as present and evidently conspicuous, but 'dominant' is NOT stated by the sources I fetched. The 2021 tree catalogue lists four species at 2,065-3,110 m. iNaturalist has 107 Clusia observations within 8 km, of which only 4 are research grade (two each of Clusia trochiformis and C. ducu); by my approximate geofencing 33 are around the Sun Gate trail and 23 near the citadel. Neither the Plan Maestro nor the UNEP-WCMC datasheet names Clusia among the dominant trees.",
+    "where_seen": [
+      "inti-punku-sun-gate",
+      "agricultural-terraces",
+      "hiram-bingham-road-forest",
+      "machu-picchu-mountain",
+      "winay-wayna",
+      "aguas-calientes-urubamba-river",
+      "huayna-picchu",
+      "sanctuary-wide"
+    ],
+    "habitat": "Montane cloud forest; in the genus generally, some species begin life as epiphytes and send roots down around the host.",
+    "elevation_range_m": "2065-3110 (sanctuary catalogue vouchers)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Genus in general: shrubs, vines and small to medium trees up to 20 m, with leaves 5-70 cm long and 2-20 cm wide. No sizes sourced for the Machu Picchu species."
+    },
+    "appearance": "Evergreen trees and shrubs with opposite pairs of thick, leathery, untoothed leaves. Flowers have 4-9 petals; fruits are leathery capsules that split open to show seeds in a red or orange fleshy coat. Many species ooze coloured latex when cut.",
+    "behaviour": [
+      "Leaves are simple, entire, opposite and usually leathery, so they move as stiff paddles.",
+      "Capsules split open to display red or orange fleshy-coated seeds, which birds disperse.",
+      "Flowers of many species offer resin, which bees collect for nest building.",
+      "Some species start as epiphytes and can strangle the host, like a strangler fig (genus-level trait; not confirmed for the sanctuary species)."
+    ],
+    "seasonality": "Not found.",
+    "conservation_status": "Not found in fetched sources.",
+    "animation_notes": "INTERPRETATION: use as a regular glossy, thick-leaved small tree or large shrub (3-10 m) at trail edges and rocky margins, especially along the Sun Gate trail and around the citadel margins where photographs cluster, for texture contrast with the small-leaved Weinmannia crowns. Leaves barely flex; in mist they hold a sheen and shed large slow drips. Open star-shaped fruit with orange seeds would justify a tanager or thrush feeding animation, but which birds use it here is not sourced. Do not label it the dominant tree; sources name Weinmannia and the podocarps for that role.",
+    "facts": [
+      {
+        "text": "Monteagudo et al. (2021) catalogue Clusia loretensis (2,065 m), C. pavonii (3,110 m), C. sphaerocarpa (2,950 m) and C. trochiformis (2,911 m) for the sanctuary.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "Clusia are shrubs, vines and trees to 20 m with opposite, simple, usually leathery leaves, capsules with red or orange fleshy-coated bird-dispersed seeds, and resin-offering flowers visited by bees; the genus ranges to at least 3,500 m in the northern Andes.",
+        "source": "https://en.wikipedia.org/wiki/Clusia"
+      },
+      {
+        "text": "iNaturalist has 107 Clusia observations within 8 km of the citadel, 4 of them research grade: two each of Clusia trochiformis and Clusia ducu (API query of 2026-12-24).",
+        "source": "https://www.inaturalist.org/taxa/157138"
+      }
+    ],
+    "sources": [
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "https://en.wikipedia.org/wiki/Clusia",
+      "https://www.inaturalist.org/taxa/157138",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://api.inaturalist.org/v1/observations?taxon_id=157138&lat=-13.1631&lng=-72.5450&radius=8"
+    ],
+    "confidence_notes": "The task brief asked whether Clusia is a dominant cloud-forest tree: I could confirm presence and that it is often photographed, not dominance. Clusia ducu on iNaturalist is not in the 2021 catalogue. All morphology is genus-level from Wikipedia. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "epiphytic-mosses-and-lichens",
+    "common_name": "Mosses, beard lichens and filmy ferns on trunks, branches and rock",
+    "scientific_name": "Bryophyta; lichens including Usnea, Sticta, Hypotrachyna and Parmotrema; filmy ferns (Hymenophyllaceae)",
+    "inat_taxon_id": null,
+    "group": "plant",
+    "local_names": [],
+    "status_at_machu_picchu": "Ubiquitous. The Plan Maestro reports more than 200 moss species for the sanctuary. A 2015 paper lists 67 macrolichen species (10 of them Usnea) collected at the ceremonial site, on the climb to Machu Picchu Mountain, on the path to the Inca Bridge and in the Inkaterra hotel grounds; a 2008 inventory found 50 lichen species in about 10 ha of secondary forest at 2,020-2,550 m beside Machu Picchu Pueblo. The site's conservation office names mosses, other cryptogams and cyanobacteria among the agents it controls on the stonework. On iNaturalist, within 8 km of the citadel, there are 267 moss observations, 81 of Usnea and 13 of filmy ferns, but almost none are research grade (single records of Usnea strigosa, Usnea barbata and the filmy fern Hymenophyllum tomentosum; four moss records) because these groups are rarely identified from photos; 88 of the moss and 47 of the Usnea observations fall within about 450 m of the citadel centre.",
+    "where_seen": [
+      "sanctuary-wide",
+      "sacred-rock",
+      "inca-bridge",
+      "machu-picchu-mountain",
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens",
+      "agricultural-terraces",
+      "inti-punku-sun-gate",
+      "huayna-picchu"
+    ],
+    "habitat": "On bark, twigs and moss-covered trunks throughout the forest; on granite boulders, cliffs and Inca stonework in the open; on soil and rotting wood on the forest floor.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No lengths sourced for the Machu Picchu species. For scale only: Usnea ranges from a few millimetres to, in the longest species elsewhere, over 3 m."
+    },
+    "appearance": "Three textures. (1) Moss: green cushions and sleeves wrapping trunks and branches. (2) Lichens: mostly leafy grey-green rosettes and lobes pressed to bark and rock (about half of the species near Machu Picchu Pueblo are leafy, a fifth crust-like and under a tenth shrubby), plus Usnea, the pale straw-to-grey-green tufts and tassels hanging from twigs. (3) Filmy ferns: small, very dark green to almost black, moss-like fronds only one cell thick on wet trunks and rock.",
+    "behaviour": [
+      "Usnea is shrubby and either tufted or hanging; its branches are slightly elastic because of a central cord.",
+      "Usnea is very sensitive to air pollution and grows slowly.",
+      "Filmy ferns have fronds one cell thick with no protective skin, so they depend on constant wetness and shrivel quickly when dry.",
+      "In the Machu Picchu lichen survey most specimens in the hotel forest were on tree trunks, while those at the ceremonial site and the Inca Bridge path were often on rock.",
+      "Lichens, algae, mosses and cyanobacteria colonise the granite of the Sacred Rock, causing slight flaking that researchers judged minimal."
+    ],
+    "seasonality": "Present all year. Site staff expect lichen growth on walls to increase in the humid period (Andina, 2018).",
+    "conservation_status": "Not applicable (mixed group).",
+    "animation_notes": "INTERPRETATION: this layer is what separates cloud forest from ordinary woodland. In forest scenes at 2,000-3,000 m, sleeve every trunk and major branch in moss, thickest on the upper sides of limbs and on the shaded side of trunks, with pale beard-lichen tassels on outer twigs and dead branches. Beard lichens are the only part that moves: they swing and stream in wind like hair, and darken slightly and hang heavier when wet. Moss should glisten and release a slow, irregular drip in mist; in dry-season sun it dulls and lightens. On the citadel's granite use flat grey, white, orange-tinged and dark patches of lichen on boulders and unrestored rock such as the Sacred Rock, but keep the maintained wall faces largely clean, because staff clear them.",
+    "facts": [
+      {
+        "text": "The Plan Maestro diagnostic reports more than 200 moss species and about 20 lichen species for the sanctuary.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "Núñez-Zapata et al. (2015) list 67 macrolichen species in 11 families for the sanctuary, including 33 Parmeliaceae and 10 species of Usnea, and say microlichens probably outnumber them.",
+        "source": "https://www.redalyc.org/pdf/1950/195043168007.pdf"
+      },
+      {
+        "text": "Their collections came from the ceremonial site, the climb to Machu Picchu Mountain, the path to the Inca Bridge and the Inkaterra hotel grounds, on rock, tree trunks and mosses.",
+        "source": "https://www.redalyc.org/pdf/1950/195043168007.pdf"
+      },
+      {
+        "text": "A 2008 inventory at the Inkaterra hotel and nearby (2,020-2,550 m) found 92 lichen morphotypes and 50 species; 52% were foliose, 21% crustose and 8% fruticose, and Usnea is described as hanging from branches.",
+        "source": "https://www.inkaterra.com/inkaterra-asociacion-org/wp-content/uploads/2013/12/Informe-Final-Liquenes-MAPI.pdf"
+      },
+      {
+        "text": "The UNEP-WCMC datasheet describes the montane forest at 2,000-3,000 m as impenetrable and laden with epiphytic bromeliads, ferns and mosses.",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "The Machu Picchu conservation office lists mosses, cryptogamic species and cyanobacteria among the natural agents affecting the structures that its team controls.",
+        "source": "https://www.machupicchu.gob.pe/conservation/?lang=en"
+      },
+      {
+        "text": "A University of the Basque Country study with the park authority found algae, lichens, mosses and cyanobacteria colonising the Sacred Rock and causing minor exfoliation and delamination, judged minimal.",
+        "source": "https://www.ehu.eus/en/web/campusa-magazine/-/the-conservation-of-the-granite-at-machu-picchu-at-risk"
+      },
+      {
+        "text": "Usnea is a fruticose lichen growing mainly on bark and twigs, with an elastic central cord, and thrives only in unpolluted air.",
+        "source": "https://en.wikipedia.org/wiki/Usnea"
+      },
+      {
+        "text": "Filmy ferns (Hymenophyllaceae) have fronds mostly one cell thick, lack stomata and a real cuticle, and are easily mistaken for moss.",
+        "source": "https://en.wikipedia.org/wiki/Hymenophyllaceae"
+      }
+    ],
+    "sources": [
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://www.redalyc.org/pdf/1950/195043168007.pdf",
+      "https://www.inkaterra.com/inkaterra-asociacion-org/wp-content/uploads/2013/12/Informe-Final-Liquenes-MAPI.pdf",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://www.machupicchu.gob.pe/conservation/?lang=en",
+      "https://www.ehu.eus/en/web/campusa-magazine/-/the-conservation-of-the-granite-at-machu-picchu-at-risk",
+      "https://andina.pe/ingles/noticia-desarrollan-labores-control-de-vegetacion-machu-picchu-707755.aspx",
+      "https://en.wikipedia.org/wiki/Usnea",
+      "https://en.wikipedia.org/wiki/Hymenophyllaceae",
+      "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+      "https://www.inaturalist.org/taxa/67747",
+      "https://www.inaturalist.org/taxa/60444",
+      "https://www.inaturalist.org/taxa/311249"
+    ],
+    "confidence_notes": "No bryophyte checklist or epiphyte-biomass study for the sanctuary was fetched, so moss detail is limited to the species total. The Plan Maestro's 'about 20 lichens' is outdated by the 2015 paper's 67 macrolichens. Whether any Machu Picchu Usnea is long and pendulous in the 'old man's beard' sense was not measured in the sources; the 2015 paper describes pendulous thalli for some species only. Which filmy-fern species are common is not established (one research-grade record). 'Ceremonial site' in the lichen paper is not tied to a specific location slug. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  },
+  {
+    "slug": "vegetation-zones-overview",
+    "common_name": "Vegetation zones of the Machu Picchu sanctuary",
+    "scientific_name": null,
+    "inat_taxon_id": null,
+    "group": "plant",
+    "local_names": [
+      {
+        "name": "ceja de selva",
+        "language": "Spanish",
+        "source": "https://andina.pe/ingles/noticia-desarrollan-labores-control-de-vegetacion-machu-picchu-707755.aspx"
+      },
+      {
+        "name": "bosque de neblina",
+        "language": "Spanish",
+        "source": "https://core.ac.uk/download/490633731.pdf"
+      }
+    ],
+    "status_at_machu_picchu": "The sanctuary runs from the Urubamba river at about 1,725 m to the summit of Salkantay at 6,271 m. Every visitor location in this pack (2,040-3,082 m) lies in the montane cloud-forest belt, which Peruvian sources call ceja de selva or selva alta and the Plan Maestro calls 'bosque montano pluviestacional húmedo de yungas' (1,900-2,900 m), passing upward into 'bosque altimontano' (about 2,900-3,600 m). Puna grassland, Polylepis woodland and snow lie far above anything seen from the citadel paths.",
+    "where_seen": [
+      "sanctuary-wide"
+    ],
+    "habitat": "ZONES BY ELEVATION (Plan Maestro 2015-2019 diagnostic unless stated). 1,200-2,100 m: basimontane humid yungas forest, diverse and multi-layered, largely replaced by crops; riverside vegetation of reeds, willow and alder (UNEP-WCMC). 1,900-2,900 m: humid montane yungas forest, canopy 15-25 m, dominated by Podocarpus, Prumnopitys and Weinmannia; UNEP-WCMC calls the 2,000-3,000 m forest 'impenetrable' and laden with epiphytic bromeliads, ferns and mosses. 2,100-2,900 m: sub-humid montane forest, semi-deciduous, canopy 20-25 m with many woody lianas, now remnant patches. About 2,900-3,600 m: high-montane (altimontano) forest, evergreen, canopy 10-15 m, leathery dark leaves, abundant epiphytes; UNEP-WCMC describes very humid mist forest above 3,000 m grading into stunted elfin forest on ridge tops, with Chusquea bamboo. About 3,100-3,900 m: Polylepis forest (potential band), mostly replaced by grassland. About 2,900-3,700 m and above 3,900-4,100 m: shrubby tussock grasslands and humid puna dominated by Calamagrostis, Agrostis and Festuca. Above about 5,100-5,300 m: permanent snow and ice.",
+    "elevation_range_m": "1725-6271 (sanctuary as a whole, per Holgado-Rojas et al. citing Galiano et al. 2002); UNEP-WCMC gives 1850 to above 4600",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Canopy height: 15-25 m in the humid montane forest (1,900-2,900 m); 10-15 m in high-montane forest (2,900-3,600 m). Measured tallest trees: 20 m in a 1-ha plot at Intipunku (2,653 m) and 15 m at Kantupata (3,200 m). Those two one-hectare plots held 682 and 604 trees respectively (the stem-size threshold was not captured)."
+    },
+    "appearance": "From the citadel a viewer sees steep granite slopes clothed in dense evergreen broadleaf forest about 15-25 m tall, its limbs heavy with moss, bromeliads, ferns and orchids, broken by bare cliffs studded with rock-dwelling bromeliads; the citadel itself is a clearing of stone walls, terraces and maintained ground within that forest. Higher up the crowns get shorter and more leathery-leaved, bamboo fills the ridge tops, and far above the forest gives way to tussock grassland.",
+    "behaviour": [
+      "LOCATION ZONING (my inference from sourced elevations against the Plan Maestro bands). Machu Picchu Pueblo, 2,040 m: lower edge of humid montane forest with riverside alder and willow; the hotel forest beside it is secondary 'very humid montane subtropical forest'.",
+      "Citadel, about 2,430 m: humid montane yungas forest zone (stated by Ochoa 2012 for Machu Picchu itself; equivalent to Holdridge's subtropical lower montane humid forest). A news report quoting the park director places it in the 'ceja de selva'.",
+      "Wiñay Wayna, 2,650 m, and the Intipunku forest plot, 2,653 m: 'bosque muy húmedo Montano bajo Subtropical' (very humid lower montane forest), tallest trees 20 m, 45 tree species per hectare, with tree ferns scattered through it.",
+      "Huayna Picchu, 2,693 m, and the Sun Gate (Wikipedia gives 2,745 m): still inside the 1,900-2,900 m humid montane forest band, near its upper part.",
+      "Machu Picchu Mountain summit (3,082 m per a tour-operator page): just above 2,900 m, so in the transition to high-montane forest and ridge-top scrub, where canopy drops to 10-15 m and Chusquea bamboo is expected.",
+      "Epiphyte load: described qualitatively only ('laden with' epiphytes at 2,000-3,000 m; 'abundant epiphytes' in the high-montane pluvial forest). No biomass or cover figure was found.",
+      "On the stonework: Begonia veitchii var. machupicchuensis grows on 'ancient stonework' and in rock fissures at the ruins; lichens, mosses, algae and cyanobacteria colonise the granite; the site museum's botanical garden rescues rock-dwelling and ground plants from the floors and walls of paths and Inca enclosures before maintenance or restoration work.",
+      "Vegetation control: the Cusco culture directorate carries out controlled cutting and cleaning of weeds on stone structures, terraces and walls under its conservation and maintenance plan, because roots can displace masonry; weeds were said to reach 40-50 cm in about a month and a half after the rains, and a team of biologists controls lichen spread.",
+      "Climate driver: wet season October to April and dry season May to September, when forest fires are a risk; about 1,950-2,100 mm of rain a year near the citadel, humidity 80-90% and frequent cloud."
+    ],
+    "seasonality": "Wet season October-April (January wettest at about 341 mm at the Machu Picchu station); dry season May-September (June driest at about 51 mm). Rain was reported lasting into the first weeks of April in 2018. Weed growth on the monument surges after the rains, and wildfire risk peaks in the dry season.",
+    "conservation_status": "Sanctuary flora: 116 plant species listed as threatened under Peruvian decree DS 043-2006-AG (19 critically endangered, 11 endangered, 58 vulnerable, 28 near threatened). UNESCO's periodic report rates invasive plants and wildfire as significant ongoing threats.",
+    "animation_notes": "INTERPRETATION: build three vegetation kits. (A) River and town kit, about 2,000-2,100 m: alder and pisonay along the bank, cecropia on slips, understorey palms, big bromeliads, hanging fuchsia. (B) Citadel and mid-slope kit, about 2,300-2,750 m: dense 15-25 m mossy broadleaf forest (Weinmannia-type crowns with scattered dark podocarps) on all surrounding slopes; cliffs carpeted with Tillandsia machupicchuensis; scarlet Begonia veitchii in wall joints in the wet season only; shrub begonias, firebush, passionflower and Bejaria at sunny edges; tree ferns appearing from about 2,600 m toward Wiñay Wayna and the Sun Gate. (C) Upper kit, above about 2,900 m (Machu Picchu Mountain): shorter 10-15 m trees, more leathery leaves, arching Chusquea bamboo curtains, heavier moss. Mist should drift upslope from the river in the morning and everything should drip; in the dry-season version thin the mist, dull the moss, remove the wall begonias and keep cut vegetation on the terraces short. Keep Inca wall faces largely free of plants in every version, because they are actively cleared; unrestored boulders can carry lichen and bromeliads.",
+    "facts": [
+      {
+        "text": "The Plan Maestro 2015-2019 diagnostic (SERNANP and Ministry of Culture, December 2014) divides the sanctuary into three ecoregions (Peruvian Yungas 35.4%, inter-Andean dry forest 14.5%, Central Andean puna 50.2% of 37,302.58 ha) and 12 ecological systems.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "It describes humid montane yungas forest at 1,900-2,900 m with a 15-25 m canopy dominated by Podocarpus, Prumnopitys and Weinmannia, and high-montane forests at about 2,900-3,600 m with a 10-15 m canopy, leathery leaves and abundant epiphytes.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "The same document reports plant-species estimates of 2,350 to 3,391 for the sanctuary (3,250 is the figure it tabulates), with 423 orchids, 365 ferns, more than 200 mosses, more than 370 trees and 156 endemic vascular plants.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+      },
+      {
+        "text": "Ochoa (2012) gives 3,391 vascular and non-vascular plant species, about 420 orchids recorded (he estimates about 600), 45 bromeliads, 30 Campanulaceae and 154 Peruvian-endemic flowering plants, and states that Machu Picchu lies in the humid montane pluviseasonal yungas forest.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "Monteagudo et al. (2021) catalogue 364 tree species in 160 genera and 73 families; their one-hectare plots hold 45 species at Intipunku (2,653 m, tallest tree 20 m) and 31 at Kantupata (3,200 m, tallest 15 m), with tree diversity peaking between about 2,000 and 3,500 m.",
+        "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+      },
+      {
+        "text": "The UNEP-WCMC datasheet lists nine Holdridge life zones from subtropical humid forest (from 1,850 m) to snow peaks above 4,600 m, and describes 'impenetrable' epiphyte-laden montane forest at 2,000-3,000 m, mist forest grading to elfin forest above 3,000 m and Polylepis thickets above about 3,700 m.",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "It gives a mean annual temperature of 12-15 °C and about 1,950 mm of rain at roughly 2,500 m, with a wet season from October to April.",
+        "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+      },
+      {
+        "text": "Wikipedia gives the citadel's elevation as about 2,430 m, annual precipitation of about 2,010 mm, humidity of 80-90% and frequent cloud cover.",
+        "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      {
+        "text": "Machu Picchu Pueblo (Aguas Calientes) lies at 2,040 m on the Vilcanota (Urubamba) river.",
+        "source": "https://en.wikipedia.org/wiki/Aguas_Calientes,_Peru"
+      },
+      {
+        "text": "Huayna Picchu's summit is 2,693 m, about 260 m higher than Machu Picchu.",
+        "source": "https://en.wikipedia.org/wiki/Huayna_Picchu"
+      },
+      {
+        "text": "Wiñay Wayna stands at 2,650 m on a steep hillside above the Urubamba.",
+        "source": "https://en.wikipedia.org/wiki/Wi%C3%B1ay_Wayna"
+      },
+      {
+        "text": "Wikipedia gives Inti Punku (the Sun Gate) as 2,745 m, a 290 m climb from Machu Picchu.",
+        "source": "https://en.wikipedia.org/wiki/Inti_Punku"
+      },
+      {
+        "text": "A Cusco travel site gives Machu Picchu Mountain's summit as 3,082 m in its text (3,061 m in its page description).",
+        "source": "https://www.cuscoperu.com/en/travel/machupicchu/machu-picchu-mountain"
+      },
+      {
+        "text": "In April 2018 the culture directorate reported controlled cutting and cleaning of weeds on stone structures, terraces and walls; weeds reach 40-50 cm in about six weeks and biologists control lichens.",
+        "source": "https://andina.pe/ingles/noticia-desarrollan-labores-control-de-vegetacion-machu-picchu-707755.aspx"
+      },
+      {
+        "text": "Tebbitt et al. (2020) record Begonia veitchii var. machupicchuensis from ancient stonework and rock fissures, with specimens from the ruins at about 2,300 m.",
+        "source": "https://journals.rbge.org.uk/ejb/article/download/1753/1644"
+      },
+      {
+        "text": "The site museum's botanical garden (at 2,300 m) recovers lithophytic and terrestrial plants from the floors and walls of paths, Inca enclosures and the railway before maintenance or archaeological restoration, and holds over 123 orchid species.",
+        "source": "https://www.culturacusco.gob.pe/dmdocuments/publicaciones/museo_sitio_mapi/jardin-botanico.pdf"
+      },
+      {
+        "text": "Invasive plants named for the sanctuary include molasses grass (Melinis minutiflora), Cobaea scandens, Spanish broom (Spartium junceum) and Lantana camara.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "UNESCO's periodic report says invasive species have spread over the last decade and lists wildfire, logging, firewood gathering and commercial plant collection as ongoing pressures.",
+        "source": "https://whc.unesco.org/document/216451"
+      },
+      {
+        "text": "The sanctuary is described as selva alta or ceja de selva with lush cloud forests ('bosques de neblina') on steep slopes, ranging from 1,725 m at the river to 6,271 m on Salkantay.",
+        "source": "https://core.ac.uk/download/490633731.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+      "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+      "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "https://en.wikipedia.org/wiki/Historic_Sanctuary_of_Machu_Picchu",
+      "https://en.wikipedia.org/wiki/Aguas_Calientes,_Peru",
+      "https://en.wikipedia.org/wiki/Huayna_Picchu",
+      "https://en.wikipedia.org/wiki/Wi%C3%B1ay_Wayna",
+      "https://en.wikipedia.org/wiki/Inti_Punku",
+      "https://www.cuscoperu.com/en/travel/machupicchu/machu-picchu-mountain",
+      "https://andina.pe/ingles/noticia-desarrollan-labores-control-de-vegetacion-machu-picchu-707755.aspx",
+      "https://www.machupicchu.gob.pe/conservation/?lang=en",
+      "https://www.ehu.eus/en/web/campusa-magazine/-/the-conservation-of-the-granite-at-machu-picchu-at-risk",
+      "https://journals.rbge.org.uk/ejb/article/download/1753/1644",
+      "https://www.culturacusco.gob.pe/dmdocuments/publicaciones/museo_sitio_mapi/jardin-botanico.pdf",
+      "https://whc.unesco.org/document/216451",
+      "https://core.ac.uk/download/490633731.pdf",
+      "https://www.inkaterra.com/inkaterra-asociacion-org/wp-content/uploads/2013/12/Informe-Final-Liquenes-MAPI.pdf",
+      "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+    ],
+    "confidence_notes": "COUNTS OF ZONES DISAGREE: 14 Holdridge life zones (site museum document and Ochoa), ten (Holgado-Rojas et al. citing Galiano 2002), nine in the UNEP-WCMC table, 12 ecological systems in the Plan Maestro table (Ochoa says 11) and '24 ecosystems' on Wikipedia; these are different classification schemes, so I have used the Plan Maestro bands. Kantupata is given as 3,200 m by Monteagudo et al. but 3,380-3,478 m by Rodríguez et al. PLANT TOTALS range from 2,350 to about 3,400; the Plan Maestro itself flags 3,391 as needing verification. Tree totals also vary (332, 364, more than 370, about 550 with the buffer zone). The site museum document was read as saying the sanctuary has an estimated 25,000 plant species, which is almost certainly a national figure misattributed in the reading, so I did not use it. AREA figures differ (32,592 ha, 37,302.58 ha, 38,160.87 ha, 38,448 ha). The zoning of each named location is my inference from elevation, except the citadel (stated by Ochoa) and the Intipunku plot (stated by Monteagudo et al.). The Sun Gate elevation in the task brief (about 2,720 m) differs from Wikipedia's 2,745 m. Machu Picchu Mountain's 3,082 m comes only from a tour-operator page; the Wikipedia page for the mountain could not be fetched. The Plan Maestro PDF was read only to character 100,000 of about 554,000, so later sections on monument maintenance were not seen; the SERNANP gob.pe page failed to load. No source gave a measured epiphyte load. The grass species on the terraces and plazas was not found. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+  }
+]

@@ -1,0 +1,105 @@
+{
+ "slug": "clusia",
+ "common_name": "Clusia",
+ "scientific_name": "Clusia",
+ "inat_taxon_id": 157138,
+ "inat_url": "https://www.inaturalist.org/taxa/157138",
+ "folder": "vegetation/plants/clusia",
+ "photos": [
+  "clusia-1.jpg",
+  "clusia-2.jpg",
+  "clusia-3.jpg",
+  "clusia-4.jpg",
+  "clusia-5.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 3,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153497",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu Hiking Trail above Rio Vilcanota",
+   "km_from_citadel": 0.6,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087356,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087356/original.jpg"
+  },
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/20153497",
+   "observed_on": "2014-09-28",
+   "place": "Machu Picchu Hiking Trail above Rio Vilcanota",
+   "km_from_citadel": 0.6,
+   "observer": "tonyrebelo",
+   "license": "cc-by-sa",
+   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+   "photo_id": 31087357,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31087357/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "clusia",
+  "common_name": "Clusia (leathery-leaved cloud-forest tree)",
+  "scientific_name": "Clusia spp. (catalogued: C. loretensis, C. pavonii, C. sphaerocarpa, C. trochiformis)",
+  "inat_taxon_id": 157138,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "CONFIRMED as present and evidently conspicuous, but 'dominant' is NOT stated by the sources I fetched. The 2021 tree catalogue lists four species at 2,065-3,110 m. iNaturalist has 107 Clusia observations within 8 km, of which only 4 are research grade (two each of Clusia trochiformis and C. ducu); by my approximate geofencing 33 are around the Sun Gate trail and 23 near the citadel. Neither the Plan Maestro nor the UNEP-WCMC datasheet names Clusia among the dominant trees.",
+  "where_seen": [
+   "inti-punku-sun-gate",
+   "agricultural-terraces",
+   "hiram-bingham-road-forest",
+   "machu-picchu-mountain",
+   "winay-wayna",
+   "aguas-calientes-urubamba-river",
+   "huayna-picchu",
+   "sanctuary-wide"
+  ],
+  "habitat": "Montane cloud forest; in the genus generally, some species begin life as epiphytes and send roots down around the host.",
+  "elevation_range_m": "2065-3110 (sanctuary catalogue vouchers)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Genus in general: shrubs, vines and small to medium trees up to 20 m, with leaves 5-70 cm long and 2-20 cm wide. No sizes sourced for the Machu Picchu species."
+  },
+  "appearance": "Evergreen trees and shrubs with opposite pairs of thick, leathery, untoothed leaves. Flowers have 4-9 petals; fruits are leathery capsules that split open to show seeds in a red or orange fleshy coat. Many species ooze coloured latex when cut.",
+  "behaviour": [
+   "Leaves are simple, entire, opposite and usually leathery, so they move as stiff paddles.",
+   "Capsules split open to display red or orange fleshy-coated seeds, which birds disperse.",
+   "Flowers of many species offer resin, which bees collect for nest building.",
+   "Some species start as epiphytes and can strangle the host, like a strangler fig (genus-level trait; not confirmed for the sanctuary species)."
+  ],
+  "seasonality": "Not found.",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: use as a regular glossy, thick-leaved small tree or large shrub (3-10 m) at trail edges and rocky margins, especially along the Sun Gate trail and around the citadel margins where photographs cluster, for texture contrast with the small-leaved Weinmannia crowns. Leaves barely flex; in mist they hold a sheen and shed large slow drips. Open star-shaped fruit with orange seeds would justify a tanager or thrush feeding animation, but which birds use it here is not sourced. Do not label it the dominant tree; sources name Weinmannia and the podocarps for that role.",
+  "facts": [
+   {
+    "text": "Monteagudo et al. (2021) catalogue Clusia loretensis (2,065 m), C. pavonii (3,110 m), C. sphaerocarpa (2,950 m) and C. trochiformis (2,911 m) for the sanctuary.",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "Clusia are shrubs, vines and trees to 20 m with opposite, simple, usually leathery leaves, capsules with red or orange fleshy-coated bird-dispersed seeds, and resin-offering flowers visited by bees; the genus ranges to at least 3,500 m in the northern Andes.",
+    "source": "https://en.wikipedia.org/wiki/Clusia"
+   },
+   {
+    "text": "iNaturalist has 107 Clusia observations within 8 km of the citadel, 4 of them research grade: two each of Clusia trochiformis and Clusia ducu (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/157138"
+   }
+  ],
+  "sources": [
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://en.wikipedia.org/wiki/Clusia",
+   "https://www.inaturalist.org/taxa/157138",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+   "https://api.inaturalist.org/v1/observations?taxon_id=157138&lat=-13.1631&lng=-72.5450&radius=8"
+  ],
+  "confidence_notes": "The task brief asked whether Clusia is a dominant cloud-forest tree: I could confirm presence and that it is often photographed, not dominance. Clusia ducu on iNaturalist is not in the 2021 catalogue. All morphology is genus-level from Wikipedia. Native. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

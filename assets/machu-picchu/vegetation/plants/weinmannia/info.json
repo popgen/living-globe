@@ -1,0 +1,388 @@
+{
+ "slug": "weinmannia",
+ "common_name": "Weinmannia",
+ "scientific_name": "Weinmannia",
+ "inat_taxon_id": 132480,
+ "inat_url": "https://www.inaturalist.org/taxa/132480",
+ "folder": "vegetation/plants/weinmannia",
+ "photos": [
+  "weinmannia-1.jpg",
+  "weinmannia-2.jpg",
+  "weinmannia-3.jpg",
+  "weinmannia-4.jpg",
+  "weinmannia-5.jpg",
+  "weinmannia-6.jpg",
+  "weinmannia-7.jpg",
+  "weinmannia-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/298856432",
+   "observed_on": "2022-04-11",
+   "place": "La Convencion, Perú",
+   "km_from_citadel": 18.8,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 538368926,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/538368926/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/289296814",
+   "observed_on": "2022-03-14",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 520318593,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520318593/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/289296814",
+   "observed_on": "2022-03-14",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 520318579,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520318579/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/289296814",
+   "observed_on": "2022-03-14",
+   "place": "Cusco, PE",
+   "km_from_citadel": null,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 520318720,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/520318720/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/293271813",
+   "observed_on": "2025-06-27",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.3,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 527814232,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527814232/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/293271813",
+   "observed_on": "2025-06-27",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.3,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 527814277,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527814277/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/293271813",
+   "observed_on": "2025-06-27",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.3,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 527814271,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527814271/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/198404904",
+   "observed_on": "2024-01-30",
+   "place": "Ayacucho, PE",
+   "km_from_citadel": null,
+   "observer": "prins6mend",
+   "license": "cc-by",
+   "attribution": "(c) Principe Mendoza Babilon, some rights reserved (CC BY)",
+   "photo_id": 349690670,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349690670/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/276821928",
+   "observed_on": "2025-03-25",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 103.5,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 497001813,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497001813/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/276821928",
+   "observed_on": "2025-03-25",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 103.5,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 497001921,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497001921/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/276821928",
+   "observed_on": "2025-03-25",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 103.5,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 497002012,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497002012/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/105915267",
+   "observed_on": "2015-01-08",
+   "place": "Hualgayoc, Perú",
+   "km_from_citadel": 982.4,
+   "observer": "manuelroncal",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 177818441,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177818441/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/325410460",
+   "observed_on": "2025-11-07",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 104.1,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 589168412,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/589168412/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/325410460",
+   "observed_on": "2025-11-07",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 104.1,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 589168410,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/589168410/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/325410460",
+   "observed_on": "2025-11-07",
+   "place": "Paucartambo, Perú",
+   "km_from_citadel": 104.1,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 589168547,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/589168547/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/293271778",
+   "observed_on": "2025-06-27",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.3,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 527697637,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527697637/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/293271778",
+   "observed_on": "2025-06-27",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.3,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 527697710,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527697710/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/293271778",
+   "observed_on": "2025-06-27",
+   "place": "Paucartambo, PE-CS, PE",
+   "km_from_citadel": 103.3,
+   "observer": "jhon_yuca",
+   "license": "cc-by",
+   "attribution": "(c) Jhon A. Yuca-Palomino, some rights reserved (CC BY)",
+   "photo_id": 527697954,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/527697954/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265685924",
+   "observed_on": "2025-03-12",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 103.8,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477267235,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477267235/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265685924",
+   "observed_on": "2025-03-12",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 103.8,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477267245,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477267245/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/265685924",
+   "observed_on": "2025-03-12",
+   "place": "Paucartambo Province, Peru",
+   "km_from_citadel": 103.8,
+   "observer": "andershastings",
+   "license": "cc-by",
+   "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+   "photo_id": 477267253,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477267253/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/420496381",
+   "observed_on": "2026-01-10",
+   "place": "Perú, Piura, Huancabamba, Canchaque, Cuello del Indio, camino de Huancabamba a Canchaque, Bosque montano, 1",
+   "km_from_citadel": 1149.3,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 775126821,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775126821/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/420496381",
+   "observed_on": "2026-01-10",
+   "place": "Perú, Piura, Huancabamba, Canchaque, Cuello del Indio, camino de Huancabamba a Canchaque, Bosque montano, 1",
+   "km_from_citadel": 1149.3,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 775126813,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775126813/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/420496381",
+   "observed_on": "2026-01-10",
+   "place": "Perú, Piura, Huancabamba, Canchaque, Cuello del Indio, camino de Huancabamba a Canchaque, Bosque montano, 1",
+   "km_from_citadel": 1149.3,
+   "observer": "paul-gonzales",
+   "license": "cc-by",
+   "attribution": "(c) Paúl Gonzáles, some rights reserved (CC BY)",
+   "photo_id": 775126820,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/775126820/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/223966828",
+   "observed_on": "2024-06-17",
+   "place": "Paucartambo, Manu, PE-CS, PE",
+   "km_from_citadel": 104.0,
+   "observer": "climbing_fern",
+   "license": "cc-by",
+   "attribution": "(c) fern Wildtruth, some rights reserved (CC BY)",
+   "photo_id": 396892858,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/396892858/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "weinmannia",
+  "common_name": "Weinmannia (cloud-forest canopy tree)",
+  "scientific_name": "Weinmannia spp. (12 species catalogued for the sanctuary)",
+  "inat_taxon_id": 132480,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "CONFIRMED, and dominance is supported at genus level: the Plan Maestro names Weinmannia with Podocarpus and Prumnopitys as the dominant canopy of the humid montane forest at 1,900-2,900 m, the band that contains the citadel. The 2021 tree catalogue lists 12 Weinmannia species at 2,300-4,150 m, the UNEP-WCMC datasheet lists the genus among the main trees, and it is in the Kantupata species tables. iNaturalist has four species with one research-grade record each within 8 km.",
+  "where_seen": [
+   "sanctuary-wide"
+  ],
+  "habitat": "Canopy and subcanopy of humid montane and upper montane cloud forest.",
+  "elevation_range_m": "2300-4150 (range of sanctuary catalogue vouchers across 12 species)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No species heights sourced. Context: the forest type they dominate has a 15-25 m canopy at 1,900-2,900 m and 10-15 m at 2,900-3,600 m; the tallest trees in the one-hectare plots were 20 m at 2,653 m and 15 m at 3,200 m."
+  },
+  "appearance": "Trees and shrubs with simple or pinnate leaves that usually have toothed edges, and small white flowers packed into narrow racemes. Fruits are small capsules that split from the top.",
+  "behaviour": [
+   "Flowers are small, white and bisexual, carried in racemes.",
+   "The fruit is a capsule that splits from top to base, releasing hairy, wingless seeds.",
+   "Forms part of the dominant canopy with the conifers Podocarpus and Prumnopitys in the humid montane forest."
+  ],
+  "seasonality": "Not found.",
+  "conservation_status": "Not found in fetched sources (varies by species).",
+  "animation_notes": "INTERPRETATION: treat Weinmannia as the default mid-sized canopy tree of the forest background from the citadel upward: rounded, dense, small-leaved crowns 10-20 m tall, heavily loaded with moss, bromeliads and ferns on the limbs. Small-leaved crowns should shimmer in wind rather than heave. Add pale candle-like flower spikes standing above the foliage on some crowns for variety. Crown and leaf shapes should be taken from the photographs, since species-level detail was not sourced.",
+  "facts": [
+   {
+    "text": "The Plan Maestro diagnostic describes 'bosque montano pluviestacional húmedo de yungas' (1,900-2,900 m, 15-25 m tall) with a canopy dominated by Podocarpus, Prumnopitys and Weinmannia.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+   },
+   {
+    "text": "Monteagudo et al. (2021) catalogue 12 species: W. auriculata, W. bangii, W. cochensis, W. crassifolia, W. glomerata, W. heterophylla, W. microphylla, W. ovata, W. pentaphylla, W. producta, W. pubescens and W. sorbifolia, with vouchers from 2,300 to 4,150 m.",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "The UNEP-WCMC datasheet lists Weinmannia, Nectandra, Cedrela and Cyathea tree ferns among the characteristic trees.",
+    "source": "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/"
+   },
+   {
+    "text": "Weinmannia are trees and shrubs with simple or pinnate, usually toothed leaves and white flowers in racemes; about 90 species are accepted.",
+    "source": "https://en.wikipedia.org/wiki/Weinmannia"
+   },
+   {
+    "text": "Weinmannia sp. appears in the species tables for Kantupata at 3,380-3,478 m.",
+    "source": "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296"
+   },
+   {
+    "text": "iNaturalist has single research-grade records of W. pubescens, W. pentaphylla, W. bangii and W. crassifolia within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/132480"
+   }
+  ],
+  "sources": [
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "http://www.yichuans.me/datasheet/output/site/historic-sanctuary-of-machu-picchu/",
+   "https://en.wikipedia.org/wiki/Weinmannia",
+   "https://revistas.unsaac.edu.pe/index.php/cantu/article/download/448/296",
+   "https://www.inaturalist.org/taxa/132480"
+  ],
+  "confidence_notes": "Dominance is stated by the management plan for the forest type, not measured in the plots: the 2021 plot paper gives no per-species abundances. No heights, leaf sizes or flowering seasons were found for individual species. Native. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}

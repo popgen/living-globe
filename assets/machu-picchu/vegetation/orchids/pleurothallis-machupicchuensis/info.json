@@ -1,0 +1,71 @@
+{
+ "slug": "pleurothallis-machupicchuensis",
+ "common_name": "Pleurothallis machupicchuensis",
+ "scientific_name": "Pleurothallis machupicchuensis",
+ "inat_taxon_id": 1614330,
+ "inat_url": "https://www.inaturalist.org/taxa/1614330",
+ "folder": "vegetation/orchids/pleurothallis-machupicchuensis",
+ "photos": [],
+ "cutout": null,
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "machu-picchu-pleurothallis",
+  "common_name": "Machu Picchu pleurothallis",
+  "scientific_name": "Pleurothallis machupicchuensis",
+  "inat_taxon_id": 1614330,
+  "group": "orchid",
+  "local_names": [],
+  "status_at_machu_picchu": "Newly described (PhytoKeys, 20 March 2025) small, rare epiphyte, named for the Inca citadel and described as locally distributed around it. Recognised as new in the orchid garden of the Inkaterra hotel in Machu Picchu Pueblo, where it had been photographed since 1998 under the name Pleurothallis phyllocardioides. Known populations are along the Urubamba river and inside the Historic Sanctuary. Five research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), around Machu Picchu Pueblo and in the Mandor direction.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens"
+  ],
+  "habitat": "Epiphyte in montane forest, growing mainly on Clusia trees.",
+  "elevation_range_m": "2000-2500",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Described as small; no plant height or leaf size on the pages fetched. Petals 6-7 mm long and strongly bent back. Inkaterra's guide entry under the older name gives a single flower about 1.5 x 1.5 cm on a medium-sized plant (probably this species; see confidence_notes)."
+  },
+  "appearance": "Small heart-leaved Pleurothallis with a tiny flower at the leaf base; told from its relatives by an egg-shaped, blunt lip with a prominent two-lobed, kidney-shaped gland, and by strongly reflexed petals. Colour was not given on the pages fetched.",
+  "behaviour": [
+   "Grows on the trunks and branches of Clusia trees in montane forest (Andina)."
+  ],
+  "seasonality": "Not stated on the pages fetched (the paper covers phenology but the full text could not be read). iNaturalist research-grade records within 8 km by month: January 1, March 1, May 1, December 2. Inkaterra's guide entry under the older name gives January-April and August-December.",
+  "conservation_status": "No IUCN listing found on the pages fetched; the describing authors recommend Data Deficient (DD), as reported by Andina.",
+  "animation_notes": "Interpretation: a detail plant for close-up views only: a few small heart-shaped leaves on thin stems on a mossy Clusia branch beside the river trail, each with a centimetre-scale flower at the leaf base. No visible movement beyond a slight tremble.",
+  "facts": [
+   {
+    "text": "Described by Damián-Parizaca, Monteros and Coayla in PhytoKeys 254: 29-40 (20 March 2025); resembles P. scurrula and P. sannio but has an ovate, obtuse lip with a prominent bilobed, kidney-shaped glenion.",
+    "source": "https://phytokeys.pensoft.net/article/142116/"
+   },
+   {
+    "text": "Named for the Inca citadel of Machu Picchu and described as locally distributed in the Machupicchu area of Urubamba Province.",
+    "source": "https://novataxa.blogspot.com/2025/03/pleurothallis.html"
+   },
+   {
+    "text": "Grows mainly on Clusia trees in montane forest at 2000-2500 m along the Urubamba river and within the sanctuary; first photographed in the Inkaterra hotel garden in 1998 but misidentified as P. phyllocardioides; authors recommend Data Deficient status; its petals are strongly reflexed and 6-7 mm long.",
+    "source": "https://andina.pe/agencia/noticia-cusco-descubren-nueva-especie-orquidea-santuario-historico-machu-picchu-1023452.aspx"
+   },
+   {
+    "text": "Inkaterra describes it as a small, rare epiphyte at 2000-2500 m and counts it among 27 orchid species new to science found in the hotel grounds.",
+    "source": "https://www.inkaterra.com/newsletters/2025/marzo/nl-marzo.html"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/1614330",
+   "https://phytokeys.pensoft.net/article/142116/",
+   "https://novataxa.blogspot.com/2025/03/pleurothallis.html",
+   "https://andina.pe/agencia/noticia-cusco-descubren-nueva-especie-orquidea-santuario-historico-machu-picchu-1023452.aspx",
+   "https://www.inkaterra.com/newsletters/2025/marzo/nl-marzo.html",
+   "https://www.inkaterra.com/MEDIA/field-guides/Identificador_Orquideas.pdf",
+   "https://api.inaturalist.org/v1/observations/histogram?taxon_id=1614330&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research&date_field=observed&interval=month_of_year",
+   "https://api.inaturalist.org/v1/observations?taxon_id=1614330&lat=-13.1631&lng=-72.545&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "The full PhytoKeys text (measurements, colour, phenology) could not be fetched; only the abstract page, a blog summary and news reports were read. Discovery date conflict: Andina says it was noticed in November 2024, Inkaterra's newsletter says November 2023. The link between this species and the 'Pleurothallis phyllocardioides' entry in Inkaterra's 2013 guide is my inference from the Andina report of the earlier misidentification. Not on orchidspecies.com. Only five local iNaturalist records. iNaturalist month counts are dates of photographs (nearly always of plants in flower) and are biased by visitor numbers and trail closures; they are not a phenology study. Location evidence from iNaturalist is the researcher's own binning of research-grade observation coordinates (API queried 2026-12-24) by distance and direction from the citadel centre used for the 8 km search (-13.1631, -72.545); many records have coarse or unknown positional accuracy, and the mapping of bins to named places (Huayna Picchu side to the north, Machu Picchu Mountain side to the south, Sun Gate trail side to the east-south-east, Machu Picchu Pueblo to the east, Mandor to the north downstream) was not checked against a surveyed map. Records near the citadel centre cannot be resolved to individual monuments: where the two citadel slugs (guardhouse viewpoint, agricultural terraces) are used they only mean 'in or at the edge of the citadel', chosen because the largest precise cluster lies at its southern end. Treat where_seen as approximate."
+ },
+ "research_file": "references/research/orchids.json"
+}

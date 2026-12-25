@@ -1,0 +1,110 @@
+{
+ "slug": "madyes-swallowtail",
+ "common_name": "Madyes Swallowtail",
+ "scientific_name": "Battus madyes",
+ "inat_taxon_id": 633429,
+ "inat_url": "https://www.inaturalist.org/taxa/633429",
+ "folder": "wildlife/invertebrates/madyes-swallowtail",
+ "photos": [
+  "madyes-swallowtail-1.jpg",
+  "madyes-swallowtail-2.jpg",
+  "madyes-swallowtail-3.jpg",
+  "madyes-swallowtail-4.jpg",
+  "madyes-swallowtail-5.jpg",
+  "madyes-swallowtail-6.jpg",
+  "madyes-swallowtail-7.jpg",
+  "madyes-swallowtail-8.jpg"
+ ],
+ "cutout": "madyes-swallowtail-cutout.webp",
+ "openly_licensed_local_observations": 5,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "near",
+   "obs": "https://www.inaturalist.org/observations/53985807",
+   "observed_on": "2019-04-19",
+   "place": "Urubamba Province, Peru",
+   "km_from_citadel": 1.1,
+   "observer": "eldirko",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 85878903,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/85878903/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/144320256",
+   "observed_on": "2022-12-05",
+   "place": "Bosque nublado de Roble, Huancavelica, Perú",
+   "km_from_citadel": 232.0,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 247674083,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247674083/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "madyes-swallowtail",
+  "common_name": "Madyes Swallowtail",
+  "scientific_name": "Battus madyes",
+  "inat_taxon_id": 633429,
+  "group": "insect",
+  "local_names": [],
+  "status_at_machu_picchu": "29 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), one identified as subspecies montebanus. The Inkaterra Machu Picchu Pueblo Hotel reports for June and July 2014 list Battus madyes montebanus. Records sit mainly on the river road near Puente Ruinas, on the Hiram Bingham road slope and in the citadel area.",
+  "where_seen": [
+   "hiram-bingham-road-forest",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Andean slopes at about 1000-2500 m (Wikipedia); no finer habitat description found.",
+  "elevation_range_m": "1000-2500 (Wikipedia); 1000-2400 (lepidoptera.eu)",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": "7.0-8.5",
+   "weight": null,
+   "notes": "About 70 mm (Wikipedia); 70-85 mm on lepidoptera.eu, unlabelled."
+  },
+  "appearance": "Upperside black or dark brown with a row of yellowish marks near the wing edges; the male's abdomen is yellowish white on top. Underside of the hindwing greenish yellow with red or yellow spots near the edge, and the hindwing edge is scalloped.",
+  "behaviour": [
+   "Caterpillars feed on Aristolochia (pipevines) (Wikipedia).",
+   "No sourced account of adult flight, flower visits or puddling for this species was found.",
+   "iNaturalist records near the citadel run from 07:00 to 19:00 with small peaks around 10:00 and 16:00."
+  ],
+  "seasonality": "iNaturalist records near the citadel by month: Jan 3, Feb 1, Mar 2, Apr 3, May 4, Jun 0, Jul 3, Aug 1, Sep 4, Oct 4, Nov 3, Dec 1. Thinly spread through the year.",
+  "conservation_status": "No IUCN assessment found on the pages fetched.",
+  "animation_notes": "INTERPRETATION (weakly sourced; adult behaviour not documented in sources): treat as a medium-large dark swallowtail seen singly along the Hiram Bingham road and river road, flying steadily at 2-5 m past forest edge and flowering shrubs, showing the greenish-yellow underside when it tilts. Do not script puddling groups without better evidence.",
+  "facts": [
+   {
+    "text": "Found in Argentina, Bolivia, Ecuador and Peru in the Andes at roughly 1000-2500 m.",
+    "source": "https://en.wikipedia.org/wiki/Battus_madyes"
+   },
+   {
+    "text": "Wingspan about 70 mm; upperside dark with a submarginal line of yellowish marks; hindwing underside greenish yellow with red or yellow submarginal spots.",
+    "source": "https://en.wikipedia.org/wiki/Battus_madyes"
+   },
+   {
+    "text": "Thirteen subspecies are illustrated, most with Peru as type locality, including montebanus (Dyar, 1913).",
+    "source": "https://www.butterfliesofamerica.com/L/t/Battus_madyes_a.htm"
+   },
+   {
+    "text": "Size 70-85 mm, elevation 1000-2400 m, host plant Aristolochia.",
+    "source": "https://lepidoptera.eu/show.php?id=27083"
+   },
+   {
+    "text": "Included as Battus madyes montebanus in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+    "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/633429",
+   "https://api.inaturalist.org/v1/observations?taxon_id=633429&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+   "https://en.wikipedia.org/wiki/Battus_madyes",
+   "https://lepidoptera.eu/show.php?id=27083",
+   "https://www.butterfliesofamerica.com/L/t/Battus_madyes_a.htm",
+   "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+   "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+  ],
+  "confidence_notes": "Appearance and size rest on Wikipedia and an aggregator site. Adult behaviour (flight style, puddling, flowers) is a gap: nothing sourced was found, so the animation note is a guess from general swallowtail habits. Subspecies montebanus at Machu Picchu rests on the hotel list and one iNaturalist identification. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+ },
+ "research_file": "references/research/invertebrates.json"
+}

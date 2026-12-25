@@ -1,0 +1,138 @@
+{
+ "slug": "green-and-white-hummingbird",
+ "common_name": "Green-and-white Hummingbird",
+ "scientific_name": "Elliotomyia viridicauda",
+ "inat_taxon_id": 1289636,
+ "inat_url": "https://www.inaturalist.org/taxa/1289636",
+ "folder": "wildlife/birds/green-and-white-hummingbird",
+ "photos": [
+  "green-and-white-hummingbird-1.jpg",
+  "green-and-white-hummingbird-2.jpg",
+  "green-and-white-hummingbird-3.jpg",
+  "green-and-white-hummingbird-4.jpg",
+  "green-and-white-hummingbird-5.jpg",
+  "green-and-white-hummingbird-6.jpg",
+  "green-and-white-hummingbird-7.jpg",
+  "green-and-white-hummingbird-8.jpg"
+ ],
+ "cutout": "green-and-white-hummingbird-cutout.webp",
+ "openly_licensed_local_observations": 5,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/69778315",
+   "observed_on": "2020-11-19",
+   "place": "Huyro, Huallopata, La Convención, Cusco, Perú",
+   "km_from_citadel": 17.4,
+   "observer": "davidfbelmonte",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "photo_id": 113304717,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113304717/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/48502191",
+   "observed_on": "2020-01-26",
+   "place": "Carolina Egg Gasthaus",
+   "km_from_citadel": 421.1,
+   "observer": "thibaudaronson",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "photo_id": 76965018,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/76965018/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/203537262",
+   "observed_on": "2024-03-20",
+   "place": "G6C2+FP SACRED GARDEN-OBSERVATORIO DE COLIBRIES, sector Huambutio, San Salvador 08150, Peru",
+   "km_from_citadel": 88.4,
+   "observer": "cuihenggang",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 359630541,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359630541/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/7557245",
+   "observed_on": "2017-06-11",
+   "place": "Qhapaq Ñan - Camino del Inca - Inka Trail, , Cuzco, PE",
+   "km_from_citadel": 17.1,
+   "observer": "dblanco",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo_id": 9864972,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/9864972/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "green-and-white-hummingbird",
+  "common_name": "Green-and-white Hummingbird",
+  "scientific_name": "Elliotomyia viridicauda",
+  "inat_taxon_id": 1289636,
+  "group": "bird",
+  "local_names": [
+   {
+    "name": "Colibrí Verde y Blanco",
+    "language": "Spanish",
+    "source": "https://www.peruaves.org/trochilidae/green-and-white-hummingbird-amazilia-viridicauda/"
+   }
+  ],
+  "status_at_machu_picchu": "Common in the humid forest of the Urubamba valley around Aguas Calientes, where a professional guide calls it 'a common and very vocal species'. Wikipedia names Machu Picchu within its small range. 38 research-grade iNaturalist records within 8 km (count supplied with the task).",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "mandor-gardens",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Edges and clearings of mature subtropical forest and secondary forest; favours forested or thicker-foliaged habitat compared with White-bellied Hummingbird.",
+  "elevation_range_m": "1000-2500 (Wikipedia); 1000-2750 (Peru Aves)",
+  "size": {
+   "length_cm": "10-11",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": "male about 6.0 g, female about 5.5 g",
+   "notes": ""
+  },
+  "appearance": "Brilliant green to bronze-green above and on the flanks, whitish below from chin to undertail, with green spotting at the sides of the throat. Tail greyish-green above and solid grey below. Nearly straight bill, black above and reddish below. Female very similar with a creamier, more spotted throat.",
+  "behaviour": [
+   "Very vocal: song is a short repeated phrase of typically three squeaky notes, rendered 'tseet-chew-chip'.",
+   "Call is two rising high notes followed by a descending stuttering series.",
+   "Generally sedentary, with some local dispersal likely.",
+   "Feeding behaviour is not described in the fetched species sources; as a hummingbird it takes nectar and small arthropods (family-level statement)."
+  ],
+  "seasonality": null,
+  "conservation_status": "Least Concern (IUCN, per Wikipedia); population size and trend unknown",
+  "animation_notes": "INTERPRETATION: Single birds at flowering shrubs and forest edge along the river, at Mandor and on the forested slope below the citadel. Hover at a flower for 1-3 seconds with wings blurred, dart to the next, then perch on a thin exposed twig and sing the squeaky three-note phrase with bill slightly raised. Keep it apart from White-bellied Hummingbird in scenes unless the two are clearly labelled; they look almost identical.",
+  "facts": [
+   {
+    "text": "Endemic to Peru, living discontinuously on the east slope of the Andes from Huánuco south to Cusco.",
+    "source": "https://en.wikipedia.org/wiki/Green-and-white_hummingbird"
+   },
+   {
+    "text": "Told from White-bellied Hummingbird by its solid grey undertail (White-bellied shows whitish bases to the tail feathers) and its preference for forest.",
+    "source": "https://www.peruaves.org/trochilidae/green-and-white-hummingbird-amazilia-viridicauda/"
+   },
+   {
+    "text": "It was placed in the genus Amazilia until 2014 and is now usually placed in Elliotomyia.",
+    "source": "https://en.wikipedia.org/wiki/Green-and-white_hummingbird"
+   },
+   {
+    "text": "Hummingbirds hover with a figure-eight wing motion; hovering wingbeat rates across the family run from about 12 per second in the largest species to about 99 per second in the smallest (family-level, not measured for this species).",
+    "source": "https://en.wikipedia.org/wiki/Hummingbird"
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Green-and-white_hummingbird",
+   "https://www.peruaves.org/trochilidae/green-and-white-hummingbird-amazilia-viridicauda/",
+   "https://fieldguides.com/triplists/abm19b.html",
+   "https://fieldguides.com/triplists/abm22a.html",
+   "https://fieldguides.com/triplists/abm18a.html",
+   "https://en.wikipedia.org/wiki/Hummingbird",
+   "https://www.inaturalist.org/taxa/1289636"
+  ],
+  "confidence_notes": "Easily confused with White-bellied Hummingbird; some iNaturalist records of either species near the citadel may be misidentified. Mandor and Hiram Bingham road slugs are inferred from 'cloudforest of the Urubamba valley around Aguas Calientes'. No species-specific foraging, breeding or wingbeat data found. Older lists (for example the hotel checklist) use Amazilia viridicauda; one Cusco paper's caption uses Leucippus. iNaturalist taxon page not fetched."
+ },
+ "research_file": "references/research/birds.json"
+}

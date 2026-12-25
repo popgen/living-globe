@@ -1,0 +1,1035 @@
+[
+  {
+    "slug": "peruphasma-stick-insect",
+    "common_name": "Peruphasma stick insect (no established English name found)",
+    "scientific_name": "Peruphasma transversatum",
+    "inat_taxon_id": 732673,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "Evidence is iNaturalist record counts only: 81 research-grade records within 8 km of the citadel (queried 2026-12-24), out of just 92 observations of the species on all of iNaturalist, so Machu Picchu is where almost everyone photographs it. About 64 of the 81 fall in the two grid cells covering the citadel and its immediate surroundings, and observers describe it on the stonework ('in the rocks', 'found in ruins', a mating pair 'on wall').",
+    "where_seen": [
+      "agricultural-terraces",
+      "main-plaza",
+      "citadel-guardhouse-viewpoint",
+      "mandor-gardens"
+    ],
+    "habitat": "Not described in any source fetched. iNaturalist observers at Machu Picchu photograph it on rocks and Inca walls inside the citadel; a few records come from the river side below.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurement for P. transversatum was found. Genus-level guide only: the related Peruphasma schultei of northern Peru has females about 5.5 cm and males 3.8-4.3 cm long (Wikipedia). Do not treat as this species' size."
+    },
+    "appearance": "No published description of this species could be fetched. Genus-level only: Peruphasma belongs to the Anisomorphini (striped walkingstick family Pseudophasmatidae); the well-known P. schultei is a black stick insect, and it was described as the first Peruphasma known to have even rudimentary wings, which implies the species known before it (the genus dates from 2002) are wingless. Use the photo pack for the real colour and pattern of the Machu Picchu animal.",
+    "behaviour": [
+      "At Machu Picchu it is photographed in daylight on rock and masonry: observer notes include 'in the rocks at Machu Picchu', 'found in ruins' and a mating pair on a wall (iNaturalist records near the citadel).",
+      "One observer describes a smaller individual riding on the back of a larger one; in stick insects this is typically a male on a female, and a mating pair is noted in another record (the male/female reading is the researcher's inference).",
+      "Record times cluster between 07:00 and 17:00, which matches visitor hours rather than proving day activity (iNaturalist records near the citadel).",
+      "Genus-level (P. schultei, a different species): adults spray an irritating defensive liquid from glands behind the head when disturbed, and feed on Schinus in the wild (Wikipedia)."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month (research grade, queried 2026-12-24): Jan 3, Feb 3, Mar 0, Apr 3, May 5, Jun 2, Jul 5, Aug 4, Sep 17, Oct 11, Nov 7, Dec 21. Present in nearly every month, with most photos September to December; this also reflects visitor numbers and observer effort.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: place one or two motionless individuals on sunlit or shaded granite blocks and wall faces at knee-to-chest height inside the citadel, plus an occasional pair with a smaller insect on top of a larger one. Movement should be slow, deliberate walking with long pauses; no flight (the genus is essentially wingless). Use the genus-level length of roughly 4-5.5 cm only as a placeholder until a measured size is found.",
+    "facts": [
+      {
+        "text": "iNaturalist holds 92 observations of this species in total, and 81 research-grade records lie within 8 km of the Machu Picchu citadel.",
+        "source": "https://www.inaturalist.org/taxa/732673"
+      },
+      {
+        "text": "Among those records 36 are annotated as adults and 2 as nymphs; 15 are annotated female and 6 male.",
+        "source": "https://api.inaturalist.org/v1/observations?taxon_id=732673&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+      },
+      {
+        "text": "Peruphasma was named by Conle and Hennemann in 2002, sits in the tribe Anisomorphini of the family Pseudophasmatidae, and currently has 8 valid species.",
+        "source": "https://phasmida.speciesfile.org/otus/851504"
+      },
+      {
+        "text": "The type species of the genus, Peruphasma pentlandi, has Cusco, Peru as its type locality, so the genus is native to this region.",
+        "source": "https://phasmida.speciesfile.org/otus/851508"
+      },
+      {
+        "text": "Peruphasma schultei (2005, northern Peru) was described as the first member of the genus known to have rudimentary fore and hind wings.",
+        "source": "https://www.mapress.com/zootaxa/2005f/z01068p068f.pdf"
+      },
+      {
+        "text": "Genus-level: P. schultei females reach about 5.5 cm and males 3.8-4.3 cm, are black, eat Schinus in the wild and spray a defensive liquid.",
+        "source": "https://en.wikipedia.org/wiki/Peruphasma_schultei"
+      },
+      {
+        "text": "Pseudophasmatidae are known as striped walkingsticks.",
+        "source": "https://en.wikipedia.org/wiki/Pseudophasmatidae"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/732673",
+      "https://api.inaturalist.org/v1/observations?taxon_id=732673&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://phasmida.speciesfile.org/otus/851504",
+      "https://phasmida.speciesfile.org/otus/851508",
+      "https://www.mapress.com/zootaxa/2005f/z01068p068f.pdf",
+      "https://en.wikipedia.org/wiki/Peruphasma_schultei",
+      "https://en.wikipedia.org/wiki/Pseudophasmatidae"
+    ],
+    "confidence_notes": "Weakest entry. No species-level description, size, host plant or resting posture could be fetched: the Plazi treatment pages only returned a redirect notice, the Zenodo copy of the genus paper is restricted, and the iNaturalist taxon page has no description. Author and year of the species name were not verified. Host plants at Machu Picchu are unknown (null); Schinus is a host of a different Peruphasma species only. Size and wing condition are genus-level inferences. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "alala-sister",
+    "common_name": "Alala Sister",
+    "scientific_name": "Adelpha alala",
+    "inat_taxon_id": 518853,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "Evidence is iNaturalist record counts: 77 research-grade records within 8 km of the citadel (queried 2026-12-24), 4 of them identified to subspecies negra. Records are spread along the valley floor around Machu Picchu Pueblo and downstream, on the slope below the citadel and on the mountain trails; one observer gives roughly 3061 m for a sighting.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens",
+      "hiram-bingham-road-forest",
+      "machu-picchu-mountain"
+    ],
+    "habitat": "Pre-montane forest and lower cloud forest on the eastern Andean slope; typically sunny spots near streams and waterfalls (species-level, learnbutterflies).",
+    "elevation_range_m": "400-2600 (learnbutterflies); 500-2600 (lepidoptera.eu)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": "4.2-5.0",
+      "weight": null,
+      "notes": "42-50 mm from lepidoptera.eu, where the figure is given without a label; read here as wingspan."
+    },
+    "appearance": "Species-level colour detail was not available on any page fetched. Genus-level: Adelpha are brown butterflies with darker marbling and one broad orange or white band across the forewing, and most have a white band on the hindwing; the group is called 'sisters' because the white marks recall a nun's habit. Check the photo pack for the exact band colours of the local subspecies (negra is the form figured from Peru).",
+    "behaviour": [
+      "Usually seen as single males that alternately flit and glide in sunny openings, often close to waterfalls and streams (species-level, learnbutterflies).",
+      "Males come down to damp ground to drink, feeding with wings either open or closed depending on temperature (species-level, learnbutterflies).",
+      "Genus-level: Adelpha flit around the lower branches of trees in dappled light (learnbutterflies).",
+      "iNaturalist records near the citadel were made mostly between 09:00 and 13:00 (57 of 71 timed records)."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 5, Feb 3, Mar 1, Apr 5, May 4, Jun 9, Jul 5, Aug 4, Sep 12, Oct 9, Nov 12, Dec 8. Recorded in every month.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: a lone butterfly patrolling a sunny gap by a stream or wet trail edge at about 1-3 m, with a few quick wingbeats followed by a flat-winged glide; let it drop to a patch of wet sand or mud and sit for a minute, slowly opening and closing its wings. One at a time, not groups. Late morning, in sun.",
+    "facts": [
+      {
+        "text": "The species is restricted to the Andes, from Venezuela and Colombia through Ecuador, Peru and Bolivia to north-west Argentina.",
+        "source": "https://learnbutterflies.com/alala-sister/"
+      },
+      {
+        "text": "It lives at about 400-2600 m on the eastern Andean slopes in pre-montane and lower cloud forest.",
+        "source": "https://learnbutterflies.com/alala-sister/"
+      },
+      {
+        "text": "Mud-puddling males are in fresh condition and thought to be unmated; minerals they take up may be passed to females at mating.",
+        "source": "https://learnbutterflies.com/alala-sister/"
+      },
+      {
+        "text": "Four subspecies are listed: alala, completa, negra and titia.",
+        "source": "https://en.wikipedia.org/wiki/Adelpha_alala"
+      },
+      {
+        "text": "Willmott's Adelpha monograph figures subspecies negra from Colombia and Peru.",
+        "source": "https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/100/2014/08/Adelpha-pages_231-322.pdf"
+      },
+      {
+        "text": "Size is given as 42-50 mm and elevation as 500-2600 m.",
+        "source": "https://lepidoptera.eu/show.php?id=28272"
+      },
+      {
+        "text": "Adelpha has about 85 species from the southern United States to South America.",
+        "source": "https://en.wikipedia.org/wiki/Adelpha"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/518853",
+      "https://api.inaturalist.org/v1/observations?taxon_id=518853&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://learnbutterflies.com/alala-sister/",
+      "https://lepidoptera.eu/show.php?id=28272",
+      "https://en.wikipedia.org/wiki/Adelpha_alala",
+      "https://en.wikipedia.org/wiki/Adelpha",
+      "https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/100/2014/08/Adelpha-pages_231-322.pdf"
+    ],
+    "confidence_notes": "Wing colours are genus-level only; the species account in the Adelpha monograph was not in the portion of the PDF that could be read, and host plants were not found (learnbutterflies states it has no life-cycle data for alala). Behaviour comes from one hobbyist-expert site (learnbutterflies, Adrian Hoskins), not from Machu Picchu specifically. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "gaudy-altinote",
+    "common_name": "Gaudy Altinote (iNaturalist lists it as Actinote negra without a common name)",
+    "scientific_name": "Actinote negra",
+    "inat_taxon_id": 462135,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "75 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), 2 identified as subspecies demonica. The resident biologist's monthly butterfly lists for Inkaterra Machu Picchu Pueblo Hotel (June and July 2014) include it as Altinote negra demonica. Records concentrate around Machu Picchu Pueblo and the river road, with others on the slope and inside the citadel area.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens",
+      "hiram-bingham-road-forest",
+      "agricultural-terraces"
+    ],
+    "habitat": "Rainforest and cloud forest; males come to damp unsurfaced roads and tracks (learnbutterflies).",
+    "elevation_range_m": "300-1800 (learnbutterflies; Machu Picchu area records lie above this, see notes)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": "3.8-4.3 and 4.7-5.2",
+      "weight": null,
+      "notes": "lepidoptera.eu gives two unlabelled size ranges (38-43 mm and 47-52 mm); probably the two sexes, read here as wingspan."
+    },
+    "appearance": "Genus-level description: velvety black wings banded with bright red, orange or yellow (learnbutterflies). iNaturalist observers at Machu Picchu describe it as an orange and black butterfly with a dark body. Confirm the exact pattern of subspecies demonica from photos.",
+    "behaviour": [
+      "Flight is slow and conspicuous, read as advertising that the butterfly is distasteful (learnbutterflies).",
+      "Males often sit on unsurfaced roads drinking mineral-rich moisture from damp ground, singly or in small numbers, and can be so torpid while feeding that they are stepped on or run over (learnbutterflies).",
+      "It is a toxic model in mimicry rings shared with Heliconius and other genera (learnbutterflies).",
+      "Genus-level (the Andean Actinote rufina in Cusco region): hundreds of adults, mostly males, flew 3-5 m above a patch of the host plant, landing on the sunlit upper side of leaves, and a few visited daisy-family flowers (Freitas et al. 2009).",
+      "iNaturalist records near the citadel are spread from 08:00 to 17:00 with the largest count at 13:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 15, Feb 15, Mar 8, Apr 1, May 1, Jun 2, Jul 3, Aug 11, Sep 8, Oct 9, Nov 1, Dec 1. Two apparent peaks, January-March and August-October; could partly reflect observer effort.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: slow, floppy, unhurried flight at 1-4 m along the river road and forest edge, never darting. Put one to three males sitting still on damp gravel or mud at the track edge, barely reacting when the viewer approaches. Occasional individual on a sunlit leaf. Most records are in January-March and again August-October.",
+    "facts": [
+      {
+        "text": "Described by C. and R. Felder in 1862; the type locality is Peru.",
+        "source": "https://lepidoptera.eu/show.php?id=31763"
+      },
+      {
+        "text": "It is a common species of Brazil, Ecuador, Peru and Bolivia at roughly 300-1800 m.",
+        "source": "https://learnbutterflies.com/gaudy-altinote/"
+      },
+      {
+        "text": "Genus-level: larvae of Altinote feed on daisy-family plants such as Eupatorium, Vernonia and Mikania, and eggs are laid in batches of 50-100 with gregarious caterpillars.",
+        "source": "https://learnbutterflies.com/gaudy-altinote/"
+      },
+      {
+        "text": "Genus-level: all life stages of Actinote contain cyanogenic compounds.",
+        "source": "https://www.troplep.org/TLR/19-1/Freitas.pdf"
+      },
+      {
+        "text": "Included in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly report for June 2014 as Altinote negra demonica.",
+        "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+      },
+      {
+        "text": "Listed again in the July 2014 hotel report.",
+        "source": "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/462135",
+      "https://api.inaturalist.org/v1/observations?taxon_id=462135&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://learnbutterflies.com/gaudy-altinote/",
+      "https://lepidoptera.eu/show.php?id=31763",
+      "https://www.troplep.org/TLR/19-1/Freitas.pdf",
+      "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+      "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+    ],
+    "confidence_notes": "Genus placement differs between sources: iNaturalist uses Actinote negra, learnbutterflies and the Inkaterra lists use Altinote negra. The 300-1800 m range from learnbutterflies conflicts with the many iNaturalist records around Machu Picchu Pueblo and the citadel, which sit higher; elevations of those records were not extracted. Colour description is genus-level plus observer comments; host plant for this species not found. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "telesiphe-longwing",
+    "common_name": "Telesiphe Longwing",
+    "scientific_name": "Heliconius telesiphe",
+    "inat_taxon_id": 429027,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "44 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), 9 identified as subspecies telesiphe. Listed as Heliconius telesiphe telesiphe in the Inkaterra Machu Picchu Pueblo Hotel butterfly reports for June and July 2014. Records cluster along the river road between the town and Puente Ruinas, in the town and hotel grounds, and on the slope below the citadel. Some river-road records are at or next to the Mariposario (butterfly house), where one observer notes 'butterfly sanctuary'.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "hiram-bingham-road-forest",
+      "mandor-gardens"
+    ],
+    "habitat": "Andean cloud forest at mid elevations (Wikipedia, Tree of Life).",
+    "elevation_range_m": "600-2500 (Tree of Life)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": "6.5-8.0",
+      "weight": null,
+      "notes": "65-80 mm (Wikipedia)."
+    },
+    "appearance": "A longwing butterfly with a rounded forewing tip. Sources fetched give only partial colour detail: its main colours are listed as red, black/brown and white, and it carries two pinkish bars on the forewing that run parallel and reach the leading edge. It is near-identical in pattern to Podotricha telesiphe, which flies in the same places but has angular wings; the Heliconius has a rounded forewing tip and smooth, unscalloped hindwings. Confirm band colours from photos.",
+    "behaviour": [
+      "Usually flies rapidly in the lower storey of the forest (Tree of Life, citing Brown 1981).",
+      "Adults roost at night in small groups on twigs or tendrils 2-10 m above the ground (Tree of Life).",
+      "Larvae feed mainly on passion vines, Passiflora subgenus Plectostemma; eggs are yellow and laid singly on growing shoots (Tree of Life).",
+      "Genus-level: Heliconius adults feed on pollen as well as nectar, are long-lived and distasteful, and share warning patterns with other species (Wikipedia).",
+      "iNaturalist records near the citadel were made mostly between 09:00 and 12:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 0, Feb 1, Mar 1, Apr 3, May 6, Jun 7, Jul 3, Aug 5, Sep 9, Oct 3, Nov 4, Dec 2. Most records fall between May and September.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: one or two individuals flying fairly fast but with the shallow, fluttering Heliconius wingbeat at 1-3 m along the shaded forest edge of the river road and the lower Hiram Bingham footpath, pausing to hover at flower heads. At dusk a small cluster of two to five could hang from a thin twig or vine tendril a few metres up. Pair it in the same scene with its look-alike only if photos of both are available.",
+    "facts": [
+      {
+        "text": "Described by Edward Doubleday in 1847; wingspan 65-80 mm; found at mid elevations in Andean cloud forest.",
+        "source": "https://en.wikipedia.org/wiki/Heliconius_telesiphe"
+      },
+      {
+        "text": "Occurs from 600 to 2500 m and forms a mimicry pair with Podotricha telesiphe.",
+        "source": "https://tolweb.org/Heliconius_telesiphe"
+      },
+      {
+        "text": "Wikipedia lists three subspecies: telesiphe (Bolivia), cretacea (Peru) and sotericus (Ecuador and Peru).",
+        "source": "https://en.wikipedia.org/wiki/Heliconius_telesiphe"
+      },
+      {
+        "text": "Butterflies of America shows live H. t. telesiphe photographed in Cusco Region (Cosnipata valley) at 2000-2200 m in January 2013, so the nominate subspecies does reach southern Peru.",
+        "source": "https://www.butterfliesofamerica.com/L/t/Heliconius_t_telesiphe_a.htm"
+      },
+      {
+        "text": "Heliconius telesiphe differs from its mimic Podotricha telesiphe by a rounded forewing tip, unscalloped hindwings and a median pink bar that parallels the outer bar and reaches the costa.",
+        "source": "https://learnbutterflies.com/angle-winged-telesiphe/"
+      },
+      {
+        "text": "Primary colours listed as red, orange, brown/grey/black and white.",
+        "source": "https://insecta.pro/taxonomy/15071"
+      },
+      {
+        "text": "Males sit on female pupae the day before emergence and mate as the female emerges.",
+        "source": "https://tolweb.org/Heliconius_telesiphe"
+      },
+      {
+        "text": "Included in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+        "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/429027",
+      "https://api.inaturalist.org/v1/observations?taxon_id=429027&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://en.wikipedia.org/wiki/Heliconius_telesiphe",
+      "https://tolweb.org/Heliconius_telesiphe",
+      "https://learnbutterflies.com/angle-winged-telesiphe/",
+      "https://www.butterfliesofamerica.com/L/t/Heliconius_t_telesiphe_a.htm",
+      "https://insecta.pro/taxonomy/15071",
+      "https://en.wikipedia.org/wiki/Heliconius",
+      "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+      "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+    ],
+    "confidence_notes": "No fetched page gives a full description of the wing pattern (band colours on hindwing are not sourced), so appearance is partial. Subspecies for the Machu Picchu area: iNaturalist identifiers and the Inkaterra lists use telesiphe, while Wikipedia assigns telesiphe to Bolivia only; treated here as telesiphe on the strength of the Cusco photos. Some records near Puente Ruinas may be of butterflies associated with the Mariposario, although none is flagged captive. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "sylphina-angel",
+    "common_name": "Sylphina Angel (a clearwing metalmark)",
+    "scientific_name": "Chorinea sylphina",
+    "inat_taxon_id": 424396,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "40 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24). learnbutterflies illustrates the species with an individual settled under a leaf beside the Sun Gate trail at about 2700 m, and the Inkaterra Machu Picchu Pueblo Hotel reports for June and July 2014 list it. Records are spread between the town, the Mandor side and the citadel slopes.",
+    "where_seen": [
+      "inti-punku-sun-gate",
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "Cloud forest; mostly in the canopy, coming to bushes, shrubs and stream edges (learnbutterflies).",
+    "elevation_range_m": "2000-3000 (learnbutterflies)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No wingspan found on any page fetched."
+    },
+    "appearance": "Mostly glass-clear wings with dark brown and red pigmented areas; the red is on the hindwing (the eight species of the genus share one wing plan and differ in the extent of the red hindwing marks). The clear areas flash iridescent green, blue and pink, and a blue shimmer shows at wide viewing angles. In flight it can be taken for a damselfly. Wing outline (tails) is not described in the sources fetched; take it from photos.",
+    "behaviour": [
+      "Flies in full sunshine, fluttering rapidly around bushes and shrubs (learnbutterflies; Wikipedia).",
+      "Periodically stops and rests on the underside of a leaf, where it sits still (learnbutterflies; Wikipedia).",
+      "Spends most of its time in the canopy; groups of 5-12 sometimes gather under leaves about 5 m up, but at ground level it is nearly always alone (learnbutterflies).",
+      "Occasionally mud-puddles at stream edges (learnbutterflies).",
+      "When disturbed it gives off a yellow fluid from a gland on the thorax (learnbutterflies).",
+      "An iNaturalist observer near the citadel apologised for a blurred photo because 'it moved quick'; records peak at 10:00 and again 14:00-15:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 3, Feb 7, Mar 6, Apr 2, May 0, Jun 0, Jul 0, Aug 2, Sep 6, Oct 7, Nov 4, Dec 3. No records May to July, most in September-October and February-March, although the hotel lists include it in June and July 2014.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: a small, fast, whirring flier that reads as a dragonfly-like glint in strong sun around a shrub at 1-3 m; every so often it ducks under a broad leaf and hangs motionless on the underside, so place the resting pose beneath leaves at the trail edge (Sun Gate trail is a documented spot). Single individuals at eye level; an optional cluster of 5-12 under leaves about 5 m up. Wings need real transparency with a thin iridescent sheen, not a painted texture.",
+    "facts": [
+      {
+        "text": "Found in Ecuador, Peru and Bolivia.",
+        "source": "https://en.wikipedia.org/wiki/Chorinea_sylphina"
+      },
+      {
+        "text": "Occurs in cloud forest at about 2000-3000 m; the site's photo was taken at about 2700 m on the Sun Gate trail at Machu Picchu.",
+        "source": "https://learnbutterflies.com/sylphina-angel/"
+      },
+      {
+        "text": "The clear wing areas let most visible light through because the scales are sparse, semi-transparent and stand upright; red and dark brown areas are pigment, and the blue iridescence is structural.",
+        "source": "https://pure.psu.edu/en/publications/coloration-and-structure-of-the-wings-of-chorinea-sylphina-bates/"
+      },
+      {
+        "text": "Eggs are laid in batches of up to about 160 under leaves of Prionostemma and Maytenus; young larvae feed together and older ones live singly in leaf shelters.",
+        "source": "https://learnbutterflies.com/sylphina-angel/"
+      },
+      {
+        "text": "Included in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+        "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/424396",
+      "https://api.inaturalist.org/v1/observations?taxon_id=424396&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://learnbutterflies.com/sylphina-angel/",
+      "https://en.wikipedia.org/wiki/Chorinea_sylphina",
+      "https://pure.psu.edu/en/publications/coloration-and-structure-of-the-wings-of-chorinea-sylphina-bates/",
+      "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+      "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+    ],
+    "confidence_notes": "Wingspan not found (the journal article on its wings was behind bot protection; only the abstract page was read). Wing shape, tails and the exact layout of dark borders are not described in the fetched sources; take them from photos. Behaviour is from learnbutterflies, partly observed at Machu Picchu itself. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "madyes-swallowtail",
+    "common_name": "Madyes Swallowtail",
+    "scientific_name": "Battus madyes",
+    "inat_taxon_id": 633429,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "29 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), one identified as subspecies montebanus. The Inkaterra Machu Picchu Pueblo Hotel reports for June and July 2014 list Battus madyes montebanus. Records sit mainly on the river road near Puente Ruinas, on the Hiram Bingham road slope and in the citadel area.",
+    "where_seen": [
+      "hiram-bingham-road-forest",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Andean slopes at about 1000-2500 m (Wikipedia); no finer habitat description found.",
+    "elevation_range_m": "1000-2500 (Wikipedia); 1000-2400 (lepidoptera.eu)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": "7.0-8.5",
+      "weight": null,
+      "notes": "About 70 mm (Wikipedia); 70-85 mm on lepidoptera.eu, unlabelled."
+    },
+    "appearance": "Upperside black or dark brown with a row of yellowish marks near the wing edges; the male's abdomen is yellowish white on top. Underside of the hindwing greenish yellow with red or yellow spots near the edge, and the hindwing edge is scalloped.",
+    "behaviour": [
+      "Caterpillars feed on Aristolochia (pipevines) (Wikipedia).",
+      "No sourced account of adult flight, flower visits or puddling for this species was found.",
+      "iNaturalist records near the citadel run from 07:00 to 19:00 with small peaks around 10:00 and 16:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 3, Feb 1, Mar 2, Apr 3, May 4, Jun 0, Jul 3, Aug 1, Sep 4, Oct 4, Nov 3, Dec 1. Thinly spread through the year.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION (weakly sourced; adult behaviour not documented in sources): treat as a medium-large dark swallowtail seen singly along the Hiram Bingham road and river road, flying steadily at 2-5 m past forest edge and flowering shrubs, showing the greenish-yellow underside when it tilts. Do not script puddling groups without better evidence.",
+    "facts": [
+      {
+        "text": "Found in Argentina, Bolivia, Ecuador and Peru in the Andes at roughly 1000-2500 m.",
+        "source": "https://en.wikipedia.org/wiki/Battus_madyes"
+      },
+      {
+        "text": "Wingspan about 70 mm; upperside dark with a submarginal line of yellowish marks; hindwing underside greenish yellow with red or yellow submarginal spots.",
+        "source": "https://en.wikipedia.org/wiki/Battus_madyes"
+      },
+      {
+        "text": "Thirteen subspecies are illustrated, most with Peru as type locality, including montebanus (Dyar, 1913).",
+        "source": "https://www.butterfliesofamerica.com/L/t/Battus_madyes_a.htm"
+      },
+      {
+        "text": "Size 70-85 mm, elevation 1000-2400 m, host plant Aristolochia.",
+        "source": "https://lepidoptera.eu/show.php?id=27083"
+      },
+      {
+        "text": "Included as Battus madyes montebanus in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+        "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/633429",
+      "https://api.inaturalist.org/v1/observations?taxon_id=633429&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://en.wikipedia.org/wiki/Battus_madyes",
+      "https://lepidoptera.eu/show.php?id=27083",
+      "https://www.butterfliesofamerica.com/L/t/Battus_madyes_a.htm",
+      "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+      "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf"
+    ],
+    "confidence_notes": "Appearance and size rest on Wikipedia and an aggregator site. Adult behaviour (flight style, puddling, flowers) is a gap: nothing sourced was found, so the animation note is a guess from general swallowtail habits. Subspecies montebanus at Machu Picchu rests on the hotel list and one iNaturalist identification. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "blue-doctor",
+    "common_name": "Blue Doctor (Dyson's Blue Doctor, Dyson's Swordtail)",
+    "scientific_name": "Rhetus dysonii",
+    "inat_taxon_id": 332390,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "25 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24). Records lie mostly on the river side north of the citadel toward Mandor and along the railway (one is tagged with Mandor and 'rieles', rails) and west along the river; only three fall in the citadel-area grid cells.",
+    "where_seen": [
+      "mandor-gardens",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Genus-level: open areas including tracks through primary forest (Wikipedia). A related species favours wet places such as stream sides and ditches.",
+    "elevation_range_m": "800-2000 (lepidoptera.eu); learnbutterflies describes it as confined to a 1000-1500 m belt",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": "3.0-3.3",
+      "weight": null,
+      "notes": "30-33 mm on lepidoptera.eu (unlabelled). Wikipedia gives 25-30 mm for the genus."
+    },
+    "appearance": "Genus-level: small, strikingly iridescent metalmarks with long tails on the hindwings; this species is sold and catalogued as a 'blue butterfly' and its English names all refer to blue. A related Rhetus is described as black with white bands and glittering blue and pink. Species-level pattern (sexes) not sourced; use photos.",
+    "behaviour": [
+      "Genus-level: fast fliers of open ground and forest tracks (Wikipedia).",
+      "Genus-level (Rhetus arcius, a different species): perches in a patch of sun on a shaded trail, slowly rocking its wings between flat and upright, and favours wet spots such as stream sides and ditches (backyardnature.net, a naturalist's field notes).",
+      "iNaturalist records near the citadel are tightly grouped around midday: 21 of 25 between 10:00 and 13:00. Four records are annotated as males."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 1, Feb 1, Mar 0, Apr 1, May 1, Jun 1, Jul 2, Aug 3, Sep 1, Oct 5, Nov 2, Dec 7. Most in October-December.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: a very small (about 3 cm) dark butterfly with a blue flash and trailing tails, appearing singly on the railway-side path and damp track edges toward Mandor around midday. Fast, direct, low flight (under 2 m), then a perch on a sunlit leaf or wet ground with wings slowly opening and closing. Keep it rare in the scene.",
+    "facts": [
+      {
+        "text": "Described by Saunders in 1850 as Diorina dysonii; type locality Venezuela; size 30-33 mm; elevation 800-2000 m.",
+        "source": "https://lepidoptera.eu/show.php?id=30637"
+      },
+      {
+        "text": "Rhetus are small (25-30 mm wingspan), fast-flying, iridescent metalmarks with long wing tails, found in open areas including forest tracks.",
+        "source": "https://en.wikipedia.org/wiki/Rhetus"
+      },
+      {
+        "text": "In the eastern Andes the species is described as restricted to a belt between 1000 and 1500 m.",
+        "source": "https://learnbutterflies.com/abundance-diversity-seasonality/"
+      },
+      {
+        "text": "A male was photographed in Manu cloud forest (Cusco/Madre de Dios) at 1500 m in August 2007.",
+        "source": "https://learnbutterflies.com/peru-august-2007/"
+      },
+      {
+        "text": "Butterflies of America shows subspecies caligosus from Panama and Colombia at 1440-1900 m; the Peruvian subspecies was not identified in sources fetched.",
+        "source": "https://www.butterfliesofamerica.com/L/rhetus_dysonii_caligosus_live.htm"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/332390",
+      "https://api.inaturalist.org/v1/observations?taxon_id=332390&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://lepidoptera.eu/show.php?id=30637",
+      "https://en.wikipedia.org/wiki/Rhetus",
+      "https://learnbutterflies.com/abundance-diversity-seasonality/",
+      "https://learnbutterflies.com/peru-august-2007/",
+      "https://www.butterfliesofamerica.com/L/rhetus_dysonii_caligosus_live.htm",
+      "https://backyardnature.net/yucatan/rhetus.htm"
+    ],
+    "confidence_notes": "Rests largely on genus-level and aggregator sources. No species-level description of colours, sexes, flight or puddling was found; the wing-rocking perch behaviour is from a different Rhetus species (R. arcius) on a naturalist's web page. The 1000-1500 m belt quoted by learnbutterflies is lower than the valley floor at Machu Picchu, yet iNaturalist has 25 research-grade records here, so the published range is evidently too narrow. Subspecies in southern Peru unknown. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "oileus-owl-butterfly",
+    "common_name": "Oileus Owl-Butterfly",
+    "scientific_name": "Caligo oileus",
+    "inat_taxon_id": 245985,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "11 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), mostly in Machu Picchu Pueblo and along the river road near Puente Ruinas; one observer notes a wild individual inside the gates of the butterfly house. The sanctuary's own biodiversity review singles out the owl butterfly Caligo oileus as a notable species, and the Inkaterra hotel lists for June and July 2014 give the subspecies as umbratilis.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "Cloud forest (learnbutterflies); genus-level, rainforest and secondary forest, usually on narrow shaded trails.",
+    "elevation_range_m": "600-1600 (learnbutterflies; Machu Picchu Pueblo records lie above this)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No species figure found. Genus-level: Wikipedia gives 65-200 mm for owl butterflies as a group and calls them very large."
+    },
+    "appearance": "Very large butterfly. Upperside: forewings with broad, smudged yellowish bands across the middle, hindwings flushed deep blue. Underside (genus-level): finely patterned, feather-like brown with a large owl-eye spot on each hindwing; this is the side seen at rest.",
+    "behaviour": [
+      "Genus-level: flies mainly just before dusk, usually alone along narrow trails, and may carry on into the night and come to lights (learnbutterflies; Wikipedia).",
+      "Genus-level: flight is a slow, heavy flapping for only a few metres before it settles again on a trunk (learnbutterflies; Wikipedia).",
+      "Genus-level: roosts on narrow tree trunks about 1-2 m above the ground, wings closed, well camouflaged (learnbutterflies).",
+      "Genus-level: strongly drawn to rotting plantain and other fallen fruit rather than flowers (learnbutterflies).",
+      "Eggs are laid on Heliconia leaves (given in the genus life-cycle section of learnbutterflies)."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jul 2, Aug 1, Sep 4, Oct 2, Nov 2; none December to June (only 11 records, so weak evidence).",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: by day, show it resting head-up with wings closed on a slim trunk at 1-2 m in shaded forest beside the river road, the eyespot visible. At dusk let a single animal make a few slow, floppy, bat-like passes of several metres low along the trail and re-settle on a trunk; optionally feeding on fallen fruit on the ground. Never in open sun over the terraces.",
+    "facts": [
+      {
+        "text": "Described by C. and R. Felder in 1861; subspecies umbratilis is the Peruvian one.",
+        "source": "https://en.wikipedia.org/wiki/Caligo_oileus"
+      },
+      {
+        "text": "Ranges from Panama to Bolivia in cloud forest at about 600-1600 m; photographed at Tingo Maria and in the Kosnipata valley, Peru.",
+        "source": "https://learnbutterflies.com/oileus-owl-butterfly/"
+      },
+      {
+        "text": "Forewings have broad suffused yellowish median bands above and the hindwings are flushed with deep blue.",
+        "source": "https://learnbutterflies.com/oileus-owl-butterfly/"
+      },
+      {
+        "text": "Owl butterflies fly only a few metres at a time and prefer dusk, when few bird predators are active.",
+        "source": "https://en.wikipedia.org/wiki/Owl_butterfly"
+      },
+      {
+        "text": "The Machu Picchu sanctuary's biodiversity review highlights Caligo oileus among its butterflies.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "Included as Caligo oileus umbratilis in the Inkaterra Machu Picchu Pueblo Hotel monthly butterfly reports for June and July 2014.",
+        "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+      },
+      {
+        "text": "Recorded in Manu cloud forest at 1800 m in August 2007.",
+        "source": "https://learnbutterflies.com/peru-august-2007/"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/245985",
+      "https://api.inaturalist.org/v1/observations?taxon_id=245985&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://learnbutterflies.com/oileus-owl-butterfly/",
+      "https://en.wikipedia.org/wiki/Caligo_oileus",
+      "https://en.wikipedia.org/wiki/Owl_butterfly",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+      "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf",
+      "https://learnbutterflies.com/peru-august-2007/"
+    ],
+    "confidence_notes": "Wingspan not found for the species (null). Behaviour is genus-level throughout. The 600-1600 m range conflicts with records at Machu Picchu Pueblo. Records near Puente Ruinas may be linked to the Mariposario, which rears local butterflies. iNaturalist record times (mostly 09:00-11:00) show when resting animals were photographed, not when they fly. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "sunburst-satyr",
+    "common_name": "Sunburst Satyr",
+    "scientific_name": "Pedaliodes hopfferi",
+    "inat_taxon_id": 577673,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "17 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), out of 44 observations on all of iNaturalist. Eleven fall in the grid cell just south of the citadel (roughly the upper terraces and the Machu Picchu Mountain and Sun Gate trails), and four in the citadel cell; one is labelled 'Machu Picchu Hiking Trail'.",
+    "where_seen": [
+      "machu-picchu-mountain",
+      "inti-punku-sun-gate",
+      "citadel-guardhouse-viewpoint"
+    ],
+    "habitat": "High-Andean stunted cloud forest and the transition from cloud forest to puna or paramo grassland (learnbutterflies).",
+    "elevation_range_m": "2000-2800, mostly 2400-2800 (learnbutterflies)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "No measurement found. Genus described only as small to medium."
+    },
+    "appearance": "Species-level pattern is not described in the sources fetched beyond being distinctive from above and below. Genus-level: Pedaliodes are small to medium satyrs, most plain blackish above, brown or blackish below with orange or white mottling, sometimes banded with cream. Confirm the pattern from photos.",
+    "behaviour": [
+      "Genus-level: not very active; sits on rocks with wings closed, and when the sun comes out flies a short way and settles with wings open on low foliage (learnbutterflies).",
+      "Genus-level: many Pedaliodes lay eggs on Chusquea bamboo, which the caterpillars eat; some species of disturbed ground use Festuca and Poa grasses (learnbutterflies; Greeney et al. 2009).",
+      "Mating is thought to take place in afternoon sunshine (learnbutterflies, stated as probable).",
+      "iNaturalist records near the citadel were made at 08:00 (5) and 11:00-13:00 (8)."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 2, Apr 1, Jun 4, Jul 2, Sep 2, Oct 4, Nov 2 (17 records; too few to show a season).",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: a dark, medium-small butterfly that mostly sits. Place it on trail-side rocks and stone steps on the Machu Picchu Mountain and Sun Gate trails, wings closed in cloud; when the sun breaks through, have it hop a metre or two with a low, bobbing flight and land on low leaves or bamboo (Chusquea) with wings spread. Singles, close to the ground (under 1.5 m).",
+    "facts": [
+      {
+        "text": "Described by Staudinger in 1887; known from southern Peru and probably Bolivia.",
+        "source": "https://learnbutterflies.com/sunburst-satyr/"
+      },
+      {
+        "text": "Found occasionally down to 2000 m but mostly between about 2400 and 2800 m.",
+        "source": "https://learnbutterflies.com/sunburst-satyr/"
+      },
+      {
+        "text": "Several satyr genera including Pedaliodes are tied to the cloud forest/grassland transition at about 2800-3200 m.",
+        "source": "https://learnbutterflies.com/abundance-diversity-seasonality/"
+      },
+      {
+        "text": "Genus-level: Pedaliodes poesia larvae feed on Chusquea bamboo, as do many of its relatives.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3011831"
+      },
+      {
+        "text": "Wikipedia lists P. hopfferi under the name sunburst satyr in a genus ranging from Mexico to South America.",
+        "source": "https://en.wikipedia.org/wiki/Pedaliodes"
+      },
+      {
+        "text": "iNaturalist has 44 observations of the species in total.",
+        "source": "https://www.inaturalist.org/taxa/577673"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/577673",
+      "https://api.inaturalist.org/v1/observations?taxon_id=577673&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://learnbutterflies.com/sunburst-satyr/",
+      "https://learnbutterflies.com/abundance-diversity-seasonality/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3011831",
+      "https://en.wikipedia.org/wiki/Pedaliodes"
+    ],
+    "confidence_notes": "Genus-level for nearly everything except range and altitude: learnbutterflies states it has no life-cycle data and no behavioural observations specific to hopfferi. Wing pattern and size are not sourced. The Lamas (2003) guide, which would describe the Machu Picchu Pedaliodes, could not be accessed. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "monarch",
+    "common_name": "Monarch",
+    "scientific_name": "Danaus plexippus",
+    "inat_taxon_id": 48662,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "41 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), one identified as subspecies nigrippus. Twenty-five sit in one grid cell on the river road between Machu Picchu Pueblo and Puente Ruinas (place labels 'Avenida Hermanos Ayar', 'Puente Ruinas'), where the butterfly house is; several of these are caterpillars or pupae, so it breeds there. Only a handful are from the citadel area.",
+    "where_seen": [
+      "aguas-calientes-urubamba-river",
+      "hiram-bingham-road-forest"
+    ],
+    "habitat": "For the Andean subspecies: mainly valleys and gorges of the eastern Andes in Peru, and disturbed mid-elevation forest in Ecuador (learnbutterflies).",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": "8.9-10.2",
+      "weight": null,
+      "notes": "Species-level figure from Wikipedia, based largely on North American monarchs. Caterpillars weigh about 1.5 g when full grown; no adult weight given."
+    },
+    "appearance": "Tawny orange above with black veins and black borders carrying two rows of small white spots; underside similar but paler, with yellow-brown wing tips and larger white spots. Males have a small black scent spot on a hindwing vein and thinner veins; females are darker with thicker veins. The Andean subspecies nigrippus is darker and duller brown-orange than North American monarchs, with heavier black veins, white (not pale brown) spots near the forewing tip, a black upper half to the forewing cell and a less drawn-out forewing.",
+    "behaviour": [
+      "Strong but fluttering flight broken by spells of soaring and gliding in wide circles as it moves between flower clumps (learnbutterflies).",
+      "Settles often to take nectar at milkweed (Asclepias) and other flowers (learnbutterflies).",
+      "Courtship happens in late morning: the male chases and nudges the female in the air until she settles, usually on a bush (learnbutterflies).",
+      "Caterpillars eat milkweeds (Asclepias) and a few related plants (Wikipedia; learnbutterflies).",
+      "Tropical subspecies including nigrippus are non-migratory (learnbutterflies); flight speed is given as about 9 km/h (Wikipedia, species-level).",
+      "iNaturalist records near the citadel fall between 09:00 and 17:00, mostly 10:00-13:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 2, Feb 1, Mar 0, Apr 0, May 4, Jun 7, Jul 11, Aug 7, Sep 2, Oct 2, Nov 1, Dec 4. Peak May-August; caterpillars or pupae were recorded in February, May, June, July and August.",
+    "conservation_status": "Species as a whole: Least Concern (IUCN category as shown on Wikipedia; assessment year not stated there). The Endangered listing of 2022, revised to Vulnerable in 2023, applies to the migratory North American subspecies, not the Andean population.",
+    "animation_notes": "INTERPRETATION: one or two adults along the river road and gardens near Puente Ruinas, 1-4 m up, alternating a few deep wingbeats with long glides on slightly raised wings, circling down to flower clumps and feeding with wings half open. Use the darker Andean colouring, not the bright North American form. Striped caterpillars on milkweed plants would be accurate near the butterfly house. No clusters or migration swarms.",
+    "facts": [
+      {
+        "text": "The Andean subspecies nigrippus occurs on both sides of the Andes from Colombia to central Peru and is one of five non-migratory Neotropical subspecies.",
+        "source": "https://learnbutterflies.com/the-monarch-danaus-plexippus/"
+      },
+      {
+        "text": "Wikipedia lists D. p. nigrippus (Haensch, 1909) as the South American subspecies and D. p. megalippe from Florida to the Amazon; the nominate migratory subspecies is North American.",
+        "source": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+      },
+      {
+        "text": "The related southern monarch, Danaus erippus, replaces it across Brazil, Paraguay, Uruguay, Argentina, Bolivia, Chile and southern Peru.",
+        "source": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+      },
+      {
+        "text": "A Peruvian butterfly inventory (Cuyas forest, Piura) records the monarch as Danaus plexippus nigrippus.",
+        "source": "https://www.revperuentomol.com.pe/index_php/rev-peru-entomol/article/download/178/153/640.pdf"
+      },
+      {
+        "text": "A review of monarchs outside North America treats monarch-like butterflies in southern South America as probably D. erippus and counts Peru among countries with monarch records since 2000.",
+        "source": "https://www.frontiersin.org/articles/10.3389/fevo.2019.00362/full"
+      },
+      {
+        "text": "Wingspan 8.9-10.2 cm; upperside tawny orange with black veins and margins and two rows of white marginal spots.",
+        "source": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+      },
+      {
+        "text": "Seven of the iNaturalist records near the citadel are annotated as larva or pupa, most of them at one spot on the river road by Puente Ruinas.",
+        "source": "https://api.inaturalist.org/v1/observations?taxon_id=48662&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/48662",
+      "https://api.inaturalist.org/v1/observations?taxon_id=48662&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://en.wikipedia.org/wiki/Monarch_butterfly",
+      "https://learnbutterflies.com/the-monarch-danaus-plexippus/",
+      "https://www.frontiersin.org/articles/10.3389/fevo.2019.00362/full",
+      "https://www.revperuentomol.com.pe/index_php/rev-peru-entomol/article/download/178/153/640.pdf"
+    ],
+    "confidence_notes": "Subspecies: sources fetched support nigrippus as the Andean monarch (learnbutterflies gives its range as Colombia to central Peru; one iNaturalist identifier used it here), but Machu Picchu is in southern Peru, close to where Wikipedia places Danaus erippus, and no fetched source states which taxon the Machu Picchu population is. Flag for expert check. The cluster by Puente Ruinas coincides with the Mariposario, a private butterfly-rearing project, so some records may be reared stock even though none is flagged captive. Size is from North American data. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "handlirschs-bumble-bee",
+    "common_name": "Handlirsch's Bumble Bee",
+    "scientific_name": "Bombus handlirschi",
+    "inat_taxon_id": 1268375,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "10 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), out of 61 observations on all of iNaturalist; scattered from Machu Picchu Pueblo to the citadel entrance and the trails, 7 annotated as females. The species was described from Marcapata in Cusco department.",
+    "where_seen": [
+      "sanctuary-wide"
+    ],
+    "habitat": "High Andes; in Peru chiefly a bee of montane cloud forest (Padron and Rasmussen 2025).",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": "about 2.7 (queen)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Queen length about 27 mm, cited from Milliron (1973) by Padron and Rasmussen (2025). Worker length not given; workers are smaller."
+    },
+    "appearance": "A largely reddish-orange bumble bee. Worker: brownish-black head with orange-yellow hair on the face; thorax reddish orange with a mostly black patch between the wings; legs mostly pale reddish orange; abdomen reddish orange, a little browner on the second and third segments; wings evenly brown with a violet sheen in some light. Queen: bigger, with larger uniformly dark wings and dense red hair on the hind legs.",
+    "behaviour": [
+      "No sourced account of flower visits, nesting or flight for this species was found; a 2025 review excluded it from flower-visit comparisons for lack of host-plant data.",
+      "Described as uncommon in southern Ecuador (Padron and Rasmussen 2025).",
+      "iNaturalist records near the citadel were made between 07:00 and 16:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Feb 1, Apr 1, May 1, Jun 1, Sep 2, Oct 1, Nov 1, Dec 2 (10 records; no season can be inferred).",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION (behaviour not sourced for this species; general bumble bee habits assumed): a single big, furry, orange-red bee working flowers at the forest edge and trail sides at 0.3-2 m, with slow hovering approaches, brief clambering over each flower and a straight, humming flight to the next plant. One at a time, in any month, more likely in sun or bright overcast.",
+    "facts": [
+      {
+        "text": "Described by Friese in 1903 with Marcapata, Peru as type locality; recorded from Bolivia, Ecuador, Peru and Venezuela, and in Peru from Ayacucho, Cuzco, Junin, Piura and Puno.",
+        "source": "https://moure.cria.org.br/catalogue?id=111975"
+      },
+      {
+        "text": "The Natural History Museum bumblebee checklist places it in subgenus Cullumanobombus, rubicundus group, with a western Neotropical distribution.",
+        "source": "https://wifi.nhm.ac.uk/research-curation/research/projects/bombus/cu.html"
+      },
+      {
+        "text": "Recorded from Venezuela to Bolivia in high Andean zones; newly confirmed specimens from southern Ecuador came from about 3300 m.",
+        "source": "https://journals.ku.edu/melittology/article/download/24640/22196/95267"
+      },
+      {
+        "text": "Queens resemble Bombus rubicundus but have red rather than black hair on the hind tibiae.",
+        "source": "https://journals.ku.edu/melittology/article/download/24640/22196/95267"
+      },
+      {
+        "text": "iNaturalist has 61 observations of the species in total.",
+        "source": "https://www.inaturalist.org/taxa/1268375"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/1268375",
+      "https://api.inaturalist.org/v1/observations?taxon_id=1268375&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://moure.cria.org.br/catalogue?id=111975",
+      "https://wifi.nhm.ac.uk/research-curation/research/projects/bombus/cu.html",
+      "https://journals.ku.edu/melittology/article/download/24640/22196/95267"
+    ],
+    "confidence_notes": "Subgenus differs between sources (Dasybombus in the Moure catalogue, Cullumanobombus on the NHM list; the Ecuador paper's placement was unclear in the fetched summary). No elevation range, flower records, nesting or behaviour data were found, so behaviour and animation are generic bumble bee assumptions. Colour description is from Ecuadorian specimens. Location could not be narrowed, hence sanctuary-wide."
+  },
+  {
+    "slug": "silver-garden-orbweaver",
+    "common_name": "Silver Garden Orbweaver (Silver Argiope)",
+    "scientific_name": "Argiope argentata",
+    "inat_taxon_id": 67706,
+    "group": "arachnid",
+    "local_names": [],
+    "status_at_machu_picchu": "The most photographed of this set: 148 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), about 121 of them in the two grid cells covering the citadel and its immediate surroundings, plus records on the mountain trails; one observer found it 'on path near top of Huayna Picchu'. Evidence is iNaturalist counts only.",
+    "where_seen": [
+      "agricultural-terraces",
+      "main-plaza",
+      "citadel-guardhouse-viewpoint",
+      "huayna-picchu",
+      "machu-picchu-mountain"
+    ],
+    "habitat": "Forest clearings and margins, grassland edges, gardens; webs strung in shrubs and low vegetation (Robinson and Olazarri 1971; UWI). Wikipedia notes it favours warm, dry settings.",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": "1.2 (average adult female body); male about 0.4",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Female average 12 mm and male 4 mm (BugGuide, UWI, Wikipedia). A Venezuelan field study gives females 1.8-2.5 cm and males 0.3-0.8 cm, and a Smithsonian paper figures a 28 mm female, so large females exceed the average. Leg span not sourced. Web hub height in the Venezuelan study: 20-250 cm above ground, mean about 121 cm. Web diameter not found."
+    },
+    "appearance": "Female: silvery front of the body (cephalothorax) and a light front half of the abdomen; rear half of the abdomen dark with white 'windows', and the dorsal pattern is silver with orange or yellow; underside dark brown with a yellow stripe. She sits head-down in the middle of the web with legs held in four pairs forming an X. Male is about a third of her length and inconspicuous. The silk decoration is a bright white zig-zag cross.",
+    "behaviour": [
+      "Almost entirely active by day; sits head-down at the hub with legs in a cross, on the underside of a slightly tilted orb web (Robinson and Olazarri 1971).",
+      "The stabilimentum is a zig-zag band of thick white, UV-reflecting silk; adults usually build four arms forming an X with an empty centre and line their leg pairs up with the arms, while small juveniles spin a disc or spiral (Wikipedia; BugGuide; UWI).",
+      "Not every web is decorated: in a Venezuelan study about 42% of webs had no stabilimentum and about 20% had only two arms.",
+      "Webs are rebuilt frequently: each morning according to BugGuide, every two days according to UWI.",
+      "Prey handling depends on prey: moths and butterflies are bitten first, crickets and most flies are wrapped in silk first; mean wrapping time for a cricket was about 27 seconds (Robinson and Olazarri 1971).",
+      "When disturbed it shakes the web vigorously (UWI); genus-level, Argiope may pump the web in bursts of up to 30 seconds, drop off, or retreat to the edge (Wikipedia).",
+      "Small dewdrop spiders (Argyrodes) often live in the web and steal prey (Wikipedia; UWI).",
+      "iNaturalist records near the citadel run through the day with a peak at 08:00-10:00."
+    ],
+    "seasonality": "iNaturalist records near the citadel by month: Jan 9, Feb 6, Mar 12, Apr 11, May 17, Jun 14, Jul 16, Aug 10, Sep 17, Oct 9, Nov 18, Dec 9. Present all year with no clear season.",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: hang near-vertical orb webs between grass clumps, shrubs and gaps in terrace walls with the hub roughly 0.4-1.5 m above ground, each with one silver female motionless head-down in an X pose over a white zig-zag X. Idle animation: nothing but a slight sway with the wind. On close approach she jerks the whole web back and forth rapidly for a few seconds. A struggling insect triggers a quick run, a silk-wrapping spin (about half a minute) and a return to the hub. Several webs can share one bank a metre or two apart. Web diameter is not sourced; size it from photos.",
+    "facts": [
+      {
+        "text": "Found from the southern United States through Central America and the Caribbean to Chile and Argentina.",
+        "source": "https://en.wikipedia.org/wiki/Argiope_argentata"
+      },
+      {
+        "text": "Females average 12 mm and males 4 mm; mature spiders make a cross of four white zig-zag stabilimenta and juveniles a spiral one.",
+        "source": "https://bugguide.net/node/view/2033"
+      },
+      {
+        "text": "The top of the body and the silk decoration reflect ultraviolet light; proposed functions of the decoration include luring prey and warning birds, but heavily decorated webs have been linked to lower survival.",
+        "source": "https://en.wikipedia.org/wiki/Argiope_argentata"
+      },
+      {
+        "text": "In 43 measured webs in Venezuela, height above ground ranged from 20 to 250 cm (mean about 121 cm), and webs at 40-80 cm caught the most prey.",
+        "source": "https://www.redalyc.org/journal/4277/427750771004/427750771004.pdf"
+      },
+      {
+        "text": "Of 134 live moths offered, about 83% were bitten first; all 100 crickets were wrapped first.",
+        "source": "https://repository.si.edu/server/api/core/bitstreams/ae0c2794-c7df-459e-804f-471f0017e245/content"
+      },
+      {
+        "text": "Small spiders build closer to the ground, make disc-shaped decorations, and a spider may relocate if prey is scarce.",
+        "source": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/images/Argiope%20argentata%20-%20Silver%20Argiope%20Spider.pdf"
+      },
+      {
+        "text": "Genus-level: Argiope web centres are often just under 1 m above the ground and the spiders rest head-down by day.",
+        "source": "https://en.wikipedia.org/wiki/Argiope_(spider)"
+      },
+      {
+        "text": "The bite is not dangerous to people and is likened to a bee sting.",
+        "source": "https://en.wikipedia.org/wiki/Argiope_argentata"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/67706",
+      "https://api.inaturalist.org/v1/observations?taxon_id=67706&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://en.wikipedia.org/wiki/Argiope_argentata",
+      "https://en.wikipedia.org/wiki/Argiope_(spider)",
+      "https://bugguide.net/node/view/2033",
+      "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/images/Argiope%20argentata%20-%20Silver%20Argiope%20Spider.pdf",
+      "https://repository.si.edu/server/api/core/bitstreams/ae0c2794-c7df-459e-804f-471f0017e245/content",
+      "https://www.redalyc.org/journal/4277/427750771004/427750771004.pdf"
+    ],
+    "confidence_notes": "Web diameter could not be sourced (null). Body size differs between sources (12 mm average versus 18-25 mm in a field study). All behaviour data come from lowland sites (Panama, Venezuela, Trinidad, Florida); nothing published was found on the species at Machu Picchu's altitude, and Wikipedia's remark that it avoids places with cool seasons sits oddly with 148 records here, so identification of some records could be worth a specialist check (one observer wrote 'cf.'). where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "burchells-army-ant",
+    "common_name": "Burchell's Army Ant",
+    "scientific_name": "Eciton burchellii",
+    "inat_taxon_id": 126838,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "Only 7 research-grade iNaturalist records within 8 km of the citadel (queried 2026-12-24), on the Hiram Bingham road slope, the river road and the citadel-area grid cells. Evidence is iNaturalist counts only; treat as present but seldom noticed.",
+    "where_seen": [
+      "hiram-bingham-road-forest",
+      "aguas-calientes-urubamba-river"
+    ],
+    "habitat": "Tropical forest from Mexico to Paraguay, mainly heavily forested areas (Wikipedia; Animal Diversity Web).",
+    "elevation_range_m": null,
+    "size": {
+      "length_cm": "0.3-1.2 (workers)",
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Workers 3-12 mm depending on caste. Scene scale: foraging column 2-3 cm wide (up to 15 cm during colony moves); swarm front 15 m or more wide and 1-2 m deep; trail back to the nest can exceed 200 m."
+    },
+    "appearance": "Ants from deep golden to dull dark brown, in several sizes mixed together; the largest (soldiers) have big heads and long, sickle-shaped jaws. Seen as a dense moving carpet or a narrow rope of running ants across the trail.",
+    "behaviour": [
+      "Swarm raids start at dawn and are mostly by day: the ants advance as a broad front 15 m or more across and 1-2 m deep, fed from behind by branching columns that join one trunk trail to the nest (AntWiki).",
+      "The front shifts direction with flanking movements every 5-20 minutes and the raid extends from the nest at up to about 20 m per hour (AntWiki).",
+      "A normal column of running workers is 2-3 cm wide, widening to as much as 15 cm just before the queen moves during an emigration (AntWiki).",
+      "Emigrations to a new nest site begin around dusk and are usually over by midnight (AntWiki).",
+      "The nest is a bivouac, a hanging ball of the ants' own linked bodies up to about 1 m across, in hollow logs, burrows or on trunks (AntWiki; Wikipedia).",
+      "Colonies alternate a nomadic phase with daily raids and nightly moves (about 15 days) and a stationary phase of about 20 days with a raid roughly every other day (Wikipedia).",
+      "Prey flushed and carried off includes spiders, scorpions, beetles, roaches and grasshoppers; antbirds follow the front to catch escaping insects, and ithomiine butterflies fly over it to feed on the birds' droppings (Animal Diversity Web; AntWiki).",
+      "Surface raids become less frequent at higher elevations, and the ants abandon a path when it gets hotter than 43 C (Wikipedia)."
+    ],
+    "seasonality": "iNaturalist records near the citadel: Apr 1, May 1, Jun 3, Dec 2 (7 records; no season can be inferred).",
+    "conservation_status": "No IUCN assessment found on the pages fetched.",
+    "animation_notes": "INTERPRETATION: given few records at this altitude, show the modest version: a 2-3 cm wide, fast, two-way column of mixed-size brown ants crossing the Hiram Bingham footpath or a forest-floor log, with large-headed soldiers along the edges, some workers carrying prey pieces back. A full 15 m swarm front with fleeing insects and attendant birds is realistic for the species but is a lowland spectacle; use it sparingly here, in the morning, in forest and not on the stonework.",
+    "facts": [
+      {
+        "text": "Workers measure 3-12 mm and colonies hold roughly 100,000-600,000 adult workers (Wikipedia); Animal Diversity Web gives up to 2,000,000.",
+        "source": "https://en.wikipedia.org/wiki/Eciton_burchellii"
+      },
+      {
+        "text": "A raid can involve up to 200,000 ants and reach 200 m long and 20 m wide.",
+        "source": "https://en.wikipedia.org/wiki/Eciton_burchellii"
+      },
+      {
+        "text": "The single column linking the swarm to the bivouac can extend more than 200 m; colour ranges from deep golden to dull brown.",
+        "source": "https://animaldiversity.org/accounts/Eciton_burchellii/"
+      },
+      {
+        "text": "The raid front is described as a rectangle 15 m or more wide and 1-2 m deep; ordinary columns are 2-3 cm wide.",
+        "source": "https://www.antwiki.org/wiki/Eciton_burchellii"
+      },
+      {
+        "text": "A colony moves at most 100-200 m in a day and not at all on about half of days.",
+        "source": "https://www.antwiki.org/wiki/Eciton_burchellii"
+      },
+      {
+        "text": "Several hundred animal species have been recorded associating with the ants, including 21 antbird species that check bivouacs.",
+        "source": "https://en.wikipedia.org/wiki/Eciton_burchellii"
+      }
+    ],
+    "sources": [
+      "https://www.inaturalist.org/taxa/126838",
+      "https://api.inaturalist.org/v1/observations?taxon_id=126838&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://en.wikipedia.org/wiki/Eciton_burchellii",
+      "https://animaldiversity.org/accounts/Eciton_burchellii/",
+      "https://www.antwiki.org/wiki/Eciton_burchellii"
+    ],
+    "confidence_notes": "All behaviour and dimensions come from lowland studies (largely Barro Colorado Island, Panama). No source on its upper elevation limit or its behaviour in Andean cloud forest could be fetched (one relevant University of Washington page was unreachable); Wikipedia only says above-ground raids become rarer with elevation. With only 7 records, identification at Machu Picchu deserves some caution. Subspecies in Peru not determined. where_seen is the researcher's reading of iNaturalist record coordinates and place labels (0.01-degree grid cells), not a published site list; phone GPS error in this steep terrain means records could not be tied to individual monuments, and the citadel slugs stand for 'inside the citadel area generally'."
+  },
+  {
+    "slug": "butterfly-diversity-overview",
+    "common_name": "Butterflies of the Machu Picchu sanctuary (overview)",
+    "scientific_name": null,
+    "inat_taxon_id": null,
+    "group": "insect",
+    "local_names": [],
+    "status_at_machu_picchu": "The reference inventory is Gerardo Lamas's illustrated guide 'Las Mariposas de Machu Picchu' (PROFONANPE, Lima, 2003), which records 377 butterfly species in 194 genera for the Historic Sanctuary. The sanctuary's own biodiversity review says this is thought to be only about 60% of the true total. SERNANP press coverage in 2024 quotes 365 species.",
+    "where_seen": [
+      "sanctuary-wide",
+      "aguas-calientes-urubamba-river",
+      "mandor-gardens",
+      "hiram-bingham-road-forest",
+      "inti-punku-sun-gate",
+      "machu-picchu-mountain"
+    ],
+    "habitat": "From river-level forest around Machu Picchu Pueblo up through cloud forest to high grassland; the guide tabulates species across six elevation bands from about 1500 m to over 4000 m.",
+    "elevation_range_m": "about 1500 to over 4000 (range covered by the Lamas 2003 inventory)",
+    "size": {
+      "length_cm": null,
+      "height_cm": null,
+      "wingspan_cm": null,
+      "weight": null,
+      "notes": "Among the species in this pack, wingspans run from about 3 cm (Rhetus dysonii) to 9-10 cm (monarch), with owl butterflies larger still."
+    },
+    "appearance": "Not applicable (overview).",
+    "behaviour": [
+      "Where they concentrate, wet ground: males of many species gather on damp soil, stream edges and mud to take up salts (mud-puddling); documented for species recorded here, e.g. Adelpha alala at damp ground near streams and waterfalls, Altinote/Actinote negra on damp unsurfaced roads, Chorinea sylphina at stream edges (Wikipedia; learnbutterflies).",
+      "Where they concentrate, sunny openings: light gaps bring canopy species down; several species here patrol or bask in sunlit clearings, trail edges and around bushes (learnbutterflies).",
+      "Where they concentrate, by height: satyrs and glasswings keep to the understorey and ground level, while some groups stay in the canopy and only males descend to drink at wet ground (learnbutterflies).",
+      "Time of day (iNaturalist records near the citadel, nine butterfly species in this pack, 335 timed records): 66% were made between 09:00 and 13:59, with the single busiest hour 10:00-10:59; very few before 08:00 or after 17:00. Owl butterflies are the exception and fly at dusk.",
+      "Weather: sun matters for the species documented here; Chorinea flies in full sunshine and Pedaliodes sit closed-winged on rocks until the sun appears, then fly and bask open-winged (learnbutterflies).",
+      "Altitude pattern for the eastern Andes generally: roughly 400 species at 500 m, about 500 at 1500 m, falling to about 50 at 3000 m, with a distinct set of satyrs at the forest/grassland transition around 2800-3200 m (learnbutterflies, described as a rough guide)."
+    ],
+    "seasonality": "Peru's eastern Andes have a weaker seasonal swing than areas further from the equator: rain falls at intervals even in the dry season, so butterflies fly all year with peaks and troughs tied to fresh host-plant growth (learnbutterflies, general statement). iNaturalist records near the citadel for the nine butterfly species in this pack total, by month: Jan 31, Feb 29, Mar 18, Apr 16, May 20, Jun 30, Jul 31, Aug 34, Sep 48, Oct 45, Nov 31, Dec 26, i.e. butterflies are photographed in every month with the most records in September-October; visitor numbers influence these counts.",
+    "conservation_status": "Not applicable. The sanctuary review states that no information is available on threatened butterfly species there and that endemism has not been quantified.",
+    "animation_notes": "INTERPRETATION: keep butterflies sparse over the bare stonework and dense along edges: the river road and railway-side path, stream crossings, wet sand and seeps (small mixed puddling groups of males sitting with wings closed or slowly fanning), flowering shrubs at forest margins, and sunny bends of the Sun Gate and Montana trails. Scale activity with light: almost nothing in mist or rain, a rapid build-up within minutes of sun, busiest from about 09:00 to 14:00, tapering to the owl butterflies at dusk. Diversity should thin out and shift to dark satyrs as the viewer climbs above the citadel.",
+    "facts": [
+      {
+        "text": "Lamas's 2003 guide (221 pages, 34 colour plates, 569 images) records 377 species in 194 genera, illustrates all of them, and describes 13 new subspecies.",
+        "source": "https://images.peabody.yale.edu/lepsoc/jls/2000s/2004/2004-58(3)183-Holloway.pdf"
+      },
+      {
+        "text": "Its appendices give each species' elevational distribution in six intervals from about 1500 m to over 4000 m, and a Cusco department checklist of 1373 taxa of which a further 278 species are expected to occur at Machu Picchu.",
+        "source": "https://images.peabody.yale.edu/lepsoc/jls/2000s/2004/2004-58(3)183-Holloway.pdf"
+      },
+      {
+        "text": "The sanctuary's biodiversity review cites 377 species (about 9.9% of Peru's roughly 3800 butterflies) and says this covers only about 60% of the sanctuary's day-flying butterflies.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "An earlier preliminary inventory by Lamas, Grados and Valencia (1999) is cited with 272 species in the text and 252 in a table of the same review.",
+        "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+      },
+      {
+        "text": "A Peruvian entomology paper summarises the inventory as 377 species from sites between 1500 and 4000 m, 19 of them new to science.",
+        "source": "https://www.revperuentomol.com.pe/index_php/rev-peru-entomol/article/download/178/153/640.pdf"
+      },
+      {
+        "text": "In April 2024 SERNANP announced a new moth species from the sanctuary, Ochrodota camposorum, and stated that the sanctuary has 365 recorded butterfly species and is one of the three most-studied protected areas in Peru for butterflies.",
+        "source": "https://andina.pe/agencia/noticia-fabuloso-descubren-una-nueva-especie-mariposa-santuario-historico-machu-picchu-981689.aspx"
+      },
+      {
+        "text": "Inkaterra's resident biologist quotes 377 species for the sanctuary against about 4158 for Peru, and lists 18 species seen at the Machu Picchu Pueblo hotel in single months of 2014.",
+        "source": "https://inkaterra.com/newsletters/2014/Setiembre/ing/Mariposas_Reporte.pdf"
+      },
+      {
+        "text": "The hotel lists for June and July 2014 include Morpho lympharis, Caligo oileus umbratilis, Battus madyes montebanus, Heliconius telesiphe, Altinote negra demonica, Dione, Agraulis, Dryas iulia, glasswings (Greta, Oleria), Phoebis sennae and Chorinea sylphina.",
+        "source": "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf"
+      },
+      {
+        "text": "A private butterfly house (Mariposario) on the road from Machu Picchu Pueblo toward the site museum and Mandor rears local species for conservation and education.",
+        "source": "https://www.machupicchuhotels-sumaq.com/local-attractions/mariposarium-butterfly-house"
+      },
+      {
+        "text": "Puddling is mostly done by males, which take up sodium and amino acids from wet soil, dung or carrion and pass them to females at mating.",
+        "source": "https://en.wikipedia.org/wiki/Mud-puddling"
+      }
+    ],
+    "sources": [
+      "https://images.peabody.yale.edu/lepsoc/jls/2000s/2004/2004-58(3)183-Holloway.pdf",
+      "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+      "https://www.revperuentomol.com.pe/index_php/rev-peru-entomol/article/download/178/153/640.pdf",
+      "https://andina.pe/agencia/noticia-fabuloso-descubren-una-nueva-especie-mariposa-santuario-historico-machu-picchu-981689.aspx",
+      "https://caretas.pe/medio-ambiente/nueva-especie-de-mariposa-es-descubierta-en-el-santuario-historico-de-machupicchu/",
+      "https://inkaterra.com/newsletters/2014/Setiembre/ing/Mariposas_Reporte.pdf",
+      "https://www.inkaterra.com/newsletters/2014/Junio/ESP/Mariposas_Reporte.pdf",
+      "https://inkaterra.com/newsletters/2014/julio/Mariposas_Reporte.pdf",
+      "https://www.machupicchuhotels-sumaq.com/local-attractions/mariposarium-butterfly-house",
+      "https://en.wikipedia.org/wiki/Mud-puddling",
+      "https://learnbutterflies.com/abundance-diversity-seasonality/",
+      "https://learnbutterflies.com/alala-sister/",
+      "https://learnbutterflies.com/gaudy-altinote/",
+      "https://learnbutterflies.com/sylphina-angel/",
+      "https://learnbutterflies.com/sunburst-satyr/",
+      "https://repository.si.edu/items/e6df4e0a-685a-4895-9b60-ef41cfec645a",
+      "https://api.inaturalist.org/v1/observations?taxon_id=518853&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=462135&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=429027&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=424396&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=633429&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=332390&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=245985&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=577673&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research",
+      "https://api.inaturalist.org/v1/observations?taxon_id=48662&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+    ],
+    "confidence_notes": "The Lamas (2003) book itself was not accessed; its figures come from a published book review and from secondary citations. Counts conflict: 377 (book, sanctuary review, Inkaterra) versus 365 (SERNANP, 2024, reported by Andina and Caretas); and '13 new subspecies' (book review) versus '19 new to science' (Zelada 2004). No Smithsonian Machu Picchu butterfly inventory was found: the Smithsonian repository item located is Lamas, Robbins and Harvey's 1991 survey of Pakitza in Manu, a different site (https://repository.si.edu/items/e6df4e0a-685a-4895-9b60-ef41cfec645a), and the Lamas et al. 2023 paper on a Frankfurt server was blocked. No published source specific to Machu Picchu was found for time of day, weather or puddling sites; those points combine general and species-level statements from learnbutterflies (a hobbyist-expert site) with an analysis of iNaturalist record timestamps, which are biased toward visitor hours and the tourist calendar."
+  }
+]

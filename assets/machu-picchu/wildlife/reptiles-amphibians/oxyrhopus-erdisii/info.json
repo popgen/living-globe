@@ -1,0 +1,110 @@
+{
+ "slug": "oxyrhopus-erdisii",
+ "common_name": "Oxyrhopus erdisii",
+ "scientific_name": "Oxyrhopus erdisii",
+ "inat_taxon_id": 29167,
+ "inat_url": "https://www.inaturalist.org/taxa/29167",
+ "folder": "wildlife/reptiles-amphibians/oxyrhopus-erdisii",
+ "photos": [
+  "oxyrhopus-erdisii-1.jpg",
+  "oxyrhopus-erdisii-2.jpg",
+  "oxyrhopus-erdisii-3.jpg",
+  "oxyrhopus-erdisii-4.jpg",
+  "oxyrhopus-erdisii-5.jpg",
+  "oxyrhopus-erdisii-6.jpg",
+  "oxyrhopus-erdisii-7.jpg",
+  "oxyrhopus-erdisii-8.jpg"
+ ],
+ "cutout": "oxyrhopus-erdisii-cutout.webp",
+ "openly_licensed_local_observations": 0,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/105207367",
+   "observed_on": "2021-11-18",
+   "place": "Las Cruces 08145, Peru",
+   "km_from_citadel": 108.9,
+   "observer": "rogerritt",
+   "license": "cc-by",
+   "attribution": "(c) Roger Rittmaster, some rights reserved (CC BY)",
+   "photo_id": 176470356,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/176470356/original.jpeg"
+  }
+ ],
+ "research": {
+  "slug": "erdis-false-coral-snake",
+  "common_name": "Erdis's False Coral Snake",
+  "scientific_name": "Oxyrhopus erdisii",
+  "inat_taxon_id": 29167,
+  "group": "reptile",
+  "local_names": [],
+  "status_at_machu_picchu": "Machu Picchu is this snake's type locality, and it is known only from Cusco region. Eighteen research-grade iNaturalist records within 8 km, ten of them within about 0.5 km of the citadel centre and others labelled Carretera Hiram Bingham and Wiñay Wayna; one observer reports it from the top of Huayna Picchu. Observers call it a coral-snake mimic. Still an uncommon sight for any one visitor.",
+  "where_seen": [
+   "hiram-bingham-road-forest",
+   "winay-wayna",
+   "huayna-picchu"
+  ],
+  "habitat": "Not described in the sources read; local records are on and around the ruins, the road slope and the Inca Trail.",
+  "elevation_range_m": null,
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "No measurement was found in any fetched source. For scale only: other Oxyrhopus species mostly reach about 86-96 cm snout-vent at most."
+  },
+  "appearance": "No published colour description was obtainable. Observers on iNaturalist describe it as a banded coral-snake look-alike; rely on the photo set for the exact pattern.",
+  "behaviour": [
+   "A 2013 review states there is no published information on this species' ecology.",
+   "Its relatives (pseudoboine snakes) are predominantly ground-living and nocturnal, though several Oxyrhopus species are also active by day.",
+   "Related species eat mostly lizards and small mammals.",
+   "Lays eggs.",
+   "Fourteen of the 17 time-stamped local records fall between 10:00 and 16:59, and three after 18:00."
+  ],
+  "seasonality": "Local records in most months, with five of 18 in December.",
+  "conservation_status": "Least Concern (IUCN, 2016 assessment); endemic to Peru.",
+  "animation_notes": "INTERPRETATION: Optional, occasional. One snake crossing a path or stone step, or moving along the foot of a wall, in a smooth unhurried glide close to the ground; it does not rear or strike, and slips into a gap between stones or into leaf litter. Suitable at the road-side forest, Inca Trail and the edges of the ruins, in overcast daytime or at dusk. Do not show it climbing. Take colours and length from the photo references, since no measurement was sourced.",
+  "facts": [
+   {
+    "text": "Eighteen research-grade iNaturalist records within 8 km of the citadel.",
+    "source": "https://www.inaturalist.org/taxa/29167"
+   },
+   {
+    "text": "Type locality is Machu Picchu; known from Cusco region, Peru; egg-laying; named for Ellwood C. Erdis of the 1912 Yale and National Geographic Peruvian expedition that collected the type specimen.",
+    "source": "https://reptile-database.reptarium.cz/species?genus=Oxyrhopus&species=erdisii"
+   },
+   {
+    "text": "It was treated as a synonym of O. doliatus until revalidated in 2000.",
+    "source": "https://reptile-database.reptarium.cz/species?genus=Oxyrhopus&species=erdisii"
+   },
+   {
+    "text": "A 2013 natural-history review says nothing is known of its ecology and that it was then known only from its type locality.",
+    "source": "https://tb.plazi.org/GgServer/xml/03FC8789FFBD202EFF5267E2FD1DFC60"
+   },
+   {
+    "text": "Pseudoboine snakes as a group are predominantly terrestrial and nocturnal; lizards are their most common prey, followed by small mammals.",
+    "source": "https://www.scielo.br/j/paz/a/bQbCFxVMb9gNTFcNyr8ghLK/?lang=en"
+   },
+   {
+    "text": "Described by Barbour in 1913; Least Concern on the 2016 assessment.",
+    "source": "https://en.wikipedia.org/wiki/Oxyrhopus_erdisii"
+   },
+   {
+    "text": "An observer photographed a suspected individual at the top of Huayna Picchu in 2006.",
+    "source": "https://www.inaturalist.org/observations/417301543"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/29167",
+   "https://reptile-database.reptarium.cz/species?genus=Oxyrhopus&species=erdisii",
+   "https://tb.plazi.org/GgServer/xml/03FC8789FFBD202EFF5267E2FD1DFC60",
+   "https://www.scielo.br/j/paz/a/bQbCFxVMb9gNTFcNyr8ghLK/?lang=en",
+   "https://en.wikipedia.org/wiki/Oxyrhopus_erdisii",
+   "https://www.inaturalist.org/observations/417301543",
+   "https://www.inaturalist.org/observations/326400581",
+   "https://www.inaturalist.org/observations/11429433"
+  ],
+  "confidence_notes": "GAPS: no length, colour description, diet or activity data for this species in any fetched source (the Reptile Database has withdrawn its descriptions and the species is almost unstudied). Nothing fetched addresses its venom; it is a colubrid (Dipsadinae), not a pit viper, but it should not be described as harmless on this evidence, and visitors could confuse it with a true coral snake. The common name used here is descriptive, not an established one. The Huayna Picchu record is flagged 'suspected' by its observer. Ten records sit inside the ruins without sector labels, so no citadel slug is listed. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

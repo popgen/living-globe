@@ -1,0 +1,105 @@
+{
+ "slug": "andean-lancehead",
+ "common_name": "Andean Lancehead",
+ "scientific_name": "Bothrocophias andianus",
+ "inat_taxon_id": 539409,
+ "inat_url": "https://www.inaturalist.org/taxa/539409",
+ "folder": "wildlife/reptiles-amphibians/andean-lancehead",
+ "photos": [
+  "andean-lancehead-1.jpg",
+  "andean-lancehead-2.jpg",
+  "andean-lancehead-3.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 1,
+ "more_openly_licensed_photos": [],
+ "research": {
+  "slug": "andean-lancehead",
+  "common_name": "Andean Lancehead",
+  "scientific_name": "Bothrocophias andianus",
+  "inat_taxon_id": 539409,
+  "group": "reptile",
+  "local_names": [
+   {
+    "name": "jergón",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "name": "víbora terciopelo",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "name": "jergón andina",
+    "language": "Spanish",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+   }
+  ],
+  "status_at_machu_picchu": "VENOMOUS pit viper; Machu Picchu is its type locality. The sanctuary's biodiversity chapter and master-plan diagnosis name it as one of only two venomous snake species in the sanctuary. Fifteen research-grade iNaturalist records within 8 km, including records carrying the map labels 'Depósitos Qotqas' (storehouses) and 'Circuit 4' inside the monument, one on the path up Machu Picchu Mountain, and several around Aguas Calientes. Encounters are infrequent but real.",
+  "where_seen": [
+   "agricultural-terraces",
+   "machu-picchu-mountain",
+   "aguas-calientes-urubamba-river"
+  ],
+  "habitat": "Terrestrial; habitat is not described in the sources read beyond its Andean range at 1,800-3,300 m.",
+  "elevation_range_m": "1800-3300",
+  "size": {
+   "length_cm": "adults usually 60-70; largest recorded 125.8",
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Total length. No weight found."
+  },
+  "appearance": "Thick-bodied viper, dull green, olive-grey or brown, with 18-25 dark triangular or headphone-shaped blotches along each side edged black with a pale border, and rows of black blotches toward the tail. A distinct dark stripe runs back from the eye. Belly cream to yellow, heavily mottled dark.",
+  "behaviour": [
+   "Venomous.",
+   "Terrestrial.",
+   "Gives birth to live young.",
+   "Local records are spread from 08:40 to 23:48, about half by day and several in the evening.",
+   "One observer met one on the track up Machu Picchu Mountain in the morning; another record is of a snake killed by a resident on his land."
+  ],
+  "seasonality": "Local records scattered through the year, with five of 15 in May.",
+  "conservation_status": "Least Concern (IUCN; assessment year not found). The sanctuary documents list it as Vulnerable under Peruvian classification.",
+  "animation_notes": "INTERPRETATION: Use sparingly and at a distance from the camera path, with a caption that it is venomous. One snake lying motionless in a loose coil or S-shape at the base of a terrace wall, beside a trail step or in leaf litter at the forest edge, relying on camouflage; at most a slow tongue-flick or a slow straight crawl into cover. No rearing or chasing. Scale: 60-70 cm long and thick for its length.",
+  "facts": [
+   {
+    "text": "Fifteen research-grade iNaturalist records within 8 km of the citadel.",
+    "source": "https://www.inaturalist.org/taxa/539409"
+   },
+   {
+    "text": "Type locality is Machu Picchu at 8,000-10,000 ft; found in Peru (Cusco, Puno) and Bolivia; venomous; bears live young.",
+    "source": "https://reptile-database.reptarium.cz/species?genus=Bothrocophias&species=andianus"
+   },
+   {
+    "text": "Adults usually 60-70 cm, maximum 125.8 cm; occurs at 1,800-3,300 m; terrestrial; olive-grey to brown with 18-25 dark dorsolateral blotches and a dark stripe behind the eye.",
+    "source": "https://en.wikipedia.org/wiki/Bothrocophias_andianus"
+   },
+   {
+    "text": "Listed (as Bothrops andianus, 'jergón' or 'víbora terciopelo') as an endemic, Vulnerable, and one of two venomous species in the sanctuary.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf"
+   },
+   {
+    "text": "The master-plan diagnosis counts 26 reptile species in the sanctuary and names this viper as the only threatened one.",
+    "source": "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf"
+   },
+   {
+    "text": "An observer photographed one on the track up Machu Picchu Mountain in November 2026.",
+    "source": "https://www.inaturalist.org/observations/420634956"
+   }
+  ],
+  "sources": [
+   "https://www.inaturalist.org/taxa/539409",
+   "https://reptile-database.reptarium.cz/species?genus=Bothrocophias&species=andianus",
+   "https://en.wikipedia.org/wiki/Bothrocophias_andianus",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/34-Art.-Biodiversidad-anotada-del-Santuario-Histórico-de-Machupicchu-especies-endémicas-y-amenazadas.pdf",
+   "https://www.machupicchu.gob.pe/wp-content/uploads/2024/05/1-11-DIAGNOSTICO-Y-ANEXOS-PLAN-MAESTRO-DEL-SHM.pdf",
+   "https://www.inaturalist.org/observations/420634956",
+   "https://www.inaturalist.org/observations/162286820",
+   "https://www.inaturalist.org/observations/241164138",
+   "https://www.inaturalist.org/observations/250006507"
+  ],
+  "confidence_notes": "No source fetched describes its venom potency, diet or daily activity; do not state how dangerous a bite is beyond 'venomous pit viper'. Range conflict: the Reptile Database includes Bolivia, while Wikipedia and the sanctuary chapter treat it as Peruvian. Reptile counts for the sanctuary differ between the two Ministry documents (23 versus 26). 'agricultural-terraces' is my reading of two observers' map labels naming the storehouses (qolqas), which I take to stand beside the terraces, and one naming a visitor circuit; no source states the sector outright. Tallies of hours, months and positions are my own counts of research-grade iNaturalist observations within 8 km of the citadel, read through the iNaturalist API on 2026-12-24; observer timestamps and GPS points can be wrong, and daytime-heavy counts partly reflect when visitors are on site rather than when the animal is active."
+ },
+ "research_file": "references/research/mammals_reptiles.json"
+}

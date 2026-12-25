@@ -1,0 +1,169 @@
+{
+ "slug": "cecropia-tacuna",
+ "common_name": "Cecropia tacuna",
+ "scientific_name": "Cecropia tacuna",
+ "inat_taxon_id": 533807,
+ "inat_url": "https://www.inaturalist.org/taxa/533807",
+ "folder": "vegetation/plants/cecropia-tacuna",
+ "photos": [
+  "cecropia-tacuna-1.jpg",
+  "cecropia-tacuna-2.jpg",
+  "cecropia-tacuna-3.jpg",
+  "cecropia-tacuna-4.jpg",
+  "cecropia-tacuna-5.jpg",
+  "cecropia-tacuna-6.jpg",
+  "cecropia-tacuna-7.jpg",
+  "cecropia-tacuna-8.jpg"
+ ],
+ "cutout": null,
+ "openly_licensed_local_observations": 4,
+ "more_openly_licensed_photos": [
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/175446889",
+   "observed_on": "2023-07-28",
+   "place": "Anco, 05260, Perú",
+   "km_from_citadel": 123.1,
+   "observer": "alfredium",
+   "license": "cc-by",
+   "attribution": "(c) Alfredo Gutierrez Dipaz, some rights reserved (CC BY)",
+   "photo_id": 304911357,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/304911357/original.jpeg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/145816353",
+   "observed_on": "2019-12-23",
+   "place": "CU-113, Cuzco, PE",
+   "km_from_citadel": 103.8,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 250548885,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250548885/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/145816280",
+   "observed_on": "2019-12-23",
+   "place": "CU-113, Cuzco, PE",
+   "km_from_citadel": 104.8,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 250548768,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250548768/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/145816310",
+   "observed_on": "2019-12-23",
+   "place": "CU-113, Cuzco, PE",
+   "km_from_citadel": 104.7,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 250548802,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250548802/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/146559376",
+   "observed_on": "2020-01-08",
+   "place": "Parque Nacional del Manu, Cuzco, PE",
+   "km_from_citadel": 102.7,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 251997307,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251997307/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/70608232",
+   "observed_on": "2019-10-16",
+   "place": "Manú National Park, Cuzco, PE",
+   "km_from_citadel": 102.5,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 114818862,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114818862/original.jpg"
+  },
+  {
+   "scope": "peru",
+   "obs": "https://www.inaturalist.org/observations/70608232",
+   "observed_on": "2019-10-16",
+   "place": "Manú National Park, Cuzco, PE",
+   "km_from_citadel": 102.5,
+   "observer": "blazeclaw",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "photo_id": 114818882,
+   "url_original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114818882/original.jpg"
+  }
+ ],
+ "research": {
+  "slug": "tacuna-cecropia",
+  "common_name": "Tacuna cecropia",
+  "scientific_name": "Cecropia tacuna",
+  "inat_taxon_id": 533807,
+  "group": "plant",
+  "local_names": [],
+  "status_at_machu_picchu": "A montane cecropia that the genus specialist C.C. Berg records specifically from Machu Picchu. 24 research-grade iNaturalist records within 8 km, most around Machu Picchu Pueblo and the river (7) and the citadel margins (4). The 2021 tree catalogue lists a sanctuary voucher at 1,679 m.",
+  "where_seen": [
+   "aguas-calientes-urubamba-river",
+   "agricultural-terraces",
+   "hiram-bingham-road-forest"
+  ],
+  "habitat": "Montane forest; like other cecropias, a tree of gaps, landslides and edges (the gap-pioneer role is a general genus trait, not stated in the fetched pages).",
+  "elevation_range_m": "1800-2800 (Berg 2002); sanctuary voucher at 1679",
+  "size": {
+   "length_cm": null,
+   "height_cm": null,
+   "wingspan_cm": null,
+   "weight": null,
+   "notes": "Tree height and leaf diameter for this species were not in the fetched pages. The leaf blade has 10-18 segments, each mid-segment with 15-35 pairs of side veins."
+  },
+  "appearance": "A cecropia: a sparsely branched tree with hollow, ringed stems, usually stilt roots, and big umbrella-like leaves attached to the stalk at the centre and divided into 10-18 radiating segments, rough to the touch above. Flowers are in finger-like clusters of spikes that emerge from a sheathing bract.",
+  "behaviour": [
+   "Unlike most lowland cecropias, this species is not ant-inhabited (non-myrmecophytic).",
+   "Leaves are arranged in spirals at the branch ends, each leaving a ring scar when its large stipule falls.",
+   "Trees are either male or female (dioecious), with spikes held in finger-like bunches."
+  ],
+  "seasonality": "Not found. iNaturalist records near the citadel from February to November, none in December-January or May (observation dates reflect when visitors photograph the plant, not a phenology study).",
+  "conservation_status": "Not found in fetched sources.",
+  "animation_notes": "INTERPRETATION: place as scattered slender trees breaking the canopy line on landslide scars, road cuts and the riverbank near Machu Picchu Pueblo and on the lower Hiram Bingham slope. The giant palmate leaves are the signature movement: in wind each leaf flips to show a paler underside and the whole umbrella rocks on its long stalk; in still mist they hang flat and drip from the segment tips. Do not add ant trails on the trunk for this species. Size is unsourced, so scale from photographs.",
+  "facts": [
+   {
+    "text": "Berg (2002, Caldasia 24: 229-238) treats C. tacuna as an Andean endemic of Peru from San Martín to Cuzco, montane at 1,800-2,800 m, non-myrmecophytic, and notes that it occurs at Machu Picchu.",
+    "source": "https://revistas.unal.edu.co/index.php/cal/article/download/39411/41302/175380"
+   },
+   {
+    "text": "His key places it among species with 10-18 leaf segments and a more or less rough upper leaf surface.",
+    "source": "https://revistas.unal.edu.co/index.php/cal/article/download/39411/41302/175380"
+   },
+   {
+    "text": "Cecropia as a genus comprises dioecious trees, usually stilt-rooted, with hollow internodes, spirally arranged peltate leaves with radiating veins and finger-like clusters of spikes.",
+    "source": "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=19169"
+   },
+   {
+    "text": "Monteagudo et al. (2021) catalogue three cecropias for the sanctuary: C. polystachya (2,500 m), C. strigosa (2,358 m) and C. tacuna (1,679 m).",
+    "source": "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf"
+   },
+   {
+    "text": "24 research-grade iNaturalist records lie within 8 km of the citadel (API query of 2026-12-24).",
+    "source": "https://www.inaturalist.org/taxa/533807"
+   }
+  ],
+  "sources": [
+   "https://revistas.unal.edu.co/index.php/cal/article/download/39411/41302/175380",
+   "https://sweetgum.nybg.org/science/vh/monographs-details/?irn=19169",
+   "https://eprints.whiterose.ac.uk/179695/6/766-Texto%20del%20art%C3%ADculo-2300-3-10-20210801.pdf",
+   "https://www.inaturalist.org/taxa/533807",
+   "https://api.inaturalist.org/v1/observations?taxon_id=533807&lat=-13.1631&lng=-72.5450&radius=8&quality_grade=research"
+  ],
+  "confidence_notes": "No species-level height or leaf size was obtained (the Flora Neotropica species page could not be located). Two other cecropias occur in the sanctuary and are easily confused in photographs. The catalogue voucher at 1,679 m is slightly below Berg's 1,800 m lower limit. No English common name is established. Native and endemic to Peru according to Berg. Location slugs marked from iNaturalist are my own approximate geofencing of record coordinates (median stated accuracy about 40 m, but GPS is unreliable on these slopes): 'agricultural-terraces' stands for 'within about 450 m of the citadel centre' and does not resolve the sub-sector; 'inti-punku-sun-gate', 'machu-picchu-mountain', 'hiram-bingham-road-forest' and 'mandor-gardens' boxes were drawn by eye and should be treated as indicative only. All values were taken from WebFetch readings of the cited pages (a model-summarised reading, not a manual read of the PDF), so page-level details should be spot-checked before publication."
+ },
+ "research_file": "references/research/vegetation.json"
+}
