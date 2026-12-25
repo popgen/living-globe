@@ -61,9 +61,11 @@ function createAdvancedWater(THREE, geometry, alphaMap, panorama) {
       + shader.fragmentShader.replace('#include <opaque_fragment>', `
         vec3 eye = normalize(vViewPosition);
         vec3 worldEye = inverseTransformDirection(eye, viewMatrix);
-        vec2 baseUv = vUv;
+        vec2 baseUv = vec2(0.0);
         #ifdef USE_NORMALMAP
           baseUv = vNormalMapUv;
+        #elif defined( USE_UV )
+          baseUv = vUv;
         #endif
         vec2 uvA = baseUv + vec2(uTime * 0.012, uTime * 0.007);
         vec2 uvB = mat2(0.49, 0.31, -0.31, 0.49) * baseUv * 1.85 + vec2(-uTime * 0.021, uTime * 0.016);

@@ -83,6 +83,7 @@ async function enterGround(lat, lng) {
     }
     if (shore) { px0 = shore[0]; py0 = shore[1]; yaw = Math.atan2(-shore[2], -shore[3]); }
     const start = new THREE.Vector3((px0/(S-1) - .5) * size, 0, (py0/(S-1) - .5) * size);
+    const zoomX = (((fx - tx) * 256) / (S - 1) - .5) * size, zoomZ = (((fy - ty) * 256) / (S - 1) - .5) * size;
 
     const [skyImage, pathImage, barkImage] = await materials;
     if (G.token !== token) return;
@@ -135,7 +136,18 @@ async function enterGround(lat, lng) {
       falloff.addColorStop(1,'rgba(0,0,0,0)');
       brush.fillStyle=falloff; brush.fillRect(u-r,v-r,2*r,2*r);
     }
-    if (pathImage) {
+    const zoomElev = hAt(zoomX, zoomZ);
+    let zoomRgb = null;
+    if (sd && satOK) {
+      const ZX = Math.max(0, Math.min(SS - 1, Math.round((zoomX / size + .5) * (SS - 1))));
+      const ZY = Math.max(0, Math.min(SS - 1, Math.round((zoomZ / size + .5) * (SS - 1))));
+      const zp = (ZY * SS + ZX) * 4; zoomRgb = [sd[zp], sd[zp + 1], sd[zp + 2]];
+    }
+    const slope = Math.hypot(hAt(zoomX + 8, zoomZ) - hAt(zoomX - 8, zoomZ), hAt(zoomX, zoomZ + 8) - hAt(zoomX, zoomZ - 8)) / 16;
+    const composition = typeof compositionAt === 'function' ? compositionAt(lat, lng, {elev: zoomElev, rgb: zoomRgb, slope}) : {vegetation:'forest', trees:1, shrubs:1, grass:1, wildlife:true, label:'local ground'};
+    G.composition = composition;
+    if (composition.tint) gmat.color.setHex(composition.tint);
+    if (pathImage && composition.vegetation !== 'none') {
       gmat.onBeforeCompile = shader => {
         shader.uniforms.pathMap = {value:dtex};
         shader.uniforms.shadeMap = {value:canopy};
@@ -197,16 +209,18 @@ async function enterGround(lat, lng) {
     try { flora = await floraFor(lat, lng); } catch (e) {}
     if (token !== G.token) return;
     const tropical = Math.abs(lat) < 23.5, known = flora.trees.length > 0;
-    if (!known) { const f = tropical ? 'tropical' : Math.abs(lat) > 52 ? 'conifer' : 'round'; flora.trees = [{it: null, form: f, w: 5, color: new T.Color(FORM_COLOR[f])}]; if (tropical) flora.trees.push({it: null, form: 'palm', w: 1, color: new T.Color(FORM_COLOR.palm)}); }
-    if (!flora.shrubs.length) flora.shrubs = [{it: null, form: 'shrub', w: 1, color: new T.Color(FORM_COLOR.shrub)}];
+    if (composition.trees > 0 && !known) { const f = tropical ? 'tropical' : Math.abs(lat) > 52 ? 'conifer' : 'round'; flora.trees = [{it: null, form: f, w: 5, color: new T.Color(FORM_COLOR[f])}]; if (tropical) flora.trees.push({it: null, form: 'palm', w: 1, color: new T.Color(FORM_COLOR.palm)}); }
+    if (composition.shrubs > 0 && !flora.shrubs.length) flora.shrubs = [{it: null, form: 'shrub', w: 1, color: new T.Color(FORM_COLOR.shrub)}];
+    if (!(composition.trees > 0)) flora.trees = [];
+    if (!(composition.shrubs > 0)) flora.shrubs = [];
     const wpick = (list, u) => { let tot = 0; for (const s of list) tot += s.w; let a = u * tot; for (const s of list) { a -= s.w; if (a <= 0) return s; } return list[list.length - 1]; };
     const frac = v => v - Math.floor(v), plants = {};
     for (let k = 0, made = 0; k < 16000 && made < 1900; k++) {
       const a = Math.random() * 6.283, r = 5 + Math.sqrt(Math.random()) * 520, x = start.x + Math.cos(a) * r, z = start.z + Math.sin(a) * r;
       if (Math.abs(x) > lim0 || Math.abs(z) > lim0 || wet(x, z)) continue;
       const cv2 = cover(x, z), u = Math.random(); let sp = null;
-      if (cv2 === 2 || (cv2 === 1 && u < .05)) { const cell = frac(Math.sin(Math.floor(x/45) * 127.1 + Math.floor(z/45) * 311.7) * 43758.5453); sp = wpick(flora.trees, Math.random() < .65 ? cell : Math.random()); }
-      else if (cv2 === 1 && u < .16) sp = wpick(flora.shrubs, Math.random());
+      if (flora.trees.length && composition.trees > 0 && (cv2 === 2 || (cv2 === 1 && u < .05)) && Math.random() < composition.trees) { const cell = frac(Math.sin(Math.floor(x/45) * 127.1 + Math.floor(z/45) * 311.7) * 43758.5453); sp = wpick(flora.trees, Math.random() < .65 ? cell : Math.random()); }
+      else if (flora.shrubs.length && composition.shrubs > 0 && cv2 === 1 && u < .16 && Math.random() < composition.shrubs) sp = wpick(flora.shrubs, Math.random());
       if (!sp) continue;
       (plants[sp.form] = plants[sp.form] || []).push([x, z, sp]); made++;
     }
@@ -232,7 +246,7 @@ async function enterGround(lat, lng) {
       for (const o of [trunk, core, cards]) if (o) { o.userData.it = it; scene.add(o); crowns.push(o); }
     }
     // grass underfoot, coloured from the satellite pixel beneath it
-    const gt = []; for (let k = 0; k < 30000 && gt.length < 9000; k++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*120, x = start.x + Math.cos(a)*r, z = start.z + Math.sin(a)*r; if (!wet(x, z) && !wet(x+mpp,z) && !wet(x-mpp,z) && !wet(x,z+mpp) && !wet(x,z-mpp) && cover(x, z) > 0) gt.push([x, z]); }
+    const gt = []; if (composition.grass > 0) for (let k = 0; k < 30000 && gt.length < 9000 * composition.grass; k++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*120, x = start.x + Math.cos(a)*r, z = start.z + Math.sin(a)*r; if (!wet(x, z) && !wet(x+mpp,z) && !wet(x-mpp,z) && !wet(x,z+mpp) && !wet(x,z-mpp) && cover(x, z) > 0) gt.push([x, z]); }
     if (gt.length) {
       const q1 = new T.PlaneGeometry(.7, .5); q1.translate(0, .25, 0); const q2 = q1.clone(); q2.rotateY(1.57); const gg = gmerge([q1, q2]), gn = gg.attributes.normal; for (let i = 0; i < gn.count; i++) gn.setXYZ(i, 0, 1, 0);
       const grass = new T.InstancedMesh(gg, new T.MeshBasicMaterial({map: grassTexture(), alphaTest: .4, side: T.DoubleSide}), gt.length);
@@ -244,20 +258,26 @@ async function enterGround(lat, lng) {
     }
     const treeIds = new Set(flora.trees.concat(flora.shrubs).filter(s => s.it).map(s => s.it.taxon.id));
     const names = flora.trees.filter(s => s.it).slice(0, 4).map(s => s.it.taxon.preferred_common_name || s.it.taxon.name);
-    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · tap a tree, plant or animal' +
+    $('ghelp').textContent = 'Drag to look around · W A S D or arrow keys to walk · Shift to run · Space or Jump to hop · F or Pick up for grass or rock · E to look at something nearby · tap a tree, plant or animal' +
       (known && photoKinds ? ` · ${photoKinds} kinds wear leaves from real photos` : '') +
-      (known ? ` · Trees here come from local records: ${names.join(', ')}${flora.trees.length > 4 ? ' and ' + (flora.trees.length - 4) + ' more' : ''}` : ' · No tree records here, so the trees are generic for this climate');
+      (composition.vegetation === 'none' ? ` · Ground here is ${composition.label}` : known ? ` · Trees here come from local records: ${names.join(', ')}${flora.trees.length > 4 ? ' and ' + (flora.trees.length - 4) + ' more' : ''}` : ' · No tree records here, so the trees are generic for this climate');
 
     // player
     const P = {x: start.x, z: start.z, yaw, pitch: -.05}, keys = {}; let walk = false, drag = null, moved = 0;
     const lim = size / 2 - 40;
-    const kd = e => { keys[e.code] = true; if (/^Arrow/.test(e.code)) e.preventDefault(); if (e.code === 'Escape') exitGround(); }, ku = e => { keys[e.code] = false; };
+    const kd = e => { keys[e.code] = true; if (/^Arrow/.test(e.code) || e.code === 'Space') e.preventDefault(); if (e.code === 'Escape') exitGround(); if (e.code === 'Space' && window.groundMove) groundMove.jump(); if (e.code === 'KeyE' && window.groundNear) showItem(window.groundNear.it); if (e.code === 'KeyF' && window.groundPickup) { const bit = groundPickup.nearest(P); if (bit) groundPickup.openMacro(bit); } }, ku = e => { keys[e.code] = false; };
     addEventListener('keydown', kd); addEventListener('keyup', ku);
     cv.onpointerdown = e => { drag = [e.clientX, e.clientY]; moved = 0; cv.setPointerCapture(e.pointerId); };
     cv.onpointermove = e => { if (!drag) return; const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; moved += Math.abs(dx) + Math.abs(dy); drag = [e.clientX, e.clientY]; P.yaw -= dx * .004; P.pitch = Math.max(-1.2, Math.min(1.2, P.pitch - dy * .004)); };
-    cv.onpointerup = e => { drag = null; if (moved < 6) pick(e.clientX, e.clientY); };
+    cv.onpointerup = e => { drag = null; if (moved < 6 && !pick(e.clientX, e.clientY) && !takePickup(e.clientX, e.clientY) && window.groundMove) groundMove.jump(); };
     const wb = $('gwalk'); wb.onpointerdown = e => { walk = true; e.preventDefault(); }; wb.onpointerup = wb.onpointerleave = wb.onpointercancel = () => { walk = false; };
 
+    const mover = typeof createGroundMove === 'function' ? createGroundMove({T, scene, hAt, wet, lim, composition, P, start}) : null;
+    window.groundMove = mover;
+    const jb = $('gjump'); if (jb) jb.onclick = () => mover && mover.jump();
+    const pickup = typeof createGroundPickup === 'function' ? createGroundPickup({T, scene, hAt, wet, lim, composition, start}) : null;
+    window.groundPickup = pickup;
+    const pb = $('gpick'); if (pb) pb.onclick = () => { const bit = pickup && pickup.nearest(P); if (bit) pickup.openMacro(bit); };
     const boat = sailing(scene, P, wet, hAt, lim, keys, wb);
     const clearShore = shore && Math.abs(lat+6.7)<.01 && Math.abs(lng+76.222)<.01
       ? shoreLife(scene,P,hAt,wet,token,crowns) : null;
@@ -321,13 +341,21 @@ async function enterGround(lat, lng) {
       openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = badge(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
       gmsg(made ? '' : 'No recorded wildlife near here yet, so the scene is empty of animals.');
     }
-    populateReal().then(k => { if (token !== G.token) return; if (k >= 8) { gmsg(''); G.dbg.real = k; return; } return populate(); })
+    if (composition.wildlife === false) gmsg('Ground here is ' + composition.label + '.');
+    else populateReal().then(k => { if (token !== G.token) return; if (k >= 8) { gmsg(''); G.dbg.real = k; return; } return populate(); })
       .catch(() => populate()).catch(() => gmsg('Could not reach the species database, so no wildlife is shown. The terrain is real.'));
 
     const itemOf = hit => hit.object.userData.it;
+    function takePickup(cx, cy) {
+      if (!pickup) return false;
+      const r = cv.getBoundingClientRect(); ray.setFromCamera(new T.Vector2((cx - r.left) / r.width * 2 - 1, -(cy - r.top) / r.height * 2 + 1), cam);
+      ray.far = 8; const hit = ray.intersectObjects(pickup.items.filter(m => m.visible))[0];
+      if (!hit) return false;
+      pickup.openMacro(hit.object); return true;
+    }
     function pick(cx, cy) {
       const r = cv.getBoundingClientRect(); ray.setFromCamera(new T.Vector2((cx - r.left) / r.width * 2 - 1, -(cy - r.top) / r.height * 2 + 1), cam);
-      ray.far = 160; const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit); if (!it) { $('gcard').hidden = true; return; }
+      ray.far = 160; const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit); if (!it) { $('gcard').hidden = true; return false; }
       const t = it.taxon || {}, d = $('gcard');
       const h = document.createElement('h2'); h.textContent = t.preferred_common_name || t.name || 'Unnamed';
       const s = document.createElement('div'); s.className = 's'; s.textContent = t.name || '';
@@ -342,11 +370,22 @@ async function enterGround(lat, lng) {
       }
       if (t.id) { const a = document.createElement('a'); a.href = 'https://www.inaturalist.org/taxa/' + encodeURIComponent(t.id); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'More on iNaturalist'; kids.push(a); }
       kids.push(x); d.replaceChildren(...kids); d.hidden = false;
+      return true;
+    }
+    function showItem(it) {
+      if (!it) return false;
+      const t = it.taxon || {}, d = $('gcard');
+      const h = document.createElement('h2'); h.textContent = t.preferred_common_name || t.name || 'Unnamed';
+      const s = document.createElement('div'); s.className = 's'; s.textContent = t.name || '';
+      const k = document.createElement('div'); k.textContent = it.obs ? `Recorded nearby${it.obs.observed_on ? ' on ' + it.obs.observed_on : ''}` : 'Nearby';
+      const x = document.createElement('button'); x.className = 'pill'; x.textContent = 'Close'; x.onclick = () => { d.hidden = true; };
+      d.replaceChildren(h, s, k, x); d.hidden = false; return true;
     }
 
-    const fit = () => { const w = cv.clientWidth, h = cv.clientHeight; ren.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    const fit = () => { const w = cv.clientWidth, h = cv.clientHeight; ren.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); if (window.Realism) Realism.resize(); };
     addEventListener('resize', fit); fit();
     let last = performance.now(), raf = 0, tick = 0; const center = new T.Vector2(0, 0);
+    if (window.Realism && Realism.enabled()) Realism.attach({T, ren, scene, cam, dome, panorama, gmat, water, wgeo, hull, hAt, wet, lat, lng, crowns, critters, stex, btex, ltex});
     function frame(now) {
       raf = requestAnimationFrame(frame);
       const dt = Math.min(.05, (now - last) / 1000), t = now / 1000; last = now;
@@ -354,9 +393,11 @@ async function enterGround(lat, lng) {
       if (!boat.aboard && (f || s)) {
         const v = (keys.ShiftLeft || keys.ShiftRight ? 16 : 5) * dt, sn = Math.sin(P.yaw), cs = Math.cos(P.yaw);
         const nx = P.x + (-sn * f + cs * s) * v, nz = P.z + (-cs * f - sn * s) * v;
-        if (Math.abs(nx) < lim && Math.abs(nz) < lim && !wet(nx, nz)) { P.x = nx; P.z = nz; }
+        if (mover) mover.tryMove(nx, nz);
+        else if (Math.abs(nx) < lim && Math.abs(nz) < lim && !wet(nx, nz)) { P.x = nx; P.z = nz; }
       }
-      cam.position.set(P.x, hAt(P.x, P.z) + 1.7, P.z); cam.rotation.set(P.pitch, P.yaw, 0, 'YXZ');
+      const eye = mover ? mover.update(dt) : hAt(P.x, P.z) + 1.7;
+      cam.position.set(P.x, eye, P.z); cam.rotation.set(P.pitch, P.yaw, 0, 'YXZ');
       boat.frame(dt,t,f,s,cam);
       if (boat.ship.visible) hull.set(boat.ship.position.x,boat.ship.rotation.y,boat.ship.position.z);
       else hull.x=1e6;
@@ -376,12 +417,16 @@ async function enterGround(lat, lng) {
         c.sp.position.set(x, hAt(x, z) + y + c.sz * .1, z);
       }
       if (++tick % 8 === 0) { ray.far = 70; ray.setFromCamera(center, cam); const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit), tag = $('gtag');
-        if (it) { const tx3 = it.taxon || {}; tag.textContent = (tx3.preferred_common_name || tx3.name || '') + ' · tap it to learn more'; tag.hidden = false; } else tag.hidden = true; }
-      ren.render(scene, cam);
+        const near = mover ? mover.nearby(critters, crowns) : null; window.groundNear = near;
+        if (it) { const tx3 = it.taxon || {}; tag.textContent = (tx3.preferred_common_name || tx3.name || '') + ' · tap it to learn more'; tag.hidden = false; }
+        else if (near) { const tx3 = near.it.taxon || {}; tag.textContent = (tx3.preferred_common_name || tx3.name || 'Nearby') + ' · press E or tap to look'; tag.hidden = false; }
+        else if (pickup && pickup.nearest(P)) { tag.textContent = 'A ' + pickup.kind.label + ' is at your feet · press F or Pick up'; tag.hidden = false; }
+        else tag.hidden = true; }
+      if (!(window.Realism && Realism.frame(t, dt, cam, hull))) ren.render(scene, cam);
     }
     raf = requestAnimationFrame(frame);
-    G.stop = () => { clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
-    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known};
+    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); pickup?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
+    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition};
     gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
   } catch (e) {
     if (token !== G.token) return;
