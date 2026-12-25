@@ -5,10 +5,11 @@
 LivingPlaces.define('machu-picchu', {
   name: 'Machu Picchu', sub: 'the Inca citadel above the Urubamba, Cusco, Peru', lat: -13.16333, lng: -72.54556,
   terrain: 'steep',         // sighting coordinates cannot say which terrace an animal was on, so ground animals go on the path or at viewpoints
-  radiusKm: 0.45, miniZoom: 16.9,
+  radiusKm: 0.45, miniZoom: 16.6, miniMaxZoom: 17,   // sharper satellite tiles do not exist here
+  pathAt: 'viewpoints',     // stairs and drops are everywhere, so animals stand on the path only at viewpoints marked as level ground
   start: {pano: 'ZJFJVfpqqVgC7yLdCiN32g', lat: -13.16331, lng: -72.54555},   // main plaza
   base: 'assets/',
-  caption: 'Animals recorded inside the citadel, cut out from real photos. Small ones stand on the path ahead of you or fly past; at the named viewpoints they were placed by hand. Tap one.',
+  caption: 'Animals recorded inside the citadel, cut out from real photos. Butterflies and a kestrel pass by anywhere; at the named viewpoints the rest were placed by hand on the walls, rocks and grass. Tap one.',
   // slug: [longest dimension in metres, behaviour, how many, options]
   //   count 0 = only where a viewpoint places it. rate = share of panoramas where it turns up on the path, group = most at once,
   //   move = hops between resting spots (seconds between hops, seconds in the air, metres of reach, metres of lift, peck angle).

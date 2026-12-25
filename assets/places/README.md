@@ -16,6 +16,8 @@ Place files are loaded with a script tag, not `fetch`, so the page still works w
 | `name`, `sub`, `lat`, `lng` | Title, subtitle and centre of the place |
 | `start` | `{pano, lat, lng, heading, pitch}`. The panorama id is tried first; if Google has retired it, the nearest official panorama to the coordinates is used |
 | `terrain` | `'flat'`: ground animals stand at the exact coordinates of a recorded sighting. `'steep'`: coordinates cannot say which terrace or wall an animal was on, so ground animals are put on the path between this panorama and the next two, or at viewpoints |
+| `pathAt` | `'viewpoints'` limits path animals to viewpoints marked `path: true`. Use it where stairs and drops make the ground ahead of the camera unknowable |
+| `miniZoom`, `miniMaxZoom` | Zoom of the corner map, and the deepest zoom at which satellite tiles exist for the place |
 | `radiusKm` | How far around the place to look for accurately located iNaturalist sightings (used for placement on flat ground and for the "nearest recorded sighting" line on every card) |
 | `base` | Prefix for cutout file paths |
 | `manifest` or `cutouts` | Cutout list: a JSON file to fetch, or the list inline. Each entry: `id`, `slug` (optional; otherwise the id without a trailing number), `file`, `w`, `h`, `common`, `sci`, `taxon_id`, `faces` (`left`, `right`, `front`), `pose`, `photo_id`, `license`, `attribution`, `obs`, optional `local` (local name) and `taken` (where the photo was taken) |
@@ -35,6 +37,8 @@ A viewpoint ties hand-placed animals and environment layers to one panorama:
         {kind: 'mountain-viscacha', at: [120, -3, 7], to: [131, -2, 8], n: 2, act: 'perch'}],   // spread along a wall top
  layers: [{src: 'places/machu-picchu/mist-1.webp', kind: 'mist', heading: 350, pitch: 4, width: 40, height: 12, drift: 6}]}
 ```
+
+Add `path: true` to a viewpoint whose surroundings are level, to let path animals appear there in a place with `pathAt: 'viewpoints'`; `clearPath: true` does the opposite in other places.
 
 `layers` are passed to `LivingEnvironment.mount` (`js/environment.js`) with the viewpoint's panorama id filled in.
 

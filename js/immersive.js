@@ -127,7 +127,8 @@ async function arrive(run) {
   if (IM.station && IM.station.pano !== id) { IM.station.pano = id; for (const l of IM.station._layers || []) l.pano = id; }
   for (const b of document.querySelectorAll('#svstations button')) b.setAttribute('aria-pressed', String(!!IM.station && b.dataset.id === IM.station.id));
   const pool = IM.actors.filter(a => a.where === 'path'); for (const a of pool) a.live = false;
-  if (!pool.length || IM.station && IM.station.clearPath) return;
+  // Where slopes and stairs make the ground ahead unknowable, path animals appear only at viewpoints marked as level ground
+  if (!pool.length || (PLACE.pathAt === 'viewpoints' ? !(IM.station && IM.station.path) : (IM.station && IM.station.clearPath))) return;
   // The path away from here, as a line through the next panorama and the one after it: ground the camera really crossed
   const legs = [];
   for (const l of links.slice(0, 3)) {
@@ -315,13 +316,13 @@ function showActor(a) {
 // Small satellite map showing where you are standing, which way you face and where the named viewpoints are
 function miniMap(pano) {
   const box = $('svmini'), c = [PLACE.lng, PLACE.lat], z = PLACE.miniZoom || 16.4; box.hidden = false;
-  if (!IM.mini) {
-    IM.mini = new maplibregl.Map({container: box, interactive: false, attributionControl: false, center: c, zoom: z,
-      style: {version: 8, sources: {sat: {type: 'raster', tileSize: 256, maxzoom: 19, tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}']}}, layers: [{id: 'sat', type: 'raster', source: 'sat'}]}});
-    const dot = document.createElement('div'); dot.className = 'minidot'; IM.arrow = document.createElement('div'); IM.arrow.className = 'miniarrow'; dot.append(IM.arrow);
-    IM.marker = new maplibregl.Marker({element: dot}).setLngLat(c).addTo(IM.mini);
-  } else { IM.mini.jumpTo({center: c, zoom: z}); IM.marker.setLngLat(c); }
-  for (const m of IM.dots) m.remove(); IM.dots = [];
+  // Built afresh for each place: satellite tiles stop at different zooms in different parts of the world
+  if (IM.mini) { IM.mini.remove(); IM.mini = null; }
+  IM.mini = new maplibregl.Map({container: box, interactive: false, attributionControl: false, center: c, zoom: z,
+    style: {version: 8, sources: {sat: {type: 'raster', tileSize: 256, maxzoom: PLACE.miniMaxZoom || 19, tiles: ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}']}}, layers: [{id: 'sat', type: 'raster', source: 'sat'}]}});
+  const dot = document.createElement('div'); dot.className = 'minidot'; IM.arrow = document.createElement('div'); IM.arrow.className = 'miniarrow'; dot.append(IM.arrow);
+  IM.marker = new maplibregl.Marker({element: dot}).setLngLat(c).addTo(IM.mini);
+  IM.dots = [];
   for (const s of PLACE.stations || []) if (s.lat) { const e = document.createElement('div'); e.className = 'ministation'; e.title = s.name; IM.dots.push(new maplibregl.Marker({element: e}).setLngLat([s.lng, s.lat]).addTo(IM.mini)); }
   setTimeout(() => IM.mini.resize(), 50);
   pano.addListener('position_changed', () => { const p = pano.getPosition(); if (!p || !IM.mini || IM.pano !== pano) return; IM.marker.setLngLat([p.lng(), p.lat()]); IM.mini.easeTo({center: [p.lng(), p.lat()], duration: 400}); });
