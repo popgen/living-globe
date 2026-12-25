@@ -45,7 +45,8 @@ function createGroundMove(opts) {
     let y = hAt(x, z), block = null;
     const extra = typeof opts.extraObstacles === 'function' ? opts.extraObstacles() : [];
     for (const o of obstacles.concat(extra || [])) {
-      if (o.half) { if (Math.abs(x - o.x) > o.half || Math.abs(z - o.z) > o.half) continue; }
+      if (o.halfX || o.halfZ) { if (Math.abs(x - o.x) > (o.halfX || o.half || 0.5) || Math.abs(z - o.z) > (o.halfZ || o.half || 0.5)) continue; }
+      else if (o.half) { if (Math.abs(x - o.x) > o.half || Math.abs(z - o.z) > o.half) continue; }
       else if (Math.hypot(x - o.x, z - o.z) > o.r) continue;
       if (o.top > y) y = o.top;
       if (o.top - hAt(x, z) > 0.55) block = o;
