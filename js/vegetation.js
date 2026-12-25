@@ -76,11 +76,11 @@ function treeForms() {
   for (let i = 0; i < 10; i++) fr.push(frond(i * 0.628, .62 + (i % 3) * .1, .48));
   for (let i = 0; i < 7; i++) fr.push(frond(i * 0.897 + .3, .22, .36));
   return {
-    tropical:{trunk:cyl(.014,.028,.68), crown:gmerge([blob(0,.8,0,.24,.11,.24,1), blob(.14,.74,.03,.13,.08,.13,2), blob(-.13,.75,.08,.13,.08,.13,3), blob(.02,.73,-.14,.13,.07,.13,4)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.42,.18,.42,160,.15,7)},
-    round:{trunk:cyl(.024,.042,.48), crown:gmerge([blob(0,.7,0,.20,.20,.20,1), blob(.12,.60,.02,.12,.12,.12,2), blob(-.11,.61,.07,.12,.12,.12,3)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.36,.32,.36,160,.15,11)},
+    tropical:{trunk:cyl(.014,.028,.68), crown:gmerge([blob(0,.8,0,.24,.11,.24,1), blob(.14,.74,.03,.13,.08,.13,2), blob(-.13,.75,.08,.13,.08,.13,3), blob(.02,.73,-.14,.13,.07,.13,4)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.42,.30,.42,110,.16,7)},
+    round:{trunk:cyl(.024,.042,.48), crown:gmerge([blob(0,.7,0,.20,.20,.20,1), blob(.12,.60,.02,.12,.12,.12,2), blob(-.11,.61,.07,.12,.12,.12,3)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.36,.36,.36,110,.16,11)},
     conifer:{trunk:cyl(.018,.032,.32), crown:gmerge([cone(.22,.40,.40), cone(.17,.34,.62), cone(.11,.28,.82)]), h:[12,30], bark:0x4d3b2e, needles:true},
     palm:{trunk:cyl(.012,.022,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true},
-    shrub:{trunk:cyl(.018,.028,.28), crown:gmerge([blob(0,.52,0,.34,.28,.34,1), blob(.2,.4,.06,.22,.18,.22,2), blob(-.18,.42,-.06,.22,.18,.22,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.48,0,.5,.36,.5,56,.2,13)}
+    shrub:{trunk:cyl(.018,.028,.28), crown:gmerge([blob(0,.52,0,.34,.28,.34,1), blob(.2,.4,.06,.22,.18,.22,2), blob(-.18,.42,-.06,.22,.18,.22,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.48,0,.5,.4,.5,36,.2,13)}
   };
 }
 function leafTexture() {
@@ -164,6 +164,17 @@ function leafCluster(im, base) {
     x.beginPath(); x.moveTo(0, -len * 0.75); x.lineTo(0, len * 0.55); x.stroke();
     x.restore();
   }
+  x.globalCompositeOperation = 'source-atop';
+  const lit = x.createLinearGradient(80, 30, 430, 490);
+  lit.addColorStop(0, 'rgba(255,248,210,0.22)');
+  lit.addColorStop(0.42, 'rgba(255,255,255,0)');
+  lit.addColorStop(1, 'rgba(8,22,10,0.42)');
+  x.fillStyle = lit; x.fillRect(0, 0, S, S);
+  const bowl = x.createRadialGradient(256, 256, 30, 256, 256, 230);
+  bowl.addColorStop(0, 'rgba(6,18,8,0.38)');
+  bowl.addColorStop(0.55, 'rgba(6,18,8,0.08)');
+  bowl.addColorStop(1, 'rgba(230,240,180,0.16)');
+  x.fillStyle = bowl; x.fillRect(0, 0, S, S);
   x.globalCompositeOperation = 'destination-in';
   x.fillStyle = '#fff';
   x.beginPath();
@@ -178,9 +189,27 @@ function leafCluster(im, base) {
 }
 function leafCards(cx, cy, cz, rx, ry, rz, n, sz, seed) {
   const gs = []; let s = seed; const rnd = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
-  for (let i = 0; i < n; i++) { const g = new THREE.PlaneGeometry(sz*(.85 + rnd()*.45), sz*(.9 + rnd()*.4)); g.rotateX((rnd() - .5)*0.9); g.rotateY(rnd()*6.283); g.rotateZ((rnd() - .5) * 0.6);
-    const th = rnd()*6.283, ph = Math.acos(2*rnd() - 1), r = .58 + rnd()*.5; g.translate(cx + rx*r*Math.sin(ph)*Math.cos(th), cy + ry*r*Math.cos(ph), cz + rz*r*Math.sin(ph)*Math.sin(th)); gs.push(g); }
-  const m = gmerge(gs), nn = m.attributes.normal; for (let i = 0; i < nn.count; i++) nn.setXYZ(i, 0, 1, 0); return m;
+  const bent = (w, h) => {
+    const g = new THREE.PlaneGeometry(w, h, 3, 3), p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); p.setZ(i, -(x * x + y * y) * 7.5); }
+    g.computeVertexNormals();
+    return g;
+  };
+  for (let i = 0; i < n; i++) {
+    const w = sz * (.9 + rnd() * .5), h = sz * (.95 + rnd() * .45);
+    const yaw = rnd() * 6.283, tilt = (rnd() - .5) * 0.7, roll = (rnd() - .5) * 0.5;
+    const th = rnd() * 6.283, ph = Math.acos(2 * rnd() - 1), r = .5 + rnd() * .58;
+    const px = cx + rx * r * Math.sin(ph) * Math.cos(th);
+    const py = cy + ry * r * Math.cos(ph) - rnd() * ry * 0.25;
+    const pz = cz + rz * r * Math.sin(ph) * Math.sin(th);
+    for (const cross of [0, 1.05 + rnd() * 0.35]) {
+      const g = bent(w, h);
+      g.rotateY(cross); g.rotateX(tilt); g.rotateZ(roll); g.rotateY(yaw);
+      g.translate(px, py, pz);
+      gs.push(g);
+    }
+  }
+  return gmerge(gs);
 }
 function barkTexture() {
   const c = document.createElement('canvas'); c.width = 128; c.height = 512; const x = c.getContext('2d');
