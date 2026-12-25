@@ -75,22 +75,24 @@ async function castActors(list, lat, lng) {
     const K = PLACE.kinds[slug], cuts = bySlug[slug] || [], opt = K[3] || {};
     if (!cuts.length || K[2] <= 0 || (opt.chance !== undefined && Math.random() > opt.chance)) continue;
     const free = (IM.spots[slug] || []).slice();
-    for (const m of cuts) {
-      let mode = K[1]; const n = Math.max(1, Math.round(K[2] / cuts.length));
+    // A kind that flies past uses only its in-flight cutouts; its perched ones are kept for viewpoints
+    const use = K[1] === 'fly' && cuts.some(m => m.pose === 'flying') ? cuts.filter(m => m.pose === 'flying') : cuts;
+    for (const m of use) {
+      let mode = K[1]; const n = Math.max(1, Math.round(K[2] / use.length));
       if (m.pose === 'flying' && mode !== 'soar') mode = 'fly'; if (mode === 'soar' && m.pose !== 'flying') mode = 'stand';
       for (let i = 0; i < n; i++) {
         if (GROUND[mode] && !steep && !free.length) break;   // no evidence for a ground placement
         const a = newActor(m, mode, m.len || K[0]); a.slug = slug; a.opt = opt;
         if (GROUND[mode]) { if (steep) a.where = 'path'; else { const s = free.shift(); a.where = 'spot'; a.lat = s.lat; a.lng = s.lng; a.real = true; a.h = 0; } }
         else if (mode === 'soar') { a.h0 = Math.random() * 360; a.d = opt.far ? rnd(140, 220) : rnd(40, 70); a.len *= 1.5; }
-        else if (mode === 'fly') { a.len *= 1.5; a.next = performance.now() / 1000 + rnd(2, 14) + i * 9; }
+        else if (mode === 'fly') { a.len *= 1.5; a.next = performance.now() / 1000 + rnd(2, 14) + i * (opt.gap ? opt.gap[0] : 9); }
         else { a.h0 = Math.random() * 360; a.d = rnd(1.8, 4.5); }   // dart, flutter: close to you
       }
     }
   }
   // Animals set by hand at named viewpoints: [heading, pitch, metres away] read off the panorama itself
   for (const s of PLACE.stations || []) for (const c of s.cast || []) {
-    const cuts = (bySlug[c.kind] || []).filter(m => !c.pose || m.pose === c.pose), K = PLACE.kinds[c.kind]; if (!cuts.length || !K) continue;
+    const cuts = (bySlug[c.kind] || []).filter(m => c.pose ? m.pose === c.pose : m.pose !== 'flying'), K = PLACE.kinds[c.kind]; if (!cuts.length || !K) continue;
     const R = seeded(PLACE.id + s.id + c.kind + c.at.join());
     for (let i = 0; i < (c.n || 1); i++) {
       const m = c.cut ? (cuts.find(x => x.id === c.cut) || cuts[0]) : cuts[Math.floor(R() * cuts.length)], a = newActor(m, 'stand', c.len || m.len || K[0]);
@@ -224,9 +226,10 @@ function tick(now) {
       sy = 1 + .012 * Math.sin(t * 1.3 + a.ph); if (a.c.act === 'perch') rot = 2.5 * Math.sin(t * .9 + a.ph) + 9 * Math.pow(Math.max(0, Math.sin(t * .7 + a.ph * 2)), 14); }
     else if (a.mode === 'soar') { d = a.d; hd = (a.h0 + 28 * Math.sin(t * .06 + a.ph) + t * .4) * rad; pt = ((a.opt.pitch || 34) + 9 * Math.sin(t * .045 + a.ph)) * rad; rot = 14 * Math.sin(t * .08 + a.ph); anchor = .5; face = Math.cos(t * .06 + a.ph) > 0 ? 1 : -1; }
     else if (a.mode === 'fly') {
-      if (a.t0 === undefined) { if (t < a.next) { a.el.style.display = 'none'; continue; } a.dir = Math.random() < .5 ? 1 : -1; a.hs = pov.heading - a.dir * rnd(75, 100); a.t0 = t; a.p0 = rnd(15, 29); a.d = rnd(28, 60); a.rate = rnd(9, 15); }
-      const el = t - a.t0, off = a.dir * a.rate * el; if (Math.abs(off) > 200) { a.t0 = undefined; a.next = t + rnd(8, 30); a.el.style.display = 'none'; continue; }
-      d = a.d; hd = (a.hs + off) * rad; pt = (a.p0 + 1.5 * Math.sin(el * .9)) * rad; rot = -a.dir * 5 * Math.cos(el * .9); anchor = .5; face = a.dir; }
+      const o = a.opt, P = o.p || [15, 29], D = o.d || [28, 60], V = o.rate || [9, 15], G = o.gap || [8, 30], sw = o.swoop || 1.5;
+      if (a.t0 === undefined) { if (t < a.next) { a.el.style.display = 'none'; continue; } a.dir = Math.random() < .5 ? 1 : -1; a.hs = pov.heading - a.dir * rnd(75, 100); a.t0 = t; a.p0 = rnd(P[0], P[1]); a.d = rnd(D[0], D[1]); a.rate = rnd(V[0], V[1]); }
+      const el = t - a.t0, off = a.dir * a.rate * el; if (Math.abs(off) > 200) { a.t0 = undefined; a.next = t + rnd(G[0], G[1]); a.el.style.display = 'none'; continue; }
+      d = a.d; hd = (a.hs + off) * rad; pt = (a.p0 + sw * Math.sin(el * .9 + a.ph)) * rad; rot = -a.dir * (3 + sw) * Math.cos(el * .9 + a.ph); anchor = .5; face = a.dir; }
     else {
       const path = trailFlight(a,t);
       d = path.distance; anchor = .5;
