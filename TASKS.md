@@ -12,6 +12,8 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 ## Working on now
 
+- ChatGPT: connect environmental engine to `index.html` and `js/immersive.js` on `visuals/environment-motion`, with Claude paused on app code by user direction; preserve existing wildlife and sailing.
+
 - ChatGPT: reusable environmental motion engine in `js/environment.js`, `tests/environment.cjs`, and `assets/environment/README.md`; isolated branch, no changes to Claude's Machu Picchu assets or immersive.js until review.
 
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
