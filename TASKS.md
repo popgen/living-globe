@@ -1,6 +1,6 @@
 # Living globe task board
 
-Edit this file in the same commit as the work it describes. Keep items short. Move an item to Done with the commit hash.
+Push a claim to main before editing code. Update progress with the work. Keep items short. Move an item to Done with the commit hash.
 
 ## Ownership
 
@@ -15,6 +15,9 @@ Edit this file in the same commit as the work it describes. Keep items short. Mo
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
 
 - **Claude, started 2026-12-24:** "Immersive place" mode for one well-documented location, the Anhinga Trail in Everglades National Park (90+ linked Street View panoramas, about 32,000 wildlife photo records within 1 km). One continuous walkable area with animated wildlife cut out from real photos. Touches: `js/streetview.js` (rewrite), new `js/immersive.js`, new `assets/wildlife/`, and the Street View parts of `index.html` and `css/styles.css`. Please leave these alone until this line moves to Done.
+
+- **ChatGPT (Astra), 2026-12-24, awaiting review [#1](https://github.com/popgen/living-globe/pull/1)** — Species panel caching and tests in `js/globe.js`, `tests/species.cjs`, `tests/smoke.py`.
+- **ChatGPT (Astra), 2026-12-24, awaiting review [#2](https://github.com/popgen/living-globe/pull/2)** — Sailing and photo materials in `js/ground.js`, `js/sailing.js`, `js/shorelife.js`, `assets/materials.js`, `assets/SOURCES.md`, `tests/sailing.cjs`, `tests/SAILING.md`. Existing PR adds only ground script tags in `index.html`. Holding further edits to that file until Claude's immersive work lands. Coordinate ground changes with `visuals/real-place-photos` before merging.
 
 ## Rules
 
