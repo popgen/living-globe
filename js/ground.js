@@ -294,7 +294,12 @@ async function enterGround(lat, lng) {
       if (im) { const s = Math.min(im.width, im.height); x.drawImage(im, (im.width-s)/2, (im.height-s)/2, s, s, 0, 0, 192, 192); }
       else { x.fillStyle = '#2f5d48'; x.fillRect(0, 0, 192, 192); x.fillStyle = '#eef3ee'; x.font = '600 26px sans-serif'; x.textAlign = 'center';
         const words = (t.preferred_common_name || t.name || '?').split(' ').slice(0, 3); words.forEach((w, i) => x.fillText(w.slice(0, 12), 96, 104 + (i - (words.length-1)/2) * 30)); }
-      x.restore(); x.lineWidth = 8; x.strokeStyle = '#fff'; x.beginPath(); x.arc(96, 96, 88, 0, 6.283); x.stroke();
+      x.restore();
+      if (im && typeof blendCanvas === 'function') {
+        const shaded = blendCanvas(c, [90, 110, 70]);
+        x.clearRect(0, 0, 192, 192); x.drawImage(shaded, 0, 0);
+      }
+      x.lineWidth = 8; x.strokeStyle = '#fff'; x.beginPath(); x.arc(96, 96, 88, 0, 6.283); x.stroke();
       const tex = new T.CanvasTexture(c); tex.colorSpace = T.SRGBColorSpace; return tex;
     }
     function place(kind, needWet) {
@@ -318,6 +323,7 @@ async function enterGround(lat, lng) {
         const sp = new T.Sprite(new T.SpriteMaterial({map: badge(c.t, null), fog: true}));
         const cr = {sp, it: {taxon: c.t, obs: c.o}, mode, hx: c.x, hz: c.z, lift: c.K[2][0] + Math.random() * (c.K[2][1] - c.K[2][0]), ph: Math.random() * 6.283, r: mode === 'fly' ? 3 + Math.random() * 4 : 1 + Math.random(), sz: c.K[1]};
         sp.scale.set(c.K[1], c.K[1], 1); sp.userData = cr; scene.add(sp); critters.push(cr); made++;
+        if (mode !== 'fly' && mode !== 'buzz' && typeof contactShadowMesh === 'function') { cr.shadow = contactShadowMesh(T, c.K[1] * 0.45); scene.add(cr.shadow); }
         gimg(c.u).then(im => { if (token === G.token) { sp.material.map = badge(c.t, im); sp.material.needsUpdate = true; } }).catch(() => {});
       }
       return made;
@@ -336,6 +342,7 @@ async function enterGround(lat, lng) {
         const sp = new T.Sprite(new T.SpriteMaterial({map: badge(t, null), fog: true}));
         const c = {sp, it, mode: K[3], hx: xy[0], hz: xy[1], lift: K[2][0] + Math.random() * (K[2][1] - K[2][0]), ph: Math.random() * 6.283, r: K[3] === 'fly' ? 4 + Math.random() * 10 : 1 + Math.random() * 3, sz: K[1]};
         sp.scale.set(K[1], K[1], 1); sp.userData = c; scene.add(sp); critters.push(c); made++;
+        if (K[3] !== 'fly' && K[3] !== 'buzz' && typeof contactShadowMesh === 'function') { c.shadow = contactShadowMesh(T, K[1] * 0.45); scene.add(c.shadow); }
         shown.push([t, sp]);
       }
       openPhotos(shown.map(e => e[0])).then(urls => shown.forEach(([t, sp]) => { const u = urls[t.id]; if (u) gimg(u).then(im => { if (token === G.token) { sp.material.map = badge(t, im); sp.material.needsUpdate = true; } }).catch(() => {}); }));
@@ -415,6 +422,14 @@ async function enterGround(lat, lng) {
         else if (c.mode === 'roam') { x += Math.cos(t * .12 + c.ph) * c.r; z += Math.sin(t * .12 + c.ph) * c.r; }
         else if (c.mode === 'swim') { x += Math.cos(t * .3 + c.ph) * c.r; z += Math.sin(t * .3 + c.ph) * c.r; y += Math.sin(t * 2 + c.ph) * .08; if (!wet(x, z)) { x = c.hx; z = c.hz; } }
         c.sp.position.set(x, hAt(x, z) + y + c.sz * .1, z);
+        if (c.shadow) c.shadow.position.set(x - 0.06, hAt(x, z) + (wet(x, z) ? 0.34 : 0.04), z + 0.04);
+        if (sd && satOK && c.sp.material) {
+          const X = Math.max(0, Math.min(SS - 1, Math.round((x / size + .5) * (SS - 1))));
+          const Y = Math.max(0, Math.min(SS - 1, Math.round((z / size + .5) * (SS - 1))));
+          const p = (Y * SS + X) * 4, lum = (sd[p] + sd[p + 1] + sd[p + 2]) / 3;
+          const lift = Math.max(0.86, Math.min(1.06, 0.78 + lum / 420));
+          c.sp.material.color.setRGB(lift, lift * (sd[p + 1] > sd[p] ? 1.01 : 0.99), lift * 0.98);
+        }
       }
       if (++tick % 8 === 0) { ray.far = 70; ray.setFromCamera(center, cam); const hit = ray.intersectObjects(critters.map(c => c.sp).concat(crowns))[0], it = hit && itemOf(hit), tag = $('gtag');
         const near = mover ? mover.nearby(critters, crowns) : null; window.groundNear = near;
