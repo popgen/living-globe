@@ -1,0 +1,29 @@
+{
+  "id": "white-tailed-deer",
+  "image": "assets/machu-picchu/wildlife/mammals/white-tailed-deer/white-tailed-deer-cutout.webp",
+  "size": [193, 251],
+  "faces": "left",
+  "model": "quadruped",
+  "metres": 1.2,
+  "ground": 248,
+  "behaviours": ["stand", "walk"],
+  "params": {"strideHz": 0.9, "step": 0.26, "lift": 0.12},
+  "notes": "Machu Picchu pack cutout (not on this branch). Three-quarter view, so the legs swing partly towards the viewer; all four are visible and separate.",
+  "parts": {
+    "body": {"pivot": [125, 110]},
+    "legHF": {"z": -4, "leg": true, "chain": [[172, 146], [184, 166], [188, 214], [183, 227]], "overlap": 8,
+      "poly": [[166, 140], [180, 140], [192, 160], [196, 212], [194, 232], [178, 234], [178, 214], [176, 180], [168, 160]]},
+    "legFF": {"z": -3, "leg": true, "chain": [[103, 152], [102, 195], [101, 236], [98, 247]], "overlap": 8,
+      "poly": [[95, 146], [112, 146], [110, 196], [108, 236], [106, 254], [90, 254], [93, 236], [94, 196]]},
+    "legHN": {"z": -2, "leg": true, "chain": [[158, 145], [170, 178], [160, 225], [153, 238]], "overlap": 9,
+      "poly": [[150, 138], [166, 138], [178, 178], [170, 224], [164, 244], [146, 244], [150, 224], [160, 180], [150, 160]]},
+    "legFN": {"z": -1, "leg": true, "chain": [[86, 150], [87, 195], [84, 235], [78, 246]], "overlap": 8,
+      "poly": [[78, 144], [95, 146], [94, 196], [92, 236], [90, 254], [70, 254], [74, 236], [78, 196]]},
+    "tail": {"pivot": [183, 104], "overlap": 6,
+      "poly": [[180, 100], [196, 104], [196, 128], [182, 126]]},
+    "neck": {"chain": [[84, 104], [66, 70], [54, 48]], "segments": 6,
+      "poly": [[62, 132], [50, 96], [44, 70], [38, 58], [60, 40], [72, 58], [92, 76], [104, 100], [90, 120]]},
+    "head": {"parent": "neck", "pivot": [55, 52], "overlap": 14,
+      "poly": [[-2, 14], [30, 24], [40, 28], [54, 20], [52, -4], [80, -4], [84, 22], [66, 42], [62, 58], [54, 72], [42, 72], [32, 56], [22, 48], [-2, 48]]}
+  }
+}

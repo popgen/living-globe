@@ -1,0 +1,17 @@
+{
+  "id": "red-bellied-cooter",
+  "image": "assets/wildlife/red-bellied-cooter.webp",
+  "size": [212, 118],
+  "faces": "left",
+  "model": "turtle",
+  "metres": 0.33,
+  "behaviours": ["bask", "hide"],
+  "params": {"reach": 0.1, "draw": 0.4},
+  "notes": "Small cutout of a turtle sunning on a log (the log is part of the picture). The legs cannot be separated, so it does not walk: the neck reaches, draws in and looks about.",
+  "parts": {
+    "body": {"pivot": [120, 60]},
+    "neck": {"chain": [[62, 86], [46, 66], [32, 44], [17, 20]], "segments": 7, "z": -1,
+      "poly": [[0, 14], [9, 5], [23, 6], [33, 15], [37, 30], [42, 42], [48, 56], [62, 70], [74, 86], [63, 100], [44, 94], [29, 77], [17, 61], [6, 45], [0, 30]],
+      "cut": [[0, 14], [9, 5], [23, 6], [33, 15], [37, 30], [40, 42], [30, 56], [26, 72], [17, 61], [6, 45], [0, 30]]}
+  }
+}

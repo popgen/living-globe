@@ -1,0 +1,22 @@
+{
+  "id": "eastern-pondhawk",
+  "image": "assets/wildlife/eastern-pondhawk.webp",
+  "size": [720, 551],
+  "faces": "front",
+  "model": "dragonfly",
+  "metres": 0.06,
+  "behaviours": ["perch", "hover", "dart"],
+  "default": "perch",
+  "notes": "Seen from in front and above, wings drooped forward as when perched. The abdomen points away and is hidden.",
+  "parts": {
+    "body": {"pivot": [430, 170]},
+    "wingL2": {"z": -3, "pivot": [426, 110],
+      "poly": [[-4, 74], [200, 88], [420, 102], [426, 114], [200, 106], [-4, 92]]},
+    "wingL": {"z": -2, "pivot": [424, 112], "overlap": 10,
+      "poly": [[424, 96], [434, 118], [380, 136], [250, 122], [150, 84], [60, 64], [12, 48], [6, 14], [40, -4], [122, 2], [252, 42], [352, 78]]},
+    "wingR": {"z": -1, "pivot": [470, 150], "overlap": 12,
+      "poly": [[460, 138], [506, 138], [562, 208], [628, 288], [708, 418], [738, 480], [731, 524], [644, 474], [632, 564], [598, 564], [570, 472], [530, 366], [492, 288], [470, 220], [464, 176]]},
+    "head": {"pivot": [402, 226], "overlap": 20,
+      "poly": [[348, 236], [360, 210], [392, 198], [426, 203], [447, 228], [444, 264], [426, 288], [395, 295], [366, 288], [350, 264]]}
+  }
+}

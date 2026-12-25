@@ -1,0 +1,23 @@
+{
+  "id": "rufous-collared-sparrow",
+  "image": "assets/machu-picchu/wildlife/birds/rufous-collared-sparrow/rufous-collared-sparrow-cutout.webp",
+  "size": [177, 147],
+  "faces": "left",
+  "model": "percher",
+  "metres": 0.14,
+  "ground": 147,
+  "behaviours": ["perch", "hop", "peck"],
+  "params": {"lookHz": 1.4, "headTurn": 10, "flick": 12, "breathHz": 1.5},
+  "notes": "Machu Picchu pack cutout (not on this branch). One leg shows. Hopping and pecking tip and lift the whole bird about its feet; the folded wing lifts for a wing flick over a still copy of itself.",
+  "parts": {
+    "body": {"pivot": [106, 126]},
+    "legs": {"z": -1, "pivot": [106, 121], "overlap": 6,
+      "poly": [[98, 118], [115, 118], [117, 150], [102, 150]]},
+    "tail": {"z": -1, "pivot": [150, 56], "overlap": 14,
+      "poly": [[146, 33], [170, 37], [183, 48], [174, 68], [150, 76]]},
+    "wing": {"cut": false, "pivot": [92, 42],
+      "poly": [[86, 26], [110, 18], [140, 30], [165, 44], [176, 52], [168, 64], [150, 80], [130, 94], [108, 96], [92, 84], [84, 60]]},
+    "head": {"pivot": [62, 40], "overlap": 24, "bill": [2, 30],
+      "poly": [[-3, 26], [20, 11], [40, 0], [62, 0], [79, 13], [86, 34], [82, 53], [67, 65], [48, 67], [30, 59], [19, 45], [7, 39], [-3, 35]]}
+  }
+}

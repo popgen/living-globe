@@ -1,0 +1,14 @@
+{
+  "id": "oxyrhopus-erdisii",
+  "image": "assets/machu-picchu/wildlife/reptiles-amphibians/oxyrhopus-erdisii/oxyrhopus-erdisii-cutout.webp",
+  "size": [174, 333],
+  "faces": "front",
+  "model": "snake",
+  "metres": 0.9,
+  "behaviours": ["rest", "slither"],
+  "params": {"waves": 2.2, "amp": 0.03},
+  "notes": "Machu Picchu pack cutout (not on this branch). One chain from the head (bottom of the picture) to the tail tip (top).",
+  "parts": {
+    "body": {"chain": [[159, 328], [163, 305], [159, 290], [168, 270], [170, 250], [161, 232], [148, 218], [130, 208], [112, 203], [95, 208], [75, 215], [52, 220], [35, 215], [20, 205], [8, 190], [5, 175], [10, 160], [25, 150], [40, 140], [50, 125], [50, 105], [55, 85], [55, 70], [48, 50], [42, 35], [48, 20], [62, 10], [86, 3]], "width": [11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 10, 10, 10, 10, 9, 8, 7, 6], "segments": 56, "feather": 1}
+  }
+}

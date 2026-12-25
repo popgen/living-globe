@@ -1,0 +1,22 @@
+{
+  "id": "great-egret",
+  "image": "assets/wildlife/great-egret.webp",
+  "size": [647, 720],
+  "faces": "right",
+  "model": "wader",
+  "metres": 1.0,
+  "ground": 720,
+  "behaviours": ["stand", "walk"],
+  "params": {"lift": 0.03, "step": 0.3, "headBob": 0.8},
+  "notes": "Standing in water: the planted leg is cut off at the waterline and has no foot, and the other leg was lifted and foreshortened. The lifted leg is erased and a darkened copy of the planted leg stands in for it. Walking is a wade with the leg ends kept at the waterline.",
+  "parts": {
+    "body": {"pivot": [250, 450]},
+    "lost": {"hide": true,
+      "poly": [[244, 553], [252, 546], [262, 585], [272, 610], [300, 630], [302, 652], [280, 648], [260, 636], [250, 612], [244, 580]]},
+    "legF": {"z": -2, "leg": true, "chain": [[249, 546], [232, 640], [250, 716]], "width": [8, 9, 8], "clone": [10, -2], "tint": "rgba(18,22,28,.35)"},
+    "legN": {"z": -1, "leg": true, "chain": [[239, 548], [222, 642], [240, 718]], "width": [8, 9, 8]},
+    "neck": {"chain": [[312, 378], [362, 298], [396, 220], [420, 150], [444, 98], [488, 48]], "width": [46, 32, 28, 27, 28, 30], "segments": 10},
+    "head": {"parent": "neck", "pivot": [496, 52], "overlap": 24,
+      "poly": [[468, 62], [478, 20], [500, -6], [542, -8], [600, -6], [654, 10], [654, 76], [580, 66], [546, 84], [512, 98], [480, 88]]}
+  }
+}

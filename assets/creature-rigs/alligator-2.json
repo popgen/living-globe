@@ -1,0 +1,18 @@
+{
+  "id": "alligator-2",
+  "image": "assets/wildlife/alligator-2.webp",
+  "size": [631, 615],
+  "faces": "front",
+  "model": "crocodilian",
+  "metres": 2.6,
+  "behaviours": ["bask"],
+  "params": {"breath": 0.012},
+  "notes": "Lying curled, seen from the front and above. Only basking is offered: breathing, a slow tail and head. The legs are too foreshortened to step.",
+  "parts": {
+    "body": {"pivot": [430, 300]},
+    "tail": {"chain": [[452, 196], [410, 116], [310, 72], [190, 52], [92, 44]], "segments": 10,
+      "poly": [[82, -6], [250, 2], [332, 32], [404, 66], [456, 108], [512, 172], [486, 210], [402, 222], [350, 180], [300, 142], [230, 138], [180, 114], [108, 102], [72, 62]]},
+    "head": {"chain": [[436, 404], [330, 470], [200, 532], [92, 574]], "segments": 8,
+      "poly": [[458, 358], [524, 400], [460, 452], [454, 502], [402, 564], [330, 594], [200, 628], [86, 628], [50, 560], [118, 488], [200, 418], [262, 382], [330, 362], [400, 346]]}
+  }
+}
