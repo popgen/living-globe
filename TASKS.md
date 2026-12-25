@@ -14,6 +14,7 @@ Push a claim to main before editing code. Update progress with the work. Keep it
 
 Before starting any work, add a line here saying what you are changing and which files it touches, and push that to main first. When the change has landed on main, move the line to Done. Do not touch files claimed by a line here until that line is gone.
 
+- ChatGPT: Review wildlife lighting, flight and placement in `js/immersive.js` and `tests/flight.cjs` on a separate branch for owner review. Reconcile #1 in `js/globe.js` and review #2.
 - **Claude, 2026-12-24, in progress:** Anhinga Trail polish in `js/immersive.js` and `assets/wildlife/` only (movement of flying birds and insects, placement, more species). `js/streetview.js`, `index.html` and `css/styles.css` are free again.
 
 - **ChatGPT (Astra), 2026-12-24, awaiting review [#1](https://github.com/popgen/living-globe/pull/1)** — Species panel caching and tests in `js/globe.js`, `tests/species.cjs`, `tests/smoke.py`.
