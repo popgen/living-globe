@@ -11,6 +11,9 @@ async function enterGround(lat, lng) {
   $('ground').hidden = false; $('gcard').hidden = true; $('gtag').hidden = true; gmsg('Building the terrain from elevation data…');
   G.run = true; G.token = {};
   const token = G.token;
+  const photos = typeof habitatPhotos === 'undefined' ? {} : habitatPhotos;
+  const materials = Promise.all(['sky','grass_path_2','bark_willow'].map(key =>
+    photos[key] ? gimg(photos[key]).catch(() => null) : null));
   try {
     const Z = 14, n = 2 ** Z, S = 768;
     const fx = (lng + 180) / 360 * n, fy = (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * n;
@@ -32,6 +35,19 @@ async function enterGround(lat, lng) {
       let lo = 1e9, hi = -1e9;
       for (let b = -1; b <= 1; b++) for (let a = -1; a <= 1; a++) { const v = H[(y+b)*S + x+a]; if (v < lo) lo = v; if (v > hi) hi = v; }
       if (hi - lo < 0.3) W[y*S + x] = 1;
+    }
+    // Terrarium includes bathymetry. Fill below-sea-level cells connected to an open edge.
+    const ocean = [];
+    function flood(p) {
+      if (H[p] < 0) { H[p] = 0; W[p] = 1; ocean.push(p); }
+    }
+    for (let i=0; i<S; i++) { flood(i); flood(S*(S-1)+i); flood(i*S); flood(i*S+S-1); }
+    while (ocean.length) {
+      const p = ocean.pop();
+      if (p % S) flood(p-1);
+      if (p % S < S-1) flood(p+1);
+      if (p >= S) flood(p-S);
+      if (p < S*(S-1)) flood(p+S);
     }
     // satellite drape (best effort)
     gmsg('Laying satellite imagery over it…');
@@ -68,6 +84,16 @@ async function enterGround(lat, lng) {
     if (shore) { px0 = shore[0]; py0 = shore[1]; yaw = Math.atan2(-shore[2], -shore[3]); }
     const start = new THREE.Vector3((px0/(S-1) - .5) * size, 0, (py0/(S-1) - .5) * size);
 
+    const [skyImage, pathImage, barkImage] = await materials;
+    if (G.token !== token) return;
+    function photo(image) {
+      const tex = new THREE.Texture(image);
+      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+      tex.anisotropy = 4;
+      tex.needsUpdate = true;
+      return tex;
+    }
+
     // scene
     const T = THREE, cv = $('gcanvas');
     const ren = new T.WebGLRenderer({canvas: cv, antialias: true});
@@ -76,6 +102,14 @@ async function enterGround(lat, lng) {
     scene.background = sky; scene.fog = new T.Fog(new T.Color(0xcfe2f0), 250, 5200);
     ren.toneMapping = T.ACESFilmicToneMapping; ren.toneMappingExposure = 1.05;
     const dome = skyDome(); scene.add(dome);
+    const panorama = skyImage && photo(skyImage);
+    if (panorama) {
+      panorama.wrapT = T.ClampToEdgeWrapping;
+      panorama.colorSpace = T.SRGBColorSpace;
+      dome.material.vertexColors = false;
+      dome.material.map = panorama;
+      dome.material.toneMapped = false;
+    }
     const cam = new T.PerspectiveCamera(70, 1, .3, 9000);
     scene.add(new T.HemisphereLight(0xdfeeff, 0x6b7a52, 1.9));
     const sun = new T.DirectionalLight(0xfff0d0, 2.4); sun.position.set(.5, 1, .3); scene.add(sun);
@@ -85,17 +119,74 @@ async function enterGround(lat, lng) {
     for (let i = 0; i < pos.count; i++) pos.setY(i, hAt(pos.getX(i), pos.getZ(i)));
     geo.computeVertexNormals();
     const stex = new T.CanvasTexture(sc); stex.colorSpace = T.SRGBColorSpace; stex.anisotropy = 8;
-    const gmat = new T.MeshLambertMaterial({map: stex}), dtex = groundDetail();
+    const gmat = new T.MeshLambertMaterial({map: stex}), dtex = pathImage ? photo(pathImage) : groundDetail();
     gmat.onBeforeCompile = sh => { sh.uniforms.detailMap = {value: dtex};
       sh.fragmentShader = 'uniform sampler2D detailMap;\n' + sh.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\n float dfar = smoothstep(40.0, 260.0, gl_FragCoord.z / gl_FragCoord.w);\n diffuseColor.rgb *= mix(texture2D(detailMap, vMapUv * 1400.0).rgb * 1.55, vec3(1.0), dfar);'); };
+    // Bake canopy shade once around the populated area.
+    const shade = document.createElement('canvas');
+    shade.width = shade.height = 1024;
+    const brush = shade.getContext('2d');
+    brush.fillStyle = 'white'; brush.fillRect(0,0,1024,1024);
+    const canopy = new T.CanvasTexture(shade);
+    function cast(x,z,r,opacity) {
+      const u=512+(x-start.x)*.8, v=512+(z-start.z)*.8;
+      const falloff=brush.createRadialGradient(u,v,0,u,v,r);
+      falloff.addColorStop(0,'rgba(0,0,0,'+opacity+')');
+      falloff.addColorStop(1,'rgba(0,0,0,0)');
+      brush.fillStyle=falloff; brush.fillRect(u-r,v-r,2*r,2*r);
+    }
+    if (pathImage) {
+      gmat.onBeforeCompile = shader => {
+        shader.uniforms.pathMap = {value:dtex};
+        shader.uniforms.shadeMap = {value:canopy};
+        shader.fragmentShader = 'uniform sampler2D pathMap, shadeMap;\n' + shader.fragmentShader.replace('#include <map_fragment>', `
+          #include <map_fragment>
+          vec2 uvPath = vMapUv * ${(size/3.6).toFixed(2)};
+          vec3 grit = texture2D(pathMap, uvPath).rgb;
+          vec3 patches = texture2D(pathMap, mat2(.37,.29,-.29,.37)*uvPath).rgb;
+          float nearLand = 1.0 - smoothstep(12.,95.,gl_FragCoord.z / gl_FragCoord.w);
+          vec3 soil = mix(grit,patches,.35);
+          vec3 leaf = mix(diffuseColor.rgb, vec3(.17,.22,.064),.46);
+          diffuseColor.rgb = mix(diffuseColor.rgb,leaf*pow(soil*2.15,vec3(2.1)),nearLand);
+          vec2 local = (vMapUv-.5)*${size.toFixed(3)} - vec2(${start.x.toFixed(3)},${(-start.z).toFixed(3)});
+          float shade = texture2D(shadeMap,.5+local/1280.).r;
+          diffuseColor.rgb *= .18 + .82*shade;`);
+      };
+    }
     scene.add(new T.Mesh(geo, gmat));
     // water sheet, shown only where the mask says water
     const mc = document.createElement('canvas'); mc.width = mc.height = S; const mx = mc.getContext('2d'), mi = mx.createImageData(S, S);
     for (let p = 0; p < S * S; p++) { const v = W[p] ? 255 : 0; mi.data[p*4] = mi.data[p*4+1] = mi.data[p*4+2] = v; mi.data[p*4+3] = 255; }
     mx.putImageData(mi, 0, 0);
     const wnm = waterNormals();
+    const hull = new T.Vector3(1e6,0,1e6);
     const wgeo = geo.clone(); wgeo.translate(0, .25, 0);
     const water = new T.Mesh(wgeo, new T.MeshPhongMaterial({color: 0x2f6f86, shininess: 160, specular: 0xdff2ff, transparent: true, opacity: .9, alphaMap: new T.CanvasTexture(mc), depthWrite: false, normalMap: wnm, normalScale: new T.Vector2(.5, .5)}));
+    if (panorama) {
+      // Match SphereGeometry UVs, with a separate wind ripple scale at grazing angles.
+      water.material.onBeforeCompile = shader => {
+        shader.uniforms.hullCenter = {value:hull};
+        shader.uniforms.skyPhoto = {value:panorama};
+        shader.fragmentShader = 'uniform sampler2D skyPhoto; uniform vec3 hullCenter;\n' + shader.fragmentShader.replace('#include <opaque_fragment>', `
+          vec3 eye = normalize(vViewPosition);
+          vec3 worldEye = inverseTransformDirection(eye,viewMatrix);
+          vec3 wave = inverseTransformDirection(normal,viewMatrix);
+          vec2 chop = texture2D(normalMap,mat2(.49,.31,-.31,.49)*vNormalMapUv.yx+normal.xz*.09).rg-.5;
+          vec3 up = normalize(vec3(wave.x*.55+chop.x*.16,1.,wave.z*.55+chop.y*.16));
+          vec3 reflected = reflect(-worldEye,up);
+          float skyU = atan(reflected.z,-reflected.x)/6.2831853+.5;
+          float skyV = .5+asin(clamp(abs(reflected.y),0.,1.))/3.14159265;
+          vec3 cloud = texture2D(skyPhoto,vec2(fract(skyU+.5),skyV)).rgb;
+          float fresnel = .035+.79*pow(1.-clamp(dot(up,worldEye),0.,1.),4.);
+          outgoingLight = mix(vec3(.024,.089,.082),cloud*.66,fresnel);
+          vec2 delta = cameraPosition.xz - worldEye.xz*length(vViewPosition) - hullCenter.xz;
+          vec2 axis = vec2(sin(hullCenter.y),cos(hullCenter.y));
+          float keel = length(vec2(dot(delta,axis)/14.,dot(delta,vec2(axis.y,-axis.x))/5.));
+          outgoingLight *= .32+.68*smoothstep(.42,1.16,keel);
+          #include <opaque_fragment>`);
+      };
+      water.material.opacity = .98;
+    }
     scene.add(water);
 
     // vegetation: read the imagery for canopy / grass / bare ground, then plant the kinds of trees recorded here
@@ -119,12 +210,13 @@ async function enterGround(lat, lng) {
       if (!sp) continue;
       (plants[sp.form] = plants[sp.form] || []).push([x, z, sp]); made++;
     }
-    const forms = treeForms(), ltex = leafTexture(), btex = barkTexture(), crowns = [], bySp = new Map();
+    const forms = treeForms(), ltex = leafTexture(), btex = barkImage ? photo(barkImage) : barkTexture(), crowns = [], bySp = new Map();
+    if (barkImage) btex.repeat.set(1, 5);
     for (const f in plants) for (const e of plants[f]) { if (!bySp.has(e[2])) bySp.set(e[2], []); bySp.get(e[2]).push(e); }
     let photoKinds = 0;
     for (const [sp, list] of bySp) {
       const F = forms[sp.form], n = list.length, it = sp.it;
-      const trunk = new T.InstancedMesh(F.trunk, new T.MeshLambertMaterial({color: F.bark, map: btex}), n);
+      const trunk = new T.InstancedMesh(F.trunk, new T.MeshLambertMaterial({color: barkImage ? 0xc7b8a6 : F.bark, map: btex}), n);
       const core = new T.InstancedMesh(F.crown, F.two ? new T.MeshBasicMaterial({color: sp.color.clone().multiplyScalar(1.25), map: ltex, side: T.DoubleSide}) : new T.MeshLambertMaterial({color: F.cards ? sp.color.clone().multiplyScalar(.75) : sp.color.clone().multiplyScalar(1.3), map: ltex}), n);
       let cards = null;
       if (F.cards) { const tex = leafCluster(sp.img, sp.color); if (tex.userData.real) photoKinds++; cards = new T.InstancedMesh(F.cards, new T.MeshBasicMaterial({map: tex, alphaTest: .45, side: T.DoubleSide}), n); }
@@ -132,20 +224,22 @@ async function enterGround(lat, lng) {
       list.forEach(([x, z], i) => {
         const h = F.h[0] + Math.random() * (F.h[1] - F.h[0]), w = h * (.85 + Math.random() * .4);
         q.setFromAxisAngle(up, Math.random() * 6.283); m4.compose(new T.Vector3(x, hAt(x, z) - .3, z), q, new T.Vector3(w, h, w));
+        cast(x-h*.33,z-h*.21,Math.max(1,w*.54),.68);
+        cast(x,z,Math.max(1,w*.17),.83);
         trunk.setMatrixAt(i, m4); core.setMatrixAt(i, m4);
         if (cards) { cards.setMatrixAt(i, m4); const v = .68 + Math.random() * .32; cards.setColorAt(i, col.setRGB(v, v, v)); }
       });
       for (const o of [trunk, core, cards]) if (o) { o.userData.it = it; scene.add(o); crowns.push(o); }
     }
     // grass underfoot, coloured from the satellite pixel beneath it
-    const gt = []; for (let k = 0; k < 30000 && gt.length < 9000; k++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*120, x = start.x + Math.cos(a)*r, z = start.z + Math.sin(a)*r; if (!wet(x, z) && cover(x, z) > 0) gt.push([x, z]); }
+    const gt = []; for (let k = 0; k < 30000 && gt.length < 9000; k++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*120, x = start.x + Math.cos(a)*r, z = start.z + Math.sin(a)*r; if (!wet(x, z) && !wet(x+mpp,z) && !wet(x-mpp,z) && !wet(x,z+mpp) && !wet(x,z-mpp) && cover(x, z) > 0) gt.push([x, z]); }
     if (gt.length) {
       const q1 = new T.PlaneGeometry(.7, .5); q1.translate(0, .25, 0); const q2 = q1.clone(); q2.rotateY(1.57); const gg = gmerge([q1, q2]), gn = gg.attributes.normal; for (let i = 0; i < gn.count; i++) gn.setXYZ(i, 0, 1, 0);
       const grass = new T.InstancedMesh(gg, new T.MeshBasicMaterial({map: grassTexture(), alphaTest: .4, side: T.DoubleSide}), gt.length);
       const m4 = new T.Matrix4(), q = new T.Quaternion(), up = new T.Vector3(0, 1, 0), col = new T.Color();
-      gt.forEach(([x, z], i) => { const sc = .7 + Math.random()*1.3; q.setFromAxisAngle(up, Math.random()*3.14); m4.compose(new T.Vector3(x, hAt(x, z) - .03, z), q, new T.Vector3(sc, sc*(.7 + Math.random()*.9), sc)); grass.setMatrixAt(i, m4);
+      gt.forEach(([x, z], i) => { const sc = .18 + Math.random()**2*.64; q.setFromAxisAngle(up, Math.random()*3.14); m4.compose(new T.Vector3(x, hAt(x, z) - .03, z), q, new T.Vector3(sc, sc*(.7 + Math.random()*.9), sc)); grass.setMatrixAt(i, m4);
         if (sd && satOK) { const X = Math.round((x/size+.5)*(SS-1)), Y = Math.round((z/size+.5)*(SS-1)), p = (Y*SS+X)*4; col.setRGB(sd[p]/255, sd[p+1]/255, sd[p+2]/255, T.SRGBColorSpace).multiplyScalar(1.15 + Math.random() * .3); } else col.set(0x6f9a4a);
-        grass.setColorAt(i, col); });
+        grass.setColorAt(i, col.lerp(new T.Color(0x829546),.57)); });
       scene.add(grass);
     }
     const treeIds = new Set(flora.trees.concat(flora.shrubs).filter(s => s.it).map(s => s.it.taxon.id));
@@ -164,6 +258,9 @@ async function enterGround(lat, lng) {
     cv.onpointerup = e => { drag = null; if (moved < 6) pick(e.clientX, e.clientY); };
     const wb = $('gwalk'); wb.onpointerdown = e => { walk = true; e.preventDefault(); }; wb.onpointerup = wb.onpointerleave = wb.onpointercancel = () => { walk = false; };
 
+    const boat = sailing(scene, P, wet, hAt, lim, keys, wb);
+    const clearShore = shore && Math.abs(lat+6.7)<.01 && Math.abs(lng+76.222)<.01
+      ? shoreLife(scene,P,hAt,wet,token,crowns) : null;
     // wildlife
     const critters = [], ray = new T.Raycaster();
     const KIND = { // [how many, size m, height above ground, behaviour]
@@ -234,9 +331,15 @@ async function enterGround(lat, lng) {
       const t = it.taxon || {}, d = $('gcard');
       const h = document.createElement('h2'); h.textContent = t.preferred_common_name || t.name || 'Unnamed';
       const s = document.createElement('div'); s.className = 's'; s.textContent = t.name || '';
-      const k = document.createElement('div'); k.textContent = it.obs ? `Photographed at this exact spot${it.obs.observed_on ? ' on ' + it.obs.observed_on : ''}${it.obs.user && it.obs.user.login ? ' by ' + it.obs.user.login : ''}` : `${it.count} verified ${it.count === 1 ? 'sighting' : 'sightings'} around here`;
+      const k = document.createElement('div'); k.textContent = it.obs ? `Recorded nearby${it.obs.observed_on ? ' on ' + it.obs.observed_on : ''}${it.obs.user && it.obs.user.login ? ' by ' + it.obs.user.login : ''}` : `${it.count} verified ${it.count === 1 ? 'sighting' : 'sightings'} around here`;
       const x = document.createElement('button'); x.className = 'pill'; x.textContent = 'Close'; x.onclick = () => { d.hidden = true; };
       const kids = [h, s, k];
+      if (it.reference) {
+        k.textContent = "Laguna Azul photo · illustrative placement";
+        const link = document.createElement("a");
+        link.href = "https://www.inaturalist.org/observations/" + it.reference;
+        link.textContent = "Original observation · CC0"; link.target = "_blank"; link.rel="noopener"; kids.push(link);
+      }
       if (t.id) { const a = document.createElement('a'); a.href = 'https://www.inaturalist.org/taxa/' + encodeURIComponent(t.id); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'More on iNaturalist'; kids.push(a); }
       kids.push(x); d.replaceChildren(...kids); d.hidden = false;
     }
@@ -248,12 +351,15 @@ async function enterGround(lat, lng) {
       raf = requestAnimationFrame(frame);
       const dt = Math.min(.05, (now - last) / 1000), t = now / 1000; last = now;
       let f = (keys.KeyW || keys.ArrowUp || walk ? 1 : 0) - (keys.KeyS || keys.ArrowDown ? 1 : 0), s = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0);
-      if (f || s) {
+      if (!boat.aboard && (f || s)) {
         const v = (keys.ShiftLeft || keys.ShiftRight ? 16 : 5) * dt, sn = Math.sin(P.yaw), cs = Math.cos(P.yaw);
         const nx = P.x + (-sn * f + cs * s) * v, nz = P.z + (-cs * f - sn * s) * v;
         if (Math.abs(nx) < lim && Math.abs(nz) < lim && !wet(nx, nz)) { P.x = nx; P.z = nz; }
       }
       cam.position.set(P.x, hAt(P.x, P.z) + 1.7, P.z); cam.rotation.set(P.pitch, P.yaw, 0, 'YXZ');
+      boat.frame(dt,t,f,s,cam);
+      if (boat.ship.visible) hull.set(boat.ship.position.x,boat.ship.rotation.y,boat.ship.position.z);
+      else hull.x=1e6;
       water.position.y = Math.sin(t * .8) * .04; wnm.offset.set(t * .012, t * .007); dome.position.copy(cam.position);
       for (const c of critters) {
         const dx = c.hx - P.x, dz = c.hz - P.z, d = Math.hypot(dx, dz);
@@ -274,8 +380,8 @@ async function enterGround(lat, lng) {
       ren.render(scene, cam);
     }
     raf = requestAnimationFrame(frame);
-    G.stop = () => { cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
-    G.dbg = {P, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known};
+    G.stop = () => { clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
+    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known};
     gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
   } catch (e) {
     if (token !== G.token) return;

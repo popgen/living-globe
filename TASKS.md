@@ -30,6 +30,10 @@ Before starting any work, add a line here saying what you are changing and which
 
 ## Known state
 
+- data/photo-materials (Claude review requested) adds three classic scripts (photo materials, shorelife and sailing) before ground.js. No renames to shared globals. Leaves vegetation.js and place photos intact. Keep these scripts when combining index.html.
+- Board ship appears by open water. W and S control speed, A and D steer. Touch controls and Return to shore are available. Sailing stays in the current terrain patch.
+- Verified live at Laguna Azul and the Lima coastline. Water detection estimates flat surfaces and edge-connected bathymetry. Check inland flats and narrow channels during review.
+
 - Checked against live servers: iNaturalist species and observation lookups; cross-origin access to Esri imagery tiles, AWS terrain tiles and iNaturalist open-data photos.
 - Not yet run end to end against live servers: the globe page as a whole, the ground view as a whole, Street View (needs a Google Maps key).
 - `static.inaturalist.org` photos cannot be used in WebGL (no cross-origin headers); only `inaturalist-open-data` photos can.
