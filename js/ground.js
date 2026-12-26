@@ -267,6 +267,8 @@ async function enterGround(lat, lng) {
 
     // player
     const P = {x: start.x, z: start.z, yaw, pitch: -.05}, keys = {}; let walk = false, drag = null, moved = 0;
+    const worldMap = typeof createGroundWorldMap === 'function' ? createGroundWorldMap({root: $('ground'), P, geo: {S, size, tx, ty, n}}) : null;
+    window.groundWorldMap = worldMap;
     const lim = size / 2 - 40;
     const kd = e => { keys[e.code] = true; if (/^Arrow/.test(e.code) || e.code === 'Space') e.preventDefault(); if (e.code === 'Escape') exitGround(); if (e.code === 'Space' && window.groundMove) groundMove.jump(); if (e.code === 'KeyE' && window.groundNear) showItem(window.groundNear.it); if (e.code === 'KeyF' && window.groundPickup) { const bit = groundPickup.nearest(P); if (bit) groundPickup.openMacro(bit); } }, ku = e => { keys[e.code] = false; };
     addEventListener('keydown', kd); addEventListener('keyup', ku);
@@ -473,6 +475,7 @@ async function enterGround(lat, lng) {
       const eye = mover ? mover.update(dt) : hAt(P.x, P.z) + 1.7;
       cam.position.set(P.x, eye, P.z); cam.rotation.set(P.pitch, P.yaw, 0, 'YXZ');
       boat.frame(dt,t,f,s,cam);
+      if (worldMap) worldMap.frame();
       if (boat.ship.visible) hull.set(boat.ship.position.x,boat.ship.rotation.y,boat.ship.position.z);
       else hull.x=1e6;
       water.position.y = Math.sin(t * .8) * .04; wnm.offset.set(t * .012, t * .007); dome.position.copy(cam.position);
@@ -509,8 +512,8 @@ async function enterGround(lat, lng) {
       if (!(window.Realism && Realism.frame(t, dt, cam, hull))) ren.render(scene, cam);
     }
     raf = requestAnimationFrame(frame);
-    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); pickup?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
-    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition};
+    G.stop = () => { if (window.Realism) Realism.dispose(); mover?.dispose(); pickup?.dispose(); worldMap?.dispose(); window.groundMove = null; window.groundNear = null; window.groundPickup = null; window.groundWorldMap = null; clearShore?.(); boat.dispose(); panorama?.dispose(); canopy.dispose(); dtex.dispose(); btex.dispose(); cancelAnimationFrame(raf); removeEventListener('keydown', kd); removeEventListener('keyup', ku); removeEventListener('resize', fit); ren.dispose(); };
+    G.dbg = {P, boat, critters, shore: !!shore, trees: Object.fromEntries(Object.entries(plants).map(([k, v]) => [k, v.length])), known, composition, worldMap};
     gmsg(shore ? 'You are standing at the water\u2019s edge. Looking for the local wildlife…' : 'Looking for the local wildlife…');
   } catch (e) {
     if (token !== G.token) return;
