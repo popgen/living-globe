@@ -60,28 +60,75 @@ function gmerge(list) {
 }
 function treeForms() {
   const T = THREE;
-  const cyl = (r0, r1, h) => { const g = new T.CylinderGeometry(r0, r1, h, 7); g.translate(0, h/2, 0); return g; };
-  const cone = (r, h, y) => { const g = new T.ConeGeometry(r, h, 9); g.translate(0, y, 0); return g; };
-  const blob = (x, y, z, sx, sy, sz, s) => { const g = new T.IcosahedronGeometry(1, 1), p = g.attributes.position;
-    for (let i = 0; i < p.count; i++) { const a = p.getX(i), b = p.getY(i), c = p.getZ(i), k = 1 + .2 * Math.sin(a*5 + s) * Math.cos(b*4 + s*2) + .1 * Math.sin(c*7 + s*3); p.setXYZ(i, a*k*sx + x, b*k*sy + y, c*k*sz + z); }
-    const u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * 3, u.getY(i) * 2); return g; };
-  const frond = (ang, tilt, len) => { const g = new T.PlaneGeometry(.085, len, 1, 5); g.translate(0, len/2, 0); const p = g.attributes.position;
-    for (let i = 0; i < p.count; i++) { const y = p.getY(i); p.setZ(i, y * y * 1.6); }
-    g.rotateX(tilt); g.rotateY(ang); g.translate(0, .86, 0); g.computeVertexNormals(); return g; };
-  const fr = []; for (let i = 0; i < 8; i++) fr.push(frond(i * .785, .85, .36)); for (let i = 0; i < 5; i++) fr.push(frond(i * 1.257 + .4, .35, .28));
+  const cyl = (r0, r1, h) => { const g = new T.CylinderGeometry(r0, r1, h, 12); g.translate(0, h/2, 0); return g; };
+  const cone = (r, h, y) => { const g = new T.ConeGeometry(r, h, 14); g.translate(0, y, 0); return g; };
+  const blob = (x, y, z, sx, sy, sz, s) => { const g = new T.IcosahedronGeometry(1, 2), p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const a = p.getX(i), b = p.getY(i), c = p.getZ(i), k = 1 + .16 * Math.sin(a*4.2 + s) * Math.cos(b*3.4 + s*1.7) + .08 * Math.sin(c*6.1 + s*2.4); p.setXYZ(i, a*k*sx + x, b*k*sy + y, c*k*sz + z); }
+    g.computeVertexNormals();
+    const u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * 2.2, u.getY(i) * 1.6); return g; };
+  const frond = (ang, tilt, len) => {
+    const g = new T.PlaneGeometry(len * 0.5, len, 1, 8); g.translate(0, len/2, 0);
+    const p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const y = p.getY(i), t = y / len, x0 = p.getX(i); p.setX(i, x0 * (1 - t * 0.22)); p.setZ(i, y * y * 1.15); p.setY(i, y - Math.abs(x0) * 0.35); }
+    g.rotateX(tilt); g.rotateY(ang); g.translate(0, .88, 0); g.computeVertexNormals(); return g;
+  };
+  const fr = [];
+  for (let i = 0; i < 10; i++) fr.push(frond(i * 0.628, .62 + (i % 3) * .1, .48));
+  for (let i = 0; i < 7; i++) fr.push(frond(i * 0.897 + .3, .22, .36));
   return {
-    tropical:{trunk:cyl(.012,.026,.68), crown:gmerge([blob(0,.8,0,.34,.15,.34,1), blob(.2,.72,.05,.2,.11,.2,2), blob(-.18,.73,.12,.2,.1,.2,3), blob(.02,.71,-.22,.2,.1,.2,4), blob(-.05,.7,.2,.17,.09,.17,5)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.36,.15,.36,36,.2,7)},
-    round:{trunk:cyl(.022,.04,.48), crown:gmerge([blob(0,.7,0,.28,.28,.28,1), blob(.17,.58,.04,.19,.18,.19,2), blob(-.15,.6,.1,.19,.17,.19,3), blob(0,.57,-.17,.18,.17,.18,4)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.3,.28,.3,36,.2,11)},
-    conifer:{trunk:cyl(.018,.03,.3), crown:gmerge([cone(.24,.42,.42), cone(.18,.36,.64), cone(.11,.3,.85)]), h:[12,30], bark:0x4d3b2e},
-    palm:{trunk:cyl(.011,.02,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true},
-    shrub:{trunk:cyl(.02,.03,.3), crown:gmerge([blob(0,.55,0,.5,.42,.5,1), blob(.3,.4,.1,.35,.3,.35,2), blob(-.28,.42,-.1,.35,.3,.35,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.5,0,.55,.42,.55,22,.42,13)}
+    tropical:{trunk:cyl(.014,.028,.68), crown:gmerge([blob(0,.8,0,.24,.11,.24,1), blob(.14,.74,.03,.13,.08,.13,2), blob(-.13,.75,.08,.13,.08,.13,3), blob(.02,.73,-.14,.13,.07,.13,4)]), h:[18,38], bark:0x6b5a48, cards:leafCards(0,.78,0,.42,.30,.42,110,.16,7)},
+    round:{trunk:cyl(.024,.042,.48), crown:gmerge([blob(0,.7,0,.20,.20,.20,1), blob(.12,.60,.02,.12,.12,.12,2), blob(-.11,.61,.07,.12,.12,.12,3)]), h:[9,22], bark:0x5b4a3a, cards:leafCards(0,.66,0,.36,.36,.36,110,.16,11)},
+    conifer:{trunk:cyl(.018,.032,.32), crown:gmerge([cone(.22,.40,.40), cone(.17,.34,.62), cone(.11,.28,.82)]), h:[12,30], bark:0x4d3b2e, needles:true},
+    palm:{trunk:cyl(.012,.022,.87), crown:gmerge(fr), h:[9,20], bark:0x7d7466, two:true},
+    shrub:{trunk:cyl(.018,.028,.28), crown:gmerge([blob(0,.52,0,.34,.28,.34,1), blob(.2,.4,.06,.22,.18,.22,2), blob(-.18,.42,-.06,.22,.18,.22,3)]), h:[1.5,4], bark:0x5b4a3a, cards:leafCards(0,.48,0,.5,.4,.5,36,.2,13)}
   };
 }
 function leafTexture() {
-  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#6f6f6f'; x.fillRect(0, 0, 256, 256);
-  for (let i = 0; i < 1500; i++) { const v = 110 + Math.random() * 145 | 0; x.fillStyle = `rgb(${v},${v},${v})`; x.beginPath(); x.ellipse(Math.random()*256, Math.random()*256, 3 + Math.random()*5, 1.5 + Math.random()*2.5, Math.random()*3.14, 0, 6.283); x.fill(); }
-  for (let i = 0; i < 260; i++) { x.fillStyle = 'rgba(20,20,20,.55)'; x.beginPath(); x.arc(Math.random()*256, Math.random()*256, 1 + Math.random()*3, 0, 6.283); x.fill(); }
-  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; return t;
+  const S = 512, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d');
+  x.fillStyle = '#6f8a58'; x.fillRect(0, 0, S, S);
+  for (let i = 0; i < 900; i++) {
+    const px = Math.random() * S, py = Math.random() * S, ang = Math.random() * 6.283;
+    const len = 10 + Math.random() * 16, wid = 4 + Math.random() * 6;
+    const v = 110 + Math.random() * 90 | 0;
+    x.save(); x.translate(px, py); x.rotate(ang);
+    x.fillStyle = `rgb(${v * 0.72 | 0},${v},${v * 0.55 | 0})`;
+    x.beginPath(); x.ellipse(0, 0, wid, len, 0, 0, 6.283); x.fill();
+    x.strokeStyle = `rgba(30,40,24,${0.25 + Math.random() * 0.25})`; x.lineWidth = 1;
+    x.beginPath(); x.moveTo(0, -len * 0.7); x.lineTo(0, len * 0.7); x.stroke();
+    x.restore();
+  }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+function palmFrondTexture() {
+  const W = 256, H = 512, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d'); x.clearRect(0, 0, W, H);
+  x.strokeStyle = '#7d9a42'; x.lineWidth = 4; x.lineCap = 'round';
+  x.beginPath(); x.moveTo(W / 2, H - 6); x.quadraticCurveTo(W / 2 + 4, H * 0.45, W / 2, 8); x.stroke();
+  for (let i = 0; i < 38; i++) {
+    const t = i / 37, y = H - 18 - t * (H - 34), reach = (1 - t * 0.7) * 112 + 12, droop = 12 + t * 30;
+    for (const side of [-1, 1]) {
+      const shade = 112 + ((i * 13 + side * 7) % 48);
+      x.fillStyle = `rgb(${shade * 0.44 | 0},${shade + 18},${shade * 0.28 | 0})`;
+      x.beginPath();
+      x.moveTo(W / 2 + side * 2, y);
+      x.quadraticCurveTo(W / 2 + side * reach * 0.55, y + droop * 0.2 - 1.5, W / 2 + side * reach, y + droop);
+      x.quadraticCurveTo(W / 2 + side * reach * 0.5, y + droop * 0.55 + 2.2, W / 2 + side * 2, y + 3.2);
+      x.fill();
+    }
+  }
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4; return tex;
+}
+function needleTexture() {
+  const S = 256, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d');
+  x.fillStyle = '#3d5340'; x.fillRect(0, 0, S, S);
+  for (let i = 0; i < 1400; i++) {
+    const px = Math.random() * S, py = Math.random() * S, ang = -0.6 + Math.random() * 1.2;
+    x.save(); x.translate(px, py); x.rotate(ang);
+    x.strokeStyle = `rgb(${40 + Math.random() * 30 | 0},${70 + Math.random() * 50 | 0},${40 + Math.random() * 24 | 0})`;
+    x.lineWidth = 1.2; x.beginPath(); x.moveTo(0, 0); x.lineTo(0, 8 + Math.random() * 10); x.stroke();
+    x.restore();
+  }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
 }
 function groundDetail() {
   const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#a0a0a0'; x.fillRect(0, 0, 256, 256);
@@ -91,33 +138,92 @@ function groundDetail() {
 
 // ---------- Photo-textured foliage, grass, sky, water ----------
 function leafCluster(im, base) {
-  const S = 256, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d', {willReadFrequently: true});
+  const S = 512, c = document.createElement('canvas'); c.width = c.height = S; const x = c.getContext('2d', {willReadFrequently: true});
   const hs = {}; base.getHSL(hs);
-  const paint = () => { x.fillStyle = `hsl(${hs.h*360},${hs.s*100}%,${hs.l*70}%)`; x.fillRect(0, 0, S, S);
-    for (let i = 0; i < 1100; i++) { x.fillStyle = `hsl(${hs.h*360 + (Math.random()-.5)*16},${hs.s*100}%,${hs.l*100*(.55 + Math.random()*.9)}%)`; x.beginPath(); x.ellipse(Math.random()*S, Math.random()*S, 5 + Math.random()*8, 2 + Math.random()*3, Math.random()*3.14, 0, 6.283); x.fill(); } };
-  let real = false;
-  if (im) { try { const s = Math.min(im.width, im.height) * .8; x.drawImage(im, (im.width - s)/2, (im.height - s)/2, s, s, 0, 0, S, S);
-      const d = x.getImageData(0, 0, S, S), a = d.data; let r = 0, g = 0, b = 0, k = 0;
-      for (let i = 0; i < a.length; i += 4) if (a[i+1] > a[i]*.95 && a[i+1] > a[i+2]*1.05) { r += a[i]; g += a[i+1]; b += a[i+2]; k++; }
-      if (k > S*S*.25) { r /= k; g /= k; b /= k; // keep the real leaves; repaint sky, flowers and bark in the plant's own green
-        for (let i = 0; i < a.length; i += 4) if (!(a[i+1] > a[i]*.95 && a[i+1] > a[i+2]*1.05)) { const v = .55 + Math.random()*.6; a[i] = r*v; a[i+1] = g*v; a[i+2] = b*v; }
-        x.putImageData(d, 0, 0); real = true; } } catch (e) {} }
-  if (!real) paint();
-  const m = document.createElement('canvas'); m.width = m.height = S; const mx = m.getContext('2d'); mx.fillStyle = '#fff';
-  for (let i = 0; i < 80; i++) { const a = Math.random()*6.283, r = Math.sqrt(Math.random())*104; mx.beginPath(); mx.ellipse(128 + Math.cos(a)*r, 128 + Math.sin(a)*r, 13 + Math.random()*13, 5 + Math.random()*6, Math.random()*3.14, 0, 6.283); mx.fill(); }
-  x.globalCompositeOperation = 'destination-in'; x.drawImage(m, 0, 0); x.globalCompositeOperation = 'source-over';
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.userData = {real}; return t;
+  let real = false, tint = null;
+  if (im) { try {
+    const s = Math.min(im.width, im.height) * .7; x.drawImage(im, (im.width - s) / 2, (im.height - s) / 2, s, s, 0, 0, 32, 32);
+    const d = x.getImageData(0, 0, 32, 32).data; let r = 0, g = 0, b = 0, k = 0;
+    for (let i = 0; i < d.length; i += 4) if (d[i+1] > d[i] * .95 && d[i+1] > d[i+2] * 1.05) { r += d[i]; g += d[i+1]; b += d[i+2]; k++; }
+    if (k > 40) { tint = [r / k, g / k, b / k]; real = true; }
+  } catch (e) {} }
+  x.clearRect(0, 0, S, S);
+  for (let i = 0; i < 520; i++) {
+    const a = Math.random() * 6.283, rad = Math.pow(Math.random(), 0.65) * 210;
+    const px = 256 + Math.cos(a) * rad, py = 256 + Math.sin(a) * rad;
+    const len = 14 + Math.random() * 22, wid = 6 + Math.random() * 8;
+    x.save(); x.translate(px, py); x.rotate(Math.random() * 6.283);
+    if (tint) { const lift = Math.max(1, 96 / Math.max(40, tint[1])); x.fillStyle = `rgb(${Math.min(255, tint[0] * lift * (0.9 + Math.random() * 0.45)) | 0},${Math.min(255, tint[1] * lift * (0.95 + Math.random() * 0.4)) | 0},${Math.min(255, tint[2] * lift * (0.8 + Math.random() * 0.4)) | 0})`; }
+    else x.fillStyle = `hsl(${hs.h * 360 + (Math.random() - .5) * 22},${Math.min(68, hs.s * 100 + 6)}%,${34 + Math.random() * 18}%)`;
+    x.beginPath();
+    x.moveTo(0, -len);
+    x.bezierCurveTo(wid, -len * 0.35, wid * 0.75, len * 0.35, 0, len * 0.85);
+    x.bezierCurveTo(-wid * 0.75, len * 0.35, -wid, -len * 0.35, 0, -len);
+    x.fill();
+    x.strokeStyle = 'rgba(24,40,18,.28)'; x.lineWidth = 1;
+    x.beginPath(); x.moveTo(0, -len * 0.75); x.lineTo(0, len * 0.55); x.stroke();
+    x.restore();
+  }
+  x.globalCompositeOperation = 'source-atop';
+  const lit = x.createLinearGradient(80, 30, 430, 490);
+  lit.addColorStop(0, 'rgba(255,248,210,0.22)');
+  lit.addColorStop(0.42, 'rgba(255,255,255,0)');
+  lit.addColorStop(1, 'rgba(8,22,10,0.42)');
+  x.fillStyle = lit; x.fillRect(0, 0, S, S);
+  const bowl = x.createRadialGradient(256, 256, 30, 256, 256, 230);
+  bowl.addColorStop(0, 'rgba(6,18,8,0.38)');
+  bowl.addColorStop(0.55, 'rgba(6,18,8,0.08)');
+  bowl.addColorStop(1, 'rgba(230,240,180,0.16)');
+  x.fillStyle = bowl; x.fillRect(0, 0, S, S);
+  x.globalCompositeOperation = 'destination-in';
+  x.fillStyle = '#fff';
+  x.beginPath();
+  for (let i = 0; i < 18; i++) {
+    const a = i / 18 * 6.283, r = 168 + Math.sin(i * 2.3) * 28 + Math.cos(i * 1.7) * 16;
+    const px = 256 + Math.cos(a) * r, py = 256 + Math.sin(a) * r;
+    if (i === 0) x.moveTo(px, py); else x.lineTo(px, py);
+  }
+  x.closePath(); x.fill();
+  x.globalCompositeOperation = 'source-over';
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; t.userData = {real}; return t;
 }
 function leafCards(cx, cy, cz, rx, ry, rz, n, sz, seed) {
   const gs = []; let s = seed; const rnd = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
-  for (let i = 0; i < n; i++) { const g = new THREE.PlaneGeometry(sz*(.8 + rnd()*.6), sz*(.8 + rnd()*.6)); g.rotateX((rnd() - .5)*1.8); g.rotateY(rnd()*6.283);
-    const th = rnd()*6.283, ph = Math.acos(2*rnd() - 1), r = .9 + rnd()*.35; g.translate(cx + rx*r*Math.sin(ph)*Math.cos(th), cy + ry*r*Math.cos(ph), cz + rz*r*Math.sin(ph)*Math.sin(th)); gs.push(g); }
-  const m = gmerge(gs), nn = m.attributes.normal; for (let i = 0; i < nn.count; i++) nn.setXYZ(i, 0, 1, 0); return m;
+  const bent = (w, h) => {
+    const g = new THREE.PlaneGeometry(w, h, 3, 3), p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); p.setZ(i, -(x * x + y * y) * 7.5); }
+    g.computeVertexNormals();
+    return g;
+  };
+  for (let i = 0; i < n; i++) {
+    const w = sz * (.9 + rnd() * .5), h = sz * (.95 + rnd() * .45);
+    const yaw = rnd() * 6.283, tilt = (rnd() - .5) * 0.7, roll = (rnd() - .5) * 0.5;
+    const th = rnd() * 6.283, ph = Math.acos(2 * rnd() - 1), r = .5 + rnd() * .58;
+    const px = cx + rx * r * Math.sin(ph) * Math.cos(th);
+    const py = cy + ry * r * Math.cos(ph) - rnd() * ry * 0.25;
+    const pz = cz + rz * r * Math.sin(ph) * Math.sin(th);
+    for (const cross of [0, 1.05 + rnd() * 0.35]) {
+      const g = bent(w, h);
+      g.rotateY(cross); g.rotateX(tilt); g.rotateZ(roll); g.rotateY(yaw);
+      g.translate(px, py, pz);
+      gs.push(g);
+    }
+  }
+  return gmerge(gs);
 }
 function barkTexture() {
-  const c = document.createElement('canvas'); c.width = 64; c.height = 256; const x = c.getContext('2d'); x.fillStyle = '#b0b0b0'; x.fillRect(0, 0, 64, 256);
-  for (let i = 0; i < 260; i++) { const v = 70 + Math.random()*150 | 0; x.fillStyle = `rgb(${v},${v},${v})`; x.fillRect(Math.random()*64, Math.random()*256, 1 + Math.random()*2, 8 + Math.random()*40); }
-  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 4); return t;
+  const c = document.createElement('canvas'); c.width = 128; c.height = 512; const x = c.getContext('2d');
+  x.fillStyle = '#8d8174'; x.fillRect(0, 0, 128, 512);
+  for (let i = 0; i < 90; i++) {
+    const v = 70 + Math.random() * 80 | 0;
+    x.strokeStyle = `rgb(${v},${v * 0.9 | 0},${v * 0.75 | 0})`;
+    x.lineWidth = 1 + Math.random() * 2.4;
+    const px = Math.random() * 128;
+    x.beginPath(); x.moveTo(px, 0);
+    for (let y = 0; y < 512; y += 28) x.lineTo(px + Math.sin(y * 0.04 + i) * 4, y);
+    x.stroke();
+  }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(2, 3); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
 }
 function grassTexture() {
   const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d');

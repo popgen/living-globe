@@ -14,18 +14,25 @@ function shoreLife(scene, P, height, wet, token, targets) {
     ctx.translate(-left,-top);
     ctx.clip(new Path2D(outline));
     ctx.drawImage(image,0,0,image.width>image.height?500:375,image.width>image.height?375:500);
-    const map = new T.CanvasTexture(canvas);
+    const shaded = typeof blendCanvas === 'function' ? blendCanvas(canvas, [86, 112, 62], name !== 'Ardea alba') : canvas;
+    const map = new T.CanvasTexture(shaded);
     map.colorSpace=T.SRGBColorSpace;
-    const mat=new T.SpriteMaterial({map,alphaTest:.34,toneMapped:false});
+    const mat=new T.SpriteMaterial({map,alphaTest:name === 'Ardea alba' ? .22 : .04,transparent:true,toneMapped:true});
     for (const [side,forward,size] of placements) {
       const x=origin.x+side*Math.cos(origin.yaw)-forward*Math.sin(origin.yaw);
       const z=origin.z-side*Math.sin(origin.yaw)-forward*Math.cos(origin.yaw);
       const sprite = new T.Sprite(mat);
       sprite.center.set(.5,0);
       sprite.scale.set(size*w/h,size,1);
-      sprite.position.set(x,height(x,z)+(wet(x,z) ? .25 : 0)-.02,z);
+      const base = height(x,z)+(wet(x,z) ? .25 : 0);
+      sprite.position.set(x, base-.02, z);
       sprite.userData.it={taxon:{id:taxon,name},reference:observation};
       scene.add(sprite); targets.push(sprite); objects.push(sprite);
+      if (typeof contactShadowMesh === 'function') {
+        const shadow = contactShadowMesh(T, size * (name === 'Ardea alba' ? 1.05 : 0.8));
+        shadow.position.set(x - 0.08, base + (wet(x, z) ? 0.08 : 0.03), z + 0.05);
+        scene.add(shadow); objects.push(shadow);
+      }
     }
   }
   const patches=[];
@@ -41,8 +48,9 @@ function shoreLife(scene, P, height, wet, token, targets) {
   Promise.allSettled([bird,plants]);
   return () => {
     for (const material of new Set(objects.map(o=>o.material))) {
-      material.map.dispose(); material.dispose();
+      if (material.map) material.map.dispose(); material.dispose();
     }
+    objects.forEach(o => { if (o.geometry) o.geometry.dispose(); });
     objects.forEach(o=>scene.remove(o));
   };
 }

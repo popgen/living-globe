@@ -50,11 +50,28 @@ async function openPlace(id) {
   } catch (e) { if (run === SV.run) { $('svmsg').textContent = 'Could not open ' + PLACE.name + ' just now. Check the connection and try again.'; $('svmsg').hidden = false; } }
 }
 
+function hideActor(a) {
+  a.el.style.display = 'none';
+  if (a.shadow) a.shadow.style.display = 'none';
+}
+
 function newActor(m, mode, len) {
-  const el = document.createElement('img'); el.src = PLACE.base + m.file; el.alt = m.common; el.draggable = false; el.className = 'fx'; el.style.display = 'none';
-  const a = {m, el, mode, len, ph: Math.random() * 6.283, flip: Math.random() < .5 ? 1 : -1};
+  const el = document.createElement('img'); el.alt = m.common; el.draggable = false; el.className = 'fx'; el.style.display = 'none';
+  const shadow = document.createElement('div'); shadow.className = 'fx-shadow'; shadow.style.display = 'none';
+  const a = {m, el, shadow, mode, len, ph: Math.random() * 6.283, flip: Math.random() < .5 ? 1 : -1};
   el.onclick = e => { e.stopPropagation(); showActor(a); };
-  $('svfx').append(el); IM.actors.push(a); return a;
+  el.onload = () => {
+    if (a.blended) return;
+    a.blended = true;
+    try {
+      const c = document.createElement('canvas'); c.width = el.naturalWidth || m.w; c.height = el.naturalHeight || m.h;
+      const x = c.getContext('2d'); x.drawImage(el, 0, 0, c.width, c.height);
+      const shaded = typeof blendCanvas === 'function' ? blendCanvas(c, [92, 108, 74]) : c;
+      el.src = shaded.toDataURL('image/png');
+    } catch (e) {}
+  };
+  el.src = PLACE.base + m.file;
+  $('svfx').append(shadow); $('svfx').append(el); IM.actors.push(a); return a;
 }
 
 // Decide who appears and where.
@@ -216,19 +233,19 @@ function tick(now) {
     if (a.where === 'spot') { const r = svMeters(here, [a.lat, a.lng]); d = Math.max(r[0], 4); hd = r[1]; pt = Math.atan2(a.h - CAM_H, d);
       sy = 1 + .012 * Math.sin(t * 1.3 + a.ph); if (a.mode === 'stand') rot = 1.2 * Math.sin(t * .6 + a.ph); }
     else if (a.where === 'path') {
-      if (!a.live) { a.el.style.display = 'none'; continue; }
+      if (!a.live) { hideActor(a); continue; }
       const mv = pathMove(a, t), [x, y] = onLeg(a.leg, a.along + mv.along, a.side + mv.side);
       d = Math.hypot(x, y); hd = Math.atan2(x, y); pt = Math.atan2(mv.lift - CAM_H, d); rot = mv.rot; face = mv.face || a.flip; sy = 1 + .012 * Math.sin(t * 1.3 + a.ph); }
     else if (a.where === 'anchor') {
-      if (a.st.debug ? a.st.pano !== IM.pid : a.st !== IM.station) { a.el.style.display = 'none'; continue; }
+      if (a.st.debug ? a.st.pano !== IM.pid : a.st !== IM.station) { hideActor(a); continue; }
       const A = a.c.at, B = a.c.to || A, u = a.u;
       hd = (A[0] + (B[0] - A[0]) * u) * rad; pt = (A[1] + (B[1] - A[1]) * u) * rad; d = A[2] + (B[2] - A[2]) * u;
       sy = 1 + .012 * Math.sin(t * 1.3 + a.ph); if (a.c.act === 'perch') rot = 2.5 * Math.sin(t * .9 + a.ph) + 9 * Math.pow(Math.max(0, Math.sin(t * .7 + a.ph * 2)), 14); }
     else if (a.mode === 'soar') { d = a.d; hd = (a.h0 + 28 * Math.sin(t * .06 + a.ph) + t * .4) * rad; pt = ((a.opt.pitch || 34) + 9 * Math.sin(t * .045 + a.ph)) * rad; rot = 14 * Math.sin(t * .08 + a.ph); anchor = .5; face = Math.cos(t * .06 + a.ph) > 0 ? 1 : -1; }
     else if (a.mode === 'fly') {
       const o = a.opt, P = o.p || [15, 29], D = o.d || [28, 60], V = o.rate || [9, 15], G = o.gap || [8, 30], sw = o.swoop || 1.5;
-      if (a.t0 === undefined) { if (t < a.next) { a.el.style.display = 'none'; continue; } a.dir = Math.random() < .5 ? 1 : -1; a.hs = pov.heading - a.dir * rnd(75, 100); a.t0 = t; a.p0 = rnd(P[0], P[1]); a.d = rnd(D[0], D[1]); a.rate = rnd(V[0], V[1]); }
-      const el = t - a.t0, off = a.dir * a.rate * el; if (Math.abs(off) > 200) { a.t0 = undefined; a.next = t + rnd(G[0], G[1]); a.el.style.display = 'none'; continue; }
+      if (a.t0 === undefined) { if (t < a.next) { hideActor(a); continue; } a.dir = Math.random() < .5 ? 1 : -1; a.hs = pov.heading - a.dir * rnd(75, 100); a.t0 = t; a.p0 = rnd(P[0], P[1]); a.d = rnd(D[0], D[1]); a.rate = rnd(V[0], V[1]); }
+      const el = t - a.t0, off = a.dir * a.rate * el; if (Math.abs(off) > 200) { a.t0 = undefined; a.next = t + rnd(G[0], G[1]); hideActor(a); continue; }
       d = a.d; hd = (a.hs + off) * rad; pt = (a.p0 + sw * Math.sin(el * .9 + a.ph)) * rad; rot = -a.dir * (3 + sw) * Math.cos(el * .9 + a.ph); anchor = .5; face = a.dir; }
     else {
       const path = trailFlight(a,t);
@@ -238,22 +255,32 @@ function tick(now) {
     }
     const v = project(hd, pt, Hh, Pp, f, W, H), zc = v.zc;
     const px = f * a.len / d * (a.len < .12 ? 1.6 : 1);
-    if (zc <= .05 || px < 7 || (a.where === 'spot' && d > 190)) { a.el.style.display = 'none'; continue; }
+    if (zc <= .05 || px < 7 || (a.where === 'spot' && d > 190)) { hideActor(a); continue; }
     const X = v.X, Y = v.Y, sc = px / Math.max(a.m.w, a.m.h), w = a.m.w * sc, h = a.m.h * sc;
-    if (X < -w || X > W + w || Y < -h || Y > H + h) { a.el.style.display = 'none'; continue; }
+    if (X < -w || X > W + w || Y < -h || Y > H + h) { hideActor(a); continue; }
     // Suppress stacked observations and implausibly large foreground cutouts.
     if (a.where === 'spot') {
       if (px > .38*H || occupied.some(b => Math.abs(b.x-X)<(b.w+w)*.48 && Math.abs(b.y-Y+h/2)<(b.h+h)*.48)) {
-        a.el.style.display = 'none'; continue;
+        hideActor(a); continue;
       }
       occupied.push({x:X,y:Y-h/2,w,h});
     }
     // Approximate fixed world-space key light and distance haze.
     const haze = Math.min(.32, d/260);
-    const light = .91 + .075*Math.cos(hd-.8) + .06*Math.sin(pt) - tilt*.001;
-    const contact = anchor === 1 ? ' drop-shadow(0 2px 1px rgba(30,24,10,.28))' : '';
+    const ground = typeof samplePanoGround === 'function' ? samplePanoGround(X, Y) : null;
+    const groundLum = ground ? (ground[0] + ground[1] + ground[2]) / 3 : 120;
+    const light = (.90 + .07*Math.cos(hd-.8) + .05*Math.sin(pt) - tilt*.001) * Math.max(.88, Math.min(1.06, .82 + groundLum / 380));
+    const contact = anchor === 1 ? ' drop-shadow(0 3px 2px rgba(24,18,8,.34))' : '';
     const filter = 'brightness('+light.toFixed(2)+') saturate('+(.96-haze).toFixed(2)+') contrast('+(1-haze).toFixed(2)+')'+contact;
     if (filter !== a.filter) { a.el.style.filter = filter; a.filter = filter; }
+    if (a.shadow) {
+      if (anchor === 1) {
+        a.shadow.style.display = '';
+        a.shadow.style.width = (w * .72) + 'px'; a.shadow.style.height = Math.max(6, h * .16) + 'px';
+        a.shadow.style.transform = `translate(${X - w * .36}px,${Y - h * .08}px)`;
+        a.shadow.style.opacity = String(Math.max(.18, .42 - haze));
+      } else a.shadow.style.display = 'none';
+    }
     a.el.style.transformOrigin = anchor === 1 ? '50% 100%' : '50% 50%';
     const want = a.m.faces === 'front' ? 1 : (a.m.faces === 'left' ? -1 : 1) * face;   // flip so the animal faces the way it moves
     a.el.style.display = ''; a.el.style.width = w + 'px'; a.el.style.height = h + 'px'; a.el.style.zIndex = Math.round(100000 / d);
